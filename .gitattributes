@@ -1,17 +1,19 @@
-# Normalise text; treat binaries explicitly so git never diffs them
-* text=auto eol=lf
+# Byte-exact storage.
+#
+# This repository ships SHA-256 manifests that certify the exact bytes of every file
+# (REPOSITORY_SOURCE_INVENTORY.csv, READY_FOR_SUPERVISOR/SHA256SUMS.txt, and the exclusion
+# register). Those hashes are computed over the bytes on disk. If Git normalises line endings
+# on commit, a fresh clone receives different bytes and every recorded hash fails.
+#
+# That is not hypothetical: an earlier revision of this repository used `* text=auto eol=lf`
+# and 24 of 49 supervisor manifest entries failed verification after a fresh clone.
+#
+# Therefore text conversion is DISABLED for all content types. Files are stored and checked
+# out byte-for-byte as produced. This is the correct trade-off for an archival research
+# repository whose integrity claims are hash-based.
+* -text
 
-*.py    text eol=lf
-*.md    text eol=lf
-*.csv   text eol=lf
-*.json  text eol=lf
-*.tex   text eol=lf
-*.bib   text eol=lf
-*.yml   text eol=lf
-*.yaml  text eol=lf
-*.cff   text eol=lf
-
-# Binary / opaque formats: no diff, no line-ending conversion
+# Explicitly binary (redundant with the rule above, kept for clarity)
 *.parquet  binary
 *.xlsx     binary
 *.pdf      binary
@@ -19,11 +21,12 @@
 *.jpg      binary
 *.zip      binary
 *.dll      binary
+*.svg      binary
 
 # Git LFS routing.
 # NO LFS OBJECTS ARE CURRENTLY STORED. After removing the licensed price series and the
 # third-party PDFs, the largest file in this repository is 2.96 MB
-# (data/metadata/HUMAN_INFORMED_EVENT_REGISTRY.csv) and the whole tree is ~16 MB, so plain
+# (data/metadata/HUMAN_INFORMED_EVENT_REGISTRY.csv) and the whole tree is ~17 MB, so plain
 # Git is simpler and more portable for a clone (LFS requires an extra fetch step and counts
 # against a separate quota). These patterns are declared so that a large permitted binary
 # added later is routed to LFS rather than bloating history.

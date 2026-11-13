@@ -55,8 +55,8 @@ manuscript source (LaTeX, one paragraph, unmodified).
 
 ### Table 1 (66 cells)
 
-| Row | Column | Printed as | Artifact | Kind | Status | Note | Source field |
-|---|---|---|---|---|---|---|---|
+| Row | Column | Printed as | Artifact at printed precision | Artifact raw (full precision) | Kind | Status | Note | Source field |
+|---|---|---|---|---|---|---|---|---|
 | Semantic | Mode | `Semantic` | `SEMANTIC` | - | KEY | **VERIFIED** | row key resolves to artifact failure_mode=SEMANTIC | QC_FAILURE_MODE_EVIDENCE.csv: failure_mode |
 | Semantic | Failure mechanism | `routine notice matched a primary-event concept` | `` | - | PROSE | **NOT_TRACEABLE** | manuscript paraphrase; artifact label = 'Invalid event-semantic matches' (no numeric content) | QC_FAILURE_MODE_EVIDENCE.csv: mechanism prose |
 | Semantic | Count (unit) | `4/107 (orig.)` | `4/107` | - | DATA | **VERIFIED** | n/denominator compared; the parenthetical unit is verified as its own cell | QC_FAILURE_MODE_EVIDENCE.csv: actual_affected_record_count/denominator |
@@ -126,8 +126,8 @@ manuscript source (LaTeX, one paragraph, unmodified).
 
 ### Table 2 (36 cells)
 
-| Row | Column | Printed as | Artifact | Kind | Status | Note | Source field |
-|---|---|---|---|---|---|---|---|
+| Row | Column | Printed as | Artifact at printed precision | Artifact raw (full precision) | Kind | Status | Note | Source field |
+|---|---|---|---|---|---|---|---|---|
 | Events/securities/repeat |  | `Events/securities/repeat` | `` | - | LABEL | **NOT_TRACEABLE** | label/prose cell; no artifact value | table row label |
 | Events/securities/repeat | B0 original | `57/33/12` | `57/33/12` | - | DATA | **VERIFIED** | exact match at printed precision | BASELINE_VS_FINAL.csv: n/securities/recurrent_securities (B0_ORIGINAL_FROZEN) |
 | Events/securities/repeat | Final | `34/27/4` | `34/27/4` | - | DATA | **VERIFIED** | exact match at printed precision | BASELINE_VS_FINAL.csv: n/securities/recurrent_securities (FINAL_SOURCE_SUPPORTED_FAILURE_ANALYSIS) |
@@ -135,29 +135,29 @@ manuscript source (LaTeX, one paragraph, unmodified).
 | Valid references | B0 original | `51/57` | `51/57` | - | DATA | **VERIFIED** | exact match at printed precision | BASELINE_VS_FINAL.csv: valid_reference_n/reference_denominator (B0_ORIGINAL_FROZEN) |
 | Valid references | Final | `34/34` | `34/34` | - | DATA | **VERIFIED** | exact match at printed precision | BASELINE_VS_FINAL.csv: valid_reference_n/reference_denominator (FINAL_SOURCE_SUPPORTED_FAILURE_ANALYSIS) |
 | Median MRL |  | `Median MRL` | `` | - | LABEL | **NOT_TRACEABLE** | label/prose cell; no artifact value | table row label |
-| Median MRL | B0 original | `-14.7436` | `-14.7436` | - | DATA | **VERIFIED** | exact match at printed precision | BASELINE_VS_FINAL.csv: mrl_full_median x100 (%) (B0_ORIGINAL_FROZEN) |
-| Median MRL | Final | `-16.9953` | `-16.9953` | - | DATA | **VERIFIED** | exact match at printed precision | BASELINE_VS_FINAL.csv: mrl_full_median x100 (%) (FINAL_SOURCE_SUPPORTED_FAILURE_ANALYSIS) |
+| Median MRL | B0 original | `-14.7436` | `-14.7436` | mrl_full_median=-0.14743590 (fraction) -> -14.74358962 pp | DATA | **VERIFIED** | exact match at printed precision | BASELINE_VS_FINAL.csv: mrl_full_median x100 (%) (B0_ORIGINAL_FROZEN) |
+| Median MRL | Final | `-16.9953` | `-16.9953` | mrl_full_median=-0.16995324 (fraction) -> -16.99532441 pp | DATA | **VERIFIED** | exact match at printed precision | BASELINE_VS_FINAL.csv: mrl_full_median x100 (%) (FINAL_SOURCE_SUPPORTED_FAILURE_ANALYSIS) |
 | Q25, Q75 |  | `Q25, Q75` | `` | - | LABEL | **NOT_TRACEABLE** | label/prose cell; no artifact value | table row label |
-| Q25, Q75 | B0 original | `[-30.76, -1.60]` | `[-30.76, -1.60]` | - | DATA | **VERIFIED** | exact match at printed precision | BASELINE_VS_FINAL.csv: mrl_full_q25/q75 x100 |
-| Q25, Q75 | Final | `[-25.15, -2.71]` | `[-25.15, -2.71]` | - | DATA | **VERIFIED** | exact match at printed precision | BASELINE_VS_FINAL.csv: mrl_full_q25/q75 x100 |
+| Q25, Q75 | B0 original | `[-30.76, -1.60]` | `[-30.76, -1.60]` | Q25=-30.75630222 pp, Q75=-1.60298639 pp | DATA | **VERIFIED** | exact match at printed precision | BASELINE_VS_FINAL.csv: mrl_full_q25/q75 x100 |
+| Q25, Q75 | Final | `[-25.15, -2.71]` | `[-25.15, -2.71]` | Q25=-25.15038114 pp, Q75=-2.71481670 pp | DATA | **VERIFIED** | exact match at printed precision | BASELINE_VS_FINAL.csv: mrl_full_q25/q75 x100 |
 | Recovery@20 |  | `Recovery@20` | `` | - | LABEL | **NOT_TRACEABLE** | label/prose cell; no artifact value | table row label |
-| Recovery@20 | B0 original | `89.0526` | `89.0526` | - | DATA | **VERIFIED** | exact match at printed precision | SURVIVAL_SUPPORT_AND_IDENTIFIABILITY.csv: recovery@h=20 x100 (identified=True) |
-| Recovery@20 | Final | `94.1176` | `94.1176` | - | DATA | **VERIFIED** | exact match at printed precision | SURVIVAL_SUPPORT_AND_IDENTIFIABILITY.csv: recovery@h=20 x100 (identified=True) |
+| Recovery@20 | B0 original | `89.0526` | `89.0526` | recovery=0.89052632 | DATA | **VERIFIED** | exact match at printed precision | SURVIVAL_SUPPORT_AND_IDENTIFIABILITY.csv: recovery@h=20 x100 (identified=True) |
+| Recovery@20 | Final | `94.1176` | `94.1176` | recovery=0.94117647 | DATA | **VERIFIED** | exact match at printed precision | SURVIVAL_SUPPORT_AND_IDENTIFIABILITY.csv: recovery@h=20 x100 (identified=True) |
 | Recovery@40 |  | `Recovery@40` | `` | - | LABEL | **NOT_TRACEABLE** | label/prose cell; no artifact value | table row label |
-| Recovery@40 | B0 original | `89.0526` | `89.0526` | - | DATA | **VERIFIED** | exact match at printed precision | SURVIVAL_SUPPORT_AND_IDENTIFIABILITY.csv: recovery@h=40 x100 (identified=True) |
-| Recovery@40 | Final | `97.0588` | `97.0588` | - | DATA | **VERIFIED** | exact match at printed precision | SURVIVAL_SUPPORT_AND_IDENTIFIABILITY.csv: recovery@h=40 x100 (identified=True) |
+| Recovery@40 | B0 original | `89.0526` | `89.0526` | recovery=0.89052632 | DATA | **VERIFIED** | exact match at printed precision | SURVIVAL_SUPPORT_AND_IDENTIFIABILITY.csv: recovery@h=40 x100 (identified=True) |
+| Recovery@40 | Final | `97.0588` | `97.0588` | recovery=0.97058824 | DATA | **VERIFIED** | exact match at printed precision | SURVIVAL_SUPPORT_AND_IDENTIFIABILITY.csv: recovery@h=40 x100 (identified=True) |
 | Recovery@60 |  | `Recovery@60` | `` | - | LABEL | **NOT_TRACEABLE** | label/prose cell; no artifact value | table row label |
-| Recovery@60 | B0 original | `91.7895` | `91.7895` | - | DATA | **VERIFIED** | exact match at printed precision | SURVIVAL_SUPPORT_AND_IDENTIFIABILITY.csv: recovery@h=60 x100 (identified=True) |
-| Recovery@60 | Final | `97.0588` | `97.0588` | - | DATA | **VERIFIED** | exact match at printed precision | SURVIVAL_SUPPORT_AND_IDENTIFIABILITY.csv: recovery@h=60 x100 (identified=True) |
+| Recovery@60 | B0 original | `91.7895` | `91.7895` | recovery=0.91789474 | DATA | **VERIFIED** | exact match at printed precision | SURVIVAL_SUPPORT_AND_IDENTIFIABILITY.csv: recovery@h=60 x100 (identified=True) |
+| Recovery@60 | Final | `97.0588` | `97.0588` | recovery=0.97058824 | DATA | **VERIFIED** | exact match at printed precision | SURVIVAL_SUPPORT_AND_IDENTIFIABILITY.csv: recovery@h=60 x100 (identified=True) |
 | Recovery@100 |  | `Recovery@100` | `` | - | LABEL | **NOT_TRACEABLE** | label/prose cell; no artifact value | table row label |
-| Recovery@100 | B0 original | `91.7895` | `91.7895` | - | DATA | **VERIFIED** | exact match at printed precision | SURVIVAL_SUPPORT_AND_IDENTIFIABILITY.csv: recovery@h=100 x100 (identified=True) |
-| Recovery@100 | Final | `NI` | `NI` | - | DATA | **VERIFIED** | categorical: printed='NI' artifact='NI' | SURVIVAL_SUPPORT_AND_IDENTIFIABILITY.csv: recovery@h=100 x100 (identified=False) |
+| Recovery@100 | B0 original | `91.7895` | `91.7895` | recovery=0.91789474 | DATA | **VERIFIED** | exact match at printed precision | SURVIVAL_SUPPORT_AND_IDENTIFIABILITY.csv: recovery@h=100 x100 (identified=True) |
+| Recovery@100 | Final | `NI` | `NI` | identified=False; bounds [0.970588, 1.000000] | DATA | **VERIFIED** | categorical: printed='NI' artifact='NI' | SURVIVAL_SUPPORT_AND_IDENTIFIABILITY.csv: recovery@h=100 x100 (identified=False) |
 | RMST100 (obs.) |  | `RMST100 (obs.)` | `` | - | LABEL | **NOT_TRACEABLE** | label/prose cell; no artifact value | table row label |
-| RMST100 (obs.) | B0 original | `12.6954` | `12.6954` | - | DATA | **VERIFIED** | exact match at printed precision | BASELINE_VS_FINAL.csv: rmst_to_t_max where rmst100_identifiable else NI (B0_ORIGINAL_FROZEN) |
-| RMST100 (obs.) | Final | `NI` | `NI` | - | DATA | **VERIFIED** | categorical: printed='NI' artifact='NI' | BASELINE_VS_FINAL.csv: rmst_to_t_max where rmst100_identifiable else NI (FINAL_SOURCE_SUPPORTED_FAILURE_ANALYSIS) |
+| RMST100 (obs.) | B0 original | `12.6954` | `12.6954` | rmst_to_t_max=12.69543860 | DATA | **VERIFIED** | exact match at printed precision | BASELINE_VS_FINAL.csv: rmst_to_t_max where rmst100_identifiable else NI (B0_ORIGINAL_FROZEN) |
+| RMST100 (obs.) | Final | `NI` | `NI` | rmst100_identifiable=False; rmst100=NA | DATA | **VERIFIED** | categorical: printed='NI' artifact='NI' | BASELINE_VS_FINAL.csv: rmst_to_t_max where rmst100_identifiable else NI (FINAL_SOURCE_SUPPORTED_FAILURE_ANALYSIS) |
 | RMST20 (secondary) |  | `RMST20 (secondary)` | `` | - | LABEL | **NOT_TRACEABLE** | label/prose cell; no artifact value | table row label |
-| RMST20 (secondary) | B0 original | `5.1418` | `5.1418` | - | DATA | **VERIFIED** | exact match at printed precision | SURVIVAL_SUPPORT_AND_IDENTIFIABILITY.csv: rmst_h at horizon 20 |
-| RMST20 (secondary) | Final | `4.2941` | `4.2941` | - | DATA | **VERIFIED** | exact match at printed precision | SURVIVAL_SUPPORT_AND_IDENTIFIABILITY.csv: rmst_h at horizon 20 |
+| RMST20 (secondary) | B0 original | `5.1418` | `5.1418` | rmst_h=5.14175439 | DATA | **VERIFIED** | exact match at printed precision | SURVIVAL_SUPPORT_AND_IDENTIFIABILITY.csv: rmst_h at horizon 20 |
+| RMST20 (secondary) | Final | `4.2941` | `4.2941` | rmst_h=4.29411765 | DATA | **VERIFIED** | exact match at printed precision | SURVIVAL_SUPPORT_AND_IDENTIFIABILITY.csv: rmst_h at horizon 20 |
 | Relapse |  | `Relapse` | `` | - | LABEL | **NOT_TRACEABLE** | label/prose cell; no artifact value | table row label |
 | Relapse | B0 original | `11/48` | `11/48` | - | DATA | **VERIFIED** | exact match at printed precision | BASELINE_VS_FINAL.csv: relapse_n/relapse_den (B0_ORIGINAL_FROZEN) |
 | Relapse | Final | `7/31` | `7/31` | - | DATA | **VERIFIED** | exact match at printed precision | BASELINE_VS_FINAL.csv: relapse_n/relapse_den (FINAL_SOURCE_SUPPORTED_FAILURE_ANALYSIS) |
@@ -167,93 +167,93 @@ manuscript source (LaTeX, one paragraph, unmodified).
 
 ### Table 3 (28 cells)
 
-| Row | Column | Printed as | Artifact | Kind | Status | Note | Source field |
-|---|---|---|---|---|---|---|---|
+| Row | Column | Printed as | Artifact at printed precision | Artifact raw (full precision) | Kind | Status | Note | Source field |
+|---|---|---|---|---|---|---|---|---|
 | Complete h=20 | Estimand | `Complete h=20` | `COMPLETE_COMMON_HORIZON_20` | - | LABEL | **NOT_TRACEABLE** | estimand name maps to artifact design | COMMON_SUPPORT_ANALYSIS.csv: design / MATCHED_EVENT_COMPARISON.csv |
 | Complete h=20 | Pairs | `15` | `15` | - | DATA | **VERIFIED** | exact match at printed precision | COMMON_SUPPORT_ANALYSIS.csv: supported SOURCE_LINKED rows, design=COMPLETE_COMMON_HORIZON_20, paired_common_mrl_delta x100 [row count] |
-| Complete h=20 | Mean | `+0.06` | `0.06` | - | DATA | **VERIFIED** | printed +0.06 = artifact 0.06 rounded to 2 dp | COMMON_SUPPORT_ANALYSIS.csv: supported SOURCE_LINKED rows, design=COMPLETE_COMMON_HORIZON_20, paired_common_mrl_delta x100 [mean] |
-| Complete h=20 | Med. | `0` | `0.00` | - | DATA | **VERIFIED** | printed 0 = artifact 0.00 rounded to 0 dp | COMMON_SUPPORT_ANALYSIS.csv: supported SOURCE_LINKED rows, design=COMPLETE_COMMON_HORIZON_20, paired_common_mrl_delta x100 [median] |
+| Complete h=20 | Mean | `+0.06` | `0.06` | mean=0.05763641 pp, median=0.00000000 pp (n=15) | DATA | **VERIFIED** | printed +0.06 = artifact 0.06 rounded to 2 dp | COMMON_SUPPORT_ANALYSIS.csv: supported SOURCE_LINKED rows, design=COMPLETE_COMMON_HORIZON_20, paired_common_mrl_delta x100 [mean] |
+| Complete h=20 | Med. | `0` | `0.00` | mean=0.05763641 pp, median=0.00000000 pp (n=15) | DATA | **VERIFIED** | printed 0 = artifact 0.00 rounded to 0 dp | COMMON_SUPPORT_ANALYSIS.csv: supported SOURCE_LINKED rows, design=COMPLETE_COMMON_HORIZON_20, paired_common_mrl_delta x100 [median] |
 | Complete h=40 | Estimand | `Complete h=40` | `COMPLETE_COMMON_HORIZON_40` | - | LABEL | **NOT_TRACEABLE** | estimand name maps to artifact design | COMMON_SUPPORT_ANALYSIS.csv: design / MATCHED_EVENT_COMPARISON.csv |
 | Complete h=40 | Pairs | `12` | `12` | - | DATA | **VERIFIED** | exact match at printed precision | COMMON_SUPPORT_ANALYSIS.csv: supported SOURCE_LINKED rows, design=COMPLETE_COMMON_HORIZON_40, paired_common_mrl_delta x100 [row count] |
-| Complete h=40 | Mean | `0` | `0.00` | - | DATA | **VERIFIED** | printed 0 = artifact 0.00 rounded to 0 dp | COMMON_SUPPORT_ANALYSIS.csv: supported SOURCE_LINKED rows, design=COMPLETE_COMMON_HORIZON_40, paired_common_mrl_delta x100 [mean] |
-| Complete h=40 | Med. | `0` | `0.00` | - | DATA | **VERIFIED** | printed 0 = artifact 0.00 rounded to 0 dp | COMMON_SUPPORT_ANALYSIS.csv: supported SOURCE_LINKED rows, design=COMPLETE_COMMON_HORIZON_40, paired_common_mrl_delta x100 [median] |
+| Complete h=40 | Mean | `0` | `0.00` | mean=0.00000000 pp, median=0.00000000 pp (n=12) | DATA | **VERIFIED** | printed 0 = artifact 0.00 rounded to 0 dp | COMMON_SUPPORT_ANALYSIS.csv: supported SOURCE_LINKED rows, design=COMPLETE_COMMON_HORIZON_40, paired_common_mrl_delta x100 [mean] |
+| Complete h=40 | Med. | `0` | `0.00` | mean=0.00000000 pp, median=0.00000000 pp (n=12) | DATA | **VERIFIED** | printed 0 = artifact 0.00 rounded to 0 dp | COMMON_SUPPORT_ANALYSIS.csv: supported SOURCE_LINKED rows, design=COMPLETE_COMMON_HORIZON_40, paired_common_mrl_delta x100 [median] |
 | Complete h=60 | Estimand | `Complete h=60` | `COMPLETE_COMMON_HORIZON_60` | - | LABEL | **NOT_TRACEABLE** | estimand name maps to artifact design | COMMON_SUPPORT_ANALYSIS.csv: design / MATCHED_EVENT_COMPARISON.csv |
 | Complete h=60 | Pairs | `12` | `12` | - | DATA | **VERIFIED** | exact match at printed precision | COMMON_SUPPORT_ANALYSIS.csv: supported SOURCE_LINKED rows, design=COMPLETE_COMMON_HORIZON_60, paired_common_mrl_delta x100 [row count] |
-| Complete h=60 | Mean | `0` | `0.00` | - | DATA | **VERIFIED** | printed 0 = artifact 0.00 rounded to 0 dp | COMMON_SUPPORT_ANALYSIS.csv: supported SOURCE_LINKED rows, design=COMPLETE_COMMON_HORIZON_60, paired_common_mrl_delta x100 [mean] |
-| Complete h=60 | Med. | `0` | `0.00` | - | DATA | **VERIFIED** | printed 0 = artifact 0.00 rounded to 0 dp | COMMON_SUPPORT_ANALYSIS.csv: supported SOURCE_LINKED rows, design=COMPLETE_COMMON_HORIZON_60, paired_common_mrl_delta x100 [median] |
+| Complete h=60 | Mean | `0` | `0.00` | mean=0.00000000 pp, median=0.00000000 pp (n=12) | DATA | **VERIFIED** | printed 0 = artifact 0.00 rounded to 0 dp | COMMON_SUPPORT_ANALYSIS.csv: supported SOURCE_LINKED rows, design=COMPLETE_COMMON_HORIZON_60, paired_common_mrl_delta x100 [mean] |
+| Complete h=60 | Med. | `0` | `0.00` | mean=0.00000000 pp, median=0.00000000 pp (n=12) | DATA | **VERIFIED** | printed 0 = artifact 0.00 rounded to 0 dp | COMMON_SUPPORT_ANALYSIS.csv: supported SOURCE_LINKED rows, design=COMPLETE_COMMON_HORIZON_60, paired_common_mrl_delta x100 [median] |
 | Complete h=100 | Estimand | `Complete h=100` | `COMPLETE_COMMON_HORIZON_100` | - | LABEL | **NOT_TRACEABLE** | estimand name maps to artifact design | COMMON_SUPPORT_ANALYSIS.csv: design / MATCHED_EVENT_COMPARISON.csv |
 | Complete h=100 | Pairs | `10` | `10` | - | DATA | **VERIFIED** | exact match at printed precision | COMMON_SUPPORT_ANALYSIS.csv: supported SOURCE_LINKED rows, design=COMPLETE_COMMON_HORIZON_100, paired_common_mrl_delta x100 [row count] |
-| Complete h=100 | Mean | `0` | `0.00` | - | DATA | **VERIFIED** | printed 0 = artifact 0.00 rounded to 0 dp | COMMON_SUPPORT_ANALYSIS.csv: supported SOURCE_LINKED rows, design=COMPLETE_COMMON_HORIZON_100, paired_common_mrl_delta x100 [mean] |
-| Complete h=100 | Med. | `0` | `0.00` | - | DATA | **VERIFIED** | printed 0 = artifact 0.00 rounded to 0 dp | COMMON_SUPPORT_ANALYSIS.csv: supported SOURCE_LINKED rows, design=COMPLETE_COMMON_HORIZON_100, paired_common_mrl_delta x100 [median] |
+| Complete h=100 | Mean | `0` | `0.00` | mean=0.00000000 pp, median=0.00000000 pp (n=10) | DATA | **VERIFIED** | printed 0 = artifact 0.00 rounded to 0 dp | COMMON_SUPPORT_ANALYSIS.csv: supported SOURCE_LINKED rows, design=COMPLETE_COMMON_HORIZON_100, paired_common_mrl_delta x100 [mean] |
+| Complete h=100 | Med. | `0` | `0.00` | mean=0.00000000 pp, median=0.00000000 pp (n=10) | DATA | **VERIFIED** | printed 0 = artifact 0.00 rounded to 0 dp | COMMON_SUPPORT_ANALYSIS.csv: supported SOURCE_LINKED rows, design=COMPLETE_COMMON_HORIZON_100, paired_common_mrl_delta x100 [median] |
 | Equal clock | Estimand | `Equal clock` | `EQUAL_VALID_CLOCK_PREFIX` | - | LABEL | **NOT_TRACEABLE** | estimand name maps to artifact design | COMMON_SUPPORT_ANALYSIS.csv: design / MATCHED_EVENT_COMPARISON.csv |
 | Equal clock | Pairs | `18` | `18` | - | DATA | **VERIFIED** | exact match at printed precision | COMMON_SUPPORT_ANALYSIS.csv: supported SOURCE_LINKED rows, design=EQUAL_VALID_CLOCK_PREFIX, paired_common_mrl_delta x100 [row count] |
-| Equal clock | Mean | `+0.80` | `0.80` | - | DATA | **VERIFIED** | printed +0.80 = artifact 0.80 rounded to 2 dp | COMMON_SUPPORT_ANALYSIS.csv: supported SOURCE_LINKED rows, design=EQUAL_VALID_CLOCK_PREFIX, paired_common_mrl_delta x100 [mean] |
-| Equal clock | Med. | `0` | `0.00` | - | DATA | **VERIFIED** | printed 0 = artifact 0.00 rounded to 0 dp | COMMON_SUPPORT_ANALYSIS.csv: supported SOURCE_LINKED rows, design=EQUAL_VALID_CLOCK_PREFIX, paired_common_mrl_delta x100 [median] |
+| Equal clock | Mean | `+0.80` | `0.80` | mean=0.79565097 pp, median=0.00000000 pp (n=18) | DATA | **VERIFIED** | printed +0.80 = artifact 0.80 rounded to 2 dp | COMMON_SUPPORT_ANALYSIS.csv: supported SOURCE_LINKED rows, design=EQUAL_VALID_CLOCK_PREFIX, paired_common_mrl_delta x100 [mean] |
+| Equal clock | Med. | `0` | `0.00` | mean=0.79565097 pp, median=0.00000000 pp (n=18) | DATA | **VERIFIED** | printed 0 = artifact 0.00 rounded to 0 dp | COMMON_SUPPORT_ANALYSIS.csv: supported SOURCE_LINKED rows, design=EQUAL_VALID_CLOCK_PREFIX, paired_common_mrl_delta x100 [median] |
 | Identical dates | Estimand | `Identical dates` | `IDENTICAL_CALENDAR_INTERSECTION` | - | LABEL | **NOT_TRACEABLE** | estimand name maps to artifact design | COMMON_SUPPORT_ANALYSIS.csv: design / MATCHED_EVENT_COMPARISON.csv |
 | Identical dates | Pairs | `17` | `17` | - | DATA | **VERIFIED** | exact match at printed precision | COMMON_SUPPORT_ANALYSIS.csv: supported SOURCE_LINKED rows, design=IDENTICAL_CALENDAR_INTERSECTION, paired_common_mrl_delta x100 [row count] |
-| Identical dates | Mean | `+1.32` | `1.32` | - | DATA | **VERIFIED** | printed +1.32 = artifact 1.32 rounded to 2 dp | COMMON_SUPPORT_ANALYSIS.csv: supported SOURCE_LINKED rows, design=IDENTICAL_CALENDAR_INTERSECTION, paired_common_mrl_delta x100 [mean] |
-| Identical dates | Med. | `0` | `0.00` | - | DATA | **VERIFIED** | printed 0 = artifact 0.00 rounded to 0 dp | COMMON_SUPPORT_ANALYSIS.csv: supported SOURCE_LINKED rows, design=IDENTICAL_CALENDAR_INTERSECTION, paired_common_mrl_delta x100 [median] |
+| Identical dates | Mean | `+1.32` | `1.32` | mean=1.31631515 pp, median=0.00000000 pp (n=17) | DATA | **VERIFIED** | printed +1.32 = artifact 1.32 rounded to 2 dp | COMMON_SUPPORT_ANALYSIS.csv: supported SOURCE_LINKED rows, design=IDENTICAL_CALENDAR_INTERSECTION, paired_common_mrl_delta x100 [mean] |
+| Identical dates | Med. | `0` | `0.00` | mean=1.31631515 pp, median=0.00000000 pp (n=17) | DATA | **VERIFIED** | printed 0 = artifact 0.00 rounded to 0 dp | COMMON_SUPPORT_ANALYSIS.csv: supported SOURCE_LINKED rows, design=IDENTICAL_CALENDAR_INTERSECTION, paired_common_mrl_delta x100 [median] |
 | Full path | Estimand | `Full path` | `full retained path` | - | LABEL | **NOT_TRACEABLE** | estimand name maps to artifact design | COMMON_SUPPORT_ANALYSIS.csv: design / MATCHED_EVENT_COMPARISON.csv |
 | Full path | Pairs | `18` | `18` | - | DATA | **VERIFIED** | exact match at printed precision | MATCHED_EVENT_COMPARISON.csv: SOURCE_LINKED rows, paired_mrl_delta x100 (full retained path) [row count] |
-| Full path | Mean | `-2.64` | `-2.64` | - | DATA | **VERIFIED** | exact match at printed precision | MATCHED_EVENT_COMPARISON.csv: SOURCE_LINKED rows, paired_mrl_delta x100 (full retained path) [mean] |
-| Full path | Med. | `0` | `0.00` | - | DATA | **VERIFIED** | printed 0 = artifact 0.00 rounded to 0 dp | MATCHED_EVENT_COMPARISON.csv: SOURCE_LINKED rows, paired_mrl_delta x100 (full retained path) [median] |
+| Full path | Mean | `-2.64` | `-2.64` | mean=-2.63564777 pp, median=0.00000000 pp (n=18) | DATA | **VERIFIED** | exact match at printed precision | MATCHED_EVENT_COMPARISON.csv: SOURCE_LINKED rows, paired_mrl_delta x100 (full retained path) [mean] |
+| Full path | Med. | `0` | `0.00` | mean=-2.63564777 pp, median=0.00000000 pp (n=18) | DATA | **VERIFIED** | printed 0 = artifact 0.00 rounded to 0 dp | MATCHED_EVENT_COMPARISON.csv: SOURCE_LINKED rows, paired_mrl_delta x100 (full retained path) [median] |
 
 ### Table 4 (54 cells)
 
-| Row | Column | Printed as | Artifact | Kind | Status | Note | Source field |
-|---|---|---|---|---|---|---|---|
+| Row | Column | Printed as | Artifact at printed precision | Artifact raw (full precision) | Kind | Status | Note | Source field |
+|---|---|---|---|---|---|---|---|---|
 | Semantic | Removed gate | `Semantic` | `FINAL_WITHOUT_SEMANTIC` | - | KEY | **VERIFIED** | row key resolves to artifact removed_gate=semantic | FINAL_QC_ABLATIONS.csv: removed_gate |
-| Semantic | N | `56` | `56` | - | DATA | **VERIFIED** | exact match at printed precision | FINAL_QC_ABLATIONS.csv: n (FINAL_WITHOUT_SEMANTIC) |
-| Semantic | Added | `25` | `25` | - | DATA | **VERIFIED** | exact match at printed precision | FINAL_QC_ABLATIONS.csv: events_added (FINAL_WITHOUT_SEMANTIC) |
-| Semantic | Removed | `3` | `3` | - | DATA | **VERIFIED** | exact match at printed precision | FINAL_QC_ABLATIONS.csv: events_removed (FINAL_WITHOUT_SEMANTIC) |
-| Semantic | Matched | `31` | `31` | - | DATA | **VERIFIED** | exact match at printed precision | FINAL_QC_ABLATIONS.csv: matched_records (FINAL_WITHOUT_SEMANTIC) |
-| Semantic | Δpaths | `1` | `1` | - | DATA | **VERIFIED** | exact match at printed precision | FINAL_QC_ABLATIONS.csv: changed_matched_paths (FINAL_WITHOUT_SEMANTIC) |
-| Semantic | Δcens. | `0` | `0` | - | DATA | **VERIFIED** | exact match at printed precision | FINAL_QC_ABLATIONS.csv: changed_matched_censoring (FINAL_WITHOUT_SEMANTIC) |
-| Semantic | Paired Δ | `+1.74` | `1.74` | - | DATA | **VERIFIED** | printed +1.74 = artifact 1.74 rounded to 2 dp | FINAL_QC_ABLATIONS.csv: mean_paired_mrl_delta x100 (pp) (FINAL_WITHOUT_SEMANTIC) |
-| Semantic | Rec@20 Δ | `-5.23` | `-5.23` | - | DATA | **VERIFIED** | exact match at printed precision | FINAL_QC_ABLATIONS.csv: recovery20_delta x100 (pp) (FINAL_WITHOUT_SEMANTIC) |
+| Semantic | N | `56` | `56` | 56 | DATA | **VERIFIED** | exact match at printed precision | FINAL_QC_ABLATIONS.csv: n (FINAL_WITHOUT_SEMANTIC) |
+| Semantic | Added | `25` | `25` | 25 | DATA | **VERIFIED** | exact match at printed precision | FINAL_QC_ABLATIONS.csv: events_added (FINAL_WITHOUT_SEMANTIC) |
+| Semantic | Removed | `3` | `3` | 3 | DATA | **VERIFIED** | exact match at printed precision | FINAL_QC_ABLATIONS.csv: events_removed (FINAL_WITHOUT_SEMANTIC) |
+| Semantic | Matched | `31` | `31` | 31 | DATA | **VERIFIED** | exact match at printed precision | FINAL_QC_ABLATIONS.csv: matched_records (FINAL_WITHOUT_SEMANTIC) |
+| Semantic | Δpaths | `1` | `1` | 1 | DATA | **VERIFIED** | exact match at printed precision | FINAL_QC_ABLATIONS.csv: changed_matched_paths (FINAL_WITHOUT_SEMANTIC) |
+| Semantic | Δcens. | `0` | `0` | 0 | DATA | **VERIFIED** | exact match at printed precision | FINAL_QC_ABLATIONS.csv: changed_matched_censoring (FINAL_WITHOUT_SEMANTIC) |
+| Semantic | Paired Δ | `+1.74` | `1.74` | 1.74409656 pp | DATA | **VERIFIED** | printed +1.74 = artifact 1.74 rounded to 2 dp | FINAL_QC_ABLATIONS.csv: mean_paired_mrl_delta x100 (pp) (FINAL_WITHOUT_SEMANTIC) |
+| Semantic | Rec@20 Δ | `-5.23` | `-5.23` | -5.22875817 pp | DATA | **VERIFIED** | exact match at printed precision | FINAL_QC_ABLATIONS.csv: recovery20_delta x100 (pp) (FINAL_WITHOUT_SEMANTIC) |
 | Canonical | Removed gate | `Canonical` | `FINAL_WITHOUT_CANONICAL` | - | KEY | **VERIFIED** | row key resolves to artifact removed_gate=canonical | FINAL_QC_ABLATIONS.csv: removed_gate |
-| Canonical | N | `38` | `38` | - | DATA | **VERIFIED** | exact match at printed precision | FINAL_QC_ABLATIONS.csv: n (FINAL_WITHOUT_CANONICAL) |
-| Canonical | Added | `5` | `5` | - | DATA | **VERIFIED** | exact match at printed precision | FINAL_QC_ABLATIONS.csv: events_added (FINAL_WITHOUT_CANONICAL) |
-| Canonical | Removed | `1` | `1` | - | DATA | **VERIFIED** | exact match at printed precision | FINAL_QC_ABLATIONS.csv: events_removed (FINAL_WITHOUT_CANONICAL) |
-| Canonical | Matched | `33` | `33` | - | DATA | **VERIFIED** | exact match at printed precision | FINAL_QC_ABLATIONS.csv: matched_records (FINAL_WITHOUT_CANONICAL) |
-| Canonical | Δpaths | `3` | `3` | - | DATA | **VERIFIED** | exact match at printed precision | FINAL_QC_ABLATIONS.csv: changed_matched_paths (FINAL_WITHOUT_CANONICAL) |
-| Canonical | Δcens. | `0` | `0` | - | DATA | **VERIFIED** | exact match at printed precision | FINAL_QC_ABLATIONS.csv: changed_matched_censoring (FINAL_WITHOUT_CANONICAL) |
-| Canonical | Paired Δ | `+0.87` | `0.87` | - | DATA | **VERIFIED** | printed +0.87 = artifact 0.87 rounded to 2 dp | FINAL_QC_ABLATIONS.csv: mean_paired_mrl_delta x100 (pp) (FINAL_WITHOUT_CANONICAL) |
-| Canonical | Rec@20 Δ | `-2.01` | `-2.01` | - | DATA | **VERIFIED** | exact match at printed precision | FINAL_QC_ABLATIONS.csv: recovery20_delta x100 (pp) (FINAL_WITHOUT_CANONICAL) |
+| Canonical | N | `38` | `38` | 38 | DATA | **VERIFIED** | exact match at printed precision | FINAL_QC_ABLATIONS.csv: n (FINAL_WITHOUT_CANONICAL) |
+| Canonical | Added | `5` | `5` | 5 | DATA | **VERIFIED** | exact match at printed precision | FINAL_QC_ABLATIONS.csv: events_added (FINAL_WITHOUT_CANONICAL) |
+| Canonical | Removed | `1` | `1` | 1 | DATA | **VERIFIED** | exact match at printed precision | FINAL_QC_ABLATIONS.csv: events_removed (FINAL_WITHOUT_CANONICAL) |
+| Canonical | Matched | `33` | `33` | 33 | DATA | **VERIFIED** | exact match at printed precision | FINAL_QC_ABLATIONS.csv: matched_records (FINAL_WITHOUT_CANONICAL) |
+| Canonical | Δpaths | `3` | `3` | 3 | DATA | **VERIFIED** | exact match at printed precision | FINAL_QC_ABLATIONS.csv: changed_matched_paths (FINAL_WITHOUT_CANONICAL) |
+| Canonical | Δcens. | `0` | `0` | 0 | DATA | **VERIFIED** | exact match at printed precision | FINAL_QC_ABLATIONS.csv: changed_matched_censoring (FINAL_WITHOUT_CANONICAL) |
+| Canonical | Paired Δ | `+0.87` | `0.87` | 0.86818845 pp | DATA | **VERIFIED** | printed +0.87 = artifact 0.87 rounded to 2 dp | FINAL_QC_ABLATIONS.csv: mean_paired_mrl_delta x100 (pp) (FINAL_WITHOUT_CANONICAL) |
+| Canonical | Rec@20 Δ | `-2.01` | `-2.01` | -2.01238390 pp | DATA | **VERIFIED** | exact match at printed precision | FINAL_QC_ABLATIONS.csv: recovery20_delta x100 (pp) (FINAL_WITHOUT_CANONICAL) |
 | Boundaries | Removed gate | `Boundaries` | `FINAL_WITHOUT_BOUNDARIES` | - | KEY | **VERIFIED** | row key resolves to artifact removed_gate=boundaries | FINAL_QC_ABLATIONS.csv: removed_gate |
-| Boundaries | N | `32` | `32` | - | DATA | **VERIFIED** | exact match at printed precision | FINAL_QC_ABLATIONS.csv: n (FINAL_WITHOUT_BOUNDARIES) |
-| Boundaries | Added | `0` | `0` | - | DATA | **VERIFIED** | exact match at printed precision | FINAL_QC_ABLATIONS.csv: events_added (FINAL_WITHOUT_BOUNDARIES) |
-| Boundaries | Removed | `2` | `2` | - | DATA | **VERIFIED** | exact match at printed precision | FINAL_QC_ABLATIONS.csv: events_removed (FINAL_WITHOUT_BOUNDARIES) |
-| Boundaries | Matched | `32` | `32` | - | DATA | **VERIFIED** | exact match at printed precision | FINAL_QC_ABLATIONS.csv: matched_records (FINAL_WITHOUT_BOUNDARIES) |
-| Boundaries | Δpaths | `3` | `3` | - | DATA | **VERIFIED** | exact match at printed precision | FINAL_QC_ABLATIONS.csv: changed_matched_paths (FINAL_WITHOUT_BOUNDARIES) |
-| Boundaries | Δcens. | `0` | `0` | - | DATA | **VERIFIED** | exact match at printed precision | FINAL_QC_ABLATIONS.csv: changed_matched_censoring (FINAL_WITHOUT_BOUNDARIES) |
-| Boundaries | Paired Δ | `+2.36` | `2.36` | - | DATA | **VERIFIED** | printed +2.36 = artifact 2.36 rounded to 2 dp | FINAL_QC_ABLATIONS.csv: mean_paired_mrl_delta x100 (pp) (FINAL_WITHOUT_BOUNDARIES) |
-| Boundaries | Rec@20 Δ | `-0.37` | `-0.37` | - | DATA | **VERIFIED** | exact match at printed precision | FINAL_QC_ABLATIONS.csv: recovery20_delta x100 (pp) (FINAL_WITHOUT_BOUNDARIES) |
+| Boundaries | N | `32` | `32` | 32 | DATA | **VERIFIED** | exact match at printed precision | FINAL_QC_ABLATIONS.csv: n (FINAL_WITHOUT_BOUNDARIES) |
+| Boundaries | Added | `0` | `0` | 0 | DATA | **VERIFIED** | exact match at printed precision | FINAL_QC_ABLATIONS.csv: events_added (FINAL_WITHOUT_BOUNDARIES) |
+| Boundaries | Removed | `2` | `2` | 2 | DATA | **VERIFIED** | exact match at printed precision | FINAL_QC_ABLATIONS.csv: events_removed (FINAL_WITHOUT_BOUNDARIES) |
+| Boundaries | Matched | `32` | `32` | 32 | DATA | **VERIFIED** | exact match at printed precision | FINAL_QC_ABLATIONS.csv: matched_records (FINAL_WITHOUT_BOUNDARIES) |
+| Boundaries | Δpaths | `3` | `3` | 3 | DATA | **VERIFIED** | exact match at printed precision | FINAL_QC_ABLATIONS.csv: changed_matched_paths (FINAL_WITHOUT_BOUNDARIES) |
+| Boundaries | Δcens. | `0` | `0` | 0 | DATA | **VERIFIED** | exact match at printed precision | FINAL_QC_ABLATIONS.csv: changed_matched_censoring (FINAL_WITHOUT_BOUNDARIES) |
+| Boundaries | Paired Δ | `+2.36` | `2.36` | 2.35659857 pp | DATA | **VERIFIED** | printed +2.36 = artifact 2.36 rounded to 2 dp | FINAL_QC_ABLATIONS.csv: mean_paired_mrl_delta x100 (pp) (FINAL_WITHOUT_BOUNDARIES) |
+| Boundaries | Rec@20 Δ | `-0.37` | `-0.37` | -0.36764706 pp | DATA | **VERIFIED** | exact match at printed precision | FINAL_QC_ABLATIONS.csv: recovery20_delta x100 (pp) (FINAL_WITHOUT_BOUNDARIES) |
 | Price clock | Removed gate | `Price clock` | `FINAL_WITHOUT_PRICE_CLOCK` | - | KEY | **VERIFIED** | row key resolves to artifact removed_gate=price_clock | FINAL_QC_ABLATIONS.csv: removed_gate |
-| Price clock | N | `34` | `34` | - | DATA | **VERIFIED** | exact match at printed precision | FINAL_QC_ABLATIONS.csv: n (FINAL_WITHOUT_PRICE_CLOCK) |
-| Price clock | Added | `0` | `0` | - | DATA | **VERIFIED** | exact match at printed precision | FINAL_QC_ABLATIONS.csv: events_added (FINAL_WITHOUT_PRICE_CLOCK) |
-| Price clock | Removed | `0` | `0` | - | DATA | **VERIFIED** | exact match at printed precision | FINAL_QC_ABLATIONS.csv: events_removed (FINAL_WITHOUT_PRICE_CLOCK) |
-| Price clock | Matched | `34` | `34` | - | DATA | **VERIFIED** | exact match at printed precision | FINAL_QC_ABLATIONS.csv: matched_records (FINAL_WITHOUT_PRICE_CLOCK) |
-| Price clock | Δpaths | `2` | `2` | - | DATA | **VERIFIED** | exact match at printed precision | FINAL_QC_ABLATIONS.csv: changed_matched_paths (FINAL_WITHOUT_PRICE_CLOCK) |
-| Price clock | Δcens. | `0` | `0` | - | DATA | **VERIFIED** | exact match at printed precision | FINAL_QC_ABLATIONS.csv: changed_matched_censoring (FINAL_WITHOUT_PRICE_CLOCK) |
-| Price clock | Paired Δ | `0` | `0.00` | - | DATA | **VERIFIED** | printed 0 = artifact 0.00 rounded to 0 dp | FINAL_QC_ABLATIONS.csv: mean_paired_mrl_delta x100 (pp) (FINAL_WITHOUT_PRICE_CLOCK) |
-| Price clock | Rec@20 Δ | `0` | `0.00` | - | DATA | **VERIFIED** | printed 0 = artifact 0.00 rounded to 0 dp | FINAL_QC_ABLATIONS.csv: recovery20_delta x100 (pp) (FINAL_WITHOUT_PRICE_CLOCK) |
+| Price clock | N | `34` | `34` | 34 | DATA | **VERIFIED** | exact match at printed precision | FINAL_QC_ABLATIONS.csv: n (FINAL_WITHOUT_PRICE_CLOCK) |
+| Price clock | Added | `0` | `0` | 0 | DATA | **VERIFIED** | exact match at printed precision | FINAL_QC_ABLATIONS.csv: events_added (FINAL_WITHOUT_PRICE_CLOCK) |
+| Price clock | Removed | `0` | `0` | 0 | DATA | **VERIFIED** | exact match at printed precision | FINAL_QC_ABLATIONS.csv: events_removed (FINAL_WITHOUT_PRICE_CLOCK) |
+| Price clock | Matched | `34` | `34` | 34 | DATA | **VERIFIED** | exact match at printed precision | FINAL_QC_ABLATIONS.csv: matched_records (FINAL_WITHOUT_PRICE_CLOCK) |
+| Price clock | Δpaths | `2` | `2` | 2 | DATA | **VERIFIED** | exact match at printed precision | FINAL_QC_ABLATIONS.csv: changed_matched_paths (FINAL_WITHOUT_PRICE_CLOCK) |
+| Price clock | Δcens. | `0` | `0` | 0 | DATA | **VERIFIED** | exact match at printed precision | FINAL_QC_ABLATIONS.csv: changed_matched_censoring (FINAL_WITHOUT_PRICE_CLOCK) |
+| Price clock | Paired Δ | `0` | `0.00` | 0.00000000 pp | DATA | **VERIFIED** | printed 0 = artifact 0.00 rounded to 0 dp | FINAL_QC_ABLATIONS.csv: mean_paired_mrl_delta x100 (pp) (FINAL_WITHOUT_PRICE_CLOCK) |
+| Price clock | Rec@20 Δ | `0` | `0.00` | 0.00000000 pp | DATA | **VERIFIED** | printed 0 = artifact 0.00 rounded to 0 dp | FINAL_QC_ABLATIONS.csv: recovery20_delta x100 (pp) (FINAL_WITHOUT_PRICE_CLOCK) |
 | Reference | Removed gate | `Reference` | `FINAL_WITHOUT_REFERENCE` | - | KEY | **VERIFIED** | row key resolves to artifact removed_gate=reference | FINAL_QC_ABLATIONS.csv: removed_gate |
-| Reference | N | `34` | `34` | - | DATA | **VERIFIED** | exact match at printed precision | FINAL_QC_ABLATIONS.csv: n (FINAL_WITHOUT_REFERENCE) |
-| Reference | Added | `0` | `0` | - | DATA | **VERIFIED** | exact match at printed precision | FINAL_QC_ABLATIONS.csv: events_added (FINAL_WITHOUT_REFERENCE) |
-| Reference | Removed | `0` | `0` | - | DATA | **VERIFIED** | exact match at printed precision | FINAL_QC_ABLATIONS.csv: events_removed (FINAL_WITHOUT_REFERENCE) |
-| Reference | Matched | `34` | `34` | - | DATA | **VERIFIED** | exact match at printed precision | FINAL_QC_ABLATIONS.csv: matched_records (FINAL_WITHOUT_REFERENCE) |
-| Reference | Δpaths | `0` | `0` | - | DATA | **VERIFIED** | exact match at printed precision | FINAL_QC_ABLATIONS.csv: changed_matched_paths (FINAL_WITHOUT_REFERENCE) |
-| Reference | Δcens. | `0` | `0` | - | DATA | **VERIFIED** | exact match at printed precision | FINAL_QC_ABLATIONS.csv: changed_matched_censoring (FINAL_WITHOUT_REFERENCE) |
-| Reference | Paired Δ | `0` | `0.00` | - | DATA | **VERIFIED** | printed 0 = artifact 0.00 rounded to 0 dp | FINAL_QC_ABLATIONS.csv: mean_paired_mrl_delta x100 (pp) (FINAL_WITHOUT_REFERENCE) |
-| Reference | Rec@20 Δ | `0` | `0.00` | - | DATA | **VERIFIED** | printed 0 = artifact 0.00 rounded to 0 dp | FINAL_QC_ABLATIONS.csv: recovery20_delta x100 (pp) (FINAL_WITHOUT_REFERENCE) |
+| Reference | N | `34` | `34` | 34 | DATA | **VERIFIED** | exact match at printed precision | FINAL_QC_ABLATIONS.csv: n (FINAL_WITHOUT_REFERENCE) |
+| Reference | Added | `0` | `0` | 0 | DATA | **VERIFIED** | exact match at printed precision | FINAL_QC_ABLATIONS.csv: events_added (FINAL_WITHOUT_REFERENCE) |
+| Reference | Removed | `0` | `0` | 0 | DATA | **VERIFIED** | exact match at printed precision | FINAL_QC_ABLATIONS.csv: events_removed (FINAL_WITHOUT_REFERENCE) |
+| Reference | Matched | `34` | `34` | 34 | DATA | **VERIFIED** | exact match at printed precision | FINAL_QC_ABLATIONS.csv: matched_records (FINAL_WITHOUT_REFERENCE) |
+| Reference | Δpaths | `0` | `0` | 0 | DATA | **VERIFIED** | exact match at printed precision | FINAL_QC_ABLATIONS.csv: changed_matched_paths (FINAL_WITHOUT_REFERENCE) |
+| Reference | Δcens. | `0` | `0` | 0 | DATA | **VERIFIED** | exact match at printed precision | FINAL_QC_ABLATIONS.csv: changed_matched_censoring (FINAL_WITHOUT_REFERENCE) |
+| Reference | Paired Δ | `0` | `0.00` | 0.00000000 pp | DATA | **VERIFIED** | printed 0 = artifact 0.00 rounded to 0 dp | FINAL_QC_ABLATIONS.csv: mean_paired_mrl_delta x100 (pp) (FINAL_WITHOUT_REFERENCE) |
+| Reference | Rec@20 Δ | `0` | `0.00` | 0.00000000 pp | DATA | **VERIFIED** | printed 0 = artifact 0.00 rounded to 0 dp | FINAL_QC_ABLATIONS.csv: recovery20_delta x100 (pp) (FINAL_WITHOUT_REFERENCE) |
 | Corporate action | Removed gate | `Corporate action` | `FINAL_WITHOUT_CORP_ACTION` | - | KEY | **VERIFIED** | row key resolves to artifact removed_gate=corp_action | FINAL_QC_ABLATIONS.csv: removed_gate |
-| Corporate action | N | `34` | `34` | - | DATA | **VERIFIED** | exact match at printed precision | FINAL_QC_ABLATIONS.csv: n (FINAL_WITHOUT_CORP_ACTION) |
-| Corporate action | Added | `0` | `0` | - | DATA | **VERIFIED** | exact match at printed precision | FINAL_QC_ABLATIONS.csv: events_added (FINAL_WITHOUT_CORP_ACTION) |
-| Corporate action | Removed | `0` | `0` | - | DATA | **VERIFIED** | exact match at printed precision | FINAL_QC_ABLATIONS.csv: events_removed (FINAL_WITHOUT_CORP_ACTION) |
-| Corporate action | Matched | `34` | `34` | - | DATA | **VERIFIED** | exact match at printed precision | FINAL_QC_ABLATIONS.csv: matched_records (FINAL_WITHOUT_CORP_ACTION) |
-| Corporate action | Δpaths | `0` | `0` | - | DATA | **VERIFIED** | exact match at printed precision | FINAL_QC_ABLATIONS.csv: changed_matched_paths (FINAL_WITHOUT_CORP_ACTION) |
-| Corporate action | Δcens. | `0` | `0` | - | DATA | **VERIFIED** | exact match at printed precision | FINAL_QC_ABLATIONS.csv: changed_matched_censoring (FINAL_WITHOUT_CORP_ACTION) |
-| Corporate action | Paired Δ | `0` | `0.00` | - | DATA | **VERIFIED** | printed 0 = artifact 0.00 rounded to 0 dp | FINAL_QC_ABLATIONS.csv: mean_paired_mrl_delta x100 (pp) (FINAL_WITHOUT_CORP_ACTION) |
-| Corporate action | Rec@20 Δ | `0` | `0.00` | - | DATA | **VERIFIED** | printed 0 = artifact 0.00 rounded to 0 dp | FINAL_QC_ABLATIONS.csv: recovery20_delta x100 (pp) (FINAL_WITHOUT_CORP_ACTION) |
+| Corporate action | N | `34` | `34` | 34 | DATA | **VERIFIED** | exact match at printed precision | FINAL_QC_ABLATIONS.csv: n (FINAL_WITHOUT_CORP_ACTION) |
+| Corporate action | Added | `0` | `0` | 0 | DATA | **VERIFIED** | exact match at printed precision | FINAL_QC_ABLATIONS.csv: events_added (FINAL_WITHOUT_CORP_ACTION) |
+| Corporate action | Removed | `0` | `0` | 0 | DATA | **VERIFIED** | exact match at printed precision | FINAL_QC_ABLATIONS.csv: events_removed (FINAL_WITHOUT_CORP_ACTION) |
+| Corporate action | Matched | `34` | `34` | 34 | DATA | **VERIFIED** | exact match at printed precision | FINAL_QC_ABLATIONS.csv: matched_records (FINAL_WITHOUT_CORP_ACTION) |
+| Corporate action | Δpaths | `0` | `0` | 0 | DATA | **VERIFIED** | exact match at printed precision | FINAL_QC_ABLATIONS.csv: changed_matched_paths (FINAL_WITHOUT_CORP_ACTION) |
+| Corporate action | Δcens. | `0` | `0` | 0 | DATA | **VERIFIED** | exact match at printed precision | FINAL_QC_ABLATIONS.csv: changed_matched_censoring (FINAL_WITHOUT_CORP_ACTION) |
+| Corporate action | Paired Δ | `0` | `0.00` | 0.00000000 pp | DATA | **VERIFIED** | printed 0 = artifact 0.00 rounded to 0 dp | FINAL_QC_ABLATIONS.csv: mean_paired_mrl_delta x100 (pp) (FINAL_WITHOUT_CORP_ACTION) |
+| Corporate action | Rec@20 Δ | `0` | `0.00` | 0.00000000 pp | DATA | **VERIFIED** | printed 0 = artifact 0.00 rounded to 0 dp | FINAL_QC_ABLATIONS.csv: recovery20_delta x100 (pp) (FINAL_WITHOUT_CORP_ACTION) |
 
