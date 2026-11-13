@@ -1,0 +1,9 @@
+﻿stage,n,unit
+official_exchange_disclosure_frame,25657,disclosures
+selected_review_registry,359,disclosures
+review_registry_inside_frame,353,disclosures
+additional_primary_records_outside_frame,6,disclosures
+captured_reviewed_artifacts,115,source_artifacts
+working_active_canonical_candidates,46,candidate_event_ids
+eligible_outcomes,34,outcomes
+contributing_securities,27,securities

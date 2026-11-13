@@ -1,0 +1,45 @@
+{
+  "at_utc": "2026-11-02T17:33:47.314679+00:00",
+  "pass_check": true,
+  "reviewer": "CODEX_VISUAL_INSPECTION_NOT_HUMAN_SCIENTIFIC_ADJUDICATION",
+  "figures": [
+    {
+      "figure": "figure1_pipeline",
+      "path": "figures\\figure1_pipeline.png",
+      "sha256": "4fcb1393de6bbd918b83d2331c483c65d46a936e7a8afb80ab21c56cbf7583c6",
+      "checks": "Labels readable; counts and units explicit; no clipped headers; unsupported survival tail is not drawn; paired support and ablation interactions labeled"
+    },
+    {
+      "figure": "figure2_failure_taxonomy",
+      "path": "figures\\figure2_failure_taxonomy.png",
+      "sha256": "eeb5fd635fde53265c02df23783840b4cb804aa2de2f3524bf07a2581e8ff3f2",
+      "checks": "Labels readable; counts and units explicit; no clipped headers; unsupported survival tail is not drawn; paired support and ablation interactions labeled"
+    },
+    {
+      "figure": "figure3_cohort_composition",
+      "path": "figures\\figure3_cohort_composition.png",
+      "sha256": "a60adef38fc7cc00dbc4079e0dcc5c9044818d509a1512560e05128e9bb56504",
+      "checks": "Labels readable; counts and units explicit; no clipped headers; unsupported survival tail is not drawn; paired support and ablation interactions labeled"
+    },
+    {
+      "figure": "figure4_matched_impact",
+      "path": "figures\\figure4_matched_impact.png",
+      "sha256": "3c401677c9f156eb9f0ffec2ea98495093c1f95197a2c733ff78fe68e0f5e4c5",
+      "checks": "Labels readable; counts and units explicit; no clipped headers; unsupported survival tail is not drawn; paired support and ablation interactions labeled"
+    },
+    {
+      "figure": "figure5_qc_ablations",
+      "path": "figures\\figure5_qc_ablations.png",
+      "sha256": "8f4937ad2fa47f94e8d5d2da285479c1828e61c31e8de244f1cce3d2f4e6e56f",
+      "checks": "Labels readable; counts and units explicit; no clipped headers; unsupported survival tail is not drawn; paired support and ablation interactions labeled"
+    },
+    {
+      "figure": "figure6_recovery_support",
+      "path": "figures\\figure6_recovery_support.png",
+      "sha256": "c0dac4d892ce69d36bd21a4389cefd94727f9ad2af46287a0390ae1717e9611b",
+      "checks": "Labels readable; counts and units explicit; no clipped headers; unsupported survival tail is not drawn; paired support and ablation interactions labeled"
+    }
+  ],
+  "formats": "PNG visually inspected; PDF/SVG single-page/structure and hashes checked by executed tests",
+  "initial_layout_corrections": "Wrapped pipeline labels and table header/code labels; harmonized family display on both arms; integer count axes."
+}
