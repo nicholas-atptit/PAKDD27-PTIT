@@ -29,7 +29,11 @@ htmlcov/
 
 # ---- LaTeX intermediates (keep .tex/.pdf/.bib) ----
 *.aux
+# Logs: the sealed run's execution logs ARE published (override requirement: logs are
+# part of the reproducibility record). They total 48 KB and contain no credentials or
+# personal data. Only ad-hoc local logs are ignored.
 *.log
+!logs/*.log
 *.out
 *.toc
 *.synctex.gz
