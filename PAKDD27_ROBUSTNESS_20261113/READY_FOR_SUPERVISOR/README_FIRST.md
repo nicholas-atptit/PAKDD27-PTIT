@@ -19,7 +19,7 @@ byte-identical and the one difference is the authors' pre-existing post-seal REA
 
 | item | result | where |
 |---|---|---|
-| Baseline reproduction | 33/33 published metrics to 1e-12; 34/34 paths rebuilt, max ‖ΔMRL‖ 1.2e-16 | `logs/baseline_reproduction_check.csv` |
+| Baseline reproduction | 31/31 non-vacuous metrics to 1e-12; 34/34 paths rebuilt, max ‖ΔMRL‖ 1.2e-16 | `logs/baseline_reproduction_check.csv` |
 | Leave-one-security-out | all 27 scenarios; 5 distinct medians, none crossing zero | `robustness/loso_security_results.csv` |
 | BTS / SAB exclusion | −13.80% / −16.39% / −10.00% (both) | `robustness/loso_BTS_SAB_comparison.csv` |
 | Boundary policies | A ≡ B (0/34 changed); A0 N=32, −9.75%; C N=33, −9.50% | `robustness/boundary_policy_comparison.xlsx` |

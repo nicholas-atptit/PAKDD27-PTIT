@@ -75,25 +75,27 @@ for f in (W / "verification").glob("*.csv"):
     cp(f, SUP / "logs" / f.name)
 cp(W / "verification/section6_verification.csv", SUP / "logs/section6_verification.csv")
 
-# manifest
+# manifest (excludes the manifest itself and the archive, which are generated here)
+manifest = SUP / "SHA256SUMS.txt"
+zpath = SUP / "PAKDD2027_final_evidence_package.zip"
+for stale in (manifest, zpath):
+    if stale.exists():
+        stale.unlink()
 entries = []
 for p in sorted(SUP.rglob("*")):
-    if p.is_file():
+    if p.is_file() and p not in (manifest, zpath):
         h = hashlib.sha256()
         with open(p, "rb") as fh:
             for b in iter(lambda: fh.read(1048576), b""):
                 h.update(b)
         entries.append((h.hexdigest(), p.relative_to(SUP).as_posix()))
-manifest = SUP / "SHA256SUMS.txt"
 manifest.write_text("\n".join(f"{d}  {n}" for d, n in entries) + "\n", encoding="utf-8")
 
-# zip (excluding itself)
-zpath = SUP / "PAKDD2027_final_evidence_package.zip"
-if zpath.exists():
-    zpath.unlink()
+# zip (manifest included, archive excluded)
 with zipfile.ZipFile(zpath, "w", zipfile.ZIP_DEFLATED, compresslevel=9) as z:
     for p in sorted(SUP.rglob("*")):
         if p.is_file() and p != zpath:
             z.write(p, p.relative_to(SUP).as_posix())
-print(f"files: {len(entries)+1}  zip: {zpath.stat().st_size/1e6:.2f} MB")
+print(f"manifest entries: {len(entries)}  zip: {zpath.stat().st_size/1e6:.2f} MB")
 print("zip entries:", len(zipfile.ZipFile(zpath).namelist()))
+print("zip self-included:", any("final_evidence_package.zip" in n for n in zipfile.ZipFile(zpath).namelist()))

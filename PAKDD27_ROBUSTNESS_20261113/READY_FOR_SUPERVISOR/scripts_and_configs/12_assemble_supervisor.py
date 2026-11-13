@@ -128,11 +128,15 @@ pins). Working directory `K:/PAKDD27_ROBUSTNESS_20261113`; the frozen release wa
 
 ## 1. Baseline reproduction (gate for everything else)
 
-- 33 of 33 published baseline metrics reproduce to 1e-12 (`logs/baseline_reproduction_check.csv`).
+- 31 of 31 non-vacuous published baseline metrics reproduce to 1e-12
+  (`logs/baseline_reproduction_check.csv`). Two further rows, Recovery@100 and RMST100, compare
+  blank to blank and are excluded rather than counted as matches.
 - All 34 event paths rebuilt from the raw panel: maximum absolute MRL difference
   **{path_chk.mrl_abs_diff.max():.2e}**; 0 path-length, 0 recovery and 0 first/last-date mismatches.
 - RMST20/40/60/100 agree exactly (0.0 difference) between the frozen step integrator and an
-  independently written product-limit integrator (`logs/rmst_crosscheck.csv`).
+  independently written product-limit integrator (`logs/rmst_crosscheck.csv`). The agreement is exact
+  partly because every KM jump sits on an integer time; a wrong step convention would show as an
+  error of 1.2 to 2.4 observations, so the check does exclude that class of error.
 
 ## 2. R1 Leave-one-security-out
 

@@ -12,7 +12,8 @@ from pathlib import Path
 SRC = Path(r"K:/PAKDD27_ROBUSTNESS_20261113")
 DEST = Path(r"K:/PAKDD27_GITHUB_PUBLICATION/PAKDD27_ROBUSTNESS_20261113")
 
-EXCLUDE_DIRS = {"data", "sandbox_writes", "build", "__pycache__", "_page_images", "_t"}
+EXCLUDE_DIRS = {"data", "sandbox_writes", "build", "__pycache__", "_page_images", "_t",
+                "texts", "renders", "renders_lo", "renders_xs", ".pytest_cache"}
 EXCLUDE_SUFFIX = {".parquet", ".pyc", ".aux", ".out", ".blg", ".fls", ".fdb_latexmk", ".synctex.gz"}
 EXCLUDE_NAMES = {"prices_classified.parquet", "registry.parquet"}
 
