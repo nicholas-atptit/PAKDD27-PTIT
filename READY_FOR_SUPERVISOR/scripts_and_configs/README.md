@@ -11,9 +11,9 @@ This folder holds what you need to understand and re-run the analysis behind the
 | `required_configs/final_analysis_v1.json` | Final-cohort analysis parameters |
 | `required_configs/historical_qc_params_v1_1.json` | Historical QC parameters, including the **market timing cutoffs** (the 16:00 Jakarta cutoff that decides the MAPI result) |
 | `required_configs/reviewed_additional_facts_v1.json` | Reviewed facts folded into the registry |
-| `required_configs/reviewed_scan_facts_part1-3.json` | Facts established from reading scanned documents |
+| `required_configs/reviewed_scan_facts_part1.json`, `..._part2.json`, `..._part3.json` | Facts established from reading scanned documents |
 | `required_configs/reviewed_text_facts_v1.json` | Facts established from text documents |
-| `required_configs/public_source_queue_v1.csv` | Source acquisition queue |
+| `required_configs/public_source_queue_v1.csv` (copy of `config/public_source_queue_v1.csv`) | Source acquisition queue |
 | `required_configs/ENVIRONMENT_MANIFEST.json` | The declared research environment (pins) |
 | `reproduction_commands.md` | Exact commands, including which ones are **blocked** and why |
 
@@ -37,7 +37,7 @@ Two inputs are licence-restricted and are **not** in this package:
 
 Consequence: **the full pipeline cannot be re-executed from this folder alone.** Every reported
 *statistic* can still be checked from the derived tables, and every *document hash* can be
-verified by re-fetching from the exchange using `evidence_manifest.csv`. See
+verified by re-fetching from the exchange using `../evidence_manifest.csv`. See
 `DATA_AVAILABILITY.md` in the repository for retrieval routes.
 
 ## Environment

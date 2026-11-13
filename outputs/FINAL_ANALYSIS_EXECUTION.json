@@ -1,0 +1,10 @@
+{
+  "at_utc": "2026-11-02T18:26:02.075236+00:00",
+  "final_outcomes": 34,
+  "securities": 27,
+  "registry_records": 359,
+  "matched_source_linked": 18,
+  "historical_path_checks": 627,
+  "ablation_conditions": 6,
+  "policy_sha256": "36891283c1229442bb6cedc1a19ea7a3e8bbbfc62e1500ed69c82c5a23e2a5b0"
+}

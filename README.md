@@ -34,38 +34,43 @@ Reported cohort:
 
 ## Repository layout
 
+The pipeline is preserved at the **exact relative paths** the sealed release used. This is
+deliberate: `scripts/common.py`, `tests/conftest.py` and eleven modules address specific sibling
+paths, so re-nesting the tree into a prettier structure breaks imports and silently changes
+which files the code reads. An earlier revision of this repository did re-nest it, and the
+test suite went from 45 passing to uncollectable. The layout is therefore the release's own.
+
 ```
-src/                     research code (drop-in for the release's scripts/ tree)
-  ingestion/             source acquisition, document views, evidence assembly
-  canonicalization/      price-clock and corporate-action normalisation
-  event_registry/        registry construction and chronology
-  eligibility/           primary-shock policy, focal entity, instrument, lexicon
-  outcome_construction/  MRL, censoring, price QC
-  statistical_analysis/  estimands, KM/RMST, sensitivity, figures
-  validation/            reproduction, repeatability, preservation, sealing
-configs/                 historical pipeline configuration (verbatim) + policy documents
-data/
-  processed/             derived analytical tables (event-level, matched, sensitivity)
-  final_cohort/          cohort event metadata
-  metadata/              human review workbook, registry manifests
-results/                 derived results, figures, B0 and final outputs
+scripts/                 the research pipeline (verbatim from the release)
+  vdq/                   package: price I/O, lexicon, estimands, registry QC
+  common.py              root resolution, config load, shared helpers
+  run_e4.py              final pipeline entry point
+  run_finalization.py    cohort assembly and finalisation
+  reproduce_check.py     artifact-by-artifact reproduction check
+  repeat_final.py        determinism check
+  run_validation.py      four-suite orchestrator (135 tests)
+  validation/            sealing, preservation, replication
+config/                  historical pipeline configuration (verbatim) + policy documents
+tests/                   shipped test suite (52 tests)
+inputs/                  permitted input metadata
+outputs/                 derived analysis outputs (43 files)
+figures/                 6 figures + the CSVs they are drawn from + manifest
+logs/                    execution logs from the sealed run
+*.csv (root)             canonical event-level and cohort tables, at release paths
 evidence/
   source_manifest/       document and input manifests (hashes, URLs) — NO document bytes
   provenance/            provenance and preservation records
-environments/            pinned environment manifest
-tests/                   shipped test suite
-scripts/                 operational and audit scripts
-manuscript/              final paper.tex/pdf + references
+environments/            pinned environment manifest + requirements-repo.txt
+manuscript/              final paper.tex/pdf + references + revision history
 audit/                   phase1 / phase2 / phase3 / independent_review evidence
 READY_FOR_SUPERVISOR/    self-contained supervisor delivery folder
 archival/                original release manifests and seal records
 docs/                    release documentation and author handoff notes
 ```
 
-`src/` sits exactly one level below the repository root, which is where the release's
-`scripts/` directory sat. `common.py` resolves `ROOT = Path(__file__).resolve().parents[1]`,
-so **no import or relative-path semantics change**. This is deliberate: renaming or
-re-nesting the code would have broken reproducibility.
+Row-level tables sit at the repository root rather than under `data/`, because that is where
+the code and the tests look for them. `REPRODUCIBILITY.md` §3.1 names the two filters you
+need to read them correctly.
 
 ---
 
@@ -76,7 +81,7 @@ git clone https://github.com/nicholas-atptit/PAKDD27-PTIT.git
 cd PAKDD27-PTIT
 python -m venv .venv && . .venv/bin/activate      # Windows: .venv\Scripts\activate
 pip install -r environments/requirements-repo.txt
-python -m pytest tests/ -q
+python -m pytest tests/ -q      # 45 passed, 7 blocked by licensing
 ```
 
 Full details, including **what cannot be run without the licensed price series**, are in

@@ -47,7 +47,7 @@ numbers. This is the single most common way to misread this artifact.
 ```bash
 python - <<'PY'
 import pandas as pd
-d = pd.read_csv("data/processed/final_cohort/FINAL_EVENT_LEVEL_OUTCOMES.csv")
+d = pd.read_csv("FINAL_EVENT_LEVEL_OUTCOMES.csv"   # repository root, as in the sealed release)
 print(d.condition.value_counts())                       # 13 conditions, 418 rows total
 
 f = d[d.condition == "FINAL_SOURCE_SUPPORTED_FAILURE_ANALYSIS"]
@@ -78,7 +78,7 @@ exact equality.
 ```bash
 python - <<'PY'
 import pandas as pd
-mc = pd.read_csv("data/processed/matched_events/MATCHED_EVENT_COMPARISON.csv")
+mc = pd.read_csv("MATCHED_EVENT_COMPARISON.csv"   # repository root)
 src = mc[(mc.membership == "MATCHED") &
          (mc.match_scope == "SOURCE_LINKED_UNDERLYING_EVENT")]
 print("pairs      :", len(src))                 # 18

@@ -21,7 +21,7 @@ it and nothing else.
 
 ## 2. Upstream sources the release was built from
 
-The release records seven external path dependencies in `configs/run_v1.json`. Of these, four
+The release records seven external path dependencies in `config/run_v1.json`. Of these, four
 are prior pipeline stages that still exist on the research workstation but are **not** part of
 this repository (they are intermediate builds, not independent evidence):
 
@@ -59,10 +59,10 @@ Two manuscript revisions are preserved so a reviewer can see what changed and wh
 
 | Path | What it is |
 |---|---|
-| `manuscript/original_release_source/` | `main.tex` as shipped in the 2026-11-03 package |
+| `manuscript/original_release_source/` | `manuscript/main.tex` as shipped in the 2026-11-03 package |
 | `manuscript/revisions/main_pre_audit.tex` | revision produced by the phase 1–4 audit |
 | `manuscript/revisions/main_R3_adversarial.tex` | independent-audit revision (contains errors later corrected) |
-| **`manuscript/main.tex` + `paper.pdf`** | **R4 — final corrected manuscript, compiles to 12 pages, 0 errors** |
+| **`manuscript/main.tex` + `manuscript/paper.pdf`** | **R4 — final corrected manuscript, compiles to 12 pages, 0 errors** |
 
 The change log for R4 is in `audit/independent_review/manuscript_R4_change_log.md`. It records
 each correction with the artifact that contradicts the old text. No verified historical datum
@@ -75,18 +75,18 @@ and **both** values are now stated.
 
 **Verbatim, byte-for-byte:**
 
-- All source code (`src/`) — copied from the release's `scripts/`, with only the directory name
-  changed so that `common.py`'s `ROOT = Path(__file__).resolve().parents[1]` still resolves to
+- All source code (`scripts/`) — copied from the release's `scripts/`, with only the directory name
+  changed so that `scripts/common.py`'s `ROOT = Path(__file__).resolve().parents[1]` still resolves to
   the repository root. Re-nesting the code would have broken imports.
-- All configuration (`configs/`) — including the absolute `K:\VSEF NEW PAPER\...` paths. Those
+- All configuration (`config/`) — including the absolute `K:\VSEF NEW PAPER\...` paths. Those
   are deliberately left in place as provenance; a path-migration layer is documented in
   `REPRODUCIBILITY.md`.
 - Derived analytical tables and results — copied unmodified, with SHA-256 recorded in
-  `REPOSITORY_SOURCE_INVENTORY.csv`.
+  `audit/independent_review/records/REPOSITORY_SOURCE_INVENTORY.csv`.
 
 **Organised (moved only, never modified):** the audit documents were filed into
 `audit/phase1|phase2|phase3|independent_review/`. Content is unchanged; the original paths are
-recorded in `REPOSITORY_SOURCE_INVENTORY.csv` alongside each file's hash.
+recorded in `audit/independent_review/records/REPOSITORY_SOURCE_INVENTORY.csv` alongside each file's hash.
 
 ---
 
@@ -112,7 +112,7 @@ recorded in `REPOSITORY_SOURCE_INVENTORY.csv` alongside each file's hash.
 
 | Artifact | Where |
 |---|---|
-| Every included file (path, size, sha256) | `REPOSITORY_SOURCE_INVENTORY.csv` |
+| Every included file (path, size, sha256) | `audit/independent_review/records/REPOSITORY_SOURCE_INVENTORY.csv` |
 | Every excluded file (path, size, sha256 ≤5 MB, reason) | `audit/independent_review/records/EXCLUSION_REGISTER.csv` |
 | Original release manifest (1,072 entries) | `archival/release_manifests/SHA256SUMS.txt` |
 | Declared analysis inputs | `evidence/source_manifest/ANALYSIS_INPUT_CHECKSUMS.csv` |

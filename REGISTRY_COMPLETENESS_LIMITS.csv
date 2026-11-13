@@ -1,0 +1,6 @@
+﻿quantity,status,evidence,prohibited_overinterpretation
+Weighted rejected-disclosure totals under working classification scenarios,COMPLETE_WITH_DOCUMENTED_LIMITATIONS,E4_FALSE_EXCLUSION_ESTIMATES.csv; exact176 inclusion probabilities,No event-population expansion or untouched-holdout claim
+Distinct omitted underlying-event population total,NOT_ESTABLISHED,Unknown event-cluster inclusion probabilities,No registry-completeness percentage
+Independent classification accuracy,NOT_ESTABLISHED,48 fresh selected IDs; 0 genuine reference decisions,"No synthetic reference, population precision/recall or in-sample-as-held-out claim"
+Fully human-adjudicated H4,NOT_ESTABLISHED,Preserved human final-adjudicator cells blank,No human-confirmed label for Codex source interpretation
+Bounded failure-analysis contribution,COMPLETE_WITH_DOCUMENTED_LIMITATIONS,"Source cases, executable mechanisms and reproduced matched outcomes",No exhaustive validated four-market benchmark or causal market-effect claim

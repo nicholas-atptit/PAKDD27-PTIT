@@ -1,0 +1,3 @@
+﻿match_scope,n,securities,unchanged_paths,changed_paths,root_replacements,mean_paired_mrl_delta,median_paired_mrl_delta,both_observed_recoveries,mean_observed_recovery_time_delta,median_observed_recovery_time_delta,boundary_decomposition_n,mean_boundary_induced_mrl_delta,reference_changes,timing_changes,boundary_changes
+SAME_RECORD_MEASUREMENT_DIAGNOSTIC_NO_SOURCE_LINK,7,6,6,1,0,-0.002729565346387786,0.0,7,0.0,0.0,7,-0.0027295653463877364,0,0,1
+SOURCE_LINKED_UNDERLYING_EVENT,18,14,14,4,3,-0.026356477700854062,0.0,17,0.17647058823529413,0.0,17,-0.031804113730565436,3,3,2

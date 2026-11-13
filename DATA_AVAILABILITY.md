@@ -12,16 +12,16 @@ SHA-256, and how a party with the appropriate rights can obtain it.
 | Class | Location | Note |
 |---|---|---|
 | Pipeline source code | `src/` | Complete, verbatim from the sealed release |
-| Historical configuration | `configs/` | Verbatim; absolute paths preserved as provenance |
+| Historical configuration | `config/` | Verbatim; absolute paths preserved as provenance |
 | Policy definitions | `configs/policy/` | `PRIMARY_SHOCK_SEMANTIC_POLICY_V7` |
 | Event registry and cohort metadata | `data/final_cohort/`, `data/processed/` | Event identity, labels, dates, classification axes |
 | Derived analytical results | `results/` | MRL, KM/RMST, ablations, matched pairs, sensitivity |
 | Document manifests (hashes + URLs) | `evidence/source_manifest/` | Provenance without document bytes |
-| Human review workbook | `data/metadata/label.xlsx` | `reviewer1`/`reviewer2`/`adjudicator` columns; **no personal identifiers**; `adjudicator_final_label` is empty, which is the H4 `NOT_ESTABLISHED` evidence |
+| Human review workbook | `inputs/label.xlsx` | `reviewer1`/`reviewer2`/`adjudicator` columns; **no personal identifiers**; `adjudicator_final_label` is empty, which is the H4 `NOT_ESTABLISHED` evidence |
 | Environment manifest | `environments/` | Exact pins |
 | Test suite | `tests/` | 3 shipped test modules |
 | Audit evidence | `audit/` | Phases 1–4, independent adversarial review |
-| Manuscript | `manuscript/` | Final corrected `.tex` + `.pdf` + `references.bib` |
+| Manuscript | `manuscript/` | Final corrected `.tex` + `.pdf` + `manuscript/references.bib` |
 
 ---
 
@@ -45,8 +45,8 @@ Full-precision hashes are in `evidence/source_manifest/ANALYSIS_INPUT_CHECKSUMS.
 `FOUR_MARKET_RECOVERY_PRICE_PANEL_V6.parquet`, whose SHA-256 is
 `f357219c8483e2564f52c75c70d2dd6333b0a8550d217857e420227293c93848` (14,249,923 bytes).
 It is built from exchange end-of-day feeds licensed to the authors. A party holding equivalent
-HOSE/IDX/SET/Bursa entitlements can rebuild it with `src/ingestion/acquire_public_sources.py`
-and the configuration in `configs/`; the panel schema is documented in
+HOSE/IDX/SET/Bursa entitlements can rebuild it with `scripts/acquire_public_sources.py`
+and the configuration in `config/`; the panel schema is documented in
 `REPRODUCIBILITY.md`.
 
 ---
@@ -101,17 +101,28 @@ size, SHA-256 where ≤5 MB, and a category.
 
 ## 5. Summary of the accounting
 
+Derived from the audit workspace's `mirror_report.json`, which is produced by the same single decision
+that built this repository. The invariant is asserted in code, not by hand:
+
+```
+221 included + 853 registered-as-not-included = 1074 = 1074 sealed-release files
+```
+
 | | Files | Size |
 |---|---:|---:|
-| **Included in repository** | 302 | ~15 MB |
-| Third-party documents (withheld) | 314 | 143.3 MB |
-| Licensed price series (withheld) | 3 | 14.8 MB |
-| Duplicate validation tree (dropped) | 458 | 131.5 MB |
-| Vendored binaries (dropped) | 74 | 8.1 MB |
-| **Release total** | **1,074** | **316.3 MB** |
+| **Included in repository** (from the release) | 221 | 18.6 MB |
+| Third-party documents and their derived text/images/captures (withheld) | 314 | 143.3 MB |
+| Licensed price series and its derived paths (withheld) | 3 | 14.8 MB |
+| Duplicate validation tree (dropped, twin retained) | 457 | 131.5 MB |
+| Vendored binaries (dropped, reinstalled from pins) | 74 | 8.1 MB |
+| Build artefacts (dropped) | 1 | 0.0 MB |
+| Re-homed, still included (archival/, environments/, docs/) | 4 | 0.17 MB |
+| **Release total** | **1074** | **316.3 MB** |
 
-Every excluded path is listed individually in the exclusion register. Nothing was dropped
-silently.
+The register's `RELOCATED_NOT_EXCLUDED` rows are files that *are* present, at a different
+path. They are listed so the arithmetic closes without a remainder. Every excluded path is
+listed individually with category, publication status, bytes, SHA-256 and an access route;
+zero rows are UNCLASSIFIED.
 
 ---
 
@@ -119,6 +130,6 @@ silently.
 
 Contact the corresponding author. Access can be granted under a data-use agreement
 consistent with the exchanges' terms, or the analysis can be re-run against the reviewer's own
-licensed panel using the code in `src/`. The reported statistics can be checked without any
+licensed panel using the code in `scripts/`. The reported statistics can be checked without any
 price data at all from `results/` and `data/processed/`, which is what the supervisor package
 is designed for.
