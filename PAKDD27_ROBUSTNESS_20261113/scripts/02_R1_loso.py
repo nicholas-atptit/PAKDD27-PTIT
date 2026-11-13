@@ -100,14 +100,22 @@ for label, df in [("R1.0_FULL_BASELINE", o),
                   ("R1.3_REMOVE_BTS_AND_SAB", o[~o.ticker.isin(["BTS", "SAB"])])] + \
                  [(f"R1.4_OMIT_{';'.join(sorted(o[o.security_id == s].ticker.unique()))}", o[o.security_id != s])
                   for s in sorted(o.security_id.unique())]:
-    b = rc.cluster_bootstrap(df, return_draws=False)
+    b = rc.cluster_bootstrap(df, return_draws=True)
+    # Recovery@100 is identified only in the resamples that omit the single censored security,
+    # and every one of those equals 1.0 by construction. An interval over a single distinct
+    # value is degenerate and must not be emitted as if it were estimable.
+    draws = b.pop("_draws")
+    rec100 = draws["rec_100"].dropna()
+    degenerate = bool(len(rec100) and rec100.nunique() <= 1) or bool(b["skipped"]["rec_100"] > 0)
     boot_rows.append(dict(scenario=label, clusters=b["clusters"], events=b["events"], reps=b["reps"], seed=b["seed"],
                           mrl_median_ci_lo=b["mrl_median_ci"][0], mrl_median_ci_hi=b["mrl_median_ci"][1],
                           mrl_mean_ci_lo=b["mrl_mean_ci"][0], mrl_mean_ci_hi=b["mrl_mean_ci"][1],
                           rec20_ci_lo=b["rec_20_ci"][0], rec20_ci_hi=b["rec_20_ci"][1],
                           rec40_ci_lo=b["rec_40_ci"][0], rec40_ci_hi=b["rec_40_ci"][1],
                           rec60_ci_lo=b["rec_60_ci"][0], rec60_ci_hi=b["rec_60_ci"][1],
-                          rec100_ci_lo=b["rec_100_ci"][0], rec100_ci_hi=b["rec_100_ci"][1],
+                          rec100_ci_lo=np.nan if degenerate else b["rec_100_ci"][0],
+                          rec100_ci_hi=np.nan if degenerate else b["rec_100_ci"][1],
+                          rec100_ci_status=("NOT_ESTIMABLE_DEGENERATE" if degenerate else "ESTIMABLE"),
                           rec100_valid_draws=b["valid_draws"]["rec_100"],
                           rec100_not_identified_draws=b["skipped"]["rec_100"]))
 rc.dump_csv(pd.DataFrame(boot_rows), OUT / "loso_bootstrap_ci.csv")
