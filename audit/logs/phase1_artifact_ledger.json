@@ -1,0 +1,68 @@
+[
+  {
+    "file": "README.md",
+    "exists": true,
+    "bytes": 3309,
+    "sha256": "cbadaa070009b5e5fdff78d24150f5e47d7a9854a1160cf503f1abb751ba3e0a"
+  },
+  {
+    "file": "evidence_summary.md",
+    "exists": true,
+    "bytes": 20388,
+    "sha256": "d0fca55f217dd18da63643fbd6a5c728fbc9525d439c6dc9c51b83d208135fdb"
+  },
+  {
+    "file": "final_34_events_audit.xlsx",
+    "exists": true,
+    "bytes": 44841,
+    "sha256": "bc91196d87cd9bcfd1a34b30ebdb23e7427b742bd101c1d4bd74a711cf86f0e8"
+  },
+  {
+    "file": "events_requiring_manual_review.md",
+    "exists": true,
+    "bytes": 11723,
+    "sha256": "6e3b82329cfa6997c91c9eeb28d18c2b89ae573e1bf685471ada0e1adc24b8e6"
+  },
+  {
+    "file": "independent_review_findings.md",
+    "exists": true,
+    "bytes": 12328,
+    "sha256": "79f58de7dc02cb82430341ffb90e71c17d1c1d084ec24d46bbe16d27920f4bf5"
+  },
+  {
+    "file": "source_inventory.csv",
+    "exists": true,
+    "bytes": 5959,
+    "sha256": "d367ae57c174c8d63181af05ab2715f3e276e76998065a81dbe97d761d0fbbf3"
+  },
+  {
+    "file": "source_provenance.md",
+    "exists": true,
+    "bytes": 8036,
+    "sha256": "213267af8e7095af1a8841eb7678f9796f3a4f01c364703d8775a1123044733b"
+  },
+  {
+    "file": "environment_manifest.md",
+    "exists": true,
+    "bytes": 5848,
+    "sha256": "597731c7a317eadf09491c099103d2934d3541a0118d6a53b37bca018d763892"
+  },
+  {
+    "file": "logs/event_audit_full.csv",
+    "exists": true,
+    "bytes": 63336,
+    "sha256": "0dadb56dbb4aa25a2781058ec05c90900503a258ebfe84778e8d16fbd4d72c5d"
+  },
+  {
+    "file": "logs/phase1_summary.json",
+    "exists": true,
+    "bytes": 7766,
+    "sha256": "a5c87cd031958b694c426725888d29fafe820c7951fb7a1b488eb4e05f4278bd"
+  },
+  {
+    "file": "audit_scripts/build_phase1.py",
+    "exists": true,
+    "bytes": 31627,
+    "sha256": "dd8c93a1bb979b83571145b502fdbe93e3104a20a8624158385f0ad89da46495"
+  }
+]

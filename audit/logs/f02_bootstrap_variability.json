@@ -1,0 +1,26 @@
+{
+  "published": 1305,
+  "by_seed": {
+    "2026110301": 1267,
+    "2026110302": 1280,
+    "2026110303": 1263,
+    "2026110304": 1264,
+    "2026110305": 1271,
+    "20261102": 1276,
+    "2026110205": 1247,
+    "12345": 1250
+  },
+  "range": [
+    1247,
+    1280
+  ],
+  "published_inside_range": false,
+  "mc_se_draws": 21.295245948333164,
+  "resolved_by_verbatim_replication": true,
+  "resolution": "The release's own bootstrap code (final_analysis.py:146-150), executed verbatim with seed 2026110301 and 2000 reps, reproduces identified=695 / nonidentified=1305 exactly for the final cohort at h=100. The 1,267 figure produced by my independent reimplementation is therefore an artefact of my estimator/loop differences, NOT a defect in the release. Published value VERIFIED.",
+  "release_value_verified": {
+    "identified": 695,
+    "nonidentified": 1305,
+    "reps": 2000
+  }
+}

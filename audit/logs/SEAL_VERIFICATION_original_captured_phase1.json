@@ -1,0 +1,22 @@
+{
+  "_note": "Original SEAL_VERIFICATION.json content, captured verbatim during the Phase 1 audit session. The file on disk was overwritten when `scripts/seal_release.py --verify` was executed (the script writes its receipt into the release). Preserved here for the record; the release itself has NOT been restored or modified by this audit.",
+  "captured_during": "Phase 1 audit, 2026-11-12",
+  "verified_at_utc": "2026-11-02T18:29:21.387450+00:00",
+  "status": "PASS",
+  "pass_check": true,
+  "manifest_sha256": "b443586ee44d8b394a35191454520ebd521ee9e6f71daabdc5a423c9b82028de",
+  "covered_files": 1072,
+  "covered_bytes": 316187055,
+  "missing": [],
+  "unexpected": [],
+  "changed": [],
+  "exclusions": [
+    "SEAL_VERIFICATION.json",
+    "SHA256SUMS.txt"
+  ],
+  "coverage": "All files recursively including source bytes, rendered pages, vendors, logs and nested legacy-copy manifests. Only receipt and manifest self-reference are excluded.",
+  "preservation_receipt_sha256": "4045d1405b0c9a4fddbffa8c18e5b08b2bc5fddd4e1b3b6c7a587340761ebb34",
+  "requirements_receipt_sha256": "a3e97ba0bff12ca34b4b17c2b43c1b56776370b1fe9c96bd2a3b9b8b2b604e73",
+  "repeat_receipt_sha256": "e235ba5feb58afac7c032f50fa30db2c4331eb0226961d0d0ff55765540eafd2",
+  "test_receipt_sha256": "24fa177338ff6484bb048ec20c26d74a76b90ad9b0f8c4b2b825c80f865f5b06"
+}

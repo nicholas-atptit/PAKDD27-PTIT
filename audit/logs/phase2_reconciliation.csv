@@ -1,0 +1,65 @@
+check_id,layer,reported,reproduced,difference,tolerance,status,source,explanation
+cohort::FINAL_SOURCE_SUPPORTED_FAILURE_ANALYSIS,cohort,34,34,0.0,0.0,PASS,FINAL_EVENT_LEVEL_OUTCOMES.csv,final outcome events
+cohort_repro::FINAL_SOURCE_SUPPORTED_FAILURE_ANALYSIS,cohort,34,34,0.0,0.0,PASS,reproduced FINAL_EVENT_LEVEL_OUTCOMES.csv,identical between sealed and reproduced
+cohort::FINAL_STRICT_SOURCE_CONFIRMED,cohort,2,2,0.0,0.0,PASS,FINAL_EVENT_LEVEL_OUTCOMES.csv,strict outcomes
+cohort_repro::FINAL_STRICT_SOURCE_CONFIRMED,cohort,2,2,0.0,0.0,PASS,reproduced FINAL_EVENT_LEVEL_OUTCOMES.csv,identical between sealed and reproduced
+cohort::FINAL_UNRESOLVED_SENSITIVITY_INCLUDE_POSSIBLE,cohort,46,46,0.0,0.0,PASS,FINAL_EVENT_LEVEL_OUTCOMES.csv,include-possible sensitivity
+cohort_repro::FINAL_UNRESOLVED_SENSITIVITY_INCLUDE_POSSIBLE,cohort,46,46,0.0,0.0,PASS,reproduced FINAL_EVENT_LEVEL_OUTCOMES.csv,identical between sealed and reproduced
+cohort::FINAL_WITHOUT_SEMANTIC,cohort,56,56,0.0,0.0,PASS,FINAL_EVENT_LEVEL_OUTCOMES.csv,without-semantic ablation
+cohort_repro::FINAL_WITHOUT_SEMANTIC,cohort,56,56,0.0,0.0,PASS,reproduced FINAL_EVENT_LEVEL_OUTCOMES.csv,identical between sealed and reproduced
+cohort::FINAL_WITHOUT_CANONICAL,cohort,38,38,0.0,0.0,PASS,FINAL_EVENT_LEVEL_OUTCOMES.csv,without-canonical ablation
+cohort_repro::FINAL_WITHOUT_CANONICAL,cohort,38,38,0.0,0.0,PASS,reproduced FINAL_EVENT_LEVEL_OUTCOMES.csv,identical between sealed and reproduced
+cohort::FINAL_WITHOUT_BOUNDARIES,cohort,32,32,0.0,0.0,PASS,FINAL_EVENT_LEVEL_OUTCOMES.csv,without-boundaries ablation
+cohort_repro::FINAL_WITHOUT_BOUNDARIES,cohort,32,32,0.0,0.0,PASS,reproduced FINAL_EVENT_LEVEL_OUTCOMES.csv,identical between sealed and reproduced
+final_securities,cohort,27,27,0.0,0.0,PASS,FINAL_EVENT_LEVEL_OUTCOMES.csv,
+final_securities_repro,cohort,27,27,0.0,0.0,PASS,reproduced,
+registry_records,cohort,359,359,0.0,0.0,PASS,FINAL_EVENT_REGISTRY.csv,
+registry_records_repro,cohort,359,359,0.0,0.0,PASS,reproduced,
+active_candidates,cohort,46,46,0.0,0.0,PASS,FINAL_EVENT_TIMELINE.csv active==True,
+active_candidates_repro,cohort,46,46,0.0,0.0,PASS,reproduced,
+b0_n,B0,57,57,0.0,0.0,PASS,BASELINE_VS_FINAL.csv,
+b0_n_repro,B0,57,57,0.0,0.0,PASS,reproduced,
+b0_securities,B0,33,33,0.0,0.0,PASS,BASELINE_VS_FINAL.csv,
+b0_securities_repro,B0,33,33,0.0,0.0,PASS,reproduced,
+B0::mrl_full_median,B0,-0.1474358962299028,-0.1474358962299028,0.0,1e-12,PASS,BASELINE_VS_FINAL.csv,sealed vs reproduced
+final::mrl_full_median,final,-0.1699532440935628,-0.1699532440935628,0.0,1e-12,PASS,BASELINE_VS_FINAL.csv,sealed vs reproduced
+B0::mrl_full_q25,B0,-0.3075630222468984,-0.3075630222468984,0.0,1e-12,PASS,BASELINE_VS_FINAL.csv,sealed vs reproduced
+final::mrl_full_q25,final,-0.2515038114047638,-0.2515038114047638,0.0,1e-12,PASS,BASELINE_VS_FINAL.csv,sealed vs reproduced
+B0::mrl_full_q75,B0,-0.0160298638559507,-0.0160298638559507,0.0,1e-12,PASS,BASELINE_VS_FINAL.csv,sealed vs reproduced
+final::mrl_full_q75,final,-0.0271481670281476,-0.0271481670281476,0.0,1e-12,PASS,BASELINE_VS_FINAL.csv,sealed vs reproduced
+B0::km_rec_20,B0,0.8905263157894737,0.8905263157894737,0.0,1e-12,PASS,BASELINE_VS_FINAL.csv,sealed vs reproduced
+final::km_rec_20,final,0.9411764705882352,0.9411764705882352,0.0,1e-12,PASS,BASELINE_VS_FINAL.csv,sealed vs reproduced
+B0::km_rec_40,B0,0.8905263157894737,0.8905263157894737,0.0,1e-12,PASS,BASELINE_VS_FINAL.csv,sealed vs reproduced
+final::km_rec_40,final,0.9705882352941176,0.9705882352941176,0.0,1e-12,PASS,BASELINE_VS_FINAL.csv,sealed vs reproduced
+B0::km_rec_60,B0,0.9178947368421052,0.9178947368421052,0.0,1e-12,PASS,BASELINE_VS_FINAL.csv,sealed vs reproduced
+final::km_rec_60,final,0.9705882352941176,0.9705882352941176,0.0,1e-12,PASS,BASELINE_VS_FINAL.csv,sealed vs reproduced
+B0::km_rec_100,B0,0.9178947368421052,0.9178947368421052,0.0,1e-12,PASS,BASELINE_VS_FINAL.csv,sealed vs reproduced
+final::km_rec_100,final,,,,0.0,NOT IDENTIFIED,BASELINE_VS_FINAL.csv,sealed vs reproduced
+B0::rmst100,B0,12.695438596491227,12.695438596491227,0.0,1e-12,PASS,BASELINE_VS_FINAL.csv,sealed vs reproduced
+final::rmst100,final,,,,0.0,NOT IDENTIFIED,BASELINE_VS_FINAL.csv,sealed vs reproduced
+B0::risk_20,B0,6,6,0.0,0.0,PASS,BASELINE_VS_FINAL.csv,sealed vs reproduced
+final::risk_20,final,2,2,0.0,0.0,PASS,BASELINE_VS_FINAL.csv,sealed vs reproduced
+B0::risk_40,B0,4,4,0.0,0.0,PASS,BASELINE_VS_FINAL.csv,sealed vs reproduced
+final::risk_40,final,1,1,0.0,0.0,PASS,BASELINE_VS_FINAL.csv,sealed vs reproduced
+B0::risk_60,B0,3,3,0.0,0.0,PASS,BASELINE_VS_FINAL.csv,sealed vs reproduced
+final::risk_60,final,1,1,0.0,0.0,PASS,BASELINE_VS_FINAL.csv,sealed vs reproduced
+B0::risk_100,B0,2,2,0.0,0.0,PASS,BASELINE_VS_FINAL.csv,sealed vs reproduced
+final::risk_100,final,0,0,0.0,0.0,PASS,BASELINE_VS_FINAL.csv,sealed vs reproduced
+B0::recurrent_securities,B0,12,12,0.0,0.0,PASS,BASELINE_VS_FINAL.csv,sealed vs reproduced
+final::recurrent_securities,final,4,4,0.0,0.0,PASS,BASELINE_VS_FINAL.csv,sealed vs reproduced
+B0::valid_reference_n,B0,51,51,0.0,0.0,PASS,BASELINE_VS_FINAL.csv,sealed vs reproduced
+final::valid_reference_n,final,34,34,0.0,0.0,PASS,BASELINE_VS_FINAL.csv,sealed vs reproduced
+B0::path_obs_total,B0,12311,12311,0.0,0.0,PASS,BASELINE_VS_FINAL.csv,sealed vs reproduced
+final::path_obs_total,final,9205,9205,0.0,0.0,PASS,BASELINE_VS_FINAL.csv,sealed vs reproduced
+B0::relapse_n,B0,11,11,0.0,0.0,PASS,BASELINE_VS_FINAL.csv,sealed vs reproduced
+final::relapse_n,final,7,7,0.0,0.0,PASS,BASELINE_VS_FINAL.csv,sealed vs reproduced
+B0::relapse_den,B0,48,48,0.0,0.0,PASS,BASELINE_VS_FINAL.csv,sealed vs reproduced
+final::relapse_den,final,31,31,0.0,0.0,PASS,BASELINE_VS_FINAL.csv,sealed vs reproduced
+B0::ident_20,B0,True,True,0.0,0.0,PASS,BASELINE_VS_FINAL.csv,Recovery@20 identification
+final::ident_20,final,True,True,0.0,0.0,PASS,BASELINE_VS_FINAL.csv,Recovery@20 identification
+B0::ident_40,B0,True,True,0.0,0.0,PASS,BASELINE_VS_FINAL.csv,Recovery@40 identification
+final::ident_40,final,True,True,0.0,0.0,PASS,BASELINE_VS_FINAL.csv,Recovery@40 identification
+B0::ident_60,B0,True,True,0.0,0.0,PASS,BASELINE_VS_FINAL.csv,Recovery@60 identification
+final::ident_60,final,True,True,0.0,0.0,PASS,BASELINE_VS_FINAL.csv,Recovery@60 identification
+B0::ident_100,B0,True,True,0.0,0.0,PASS,BASELINE_VS_FINAL.csv,Recovery@100 identification
+final::ident_100,final,False,False,0.0,0.0,PASS,BASELINE_VS_FINAL.csv,Recovery@100 identification
