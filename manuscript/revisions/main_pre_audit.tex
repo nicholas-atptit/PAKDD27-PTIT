@@ -1,0 +1,273 @@
+\documentclass[runningheads]{llncs}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage{graphicx}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{tabularx}
+\usepackage[hidelinks]{hyperref}
+\newcommand{\MRL}{\mathrm{MRL}}
+\newcommand{\pp}{\,pp}
+% Audit-side typographic adjustment: tighten the vertical space reserved around
+% floats so the two figures do not displace body text. No content is changed.
+\setlength{\textfloatsep}{4pt plus 1pt minus 1pt}
+\setlength{\floatsep}{4pt plus 1pt minus 1pt}
+\setlength{\intextsep}{4pt plus 1pt minus 1pt}
+\setlength{\abovecaptionskip}{4pt}
+\setlength{\belowcaptionskip}{0pt}
+\setlength{\abovedisplayskip}{5pt plus 1pt minus 1pt}
+\setlength{\belowdisplayskip}{5pt plus 1pt minus 1pt}
+\setlength{\abovedisplayshortskip}{3pt plus 1pt}
+\setlength{\belowdisplayshortskip}{3pt plus 1pt}
+
+\begin{document}
+
+\title{When Financial Event Data Fail: Auditing Disclosure Reliability and Downstream Measurement Integrity in ASEAN Equity Markets}
+\titlerunning{When Financial Event Data Fail}
+\author{Anonymous Author(s)}
+\authorrunning{Anonymous}
+\institute{Anonymous Institution}
+\maketitle
+
+\begin{abstract}
+Event studies and event-driven financial models depend on registries that turn heterogeneous corporate disclosures into dated events, yet construction errors are rarely traced to the outcomes they distort. We audit a four-market ASEAN registry (Indonesia, Malaysia, Thailand, Vietnam; January 2024--June 2026) whose original pipeline produced 57 post-event price paths. Using captured exchange sources, we separate five record axes (underlying-event validity, disclosure role, focal entity, instrument, outcome eligibility) and document source-supported failures in event semantics, instrument identity, realization stage, canonicalization, identifier evaluation, trading clocks, reference prices and survival tails. Correction reduces the cohort to 34 events on 27 securities and moves the median maximum reference-relative loss from $-14.74\%$ to $-17.00\%$. Of 18 source-linked matched events, 14 paths are unchanged; four changes, driven by root replacement and next-event boundaries, give a mean paired difference of $-2.64$\,pp{} (median 0), while complete common windows of 40--100 observations show none. Six gate-removal ablations show that semantic, canonical and boundary controls alter membership and paths, whereas reference, clock and corporate-action gates alter neither. Recovery@100 and RMST100 become unidentifiable. The contribution is reproducible failure mechanisms and controls, not validated population error rates.
+
+\keywords{Financial data quality \and Event studies \and Entity resolution \and Censoring \and Measurement integrity}
+\end{abstract}
+
+\section{Introduction}
+
+Empirical work on corporate events---event studies, recovery analyses, event-driven forecasting---rests on a registry stating which events happened, to which security, and when the market could first react. In emerging markets such registries are often assembled from exchange feeds, and ASEAN exchanges publish in several languages with different archives, timestamp precision and filing conventions. A single takeover can generate a proposal, an approval, a tender notice, a result notice and clarifications; a notice filed under an issuer's code may concern a shareholder's trade or a warrant rather than the ordinary share whose price is measured.
+
+Errors made while turning disclosures into events do not stay in the registry. They change which price paths are measured, where each starts, which pre-event price anchors it, when it is truncated by the next event, and whether a survival estimator still has observations at the reported horizon. A deterministic, reproducible pipeline can still be wrong: reproducibility guarantees identical outputs from identical inputs, not that the inputs encode the intended events.
+
+Database artifacts are known to change financial inferences~\cite{brown1992,shumway1997,ince2006}, event-study methodology addresses event-date uncertainty and thin trading~\cite{ball1988,maynes1993}, and data management offers record-linkage theory and data-validation systems~\cite{fellegi1969,schelter2018}. What is missing is an applied account of how specific, source-verifiable failures in disclosure-to-event construction propagate through canonicalization, observation eligibility and censoring into reported measurements, and evidence on which controls change those measurements.
+
+We provide such an account for a four-market ASEAN registry built for a post-shock price-path study. The question is not whether ``cleaning changes results'' but \emph{how identifiable construction failures propagate to downstream measurements, and which controls measurably change them}. Our contributions are:
+\begin{enumerate}
+\item \textbf{Failure characterization.} We document eleven source-supported failure mechanisms, each with its own unit and denominator, from semantic misclassification to unidentified survival tails (Sect.~\ref{sec:taxonomy}).
+\item \textbf{Quality-control architecture.} We separate five record axes that the original pipeline conflated and attach measurement gates for anchors, trading clocks, corporate actions and boundaries (Sect.~\ref{sec:taxonomy}).
+\item \textbf{Downstream measurement integrity.} Four contrasts (full cohort, matched events, common support, gate removal) show how corrections change membership, chronology, paths, censoring and survival support (Sects.~\ref{sec:results}--\ref{sec:ablation}).
+\end{enumerate}
+We do not propose a new learning model, and we do not claim a validated registry, population error rates or causal market effects; Sect.~\ref{sec:discussion} states these limits.
+
+\section{Related Work and Research Gap}
+
+\textbf{Event studies and price data.} Event studies measure how prices adjust to new information~\cite{fama1969}. Daily-return designs must cope with non-normal returns and nonsynchronous trading~\cite{brown1985,scholes1977}, and short-horizon methods are generally reliable while long-horizon inference is fragile~\cite{kothari2007}. Uncertain event dates require explicit modeling~\cite{ball1988}, and thinly traded stocks need procedures that account for periods without trades~\cite{maynes1993}. These studies take the event list as given.
+
+\textbf{Financial data quality.} Survivorship and delisting biases show that omitted observations distort results~\cite{brown1992,shumway1997}; unscreened international return data affects inferences~\cite{ince2006}. Quality extends beyond accuracy~\cite{wang1996}, upstream problems compound into ``data cascades''~\cite{sambasivan2021}, and quality constraints can be tested like code~\cite{schelter2018}. Provenance research distinguishes why and where a data item originated~\cite{buneman2001}.
+
+\textbf{Disclosure processing and canonicalization.} Financial text is domain-specific: general word lists misclassify financial vocabulary~\cite{loughran2011} and textual measures are less precise than quantitative ones~\cite{loughran2016}. Document-level extraction must handle arguments scattered across sentences and several events in one announcement~\cite{zheng2019}. Deciding whether two records describe one event is a record-linkage problem that admits an explicit ``possible link'' verdict under insufficient evidence~\cite{fellegi1969}, and duplicates without a shared key are common~\cite{elmagarmid2007}. Our setting adds a temporal dimension: which disclosure \emph{starts} an event determines the price path.
+
+\textbf{Evaluation, censoring and robustness.} Leakage of target information corrupts measured performance~\cite{kaufman2012}, and label errors can change benchmark conclusions~\cite{northcutt2021}. The Kaplan--Meier (KM) estimator handles right censoring under an independence assumption~\cite{kaplan1958}; the restricted mean survival time (RMST) summarizes the survival curve to a chosen horizon~\cite{royston2013}, and inference depends on how that horizon relates to observed follow-up~\cite{tian2020}. Cluster-based inference with few clusters is unreliable~\cite{cameron2008}.
+
+\textbf{Gap.} Prior work either treats the event list as an input or evaluates extraction against labels; we trace concrete construction failures to the measurements a financial study reports, separating composition from matched-event effects and checking survival identification.
+
+\section{Data and Problem Setting}
+\label{sec:data}
+
+\textbf{Sources.} The frame holds 25{,}657 official disclosures published through the public channels of the Indonesia Stock Exchange, Bursa Malaysia, the Stock Exchange of Thailand and the Ho Chi Minh Stock Exchange. It covers 196 securities with completely enumerated disclosures (59 Indonesian, 10 Malaysian, 84 Thai, 43 Vietnamese) and events entering between 1~January~2024 and 1~June~2026. Daily prices come from one frozen provider panel: Indonesian, Malaysian and Thai series are adjusted closes and Vietnamese series are vendor-normalized closes, ending 29~May (Indonesia, Malaysia) or 1~June~2026 (Thailand, Vietnam).
+
+\textbf{Original pipeline (B0).} The original study applied a multilingual, AI-assisted classification of ``primary shocks'' (e.g., sanctions, litigation judgments, takeovers, suspensions, capital actions). It produced 107 canonical primary-shock disclosures and 57 measured outcome events on 33 securities. B0 is fully reproducible: we independently rebuilt all 57 paths and matched 627 saved metrics (11 per event) within $10^{-12}$.
+
+\textbf{Audit registry.} The audit reviewed 359 disclosure records (353 inside the frame plus six outside it) against 115 captured source artifacts. Source interpretations came from a machine-assisted review of captured documents and official metadata; none is a human-adjudicated label. Unknown facts stay unresolved: 203 records have unresolved underlying validity, 116 are not eligible and 40 are valid. The corrected pipeline yields 46 active candidate events and 34 measured outcomes on 27 securities (8 Indonesian, 2 Malaysian, 14 Thai, 10 Vietnamese). Its main cohort retains original underlying-event groups whose materiality remains unresolved under a versioned comparability policy; only two outcomes are strictly source-confirmed.\footnote{Of the 34 outcomes, 27 link to a document whose bytes we re-verified by SHA-256 (twelve image-only); seven have no recoverable document, six of those in no missing-source register, so their identity is unverified. The registers are nested: 53 packets carry an exposure classification and 66 lack originals.}
+
+\textbf{Event time, reference and path.} For event $i$ on security $j$, the effective session $s_i$ is the disclosure date if the exact local timestamp falls on a trading session at or before the market cutoff (16:00 Jakarta, 17:00 Kuala Lumpur, 16:30 Bangkok, 15:00 Ho Chi Minh City); otherwise it is the first session strictly after the disclosure date. Let $V_j$ be the dates on which security $j$ has a \emph{clock-valid} observation, excluding stale or suspended rows (zero volume and unchanged close for at least five consecutive sessions, escalated to suspension when an official notice supports it) and unresolved corporate-action discontinuities. The anchor $r_i$ is the close on the latest clock-valid date preceding $s_i$,
+\begin{equation}
+r_i = P_{j,t_i^0},\qquad t_i^0=\max\{t\in V_j : t<s_i\},
+\end{equation}
+and it is admissible only if it lies at most five market sessions before $s_i$. The retained path consists of the valid observations $P_{i1},\dots,P_{in_i}$ with $s_i<t<\min(b_i,\kappa_i)$, where $b_i$ is the effective session of the next primary event on the same security strictly after $s_i$ and $\kappa_i$ is the first unresolved corporate-action discontinuity.
+
+\textbf{Estimands.} With $x_{ik}=P_{ik}/r_i-1$, the maximum reference-relative loss is
+\begin{equation}
+\MRL_i=\min_{1\le k\le n_i} x_{ik},\qquad
+\MRL_i^{(h)}=\min_{1\le k\le h} x_{ik}\quad (n_i\ge h),
+\end{equation}
+where the complete-horizon $\MRL_i^{(h)}$ is undefined when fewer than $h$ valid observations exist.
+Recovery time is $T_i=\min\{k:P_{ik}\ge r_i\}$; if no such $k$ exists, the duration $D_i=n_i$ is right-censored, by the next primary event, a discontinuity, or the end of the series. With $Y(t)$ events at risk and $d(t)$ recoveries at $t$, the KM estimate is $\hat S(t)=\prod_{u\le t}\bigl(1-d(u)/Y(u)\bigr)$, Recovery@$h=1-\hat S(h)$, and $\mathrm{RMST}_h=\int_0^h \hat S(u)\,du$~\cite{kaplan1958,royston2013}. Relapse is a close below $0.95\,r_i$ within 20 observations after recovery, evaluated where it is observed or at least 20 post-recovery observations exist.
+
+\textbf{Identification.} Let $t_{\max}$ be the largest observed duration. $\hat S(h)$ is identified if and only if $h\le t_{\max}$ or $\hat S(t_{\max})=0$. If $t_{\max}$ is a censoring time with $\hat S(t_{\max})>0$, the data contain no information on whether the remaining mass recovers in $(t_{\max},h]$, and the estimand is bounded but not identified:
+\begin{equation}
+\begin{aligned}
+1-\hat S(h)&\in\big[1-\hat S(t_{\max}),\ 1\big],\\
+\mathrm{RMST}_h&\in\Big[\textstyle\int_0^{t_{\max}}\hat S(u)\,du,\ \int_0^{t_{\max}}\hat S(u)\,du+\hat S(t_{\max})\,(h-t_{\max})\Big].
+\end{aligned}
+\end{equation}
+Identification is not precision: an identified $\hat S(h)$ may rest on one or two events at risk. We therefore fixed a presentation-support rule before the final outcome run (earlier stages had already exposed the tail problem, so the rule is not blind to it): at $h\in\{20,40,60,100\}$, both cohorts must be identified and have $Y(h)\ge\max(10,\lceil 0.2N\rceil)$ and at least five distinct securities at risk.
+
+\section{Failure Taxonomy and Quality-Control Framework}
+\label{sec:taxonomy}
+
+\textbf{Five-axis representation.} The original registry stored one label per disclosure. The audit registry stores five separate axes: (i) \emph{underlying-event validity} (valid, not eligible, unresolved); (ii) \emph{disclosure role} (initial disclosure, follow-up, proposal, outcome or implementation notice, amendment); (iii) \emph{focal entity} (issuer, issuer via subsidiary, insider or related party, external shareholder, target); (iv) \emph{instrument} (ordinary share, warrant, subscription right, bond, subsidiary equity); and (v) \emph{equity-outcome eligibility}, determined only after the measurement gates. Separating the axes lets a record be a valid event about a warrant (ineligible for the share-price outcome), or a follow-up to a valid event (part of an event, not its start).
+
+\textbf{Observed failures.} Table~\ref{tab:failures} lists each failure mechanism with the population in which it was counted. Denominators differ across rows, so counts must not be added; the semantic, instrument, realization and canonical counts are verified counterexamples, not population error rates.
+
+\begin{table}[t]
+\centering
+\caption{Observed failure mechanisms, their counting units and the controls applied. Units: orig.\ = 107 original registry disclosures; review = 359 review-registry disclosures; pairs = 363 historical comparison pairs; B0 = 57 original outcomes; matched = 18 matched events; estimands = five main survival estimands. Column B0 gives the original outcomes exposed. Counts are not additive.}
+\label{tab:failures}
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{0.95}
+\begin{tabularx}{\textwidth}{@{}l>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}p{1.95cm}r>{\raggedright\arraybackslash}p{3.3cm}@{}}
+\toprule
+Mode & Failure mechanism & Count (unit) & B0 & Control \\
+\midrule
+Semantic & routine notice matched a primary-event concept & 4/107 (orig.) & 4 & source facts; routine exclusions \\
+Subject & issuer filing container taken as transaction subject & 5/359 (review) & 0 & focal entity separate from issuer \\
+Instrument & warrant or rights notice treated as share event & 11/107 (orig.) & 11 & instrument-specific eligibility \\
+Realization & proposal or petition treated as realized event & 8/107 (orig.) & 8 & stage kept; realization timed separately \\
+Canonical & stages of one transaction counted as separate events & 10/107 (orig.) & 7 & source-linked identity; earliest qualifying root \\
+Missing ID & two blank identifiers scored as equal & 291/363 (pairs) & -- & missing endpoint: not evaluable \\
+Price clock & stale or suspended rows advance the event clock & 8/57 (B0) & 8 & only clock-valid rows count \\
+Reference & stale or non-traded pre-event anchor & 6/57 (B0) & 6 & valid anchor $\le$5 sessions old \\
+Boundary & cached next-event boundary persists after repair & 2/18 (matched) & 2 & rebuild from corrected timeline \\
+Corp.\ action & price comparability assumed without validated terms & 2/107 (orig.) & 0 & withhold outcome until validated \\
+Survival tail & KM carried beyond last censored time & 2/5 (estimands) & -- & identification check; bounds only \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+Three failures deserve comment. First, \emph{instrument confusion} was the most frequent original-registry failure: warrant-expiry and rights-trading notices filed under an issuer's code entered the share-price study, although the measured instrument was the ordinary share. Second, the \emph{missing-identifier} failure was an evaluation bug, not a price error: 291 of 363 preserved same-security comparisons had both identifiers blank and were scored as matches. Separately, 231 apparent false positives arose against a partial historical link file, and after repair 310 pairs are reported as not evaluable; these are three different counts. Such an error distorts any reported canonicalization accuracy; we report none. Third, \emph{boundary propagation} arises only after other repairs: re-timing or removing an event changes the next-event boundary of the preceding event on the same security, and a pipeline that caches boundaries keeps the old truncation.
+
+\textbf{Controls as gates.} The corrected pipeline applies six removable gates: \emph{semantic} (validity and role axes), \emph{canonical} (one root per source-linked underlying event, the earliest qualifying public disclosure), \emph{reference}, \emph{price clock}, \emph{corporate action}, and \emph{boundaries} (rebuilt from the corrected timeline). Each is a deterministic rule with regression tests; 135 tests pass, a full repeat reproduces 58 deterministic artifacts byte for byte, and a checksum manifest covers all 1{,}072 release files. Scripts, configurations and per-event outputs are archived; provider prices and third-party documents are not redistributable.
+
+\section{Experimental Design and Evaluation Protocol}
+\label{sec:design}
+
+\textbf{Conditions.} We compare B0 ($N=57$) with the final cohort ($N=34$). Full-cohort contrasts are descriptive because composition differs.
+
+\textbf{Matched underlying events.} To isolate measurement changes, we pair B0 and final events sharing a source-linked underlying event. Where B0 held several disclosures of one event, the earliest observed historical disclosure was fixed as its representative before any outcome was compared. This yields 18 pairs on 14 securities. Seven further same-record pairs without a source link are reported separately and never pooled; added or removed events are never paired. For pair $u$, $\Delta_u=\MRL_u^{\mathrm{final}}-\MRL_u^{\mathrm{B0}}$. The boundary component holds final timing, reference, clock and corporate-action treatment fixed and restores the B0 boundary, $\Delta^{\mathrm{bnd}}_u=\MRL_u^{\mathrm{final}}-\MRL_u^{\mathrm{final}\,|\,b=b^{\mathrm{B0}}}$; the residual includes interactions.
+
+\textbf{Common-support estimands.} Because the two paths of a pair can differ in start, anchor and length, we report four distinct estimands, each with its own anchors: (a) complete common horizon $h\in\{20,40,60,100\}$, only for pairs where both paths have at least $h$ valid observations; (b) equal valid-clock prefix of $\min(n^{\mathrm{B0}},n^{\mathrm{final}})$ observations, whose calendar dates may differ; (c) identical-calendar intersection, restricted to dates observed in both paths; and (d) the full retained path.
+
+\textbf{Ablations.} For each gate $g$ we rerun the pipeline with $g$ disabled and the source-intake universe fixed, then report added and removed events and, over records present in both runs, changed paths, changed censoring and the mean paired difference $\MRL^{-g}-\MRL^{\mathrm{final}}$. A positive value means that the ablated path has a less negative minimum; it does not measure accuracy. Gates interact, so effects are not additive.
+
+\textbf{Uncertainty.} Events cluster within securities. We report exploratory security-cluster bootstrap intervals (2{,}000 resamples, fixed seed) without significance tests; with 14--33 clusters such intervals are approximate~\cite{cameron2008}.
+
+\section{Empirical Results}
+\label{sec:results}
+
+\textbf{Full-cohort contrast.} Table~\ref{tab:cohort} compares the cohorts. Correction removes 23 net outcome events and six securities. Median MRL moves from $-14.7436\%$ to $-16.9953\%$, the interquartile range narrows, and all 34 final references are valid (51 of 57 in B0). Recurrent securities fall from 12 to 4 and next-event censoring disappears.
+
+\begin{table}[t]
+\scriptsize
+\begin{minipage}[t]{0.615\textwidth}
+\centering
+\caption{Full-cohort contrasts (descriptive; composition differs). ``Repeat'': securities with several events. MRL and Recovery@$h$ (KM) in \%. NI: not identified (bounds in Sect.~\ref{sec:results}).}
+\label{tab:cohort}
+\setlength{\tabcolsep}{2.4pt}
+\begin{tabular}{@{}lll@{}}
+\toprule
+ & B0 original & Final \\
+\midrule
+Events/securities/repeat & 57/33/12 & 34/27/4 \\
+Valid references & 51/57 & 34/34 \\
+Median MRL & $-14.7436$ & $-16.9953$ \\
+\quad IQR & [$-30.76$, $-1.60$] & [$-25.15$, $-2.71$] \\
+Recovery@20 & 89.0526 & 94.1176 \\
+Recovery@40 & 89.0526 & 97.0588 \\
+Recovery@60 & 91.7895 & 97.0588 \\
+Recovery@100 & 91.7895 & NI \\
+RMST100 (obs.) & 12.6954 & NI \\
+RMST20 (secondary) & 5.1418 & 4.2941 \\
+Relapse & 11/48 & 7/31 \\
+Censored: next/admin. & 3/1 & 0/1 \\
+\bottomrule
+\end{tabular}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.365\textwidth}
+\centering
+\caption{Paired MRL differences (pp), 18 source-linked pairs, by common-support estimand; each has its own supported subset.}
+\label{tab:common}
+\setlength{\tabcolsep}{2pt}
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Estimand & Pairs & Mean & Med. \\
+\midrule
+Complete $h{=}20$ & 15 & $+0.06$ & 0 \\
+Complete $h{=}40$ & 12 & 0 & 0 \\
+Complete $h{=}60$ & 12 & 0 & 0 \\
+Complete $h{=}100$ & 10 & 0 & 0 \\
+Equal clock & 18 & $+0.80$ & 0 \\
+Identical dates & 17 & $+1.32$ & 0 \\
+Full path & 18 & $-2.64$ & 0 \\
+\bottomrule
+\end{tabular}
+\end{minipage}
+\end{table}
+
+\textbf{Matched events.} Figure~\ref{fig:matched}a shows the 18 source-linked pairs. Fourteen paths are identical; four change, giving a mean paired difference of $-2.6356$\pp{} and a median of 0 (exploratory cluster-bootstrap interval for the mean: $[-9.15, 2.72]$\pp, 14 clusters). Recovery is observed in both arms for 17 pairs; only one recovery time changes (+3 observations). Each change has a traceable mechanism:
+\begin{itemize}
+\item \emph{BTS (Thailand), final legal judgment.} Root, timing and reference are unchanged. The B0 event truncating its path after two observations is no longer active, so the rebuilt boundary moves to an acquisition 19 months later. The path grows from 2 to 381 observations and MRL from $+1.91\%$ to $-52.15\%$; the whole difference ($-54.07$\,pp) is boundary-induced.
+\item \emph{SAB (Vietnam), tender offer.} Three B0 disclosures of one transaction collapse to one event whose qualifying root is later (9~September $\to$ 25~October~2024); the B0 path had been truncated on 25~October, the session of the corrected root itself. The path grows from 33 to 394 observations ($-18.57$\,pp) and the anchor changes (46.20 $\to$ 45.54). On the 33-observation equal-clock prefix the difference is only $+0.86$\,pp.
+\item \emph{MAPI (Indonesia), control acquisition.} The root moves three days earlier, to the official metadata timestamp of 8~May~2026. The earlier anchor is lower (1445.43 $\to$ 1286.48), so on the same 14 calendar dates MRL rises by $+12.53$\,pp: a pure reference effect.
+\item \emph{INTP (Indonesia), treasury-share capital reduction} (membership unresolved). The root moves from 15~April to 22~May~2026, shortening the path from 31 to 5 observations. On the five identical dates the change is $+9.85$\,pp; on the equal-clock prefix it is $+0.93$\,pp, because those windows cover different dates.
+\end{itemize}
+The boundary component averages $-3.18$\,pp{} over the 17 pairs where it is defined, all from BTS. A single re-timed or removed event can thus move an MRL by tens of points while leaving the median paired change at zero. The seven unsourced same-record diagnostics show one changed path (mean $-0.27$\,pp).
+
+TPIPL contributes two cohort events, Supreme Court judgment 1/2560 and judgments 4/2559 and 6/2559, both notified on 21~August~2025. They are distinct legal events with distinct source keys and both are retained, but they share one analysis episode and hence one price path: the series are identical in all 82 observations, so one window enters the distribution twice. The cohort is therefore 34 events but 33 price-path episodes. Reweighting to episodes changes no conclusion: median MRL $-16.9953 \to -16.3866\%$ and Recovery@20 $94.1176 \to 93.9394\%$, with Recovery@100 and RMST100 unidentifiable either way.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/fig_matched.pdf}
+\caption{Paired MRL change (final minus B0) for the 18 source-linked matched events. (a) Full retained paths; (b) the same pairs restricted to identical calendar dates, each with its own pre-event anchor. Orange: the qualifying root disclosure was replaced. No significance claim is made.}
+\label{fig:matched}
+\end{figure}
+
+\textbf{Common support.} Table~\ref{tab:common} shows that the estimand matters. On complete common horizons of 40, 60 and 100 observations every supported pair has a zero difference; at 20 the only nonzero pair is SAB. Differences reappear on the equal-clock prefix ($+0.80$\,pp) and the identical-calendar intersection ($+1.32$\,pp), where re-anchoring (MAPI, INTP) dominates, and become large and negative only on full retained paths, where boundary and root changes lengthen paths. Changed pairs lack complete support at long horizons, so complete-horizon contrasts exclude exactly the events construction errors affect, whereas the full-path contrast mixes path length with price behavior.
+
+\textbf{Survival diagnostics (secondary).} Figure~\ref{fig:km} shows the KM curves. In B0 the last duration (233) is a recovery and $\hat S$ reaches zero, so Recovery@100 is identified. In the final cohort the last duration (60) is administratively censored with $\hat S(60)=0.0294$: no event remains at risk beyond 60, so Recovery@100 is only bounded in $[97.06\%,100\%]$ and RMST100 in $[5.68,6.85]$. Recovery@20--60 are identified, but the final cohort has 2, 1 and 1 events at risk at 20, 40 and 60 (B0: 6, 4, 3), far below the fixed floor of 10--12, so no horizon meets the presentation-support rule. In the exploratory bootstrap, 1{,}305 of 2{,}000 final-cohort resamples do not identify Recovery@100. MRL is therefore the primary outcome.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/fig_km.pdf}
+\caption{Kaplan--Meier cumulative recovery on the valid-observation clock; ticks mark censoring. The shaded region lies beyond the final cohort's last (censored) duration, where its curve is not identified and is not drawn.}
+\label{fig:km}
+\end{figure}
+
+\section{Ablation and Downstream Sensitivity Analysis}
+\label{sec:ablation}
+
+\begin{table}[t]
+\centering
+\caption{One-gate-removal contrasts against the final cohort ($N=34$). Paired $\Delta$ is the mean over records present in both runs (pp); positive means a less negative MRL without the gate. $\Delta$paths and $\Delta$cens.\ count matched records whose path or censoring changed; Rec@20 $\Delta$ is the change in KM Recovery@20 (pp). Effects interact and are not additive.}
+\label{tab:ablation}
+\scriptsize
+\setlength{\tabcolsep}{4.5pt}
+\begin{tabular}{@{}lrrrrrrrr@{}}
+\toprule
+Removed gate & $N$ & Added & Removed & Matched & $\Delta$paths & $\Delta$cens. & Paired $\Delta$ & Rec@20 $\Delta$ \\
+\midrule
+Semantic & 56 & 25 & 3 & 31 & 1 & 0 & $+1.74$ & $-5.23$ \\
+Canonical & 38 & 5 & 1 & 33 & 3 & 0 & $+0.87$ & $-2.01$ \\
+Boundaries & 32 & 0 & 2 & 32 & 3 & 0 & $+2.36$ & $-0.37$ \\
+Price clock & 34 & 0 & 0 & 34 & 2 & 0 & 0 & 0 \\
+Reference & 34 & 0 & 0 & 34 & 0 & 0 & 0 & 0 \\
+Corporate action & 34 & 0 & 0 & 34 & 0 & 0 & 0 & 0 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Table~\ref{tab:ablation} reports the six executed contrasts. Removing the \emph{semantic} gate readmits 25 events, including 11 non-initial disclosures and 13 records that metadata or sources show to be invalid, and changes the KM tail: the curve again reaches zero, so RMST100 becomes ``identified'' only because invalid events re-enter. Removing the \emph{canonical} gate readmits five source-documented non-initial disclosures of included events as separate events (one root also changes), raises recurrent securities from 4 to 7 and moves the cohort median MRL by $+7.25$\,pp. Removing \emph{boundaries} restores cached truncation points, shortens three matched paths and removes two events whose old boundary leaves no valid observation; the median MRL again moves by $+7.25$\,pp.
+
+The three zero rows do not show that these gates are unnecessary. Removing them admits no event, so no candidate is excluded by these gates alone once the upstream gates have acted; the B0 events with invalid anchors or clock exposure (6 and 8 of 57, Table~\ref{tab:failures}) no longer reach this stage. Removing the price-clock gate still lengthens two matched paths (ten rows that are not clock-valid enter the clock) without changing any minimum, and no unresolved corporate-action discontinuity falls inside a retained window.
+\section{Discussion, Practical Implications and Limitations}
+\label{sec:discussion}
+
+\textbf{Lessons for financial event-data engineering.} (1)~\emph{An announcement is not an event.} Of the four changed matched paths, three come from root replacement; choosing the earliest \emph{qualifying} disclosure of a source-linked event, not the first document in a cluster, is a measurement decision. (2)~\emph{Subject and instrument must be separate fields.} Eleven of the 57 B0 outcomes rested on warrant or rights notices; one ``event type'' label cannot express ``valid event, wrong instrument''. (3)~\emph{Chronology propagates.} Removing one event changed another's path from 2 to 381 observations; boundaries must be recomputed from the corrected timeline, never cached. (4)~\emph{Reproducibility is not validity.} B0 was reproduced to $10^{-12}$ yet contained the failures in Table~\ref{tab:failures}; validation must test semantics, not only determinism. (5)~\emph{Anchors and clocks belong to the event definition.} MAPI's change is a reference effect, and stale rows silently advance the clock~\cite{scholes1977,maynes1993}. (6)~\emph{Check survival support first.} B0's Recovery@100 and RMST100 have no identified counterpart after correction; a carried-forward KM value would be a number with no data behind it~\cite{tian2020}.
+
+\textbf{Transferability.} The mechanisms apply to any pipeline that builds events from multi-stage disclosures and then measures share prices; this is a conditional claim about mechanisms, not a generalization of the error rates in Table~\ref{tab:failures}.
+
+\textbf{Limitations.} First, the main cohort retains underlying-event groups whose materiality is unresolved; only two outcomes are strictly source-confirmed, too few for four-market inference. Strict source confirmation means a primary source establishes the record's facts at a completed-realization stage, not that the event cleared any materiality threshold: one of the two, a completed subsidiary asset acquisition, was disclosed by the issuer as below its own threshold on consolidated assets, so the transaction is confirmed while its materiality to the parent remains an interpretation. Second, evidence coverage is incomplete (Sect.~\ref{sec:data}), and one security contributes two events sharing an identical price path, so the cohort is not 34 independent observations. Third, classification accuracy is not established: the fresh 48-record sample has no genuine human labels and the 176-record probability sample was used during development, so neither is a held-out test~\cite{kaufman2012,artstein2008}. Fourth, disclosure-level weights do not identify the number of distinct omitted events, so registry completeness is unknown. Fifth, two corrections are retrospective, not point-in-time. Sixth, the sample is small and clustered, intervals are exploratory, and KM estimates assume independent censoring, which truncation at a later event may violate~\cite{kaplan1958}. Finally, all contrasts are descriptive; no causal effect is claimed.
+
+\section{Conclusion}
+
+Tracing a four-market ASEAN event registry from disclosures to reported price-path measures shows that construction failures are concrete, traceable and consequential for what a study measures. Correction removed 23 net outcome events; among 18 matched events, four paths changed through root replacement, re-anchoring and boundary propagation, while complete common windows of 40--100 observations showed no change. Headline long-horizon recovery measures lost identification. Event-data pipelines should therefore represent validity, role, entity, instrument and eligibility separately, rebuild chronology after every repair, and report estimands only where support exists. A human-adjudicated benchmark remains future work.
+
+\bibliographystyle{splncs04}
+\bibliography{references}
+
+\end{document}
