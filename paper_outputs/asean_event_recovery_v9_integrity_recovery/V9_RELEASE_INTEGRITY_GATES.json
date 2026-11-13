@@ -1,0 +1,22 @@
+{
+  "NEW_TRUST_ROOT_ESTABLISHED": "TRUE",
+  "ORIGINAL_V7_SEAL_VALID": "FALSE",
+  "SCIENTIFIC_LINEAGE_VALID": "TRUE",
+  "V7_MISMATCH_CLASSIFICATION": "A. NON_ANALYTICAL_POST_SEAL_DRIFT",
+  "V9_RELEASE_CAN_BE_SEALED": "TRUE",
+  "deterministic_replay_pass": true,
+  "focused_and_full_tests_pass": true,
+  "full_repository_first_pass_clean": true,
+  "parent_integrity": {
+    "trust_root_hash": "59502339ea90d856a795ab82028d02a234fbd0ada944bb973bd141ae9a403fba",
+    "trust_root_valid": true,
+    "v7_observed_manuscript_sha256": "2e7d2c03a9507ae265ecf5b5356885a53393a2029d241394997265a1a25aefc6",
+    "v7_observed_manuscript_unchanged": true,
+    "v8_artifacts_checked": 66,
+    "v8_hash_mismatches": []
+  },
+  "resolved_non_substantive_timeout": false,
+  "schema": "V9_RELEASE_INTEGRITY_GATES_1.0",
+  "substantive_test_failures": 0,
+  "trust_root_sha256": "59502339ea90d856a795ab82028d02a234fbd0ada944bb973bd141ae9a403fba"
+}

@@ -1,0 +1,62 @@
+{
+  "access_control_bypass_used": false,
+  "acquisition_method": "OFFICIAL_HOSE_CATEGORY_EXACT_GAP_QUERY",
+  "archive_pages_inspected": 1,
+  "attempt_timestamp": "2026-08-24T05:33:03.810956+00:00",
+  "closure_evidence": "NONTERMINAL_EXACT_GAP_ATTEMPT;NO_COMPLETE_ENUMERATION_EVIDENCE",
+  "date_range_observed_end": "2022-12-31",
+  "date_range_observed_start": "2022-01-01",
+  "final_url": "https://api.hsx.vn/n/api/v1/1/news/cate?pageIndex=1&pageSize=1000&startDate=2022-01-01&endDate=2022-12-31&aliasCate=tin-tuc%2Ftin-to-chuc-niem-yet&title=HNG%3A",
+  "http_access_result": "HTTP_200",
+  "http_status": 200,
+  "market": "Vietnam",
+  "notes": "Old-window HOSE category response cannot establish full archive enumeration.",
+  "ontology_filter_applied": false,
+  "primary_status_after": "EXCHANGE_REQUEST_REQUIRED",
+  "primary_status_before": "EXCHANGE_REQUEST_REQUIRED",
+  "provider_declared_total": 0,
+  "records_retrieved": 0,
+  "request_error": "",
+  "request_params": {
+    "aliasCate": "tin-tuc/tin-to-chuc-niem-yet",
+    "endDate": "2022-12-31",
+    "pageIndex": 1,
+    "pageSize": 1000,
+    "startDate": "2022-01-01",
+    "title": "HNG:"
+  },
+  "request_url": "https://api.hsx.vn/n/api/v1/1/news/cate",
+  "response_bytes": 135,
+  "response_headers": {
+    "Set-Cookie": "TS01f06596=01343ddb6aeabb232847ec39f7f24b6eadb39a6c5de32b8451c3da0eddcf7586efca9bba8cff9cf74ec9070f0b4073fb9a051e1b47; Path=/",
+    "cache-control": "public,max-age=1",
+    "content-length": "135",
+    "content-type": "application/json; charset=utf-8",
+    "date": "Mon, 24 Aug 2026 05:11:23 GMT",
+    "x-envoy-upstream-service-time": "2026"
+  },
+  "response_json": {
+    "data": {
+      "list": [],
+      "object": null,
+      "paging": {
+        "pageIndex": 1,
+        "pageSize": 1000,
+        "totalCount": 0,
+        "totalPages": 0
+      }
+    },
+    "message": null,
+    "success": true
+  },
+  "response_sha256": "d4261033fdfab56583aafaf66d12cd32371d15a9ff83ce4b9fe5ffaf1ebe1fd7",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CELL_CLOSURE_CAPTURE_1.0",
+  "secondary_diagnostic_flags": "ARCHIVE_TRUNCATION;EXCHANGE_OR_ISSUER_REQUEST_REQUIRED",
+  "security_id": "SEC-d808e77c271d6da35823666c",
+  "source": "HOSE",
+  "source_type": "TIER_1_EXCHANGE",
+  "structurally_unresolved": true,
+  "ticker": "HNG",
+  "warm_http_status": null,
+  "year": 2022
+}

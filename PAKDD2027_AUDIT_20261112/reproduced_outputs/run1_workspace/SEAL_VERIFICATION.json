@@ -1,0 +1,20 @@
+{
+  "verified_at_utc": "2026-11-12T12:08:27.174077+00:00",
+  "status": "PASS",
+  "pass_check": true,
+  "manifest_sha256": "0a3c46102a78cca740134ea5c2449d152de0d8c355564fb8f8bf49db87e68d20",
+  "covered_files": 1064,
+  "covered_bytes": 316180935,
+  "missing": [],
+  "unexpected": [],
+  "changed": [],
+  "exclusions": [
+    "SEAL_VERIFICATION.json",
+    "SHA256SUMS.txt"
+  ],
+  "coverage": "All files recursively including source bytes, rendered pages, vendors, logs and nested legacy-copy manifests. Only receipt and manifest self-reference are excluded.",
+  "preservation_receipt_sha256": "0b4c61914cf5526654972523177be957591b7b7a1ac374196d248526968f53d6",
+  "requirements_receipt_sha256": "f62d89ef6376c76ef8e1cb424e51dbf152c079941156d171c0b40431e998f495",
+  "repeat_receipt_sha256": "75ddd490b7b259ab8a08b91f268d63c4bafbb7cfffdae3cabf5e31fa7feecb67",
+  "test_receipt_sha256": "8de0c8b09024a6d690ce85aed96fa41722febb8c1a0e2c14bf81d6e790a35b97"
+}

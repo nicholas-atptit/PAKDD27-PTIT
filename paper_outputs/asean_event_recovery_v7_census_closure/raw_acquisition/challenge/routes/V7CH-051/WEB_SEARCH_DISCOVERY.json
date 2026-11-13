@@ -1,0 +1,80 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:45:11.931526+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-051",
+  "final_url": "https://www.bing.com/search?format=rss&q=%22%22+%22TPIPL%22+2022+%28default+OR+merger+OR+fire+OR+suspension+OR+acquisition+OR+sanction+OR+rights+issue%29",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "\"\" \"TPIPL\" 2022 (default OR merger OR fire OR suspension OR acquisition OR sanction OR rights issue)",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-051/WEB_SEARCH_DISCOVERY.xml",
+  "response_bytes": 4910,
+  "response_sha256": "68dd9d39eee72e8716dc15a14d80909dc5971eb164774fbeca4dc3fe5632862a",
+  "result_count": 10,
+  "results": [
+    {
+      "description": "Foss - EHR. Customer Success . I forgot my password. Sign up. Please wait while we work our MAGIC!! Terms | Privacy. 2026. All Rights Reserved. HealthGraph India . \u00d7. Customer Success. Support. customersuccess@healthgraph.in. Send mail . Customer Referrals. sales@healthgraph.in .",
+      "published_at": "CN, 23 thg 8 2026 22:01:00 GMT",
+      "title": "Foss - EHR",
+      "url": "https://ehr.healthgraph.in/users/login"
+    },
+    {
+      "description": "Did You Know? The world\u2019s first intraocular lens (IOL) was implanted in 1949 by Sir Harold Ridley in London. Fast. Secure. Insightful, just like your vision should be. Password Forgot Password?",
+      "published_at": "CN, 23 thg 8 2026 14:59:00 GMT",
+      "title": "Foss - EHR",
+      "url": "https://ehr.foss.health/users/login/"
+    },
+    {
+      "description": "Logo Size: 250px x 100px. Maximum size of 1MB.",
+      "published_at": "Th 6, 21 thg 8 2026 17:46:00 GMT",
+      "title": "Foss - EHR",
+      "url": "https://ehr.foss.health/users/signup"
+    },
+    {
+      "description": "Built for eye care with ready templates and device links for fast, accurate patient records. Run single or multiple clinics smoothly with built-in compliance, reports, and scalable tools. Quick visits, personal care, and instant report access keep patients happy and coming back.",
+      "published_at": "Th 6, 21 thg 8 2026 16:20:00 GMT",
+      "title": "Foss Health",
+      "url": "https://www.foss.health/"
+    },
+    {
+      "description": "HealthGraph India.",
+      "published_at": "CN, 23 thg 8 2026 15:06:00 GMT",
+      "title": "Foss - EHR",
+      "url": "https://ehr.healthgraph.in/password_resets/recover"
+    },
+    {
+      "description": "Javascript is disabled on your browser. You need to enable JavaScript for your app to work. To enable it follow the instructions in the following link: enable-javascript.com. Sign In. Welcome! Please sign in to continue. Email. Password. Forgot password? Continue. Sign Up. Let's setup your account. Signup Disabled.",
+      "published_at": "Th 3, 18 thg 8 2026 06:01:00 GMT",
+      "title": "Login - foss-erp.in",
+      "url": "https://foss-erp.in/login?redirect-to=%2Fapp"
+    },
+    {
+      "description": "Is your Ophthalmology Software Holding you back? Explore how Foss can help you expand your practice and redefine healthcare. We have helped others succeed, and now it's your turn.",
+      "published_at": "CN, 16 thg 8 2026 04:45:00 GMT",
+      "title": "Foss Health",
+      "url": "https://www.foss.health/operational-features"
+    },
+    {
+      "description": "Javascript is disabled on your browser. You need to enable JavaScript for your app to work. To enable it follow the instructions in the following link: enable-javascript.com. Sign In. Welcome! Please sign in to continue. Email or Username. Password. Forgot password? Continue. Sign Up. Let's setup your account. Signup Disabled.",
+      "published_at": "CN, 23 thg 8 2026 02:56:00 GMT",
+      "title": "Login - FOSS ERP",
+      "url": "https://fosserp.com/login"
+    },
+    {
+      "description": "Not registered? Register here.",
+      "published_at": "CN, 09 thg 8 2026 01:11:00 GMT",
+      "title": "Smarty Dalal - foss-erp.in",
+      "url": "https://www.foss-erp.in/login"
+    },
+    {
+      "description": "Sign Up Forgot password?",
+      "published_at": "Th 6, 21 thg 8 2026 18:43:00 GMT",
+      "title": "Sign In - Foss",
+      "url": "https://account.erp.foss.ua/web/login"
+    }
+  ],
+  "route": "WEB_SEARCH_DISCOVERY",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

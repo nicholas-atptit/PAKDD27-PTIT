@@ -1,0 +1,80 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:45:22.888536+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-070",
+  "final_url": "https://www.bing.com/search?format=rss&q=site%3Aweb.archive.org+%22%22+%22INTUCH%22+2025",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "site:web.archive.org \"\" \"INTUCH\" 2025",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-070/LEGITIMATE_HISTORICAL_WEB_ARCHIVE.xml",
+  "response_bytes": 4841,
+  "response_sha256": "43548c939d49a1c2f26aa6c1fa19167d70c697589afb2875cb0fb9df9674a1fa",
+  "result_count": 10,
+  "results": [
+    {
+      "description": "\ub124\uc774\ubc84\ub294 \ub2e4\uc591\ud55c \uc815\ubcf4\uc640 \uc720\uc6a9\ud55c \ucee8\ud150\uce20\ub97c \uc81c\uacf5\ud558\ub294 \ub300\ud55c\ubbfc\uad6d \ub300\ud45c \ud3ec\ud138 \uc0ac\uc774\ud2b8\uc785\ub2c8\ub2e4.",
+      "published_at": "CN, 23 thg 8 2026 08:04:00 GMT",
+      "title": "NAVER",
+      "url": "https://www.naver.com/"
+    },
+    {
+      "description": "\ubc29\ubb38 \uc911\uc778 \uc0ac\uc774\ud2b8\uc5d0\uc11c \uc124\uba85\uc744 \uc81c\uacf5\ud558\uc9c0 \uc54a\uc2b5\ub2c8\ub2e4.",
+      "published_at": "Th 2, 24 thg 8 2026 04:42:00 GMT",
+      "title": "www.naver.co.kr",
+      "url": "https://www.naver.co.kr/index.html"
+    },
+    {
+      "description": "\ub124\uc774\ubc84 \uc9c0\ub3c4\ub294 \ub2e4\uc591\ud55c \uc704\uce58 \uac80\uc0c9\uacfc \uae38\ucc3e\uae30 \uc11c\ube44\uc2a4\ub97c \uc81c\uacf5\ud569\ub2c8\ub2e4.",
+      "published_at": "CN, 23 thg 8 2026 08:18:00 GMT",
+      "title": "\ub124\uc774\ubc84 \uc9c0\ub3c4",
+      "url": "https://map.naver.com/p/"
+    },
+    {
+      "description": "\ub9e4\ubb3c\uc2e0\uace0\uc6b4\uc601 \ubd80\ub3d9\uc0b0 \uace0\uac1d\uc13c\ud130 \ub124\uc774\ubc84\ud30c\uc774\ub0b8\uc15c (\uc8fc)\uac00 \uc81c\uacf5\ud558\ub294 \ubd80\ub3d9\uc0b0 \uc815\ubcf4\ub294 \uac01 \ucf58\ud150\uce20 \uc81c\uacf5\uc5c5\uccb4\ub85c\ubd80\ud130 \ubc1b\ub294 \uc815\ubcf4\ub85c \ucc38\uace0\uc6a9\uc785\ub2c8\ub2e4. \uc815\ubcf4\uc758 \uc815\ud655\uc131\uc774\ub098 \uc2e0\ub8b0\uc131\uc744 \ubcf4\uc99d\ud558\uc9c0 \uc54a\uc73c\uba70, \uc11c\ube44\uc2a4 \uc774\uc6a9\uc758 \uacb0\uacfc\uc5d0 \ub300\ud574\uc11c \uc5b4\ub5a0\ud55c \ubc95\uc801\uc778 \ucc45\uc784\uc744 \uc9c0\uc9c0 \uc54a\uc2b5\ub2c8\ub2e4.",
+      "published_at": "CN, 23 thg 8 2026 08:11:00 GMT",
+      "title": "\ub124\uc774\ubc84\ud398\uc774 \ubd80\ub3d9\uc0b0",
+      "url": "https://land.naver.com/"
+    },
+    {
+      "description": "\uc601\uc5b4, \uad6d\uc5b4, \ud55c\uc790, \uc77c\ubcf8\uc5b4, \uc911\uad6d\uc5b4\ub97c \ud3ec\ud568\ud55c 67\uc885 \uc5b8\uc5b4\ub85c \ucd1d 3000\ub9cc \ud45c\uc81c\uc5b4\ub97c \uc81c\uacf5\ud558\ub294 \ub124\uc774\ubc84\uc0ac\uc804",
+      "published_at": "CN, 23 thg 8 2026 08:18:00 GMT",
+      "title": "\ub124\uc774\ubc84 \uc0ac\uc804 (NAVER dictionary)",
+      "url": "https://dict.naver.com/"
+    },
+    {
+      "description": "\ub124\uc774\ubc84 \uba54\uc77c\ubd80\ud130 \uc99d\uad8c\uae4c\uc9c0 \uc6e8\uc77c\uc5d0\uc11c \ub354 \ube60\ub974\uac8c \ub9e4\uc77c \ub9cc\ub098\ub294 \ub124\uc774\ubc84 \uc11c\ube44\uc2a4, \uc6e8\uc77c\uc5d0\uc11c \ub04a\uae40 \uc5c6\uc774 \uc5f0\uacb0 \uc790\uc8fc \uc4f0\ub294 \ub3c4\uad6c\ub294 \ubaa8\ub450 \uc190 \ub2ff\ub294 \uacf3\uc5d0, \uc0ac\uc774\ub4dc\ubc14 \uc0c8 \ud0ed \uc774\ub3d9 \uc5c6\uc774 \ud544\uc694\ud55c \uae30\ub2a5\uc744 \ud55c\ub208\uc5d0 \ud655\uc778",
+      "published_at": "Th 2, 24 thg 8 2026 03:38:00 GMT",
+      "title": "\ub124\uc774\ubc84 \uc6e8\uc77c \ube0c\ub77c\uc6b0\uc800",
+      "url": "https://whale.naver.com/ko/"
+    },
+    {
+      "description": "[\ucef7\uce20] \ucef7\uce20 \ud06c\ub9ac\uc5d0\uc774\ud130 \ud06c\ub8e8 \ubaa8\uc9d1\uc548\ub0b4 \uc791\ud488\ubcc4 \ud32c\uc2a4\ucf54\uc5b4 \uc624\ud508 \uc548\ub0b4 2026\ub144 8\uc6d4 \uc720\ub8cc\ud654 \uc804\ud658 \uc791\ud488 \uc548\ub0b4 2026 \ub124\uc774\ubc84\uc6f9\ud230 \uace0\ub4f1 \ucd5c\uac15\uc790\uc804 \uac1c\ucd5c \uc548\ub0b4 [\ucef7\uce20] \ucef7\uce20 \uc778\uc13c\ud2f0\ube0c \ud504\ub85c\uadf8\ub7a8 \uc9c4\ud589 \uc548\ub0b4 '\ubb3c\uc704\uc758 \uc6b0\ub9ac' \uc11c\ube44\uc2a4 \uc885\ub8cc \uc548\ub0b4\ub4dc\ub9bd\ub2c8\ub2e4.",
+      "published_at": "Th 2, 24 thg 8 2026 04:21:00 GMT",
+      "title": "Naver - \ub124\uc774\ubc84 \uc6f9\ud230",
+      "url": "https://comic.naver.com/"
+    },
+    {
+      "description": "\ucd5c\uc2e0\ubc84\uc804 \ub124\uc774\ubc84\uc571\uc744 \uc124\uce58\ud55c \ud6c4 \uc0ac\uc6a9\ud574\uc8fc\uc138\uc694 \ub124\uc774\ubc84\uc571 \uc124\uce58\ud558\uae30 \ubaa8\ubc14\uc77c\uc6f9\uc73c\ub85c \uc5f4\uae30",
+      "published_at": "Th 2, 24 thg 8 2026 03:59:00 GMT",
+      "title": "Naver - \ub124\uc774\ubc84",
+      "url": "https://naverapp.m.naver.com/"
+    },
+    {
+      "description": "\ud55c\uc544\ub78c\uc758 \uc5b4\ub9b4 \uc801 \uc720\uc77c\ud55c \ub3c4\ud53c\ucc98\uc600\ub358 \uac8c\uc784 '\ub77c\uc2a4\ud2b8 \uc5d0\ub374' \uc544\ub78c\uc740 \uc790\uc2e0\uacfc \ub2ee\uc740 NPC \uc774\ube0c\uc640 \ud568\uaed8 \ub7ad\ud0b9 1\uc704\uc5d0 \uc624\ub974\uc9c0\ub9cc, \uac8c\uc784 \uc11c\ube44\uc2a4 \uc885\ub8cc\uc640 \ud568\uaed8 \ubaa8\ub4e0 \uac83\uc744 \uc783\ub294\ub2e4. \ud604\uc2e4\uacfc \uac8c\uc784\uc758 \uacbd\uacc4\uac00 \ubb34\ub108\uc9c0\uae38 \ubc14\ub77c\ub358 \uadf8\uc758 \uc55e\uc5d0 \uc774\ube0c\uac00 \ub098\ud0c0\ub098 \ub450 \uc138\uacc4\ub97c \ud558\ub098\ub85c \ub9cc\ub4e4\uace0 \ud568\uaed8 \uc138\uc0c1\uc744 \uc9c0\ubc30\ud558\uc790\uace0 \uc81c\uc548\ud55c\ub2e4. \"\uad73\uc774 ...",
+      "published_at": "CN, 23 thg 8 2026 14:09:00 GMT",
+      "title": "\uc694\uc77c\uc804\uccb4 : \ub124\uc774\ubc84 \uc6f9\ud230",
+      "url": "https://comic.naver.com/webtoon"
+    },
+    {
+      "description": "Organize and save your favorite content with Naver Keep, a simple and efficient tool for managing your bookmarks and notes.",
+      "published_at": "CN, 23 thg 8 2026 17:15:00 GMT",
+      "title": "Naver Keep",
+      "url": "https://keep.naver.com/"
+    }
+  ],
+  "route": "LEGITIMATE_HISTORICAL_WEB_ARCHIVE",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

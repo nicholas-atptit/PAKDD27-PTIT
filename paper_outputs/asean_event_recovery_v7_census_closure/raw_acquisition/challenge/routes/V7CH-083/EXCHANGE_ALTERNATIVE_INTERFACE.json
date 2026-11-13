@@ -1,0 +1,80 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:45:27.036513+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-083",
+  "final_url": "https://www.bing.com/search?format=rss&q=site%3Ahsx.vn+%22KDH%22+2025+company+announcement",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "site:hsx.vn \"KDH\" 2025 company announcement",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-083/EXCHANGE_ALTERNATIVE_INTERFACE.xml",
+  "response_bytes": 7047,
+  "response_sha256": "a92fba5b414041c1a040e9b4a09e41439a781d8ee770b8d8b6a3e242932a84e4",
+  "result_count": 10,
+  "results": [
+    {
+      "description": "\u68a6\u5e7b\u897f\u6e38\u9ed1\u98ce\u5c71\u526f\u672c\u6284\u5199\u5927\u5168\u68a6\u5e7b\u897f\u6e38\u9ed1\u98ce\u5c71\u526f\u672c\u6284\u5199\u5927\u5168\uff1a1\u3001\u8bf8\u6cd5\u56e0\u7f18\u751f\u6211\u8bf4\u662f\u56e0\u7f18\u56e0\u7f18\u5c3d\u6545\u706d\u6211\u4f5c\u5982\u662f\u8bf4\uff1b2\u3001\u82e5\u83e9\u8428\u6b32\u5f97\u51c0\u571f\u5f53\u51c0\u5176\u5fc3\u968f\u5176\u5fc3\u51c0\u5219\u4f5b\u571f\u51c0\uff1b3\u3001\u6cd5\u5c1a\u5e94\u820d\u4f55\u51b5\u975e\u6cd5\uff1b4\u3001\u65e0\u6211\u76f8\u65e0\u4eba\u76f8\u65e0\u4f17\u751f\u76f8\u65e0\u5bff\u8005\u76f8\uff1b5\u3001",
+      "published_at": "CN, 23 thg 8 2026 19:02:00 GMT",
+      "title": "\u68a6\u5e7b\u897f\u6e38\u9ed1\u98ce\u5c71\u526f\u672c\u6284\u5199\u5927\u5168_\u767e\u5ea6\u77e5\u9053",
+      "url": "https://zhidao.baidu.com/question/580670653.html"
+    },
+    {
+      "description": "4.8.8. \u6587\u4ef6\u7c7b\u522b\uff1aGC-\u89c4\u7a0b\u7c7b\u3001ZD-\u5236\u5ea6\u7c7b\u3001QT-\u5176\u5b83\u7c7b\u3002 QP\u662f\u6307\u4e8c\u7ea7\u6587\u4ef6\uff0c\u4e5f\u5c31\u662f\u7a0b\u5e8f\u6587\u4ef6 QM\u5c31\u662f\u4e00\u7ea7\u6587\u4ef6\uff0c\u4e5f\u5c31\u662f\u8d28\u91cf\u624b\u518c QM\uff1aQUALITY MANUL-\u8d28\u91cf\u624b\u518c QP\uff1aQUALITY PROCEDURE-\u7a0b\u5e8f\u6587\u4ef6 WI\uff1aWORK INSTRUCTION-\u4f5c\u4e1a\u6307\u5bfc\u4e66 QR\uff1aQUALITY RECORD \u8d28\u91cf\u8bb0\u5f55 ED\uff1aExternal Document -\u5916\u6765\u6587\u4ef6\u7528 \u6269\u5c55\u8d44\u6599\uff1a word\u4e2d\u7684\u81ea\u52a8\u7f16\u53f7\u662f\u5bf9\u6b63\u6587\u6392\u7248\u65f6\u6709\u9700\u8981\u7684\u683c\u5f0f\u53d8\u5316\uff0c\u5982 \u5bf9\u6b63\u6587\u8fdb\u884c\u6392\u7248\uff0c\u5176\u4e2d\uff1a \u7ae0\u540d\u4f7f\u7528\u6837\u5f0f\u201c\u6807\u98981 ...",
+      "published_at": "CN, 23 thg 8 2026 21:33:00 GMT",
+      "title": "\u6587\u4ef6\u7f16\u53f7\u91cc\u7684QM,QP,QR,ZD\u662f\u4ec0\u4e48\u610f\u601d\u554a?_\u767e\u5ea6\u77e5\u9053",
+      "url": "https://zhidao.baidu.com/question/33842300.html"
+    },
+    {
+      "description": "\u8fd9\u4e2a\u6e38\u620f\u5fc5\u987b\u4f7f\u7528\u4e2d\u6587\u6765\u8bf4\uff0c\u4e0d\u7136\u6839\u672c\u770b\u4e0d\u61c2\uff0c\u5c0f\u65f6\u5019\u73a9\u5f97\u65f6\u5019\u90fd\u662f \u5f00\u4e00\u4e2a\u5766\u514b\u5230\u5904\u4e71\u70b8\uff01 \u5728\u5b9e\u6d4b\u7684\u8fc7\u7a0b\u4e2d\uff0c\u6211\u5b89\u88c5\u4fa0\u76d7\u98de\u8f66\u4e5f\u82b1\u4e86\u4e0d\u5c11\u7684\u65f6\u95f4\u8e29\u5751\uff0c\u60f3\u8981\u7b80\u5355\u3001\u5feb\u901f\u627e\u5230\u4e00\u6b3e\u53ef\u73a9\u3001\u514d\u8d39\u3001\u65e0\u5e7f\u544a\u7684\u4fa0\u76d7\u98de\u8f66\u4e4b\u7f6a\u6076\u90fd\u5e02\u8fd9\u6b3e\u5355\u673a\u6e38\u620f\uff0c\u786e\u5b9e\u4e0d\u662f\u4e00\u4ef6\u7684\u5bb9\u6613\u7684\u4e8b\u60c5\u3002 \u4f8b\u59821\uff1a\u4e0d\u8981\u968f\u610f\u4e70\u8fd9\u6b3e\u6e38\u620f\uff0c\u5c24\u5176\u662f\u90a3\u4e9b\u4e0d\u77e5\u540d\u7684\u6e20\u9053\uff0c\u4e70\u7684\u8fd8\u4e0d\u4e00\u5b9a\u80fd\u73a9\u3002 \u4f8b\u59822\uff1a\u767e\u5ea6\u4e0a\u641c\u7d22\u7684\u4e0d\u4e00\u5b9a\u80fd ...",
+      "published_at": "CN, 23 thg 8 2026 20:07:00 GMT",
+      "title": "\u4fa0\u76d7\u98de\u8f66\u7f6a\u6076\u90fd\u5e02\u548b\u4e0b\u8f7d\u514d\u8d39\u7684\uff0c\u6c42\u5927\u4f6c\u7ed9\u8d44\u6e90\uff1f - \u77e5\u4e4e",
+      "url": "https://www.zhihu.com/question/301549544"
+    },
+    {
+      "description": "\u8fd1\u671fAI\u77ed\u5267\u300a\u88ab\u88c1\u6389\u7684\u5973\u5b69\u300b\u5267\u96c6\u76f8\u5173\u8bdd\u9898\u70ed\u5ea6\u9ad8\u6da8\uff0c\u5176\u865a\u62df\u4e3b\u89d2\u793e\u4ea4\u8d26\u53f7\u7c89\u4e1d\u5408\u8ba1\u7a81\u783452\u4e07\uff0c\u8bdd\u9898\u5ea6\u76f4\u903c\u5185\u5a31\u827a\u4eba\u3002\u5e02\u573a\u6709\u89c2\u70b9\u8ba4\u4e3a\uff0c\u8be5\u73b0\u8c61\u5ba3\u544a\u865a\u62df\u5076\u50cf 2.0\u65f6\u4ee3\u6b63\u5f0f\u5230\u6765\u3002 AI\u77ed\u5267\u9020\u661f\u4f9d\u6258\u5267\u60c5\u5171\u60c5\u3001\u5e38\u6001\u5316\u793e\u4ea4\u2026",
+      "published_at": "Th 5, 20 thg 8 2026 17:47:00 GMT",
+      "title": "CIC\u707c\u8bc6\u54a8\u8be2 - \u77e5\u4e4e",
+      "url": "https://www.zhihu.com/org/ciczhuo-shi-zi-xun"
+    },
+    {
+      "description": "Find a doctor you may visit in your country, territory or region for your immigration medical exam. Only Panel Physicians approved by Immigration, Refugees and Citizenship Canada can do this exam.",
+      "published_at": "Th 6, 21 thg 8 2026 05:22:00 GMT",
+      "title": "Find a Panel Physician",
+      "url": "https://www.cic.gc.ca/pp-md/pp-list.aspx"
+    },
+    {
+      "description": "Find a citizenship ceremony We hold in-person and virtual citizenship ceremonies. Ceremonies are not all the same. Virtual ceremonies Virtual citizenship ceremonies are not listed below and are not open to the public. If you are a candidate for citizenship, check your ceremony invitation email or letter that we sent you for the date, time, and virtual ceremony link. In-person ceremonies The list below shows in-person ceremonies only. If you\u2019re a candidate for citizenship, check your ...",
+      "published_at": "Th 7, 22 thg 8 2026 22:53:00 GMT",
+      "title": "Find a citizenship ceremony",
+      "url": "https://www.cic.gc.ca/citcer/"
+    },
+    {
+      "description": "\u4fc4\u7f57\u65af\u641c\u7d22\u5f15\u64ce\u7f51\u5740 yandex\u5b98\u7f51\u5165\u53e3\u76f4\u8fbeYandex\u7684\u5b98\u65b9\u7f51\u5740\u5982\u4e0b\uff1a\u56fd\u9645\u7248\u5165\u53e3\uff1ahttps://yandex.com/\u4fc4\u7f57\u65af\u672c\u571f\u7248\u5165\u53e3\uff1ahttps://yandex.ru ...",
+      "published_at": "CN, 23 thg 8 2026 16:11:00 GMT",
+      "title": "\u4fc4\u7f57\u65af\u641c\u7d22\u5f15\u64ce\u7f51\u5740 yandex\u5b98\u7f51\u5165\u53e3\u76f4\u8fbe - \u767e\u5ea6\u77e5\u9053",
+      "url": "https://zhidao.baidu.com/question/725567645356284605.html"
+    },
+    {
+      "description": "\u56fd\u9645\u8d38\u6613\u4e2d\uff0cP/L, CIC,WA,SLG\u5206\u522b\u662f\u4ec0\u4e48\u610f\u601d\uff0c\u5bf9\u5e94\u7684\u82f1\u6587\u5168\u79f0\u53c8\u662f\u4ec0\u4e48\uff1fP/L Packing list \u88c5\u7bb1\u5355C.I.C CHINA INSURANCE CLAUSE \u4e2d\u56fd\u4fdd\u9669\u6761\u6b3eWA With Average \u6c34\u6e0d\u9669SLG Sailing \u5f00\u822a",
+      "published_at": "CN, 23 thg 8 2026 10:48:00 GMT",
+      "title": "\u56fd\u9645\u8d38\u6613\u4e2d\uff0cP/L, CIC,WA,SLG\u5206\u522b\u662f\u4ec0\u4e48\u610f\u601d\uff0c\u5bf9\u5e94\u7684\u82f1\u6587\u5168\u79f0\u53c8\u662f\u4ec0\u4e48\uff1f_\u767e\u5ea6\u77e5\u9053",
+      "url": "https://zhidao.baidu.com/question/24735522.html"
+    },
+    {
+      "description": "\u60a8\u8bf4\u7684\u662f\u8d28\u91cf\u7ba1\u7406\u65b9\u9762\u7684\uff0c\u90a3\u4f1a\u4e0d\u4f1a\u5c31\u662fCI\uff08Continuous Improvement\uff09\u6301\u7eed\u6539\u8fdb\u3002\u8fd9\u4e2a\u662f\u5916\u4f01\u5e38\u7528\u7f29\u5199\u8bcd,\u8868\u793a\u4f01\u4e1a\u7ba1\u7406\u3001\u751f\u4ea7\u3001\u7ecf\u8425\u3001\u670d\u52a1\u7b49\u4e0d\u65ad\u5b8c\u5584\u7684\u8fc7\u7a0b\u3002\u4e00\u4e2a\u5b8c\u6574\u7684Continuous Improvement \u7ba1\u7406\u4f53\u7cfb\u901a\u5e38\u91c7\u7528\u7cbe\u76ca\u516d\u897f\u683c\u739b\u7684\u6a21\u5f0f\uff0c\u5176\u67b6\u6784\u5305\u62ecCIC,CIS, Project sponsor\uff0c\u4ee5\u53ca\u5177\u4f53\u7684\u9879\u76ee\u6267\u884c\u4eba\u5458\uff0c\u5982MBB (\u9ed1\u5e26\u5927\u5e08),BB (\u9ed1\u5e26),GB (\u7eff\u5e26),WB (\u767d\u5e26)\u7b49\u3002 \u4f46\u662f\u60a8\u53c8\u63d0\u5230\u201c\u9884\u9632CI\u4e8b\u4ef6\u201d\uff0c\u6240\u4ee5\u4e5f\u6709\u53ef\u80fd ...",
+      "published_at": "CN, 23 thg 8 2026 20:21:00 GMT",
+      "title": "\u8d28\u91cf\u7ba1\u7406\u4e0a\u7684CI\u662f\u4ec0\u4e48\u610f\u601d\uff1f - \u767e\u5ea6\u77e5\u9053",
+      "url": "https://zhidao.baidu.com/question/145127999.html"
+    },
+    {
+      "description": "DTS-DTS\u662fContainer Detention Charge\uff0c\u8d27\u67dc\u5ef6\u671f\u8d39\uff0c\u5c31\u662f\u5728\u76ee\u7684\u6e2f\u5378\u8d27\u7684\u65f6\u5019\u8d85\u8fc7\u4e86\u65f6\u9650\u3002THC-THC-Terminal Handling charge\u7801\u5934\u4f5c\u4e1a\u8d39\u3002 DHC-document handling charge,\u6587\u4ef6\u64cd\u4f5c\u8d39\u3002 CIC-container inbalance charge\u7684\u7f29\u5199\uff0c\u6307\u7684\u662f\u96c6\u88c5\u7bb1\u4e0d\u5e73\u8861\u9644\u52a0\u8d39\u3002 EBS-EMERENT BUNKER SURCHANGES \u6d77\u8fd0\u7d27\u6025 \u71c3\u6cb9\u9644\u52a0\u8d39 EWS- \u6076\u52a3\u5929\u6c14 \u9644\u52a0\u8d39 CAF=Currency Adjustment Factor\u5e01\u503c\u9644\u52a0\u8d39 DGM-\u5371\u9669\u54c1\u8ba4\u8bc1",
+      "published_at": "Th 6, 14 thg 8 2026 20:32:00 GMT",
+      "title": "DTS,THC,DHC,CIC,EBS,EWS,CAF,DGM,\u90fd\u662f\u4ec0\u4e48\u8d39\u7528\uff1f",
+      "url": "https://zhidao.baidu.com/question/266387173.html"
+    }
+  ],
+  "route": "EXCHANGE_ALTERNATIVE_INTERFACE",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

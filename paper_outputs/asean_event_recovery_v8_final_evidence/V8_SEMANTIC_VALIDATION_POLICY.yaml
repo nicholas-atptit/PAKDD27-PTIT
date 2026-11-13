@@ -1,0 +1,32 @@
+schema: ASEAN_EVENT_RECOVERY_V8_SEMANTIC_POLICY_1.0
+frozen_on: "2026-08-24"
+frozen_before_v8_semantic_results: true
+price_inputs_permitted: false
+primary_statuses:
+  - PRIMARY_SHOCK_FULL_DOCUMENT
+  - PRIMARY_SHOCK_HIGH_CONFIDENCE_METADATA
+mandatory_review_v7_statuses:
+  - NOT_ASSESSABLE
+  - SECONDARY_EVENT
+  - HIGH_CONFIDENCE_PRIMARY_SHOCK
+ambiguous_rejection_reasons: [UPDATE_CHAIN, DUPLICATE, AMBIGUOUS_EVENT_RELATION]
+true:
+  minimum_qa_sample: 600
+  minimum_agreement: 0.80
+  minimum_kappa: 0.80
+  minimum_primary_precision: 0.90
+  minimum_primary_recall: 0.90
+  maximum_false_primary_rate: 0.05
+  maximum_false_nonprimary_rate: 0.05
+  unresolved_primary_update_chains: 0
+  price_derived_labels: 0
+  vietnam_assessed: true
+warning:
+  minimum_qa_sample: 600
+  minimum_agreement: 0.80
+  minimum_kappa: 0.70
+  minimum_primary_precision: 0.85
+  maximum_false_primary_rate: 0.10
+  all_primary_evidence_traceable: true
+  unresolved_primary_clusters: 0
+

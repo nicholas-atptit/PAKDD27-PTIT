@@ -1,0 +1,378 @@
+{
+  "access_control_bypass_used": false,
+  "acquisition_method": "OFFICIAL_IDX_CANONICAL_MIRROR_EXACT_GAP_QUERY",
+  "archive_pages_inspected": 1,
+  "attempt_timestamp": "2026-08-24T05:29:47.261459+00:00",
+  "closure_evidence": "NONTERMINAL_EXACT_GAP_ATTEMPT;NO_COMPLETE_ENUMERATION_EVIDENCE",
+  "date_range_observed_end": "2023-08-24",
+  "date_range_observed_start": "2023-01-01",
+  "final_url": "https://block.idx.id/primary/NewsAnnouncement/GetAllAnnouncement?keywords=SMGR&pageNumber=1&pageSize=1000&dateFrom=20230101&dateTo=20230824&lang=en",
+  "http_access_result": "HTTP_200",
+  "http_status": 200,
+  "market": "Indonesia",
+  "notes": "Old-window IDX response cannot establish full archive enumeration.",
+  "ontology_filter_applied": false,
+  "primary_status_after": "PARTIAL",
+  "primary_status_before": "PARTIAL",
+  "provider_declared_total": 8,
+  "records_retrieved": 8,
+  "request_error": "",
+  "request_params": {
+    "dateFrom": "20230101",
+    "dateTo": "20230824",
+    "keywords": "SMGR",
+    "lang": "en",
+    "pageNumber": 1,
+    "pageSize": 1000
+  },
+  "request_url": "https://block.idx.id/primary/NewsAnnouncement/GetAllAnnouncement",
+  "response_bytes": 19031,
+  "response_headers": {
+    "Age": "0",
+    "CF-RAY": "a2fff622581321dc-HKG",
+    "Cache-Control": "public, max-age=300",
+    "Connection": "keep-alive",
+    "Content-Encoding": "gzip",
+    "Content-Type": "application/json; charset=utf-8",
+    "Date": "Mon, 24 Aug 2026 05:29:49 GMT",
+    "Expires": "-1",
+    "Permissions-Policy": "geolocation=(), camera=(), microphone=()",
+    "Referrer-Policy": "strict-origin-when-cross-origin",
+    "Server": "cloudflare",
+    "Set-Cookie": "EGRUM_BTM=7886d5b3-0ce4-4538-83ee-7b84b622b01c#~#1.B.11||0; path=/; secure, __cf_bm=lXR_uobGZM1K6hlX2HDTmEEpcY.Ebj74aBsMKa5gdfE-1787549389.1781027-1.0.1.1-j0pB.F1C8ryqX51Y6oD9OikQJimgoi0k2Sgu_iKgN0xNlTPNHzRur7C2EY2HHrx_N3n0U8QgC9KP9Xi_OSHN.X5mDFGP.tmQievIqP9VRi53QYkWwOIDghRl5I_Hbhly; HttpOnly; SameSite=None; Secure; Path=/; Domain=idx.id; Expires=Mon, 24 Aug 2026 05:59:49 GMT",
+    "Strict-Transport-Security": "max-age=63072000; includeSubDomains; preload, max-age=31536000; includeSubDomains; preload",
+    "Transfer-Encoding": "chunked",
+    "X-Cache": "MISS",
+    "X-Cache-Hits": "0",
+    "X-Content-Type-Options": "nosniff, nosniff",
+    "X-Frame-Options": "SAMEORIGIN, SAMEORIGIN",
+    "X-Permitted-Cross-Domain-Policies": "strict-origin-when-cross-origin;",
+    "X-Served-By": "app2",
+    "X-XSS-Protection": "0",
+    "cf-cache-status": "DYNAMIC"
+  },
+  "response_json": {
+    "ItemCount": 8,
+    "Items": [
+      {
+        "AnnouncementNo": "015314/KS.12/SUP/50056838/2000/08.2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/2abe046bba_39fb29cc47.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230815_SMGR_Laporan Hasil Pemeringkatan_31371647.pdf",
+            "PDFFilename": "2abe046bba_39fb29cc47.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/5b8bf46d96_02f12bbaf6.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230815_SMGR_Laporan Hasil Pemeringkatan_31371647_lamp1.pdf",
+            "PDFFilename": "5b8bf46d96_02f12bbaf6.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/c26afcc5ca_3e99dbbbfc.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230815_SMGR_Laporan Hasil Pemeringkatan_31371647_lamp2.pdf",
+            "PDFFilename": "c26afcc5ca_3e99dbbbfc.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/b2c04771a7_39fa8b577b.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230815_SMGR_Laporan Hasil Pemeringkatan_31371647_lamp3.pdf",
+            "PDFFilename": "b2c04771a7_39fa8b577b.pdf"
+          }
+        ],
+        "Code": "SMGR                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230815225847-015314/KS.12/SUP/50056838/2000/08.2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31371647-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31371647-0\",\"PDFFilename\":\"5b8bf46d96_02f12bbaf6.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/5b8bf46d96_02f12bbaf6.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230815_SMGR_Laporan Hasil Pemeringkatan_31371647_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31371647-0\",\"PDFFilename\":\"c26afcc5ca_3e99dbbbfc.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/c26afcc5ca_3e99dbbbfc.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230815_SMGR_Laporan Hasil Pemeringkatan_31371647_lamp2.pdf\"},{\"JMSXGroupID\":\"f-31371647-0\",\"PDFFilename\":\"b2c04771a7_39fa8b577b.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/b2c04771a7_39fa8b577b.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230815_SMGR_Laporan Hasil Pemeringkatan_31371647_lamp3.pdf\"},{\"JMSXGroupID\":\"f-31371647-0\",\"PDFFilename\":\"2abe046bba_39fb29cc47.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/2abe046bba_39fb29cc47.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230815_SMGR_Laporan Hasil Pemeringkatan_31371647.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-08-15T22:58:47",
+        "Title": "Report of Rating"
+      },
+      {
+        "AnnouncementNo": "2631/KU.03.01/SPT/50056849/2000/07.23",
+        "AnnouncementType": "(Form Koreksi)",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/125d3b6eea_a10aa6813f.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230731_SMGR_Laporan Informasi dan Fakta Material_31356387.pdf",
+            "PDFFilename": "125d3b6eea_a10aa6813f.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/6ab1ff7004_7738b624a2.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230731_SMGR_Laporan Informasi dan Fakta Material_31356387_lamp1.pdf",
+            "PDFFilename": "6ab1ff7004_7738b624a2.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/16711a7c61_393060be57.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230731_SMGR_Laporan Informasi dan Fakta Material_31356387_lamp2.pdf",
+            "PDFFilename": "16711a7c61_393060be57.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/5dc9ef8006_2274553dc5.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230731_SMGR_Laporan Informasi dan Fakta Material_31356387_lamp3.pdf",
+            "PDFFilename": "5dc9ef8006_2274553dc5.pdf"
+          }
+        ],
+        "Code": "SMGR                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230807094321-2631/KU.03.01/SPT/50056849/2000/07.23_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31356387-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31356387-0\",\"PDFFilename\":\"6ab1ff7004_7738b624a2.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/6ab1ff7004_7738b624a2.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230731_SMGR_Laporan Informasi dan Fakta Material_31356387_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31356387-0\",\"PDFFilename\":\"16711a7c61_393060be57.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/16711a7c61_393060be57.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230731_SMGR_Laporan Informasi dan Fakta Material_31356387_lamp2.pdf\"},{\"JMSXGroupID\":\"f-31356387-0\",\"PDFFilename\":\"5dc9ef8006_2274553dc5.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/5dc9ef8006_2274553dc5.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230731_SMGR_Laporan Informasi dan Fakta Material_31356387_lamp3.pdf\"},{\"JMSXGroupID\":\"f-31356387-0\",\"PDFFilename\":\"125d3b6eea_a10aa6813f.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/125d3b6eea_a10aa6813f.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230731_SMGR_Laporan Informasi dan Fakta Material_31356387.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-08-07T09:43:21",
+        "Title": "Material Information or Facts Report Submission of Mid-Year 2023 Financial Statement (Unaudited) (CORRECTION)"
+      },
+      {
+        "AnnouncementNo": "06605/HM.04/SUP/50000000/2000/07.2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/5c36e5d737_3cb3df9f79.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230807_SMGR_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31358425.pdf",
+            "PDFFilename": "5c36e5d737_3cb3df9f79.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/8415e38bf8_6f4c572e53.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230807_SMGR_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31358425_lamp1.pdf",
+            "PDFFilename": "8415e38bf8_6f4c572e53.pdf"
+          }
+        ],
+        "Code": "SMGR                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230807094242-06605/HM.04/SUP/50000000/2000/07.2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31358425-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31358425-0\",\"PDFFilename\":\"8415e38bf8_6f4c572e53.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/8415e38bf8_6f4c572e53.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230807_SMGR_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31358425_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31358425-0\",\"PDFFilename\":\"5c36e5d737_3cb3df9f79.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/5c36e5d737_3cb3df9f79.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230807_SMGR_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31358425.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-08-07T09:42:42",
+        "Title": "Monthly Report of Securities Holders Registration"
+      },
+      {
+        "AnnouncementNo": "02631/KU.03.01/SPT/50056849/2000/07.2023",
+        "AnnouncementType": "(Form Koreksi)",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/194c947ff4_7d90604e0c.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230731_SMGR_Laporan Informasi dan Fakta Material_31356441.pdf",
+            "PDFFilename": "194c947ff4_7d90604e0c.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/c1fe897f78_b25978c0a8.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230731_SMGR_Laporan Informasi dan Fakta Material_31356441_lamp1.pdf",
+            "PDFFilename": "c1fe897f78_b25978c0a8.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/ab68eea5db_1db67414b9.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230731_SMGR_Laporan Informasi dan Fakta Material_31356441_lamp3.pdf",
+            "PDFFilename": "ab68eea5db_1db67414b9.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/7ff878519f_5d9a9c1915.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230731_SMGR_Laporan Informasi dan Fakta Material_31356441_lamp2.pdf",
+            "PDFFilename": "7ff878519f_5d9a9c1915.pdf"
+          }
+        ],
+        "Code": "SMGR                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230731220301-02631/KU.03.01/SPT/50056849/2000/07.2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31356441-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31356441-0\",\"PDFFilename\":\"c1fe897f78_b25978c0a8.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/c1fe897f78_b25978c0a8.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230731_SMGR_Laporan Informasi dan Fakta Material_31356441_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31356441-0\",\"PDFFilename\":\"ab68eea5db_1db67414b9.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/ab68eea5db_1db67414b9.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230731_SMGR_Laporan Informasi dan Fakta Material_31356441_lamp3.pdf\"},{\"JMSXGroupID\":\"f-31356441-0\",\"PDFFilename\":\"7ff878519f_5d9a9c1915.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/7ff878519f_5d9a9c1915.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230731_SMGR_Laporan Informasi dan Fakta Material_31356441_lamp2.pdf\"},{\"JMSXGroupID\":\"f-31356441-0\",\"PDFFilename\":\"194c947ff4_7d90604e0c.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/194c947ff4_7d90604e0c.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230731_SMGR_Laporan Informasi dan Fakta Material_31356441.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-07-31T22:03:01",
+        "Title": "Material Information or Facts Report Submission of Mid-Year 2023 Financial Statement (Unaudited) (CORRECTION)"
+      },
+      {
+        "AnnouncementNo": "2631/KU.03.01/SPT/50056849/2000/07.2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/1a01fc53a9_005cb7973e.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230731_SMGR_Laporan Informasi dan Fakta Material_31356381.pdf",
+            "PDFFilename": "1a01fc53a9_005cb7973e.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/c39920e85b_600639d247.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230731_SMGR_Laporan Informasi dan Fakta Material_31356381_lamp1.pdf",
+            "PDFFilename": "c39920e85b_600639d247.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/0f262e5842_4fad7818dd.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230731_SMGR_Laporan Informasi dan Fakta Material_31356381_lamp2.pdf",
+            "PDFFilename": "0f262e5842_4fad7818dd.pdf"
+          }
+        ],
+        "Code": "SMGR                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230731203640-2631/KU.03.01/SPT/50056849/2000/07.2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31356381-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31356381-0\",\"PDFFilename\":\"c39920e85b_600639d247.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/c39920e85b_600639d247.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230731_SMGR_Laporan Informasi dan Fakta Material_31356381_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31356381-0\",\"PDFFilename\":\"0f262e5842_4fad7818dd.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/0f262e5842_4fad7818dd.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230731_SMGR_Laporan Informasi dan Fakta Material_31356381_lamp2.pdf\"},{\"JMSXGroupID\":\"f-31356381-0\",\"PDFFilename\":\"1a01fc53a9_005cb7973e.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/1a01fc53a9_005cb7973e.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230731_SMGR_Laporan Informasi dan Fakta Material_31356381.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-07-31T20:36:40",
+        "Title": "Material Information or Facts Report Submission of Mid-Year 2023 Financial Statement (Unaudited)"
+      },
+      {
+        "AnnouncementNo": "008221/KU/SUP/50000793/2000/07.2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/ca3e8bbeef_41fdc8e2fc.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230725_SMGR_Laporan Penggunaan Dana Hasil Penawaran Umum_31354032.pdf",
+            "PDFFilename": "ca3e8bbeef_41fdc8e2fc.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/44f49dbdc5_c27c17240e.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230725_SMGR_Laporan Penggunaan Dana Hasil Penawaran Umum_31354032_lamp1.pdf",
+            "PDFFilename": "44f49dbdc5_c27c17240e.pdf"
+          }
+        ],
+        "Code": "SMGR                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230725114927-008221/KU/SUP/50000793/2000/07.2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31354032-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31354032-0\",\"PDFFilename\":\"44f49dbdc5_c27c17240e.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/44f49dbdc5_c27c17240e.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230725_SMGR_Laporan Penggunaan Dana Hasil Penawaran Umum_31354032_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31354032-0\",\"PDFFilename\":\"ca3e8bbeef_41fdc8e2fc.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/ca3e8bbeef_41fdc8e2fc.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230725_SMGR_Laporan Penggunaan Dana Hasil Penawaran Umum_31354032.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-07-25T11:49:27",
+        "Title": "Report of Use of Fund from The Public Offering"
+      },
+      {
+        "AnnouncementNo": "003805/KU/SPT/50000793/2000/07.2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/1340b7d696_14fd455f8a.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230713_SMGR_Laporan Penggunaan Dana Hasil Penawaran Umum_31341335.pdf",
+            "PDFFilename": "1340b7d696_14fd455f8a.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/12d56e257c_70a9b282e6.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230713_SMGR_Laporan Penggunaan Dana Hasil Penawaran Umum_31341335_lamp1.pdf",
+            "PDFFilename": "12d56e257c_70a9b282e6.pdf"
+          }
+        ],
+        "Code": "SMGR                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230713125753-003805/KU/SPT/50000793/2000/07.2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31341335-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31341335-0\",\"PDFFilename\":\"12d56e257c_70a9b282e6.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/12d56e257c_70a9b282e6.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230713_SMGR_Laporan Penggunaan Dana Hasil Penawaran Umum_31341335_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31341335-0\",\"PDFFilename\":\"1340b7d696_14fd455f8a.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/1340b7d696_14fd455f8a.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230713_SMGR_Laporan Penggunaan Dana Hasil Penawaran Umum_31341335.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-07-13T12:57:53",
+        "Title": "Report of Use of Fund from The Public Offering"
+      },
+      {
+        "AnnouncementNo": "006605/HM.04/SUP/50000000/2000/07.2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/9d63f247b7_8685c3e2f5.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230705_SMGR_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31337739.pdf",
+            "PDFFilename": "9d63f247b7_8685c3e2f5.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/e334c4619d_46ccf4f516.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230705_SMGR_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31337739_lamp1.pdf",
+            "PDFFilename": "e334c4619d_46ccf4f516.pdf"
+          }
+        ],
+        "Code": "SMGR                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230706114515-006605/HM.04/SUP/50000000/2000/07.2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31337739-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31337739-0\",\"PDFFilename\":\"e334c4619d_46ccf4f516.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/e334c4619d_46ccf4f516.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230705_SMGR_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31337739_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31337739-0\",\"PDFFilename\":\"9d63f247b7_8685c3e2f5.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/9d63f247b7_8685c3e2f5.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230705_SMGR_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31337739.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-07-06T11:45:15",
+        "Title": "Monthly Report of Securities Holders Registration"
+      }
+    ],
+    "PageCount": 1,
+    "PageNumber": 1,
+    "PageSize": 1000
+  },
+  "response_sha256": "fc1bd1effe5fb9f76046d564819edd5bd0d9d30ea656a6081bb6e3d6e4d18c75",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CELL_CLOSURE_CAPTURE_1.0",
+  "secondary_diagnostic_flags": "ARCHIVE_TRUNCATION;HISTORICAL_EXPORT_REQUIRED",
+  "security_id": "SEC-8673a7803f86cd8b1aa0a698",
+  "source": "IDX",
+  "source_type": "TIER_1_EXCHANGE",
+  "structurally_unresolved": true,
+  "ticker": "SMGR",
+  "warm_http_status": null,
+  "year": 2023
+}

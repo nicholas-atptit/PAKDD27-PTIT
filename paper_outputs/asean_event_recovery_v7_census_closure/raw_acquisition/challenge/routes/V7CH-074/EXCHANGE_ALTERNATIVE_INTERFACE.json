@@ -1,0 +1,80 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:45:23.501304+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-074",
+  "final_url": "https://www.bing.com/search?format=rss&q=site%3Aset.or.th+%22SCCC%22+2026+company+announcement",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "site:set.or.th \"SCCC\" 2026 company announcement",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-074/EXCHANGE_ALTERNATIVE_INTERFACE.xml",
+  "response_bytes": 5322,
+  "response_sha256": "82f613489e710d852d78c60d33f2c2794fc0f2aba1deb3c5ae30fce3a8a9e467",
+  "result_count": 10,
+  "results": [
+    {
+      "description": "ER follows the inner life of the emergency room (ER) of Cook County General Hospital, a fictionalized version of the real Cook County Hospital, in Chicago, and the various critical professional, ethical, and personal issues faced by the department's physicians, nurses, and staff.",
+      "published_at": "CN, 23 thg 8 2026 19:24:00 GMT",
+      "title": "ER (TV series) - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/ER_(TV_series)"
+    },
+    {
+      "description": "ER: Created by Michael Crichton. With Anthony Edwards, George Clooney, Julianna Margulies, Noah Wyle. The doctors who work in the ER at the County General Hospital in Chicago grapple with ups and downs in their personal and professional lives while trying to give apt medical care to their patients.",
+      "published_at": "CN, 23 thg 8 2026 19:17:00 GMT",
+      "title": "ER (TV Series 1994\u20132009) - IMDb",
+      "url": "https://www.imdb.com/title/tt0108757/"
+    },
+    {
+      "description": "ER is an American medical drama television series created by novelist and medical doctor Michael Crichton that aired on the NBC network from September 19, 1994 to April 2, 2009, lasting for 15 seasons and 331 episodes.",
+      "published_at": "CN, 23 thg 8 2026 19:24:00 GMT",
+      "title": "ER | ER wiki | Fandom",
+      "url": "https://er.fandom.com/wiki/ER"
+    },
+    {
+      "description": "The series follows the inner life of the emergency room (ER) of fictional Cook County General Hospital in Chicago, and various critical issues faced by the room's physicians and staff. ER featured a large ensemble cast that changed dramatically over its long run.",
+      "published_at": "CN, 23 thg 8 2026 15:20:00 GMT",
+      "title": "Cast of ER - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Cast_of_ER"
+    },
+    {
+      "description": "The realities of the ER may be too much for a child, but circumstances force Greene to bring his daughter Rachel with him on a day when the outdoor temperature tops 100 degrees and the air-conditioning doesn't work.",
+      "published_at": "CN, 23 thg 8 2026 20:35:00 GMT",
+      "title": "ER (TV Series 1994\u20132009) - Episode list - IMDb",
+      "url": "https://www.imdb.com/title/tt0108757/episodes/"
+    },
+    {
+      "description": "ER Confidential An injured teen confesses to Hathaway that he was responsible for two deaths in a car accident but denies it when police arrive.",
+      "published_at": "CN, 23 thg 8 2026 22:16:00 GMT",
+      "title": "ER - YouTube",
+      "url": "https://www.youtube.com/show/SCPYPptKYNvyglqHVs6yx5Lg"
+    },
+    {
+      "description": "ER's pilot episode, \"24 Hours\", first aired on NBC 26 years ago on Saturday! So, to celebrate 26 years, we're going all-out, and uploading 26 clips across the weekend.",
+      "published_at": "Th 4, 19 thg 8 2026 23:18:00 GMT",
+      "title": "ER - Emergency Room - YouTube",
+      "url": "https://www.youtube.com/channel/UCmFOrXia93QJEU2WwbL4irQ"
+    },
+    {
+      "description": "ER, American television medical drama that aired on NBC from 1994 to 2009. The show, created by best-selling novelist Michael Crichton and producer John Wells, was one of the highest-rated programs on television.",
+      "published_at": "Th 4, 19 thg 8 2026 05:17:00 GMT",
+      "title": "ER | Cast, Noah Wyle, Characters, Location, Years, & Facts - Britannica",
+      "url": "https://www.britannica.com/topic/ER-television-series"
+    },
+    {
+      "description": "An NBC classic, the celebrated medical drama ER follows the lives County General Hospital staff. ER originally aired on NBC from 1994 to 2009.",
+      "published_at": "CN, 23 thg 8 2026 07:28:00 GMT",
+      "title": "ER - NBC.com",
+      "url": "https://www.nbc.com/er"
+    },
+    {
+      "description": "The ER doctors and staff of Chicago's Cook County General Hospital grapple with life-and-death decisions, moral dilemmas and personal dramas. Watch trailers & learn more.",
+      "published_at": "CN, 23 thg 8 2026 00:26:00 GMT",
+      "title": "Watch ER | Netflix",
+      "url": "https://www.netflix.com/title/70157435"
+    }
+  ],
+  "route": "EXCHANGE_ALTERNATIVE_INTERFACE",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

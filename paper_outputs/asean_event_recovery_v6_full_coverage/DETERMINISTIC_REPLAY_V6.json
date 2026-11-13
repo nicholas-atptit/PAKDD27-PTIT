@@ -1,0 +1,260 @@
+{
+  "all_hashes_identical": true,
+  "comparisons": [
+    {
+      "identical": true,
+      "path": "FULL_PRICE_SOURCE_INVENTORY_V6.csv",
+      "run_1_sha256": "a23e45a2602b75b3b20385db69b4f93c11b778853ab0a943a13251a2130f8469",
+      "run_2_sha256": "a23e45a2602b75b3b20385db69b4f93c11b778853ab0a943a13251a2130f8469"
+    },
+    {
+      "identical": true,
+      "path": "VN_PRICE_EXPANSION_AUDIT_V6.csv",
+      "run_1_sha256": "0c24c01327838d99544362755589805fd8baa432e79e9bedefe020c5d09c86c4",
+      "run_2_sha256": "0c24c01327838d99544362755589805fd8baa432e79e9bedefe020c5d09c86c4"
+    },
+    {
+      "identical": true,
+      "path": "CORPORATE_ACTION_MASTER_V6.csv",
+      "run_1_sha256": "fa8196f9d55008ce507a22f1f2c828c0017e6db808f4cdc18be7d39a4571fdf7",
+      "run_2_sha256": "fa8196f9d55008ce507a22f1f2c828c0017e6db808f4cdc18be7d39a4571fdf7"
+    },
+    {
+      "identical": true,
+      "path": "FULL_LARGE_PRICE_JUMP_AUDIT_V6.csv",
+      "run_1_sha256": "9ef81ba1cf32f28ec9500b8d4e58020083333841c36c1f09098e67d447637d14",
+      "run_2_sha256": "9ef81ba1cf32f28ec9500b8d4e58020083333841c36c1f09098e67d447637d14"
+    },
+    {
+      "identical": true,
+      "path": "SECURITY_PRICE_READINESS_V6.csv",
+      "run_1_sha256": "8a65eac77f7e7545b5454bc4687f0807c479f480ae1a8388e19ee313735ee57a",
+      "run_2_sha256": "8a65eac77f7e7545b5454bc4687f0807c479f480ae1a8388e19ee313735ee57a"
+    },
+    {
+      "identical": true,
+      "path": "PRICE_COVERAGE_SUMMARY_V6.csv",
+      "run_1_sha256": "aec99425c322f0170a25af8cd48f2bb8464bbeb624a64464e0ce901d93e51435",
+      "run_2_sha256": "aec99425c322f0170a25af8cd48f2bb8464bbeb624a64464e0ce901d93e51435"
+    },
+    {
+      "identical": true,
+      "path": "FOUR_MARKET_RECOVERY_PRICE_PANEL_V6.parquet",
+      "run_1_sha256": "f357219c8483e2564f52c75c70d2dd6333b0a8550d217857e420227293c93848",
+      "run_2_sha256": "f357219c8483e2564f52c75c70d2dd6333b0a8550d217857e420227293c93848"
+    },
+    {
+      "identical": true,
+      "path": "PRICE_BUILD_METADATA_V6.json",
+      "run_1_sha256": "45401c5878779961fd2351a49f93f4345d6145bfd75bd934976f2a842a388600",
+      "run_2_sha256": "45401c5878779961fd2351a49f93f4345d6145bfd75bd934976f2a842a388600"
+    },
+    {
+      "identical": true,
+      "path": "FULL_248_EVENT_ACQUISITION_COVERAGE_V6.csv",
+      "run_1_sha256": "f1b412ead0994fc5d502c9855a3d49877c592c8dd7a67616f5429de272082ac6",
+      "run_2_sha256": "f1b412ead0994fc5d502c9855a3d49877c592c8dd7a67616f5429de272082ac6"
+    },
+    {
+      "identical": true,
+      "path": "V6_FINAL_ACQUISITION_REQUIREMENTS.csv",
+      "run_1_sha256": "06b896dfc02b632a4a3c5dc0b96e79a9e4c80f31bc16ec964699c6c1588d4ce1",
+      "run_2_sha256": "06b896dfc02b632a4a3c5dc0b96e79a9e4c80f31bc16ec964699c6c1588d4ce1"
+    },
+    {
+      "identical": true,
+      "path": "OFFICIAL_DISCLOSURE_RECORDS_V6.csv",
+      "run_1_sha256": "7a761cd224e49f5f6aeec30200f05f5347a11c85ddb6b06a330bdca9c3cd7623",
+      "run_2_sha256": "7a761cd224e49f5f6aeec30200f05f5347a11c85ddb6b06a330bdca9c3cd7623"
+    },
+    {
+      "identical": true,
+      "path": "EVENT_ENTITY_RESOLUTION_AUDIT_V6.csv",
+      "run_1_sha256": "a3e0640e310c15ed042cc4a76edcc5140ef7c83ebbd56a15c256e34363006c1d",
+      "run_2_sha256": "a3e0640e310c15ed042cc4a76edcc5140ef7c83ebbd56a15c256e34363006c1d"
+    },
+    {
+      "identical": true,
+      "path": "EVENT_CLUSTER_AUDIT_V6.csv",
+      "run_1_sha256": "ce0baad3b45a86674515629447b6b2408a0ee7b8a39d48ecbb48b8361984696e",
+      "run_2_sha256": "ce0baad3b45a86674515629447b6b2408a0ee7b8a39d48ecbb48b8361984696e"
+    },
+    {
+      "identical": true,
+      "path": "CANONICAL_EVENT_REGISTRY_V6.csv",
+      "run_1_sha256": "620dec858dfb56631b68e6396c523c86d70001483646c3f5e9778881c2026127",
+      "run_2_sha256": "620dec858dfb56631b68e6396c523c86d70001483646c3f5e9778881c2026127"
+    },
+    {
+      "identical": true,
+      "path": "SECONDARY_DISCOVERY_CANDIDATES_V6.csv",
+      "run_1_sha256": "be6a281a4bbdfb8ddf2e2074d11e36994124fa6f99a830116b2f90a84e3b0127",
+      "run_2_sha256": "be6a281a4bbdfb8ddf2e2074d11e36994124fa6f99a830116b2f90a84e3b0127"
+    },
+    {
+      "identical": true,
+      "path": "EVENT_CAPTURE_AUDIT_V6.csv",
+      "run_1_sha256": "622beed77c05dbf267d705d154d08f675e2e765b9db459f5c0422f23be0152b2",
+      "run_2_sha256": "622beed77c05dbf267d705d154d08f675e2e765b9db459f5c0422f23be0152b2"
+    },
+    {
+      "identical": true,
+      "path": "EVENT_CAPTURE_RECAPTURE_DIAGNOSTIC_V6.csv",
+      "run_1_sha256": "16078c40d2eb22bb437da06d55a1818d3d2fd252fa33d47d330e0590f7d0e2e2",
+      "run_2_sha256": "16078c40d2eb22bb437da06d55a1818d3d2fd252fa33d47d330e0590f7d0e2e2"
+    },
+    {
+      "identical": true,
+      "path": "MISSED_EVENT_CHALLENGE_AUDIT_V6.csv",
+      "run_1_sha256": "f13fa6a1952c01cd19d6b61153083d0f2103c4687d351b3a83be92370b389c20",
+      "run_2_sha256": "f13fa6a1952c01cd19d6b61153083d0f2103c4687d351b3a83be92370b389c20"
+    },
+    {
+      "identical": true,
+      "path": "EVENT_CENSUS_COVERAGE_SUMMARY_V6.csv",
+      "run_1_sha256": "e8ed867592c1b0cbcdee357717c2df94388f91679036a8abf20b0bf57115eaca",
+      "run_2_sha256": "e8ed867592c1b0cbcdee357717c2df94388f91679036a8abf20b0bf57115eaca"
+    },
+    {
+      "identical": true,
+      "path": "EVENT_PRICE_ELIGIBILITY_V6.csv",
+      "run_1_sha256": "0ccc7ed120bb387ae8d8eb7e96293cb9a6166d1c871d00ad5d4c14a9e35312bb",
+      "run_2_sha256": "0ccc7ed120bb387ae8d8eb7e96293cb9a6166d1c871d00ad5d4c14a9e35312bb"
+    },
+    {
+      "identical": true,
+      "path": "EVENT_RECOVERY_ATTRITION_V6.csv",
+      "run_1_sha256": "320e19a8a88f1c6d26776a4af03b5cdd74b45d74bee15a603761ae569a87758f",
+      "run_2_sha256": "320e19a8a88f1c6d26776a4af03b5cdd74b45d74bee15a603761ae569a87758f"
+    },
+    {
+      "identical": true,
+      "path": "V6_READINESS_GATES.json",
+      "run_1_sha256": "6f1040abf7493eade14686d288cd275dbb8c43a40be081501ad85c4ba71f318b",
+      "run_2_sha256": "6f1040abf7493eade14686d288cd275dbb8c43a40be081501ad85c4ba71f318b"
+    },
+    {
+      "identical": true,
+      "path": "EVENT_RECALL_QA_POLICY_V6.md",
+      "run_1_sha256": "9fdb8d74b1d3afb37ccfa6846ad87ad91caa4fabe1483cf46fea64749b8fc0a5",
+      "run_2_sha256": "9fdb8d74b1d3afb37ccfa6846ad87ad91caa4fabe1483cf46fea64749b8fc0a5"
+    },
+    {
+      "identical": true,
+      "path": "EVENT_RECALL_QA_POLICY_V6.yaml",
+      "run_1_sha256": "33f6f3e0cf4b1c262a21178a5318e7a7f6cb1097e981c655948945de519ad71c",
+      "run_2_sha256": "33f6f3e0cf4b1c262a21178a5318e7a7f6cb1097e981c655948945de519ad71c"
+    },
+    {
+      "identical": true,
+      "path": "raw_acquisition/events/challenge/CHALLENGE_CELLS_V6.csv",
+      "run_1_sha256": "755147651b414e8008d3b96f73dc8abe28ff182f3371aff59396293d0bbd570f",
+      "run_2_sha256": "755147651b414e8008d3b96f73dc8abe28ff182f3371aff59396293d0bbd570f"
+    }
+  ],
+  "completed_at_utc": "2026-08-24T04:54:09.055100+00:00",
+  "network_accessed_by_deterministic_stages": false,
+  "output_count": 25,
+  "run_1": {
+    "hashes": {
+      "CANONICAL_EVENT_REGISTRY_V6.csv": "620dec858dfb56631b68e6396c523c86d70001483646c3f5e9778881c2026127",
+      "CORPORATE_ACTION_MASTER_V6.csv": "fa8196f9d55008ce507a22f1f2c828c0017e6db808f4cdc18be7d39a4571fdf7",
+      "EVENT_CAPTURE_AUDIT_V6.csv": "622beed77c05dbf267d705d154d08f675e2e765b9db459f5c0422f23be0152b2",
+      "EVENT_CAPTURE_RECAPTURE_DIAGNOSTIC_V6.csv": "16078c40d2eb22bb437da06d55a1818d3d2fd252fa33d47d330e0590f7d0e2e2",
+      "EVENT_CENSUS_COVERAGE_SUMMARY_V6.csv": "e8ed867592c1b0cbcdee357717c2df94388f91679036a8abf20b0bf57115eaca",
+      "EVENT_CLUSTER_AUDIT_V6.csv": "ce0baad3b45a86674515629447b6b2408a0ee7b8a39d48ecbb48b8361984696e",
+      "EVENT_ENTITY_RESOLUTION_AUDIT_V6.csv": "a3e0640e310c15ed042cc4a76edcc5140ef7c83ebbd56a15c256e34363006c1d",
+      "EVENT_PRICE_ELIGIBILITY_V6.csv": "0ccc7ed120bb387ae8d8eb7e96293cb9a6166d1c871d00ad5d4c14a9e35312bb",
+      "EVENT_RECALL_QA_POLICY_V6.md": "9fdb8d74b1d3afb37ccfa6846ad87ad91caa4fabe1483cf46fea64749b8fc0a5",
+      "EVENT_RECALL_QA_POLICY_V6.yaml": "33f6f3e0cf4b1c262a21178a5318e7a7f6cb1097e981c655948945de519ad71c",
+      "EVENT_RECOVERY_ATTRITION_V6.csv": "320e19a8a88f1c6d26776a4af03b5cdd74b45d74bee15a603761ae569a87758f",
+      "FOUR_MARKET_RECOVERY_PRICE_PANEL_V6.parquet": "f357219c8483e2564f52c75c70d2dd6333b0a8550d217857e420227293c93848",
+      "FULL_248_EVENT_ACQUISITION_COVERAGE_V6.csv": "f1b412ead0994fc5d502c9855a3d49877c592c8dd7a67616f5429de272082ac6",
+      "FULL_LARGE_PRICE_JUMP_AUDIT_V6.csv": "9ef81ba1cf32f28ec9500b8d4e58020083333841c36c1f09098e67d447637d14",
+      "FULL_PRICE_SOURCE_INVENTORY_V6.csv": "a23e45a2602b75b3b20385db69b4f93c11b778853ab0a943a13251a2130f8469",
+      "MISSED_EVENT_CHALLENGE_AUDIT_V6.csv": "f13fa6a1952c01cd19d6b61153083d0f2103c4687d351b3a83be92370b389c20",
+      "OFFICIAL_DISCLOSURE_RECORDS_V6.csv": "7a761cd224e49f5f6aeec30200f05f5347a11c85ddb6b06a330bdca9c3cd7623",
+      "PRICE_BUILD_METADATA_V6.json": "45401c5878779961fd2351a49f93f4345d6145bfd75bd934976f2a842a388600",
+      "PRICE_COVERAGE_SUMMARY_V6.csv": "aec99425c322f0170a25af8cd48f2bb8464bbeb624a64464e0ce901d93e51435",
+      "SECONDARY_DISCOVERY_CANDIDATES_V6.csv": "be6a281a4bbdfb8ddf2e2074d11e36994124fa6f99a830116b2f90a84e3b0127",
+      "SECURITY_PRICE_READINESS_V6.csv": "8a65eac77f7e7545b5454bc4687f0807c479f480ae1a8388e19ee313735ee57a",
+      "V6_FINAL_ACQUISITION_REQUIREMENTS.csv": "06b896dfc02b632a4a3c5dc0b96e79a9e4c80f31bc16ec964699c6c1588d4ce1",
+      "V6_READINESS_GATES.json": "6f1040abf7493eade14686d288cd275dbb8c43a40be081501ad85c4ba71f318b",
+      "VN_PRICE_EXPANSION_AUDIT_V6.csv": "0c24c01327838d99544362755589805fd8baa432e79e9bedefe020c5d09c86c4",
+      "raw_acquisition/events/challenge/CHALLENGE_CELLS_V6.csv": "755147651b414e8008d3b96f73dc8abe28ff182f3371aff59396293d0bbd570f"
+    },
+    "run": 1,
+    "stages": [
+      {
+        "returncode": 0,
+        "script": "scripts/event_recovery/recovery_v6/build_full_prices_v6.py",
+        "stderr_tail": "",
+        "stdout_tail": "{\n  \"coverage_class\": \"NEAR_FULL\",\n  \"frozen_at_utc\": \"2026-08-24T00:00:00+00:00\",\n  \"full_four_market_price_scope_ready\": \"PASS_WITH_WARNINGS\",\n  \"inputs\": {\n    \"kbs_manifest_sha256\": \"c21c23a8fc0c3c68bddf8c0c0639a0bac015f7e606d48919f3d2e479b44a2e4a\",\n    \"yahoo_manifest_sha256\": \"dd227918fb22c3c15bd903014e1944695ca1bee6412457cfaad73e398d040940\"\n  },\n  \"large_jump_rows\": 121,\n  \"panel_rows\": 296741,\n  \"pit_securities\": 248,\n  \"safe_by_market\": {\n    \"Indonesia\": 57,\n    \"Malaysia\": 42,\n    \"Thailand\": 71,\n    \"Vietnam\": 56\n  },\n  \"safe_securities\": 226,\n  \"schema\": \"ASEAN_EVENT_RECOVERY_V6_PRICE_BUILD_1.0\"\n}\n"
+      },
+      {
+        "returncode": 0,
+        "script": "scripts/event_recovery/recovery_v6/prepare_event_cells_v6.py",
+        "stderr_tail": "",
+        "stdout_tail": "{\n  \"cells\": 1488,\n  \"challenge_cells\": 40,\n  \"requirements\": 717,\n  \"status_counts\": {\n    \"AUTOMATION_BLOCKED\": 198,\n    \"COMPLETE_NO_EVENT\": 51,\n    \"COMPLETE_WITH_EVENTS\": 720,\n    \"EXCHANGE_REQUEST_REQUIRED\": 248,\n    \"ISSUER_REQUEST_REQUIRED\": 10,\n    \"PAID_REQUIRED\": 118,\n    \"PARTIAL\": 143\n  },\n  \"terminal_by_market\": {\n    \"Indonesia\": 177,\n    \"Malaysia\": 60,\n    \"Thailand\": 420,\n    \"Vietnam\": 114\n  },\n  \"terminal_cells\": 771,\n  \"terminal_share\": 0.5181451612903226\n}\n"
+      },
+      {
+        "returncode": 0,
+        "script": "scripts/event_recovery/recovery_v6/build_event_census_v6.py",
+        "stderr_tail": "",
+        "stdout_tail": "{\n  \"conditional_recovery_outputs_created\": false,\n  \"gates\": {\n    \"EVENT_RECALL_AUDIT_READY\": \"FALSE\",\n    \"FULL_FOUR_MARKET_EVENT_CENSUS_READY\": \"FALSE\",\n    \"FULL_FOUR_MARKET_PRICE_SCOPE_READY\": \"PASS_WITH_WARNINGS\",\n    \"FULL_PRICE_COVERAGE_CLASS\": \"NEAR_FULL\",\n    \"PAPER_EMPIRICAL_CORE_READY\": \"FALSE\",\n    \"PRICE_LAYER_ID_READY\": \"TRUE\",\n    \"PRICE_LAYER_MY_READY\": \"TRUE\",\n    \"PRICE_LAYER_TH_READY\": \"PASS_WITH_WARNINGS\",\n    \"PRICE_LAYER_VN_READY\": \"TRUE\",\n    \"PRIMARY_RECOVERY_SAMPLE_ADEQUATE\": \"FALSE\",\n    \"RECOVERY_ANALYSIS_READY\": \"NOT_RUN\",\n    \"RECOVERY_EVENT_ONTOLOGY_READY\": \"TRUE\",\n    \"RECOVERY_RESTART_ALLOWED\": \"FALSE\"\n  },\n  \"metrics\": {\n    \"EVENT_RECALL_AUDIT_READY\": \"FALSE\",\n    \"FULL_FOUR_MARKET_EVENT_CENSUS_READY\": \"FALSE\",\n    \"FULL_FOUR_MARKET_PRICE_SCOPE_READY\": \"PASS_WITH_WARNINGS\",\n    \"FULL_PRICE_COVERAGE_CLASS\": \"NEAR_FULL\",\n    \"FUTURE_LEAKAGE\": 0,\n    \"PRICE_LAYER_ID_READY\": \"TRUE\",\n    \"PRICE_LAYER_MY_READY\": \"TRUE\",\n    \"PRICE_LAYER_TH_READY\": \"PASS_WITH_WARNINGS\",\n    \"PRICE_LAYER_VN_READY\": \"TRUE\",\n    \"PRIMARY_RECOVERY_SAMPLE_ADEQUATE\": \"FALSE\",\n    \"RECOVERY_EVENT_ONTOLOGY_READY\": \"TRUE\",\n    \"VIETNAM_PRESENT\": true,\n    \"canonical_events\": 39496,\n    \"challenge_cells_evaluable\": 0,\n    \"challenge_cells_selected\": 40,\n    \"event_cells\": 1488,\n    \"future_leakage\": 0,\n    \"price_safe_securities\": 226,\n    \"primary_shocks\": 8178,\n    \"strict_universe_securities\": 248,\n    \"terminal_event_cells\": 771,\n    \"terminal_event_share\": 0.5181451612903226\n  },\n  \"recovery_block_reason\": \"EVENT_CENSUS_AND_RECALL_GATES_FALSE\",\n  \"schema\": \"ASEAN_EVENT_RECOVERY_V6_READINESS_GATES_1.0\"\n}\n"
+      }
+    ]
+  },
+  "run_2": {
+    "hashes": {
+      "CANONICAL_EVENT_REGISTRY_V6.csv": "620dec858dfb56631b68e6396c523c86d70001483646c3f5e9778881c2026127",
+      "CORPORATE_ACTION_MASTER_V6.csv": "fa8196f9d55008ce507a22f1f2c828c0017e6db808f4cdc18be7d39a4571fdf7",
+      "EVENT_CAPTURE_AUDIT_V6.csv": "622beed77c05dbf267d705d154d08f675e2e765b9db459f5c0422f23be0152b2",
+      "EVENT_CAPTURE_RECAPTURE_DIAGNOSTIC_V6.csv": "16078c40d2eb22bb437da06d55a1818d3d2fd252fa33d47d330e0590f7d0e2e2",
+      "EVENT_CENSUS_COVERAGE_SUMMARY_V6.csv": "e8ed867592c1b0cbcdee357717c2df94388f91679036a8abf20b0bf57115eaca",
+      "EVENT_CLUSTER_AUDIT_V6.csv": "ce0baad3b45a86674515629447b6b2408a0ee7b8a39d48ecbb48b8361984696e",
+      "EVENT_ENTITY_RESOLUTION_AUDIT_V6.csv": "a3e0640e310c15ed042cc4a76edcc5140ef7c83ebbd56a15c256e34363006c1d",
+      "EVENT_PRICE_ELIGIBILITY_V6.csv": "0ccc7ed120bb387ae8d8eb7e96293cb9a6166d1c871d00ad5d4c14a9e35312bb",
+      "EVENT_RECALL_QA_POLICY_V6.md": "9fdb8d74b1d3afb37ccfa6846ad87ad91caa4fabe1483cf46fea64749b8fc0a5",
+      "EVENT_RECALL_QA_POLICY_V6.yaml": "33f6f3e0cf4b1c262a21178a5318e7a7f6cb1097e981c655948945de519ad71c",
+      "EVENT_RECOVERY_ATTRITION_V6.csv": "320e19a8a88f1c6d26776a4af03b5cdd74b45d74bee15a603761ae569a87758f",
+      "FOUR_MARKET_RECOVERY_PRICE_PANEL_V6.parquet": "f357219c8483e2564f52c75c70d2dd6333b0a8550d217857e420227293c93848",
+      "FULL_248_EVENT_ACQUISITION_COVERAGE_V6.csv": "f1b412ead0994fc5d502c9855a3d49877c592c8dd7a67616f5429de272082ac6",
+      "FULL_LARGE_PRICE_JUMP_AUDIT_V6.csv": "9ef81ba1cf32f28ec9500b8d4e58020083333841c36c1f09098e67d447637d14",
+      "FULL_PRICE_SOURCE_INVENTORY_V6.csv": "a23e45a2602b75b3b20385db69b4f93c11b778853ab0a943a13251a2130f8469",
+      "MISSED_EVENT_CHALLENGE_AUDIT_V6.csv": "f13fa6a1952c01cd19d6b61153083d0f2103c4687d351b3a83be92370b389c20",
+      "OFFICIAL_DISCLOSURE_RECORDS_V6.csv": "7a761cd224e49f5f6aeec30200f05f5347a11c85ddb6b06a330bdca9c3cd7623",
+      "PRICE_BUILD_METADATA_V6.json": "45401c5878779961fd2351a49f93f4345d6145bfd75bd934976f2a842a388600",
+      "PRICE_COVERAGE_SUMMARY_V6.csv": "aec99425c322f0170a25af8cd48f2bb8464bbeb624a64464e0ce901d93e51435",
+      "SECONDARY_DISCOVERY_CANDIDATES_V6.csv": "be6a281a4bbdfb8ddf2e2074d11e36994124fa6f99a830116b2f90a84e3b0127",
+      "SECURITY_PRICE_READINESS_V6.csv": "8a65eac77f7e7545b5454bc4687f0807c479f480ae1a8388e19ee313735ee57a",
+      "V6_FINAL_ACQUISITION_REQUIREMENTS.csv": "06b896dfc02b632a4a3c5dc0b96e79a9e4c80f31bc16ec964699c6c1588d4ce1",
+      "V6_READINESS_GATES.json": "6f1040abf7493eade14686d288cd275dbb8c43a40be081501ad85c4ba71f318b",
+      "VN_PRICE_EXPANSION_AUDIT_V6.csv": "0c24c01327838d99544362755589805fd8baa432e79e9bedefe020c5d09c86c4",
+      "raw_acquisition/events/challenge/CHALLENGE_CELLS_V6.csv": "755147651b414e8008d3b96f73dc8abe28ff182f3371aff59396293d0bbd570f"
+    },
+    "run": 2,
+    "stages": [
+      {
+        "returncode": 0,
+        "script": "scripts/event_recovery/recovery_v6/build_full_prices_v6.py",
+        "stderr_tail": "",
+        "stdout_tail": "{\n  \"coverage_class\": \"NEAR_FULL\",\n  \"frozen_at_utc\": \"2026-08-24T00:00:00+00:00\",\n  \"full_four_market_price_scope_ready\": \"PASS_WITH_WARNINGS\",\n  \"inputs\": {\n    \"kbs_manifest_sha256\": \"c21c23a8fc0c3c68bddf8c0c0639a0bac015f7e606d48919f3d2e479b44a2e4a\",\n    \"yahoo_manifest_sha256\": \"dd227918fb22c3c15bd903014e1944695ca1bee6412457cfaad73e398d040940\"\n  },\n  \"large_jump_rows\": 121,\n  \"panel_rows\": 296741,\n  \"pit_securities\": 248,\n  \"safe_by_market\": {\n    \"Indonesia\": 57,\n    \"Malaysia\": 42,\n    \"Thailand\": 71,\n    \"Vietnam\": 56\n  },\n  \"safe_securities\": 226,\n  \"schema\": \"ASEAN_EVENT_RECOVERY_V6_PRICE_BUILD_1.0\"\n}\n"
+      },
+      {
+        "returncode": 0,
+        "script": "scripts/event_recovery/recovery_v6/prepare_event_cells_v6.py",
+        "stderr_tail": "",
+        "stdout_tail": "{\n  \"cells\": 1488,\n  \"challenge_cells\": 40,\n  \"requirements\": 717,\n  \"status_counts\": {\n    \"AUTOMATION_BLOCKED\": 198,\n    \"COMPLETE_NO_EVENT\": 51,\n    \"COMPLETE_WITH_EVENTS\": 720,\n    \"EXCHANGE_REQUEST_REQUIRED\": 248,\n    \"ISSUER_REQUEST_REQUIRED\": 10,\n    \"PAID_REQUIRED\": 118,\n    \"PARTIAL\": 143\n  },\n  \"terminal_by_market\": {\n    \"Indonesia\": 177,\n    \"Malaysia\": 60,\n    \"Thailand\": 420,\n    \"Vietnam\": 114\n  },\n  \"terminal_cells\": 771,\n  \"terminal_share\": 0.5181451612903226\n}\n"
+      },
+      {
+        "returncode": 0,
+        "script": "scripts/event_recovery/recovery_v6/build_event_census_v6.py",
+        "stderr_tail": "",
+        "stdout_tail": "{\n  \"conditional_recovery_outputs_created\": false,\n  \"gates\": {\n    \"EVENT_RECALL_AUDIT_READY\": \"FALSE\",\n    \"FULL_FOUR_MARKET_EVENT_CENSUS_READY\": \"FALSE\",\n    \"FULL_FOUR_MARKET_PRICE_SCOPE_READY\": \"PASS_WITH_WARNINGS\",\n    \"FULL_PRICE_COVERAGE_CLASS\": \"NEAR_FULL\",\n    \"PAPER_EMPIRICAL_CORE_READY\": \"FALSE\",\n    \"PRICE_LAYER_ID_READY\": \"TRUE\",\n    \"PRICE_LAYER_MY_READY\": \"TRUE\",\n    \"PRICE_LAYER_TH_READY\": \"PASS_WITH_WARNINGS\",\n    \"PRICE_LAYER_VN_READY\": \"TRUE\",\n    \"PRIMARY_RECOVERY_SAMPLE_ADEQUATE\": \"FALSE\",\n    \"RECOVERY_ANALYSIS_READY\": \"NOT_RUN\",\n    \"RECOVERY_EVENT_ONTOLOGY_READY\": \"TRUE\",\n    \"RECOVERY_RESTART_ALLOWED\": \"FALSE\"\n  },\n  \"metrics\": {\n    \"EVENT_RECALL_AUDIT_READY\": \"FALSE\",\n    \"FULL_FOUR_MARKET_EVENT_CENSUS_READY\": \"FALSE\",\n    \"FULL_FOUR_MARKET_PRICE_SCOPE_READY\": \"PASS_WITH_WARNINGS\",\n    \"FULL_PRICE_COVERAGE_CLASS\": \"NEAR_FULL\",\n    \"FUTURE_LEAKAGE\": 0,\n    \"PRICE_LAYER_ID_READY\": \"TRUE\",\n    \"PRICE_LAYER_MY_READY\": \"TRUE\",\n    \"PRICE_LAYER_TH_READY\": \"PASS_WITH_WARNINGS\",\n    \"PRICE_LAYER_VN_READY\": \"TRUE\",\n    \"PRIMARY_RECOVERY_SAMPLE_ADEQUATE\": \"FALSE\",\n    \"RECOVERY_EVENT_ONTOLOGY_READY\": \"TRUE\",\n    \"VIETNAM_PRESENT\": true,\n    \"canonical_events\": 39496,\n    \"challenge_cells_evaluable\": 0,\n    \"challenge_cells_selected\": 40,\n    \"event_cells\": 1488,\n    \"future_leakage\": 0,\n    \"price_safe_securities\": 226,\n    \"primary_shocks\": 8178,\n    \"strict_universe_securities\": 248,\n    \"terminal_event_cells\": 771,\n    \"terminal_event_share\": 0.5181451612903226\n  },\n  \"recovery_block_reason\": \"EVENT_CENSUS_AND_RECALL_GATES_FALSE\",\n  \"schema\": \"ASEAN_EVENT_RECOVERY_V6_READINESS_GATES_1.0\"\n}\n"
+      }
+    ]
+  },
+  "schema": "ASEAN_EVENT_RECOVERY_V6_DETERMINISTIC_REPLAY_1.0",
+  "status": "PASS"
+}

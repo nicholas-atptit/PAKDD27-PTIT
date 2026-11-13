@@ -1,0 +1,8 @@
+{
+  "at_utc": "2026-11-12T15:45:32.114844+00:00",
+  "pass_check": true,
+  "checks": 21,
+  "failed": [],
+  "scope_status": "COMPLETE_WITH_DOCUMENTED_LIMITATIONS",
+  "scientific_scope": "Evidence-grounded failure-analysis package; not universal registry validation; checksum verification separately required"
+}

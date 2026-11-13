@@ -1,0 +1,80 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:44:58.541114+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-021",
+  "final_url": "https://www.bing.com/search?format=rss&q=%22Indocement+Tunggal+Prakarsa+Tbk.%22+%22INTP%22+2026+%28default+OR+merger+OR+fire+OR+suspension+OR+acquisition+OR+sanction+OR+rights+issue%29",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "\"Indocement Tunggal Prakarsa Tbk.\" \"INTP\" 2026 (default OR merger OR fire OR suspension OR acquisition OR sanction OR rights issue)",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-021/WEB_SEARCH_DISCOVERY.xml",
+  "response_bytes": 6141,
+  "response_sha256": "2d4d54b6eda2fb6243db50ffd3b3725079f80dcd70abc081de2a16e2e32f0324",
+  "result_count": 10,
+  "results": [
+    {
+      "description": "Michelle LaVaughn Robinson Obama[1] (n\u00e9e Robinson; born January 17, 1964) is an American attorney and author who served as First Lady of the United States from 2009 to 2017 as the wife of Barack Obama, the 44th president of the United States.",
+      "published_at": "Th 6, 21 thg 8 2026 05:29:00 GMT",
+      "title": "Michelle Obama - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Michelle_Obama"
+    },
+    {
+      "description": "Michelle Obama, American first lady (2009\u201317), the wife of Barack Obama, 44th president of the United States. She was the first African American first lady, and during her time in that post she notably supported military families and promoted healthy eating. Learn more about her life and career.",
+      "published_at": "CN, 23 thg 8 2026 11:03:00 GMT",
+      "title": "Michelle Obama | Biography & Facts | Britannica",
+      "url": "https://www.britannica.com/biography/Michelle-Obama"
+    },
+    {
+      "description": "Michelle LaVaughn Robinson Obama (born January 17, 1964) is an American lawyer, university administrator, and writer who served as the First Lady of the United States from 2009 to 2017. [7] . She is Barack Obama's wife, and was the first African-American first lady.",
+      "published_at": "CN, 23 thg 8 2026 17:15:00 GMT",
+      "title": "Family of Barack Obama - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Family_of_Barack_Obama"
+    },
+    {
+      "description": "First Lady Michelle LaVaughn Robinson Obama is a lawyer, writer, and the wife of the 44th and current President, Barack Obama. She is the first African-American First Lady of the United States.",
+      "published_at": "Th 6, 21 thg 8 2026 09:03:00 GMT",
+      "title": "First Lady Michelle Obama | whitehouse.gov",
+      "url": "https://obamawhitehouse.archives.gov/administration/first-lady-michelle-obama/"
+    },
+    {
+      "description": "Barack Obama's wife, Michelle Obama, recently gave an interview and shared an update on her current status in life.",
+      "published_at": "CN, 23 thg 8 2026 19:10:00 GMT",
+      "title": "Barack Obama & His Wife Are Finally 'Free' - Mandatory",
+      "url": "https://www.mandatory.com/news/1682002-barack-obama-wife-michelle-free-comment"
+    },
+    {
+      "description": "Barack and Michelle Obama are celebrating 33 years of marriage. 'For 33 years, I\u2019ve admired your strength, grace, and determination \u2014 and the fact that you look so good doing it all,' the ...",
+      "published_at": "Th 6, 03 thg 10 2025 19:22:00 GMT",
+      "title": "Michelle and Barack Obama Celebrate 33 Years of Marriage",
+      "url": "https://people.com/michelle-and-barack-obama-celebrate-33-years-of-marriage-11824048"
+    },
+    {
+      "description": "Michelle Obama celebrates her 62nd birthday on Jan. 17 as Barack Obama marks the occasion with a heartfelt Instagram post.",
+      "published_at": "Th 7, 17 thg 1 2026 13:41:00 GMT",
+      "title": "Barack Obama shares loving birthday tribute to wife, Michelle, on her ...",
+      "url": "https://abcnews.com/GMA/Culture/barack-obama-shares-loving-birthday-tribute-wife-michelle/story?id=129311393"
+    },
+    {
+      "description": "Michelle Obama, former President Barack Obama\u2019s wife and the former First Lady of the United States, recently appeared for an interview. In it, she discussed how she was handling her 60s and her ...",
+      "published_at": "Th 3, 04 thg 11 2025 09:47:00 GMT",
+      "title": "Barack Obama & His Wife Are \u2018Formers\u2019 & \u2018Free\u2019 - Yahoo",
+      "url": "https://www.yahoo.com/entertainment/celebrity/articles/barack-obama-wife-formers-free-094729752.html"
+    },
+    {
+      "description": "All the latest on former First Lady of the United States, Michelle Obama. The attorney, author and wife of Barack Obama made history as the first African-American First Lady of the United...",
+      "published_at": "Th 7, 03 thg 9 2022 10:36:00 GMT",
+      "title": "Michelle Obama: Latest News & Photos - HELLO!",
+      "url": "https://www.hellomagazine.com/tags/michelle-obama/"
+    },
+    {
+      "description": "Barack Obama paid a sweet tribute to Michelle Obama, revealing the unexpected lesson she continues to teach him after 33 years together. See details.",
+      "published_at": "CN, 14 thg 6 2026 02:39:00 GMT",
+      "title": "Barack Obama reveals the surprising lesson his 'super hot wife ...",
+      "url": "https://www.hellomagazine.com/us/907218/barack-obama-reveals-the-surprising-lesson-his-super-hot-wife-michelle-still-teaches-him-after-33-years-of-marriage/"
+    }
+  ],
+  "route": "WEB_SEARCH_DISCOVERY",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

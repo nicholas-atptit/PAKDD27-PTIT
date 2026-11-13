@@ -1,0 +1,80 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:45:12.382547+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-050",
+  "final_url": "https://www.bing.com/search?format=rss&q=site%3Aweb.archive.org+%22%22+%225296%22+2026",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "site:web.archive.org \"\" \"5296\" 2026",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-050/LEGITIMATE_HISTORICAL_WEB_ARCHIVE.xml",
+  "response_bytes": 6207,
+  "response_sha256": "7e29384dbdb802ce3ab1856d189506f485376b36e4721ac38573798eabea599c",
+  "result_count": 10,
+  "results": [
+    {
+      "description": "You can drive vehicles on Google Maps. You can drive safely, ignore roads, park, race on a circuit, and travel around the world. You can play in any way you want!",
+      "published_at": "Th 2, 24 thg 8 2026 00:46:00 GMT",
+      "title": "3D Driving Simulator on Google Maps - FrameSynthesis Inc.",
+      "url": "https://framesynthesis.com/drivingsimulator/maps/"
+    },
+    {
+      "description": "This is a top-down view driving simulator. You can drive cars, buses, and trailers on small cources.",
+      "published_at": "Th 2, 24 thg 8 2026 02:19:00 GMT",
+      "title": "2D Driving Simulator - FrameSynthesis Inc.",
+      "url": "https://framesynthesis.com/drivingsimulator/2d/"
+    },
+    {
+      "description": "XR\u30b7\u30f3\u30bb\u30b7\u30b9 Demo Google\u30a2\u30ab\u30a6\u30f3\u30c8\u3067\u30ed\u30b0\u30a4\u30f3 \u30ef\u30fc\u30eb\u30c9 Sorted by Rating Category All Italian Chinese Japanese Mexican Indian Mediterranean Caribbean Cajun German Russian Cuban Organic Tapas City All New York Los Angeles London Paris Tokyo Mumbai Dubai Amsterdam Seoul Singapore Istanbul Price All $ $$ $$$ $$$$ Sort Rating ...",
+      "published_at": "CN, 23 thg 8 2026 09:15:00 GMT",
+      "title": "XR\u30b7\u30f3\u30bb\u30b7\u30b9 Demo",
+      "url": "https://demo.framesynthesis.com/"
+    },
+    {
+      "description": "Play in your browser 3D Driving Simulator on Google Maps Third-person driving on a map drawn with the Google Maps JavaScript API. 2D Driving Simulator Top-down simulator with cars, buses, and trailers on small courses. Landolt Wars A browser game inspired by the Landolt C charts used in Japanese visual-acuity tests. Avoider",
+      "published_at": "CN, 23 thg 8 2026 07:14:00 GMT",
+      "title": "FrameSynthesis\u2122 Inc. - VR Development Studio",
+      "url": "https://framesynthesis.com/"
+    },
+    {
+      "description": "3D Driving Simulator on Google Maps Third-person driving on a map drawn with the Google Maps JavaScript API. 2D Driving Simulator Top-down simulator with cars, buses, and trailers on small courses. Landolt Wars A browser game inspired by the Landolt C charts used in Japanese visual-acuity tests. Avoider Dodge falling objects, pick up gems, and chain consecutive gems for combo bonuses ...",
+      "published_at": "CN, 23 thg 8 2026 14:59:00 GMT",
+      "title": "Play - FrameSynthesis Inc.",
+      "url": "https://framesynthesis.com/play/"
+    },
+    {
+      "description": "Add map types, tilt, camera direction buttons Rename to \u201c3D Driving Simulator on Google Maps\u201d May 4, 2021 Now possible to jump by latitude / longitude (please use Google Maps to look up numbers) Jan 5, 2021 Use PixiJS to improve vehicle rendering Jan 2, 2021 Ported to TypeScript Fix zoom buttons Delay Google Maps API load timing to lower ...",
+      "published_at": "Th 2, 17 thg 8 2026 01:16:00 GMT",
+      "title": "Old History - FrameSynthesis Inc.",
+      "url": "https://framesynthesis.com/drivingsimulator/maps/history/"
+    },
+    {
+      "description": "3D Parking Simulator is a VR parking simulator I developed for Oculus Rift, and exibited at BitSummit 2014, OcuFes Kansai, Unity VR EXPO AKIBA, and Japan VR Fest 2018 Ginza. This game is not working and not available now. I may develop a new version, but there are no plans at the moment. Credits Developed by Katsuomi Kobayashi (@korinVR_en)",
+      "published_at": "Th 7, 22 thg 8 2026 03:47:00 GMT",
+      "title": "3D Parking Simulator - FrameSynthesis Inc.",
+      "url": "https://framesynthesis.com/drivingsimulator/3d/"
+    },
+    {
+      "description": "What\u2019s this? \u201cLandolt Wars\u201d is a game inspired by the visual acuity test in Japan which uses Landolt C. Apparently the method to measure visual acuity is different on each country. It\u2019s a headache to design games like this\u2026 Credits Game Design, Programming - Katsuomi Kobayashi (@korinVR_en) Technologies HTML5 Canvas (CreateJS), Haxe",
+      "published_at": "Th 2, 24 thg 8 2026 00:46:00 GMT",
+      "title": "Landolt Wars - FrameSynthesis Inc.",
+      "url": "https://framesynthesis.com/games/landoltwars/"
+    },
+    {
+      "description": "About Us FrameSynthesis Inc. develops XR and 3D interactive content and systems in general. In particular, we support the introduction of virtual reality into everyday life mainly from a technical perspective, with the mission of enriching people\u2019s lives. The name FrameSynthesis combines two ideas: crafting each frame of content with care, and building new frameworks (frames) for what we ...",
+      "published_at": "CN, 16 thg 8 2026 02:07:00 GMT",
+      "title": "About Us - FrameSynthesis Inc.",
+      "url": "https://framesynthesis.com/about/"
+    },
+    {
+      "description": "VR\u5c55\u793a\u4f1a\u5411\u3051\u306b\u5236\u4f5c\u3057\u305f\u30b7\u30e5\u30fc\u30c6\u30a3\u30f3\u30b0\u30b2\u30fc\u30e0\u3067\u3059\u3002\u30c7\u30b8\u30bf\u30eb\u30b3\u30f3\u30c6\u30f3\u30c4EXPO 2014\uff0c\u30c7\u30b8\u30b2\u30fc\u535a2014\u30fb2015\u3001\u6771\u4eac\u30a4\u30f3\u30c7\u30a3\u30fc\u30d5\u30a7\u30b92015\u306b\u3066\u5c55\u793a\u3092\u884c\u3044\u307e\u3057\u305f\u3002",
+      "published_at": "Th 2, 24 thg 8 2026 01:29:00 GMT",
+      "title": "VR Table Flipping - FrameSynthesis Inc.",
+      "url": "https://framesynthesis.com/games/vrtableflipping/"
+    }
+  ],
+  "route": "LEGITIMATE_HISTORICAL_WEB_ARCHIVE",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

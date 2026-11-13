@@ -1,0 +1,22 @@
+{
+  "attempts": 0,
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V6CH-025",
+  "content_type": "",
+  "endpoint": "https://api.gdeltproject.org/api/v2/doc/doc",
+  "fallback": "USE_SEALED_V1_3_AND_V1_6_INDEPENDENT_DISCOVERY_CORPUS",
+  "full_article_bodies_stored": false,
+  "http_status": 429,
+  "market": "Thailand",
+  "query": "NOT_EXECUTED_AFTER_PROVIDER_WIDE_SENTINEL_RATE_LIMIT",
+  "query_url_sha256": "NOT_APPLICABLE",
+  "record_count": 0,
+  "records": [],
+  "retrieved_at_utc": "2026-08-24T04:39:36.966323+00:00",
+  "schema": "ASEAN_EVENT_RECOVERY_V6_CHALLENGE_RAW_1.0",
+  "security_id": "SEC-bab1d27f00d53f6b69627e4a",
+  "status": "RATE_LIMITED",
+  "status_reason": "RATE_LIMITED_NOT_EXECUTED_AFTER_TWO_INDEPENDENT_SENTINEL_CELLS_RETURNED_HTTP_429",
+  "ticker": "BDMS",
+  "year": 2023
+}

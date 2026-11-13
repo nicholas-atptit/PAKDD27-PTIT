@@ -1,0 +1,28 @@
+[14:52:13] python 3.12.10 pandas 2.3.3 numpy 2.4.4 Windows-11-10.0.26200-SP0
+[14:52:13] input checksums recorded: 14 files
+[14:52:16] price rows classified 297736: {'VALID_TRADED_OBSERVATION': 292985, 'VALID_MARKET_OBSERVATION_WITH_LIMITED_EVIDENCE': 3538, 'SUSPENDED_NONTRADING': 1021, 'STALE_OR_PROVIDER_CARRIED': 190, 'CORPORATE_ACTION_UNRESOLVED': 2}
+[14:52:23] B0_ORIGINAL_FROZEN: n=57 R@100=0.9179 MRL=-0.1474 RMST=12.695438596491227 relapse=11/48
+[14:52:23] B1_EVENT_CLASSIFICATION_CORRECTED: n=44 R@100=0.9091 MRL=-0.1277 RMST=11.886363636363633 relapse=8/37
+[14:52:23] B2_CANONICALIZATION_CORRECTED: n=50 R@100=0.9467 MRL=-0.1813 RMST=10.446666666666669 relapse=11/44
+[14:52:23] B3_PRICE_VALIDITY_CORRECTED: n=51 R@100=0.9082 MRL=-0.1801 RMST=14.071372549019607 relapse=12/43
+[14:52:23] B4_CORPORATE_ACTION_CORRECTED: n=57 R@100=0.9179 MRL=-0.1474 RMST=12.695438596491227 relapse=11/47
+[14:52:23] B5_INTEGRATED_CORRECTED: n=33 R@100=nan MRL=-0.1951 RMST=nan relapse=8/28
+[14:52:23] B5_WITHOUT_SEMANTIC: n=45 R@100=0.9407 MRL=-0.2008 RMST=11.4962962962963 relapse=12/39
+[14:52:23] B5_WITHOUT_CANONICAL: n=38 R@100=0.8947 MRL=-0.1781 RMST=13.605263157894735 relapse=8/32
+[14:52:23] B5_WITHOUT_PRICE_CLOCK: n=33 R@100=nan MRL=-0.1951 RMST=nan relapse=8/28
+[14:52:23] B5_WITHOUT_REFERENCE: n=33 R@100=nan MRL=-0.1951 RMST=nan relapse=8/28
+[14:52:23] B5_WITHOUT_CORP_ACTION: n=33 R@100=nan MRL=-0.1951 RMST=nan relapse=8/28
+[14:52:23] B5_WITHOUT_BOUNDARIES: n=30 R@100=nan MRL=-0.1813 RMST=nan relapse=6/25
+[14:52:23] B5_INTEGRATED_CORRECTED_RULESET_V1_0: n=35 R@100=0.9143 MRL=-0.1825 RMST=12.485714285714286 relapse=9/30
+[14:52:23] B2_CANONICALIZATION_CORRECTED_RULESET_V1_0: n=52 R@100=0.9279 MRL=-0.1781 RMST=12.076923076923078 relapse=12/46
+[14:52:23] B5_STRICT_EXCLUDING_REVIEW: n=28 R@100=nan MRL=-0.2112 RMST=nan relapse=6/24
+[14:52:23] B5_WITHOUT_PRICE_CLOCK_AND_REFERENCE: n=38 R@100=nan MRL=-0.1781 RMST=nan relapse=8/32
+[14:52:23] baseline reproduction: {'ids_equal': True, 'n': 57, 'mismatch_mrl_full': 0, 'mismatch_duration': 0, 'mismatch_t_bottom': 0, 'mismatch_c_full': 0, 'mismatch_reference_price': 0, 'mismatch_recovered': 0, 'mismatch_relapse': 0, 'mismatch_censor': 0, 'qc5_effective_session_mismatch': 0, 'exclusion_flow': {'': 57, 'RIGHTS_TERMS_UNAVAILABLE': 41, 'ZERO_RETAINED_CLOCK': 6, 'FROZEN_TECHNICAL_FAIL_NO_PERMITTED_SERIES': 3}, 'summary_vs_targets': {'n': [57, 57, True], 'securities': [33, 33, True], 'km_rec_100': [0.9178947368, 0.9178947368421053, True], 'mrl_full_median': [-0.1474358962, -0.14743589622990283, True], 'rmst100': [12.6954386, 12.695438596491227, True], 'relapse_n': [11, 11, True], 'relapse_den': [48, 48, True]}}
+[14:52:23] adjudication: {'CONFIRMED_INVALID': 49, 'CONFIRMED_VALID': 38, 'DUPLICATE_OR_UPDATE': 12, 'REQUIRES_HUMAN_REVIEW': 6, 'WRONG_EVENT_FAMILY': 2}
+[14:52:47] cluster bootstrap: {'B0_ORIGINAL_FROZEN': {'reps': 2000, 'seed': 20261101, 'horizon': 100, 'rec_ci': (0.8339192036463707, 1.0), 'rec_draws_not_identified': 209, 'mrl_median_ci': (-0.22291450328833506, -0.036179482704289424)}, 'B5_INTEGRATED_CORRECTED': {'reps': 2000, 'seed': 20261101, 'horizon': 60, 'rec_ci': (0.8333333333333333, 1.0), 'rec_draws_not_identified': 0, 'mrl_median_ci': (-0.24525491061575816, -0.13592338822430422)}}
+[14:52:49] attribution: {'UNCHANGED': 26, 'REMOVED_EVENT_INVALIDITY': 11, 'REMOVED_DUPLICATE_OR_UPDATE': 9, 'REMOVED_PRICE_OR_REFERENCE_INVALIDITY': 5, 'NEWLY_ELIGIBLE': 3, 'EXTENDED_INVALID_BOUNDARY_REMOVED': 2, 'REMOVED_RIGHTS_RECLASSIFICATION': 2, 'SHORTENED': 1, 'EXTENDED_INVALID_BOUNDARY_REMOVED;RE_CENSORED': 1}
+[14:52:50] matched-event comparison: {'matched_events': 30, 'paths_changed': 4, 'B0_matched': {'km_rec_100': nan, 'mrl_full_median': -0.18129739958629604, 'rmst100': nan, 'relapse_n': 6, 'relapse_den': 25}, 'B5_matched': {'km_rec_100': nan, 'mrl_full_median': -0.21120346727402578, 'rmst100': nan, 'relapse_n': 7, 'relapse_den': 26}}
+[14:52:50] false exclusion estimate: {'rejected_population': 25550, 'sample_n': 176, 'label_Y': 14, 'label_U': 34, 'weighted_est_qualifying_Y': 589.65, 'weighted_est_uncertain_U': 987.3666666666668, 'Y_by_stratum': {'Indonesia|C+': 5, 'Malaysia|C-': 1, 'Thailand|C+': 4, 'Vietnam|C+': 4}, 'weighted_rate_Y': 0.023078277886497064, 'weighted_est_Y_se': 430.584910478269, 'weighted_est_Y_ci95_normal': [-254.29642453740735, 1433.5964245374073]}
+[14:52:50] price negative controls: {'traded_unchanged_close_rows': 35083, 'traded_unchanged_close_rows_rejected': 0, 'isolated_zero_volume_rows_below_threshold': 3512, 'isolated_zero_volume_rows_rejected': 0, 'previously_safe_rows_reclassified_out_of_clock': 1213, 'total_rows': 297736, 'coverage_retained': 0.9959259209501035}
+[14:53:00] robustness: [{'stale_run_min_sessions': 2, 'rows_flagged': 2737, 'rows_flagged_unverified': 299, 'B5_outcome_n': 33, 'B5_R100': nan}, {'stale_run_min_sessions': 3, 'rows_flagged': 1711, 'rows_flagged_unverified': 143, 'B5_outcome_n': 33, 'B5_R100': nan}, {'stale_run_min_sessions': 5, 'rows_flagged': 1211, 'rows_flagged_unverified': 90, 'B5_outcome_n': 33, 'B5_R100': nan}, {'stale_run_min_sessions': 10, 'rows_flagged': 1052, 'rows_flagged_unverified': 31, 'B5_outcome_n': 33, 'B5_R100': nan}, {'stale_run_min_sessions': 20, 'rows_flagged': 1052, 'rows_flagged_unverified': 31, 'B5_outcome_n': 33, 'B5_R100': nan}]
+[14:53:01] done in 48.3s; ruleset VDQ-QC-1.2.0

@@ -1,0 +1,29 @@
+{
+  "registry_pairs": 363,
+  "prior_naive_counts": {
+    "TP": 76,
+    "FP": 232,
+    "FN": 2,
+    "TN": 53
+  },
+  "both_missing_canonical_pairs": 291,
+  "phantom_false_positives_from_blank_equality": 231,
+  "phantom_true_positives_from_blank_equality": 60,
+  "nonmissing_pair_counts": {
+    "TP": 16,
+    "FP": 1,
+    "FN": 2,
+    "TN": 34
+  },
+  "nonmissing_pair_n": 53,
+  "directed_links": 226,
+  "unreciprocated_directed_links": 0,
+  "self_links": 0,
+  "cross_security_links": 0,
+  "packet_components": 230,
+  "packet_rows": 294,
+  "unique_population_records": 286,
+  "closed_world_precision_is_final_accuracy": false,
+  "rules_changed": false,
+  "downstream_rerun": false
+}

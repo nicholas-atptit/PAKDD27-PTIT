@@ -1,0 +1,80 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:45:26.317917+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-082",
+  "final_url": "https://www.bing.com/search?format=rss&q=%22%22+%22SAB%22+2025+investor+relations+announcement",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "\"\" \"SAB\" 2025 investor relations announcement",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-082/ISSUER_IR.xml",
+  "response_bytes": 5203,
+  "response_sha256": "184a3a605add3e7fd4beb1cc562651b438780ea4042598ad180d205c117ec381",
+  "result_count": 10,
+  "results": [
+    {
+      "description": "Useful Links SAB Website IMS Contact US About Us Contact Details SAB Campus 411, Galle Rd, Colombo 04 316, Galle Road, Colombo 04 Registered office: 30A, Malalasekara Mawatha, Colombo-07 Phone: +94 112 807 407 +94 71 0235 263 Email: sab@casrilanka.org Web: sab.casrilanka.ac.lk",
+      "published_at": "CN, 23 thg 8 2026 18:19:00 GMT",
+      "title": "Home | SAB Campus",
+      "url": "https://sablms.casrilanka.com/"
+    },
+    {
+      "description": "SAB offers a range of personal banking products including loans, mortgages and credit cards & access to bank accounts 24/7.",
+      "published_at": "CN, 23 thg 8 2026 07:57:00 GMT",
+      "title": "Personal & Online Banking | SAB",
+      "url": "https://www.sab.com/en/personal/"
+    },
+    {
+      "description": "SAB Campus of CA Sri Lanka \u2014 offering BSc Applied Accounting and B.Mgt Business Analytics. Apply now for quality, affordable higher education in Colombo",
+      "published_at": "CN, 23 thg 8 2026 06:16:00 GMT",
+      "title": "SAB Campus \u2014 CA Sri Lanka Degree School",
+      "url": "https://sab.casrilanka.ac.lk/"
+    },
+    {
+      "description": "Sabaragamuwa University of Sri Lanka, P.O. Box 02, Belihuloya, 70140, Sri Lanka +94-45-2280014 / +94-45-2280087 info@sab.ac.lk fmovies2.org embedgooglemap.net",
+      "published_at": "CN, 23 thg 8 2026 14:38:00 GMT",
+      "title": "Home | SUSL",
+      "url": "https://www.sab.ac.lk/"
+    },
+    {
+      "description": "The Bachelor of Science in Applied Accounting General/Honours Degree programme offered by the SAB Campus of the Institute of Chartered Accountants of Sri Lanka (CA Sri Lanka) envisions to create unique employable graduates with the required skills, competencies, and industry knowledge to fulfill a successful accounting career.",
+      "published_at": "CN, 23 thg 8 2026 17:15:00 GMT",
+      "title": "SAB Campus - CA Sri Lanka Degree Programme",
+      "url": "https://www.casrilanka.com/casl/index.php?option=com_content&id=786"
+    },
+    {
+      "description": "The Bachelor of Science in Applied Accounting General/Honours Degree programme offered by the SAB Campus of the Institute of Chartered Accountants of Sri Lanka (CA Sri Lanka) envisions to create unique employable graduates with the required skills, competencies, and industry knowledge to fulfill a successful accounting career.",
+      "published_at": "Th 7, 22 thg 8 2026 09:09:00 GMT",
+      "title": "All courses | SAB Campus - sablms.casrilanka.com",
+      "url": "https://sablms.casrilanka.com/course/index.php?categoryid=33"
+    },
+    {
+      "description": "At SAB Online, we always strive to provide the latest banking services that allow you to safely and easily control your account and conduct your daily banking transactions from anywhere at any time.",
+      "published_at": "CN, 23 thg 8 2026 19:17:00 GMT",
+      "title": "SAB Online | Ways to Bank | SAB",
+      "url": "https://www.sab.com/en/personal/ways-to-bank/sab-online/"
+    },
+    {
+      "description": "home page Welcome The Faculty of Management Studies of Sabaragamuwa University of Sri Lanka, located within the picturesque nature of Pambahinna, Belihuloya, stands sturdy & proud for more than 25 years, enjoying the panoramic view of spectacular mountain range. The faculty foresees and incorporates knowledge & skills required by the dynamic job market, to be able to cater to the most crucial ...",
+      "published_at": "CN, 23 thg 8 2026 19:10:00 GMT",
+      "title": "Home [www.sab.ac.lk]",
+      "url": "https://www.sab.ac.lk/mgmt/"
+    },
+    {
+      "description": "Sign In Remember me",
+      "published_at": "CN, 23 thg 8 2026 00:40:00 GMT",
+      "title": "ap.sab.ac.lk - Login",
+      "url": "https://ap.sab.ac.lk/"
+    },
+    {
+      "description": "The verification code will be sent to this number I agree to the terms",
+      "published_at": "Th 2, 17 thg 8 2026 12:21:00 GMT",
+      "title": "Portal - SUSL",
+      "url": "http://sms.sab.ac.lk/"
+    }
+  ],
+  "route": "ISSUER_IR",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

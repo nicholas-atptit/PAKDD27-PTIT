@@ -1,0 +1,80 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:45:08.240467+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-045",
+  "final_url": "https://www.bing.com/search?format=rss&q=site%3Abursamalaysia.com+%227106%22+2025+company+announcement",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "site:bursamalaysia.com \"7106\" 2025 company announcement",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-045/EXCHANGE_ALTERNATIVE_INTERFACE.xml",
+  "response_bytes": 6477,
+  "response_sha256": "348d6c26797c8e6903b98854946c177dcca7119450f82b47d3e883b1a0b58fe0",
+  "result_count": 10,
+  "results": [
+    {
+      "description": "Bonjour, Mon compte Facebook est bloqu\u00e9 car on me demande un code par Whatsapp (que je n'utilise pas) ou deux pi\u00e8ces d'identit\u00e9. j'ai cr\u00e9e un compte, car hors de question que je transmettre de tels documents pour facebook, et toujours pas de code ..quand je le demande pour acc\u00e9der \u00e0 mon facebook. Comment faire, merci de votre aide Windows / Firefox 133.0",
+      "published_at": "Th 7, 22 thg 8 2026 21:41:00 GMT",
+      "title": "Facebook verrouill\u00e9 et code re\u00e7u par whatsapp - Facebook",
+      "url": "https://forums.commentcamarche.net/forum/affich-38130243-facebook-verrouille-et-code-recu-par-whatsapp"
+    },
+    {
+      "description": "Mened\u017cer urz\u0105dze\u0144 to narz\u0119dzie, dzi\u0119ki kt&oacute;remu mo\u017cesz zmieni\u0107 ustawienia komponent&oacute;w zainstalowanych na Twoim komputerze. To w\u0142a\u015bnie tam mo\u017cesz, mi\u0119dzy innymi, zaktualizowa\u0107 sterowniki lub sprawdzi\u0107, czy urz\u0105dzenia, z kt&oacute;rych korzystasz, s\u0105 prawid\u0142owo...",
+      "published_at": "Th 2, 24 thg 8 2026 00:25:00 GMT",
+      "title": "Jak wej\u015b\u0107 w Mened\u017cer urz\u0105dze\u0144 w Windows 10 - CCM",
+      "url": "https://pl.ccm.net/faq/7063-jak-wejsc-w-menedzer-urzadzen-w-windows-10"
+    },
+    {
+      "description": "Bonsoir Quelqu'un m'a dit qu'il m'avait envoy\u00e9 un message en MP pour que je lui r\u00e9ponde en priv\u00e9 ou sur ma messagerie. Pouvez-vous me dire comment on fait, je n'ai pas bien compris. Merci \u00e0 l'avance pour votre r\u00e9ponse.",
+      "published_at": "Th 2, 17 thg 8 2026 07:42:00 GMT",
+      "title": "Comment r\u00e9pondre \u00e0 un message en MP",
+      "url": "https://forums.commentcamarche.net/forum/affich-8329429-comment-repondre-a-un-message-en-mp"
+    },
+    {
+      "description": "Messenger to nie tylko rozbudowany komunikator do prowadzenia rozm&oacute;w tekstowych oraz wideo. Tw&oacute;rcy Messenger ukryli w aplikacji gr\u0119 w szachy. Poni\u017cej dowiesz si\u0119, jak znale\u017a\u0107 gr\u0119 i rozpocz\u0105\u0107 parti\u0119. Aby uruchomi\u0107 gr\u0119, wystarczy jedna komenda...",
+      "published_at": "Th 6, 07 thg 8 2026 19:50:00 GMT",
+      "title": "Messenger - jak gra\u0107 w szachy - CCM",
+      "url": "https://pl.ccm.net/faq/8196-messenger-jak-grac-w-szachy"
+    },
+    {
+      "description": "Bonjour, Je vais sur messenger en passant par facebook et j'utilise un ordinateur fixe. Depuis peu, environ 2 jours, lorsque je discute avec quelqu'un sur messenger, \u00e7a met une phrase toute faite, de temps en temps, \"Une appareil non reconnu a \u00e9t\u00e9...",
+      "published_at": "CN, 16 thg 8 2026 06:10:00 GMT",
+      "title": "Messenger et message de s\u00e9curit\u00e9 - Forum Facebook Messenger",
+      "url": "https://forums.commentcamarche.net/forum/affich-38266642-messenger-et-message-de-securite"
+    },
+    {
+      "description": "R\u00e9sum\u00e9 de la discussion L'impossibilit\u00e9 d'activer l'Avatar Facebook et Messenger sur Windows (Chrome) et sur tablette Android est signal\u00e9e, avec un affichage qui varie selon le compte utilisateur et l'appareil. Les t\u00e9moignages convergent sur un d\u00e9ploiement partiel et une incoh\u00e9rence d'activation entre comptes identiques sur des appareils diff\u00e9rents, ou inversement. Certaines ...",
+      "published_at": "Th 6, 21 thg 8 2026 13:28:00 GMT",
+      "title": "Avatar facebook - Facebook Messenger - CommentCaMarche",
+      "url": "https://forums.commentcamarche.net/forum/affich-36663057-avatar-facebook"
+    },
+    {
+      "description": "Bonjour, Depuis hier, mes messages envoy\u00e9s depuis mon PC sur FB/Messenger n'apparaissent plus ! Que faire ? Merci. C.G....",
+      "published_at": "Th 4, 19 thg 8 2026 15:25:00 GMT",
+      "title": "Mes messages sur Messenger n'apparaissent plus",
+      "url": "https://forums.commentcamarche.net/forum/affich-38249439-mes-messages-sur-messenger-n-apparaissent-plus"
+    },
+    {
+      "description": "Bonjour, Quoi faire on me dit messenger obsol\u00e8te cliquer pour nouvelle version .est ce ok ou dangereux....et pourquoi obsol\u00e8te merci Configuration: Android / Chrome 72.0.3626.121...",
+      "published_at": "Th 3, 18 thg 8 2026 01:22:00 GMT",
+      "title": "Messenger obsolete - Forum Facebook Messenger - CommentCaMarche",
+      "url": "https://forums.commentcamarche.net/forum/affich-36096502-messenger-obsolete"
+    },
+    {
+      "description": "Messenger ma kolejn\u0105 ukryt\u0105 gr\u0119. Po koszyk&oacute;wce i szachach przysz\u0142a pora na pi\u0142k\u0119 no\u017cn\u0105. Pokazujemy, jak zagra\u0107 w ukryt\u0105 gr\u0119 w Messengerze. Aby m&oacute;c zagra\u0107 w pi\u0142k\u0119 no\u017cn\u0105, nale\u017cy si\u0119 upewni\u0107, \u017ce aplikacja Messenger jest zaktualizowana (pi\u0142ka no\u017cna...",
+      "published_at": "Th 7, 22 thg 8 2026 22:10:00 GMT",
+      "title": "Messenger - jak gra\u0107 w pi\u0142k\u0119 - CCM",
+      "url": "https://pl.ccm.net/faq/9116-messenger-jak-grac-w-pilke"
+    },
+    {
+      "description": "Bonjour depuis quelques jours je ne peux plus passer des appels vid\u00e9os par messenger je vois mon correspondant mais il ne me voit pas on s'entend et j'ai un message quand je veux cliquer sur la cam\u00e9ra pour d\u00e9marrer \" ce navigateur ne prend pas en...",
+      "published_at": "Th 4, 29 thg 7 2026 00:55:00 GMT",
+      "title": "Appels vid\u00e9os messenger - Facebook Messenger",
+      "url": "https://forums.commentcamarche.net/forum/affich-38192491-appels-videos-messenger"
+    }
+  ],
+  "route": "EXCHANGE_ALTERNATIVE_INTERFACE",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

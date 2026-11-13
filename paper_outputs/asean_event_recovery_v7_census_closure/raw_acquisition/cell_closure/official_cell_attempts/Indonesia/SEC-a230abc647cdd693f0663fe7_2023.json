@@ -1,0 +1,237 @@
+{
+  "access_control_bypass_used": false,
+  "acquisition_method": "OFFICIAL_IDX_CANONICAL_MIRROR_EXACT_GAP_QUERY",
+  "archive_pages_inspected": 1,
+  "attempt_timestamp": "2026-08-24T05:29:50.790824+00:00",
+  "closure_evidence": "NONTERMINAL_EXACT_GAP_ATTEMPT;NO_COMPLETE_ENUMERATION_EVIDENCE",
+  "date_range_observed_end": "2023-08-24",
+  "date_range_observed_start": "2023-01-01",
+  "final_url": "https://block.idx.id/primary/NewsAnnouncement/GetAllAnnouncement?keywords=AMRT&pageNumber=1&pageSize=1000&dateFrom=20230101&dateTo=20230824&lang=en",
+  "http_access_result": "HTTP_200",
+  "http_status": 200,
+  "market": "Indonesia",
+  "notes": "Old-window IDX response cannot establish full archive enumeration.",
+  "ontology_filter_applied": false,
+  "primary_status_after": "PARTIAL",
+  "primary_status_before": "PARTIAL",
+  "provider_declared_total": 5,
+  "records_retrieved": 5,
+  "request_error": "",
+  "request_params": {
+    "dateFrom": "20230101",
+    "dateTo": "20230824",
+    "keywords": "AMRT",
+    "lang": "en",
+    "pageNumber": 1,
+    "pageSize": 1000
+  },
+  "request_url": "https://block.idx.id/primary/NewsAnnouncement/GetAllAnnouncement",
+  "response_bytes": 8892,
+  "response_headers": {
+    "Age": "0",
+    "CF-RAY": "a2fff6389f8a09a1-HKG",
+    "Cache-Control": "public, max-age=300",
+    "Connection": "keep-alive",
+    "Content-Encoding": "gzip",
+    "Content-Type": "application/json; charset=utf-8",
+    "Date": "Mon, 24 Aug 2026 05:29:52 GMT",
+    "Expires": "-1",
+    "Permissions-Policy": "geolocation=(), camera=(), microphone=()",
+    "Referrer-Policy": "strict-origin-when-cross-origin",
+    "Server": "cloudflare",
+    "Set-Cookie": "EGRUM_BTM=99ff85e2-ef86-4242-939f-1ae71c9c788a#~#1.B.11||0; path=/; secure, __cf_bm=DaMzHNzJADxRIyNwIkrRHi14ahTXdoVkUoeQBmbfiPI-1787549392.7359252-1.0.1.1-LLtOjIHwzSYKI7WjW6c6LY0bhEAquo3t1W5X.qJIM7DP0wdIiyMZnifMNFuSqy1e7rrbxZ_bZfHph5FRMqArbETb6NGGcVN.wramPnyiSB.5EiyH4PjJ.7u2L4ENAqn_; HttpOnly; SameSite=None; Secure; Path=/; Domain=idx.id; Expires=Mon, 24 Aug 2026 05:59:52 GMT",
+    "Strict-Transport-Security": "max-age=63072000; includeSubDomains; preload, max-age=31536000; includeSubDomains; preload",
+    "Transfer-Encoding": "chunked",
+    "X-Cache": "MISS",
+    "X-Cache-Hits": "0",
+    "X-Content-Type-Options": "nosniff, nosniff",
+    "X-Frame-Options": "SAMEORIGIN, SAMEORIGIN",
+    "X-Permitted-Cross-Domain-Policies": "strict-origin-when-cross-origin;",
+    "X-Served-By": "app2",
+    "X-XSS-Protection": "0",
+    "cf-cache-status": "DYNAMIC"
+  },
+  "response_json": {
+    "ItemCount": 5,
+    "Items": [
+      {
+        "AnnouncementNo": "051/SAT/CS/08-2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/4bc2231d3d_909a2616a2.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230804_AMRT_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31358291.pdf",
+            "PDFFilename": "4bc2231d3d_909a2616a2.pdf"
+          }
+        ],
+        "Code": "AMRT                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230807112854-051/SAT/CS/08-2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31358291-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "{\"JMSXGroupID\":\"f-31358291-0\",\"PDFFilename\":\"4bc2231d3d_909a2616a2.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/4bc2231d3d_909a2616a2.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230804_AMRT_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31358291.pdf\"}",
+        "Perihal": null,
+        "PublishDate": "2023-08-07T11:28:54",
+        "Title": "Monthly Report of Securities Holders Registration"
+      },
+      {
+        "AnnouncementNo": "049/SAT/CS/07-2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/b10ad2ba2d_5ea00d86ae.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230731_AMRT_Penyampaian Bukti Iklan_31356092.pdf",
+            "PDFFilename": "b10ad2ba2d_5ea00d86ae.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/e9c029934f_f83e76ec2a.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230731_AMRT_Penyampaian Bukti Iklan_31356092_lamp1.pdf",
+            "PDFFilename": "e9c029934f_f83e76ec2a.pdf"
+          }
+        ],
+        "Code": "AMRT                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230731173923-049/SAT/CS/07-2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31356092-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31356092-0\",\"PDFFilename\":\"e9c029934f_f83e76ec2a.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/e9c029934f_f83e76ec2a.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230731_AMRT_Penyampaian Bukti Iklan_31356092_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31356092-0\",\"PDFFilename\":\"b10ad2ba2d_5ea00d86ae.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/b10ad2ba2d_5ea00d86ae.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230731_AMRT_Penyampaian Bukti Iklan_31356092.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-07-31T17:39:23",
+        "Title": "Advertisement Submission"
+      },
+      {
+        "AnnouncementNo": "048R/SAT/CS/07-2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/68d247bf6b_0e356337ca.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230731_AMRT_Laporan Informasi dan Fakta Material_31355868.pdf",
+            "PDFFilename": "68d247bf6b_0e356337ca.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/73173e8b30_08697a4eb4.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230731_AMRT_Laporan Informasi dan Fakta Material_31355868_lamp1.pdf",
+            "PDFFilename": "73173e8b30_08697a4eb4.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/686b616a2d_2513a61a85.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230731_AMRT_Laporan Informasi dan Fakta Material_31355868_lamp2.pdf",
+            "PDFFilename": "686b616a2d_2513a61a85.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/a9129de266_a7fec472e9.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230731_AMRT_Laporan Informasi dan Fakta Material_31355868_lamp3.pdf",
+            "PDFFilename": "a9129de266_a7fec472e9.pdf"
+          }
+        ],
+        "Code": "AMRT                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230731165758-048R/SAT/CS/07-2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31355868-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31355868-0\",\"PDFFilename\":\"73173e8b30_08697a4eb4.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/73173e8b30_08697a4eb4.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230731_AMRT_Laporan Informasi dan Fakta Material_31355868_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31355868-0\",\"PDFFilename\":\"686b616a2d_2513a61a85.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/686b616a2d_2513a61a85.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230731_AMRT_Laporan Informasi dan Fakta Material_31355868_lamp2.pdf\"},{\"JMSXGroupID\":\"f-31355868-0\",\"PDFFilename\":\"a9129de266_a7fec472e9.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/a9129de266_a7fec472e9.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230731_AMRT_Laporan Informasi dan Fakta Material_31355868_lamp3.pdf\"},{\"JMSXGroupID\":\"f-31355868-0\",\"PDFFilename\":\"68d247bf6b_0e356337ca.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/68d247bf6b_0e356337ca.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230731_AMRT_Laporan Informasi dan Fakta Material_31355868.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-07-31T16:57:58",
+        "Title": "Material Information or Facts Report Submission of Q2-2023 Financial Statements"
+      },
+      {
+        "AnnouncementNo": "047/SAT/CS/07-2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/9ce6053e34_df0176f5cf.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230727_AMRT_Laporan Informasi dan Fakta Material_31354670.pdf",
+            "PDFFilename": "9ce6053e34_df0176f5cf.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/7113940a58_b8f8d4dccd.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230727_AMRT_Laporan Informasi dan Fakta Material_31354670_lamp1.pdf",
+            "PDFFilename": "7113940a58_b8f8d4dccd.pdf"
+          }
+        ],
+        "Code": "AMRT                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230727085112-047/SAT/CS/07-2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31354670-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31354670-0\",\"PDFFilename\":\"7113940a58_b8f8d4dccd.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/7113940a58_b8f8d4dccd.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230727_AMRT_Laporan Informasi dan Fakta Material_31354670_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31354670-0\",\"PDFFilename\":\"9ce6053e34_df0176f5cf.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/9ce6053e34_df0176f5cf.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230727_AMRT_Laporan Informasi dan Fakta Material_31354670.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-07-27T08:51:12",
+        "Title": "Material Information or Facts Report Change of Share Ownership in PT Midi Utama Indonesia Tbk"
+      },
+      {
+        "AnnouncementNo": "046/SAT/CS/07-2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/cf1e500666_fca9f4d364.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230707_AMRT_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31338659.pdf",
+            "PDFFilename": "cf1e500666_fca9f4d364.pdf"
+          }
+        ],
+        "Code": "AMRT                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230707154911-046/SAT/CS/07-2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31338659-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "{\"JMSXGroupID\":\"f-31338659-0\",\"PDFFilename\":\"cf1e500666_fca9f4d364.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/cf1e500666_fca9f4d364.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230707_AMRT_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31338659.pdf\"}",
+        "Perihal": null,
+        "PublishDate": "2023-07-07T15:49:11",
+        "Title": "Monthly Report of Securities Holders Registration"
+      }
+    ],
+    "PageCount": 1,
+    "PageNumber": 1,
+    "PageSize": 1000
+  },
+  "response_sha256": "dbc14b628ec100246fa24eade84ee027eae281d75a9beebe513d04df30084a3c",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CELL_CLOSURE_CAPTURE_1.0",
+  "secondary_diagnostic_flags": "ARCHIVE_TRUNCATION;HISTORICAL_EXPORT_REQUIRED",
+  "security_id": "SEC-a230abc647cdd693f0663fe7",
+  "source": "IDX",
+  "source_type": "TIER_1_EXCHANGE",
+  "structurally_unresolved": true,
+  "ticker": "AMRT",
+  "warm_http_status": null,
+  "year": 2023
+}

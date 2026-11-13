@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "focused_v3": {
+    "command": "C:\\Users\\luong\\.venv\\Scripts\\python.exe -m pytest tests\\event_recovery\\event_registry_v3 -q --basetemp .pytest_tmp_event_registry_v3_focused",
+    "duration_seconds": 0.34,
+    "failed": 0,
+    "passed": 18
+  },
+  "full_repository": {
+    "command": "C:\\Users\\luong\\.venv\\Scripts\\python.exe -m pytest -q --basetemp .pytest_tmp_event_registry_v3_full",
+    "duration_seconds": 185.58,
+    "environment_only_failures": 0,
+    "failed": 0,
+    "passed": 327,
+    "substantive_failures": 0
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:45:32.162901+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-094",
+  "final_url": "https://www.bing.com/search?format=rss&q=site%3Ahsx.vn+%22ACB%22+2026+company+announcement",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "site:hsx.vn \"ACB\" 2026 company announcement",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-094/EXCHANGE_ALTERNATIVE_INTERFACE.xml",
+  "response_bytes": 5234,
+  "response_sha256": "b787439c9555cfb28696590a8ee5e8e605efc374646d025d91d4e471d7e2b3f0",
+  "result_count": 10,
+  "results": [
+    {
+      "description": "Ng\u00e2n h\u00e0ng ACB l\u00e0 m\u1ed9t trong nh\u1eefng ng\u00e2n h\u00e0ng d\u1eabn \u0111\u1ea7u trong nh\u00f3m ng\u00e2n h\u00e0ng th\u01b0\u01a1ng m\u1ea1i v\u1edbi l\u01b0\u1ee3ng giao d\u1ecbch m\u1ed7i ng\u00e0y r\u1ea5t l\u1edbn.",
+      "published_at": "CN, 23 thg 8 2026 06:45:00 GMT",
+      "title": "Ng\u00e2n h\u00e0ng Th\u01b0\u01a1ng M\u1ea1i C\u1ed5 Ph\u1ea7n \u00c1 Ch\u00e2u - ACB",
+      "url": "https://acb.com.vn/"
+    },
+    {
+      "description": "Copyright@2022 Ng\u00e2n h\u00e0ng TMCP \u00c1 Ch\u00e2u - ACB 442 Nguy\u1ec5n Th\u1ecb Minh Khai, P.5, Q.3, TP. HCM",
+      "published_at": "Th 7, 22 thg 8 2026 13:13:00 GMT",
+      "title": "ACB",
+      "url": "https://online.acb.com.vn/acbib/webmbtt"
+    },
+    {
+      "description": "online.acb.com.vn",
+      "published_at": "Th 7, 22 thg 8 2026 15:50:00 GMT",
+      "title": "online.acb.com.vn",
+      "url": "http://online.acb.com.vn/"
+    },
+    {
+      "description": "ACB ho\u1ea1t \u0111\u1ed9ng tr\u00ean c\u00e1c l\u0129nh v\u1ef1c: Huy \u0111\u1ed9ng v\u1ed1n (nh\u1eadn ti\u1ec1n g\u1eedi c\u1ee7a kh\u00e1ch h\u00e0ng) b\u1eb1ng \u0111\u1ed3ng Vi\u1ec7t Nam, ngo\u1ea1i t\u1ec7 v\u00e0 v\u00e0ng; S\u1eed d\u1ee5ng v\u1ed1n (cung c\u1ea5p t\u00edn d\u1ee5ng, \u0111\u1ea7u t\u01b0, h\u00f9n v\u1ed1n li\u00ean doanh) b\u1eb1ng \u0111\u1ed3ng Vi\u1ec7t Nam, ngo\u1ea1i t\u1ec7 v\u00e0 v\u00e0ng; C\u00e1c d\u1ecbch v\u1ee5 trung gian (th\u1ef1c hi\u1ec7n thanh to\u00e1n trong ...",
+      "published_at": "Th 7, 22 thg 8 2026 10:21:00 GMT",
+      "title": "ACB: Ng\u00e2n h\u00e0ng TMCP \u00c1 Ch\u00e2u - ACB | VietstockFinance",
+      "url": "https://finance.vietstock.vn/ACB-ngan-hang-tmcp-a-chau.htm"
+    },
+    {
+      "description": "ACB cung c\u1ea5p d\u1ecbch v\u1ee5 ng\u00e2n h\u00e0ng s\u1ed1 tr\u00ean website v\u00e0 \u1ee9ng d\u1ee5ng di \u0111\u1ed9ng d\u00e0nh cho doanh nghi\u1ec7p v\u1edbi ti\u1ec7n \u00edch nhanh g\u1ecdn. \u0110\u0103ng k\u00fd ngay!",
+      "published_at": "Th 7, 22 thg 8 2026 15:57:00 GMT",
+      "title": "ACB ONE BIZ - \u1ee8ng d\u1ee5ng ng\u00e2n h\u00e0ng s\u1ed1 ti\u1ec7n l\u1ee3i cho doanh nghi\u1ec7p",
+      "url": "https://acb.com.vn/doanh-nghiep-giai-phap-thanh-toan/acb-one-biz"
+    },
+    {
+      "description": "ACB l\u00e0 m\u1ed9t trong nh\u1eefng ng\u00e2n h\u00e0ng th\u01b0\u01a1ng m\u1ea1i c\u1ed5 ph\u1ea7n h\u00e0ng \u0111\u1ea7u t\u1ea1i Vi\u1ec7t Nam, v\u1edbi h\u1ec7 th\u1ed1ng m\u1ea1ng l\u01b0\u1edbi chi nh\u00e1nh r\u1ed9ng kh\u1eafp v\u00e0 h\u01a1n 9.000 nh\u00e2n vi\u00ean l\u00e0m vi\u1ec7c, v\u1edbi nhi\u1ec1u lo\u1ea1i h\u00ecnh s\u1ea3n ph\u1ea9m, d\u1ecbch v\u1ee5 \u0111a d\u1ea1ng.",
+      "published_at": "Th 7, 22 thg 8 2026 16:48:00 GMT",
+      "title": "ACB: Ng\u00e2n h\u00e0ng Th\u01b0\u01a1ng m\u1ea1i C\u1ed5 ph\u1ea7n \u00c1 Ch\u00e2u (HOSE) - CafeF",
+      "url": "https://cafef.vn/du-lieu/hose/acb-ngan-hang-thuong-mai-co-phan-a-chau.chn"
+    },
+    {
+      "description": "Ng\u00e2n h\u00e0ng ACB l\u00e0 m\u1ed9t trong nh\u1eefng ng\u00e2n h\u00e0ng d\u1eabn \u0111\u1ea7u trong nh\u00f3m ng\u00e2n h\u00e0ng th\u01b0\u01a1ng m\u1ea1i v\u1edbi l\u01b0\u1ee3ng giao d\u1ecbch m\u1ed7i ng\u00e0y r\u1ea5t l\u1edbn.",
+      "published_at": "CN, 23 thg 8 2026 08:40:00 GMT",
+      "title": "Careers - Ng\u00e2n h\u00e0ng \u00c1 Ch\u00e2u - ACB - Tuy\u1ec3n d\u1ee5ng",
+      "url": "https://www.acbjobs.com.vn/"
+    },
+    {
+      "description": "Link your ACB account with e-wallets quickly and safely. Users can place money from their ACB account into an e-wallet, withdraw money when in need, and enjoy multiple payment offers from partners.",
+      "published_at": "CN, 23 thg 8 2026 04:58:00 GMT",
+      "title": "ACB ONE - Digital Bank",
+      "url": "https://acb.com.vn/en/digital-bank"
+    },
+    {
+      "description": "C\u1eadp nh\u1eadt ngay b\u1ea3ng t\u1ef7 gi\u00e1 ngo\u1ea1i t\u1ec7 ng\u00e2n h\u00e0ng (USD, EUR, GBP, HKD,...) \u0111\u01b0\u1ee3c c\u1eadp nh\u1eadt m\u1ed7i ng\u00e0y t\u1ea1i ACB ch\u00ednh x\u00e1c nh\u1ea5t!",
+      "published_at": "Th 2, 24 thg 8 2026 04:57:00 GMT",
+      "title": "T\u1ef7 gi\u00e1 ngo\u1ea1i t\u1ec7 - T\u1ef7 gi\u00e1 v\u00e0ng m\u1edbi nh\u1ea5t t\u1ea1i Ng\u00e2n h\u00e0ng ACB",
+      "url": "https://acb.com.vn/ty-gia-hoi-doai"
+    },
+    {
+      "description": "ACB l\u00e0 m\u1ed9t trong nh\u1eefng ng\u00e2n h\u00e0ng th\u01b0\u01a1ng m\u1ea1i c\u1ed5 ph\u1ea7n h\u00e0ng \u0111\u1ea7u t\u1ea1i Vi\u1ec7t Nam, v\u1edbi h\u1ec7 th\u1ed1ng m\u1ea1ng l\u01b0\u1edbi chi nh\u00e1nh v\u00e0 ph\u00f2ng giao d\u1ecbch tr\u1ea3i d\u00e0i 49 t\u1ec9nh th\u00e0nh trong s\u1ed1 63 t\u1ec9nh th\u00e0nh trong c\u1ea3 n\u01b0\u1edbc v\u00e0 c\u00f3 h\u01a1n 13.000 nh\u00e2n vi\u00ean, v\u1edbi nhi\u1ec1u lo\u1ea1i h\u00ecnh s\u1ea3n ph\u1ea9m, d\u1ecbch v\u1ee5 \u0111a d\u1ea1ng.",
+      "published_at": "Th 2, 24 thg 8 2026 02:19:00 GMT",
+      "title": "Gi\u1edbi thi\u1ec7u v\u1ec1 Ng\u00e2n h\u00e0ng TMCP \u00c1 Ch\u00e2u - ACB",
+      "url": "https://acb.com.vn/ve-chung-toi"
+    }
+  ],
+  "route": "EXCHANGE_ALTERNATIVE_INTERFACE",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

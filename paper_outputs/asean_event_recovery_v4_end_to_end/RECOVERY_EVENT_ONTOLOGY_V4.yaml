@@ -1,0 +1,119 @@
+ontology_id: ASEAN_RECOVERY_EVENT_ONTOLOGY_V4
+version: 4.0.0
+locked_at_utc: "2026-08-24T00:00:00+00:00"
+price_information_prohibited: true
+hierarchy:
+  EVENT_VALID: contemporaneously documented and strict-validated occurrence
+  RECOVERY_RELEVANT: plausible firm-value or perceived-risk content known at event time
+  PRIMARY_SHOCK_SAMPLE: sufficiently clear non-routine shock candidate
+  SECONDARY_EVENT_SAMPLE: valid but broader, scheduled, or weak-shock event
+  ROUTINE_EXCLUDED: routine or mechanical disclosure excluded from recovery
+  NOT_ASSESSABLE: semantics or recovery relevance cannot be established
+primary_category_defaults:
+  - DEFAULT_DISTRESS
+  - RESTRUCTURING
+  - PRODUCTION_DISRUPTION
+  - CYBER_OR_TECHNICAL_EVENT
+  - LEGAL_LITIGATION
+  - REGULATORY
+  - SUSPENSION_LISTING
+  - M_AND_A
+  - ASSET_TRANSACTION
+  - MAJOR_CONTRACT
+  - OPERATING_EVENT
+  - CREDIT_RATING
+  - OTHER_MATERIAL_EVENT
+secondary_category_defaults:
+  - EARNINGS
+  - GUIDANCE
+  - MANAGEMENT_GOVERNANCE
+  - DEBT_FINANCING
+  - EQUITY_ISSUANCE
+  - OWNERSHIP_CONTROL
+  - CAPITAL_ACTION
+routine_category_defaults:
+  - DIVIDEND_DISTRIBUTION
+routine_terms:
+  - annual general meeting
+  - annual stockholders meeting
+  - notice of meeting
+  - regular board meeting
+  - audit committee
+  - external auditor
+  - financial statements
+  - quarterly results
+  - annual results
+  - cash dividend
+  - dividend distribution
+  - stock option plan
+  - investor briefing
+  - analyst briefing
+  - monthly report
+mechanical_secondary_terms:
+  - stock split
+  - reverse split
+  - bonus issue
+  - rights issue
+  - share consolidation
+primary_keyword_overrides:
+  - default
+  - insolvency
+  - bankruptcy
+  - winding up
+  - covenant breach
+  - restructuring
+  - plant shutdown
+  - production disruption
+  - fire
+  - cyber
+  - ransomware
+  - regulatory sanction
+  - penalty
+  - trading suspension
+  - delisting
+  - merger
+  - takeover
+  - tender offer
+  - acquisition
+  - sale of all
+  - spinoff
+  - spin-off
+  - profit warning
+  - restatement
+  - impairment
+  - resignation of chief executive
+  - removal of chief executive
+negative_sign_terms:
+  - default
+  - insolvency
+  - bankruptcy
+  - winding up
+  - net loss
+  - profit warning
+  - impairment
+  - fire
+  - shutdown
+  - disruption
+  - sanction
+  - penalty
+  - lawsuit
+  - suspension
+  - delisting
+  - resignation
+positive_sign_terms:
+  - contract award
+  - awarded contract
+  - capacity expansion
+  - fully operational
+  - rating upgrade
+  - successful refinancing
+  - successfully refinances
+materiality_states: [MATERIAL, POTENTIALLY_MATERIAL, ROUTINE, NOT_ASSESSABLE]
+sign_states: [NEGATIVE, POSITIVE, MIXED, NEUTRAL, NOT_ASSESSABLE]
+unresolved_policy: FAIL_CLOSED_NOT_ASSESSABLE
+event_update_policy: VALID_EVENT_BUT_NOT_AUTOMATIC_NEW_PRIMARY_SHOCK
+recovery_admissibility_requires:
+  - strict_validated_event
+  - primary_shock_sample
+  - resolved_semantics
+  - no_price_derived_label

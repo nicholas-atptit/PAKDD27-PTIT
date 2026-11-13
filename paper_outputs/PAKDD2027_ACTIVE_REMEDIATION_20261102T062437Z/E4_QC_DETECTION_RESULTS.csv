@@ -1,0 +1,10 @@
+﻿evaluation,scope,records,abstained,evaluated,TP,FP,FN,TN,precision,recall,F1,market,original_source_records,source_or_context_records,evidence_unavailable,unresolved
+Historical pair repair against literal partial Q5 links,PARTIAL_Q5_AGREEMENT_NOT_CANONICALIZATION_ACCURACY,363,310.0,53.0,16.0,1.0,2.0,34.0,0.9411764705882353,0.8888888888888888,0.9142857142857143,,,,,
+H1 historical source-evaluable pair behavior,PARTIAL_SOURCE_REFERENCE_IN_SAMPLE,169,135.0,34.0,2.0,0.0,5.0,27.0,1.0,0.2857142857142857,0.4444444444444444,,,,,
+E4 source-evaluable pair behavior,PARTIAL_SOURCE_REFERENCE_IN_SAMPLE,169,135.0,34.0,13.0,0.0,0.0,21.0,1.0,1.0,1.0,,,,,
+Q1 literal document-shock agreement,GENUINE_USER_SUPPLIED_LABELS_DIFFERENT_EVENT_ROLE_CONSTRUCT_NOT_POPULATION_ACCURACY,294,61.0,233.0,3.0,5.0,1.0,224.0,0.375,0.75,0.5,,,,,
+Historical semantic exclusion on source-verifiable polar cases,PRIMARY_SOURCE_FACTS_CODEX_REVIEW_IN_SAMPLE_RULE_VERIFICATION,359,329.0,30.0,3.0,0.0,24.0,3.0,1.0,0.1111111111111111,0.2,,,,,
+Source coverage,DEVELOPMENT_RECORD_CENSUS,117,,,,,,,,,,Indonesia,13.0,16.0,101.0,92.0
+Source coverage,DEVELOPMENT_RECORD_CENSUS,47,,,,,,,,,,Malaysia,19.0,20.0,27.0,27.0
+Source coverage,DEVELOPMENT_RECORD_CENSUS,86,,,,,,,,,,Thailand,41.0,41.0,45.0,43.0
+Source coverage,DEVELOPMENT_RECORD_CENSUS,109,,,,,,,,,,Vietnam,35.0,35.0,74.0,45.0

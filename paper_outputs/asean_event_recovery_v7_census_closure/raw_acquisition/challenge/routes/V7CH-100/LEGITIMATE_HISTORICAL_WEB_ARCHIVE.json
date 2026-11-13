@@ -1,0 +1,80 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:45:36.671089+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-100",
+  "final_url": "https://www.bing.com/search?format=rss&q=site%3Aweb.archive.org+%22%22+%22REE%22+2026",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "site:web.archive.org \"\" \"REE\" 2026",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-100/LEGITIMATE_HISTORICAL_WEB_ARCHIVE.xml",
+  "response_bytes": 5239,
+  "response_sha256": "e596b24a7e45c284f0453fcb429bd7f389afb72997421bcb223225bae2cf08ed",
+  "result_count": 10,
+  "results": [
+    {
+      "description": "REE are chemically very similar and have always been difficult to separate, but the gradual decrease in ionic radius from light REE (LREE) to heavy REE (HREE), called the lanthanide contraction, can produce a broad separation between light and heavy REE.",
+      "published_at": "Th 7, 22 thg 8 2026 19:11:00 GMT",
+      "title": "Rare-earth element - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Rare-earth_element"
+    },
+    {
+      "description": "Rare Earth Elements (REE) are becoming increasingly important in electronic devices used in the defense, alternative energy, and communications industries. Minable deposits of REEs are found in only a few locations.",
+      "published_at": "Th 6, 21 thg 8 2026 11:55:00 GMT",
+      "title": "REE - Rare Earth Elements - Metals, Minerals, Mining, Uses",
+      "url": "https://geology.com/articles/rare-earth-elements/"
+    },
+    {
+      "description": "Rare Earth Elements (REE) are a group of seventeen elements, including the fifteen lanthanides on the periodic table, along with scandium and yttrium.",
+      "published_at": "CN, 23 thg 8 2026 17:08:00 GMT",
+      "title": "Rare Earth Elements - List, Applications, Uses & Properties",
+      "url": "https://vajiramandravi.com/upsc-exam/rare-earth-elements/"
+    },
+    {
+      "description": "REE\u2019s advanced Zonal SDV Architecture integrates seamlessly with legacy systems to improve vehicles safety, performance and reliability. Powered by secured AI and deep OTA upgradability, REE is future-proofing tomorrow\u2019s vehicles, today.",
+      "published_at": "CN, 23 thg 8 2026 22:01:00 GMT",
+      "title": "Commercial Fleet Vehicle Electrification | EV Platform by REE",
+      "url": "https://ree.auto/"
+    },
+    {
+      "description": "Ree Points reflect how complete your profile is, not how loud your posts are. The fuller it is, the higher your tier.",
+      "published_at": "Th 5, 20 thg 8 2026 03:35:00 GMT",
+      "title": "Ree Pro",
+      "url": "https://proree.com/"
+    },
+    {
+      "description": "This disambiguation page lists articles associated with the title Ree. If an internal link incorrectly led you here, you may wish to change the link to point directly to the intended article.",
+      "published_at": "Th 5, 20 thg 8 2026 20:53:00 GMT",
+      "title": "Ree - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Ree"
+    },
+    {
+      "description": "At REE Corporation, we are dedicated to sustainable growth and constant value creation for all stakeholders. We strive to create the highest value for our shareholders and investors by committing to fair treatment, transparency, and timely and proactive communication.",
+      "published_at": "CN, 23 thg 8 2026 18:41:00 GMT",
+      "title": "Home - REE Corporation",
+      "url": "https://www.reecorp.com/en/"
+    },
+    {
+      "description": "Vehicle electrification and the energy transition are driving the REE market, and in particular for Nd, Pr, dysprosium (Dy) and terbium (Tb), using in REE permanent magnets (REPMs).",
+      "published_at": "Th 7, 22 thg 8 2026 12:08:00 GMT",
+      "title": "Rare Earth \u2013 REIA",
+      "url": "https://global-reia.org/rare-earth/"
+    },
+    {
+      "description": "It currently produces 97% of the world REE supply, giving China immense bargaining power. They have recently slowed exportation to Europe and the Americas, and they have stopped exporting to Japan (Tiesman, 2010).",
+      "published_at": "Th 4, 19 thg 8 2026 05:24:00 GMT",
+      "title": "Rare Earth Elements - MIT",
+      "url": "https://web.mit.edu/12.000/www/m2016/finalwebsite/elements/ree.html"
+    },
+    {
+      "description": "Whether you run a retail shop, supermarket, warehouse, or chain of stores, Ree Services simplifies operations so you can save time, cut costs, and grow with confidence.",
+      "published_at": "CN, 23 thg 8 2026 15:20:00 GMT",
+      "title": "REE SERVICES-Record & Track - Apps on Google Play",
+      "url": "https://play.google.com/store/apps/details?id=com.reeservices.Ree&hl=en-US"
+    }
+  ],
+  "route": "LEGITIMATE_HISTORICAL_WEB_ARCHIVE",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

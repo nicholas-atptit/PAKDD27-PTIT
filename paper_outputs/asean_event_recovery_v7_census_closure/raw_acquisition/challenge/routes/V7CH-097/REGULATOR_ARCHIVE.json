@@ -1,0 +1,80 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:45:34.892616+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-097",
+  "final_url": "https://www.bing.com/search?format=rss&q=site%3Assc.gov.vn+%22%22+OR+%22DHG%22+2026",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "site:ssc.gov.vn \"\" OR \"DHG\" 2026",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-097/REGULATOR_ARCHIVE.xml",
+  "response_bytes": 5932,
+  "response_sha256": "bf4227e90b41bfc77fd25e77b2cf2731697b7c3b42addf8bcd3798232aeaec2f",
+  "result_count": 10,
+  "results": [
+    {
+      "description": "DHG Pharma kh\u00e1m b\u1ec7nh, ph\u00e1t thu\u1ed1c mi\u1ec5n ph\u00ed cho 1.000 ng\u01b0\u1eddi d\u00e2n x\u00e3 Ph\u00fa Long, t\u1ec9nh Ninh B\u00ecnh Ti\u1ebfp n\u1ed1i h\u00e0nh tr\u00ecnh ch\u0103m s\u00f3c s\u1ee9c kh\u1ecfe c\u1ed9ng \u0111\u1ed3ng, ng\u00e0y 28/6/2026, DHG Pharma s\u1ebd t\u1ed5 ch\u1ee9c ch\u01b0\u01a1ng tr\u00ecnh kh\u00e1m b\u1ec7nh, t\u01b0 v\u1ea5n s\u1ee9c kh\u1ecfe v\u00e0 ph\u00e1t thu\u1ed1c mi\u1ec5n ph\u00ed cho 1.000 ng\u01b0\u1eddi d\u00e2n t\u1ea1i x\u00e3 Ph\u00fa Long ...",
+      "published_at": "CN, 23 thg 8 2026 00:47:00 GMT",
+      "title": "C\u00f4ng ty C\u1ed5 ph\u1ea7n D\u01b0\u1ee3c H\u1eadu Giang - DHG Pharma",
+      "url": "https://dhgpharma.com.vn/vi"
+    },
+    {
+      "description": "Continuing its journey of caring for community health, on June 28, 2026, DHG Pharma will organize a program offering free medical examinations, health consultations, and medicines to 1,000 residents in Phu Long Commune, Ninh Binh Province.Guided by its mission of \u201c\"For a more beautiful and healthier life\u201d DHG Pharma is bringing ethnic ...",
+      "published_at": "Th 7, 22 thg 8 2026 15:29:00 GMT",
+      "title": "DHG Pharmaceutical Joint Stock Company",
+      "url": "https://dhgpharma.com.vn/en"
+    },
+    {
+      "description": "C\u1ea7n Th\u01a1 chuy\u1ec3n \u0111\u1ed5i m\u00f4 h\u00ecnh ho\u1ea1t \u0111\u1ed9ng th\u00e0nh CTCP D\u01b0\u1ee3c H\u1eadu Giang v\u00e0 ch\u00ednh th\u1ee9c \u0111i v\u00e0o ho\u1ea1t \u0111\u1ed9ng v\u1edbi v\u1ed1n \u0111i\u1ec1u l\u1ec7 ban \u0111\u1ea7u l\u00e0 80 t\u1ef7 \u0111\u1ed3ng. C\u00f4ng ty b\u1eaft \u0111\u1ea7u ni\u00eam y\u1ebft v\u1edbi m\u00e3 ch\u1ee9ng kho\u00e1n DHG ng\u00e0y 21/12/2006 tr\u00ean s\u00e0n giao d\u1ecbch ch\u1ee9ng kho\u00e1n TP H\u1ed3 Ch\u00ed Minh ... \u0110\u1ecdc th\u00eam",
+      "published_at": "CN, 23 thg 8 2026 18:55:00 GMT",
+      "title": "DHG: C\u00f4ng ty C\u1ed5 ph\u1ea7n D\u01b0\u1ee3c H\u1eadu Giang (HOSE) - CafeF",
+      "url": "https://cafef.vn/du-lieu/hose/dhg-cong-ty-co-phan-duoc-hau-giang.chn"
+    },
+    {
+      "description": "DHG \u0111\u01b0\u1ee3c ni\u00eam y\u1ebft tr\u00ean S\u1edf Giao d\u1ecbch Ch\u1ee9ng kho\u00e1n Th\u00e0nh ph\u1ed1 H\u1ed3 Ch\u00ed Minh (HOSE) t\u1eeb n\u0103m 2006.",
+      "published_at": "CN, 23 thg 8 2026 12:43:00 GMT",
+      "title": "CTCP D\u01b0\u1ee3c H\u1eadu Giang - DHG Pharma | VietstockFinance",
+      "url": "https://finance.vietstock.vn/DHG-ctcp-duoc-hau-giang.htm"
+    },
+    {
+      "description": "Find China wholesale suppliers, manufacturers, quality products at cheap wholesale prices: computers, cell phones, electronics, wedding dresses, fashion and clothing, toys, home and garden... and much more on DHgate.",
+      "published_at": "CN, 23 thg 8 2026 21:33:00 GMT",
+      "title": "DHgate - Buy China Wholesale Products Online Shopping from China Suppliers.",
+      "url": "https://www.dhgate.com/"
+    },
+    {
+      "description": "DHG DHG strive to constantly support our healthcare partners, and the people whose healthcare needs they serve. We work to keep improving the vital connections between movement and health, enabling accelerated recovery and healthy independence in daily living. Read More",
+      "published_at": "Th 2, 24 thg 8 2026 00:03:00 GMT",
+      "title": "Moving Health Forward | DHG",
+      "url": "https://www.directhealthcaregroup.com/"
+    },
+    {
+      "description": "- DHG gi\u1eef v\u1ecb tr\u00ed d\u1eabn \u0111\u1ea7u ng\u00e0nh c\u00f4ng nghi\u1ec7p D\u01b0\u1ee3c Vi\u1ec7t Nam v\u1ec1 doanh thu, l\u1ee3i nhu\u1eadn v\u00e0 n\u0103ng l\u1ef1c s\u1ea3n xu\u1ea5t v\u1edbi 7.5 t\u1ef7 \u0111\u01a1n v\u1ecb s\u1ea3n ph\u1ea9m/n\u0103m, \u0111\u1ee9ng v\u1ecb tr\u00ed th\u1ee9 2 c\u00e1c doanh nghi\u1ec7p d\u1eabn \u0111\u1ea7u v\u1ec1 k\u00eanh th\u01b0\u01a1ng m\u1ea1i v\u00e0 l\u00e0 nh\u00e0 s\u1ea3n xu\u1ea5t D\u01b0\u1ee3c n\u1ed9i \u0111\u1ecba duy nh\u1ea5t c\u00f3 m\u1eb7t trong ...",
+      "published_at": "Th 7, 22 thg 8 2026 10:57:00 GMT",
+      "title": "DHG: CTCP D\u01b0\u1ee3c H\u1eadu Giang - DHG Pharma - H\u1ed3 s\u01a1 doanh nghi\u1ec7p ...",
+      "url": "https://finance.vietstock.vn/DHG/ho-so-doanh-nghiep.htm"
+    },
+    {
+      "description": "T\u1eeb 31.7 \u2013 8.8.2026 v\u1eeba qua, B\u1ec7nh vi\u1ec7n \u0110\u1ea1i h\u1ecdc Y D\u01b0\u1ee3c Th\u00e0nh ph\u1ed1 H\u1ed3 Ch\u00ed Minh \u0111\u00e3 t\u1ed5 ch\u1ee9c Tu\u1ea7n l\u1ec5 c\u1eadp nh\u1eadt ki\u1ebfn th\u1ee9c y khoa li\u00ean t\u1ee5c 2026. C\u00f4ng ty C\u1ed5 ph\u1ea7n D\u01b0\u1ee3c H\u1eadu Giang (DHG Pharma) tham gia \u0111\u1ed3ng h\u00e0nh \u1edf v\u1ecb tr\u00ed nh\u00e0 t\u00e0i tr\u1ee3 B\u1ea1c.",
+      "published_at": "Th 3, 18 thg 8 2026 02:33:00 GMT",
+      "title": "DHG - CTCP D\u01b0\u1ee3c H\u1eadu Giang",
+      "url": "https://fireant.vn/ma-chung-khoan/DHG"
+    },
+    {
+      "description": "Qua t\u00ecm hi\u1ec3u t\u1eeb DHG Pharma th\u00ec t\u1ed5 ch\u1ee9c/c\u00e1 nh\u00e2n n\u00e0y \u0111ang s\u1eed d\u1ee5ng h\u00ecnh \u1ea3nh c\u1ee7a DHG Pharma \u0111\u1ec3 \u0111\u0103ng b\u00e0i tuy\u1ec3n d\u1ee5ng nh\u1eb1m k\u00eau g\u1ecdi \u1ee9ng vi\u00ean n\u1ed9p h\u1ed3 s\u01a1 xin vi\u1ec7c qua mail.",
+      "published_at": "CN, 23 thg 8 2026 10:13:00 GMT",
+      "title": "DHG Pharma | Can Tho - Facebook",
+      "url": "https://www.facebook.com/duochaugiang/"
+    },
+    {
+      "description": "H\u00e0ng tr\u0103m c\u01a1 h\u1ed9i vi\u1ec7c l\u00e0m t\u1ea1i DHG Pharma \u0111ang \u0111\u1ee3i b\u1ea1n B\u1ed9 l\u1ecdc Ph\u00f2ng ban - chi nh\u00e1nh \u0110\u1ecba ch\u1ec9 l\u00e0m vi\u1ec7c",
+      "published_at": "CN, 23 thg 8 2026 17:01:00 GMT",
+      "title": "C\u01a1 h\u1ed9i ngh\u1ec1 nghi\u1ec7p | DHG Pharma",
+      "url": "https://tuyendung.dhgpharma.com.vn/vi"
+    }
+  ],
+  "route": "REGULATOR_ARCHIVE",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

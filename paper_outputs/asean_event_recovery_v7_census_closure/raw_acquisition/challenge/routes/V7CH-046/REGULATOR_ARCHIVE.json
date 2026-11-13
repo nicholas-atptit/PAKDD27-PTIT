@@ -1,0 +1,80 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:45:08.954337+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-046",
+  "final_url": "https://www.bing.com/search?format=rss&q=site%3Asc.com.my+%22%22+OR+%221961%22+2025",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "site:sc.com.my \"\" OR \"1961\" 2025",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-046/REGULATOR_ARCHIVE.xml",
+  "response_bytes": 6706,
+  "response_sha256": "08929e5c3730897eea9bd256dc7b75c0bbd8e52d38def0be9f67fb15eccfc0eb",
+  "result_count": 10,
+  "results": [
+    {
+      "description": "The smaller the circle, the more certain the app is about your location. If the blue dot isn\u2019t visible or is gray, Maps can\u2019t find your current location. Instead, Maps shows the last location you visited. Tip: If there\u2019s something between you and cell towers, like a parking garage or tall buildings, your blue dot might not be accurate.",
+      "published_at": "Th 6, 21 thg 8 2026 10:08:00 GMT",
+      "title": "Find & improve your location\u2019s accuracy in Google Maps",
+      "url": "https://support.google.com/maps/answer/2839911?hl=en&co=GENIE.Platform%3DDesktop"
+    },
+    {
+      "description": "If you're having trouble accessing a Google product, there's a chance we're currently experiencing a temporary problem. You can check for outages and downtime on the Google Workspace Status Dashboard.",
+      "published_at": "Th 7, 22 thg 8 2026 07:22:00 GMT",
+      "title": "Google Help",
+      "url": "https://support.google.com/?hl=en"
+    },
+    {
+      "description": "Based on your business category and location, your profile may show a location description. This helps customers find your business by a landmark, location, or a nearby business. You can't edit your location description on Search or Maps. Add or edit your address on the Google Maps app On your mobile device, open the Google Maps app .",
+      "published_at": "Th 7, 22 thg 8 2026 00:34:00 GMT",
+      "title": "Manage your business address - Google Business Profile Help",
+      "url": "https://support.google.com/business/answer/2853879?hl=en"
+    },
+    {
+      "description": "Official Google Maps Help Center where you can find tips and tutorials on using Google Maps and other answers to frequently asked questions.",
+      "published_at": "Th 2, 24 thg 8 2026 02:19:00 GMT",
+      "title": "Google Maps Help",
+      "url": "https://support.google.com/maps/?hl=en"
+    },
+    {
+      "description": "On your computer, open Google Maps. On the map, right-click the place or area. A pop-up window appears. At the top, you can find your latitude and longitude in decimal format. To copy the coordinates, click on the latitude and longitude.",
+      "published_at": "Th 7, 22 thg 8 2026 07:01:00 GMT",
+      "title": "Search by latitude & longitude in Google Maps",
+      "url": "https://support.google.com/maps/answer/18539?hl=en&co=GENIE.platform%3DDesktop"
+    },
+    {
+      "description": "Select a mini pin on the map. Drop a pin on the map. Search for a specific place. You can get information about the place such as the address, zip code, hours of operation, phone number, website, and ratings or reviews. Tip: To find a place\u2019s website, save a place, find directions, and share a place, you can use 3D Touch on iPhone 6s and up.",
+      "published_at": "CN, 23 thg 8 2026 07:07:00 GMT",
+      "title": "Search locations on Google Maps",
+      "url": "https://support.google.com/maps/answer/3092445?hl=en&co=GENIE.Platform%3DDesktop"
+    },
+    {
+      "description": "You can choose who can find your location and how long you share it in Google Maps. Location Sharing works even when Timeline is turned off. People you share your location with in Google Maps can always find your: Name and photo. Device\u2019s recent location even when Google apps aren\u2019t being used. Device\u2019s battery power and if it\u2019s charging.",
+      "published_at": "Th 6, 21 thg 8 2026 22:25:00 GMT",
+      "title": "Share your real-time location with others in Google Maps",
+      "url": "https://support.google.com/maps/answer/15437054?hl=en&co=GENIE.Platform%3DAndroid"
+    },
+    {
+      "description": "You can get directions for driving, public transit, walking, ride sharing, cycling, flight, or motorcycle on Google Maps. If there are multiple routes, the best route to your destination is blue. All other routes are gray. Some directions in Google Maps are in development and may have limited availability.",
+      "published_at": "CN, 23 thg 8 2026 13:04:00 GMT",
+      "title": "Get directions & show routes in Google Maps",
+      "url": "https://support.google.com/maps/answer/144339?hl=en&co=GENIE.Platform%3DDesktop"
+    },
+    {
+      "description": "Select a mini pin on the map. Drop a pin on the map. Search for a specific place. You can get information about the place such as the address, zip code, hours of operation, phone number, website, and ratings or reviews. Tip: To find a place\u2019s website, save a place, find directions, and share a place, you can use 3D Touch on iPhone 6s and up.",
+      "published_at": "Th 6, 21 thg 8 2026 02:15:00 GMT",
+      "title": "Search locations on Google Maps - Android - Google Maps Help",
+      "url": "https://support.google.com/maps/answer/3092445?hl=en&co=GENIE.Platform%3DAndroid"
+    },
+    {
+      "description": "About your photos\u2019 locations Your photo may have a location if your device\u2019s camera saves your location with the photo, or if you manually add a location to a photo. Google Photos also estimates your location from information such as landmarks and locations in your other photos. You can only change or remove estimated locations and locations that you manually added to your photos. If a location was automatically added by your camera, you can\u2019t update or remove the location in Google ...",
+      "published_at": "Th 2, 24 thg 8 2026 01:00:00 GMT",
+      "title": "Understand, find & edit your photos' locations",
+      "url": "https://support.google.com/photos/answer/6153599?hl=en&co=GENIE.Platform%3DDesktop"
+    }
+  ],
+  "route": "REGULATOR_ARCHIVE",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

@@ -1,0 +1,9 @@
+{
+  "at_utc": "2026-11-12T12:08:24.903427+00:00",
+  "validated": true,
+  "claim_rows": 15,
+  "scope_rows": 9,
+  "test_count": 135,
+  "substantive_manuscript_prose_generated": false,
+  "primary_estimand": "MATCHED_AND_COMMON_SUPPORT_MRL_AND_MEASUREMENT_PROPAGATION"
+}

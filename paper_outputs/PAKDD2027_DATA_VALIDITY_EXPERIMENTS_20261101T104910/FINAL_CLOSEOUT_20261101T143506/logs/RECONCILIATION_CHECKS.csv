@@ -1,0 +1,78 @@
+check,passed,detail
+B0 reproduces frozen release (0 mismatches),True,
+B5_INTEGRATED_CORRECTED: N in results equals rows in CORRECTED_EVENT_LEVEL_OUTCOMES.csv,True,33.0 vs 33
+B5_INTEGRATED_CORRECTED: median MRL recomputed from CORRECTED_EVENT_LEVEL_OUTCOMES.csv,True,
+B5_INTEGRATED_CORRECTED: relapse recomputed from CORRECTED_EVENT_LEVEL_OUTCOMES.csv,True,
+B6_B5_PLUS_SOURCE_SUPPORTED_FALSE_NEGATIVES: N in results equals rows in B6_EVENT_LEVEL_OUTCOMES.csv,True,38.0 vs 38
+B6_B5_PLUS_SOURCE_SUPPORTED_FALSE_NEGATIVES: median MRL recomputed from B6_EVENT_LEVEL_OUTCOMES.csv,True,
+B6_B5_PLUS_SOURCE_SUPPORTED_FALSE_NEGATIVES: relapse recomputed from B6_EVENT_LEVEL_OUTCOMES.csv,True,
+B5C_EVIDENCE_CONFIRMED_CORRECTIONS_ONLY: N in results equals rows in B5C_EVENT_LEVEL_OUTCOMES.csv,True,37.0 vs 37
+B5C_EVIDENCE_CONFIRMED_CORRECTIONS_ONLY: median MRL recomputed from B5C_EVENT_LEVEL_OUTCOMES.csv,True,
+B5C_EVIDENCE_CONFIRMED_CORRECTIONS_ONLY: relapse recomputed from B5C_EVENT_LEVEL_OUTCOMES.csv,True,
+B0_ORIGINAL_FROZEN: KM risk sets equal independent count,True,
+B0_ORIGINAL_FROZEN: t_max equals max duration,True,
+B0_ORIGINAL_FROZEN: t_max type from durations,True,EVENT vs EVENT
+B0_ORIGINAL_FROZEN: RMST100 identifiability rule,True,
+B5_INTEGRATED_CORRECTED: KM risk sets equal independent count,True,
+B5_INTEGRATED_CORRECTED: t_max equals max duration,True,
+B5_INTEGRATED_CORRECTED: t_max type from durations,True,CENSORING vs CENSORING
+B5_INTEGRATED_CORRECTED: RMST100 identifiability rule,True,
+B5_STRICT_EXCLUDING_REVIEW: KM risk sets equal independent count,True,
+B5_STRICT_EXCLUDING_REVIEW: t_max equals max duration,True,
+B5_STRICT_EXCLUDING_REVIEW: t_max type from durations,True,CENSORING vs CENSORING
+B5_STRICT_EXCLUDING_REVIEW: RMST100 identifiability rule,True,
+B6_B5_PLUS_SOURCE_SUPPORTED_FALSE_NEGATIVES: KM risk sets equal independent count,True,
+B6_B5_PLUS_SOURCE_SUPPORTED_FALSE_NEGATIVES: t_max equals max duration,True,
+B6_B5_PLUS_SOURCE_SUPPORTED_FALSE_NEGATIVES: t_max type from durations,True,CENSORING vs CENSORING
+B6_B5_PLUS_SOURCE_SUPPORTED_FALSE_NEGATIVES: RMST100 identifiability rule,True,
+B6P_B6_PLUS_HUMAN_REVIEW_FALSE_NEGATIVE: KM risk sets equal independent count,True,
+B6P_B6_PLUS_HUMAN_REVIEW_FALSE_NEGATIVE: t_max equals max duration,True,
+B6P_B6_PLUS_HUMAN_REVIEW_FALSE_NEGATIVE: t_max type from durations,True,CENSORING vs CENSORING
+B6P_B6_PLUS_HUMAN_REVIEW_FALSE_NEGATIVE: RMST100 identifiability rule,True,
+B5C_EVIDENCE_CONFIRMED_CORRECTIONS_ONLY: KM risk sets equal independent count,True,
+B5C_EVIDENCE_CONFIRMED_CORRECTIONS_ONLY: t_max equals max duration,True,
+B5C_EVIDENCE_CONFIRMED_CORRECTIONS_ONLY: t_max type from durations,True,EVENT vs EVENT
+B5C_EVIDENCE_CONFIRMED_CORRECTIONS_ONLY: RMST100 identifiability rule,True,
+B1_EVENT_CLASSIFICATION_CORRECTED: KM risk sets equal independent count,True,
+B1_EVENT_CLASSIFICATION_CORRECTED: t_max equals max duration,True,
+B1_EVENT_CLASSIFICATION_CORRECTED: t_max type from durations,True,EVENT vs EVENT
+B1_EVENT_CLASSIFICATION_CORRECTED: RMST100 identifiability rule,True,
+B2_CANONICALIZATION_CORRECTED: KM risk sets equal independent count,True,
+B2_CANONICALIZATION_CORRECTED: t_max equals max duration,True,
+B2_CANONICALIZATION_CORRECTED: t_max type from durations,True,EVENT vs EVENT
+B2_CANONICALIZATION_CORRECTED: RMST100 identifiability rule,True,
+B3_PRICE_VALIDITY_CORRECTED: KM risk sets equal independent count,True,
+B3_PRICE_VALIDITY_CORRECTED: t_max equals max duration,True,
+B3_PRICE_VALIDITY_CORRECTED: t_max type from durations,True,EVENT vs EVENT
+B3_PRICE_VALIDITY_CORRECTED: RMST100 identifiability rule,True,
+B4_CORPORATE_ACTION_CORRECTED: KM risk sets equal independent count,True,
+B4_CORPORATE_ACTION_CORRECTED: t_max equals max duration,True,
+B4_CORPORATE_ACTION_CORRECTED: t_max type from durations,True,EVENT vs EVENT
+B4_CORPORATE_ACTION_CORRECTED: RMST100 identifiability rule,True,
+B5_WITHOUT_SEMANTIC: KM risk sets equal independent count,True,
+B5_WITHOUT_SEMANTIC: t_max equals max duration,True,
+B5_WITHOUT_SEMANTIC: t_max type from durations,True,EVENT vs EVENT
+B5_WITHOUT_SEMANTIC: RMST100 identifiability rule,True,
+B5_WITHOUT_CANONICAL: KM risk sets equal independent count,True,
+B5_WITHOUT_CANONICAL: t_max equals max duration,True,
+B5_WITHOUT_CANONICAL: t_max type from durations,True,EVENT vs EVENT
+B5_WITHOUT_CANONICAL: RMST100 identifiability rule,True,
+B5_WITHOUT_PRICE_CLOCK: KM risk sets equal independent count,True,
+B5_WITHOUT_PRICE_CLOCK: t_max equals max duration,True,
+B5_WITHOUT_PRICE_CLOCK: t_max type from durations,True,CENSORING vs CENSORING
+B5_WITHOUT_PRICE_CLOCK: RMST100 identifiability rule,True,
+B5_WITHOUT_REFERENCE: KM risk sets equal independent count,True,
+B5_WITHOUT_REFERENCE: t_max equals max duration,True,
+B5_WITHOUT_REFERENCE: t_max type from durations,True,CENSORING vs CENSORING
+B5_WITHOUT_REFERENCE: RMST100 identifiability rule,True,
+B5_WITHOUT_CORP_ACTION: KM risk sets equal independent count,True,
+B5_WITHOUT_CORP_ACTION: t_max equals max duration,True,
+B5_WITHOUT_CORP_ACTION: t_max type from durations,True,CENSORING vs CENSORING
+B5_WITHOUT_CORP_ACTION: RMST100 identifiability rule,True,
+B5_WITHOUT_BOUNDARIES: KM risk sets equal independent count,True,
+B5_WITHOUT_BOUNDARIES: t_max equals max duration,True,
+B5_WITHOUT_BOUNDARIES: t_max type from durations,True,CENSORING vs CENSORING
+B5_WITHOUT_BOUNDARIES: RMST100 identifiability rule,True,
+FN ledger has the 14 held-out Y records,True,
+B5->B6: 5 added + 1 shortened,True,
+Weighted estimate A reproduces the earlier ~590,True,

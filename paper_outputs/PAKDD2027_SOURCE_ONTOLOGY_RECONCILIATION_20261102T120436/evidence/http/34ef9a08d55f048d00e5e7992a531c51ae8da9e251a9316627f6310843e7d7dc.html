@@ -1,0 +1,91 @@
+// JavaScript Document
+/* First Tab1 auto LOADER */
+jQuery(document).ready(function () {
+  jQuery(".content-green-bg-container").hide();
+  jQuery("#content-green-bg-container").show();
+});
+
+/* Click LOADER */
+jQuery(document).ready(function () {
+	
+	
+		$("#20260304-01").click(function () {
+    $(".content-green-bg-container").fadeIn();
+    $("#content-loader").ajaxloader("show", {
+      fade: true,
+      fadespeed: "slow",
+      fadecallback: function () {
+        $("#content-loader").load(
+          "links/bursa-announcements/2026/mar/20260304-01.html"
+        );
+      },
+    });
+  });
+	
+			$("#20260319-01").click(function () {
+    $(".content-green-bg-container").fadeIn();
+    $("#content-loader").ajaxloader("show", {
+      fade: true,
+      fadespeed: "slow",
+      fadecallback: function () {
+        $("#content-loader").load(
+          "links/bursa-announcements/2026/mar/20260319-01.html"
+        );
+      },
+    });
+  });
+	
+	
+	
+  $("#20240308-01").click(function () {
+    $(".content-green-bg-container").fadeIn();
+    $("#content-loader").ajaxloader("show", {
+      fade: true,
+      fadespeed: "slow",
+      fadecallback: function () {
+        $("#content-loader").load(
+          "links/bursa-announcements/2024/mar/20240308-01.html"
+        );
+      },
+    });
+  });
+
+
+  $("#20240308-02").click(function () {
+    $(".content-green-bg-container").fadeIn();
+    $("#content-loader").ajaxloader("show", {
+      fade: true,
+      fadespeed: "slow",
+      fadecallback: function () {
+        $("#content-loader").load(
+          "links/bursa-announcements/2024/mar/20240308-02.html"
+        );
+      },
+    });
+  });
+  // $("#20230322-02").click(function () {
+  //   $(".content-green-bg-container").fadeIn();
+  //   $("#content-loader").ajaxloader("show", {
+  //     fade: true,
+  //     fadespeed: "slow",
+  //     fadecallback: function () {
+  //       $("#content-loader").load(
+  //         "links/bursa-announcements/2023/mar/20230322-02.html"
+  //       );
+  //     },
+  //   });
+  // });
+
+  // $("#20230322-03").click(function () {
+  //   $(".content-green-bg-container").fadeIn();
+  //   $("#content-loader").ajaxloader("show", {
+  //     fade: true,
+  //     fadespeed: "slow",
+  //     fadecallback: function () {
+  //       $("#content-loader").load(
+  //         "links/bursa-announcements/2023/mar/20230322-03.html"
+  //       );
+  //     },
+  //   });
+  // });
+}); /* Click LOADER */

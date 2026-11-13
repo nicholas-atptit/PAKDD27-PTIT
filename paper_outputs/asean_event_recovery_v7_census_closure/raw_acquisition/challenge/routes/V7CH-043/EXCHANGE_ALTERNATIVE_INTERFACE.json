@@ -1,0 +1,80 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:45:08.036399+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-043",
+  "final_url": "https://www.bing.com/search?format=rss&q=site%3Abursamalaysia.com+%223034%22+2025+company+announcement",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "site:bursamalaysia.com \"3034\" 2025 company announcement",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-043/EXCHANGE_ALTERNATIVE_INTERFACE.xml",
+  "response_bytes": 5233,
+  "response_sha256": "2ff6ac3538e9f19a1acc647326a0d88bc0d8698fb0223f14efb43dd4e41c9e1a",
+  "result_count": 10,
+  "results": [
+    {
+      "description": "Mit der Sendungsverfolgung behalten Sie Ihre Pakete im Blick. Das Tracking gibt Ihnen Auskunft, wo das Paket gerade ist und wann es voraussichtlich geliefert wird. Einfach Sendung verfolgen und bei Bedarf, Ort und Zeit der Zustellung \u00e4ndern.",
+      "published_at": "CN, 23 thg 8 2026 11:24:00 GMT",
+      "title": "DHL Sendungsverfolgung - den Status Ihrer Pakete verfolgen | DHL",
+      "url": "https://www.dhl.de/de/privatkunden/dhl-sendungsverfolgung.html"
+    },
+    {
+      "description": "Internationale Sendungsverfolgung Ihrer DHL-Sendung: Halten Sie Ihre Sendungsverfolgungsnummer f\u00fcr die Sendungsverfolgung bereit.",
+      "published_at": "CN, 23 thg 8 2026 22:59:00 GMT",
+      "title": "Sendungsverfolgung - DHL - Deutschland",
+      "url": "https://www.dhl.com/de-de/home/sendungsverfolgung.html"
+    },
+    {
+      "description": "Mit unserer Sendungsverfolgung haben Sie Ihre weltweiten Express-Sendungen immer im Blick. Geben Sie unten einfach Ihre Sendungsnummer ein und schon wird Ihnen der aktuelle Status angezeigt - und das in Echtzeit.",
+      "published_at": "CN, 23 thg 8 2026 22:59:00 GMT",
+      "title": "DHL Express Tracking Sendungsverfolgung | DHL Express",
+      "url": "https://www.dhl.de/de/geschaeftskunden/express/verfolgen.html"
+    },
+    {
+      "description": "Mit der Sendungsverfolgung k\u00f6nnen Sie Ihre Briefe (gew\u00f6hnliche Sendungen mit der Briefmarke mit Matrixcode, Einschreiben national / international) verfolgen und Informationen zur Zustellung Ihrer Sendung einsehen.",
+      "published_at": "CN, 23 thg 8 2026 22:01:00 GMT",
+      "title": "Sendungsverfolgung f\u00fcr Briefe und Pakete | Deutsche Post",
+      "url": "https://www.deutschepost.de/de/s/sendungsverfolgung.html"
+    },
+    {
+      "description": "Internationale Sendungsverfolgung Ihrer DHL-Sendung: Halten Sie Ihre Sendungsverfolgungsnummer f\u00fcr die Sendungsverfolgung bereit.",
+      "published_at": "CN, 23 thg 8 2026 20:57:00 GMT",
+      "title": "Sendungsverfolgung - DHL - \u00d6sterreich",
+      "url": "https://www.dhl.com/at-de/home/sendungsverfolgung.html"
+    },
+    {
+      "description": "Verfolgen Sie DHL Express Sendungen, Sendungsstatus anzeigen und Einlieferbest\u00e4tigung erhalten. Loggen Sie sich ein um Sendungen zu verfolgen und um Benachrichtigungen zu senden und zu erhalten.",
+      "published_at": "CN, 23 thg 8 2026 22:51:00 GMT",
+      "title": "Verfolgen Sie den Sendungssatus von DHL Express Sendungen \u2502 MyDHL+",
+      "url": "https://mydhl.express.dhl/de/de/tracking.html"
+    },
+    {
+      "description": "Track your shipments easily and get real-time updates on their status with DHL's tracking portal.",
+      "published_at": "CN, 23 thg 8 2026 22:59:00 GMT",
+      "title": "DHL - Tracking Portal",
+      "url": "https://tracking.dhl.com/"
+    },
+    {
+      "description": "Zuverl\u00e4ssige Sendungsverfolgung f\u00fcr DHL, Deutsche Post, GLS, DPD, Hermes, UPS und alle anderen Paketdienste. Die Paketverfolgung auf den Original-Websites.",
+      "published_at": "CN, 23 thg 8 2026 20:28:00 GMT",
+      "title": "Sendungsverfolgung f\u00fcr DHL, Hermes, DPD, GLS, UPS und Briefe - Paketda",
+      "url": "https://www.paketda.de/paketverfolgung.php"
+    },
+    {
+      "description": "International tracking of your DHL shipment: have your DHL tracking number at hand to track and trace.",
+      "published_at": "CN, 23 thg 8 2026 22:51:00 GMT",
+      "title": "Tracking - DHL - Germany",
+      "url": "https://www.dhl.com/de-en/home/tracking.html"
+    },
+    {
+      "description": "Was bedeutet mein Sendungsstatus? Wie frankiere ich online? Wie empfange ich an der Packstation? G\u00fcnstig, schnell und zuverl\u00e4ssig: Ihr Paketversand mit DHL Paket. Versenden Sie P\u00e4ckchen und Pakete in \u00fcber 220 L\u00e4nder mit dem f\u00fchrenden Paketdienstleister.",
+      "published_at": "CN, 23 thg 8 2026 08:32:00 GMT",
+      "title": "DHL Privatkunden - Paketversand und Paketempfang mit DHL",
+      "url": "https://www.dhl.de/de/privatkunden.html"
+    }
+  ],
+  "route": "EXCHANGE_ALTERNATIVE_INTERFACE",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

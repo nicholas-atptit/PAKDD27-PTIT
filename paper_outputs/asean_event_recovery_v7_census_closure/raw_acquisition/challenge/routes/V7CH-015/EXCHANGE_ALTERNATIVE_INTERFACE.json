@@ -1,0 +1,80 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:44:55.052622+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-015",
+  "final_url": "https://www.bing.com/search?format=rss&q=site%3Aidx.co.id+%22PGEO%22+2025+company+announcement",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "site:idx.co.id \"PGEO\" 2025 company announcement",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-015/EXCHANGE_ALTERNATIVE_INTERFACE.xml",
+  "response_bytes": 5205,
+  "response_sha256": "e2e4c806016f67e4b8b8f2eb9bd1494af37efe89d4fdde8060ac49ace57341d6",
+  "result_count": 10,
+  "results": [
+    {
+      "description": "ICICI Bank, India\u2019s trusted bank, offers personal & business banking services like savings accounts, loans, credit cards, insurance, and investment products.",
+      "published_at": "Th 2, 24 thg 8 2026 01:50:00 GMT",
+      "title": "ICICI Bank - Personal, Business, Corporate and NRI Banking Online",
+      "url": "https://www.icici.bank.in/"
+    },
+    {
+      "description": "New to ICICI Bank Net Banking? Learn how to generate your User ID and login password instantly online. Secure, paperless registration for savings and credit card accounts.",
+      "published_at": "Th 2, 24 thg 8 2026 05:25:00 GMT",
+      "title": "ICICI Bank Net Banking: Login, Register & Manage Account Online",
+      "url": "https://www.icici.bank.in/personal-banking/ways-to-bank/net-banking"
+    },
+    {
+      "description": "An additional feature of \u201cCAPTCHA\u201d has been introduced for ICICI Bank's Net Banking login to ensure a safer banking experience. If you are using an old version of Internet Explorer, please update to the latest version immediately, to enjoy a seamless banking experience.",
+      "published_at": "Th 2, 24 thg 8 2026 04:49:00 GMT",
+      "title": "ICICI Bank - Login to Net Banking",
+      "url": "https://retailnetbanking.icici.bank.in/login-page"
+    },
+    {
+      "description": "Digital Security: https://infinity.icicibank.com has been verified by Entrust. The communication of your private information from any address beginning with \"https\" is encrypted and secured using SSL.",
+      "published_at": "Th 5, 20 thg 8 2026 17:04:00 GMT",
+      "title": "Log in to Internet Banking",
+      "url": "https://infinyty.icici.bank.in/"
+    },
+    {
+      "description": "ICICI Bank Canada is a wholly owned subsidiary of ICICI Bank, whose corporate office is located in Toronto. Established in December 2003, [80] ICICI Bank Canada is a full-service direct bank with assets of about $6.5 billion as of 31 December 2019. [80]",
+      "published_at": "CN, 23 thg 8 2026 23:20:00 GMT",
+      "title": "ICICI Bank - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/ICICI_Bank"
+    },
+    {
+      "description": "Experience seamless mobile banking with ICICI Bank's iMobile Pay app for all your banking needs.",
+      "published_at": "Th 7, 22 thg 8 2026 17:45:00 GMT",
+      "title": "ICICI Bank",
+      "url": "https://mobile.icicibank.com/dl"
+    },
+    {
+      "description": "Open an NRI account with ICICI Bank and access a wide range of banking services including savings, investments, loans, and credit cards. Get competitive interest rates, easy access, etc.",
+      "published_at": "CN, 23 thg 8 2026 14:09:00 GMT",
+      "title": "NRI Banking & Seamless NRI Account Services | ICICI Bank",
+      "url": "https://www.icici.bank.in/nri-banking"
+    },
+    {
+      "description": "Internet banking services from ICICI Bank provides real time access to your account. View your account details, make and receive payments, open fixed and recurring deposits, request a cheque book and lot more.",
+      "published_at": "CN, 23 thg 8 2026 18:48:00 GMT",
+      "title": "Net Banking Services - ICICI Bank",
+      "url": "https://www.icici.bank.in/personal-banking/ways-to-bank/net-banking/online-services"
+    },
+    {
+      "description": "The Page you were looking for is temporarily unavailable. We regret the inconvenience caused. Please follow the below steps and try again- 1) Please clear your cache ...",
+      "published_at": "Th 2, 24 thg 8 2026 05:04:00 GMT",
+      "title": "Global Banking - ICICI Bank",
+      "url": "https://infinity.icicibank.com/corp/AuthenticationController"
+    },
+    {
+      "description": "ICICI Bank loans overdue can now be paid online through the ICICI Bank Portal in 4 easy steps. Log into your net banking account and follow the ...",
+      "published_at": "Th 2, 24 thg 8 2026 01:07:00 GMT",
+      "title": "ICICI Bank - Common Service Platform",
+      "url": "https://service.icicibank.com/"
+    }
+  ],
+  "route": "EXCHANGE_ALTERNATIVE_INTERFACE",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

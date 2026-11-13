@@ -1,0 +1,44 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:45:20.422172+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-068",
+  "final_url": "https://www.bing.com/search?format=rss&q=site%3Aset.or.th+%22TPIPP%22+2025+company+announcement",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "site:set.or.th \"TPIPP\" 2025 company announcement",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-068/EXCHANGE_ALTERNATIVE_INTERFACE.xml",
+  "response_bytes": 2714,
+  "response_sha256": "6a70f4f9f4e4050507010816361cb49b86afebc5a2fd9f4272b2a586a4ad1811",
+  "result_count": 4,
+  "results": [
+    {
+      "description": "\u5358\u8a9e\u3001\u30d5\u30ec\u30fc\u30ba\u3001\u30a6\u30a7\u30d6\u30da\u30fc\u30b8\u3092\u65e5\u672c\u8a9e\u304b\u3089 100 \u4ee5\u4e0a\u306e\u4ed6\u8a00\u8a9e\u306b\u3059\u3050\u306b\u7ffb\u8a33\u3067\u304d\u308b Google \u306e\u7121\u6599\u30b5\u30fc\u30d3\u30b9\u3067\u3059\u3002 \u3044\u304f\u3064\u304b\u306e\u6587\u7ae0\u306b\u306f\u3001\u7537\u5973\u5225\u306e\u7ffb\u8a33\u304c\u3042\u308a\u307e\u3059\u3002\u6587\u7ae0\u3092\u30af\u30ea\u30c3\u30af\u3059\u308b\u3068\u3001\u4ed6\u306e\u7ffb\u8a33\u304c\u8868\u793a\u3055\u308c\u307e\u3059\u3002 \u8a73\u7d30",
+      "published_at": "CN, 23 thg 8 2026 13:12:00 GMT",
+      "title": "Google \u7ffb\u8a33",
+      "url": "https://translate.google.co.jp/"
+    },
+    {
+      "description": "Google \u7ffb\u8a33\u306f\u3001\u30c6\u30ad\u30b9\u30c8\u7ffb\u8a33\u3092\u7c21\u5358\u306b\u884c\u3048\u308b\u4fbf\u5229\u306a\u30c4\u30fc\u30eb\u3067\u3059\u3002\u591a\u8a00\u8a9e\u5bfe\u5fdc\u3067\u3001\u8fc5\u901f\u304b\u3064\u6b63\u78ba\u306a\u7ffb\u8a33\u304c\u53ef\u80fd\u3067\u3059\u3002",
+      "published_at": "CN, 23 thg 8 2026 16:32:00 GMT",
+      "title": "Google \u7ffb\u8a33",
+      "url": "https://translate.google.co.jp/details"
+    },
+    {
+      "description": "Google \u7ffb\u8a33\u306f\u3001\u5358\u8a9e\u3084\u30d5\u30ec\u30fc\u30ba\u3092\u65e5\u672c\u8a9e\u304b\u3089\u4ed6\u8a00\u8a9e\u306b\u8fc5\u901f\u306b\u7ffb\u8a33\u3059\u308b\u7121\u6599\u30b5\u30fc\u30d3\u30b9\u3067\u3059\u3002",
+      "published_at": "CN, 23 thg 8 2026 17:22:00 GMT",
+      "title": "Google \u7ffb\u8a33",
+      "url": "https://translate.google.co.jp/m"
+    },
+    {
+      "description": "User-agent: Mediapartners-Google* Disallow: User-agent: * Disallow: /m? Disallow: /m/? Disallow: /translate Disallow: /translate_a Disallow: /translate_suggestion ...",
+      "published_at": "Th 6, 21 thg 8 2026 21:14:00 GMT",
+      "title": "Google \u7ffb\u8a33",
+      "url": "https://translate.google.co.jp/robots.txt"
+    }
+  ],
+  "route": "EXCHANGE_ALTERNATIVE_INTERFACE",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

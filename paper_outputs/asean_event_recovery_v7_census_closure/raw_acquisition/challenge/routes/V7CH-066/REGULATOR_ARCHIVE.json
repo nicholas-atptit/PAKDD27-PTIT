@@ -1,0 +1,80 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:45:20.405150+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-066",
+  "final_url": "https://www.bing.com/search?format=rss&q=site%3Asec.or.th+%22%22+OR+%22ROBINS%22+2025",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "site:sec.or.th \"\" OR \"ROBINS\" 2025",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-066/REGULATOR_ARCHIVE.xml",
+  "response_bytes": 4916,
+  "response_sha256": "00c3822e446d888207265e5ca9d70521501b03373cf246de3594615b6dbe2d13",
+  "result_count": 10,
+  "results": [
+    {
+      "description": "Nasdaq powers global stock exchanges, market data, indexes, and software for trading, risk, compliance and governance to corporates, banks, and investors.",
+      "published_at": "Th 4, 25 thg 6 2025 09:17:00 GMT",
+      "title": "Nasdaq \u2013 Listings, Market Data & Financial Technology",
+      "url": "https://www.nasdaq.com/"
+    },
+    {
+      "description": "Nasdaq is a global technology company that delivers world-leading platforms that improve the integrity, transparency and liquidity of the global economy. Through our daily work, we power stronger ...",
+      "published_at": "CN, 25 thg 7 2021 20:59:00 GMT",
+      "title": "Careers | Nasdaq",
+      "url": "https://www.nasdaq.com/about/careers"
+    },
+    {
+      "description": "Discover real-time NVIDIA Corporation Common Stock (NVDA) stock prices, quotes, historical data, news, and Insights for informed trading and investment decisions. Stay ahead with Nasdaq.",
+      "published_at": "Th 3, 20 thg 8 2024 21:50:00 GMT",
+      "title": "NVIDIA Corporation Common Stock (NVDA) - Nasdaq",
+      "url": "https://www.nasdaq.com/market-activity/stocks/nvda"
+    },
+    {
+      "description": "Login to Nasdaq Boardvantage \u00ae Easy access to all of your important documents and tasks.",
+      "published_at": "CN, 28 thg 6 2026 21:42:00 GMT",
+      "title": "Login to Nasdaq Boardvantage\u00ae",
+      "url": "https://www.nasdaq.com/solutions/governance/boardvantage/login"
+    },
+    {
+      "description": "The NASDAQ 100 Pre-Market Indicator is up 79.48 to 30,163.98. The total Pre-Market volume is currently 91,410,326 shares traded.The following are the most active stocks for the pre-market session ...",
+      "published_at": "Th 2, 09 thg 12 2024 09:16:00 GMT",
+      "title": "Pre-Market | Nasdaq",
+      "url": "https://www.nasdaq.com/topic/pre-market"
+    },
+    {
+      "description": "My Quotes You have no recently viewed any symbols on Nasdaq.com. Start exploring stocks, mutual funds, ETFs, indexes and cryptocurrency.",
+      "published_at": "Th 5, 23 thg 5 2024 14:53:00 GMT",
+      "title": "My Quotes - Nasdaq",
+      "url": "https://www.nasdaq.com/my-quotes"
+    },
+    {
+      "description": "Discover real-time NASDAQ Composite Index (COMP) share prices, quotes, historical data, news, and Insights for informed trading and investment decisions. Stay ahead with Nasdaq.",
+      "published_at": "CN, 29 thg 6 2025 22:48:00 GMT",
+      "title": "NASDAQ Composite Index (COMP) Historical Data",
+      "url": "https://www.nasdaq.com/market-activity/index/comp/historical"
+    },
+    {
+      "description": "Nasdaq.com\u2019s Dividend History page provides straightforward historical dividends data for stocks. Dividend payout records can be used to gauge the company's long-term performance when analyzing ...",
+      "published_at": "Th 4, 15 thg 11 2023 16:08:00 GMT",
+      "title": "Mercati azionari | Nasdaq",
+      "url": "https://www.nasdaq.com/it/market-activity"
+    },
+    {
+      "description": "Nasdaq Official Closing Price (NOCP), which is derived from the closing auction on Nasdaq, reflects actual sale prices at one of the most liquid times of the day.",
+      "published_at": "CN, 23 thg 8 2026 17:15:00 GMT",
+      "title": "B\u00f6rse-Aktienaktivit\u00e4t | Nasdaq",
+      "url": "https://www.nasdaq.com/de/market-activity"
+    },
+    {
+      "description": "Since 2013, Nasdaq Bangalore has been at the forefront of cutting-edge technological innovation. Together with our teams in Chennai, Mumbai, and Pune, we will continue to create a significant ...",
+      "published_at": "Th 2, 20 thg 7 2026 09:13:00 GMT",
+      "title": "Bangalore Career Opportunities | Nasdaq",
+      "url": "https://www.nasdaq.com/about/careers/bangalore"
+    }
+  ],
+  "route": "REGULATOR_ARCHIVE",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

@@ -1,0 +1,9 @@
+{
+  "at_utc": "2026-11-02T14:04:33.536692+00:00",
+  "status": "E4_REMEDIATION_COMPLETE_WITH_BOUNDED_SCIENTIFIC_DEPENDENCIES",
+  "condition_rows": 17,
+  "underlying_comparisons": 215,
+  "test_pass": true,
+  "source_artifacts": 113,
+  "original_source_artifacts": 112
+}

@@ -1,0 +1,239 @@
+{
+  "audit": "image_only_verification",
+  "date": "2026-11-12",
+  "method": {
+    "rendering": "pypdfium2, 190 dpi full page + targeted 600-800 dpi crops for ambiguous handwritten fields",
+    "reading": "direct visual inspection of every rendered page by a vision model, with high-resolution re-crops for every disputed digit",
+    "not_relied_upon": [
+      "OCR text layer (empty or unusable for all 12 image-only documents)",
+      "filenames",
+      "PDF metadata (title/author/producer fields not treated as evidence)",
+      "automated classification or headline token matching"
+    ],
+    "hash_verification": "SHA-256 recomputed for all 10 documents before reading; 10/10 matched the declared lineage hash",
+    "pages_rendered": 36
+  },
+  "documents": [
+    {
+      "ticker": "TPIPL",
+      "event_id": "V9EVT-90d9a1f3e0fffeb4ab532096",
+      "packet": "HA-0204",
+      "pages": 1,
+      "document_ref": "Thor Hor 027/2568",
+      "document_date": "2025-12-22",
+      "court_case": "Civil Case Sor Wor. 5/2559 (Red Case Sor Wor. 5/2562)",
+      "judgment": "Supreme Court Judgment 3711/2568, read 17 Dec 2025",
+      "amounts_seen": "THB 1,498,082,820 principal; 12,484,023.50 metric tons; THB 100,000 attorney fee; provision THB 479 million across five cases, 47.9 million tons",
+      "impact_statement": "no impact on the Company's normal operations or financial position",
+      "identity": "VERIFIED",
+      "date_matches_registry": true,
+      "registry_amount_matches": "NOT_COMPARABLE_REGISTRY_ANCHORS_ON_CASE_AND_PRINCIPAL",
+      "contradictions": [
+        {
+          "field": "lineage_facts provision scope",
+          "registry_value": "'references prior court decisions and existing 2025 provisions for three disputes'",
+          "source_value": "the letter states provisions were recorded for FIVE cases (including the one reported), total ~47.9 million metric tons, ~THB 479 million",
+          "class": "DESCRIPTIVE_COUNT_DISCREPANCY",
+          "materiality": "very low - an annotation about provision scope; no reported statistic depends on it",
+          "verification": "clause read directly at 190dpi: 'provision for litigation in connection with mining-related legal disputes, totaling five cases (including the disputes referred to above)'"
+        }
+      ],
+      "notes": "Registry lineage_facts cite principal THB1,498,082,820 - matches. Registry says provisions for THREE disputes; the letter says five cases. Minor descriptive discrepancy in count of provisioned cases."
+    },
+    {
+      "ticker": "TPIPL",
+      "event_id": "V9EVT-a03ba2e4a20f294ba32aa4e8",
+      "packet": "HA-0010",
+      "pages": 1,
+      "document_ref": "Thor Hor 016/2568",
+      "document_date": "2025-06-26",
+      "court_case": "Civil Black Case Sor Wor. 2/2561 (Red Case Sor Wor. 1/2563)",
+      "judgment": "Supreme Court Judgment 1328/2568, read 24 June 2025",
+      "amounts_seen": "THB 62,289,990; 249,159.96 metric tons shale",
+      "impact_statement": "no material impact on the Company's normal operations or financial position",
+      "identity": "VERIFIED",
+      "date_matches_registry": true,
+      "registry_amount_matches": false,
+      "contradictions": [
+        {
+          "field": "lineage_facts mineral value",
+          "registry_value": "mineral value THB62,289,900",
+          "source_value": "Baht 62,289,990",
+          "class": "DIGIT_TRANSPOSITION_IN_REGISTRY",
+          "materiality": "low - no reported statistic derives from this figure; the MRL is computed from price data only",
+          "verification": "confirmed at 190dpi and re-read from a cropped high-resolution render; the source reads 62,289,990 and the words spell 'sixty two million two hundred eighty nine thousand nine hundred ninety'"
+        }
+      ],
+      "notes": "Case number, judgment number, dates and the no-material-impact statement all match the registry."
+    },
+    {
+      "ticker": "TPIPL",
+      "event_id": "V9EVT-5928ab7bdb9fd4c1aa8cfada",
+      "packet": "HA-0044",
+      "pages": 2,
+      "document_ref": "Thor Hor 021/2568",
+      "document_date": "2025-08-21",
+      "court_case": "Civil Case Sor Wor. 1/2560 (Red Case Sor Wor. 6/2562)",
+      "judgment": "Supreme Court Judgment 1830/2568, read 19 Aug 2025",
+      "amounts_seen": "THB 305,139,955 principal; THB 40,000 attorney fee",
+      "impact_statement": "no material impact on the Company's normal operations or financial position (page 2)",
+      "identity": "VERIFIED",
+      "date_matches_registry": true,
+      "registry_amount_matches": true,
+      "contradictions": [],
+      "notes": "Registry lineage_facts state THB305,139,955 - matches exactly. Confirms the registry's own note that this is distinct from Sor Wor 4/2559 and 6/2559 reported the same day."
+    },
+    {
+      "ticker": "TPIPL",
+      "event_id": "V9EVT-770f8f78b970ccbd1b6f6fb6",
+      "packet": "HA-0190",
+      "pages": 2,
+      "document_ref": "Thor Hor 022/2568",
+      "document_date": "2025-08-21",
+      "court_case": "Civil Case Sor Wor. 4/2559 (Red 7/2562) AND Civil Case Sor Wor. 6/2559 (Red 8/2562) - two cases in one letter",
+      "judgment": "Supreme Court Judgments 1329-1330/2568, read 19 Aug 2025",
+      "amounts_seen": "Case 1: THB 3,782,684,911.20 and 31,522,374.26 tons; Case 2: THB 293,748,811.20 and 2,447,906.76 tons; attorney fees THB 200,000",
+      "impact_statement": "no material impact on the Company's normal operations or financial position (page 2)",
+      "identity": "VERIFIED",
+      "date_matches_registry": true,
+      "registry_amount_matches": "NOT_SPECIFIED_IN_REGISTRY",
+      "contradictions": [],
+      "notes": "The registry does not carry amounts for this event. Critically, this letter covers TWO civil cases in one notification with a combined judgment range 1329-1330/2568. This is a genuine second event distinct from HA-0044, BUT it also means the 'unit' question is sharper than previously recorded: HA-0190 itself bundles two cases into one event record, so the cohort is heterogeneous in event granularity (one case in HA-0044, two cases in HA-0190), in addition to the two rows sharing one price path."
+    },
+    {
+      "ticker": "CII",
+      "event_id": "P2A32VN-dedcd74a9000afbb05573dc8",
+      "packet": "HA-0050",
+      "pages": 12,
+      "document_ref": "660/2024/CV-CII",
+      "document_date": "2024-08-14",
+      "subject": "Public tender offer notice for NBB shares",
+      "offer_terms": "5,000,000 NBB shares at VND 25,488; subscription 19 Aug - 1 Oct 2024; tender agent Viet Thanh Securities (VTS)",
+      "ownership_before": "CII alone 54,618,432 = 54.53%; CII + related persons 54,637,632 = 54.55% of 100,159,795",
+      "ownership_after": "CII alone 59,618,432 = 59.52%; CII + related persons 59,637,632 = 59.54%",
+      "board_resolution": "94/NQ-HDQT (NK 2022-2027) dated 18 July 2024",
+      "disclosure_role": "INITIAL_DISCLOSURE (confirmed: THONG BAO CHAO MUA CONG KHAI - an offer notice, not a result report). Section XII shows the offer could only begin after written UBCKNN approval, so at filing approval was a FUTURE condition: this is a registration-stage notice, not an approval.",
+      "identity": "VERIFIED",
+      "date_matches_registry": true,
+      "registry_amount_matches": true,
+      "contradictions": [],
+      "notes": "FALSE POSITIVE CORRECTED. An initial read of Section V/VII appeared to contradict the registry (source 54.55%/59.54% vs registry 54.53%/59.52%). Reading Section IV on page 7 resolved it: the document reports BOTH bases. CII ALONE holds 54,618,432 = 54.53% and would hold 59,618,432 = 59.52% after the offer; adding related persons (19,200 shares) gives 54.55% -> 59.54%. The registry's 'CII already holds 54.53% directly, increasing to 59.52%' is therefore CORRECT and uses the CII-alone basis consistently. Arithmetic verified: 54618432/100159795 = 54.53%, 59618432/100159795 = 59.52%. No discrepancy exists. Recorded because accepting the first read would have produced a false finding against an accurate registry."
+    },
+    {
+      "ticker": "HAG",
+      "event_id": "P2A32VN-c7fff9a64ecd0c7458bfac5c",
+      "packet": "HA-0004",
+      "pages": 4,
+      "document_ref": "33/24/CBTT-HAGL (cover); decision 3495/QD-XPHC-KG",
+      "document_date": "cover 2024-12-29; decision 2024-12-25; received 2024-12-28",
+      "authority": "Gia Lai Provincial Tax Department",
+      "amounts_seen": "fine VND 159,049,196; additional tax VND 721,995,983; late payment VND 92,845,018; carried-forward loss VND 1,685,842,939,403",
+      "identity": "VERIFIED",
+      "date_matches_registry": false,
+      "registry_amount_matches": true,
+      "contradictions": [
+        {
+          "field": "lineage_facts decision date",
+          "registry_value": "tax Decision 3495/QD-XPHC-KG dated 23 December 2024, received on 28 December",
+          "source_value": "the decision itself is dated 25 December 2024 (Gia Lai, ngay 25 thang 12 nam 2024); the company received it 28 Dec and disclosed 29 Dec",
+          "class": "DATE_DISCREPANCY",
+          "materiality": "low - the effective_session is driven by the disclosure date, not the decision date; but the registry records a wrong document date",
+          "verification": "read at 190dpi, then re-read on a 600dpi binarised header crop, then confirmed on a third independent read of the full page; all three gave 25 December 2024"
+        }
+      ],
+      "notes": "All three monetary amounts match the registry exactly. The cover letter references the decision without restating amounts, so the amounts were verified from the attached decision pages, not the cover."
+    },
+    {
+      "ticker": "KBC",
+      "event_id": "P2A32VN-6d8a9894f16cb4cf8d7ff665",
+      "packet": "HA-0015",
+      "pages": 6,
+      "document_ref": "2012.1/2024/KBC-CK (cover); decision 4763/QD-XPHC",
+      "document_date": "2024-12-20 (cover and decision)",
+      "authority": "Bac Ninh Provincial Tax Department",
+      "amounts_seen": "fine VND 91,734,245; additional CIT VND 71,171,227; late payment VND 29,016,509; VAT credit reduction VND 2,564,213,925; loss reduction VND 2,819,534,882; remaining carried loss VND 319,920,107,171",
+      "identity": "VERIFIED",
+      "date_matches_registry": true,
+      "registry_amount_matches": "PARTIAL",
+      "contradictions": [
+        {
+          "field": "lineage_facts loss figure",
+          "registry_value": "'carried loss reduction VND319,920,107,171'",
+          "source_value": "VND 319,920,107,171 is the REMAINING carried-forward loss for 2022 AFTER the adjustment; the loss REDUCTION is VND 2,819,534,882",
+          "class": "FIELD_SEMANTICS_ERROR_IN_REGISTRY",
+          "materiality": "low for computation, moderate for descriptive accuracy - the registry conflates the post-adjustment balance with the adjustment amount",
+          "verification": "read on a compressed full page; the two figures are in adjacent clauses and are unambiguous"
+        }
+      ],
+      "notes": "Fine 91,734,245, additional CIT 71,171,227 and late payment 29,016,509 all match the registry exactly. VAT credit reduction 2,564,213,925 matches."
+    },
+    {
+      "ticker": "DHG",
+      "event_id": "P2A32VN-e9ef6e19e3ceb8021385f011",
+      "packet": "HA-0276",
+      "pages": 5,
+      "document_ref": "139.1/DHG-FN (cover); decision 2207/QD-XPHC",
+      "document_date": "cover 2024-12-04; decision 2024-12-03",
+      "authority": "Can Tho City Tax Department",
+      "amounts_seen": "total recovered tax plus fine VND 434,855,798; fine components 842,963 (VAT) and 71,633,003 (PIT); underpaid VAT 4,214,814; underpaid PIT 358,165,018",
+      "identity": "VERIFIED",
+      "date_matches_registry": true,
+      "registry_amount_matches": true,
+      "contradictions": [],
+      "notes": "An intermediate low-resolution read suggested the decision number was 220 or 920 dated 05/04/2024. A targeted 600dpi crop resolved it unambiguously as 2207/QD-XPHC dated 03/12/2024, which matches the registry. This is recorded because the low-resolution misread is exactly the class of error the audit is supposed to avoid, and it was caught by re-rendering rather than accepted."
+    },
+    {
+      "ticker": "KBANK",
+      "event_id": "V9EVT-5ba2b7d57995be18d7a2e037",
+      "packet": "HA-0102",
+      "pages": 2,
+      "document_ref": "ST. 0018/2024",
+      "document_date": "2024-12-02",
+      "transaction": "KIV (100% owned by KBank) to enter a Share Purchase Agreement to become major shareholder of T2P Holdings companies",
+      "ownership": "KIV holds 50.16% of T2PH; T2P and Lendnovate 100% through T2PH; DeepBLOK 100% through T2P",
+      "stage": "MANAGEMENT COMMITTEE APPROVED entry into the SPA; the letter does NOT state the SPA was signed or the acquisition completed",
+      "bot_approval": "Bank of Thailand already approved inclusion in the KBANK financial conglomerate",
+      "identity": "VERIFIED",
+      "date_matches_registry": true,
+      "registry_amount_matches": true,
+      "contradictions": [],
+      "notes": "Registry realization_status = MAJORITY_CONTROL_ACQUISITION_ANNOUNCEMENT and underlying_event_validity = UNRESOLVED. Both are correct and conservative: this document records an approval to enter an agreement, which is a commitment stage, not a completed acquisition. The registry's unresolved_dependencies already flags exact execution/closing timing."
+    },
+    {
+      "ticker": "KBANK",
+      "event_id": "V9EVT-68f8e0b4d3b15a27615b699b",
+      "packet": "HA-0214",
+      "pages": 1,
+      "document_ref": "ST. 0024/2025",
+      "document_date": "2025-10-15",
+      "transaction": "Share subscription agreement for Atome (Thailand) Company Limited entered into on 15 October 2025; KBank indirectly holds 50 percent plus 1 share via KIV",
+      "bot_approval": "Bank of Thailand approval 15 May 2025 (earlier, and correctly NOT used as the event date)",
+      "identity": "VERIFIED",
+      "date_matches_registry": true,
+      "registry_amount_matches": true,
+      "contradictions": [],
+      "notes": "Registry realization_status = SIGNED_MAJORITY_CONTROL_ACQUISITION - correct, the agreement is stated as entered into, not completed. The registry's note that BOT approval on 15 May was regulatory approval and not the agreement date is confirmed by the source."
+    }
+  ],
+  "summary": {
+    "documents_read": 10,
+    "pages_read": 36,
+    "hash_verified": "10/10",
+    "identity_verified_against_registry": 10,
+    "identity_contradicted": 0,
+    "with_at_least_one_registry_discrepancy": 4,
+    "discrepancy_classes": {
+      "DIGIT_TRANSPOSITION_IN_REGISTRY": 1,
+      "DATE_DISCREPANCY": 1,
+      "FIELD_SEMANTICS_ERROR_IN_REGISTRY": 1,
+      "DESCRIPTIVE_COUNT_DISCREPANCY": 1
+    },
+    "materiality_of_discrepancies": "All discrepancies are descriptive/registry-annotation errors. None changes a reported statistic, because every reported outcome is computed from the price panel and none of these annotation fields enters the estimand.",
+    "closed_by_this_audit": 10,
+    "still_open_after_this_audit": 0,
+    "evidence_upgrade": "10 events move from RETAINED_COMPARABILITY_POLICY_SOURCE_IMAGE_ONLY (unread) to SOURCE_RERENDERED_VERIFIED (identity and classification confirmed against the document).",
+    "false_positives_caught_and_withdrawn": 2,
+    "false_positive_detail": "CII ownership: apparent 54.55/59.54 vs registry 54.53/59.52 was a basis difference (CII alone vs CII+related), resolved in the registry's favour by Section IV. DHG decision number/date: an intermediate low-resolution read gave 220 or 920 dated 05/04/2024; a 600dpi crop resolved it to 2207 dated 03/12/2024, matching the registry.",
+    "total_discrepancies": 4
+  }
+}

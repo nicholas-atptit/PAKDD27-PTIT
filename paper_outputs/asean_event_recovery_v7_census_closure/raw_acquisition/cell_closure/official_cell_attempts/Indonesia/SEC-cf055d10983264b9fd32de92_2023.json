@@ -1,0 +1,432 @@
+{
+  "access_control_bypass_used": false,
+  "acquisition_method": "OFFICIAL_IDX_CANONICAL_MIRROR_EXACT_GAP_QUERY",
+  "archive_pages_inspected": 1,
+  "attempt_timestamp": "2026-08-24T05:29:55.377299+00:00",
+  "closure_evidence": "NONTERMINAL_EXACT_GAP_ATTEMPT;NO_COMPLETE_ENUMERATION_EVIDENCE",
+  "date_range_observed_end": "2023-08-24",
+  "date_range_observed_start": "2023-01-01",
+  "final_url": "https://block.idx.id/primary/NewsAnnouncement/GetAllAnnouncement?keywords=PGEO&pageNumber=1&pageSize=1000&dateFrom=20230101&dateTo=20230824&lang=en",
+  "http_access_result": "HTTP_200",
+  "http_status": 200,
+  "market": "Indonesia",
+  "notes": "Old-window IDX response cannot establish full archive enumeration.",
+  "ontology_filter_applied": false,
+  "primary_status_after": "PARTIAL",
+  "primary_status_before": "PARTIAL",
+  "provider_declared_total": 10,
+  "records_retrieved": 10,
+  "request_error": "",
+  "request_params": {
+    "dateFrom": "20230101",
+    "dateTo": "20230824",
+    "keywords": "PGEO",
+    "lang": "en",
+    "pageNumber": 1,
+    "pageSize": 1000
+  },
+  "request_url": "https://block.idx.id/primary/NewsAnnouncement/GetAllAnnouncement",
+  "response_bytes": 22327,
+  "response_headers": {
+    "Age": "0",
+    "CF-RAY": "a2fff6553cc24fc8-HKG",
+    "Cache-Control": "public, max-age=300",
+    "Connection": "keep-alive",
+    "Content-Encoding": "gzip",
+    "Content-Type": "application/json; charset=utf-8",
+    "Date": "Mon, 24 Aug 2026 05:29:57 GMT",
+    "Expires": "-1",
+    "Permissions-Policy": "geolocation=(), camera=(), microphone=()",
+    "Referrer-Policy": "strict-origin-when-cross-origin",
+    "Server": "cloudflare",
+    "Set-Cookie": "EGRUM_BTM=c24eca2d-0ff6-4381-808f-bcbaba986776#~#1.B.11||0; path=/; secure, __cf_bm=xQXCrALcvuPFt.DD9RRSC1WZEuFuT1vALqFKM4Txp54-1787549397.3135378-1.0.1.1-Dh_j_hJJ1C6axdOAEszedGxlQ9lDil4U6TXIAkLJffe.OGrtj4qmqOI_saGX8WiSirKmc8QXJCFwbzkqoSFmeJptVh30HQlT3bC3WrwgLqIGUmzYNFeCVEvoPb.uFw0u; HttpOnly; SameSite=None; Secure; Path=/; Domain=idx.id; Expires=Mon, 24 Aug 2026 05:59:57 GMT",
+    "Strict-Transport-Security": "max-age=63072000; includeSubDomains; preload, max-age=31536000; includeSubDomains; preload",
+    "Transfer-Encoding": "chunked",
+    "X-Cache": "MISS",
+    "X-Cache-Hits": "0",
+    "X-Content-Type-Options": "nosniff, nosniff",
+    "X-Frame-Options": "SAMEORIGIN, SAMEORIGIN",
+    "X-Permitted-Cross-Domain-Policies": "strict-origin-when-cross-origin;",
+    "X-Served-By": "app2",
+    "X-XSS-Protection": "0",
+    "cf-cache-status": "DYNAMIC"
+  },
+  "response_json": {
+    "ItemCount": 10,
+    "Items": [
+      {
+        "AnnouncementNo": "545/PGE500/2023-S0",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/d8e8e9ed56_782be853d6.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230821_PGEO_Laporan Informasi dan Fakta Material_31382624.pdf",
+            "PDFFilename": "d8e8e9ed56_782be853d6.pdf"
+          }
+        ],
+        "Code": "PGEO                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230821164757-545/PGE500/2023-S0_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31382624-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "{\"JMSXGroupID\":\"f-31382624-0\",\"PDFFilename\":\"d8e8e9ed56_782be853d6.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/d8e8e9ed56_782be853d6.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230821_PGEO_Laporan Informasi dan Fakta Material_31382624.pdf\"}",
+        "Perihal": null,
+        "PublishDate": "2023-08-21T16:47:57",
+        "Title": "Material Information or Facts Report Signing of Memorandum of Understanding (MoU) PT Pertamina Geothermal Energy Tbk and Africa Geothermal International No. 1 Limited (AGIL No. 1)"
+      },
+      {
+        "AnnouncementNo": "543/PGE500/2022-S0",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/ee997f1f7b_9318dc660c.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230818_PGEO_Laporan Informasi dan Fakta Material_31372255.pdf",
+            "PDFFilename": "ee997f1f7b_9318dc660c.pdf"
+          }
+        ],
+        "Code": "PGEO                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230818164119-543/PGE500/2022-S0_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31372255-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "{\"JMSXGroupID\":\"f-31372255-0\",\"PDFFilename\":\"ee997f1f7b_9318dc660c.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/ee997f1f7b_9318dc660c.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230818_PGEO_Laporan Informasi dan Fakta Material_31372255.pdf\"}",
+        "Perihal": null,
+        "PublishDate": "2023-08-18T16:41:19",
+        "Title": "Material Information or Facts Report PT Pertamina Geothermal Energy Ready to Expand Business Globally"
+      },
+      {
+        "AnnouncementNo": "532/PGE500/2023-S0",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/d7f10e408a_e07be52bf8.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230808_PGEO_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31359049.pdf",
+            "PDFFilename": "d7f10e408a_e07be52bf8.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/38a5ef3f1f_5b0d191d55.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230808_PGEO_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31359049_lamp3.pdf",
+            "PDFFilename": "38a5ef3f1f_5b0d191d55.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/ece13eeeec_1448a39610.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230808_PGEO_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31359049_lamp1.pdf",
+            "PDFFilename": "ece13eeeec_1448a39610.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/d385dc4703_a24fe23730.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230808_PGEO_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31359049_lamp2.pdf",
+            "PDFFilename": "d385dc4703_a24fe23730.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/f8b5143150_d28a28c1e1.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230808_PGEO_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31359049_lamp5.pdf",
+            "PDFFilename": "f8b5143150_d28a28c1e1.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/271b3d31c9_08cceec73a.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230808_PGEO_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31359049_lamp4.pdf",
+            "PDFFilename": "271b3d31c9_08cceec73a.pdf"
+          }
+        ],
+        "Code": "PGEO                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230809191814-532/PGE500/2023-S0_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31359049-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31359049-0\",\"PDFFilename\":\"38a5ef3f1f_5b0d191d55.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/38a5ef3f1f_5b0d191d55.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230808_PGEO_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31359049_lamp3.pdf\"},{\"JMSXGroupID\":\"f-31359049-0\",\"PDFFilename\":\"ece13eeeec_1448a39610.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/ece13eeeec_1448a39610.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230808_PGEO_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31359049_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31359049-0\",\"PDFFilename\":\"d385dc4703_a24fe23730.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/d385dc4703_a24fe23730.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230808_PGEO_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31359049_lamp2.pdf\"},{\"JMSXGroupID\":\"f-31359049-0\",\"PDFFilename\":\"f8b5143150_d28a28c1e1.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/f8b5143150_d28a28c1e1.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230808_PGEO_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31359049_lamp5.pdf\"},{\"JMSXGroupID\":\"f-31359049-0\",\"PDFFilename\":\"271b3d31c9_08cceec73a.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/271b3d31c9_08cceec73a.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230808_PGEO_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31359049_lamp4.pdf\"},{\"JMSXGroupID\":\"f-31359049-0\",\"PDFFilename\":\"d7f10e408a_e07be52bf8.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/d7f10e408a_e07be52bf8.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230808_PGEO_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31359049.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-08-09T19:18:14",
+        "Title": "Monthly Report of Securities Holders Registration"
+      },
+      {
+        "AnnouncementNo": "516/PGE500/2023-S0",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/eeee7eacfd_1f32bd17b0.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230727_PGEO_Laporan Informasi dan Fakta Material_31354654.pdf",
+            "PDFFilename": "eeee7eacfd_1f32bd17b0.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/4742f13534_6e4757eefa.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230727_PGEO_Laporan Informasi dan Fakta Material_31354654_lamp1.pdf",
+            "PDFFilename": "4742f13534_6e4757eefa.pdf"
+          }
+        ],
+        "Code": "PGEO                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230727084102-516/PGE500/2023-S0_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31354654-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31354654-0\",\"PDFFilename\":\"eeee7eacfd_1f32bd17b0.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/eeee7eacfd_1f32bd17b0.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230727_PGEO_Laporan Informasi dan Fakta Material_31354654.pdf\"},{\"JMSXGroupID\":\"f-31354654-0\",\"PDFFilename\":\"4742f13534_6e4757eefa.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/4742f13534_6e4757eefa.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230727_PGEO_Laporan Informasi dan Fakta Material_31354654_lamp1.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-07-27T08:41:02",
+        "Title": "Material Information or Facts Report Material Information or Facts Report Information Report or Material Facts of the Company Organized Analyst Meeting Performance 1st Semester 2023"
+      },
+      {
+        "AnnouncementNo": "486/PGE500/2023-S0",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/3c629fa993_7f425dec34.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230707_PGEO_Laporan Penggunaan Dana Hasil Penawaran Umum_31339211.pdf",
+            "PDFFilename": "3c629fa993_7f425dec34.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/90cd2f4544_79581191db.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230707_PGEO_Laporan Penggunaan Dana Hasil Penawaran Umum_31339211_lamp1.pdf",
+            "PDFFilename": "90cd2f4544_79581191db.pdf"
+          }
+        ],
+        "Code": "PGEO                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230714174323-486/PGE500/2023-S0_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31339211-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31339211-0\",\"PDFFilename\":\"90cd2f4544_79581191db.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/90cd2f4544_79581191db.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230707_PGEO_Laporan Penggunaan Dana Hasil Penawaran Umum_31339211_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31339211-0\",\"PDFFilename\":\"3c629fa993_7f425dec34.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/3c629fa993_7f425dec34.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230707_PGEO_Laporan Penggunaan Dana Hasil Penawaran Umum_31339211.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-07-14T17:43:23",
+        "Title": "Report of Use of Fund from The Public Offering"
+      },
+      {
+        "AnnouncementNo": "490/PGE500/2023-S0",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/5935130711_9e947d2fba.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230714_PGEO_Laporan Informasi dan Fakta Material_31341615.pdf",
+            "PDFFilename": "5935130711_9e947d2fba.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/63dd350b7e_9663a385e7.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230714_PGEO_Laporan Informasi dan Fakta Material_31341615_lamp1.pdf",
+            "PDFFilename": "63dd350b7e_9663a385e7.pdf"
+          }
+        ],
+        "Code": "PGEO                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230714030413-490/PGE500/2023-S0_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31341615-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31341615-0\",\"PDFFilename\":\"63dd350b7e_9663a385e7.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/63dd350b7e_9663a385e7.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230714_PGEO_Laporan Informasi dan Fakta Material_31341615_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31341615-0\",\"PDFFilename\":\"5935130711_9e947d2fba.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/5935130711_9e947d2fba.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230714_PGEO_Laporan Informasi dan Fakta Material_31341615.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-07-14T03:04:13",
+        "Title": "Material Information or Facts Report Report on Material Information or Material Facts PT Pertamina Geothermal Energy Tbk (PGE) Signs Joint Study Agreement (JSA) with PT Schlumberger Geophysics Nusantara"
+      },
+      {
+        "AnnouncementNo": "489/PGE500/2023-S0",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/8917821c4e_ca896916a9.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230712_PGEO_Laporan Informasi dan Fakta Material_31341164.pdf",
+            "PDFFilename": "8917821c4e_ca896916a9.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/598849d4ed_b13721a8d3.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230712_PGEO_Laporan Informasi dan Fakta Material_31341164_lamp1.pdf",
+            "PDFFilename": "598849d4ed_b13721a8d3.pdf"
+          }
+        ],
+        "Code": "PGEO                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230712183656-489/PGE500/2023-S0_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31341164-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31341164-0\",\"PDFFilename\":\"598849d4ed_b13721a8d3.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/598849d4ed_b13721a8d3.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230712_PGEO_Laporan Informasi dan Fakta Material_31341164_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31341164-0\",\"PDFFilename\":\"8917821c4e_ca896916a9.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/8917821c4e_ca896916a9.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230712_PGEO_Laporan Informasi dan Fakta Material_31341164.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-07-12T18:36:56",
+        "Title": "Material Information or Facts Report Report on Material Information or Facts PT Pertamina Geothermal Energy (PGE) Signs Memorandum of Understanding (MoU) with KS Orka Renewables Pte.,Ltd..,"
+      },
+      {
+        "AnnouncementNo": "488/PGE500/2023-S0",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/e9b05693d0_90606463a2.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230712_PGEO_Laporan Informasi dan Fakta Material_31341162.pdf",
+            "PDFFilename": "e9b05693d0_90606463a2.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/d68d70708b_c9a1c89009.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230712_PGEO_Laporan Informasi dan Fakta Material_31341162_lamp1.pdf",
+            "PDFFilename": "d68d70708b_c9a1c89009.pdf"
+          }
+        ],
+        "Code": "PGEO                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230712182719-488/PGE500/2023-S0_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31341162-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31341162-0\",\"PDFFilename\":\"d68d70708b_c9a1c89009.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/d68d70708b_c9a1c89009.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230712_PGEO_Laporan Informasi dan Fakta Material_31341162_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31341162-0\",\"PDFFilename\":\"e9b05693d0_90606463a2.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/e9b05693d0_90606463a2.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230712_PGEO_Laporan Informasi dan Fakta Material_31341162.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-07-12T18:27:19",
+        "Title": "Material Information or Facts Report Report on Material Information or Facts PT Pertamina Geothermal Energy (PGE) Signs Joint Study Agreement (JSA) with Chevron New Energies International Pte. Ltd."
+      },
+      {
+        "AnnouncementNo": "487/PGE500/2023-S0",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/363dee4ef5_debcf7f87a.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230712_PGEO_Laporan Informasi dan Fakta Material_31341157.pdf",
+            "PDFFilename": "363dee4ef5_debcf7f87a.pdf"
+          }
+        ],
+        "Code": "PGEO                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230712181558-487/PGE500/2023-S0_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31341157-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "{\"JMSXGroupID\":\"f-31341157-0\",\"PDFFilename\":\"363dee4ef5_debcf7f87a.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/363dee4ef5_debcf7f87a.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230712_PGEO_Laporan Informasi dan Fakta Material_31341157.pdf\"}",
+        "Perihal": null,
+        "PublishDate": "2023-07-12T18:15:58",
+        "Title": "Material Information or Facts Report Report on Material Information or Facts PT Pertamina Geothermal Energy (PGE) Signs Head of Agreement (HoA) with PT Pembangunan Aceh (Perseroda)"
+      },
+      {
+        "AnnouncementNo": "484/PGE500/2023-S0",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/fcdd9ca809_5ca0592f88.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230707_PGEO_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31339191.pdf",
+            "PDFFilename": "fcdd9ca809_5ca0592f88.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/11c4079643_9e03d55eda.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230707_PGEO_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31339191_lamp1.pdf",
+            "PDFFilename": "11c4079643_9e03d55eda.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/b7b25693f1_e7952e0669.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230707_PGEO_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31339191_lamp2.pdf",
+            "PDFFilename": "b7b25693f1_e7952e0669.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/14ae57095e_4e6f087875.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230707_PGEO_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31339191_lamp4.pdf",
+            "PDFFilename": "14ae57095e_4e6f087875.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/ab0c98a524_3bc0efe5af.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230707_PGEO_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31339191_lamp5.pdf",
+            "PDFFilename": "ab0c98a524_3bc0efe5af.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/d5d39652c2_a17250ec9f.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230707_PGEO_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31339191_lamp3.pdf",
+            "PDFFilename": "d5d39652c2_a17250ec9f.pdf"
+          }
+        ],
+        "Code": "PGEO                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230707192715-484/PGE500/2023-S0_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31339191-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31339191-0\",\"PDFFilename\":\"11c4079643_9e03d55eda.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/11c4079643_9e03d55eda.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230707_PGEO_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31339191_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31339191-0\",\"PDFFilename\":\"b7b25693f1_e7952e0669.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/b7b25693f1_e7952e0669.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230707_PGEO_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31339191_lamp2.pdf\"},{\"JMSXGroupID\":\"f-31339191-0\",\"PDFFilename\":\"14ae57095e_4e6f087875.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/14ae57095e_4e6f087875.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230707_PGEO_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31339191_lamp4.pdf\"},{\"JMSXGroupID\":\"f-31339191-0\",\"PDFFilename\":\"ab0c98a524_3bc0efe5af.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/ab0c98a524_3bc0efe5af.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230707_PGEO_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31339191_lamp5.pdf\"},{\"JMSXGroupID\":\"f-31339191-0\",\"PDFFilename\":\"d5d39652c2_a17250ec9f.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/d5d39652c2_a17250ec9f.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230707_PGEO_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31339191_lamp3.pdf\"},{\"JMSXGroupID\":\"f-31339191-0\",\"PDFFilename\":\"fcdd9ca809_5ca0592f88.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/fcdd9ca809_5ca0592f88.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230707_PGEO_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31339191.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-07-07T19:27:15",
+        "Title": "Monthly Report of Securities Holders Registration"
+      }
+    ],
+    "PageCount": 1,
+    "PageNumber": 1,
+    "PageSize": 1000
+  },
+  "response_sha256": "4920bf915c0503aabc4372551b862ab6a7c94d0b05dbba0d477e22ccebf7f6e4",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CELL_CLOSURE_CAPTURE_1.0",
+  "secondary_diagnostic_flags": "ARCHIVE_TRUNCATION;HISTORICAL_EXPORT_REQUIRED",
+  "security_id": "SEC-cf055d10983264b9fd32de92",
+  "source": "IDX",
+  "source_type": "TIER_1_EXCHANGE",
+  "structurally_unresolved": true,
+  "ticker": "PGEO",
+  "warm_http_status": null,
+  "year": 2023
+}

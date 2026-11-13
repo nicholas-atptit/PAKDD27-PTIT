@@ -1,0 +1,83 @@
+taxonomy_id: ASEAN_EVENT_TAXONOMY_V3
+version: 3.0.0
+locked_at_utc: "2026-08-24T00:00:00+00:00"
+price_information_prohibited: true
+categories:
+  EARNINGS:
+    keywords: [financial results, earnings, net profit, net loss, quarterly results, annual results, financial statements]
+    default_materiality: POTENTIALLY_MATERIAL
+  GUIDANCE:
+    keywords: [guidance, profit warning, earnings forecast, outlook, forecast revision]
+    default_materiality: MATERIAL
+  DIVIDEND_DISTRIBUTION:
+    keywords: [dividend, distribution, dividend payment, dividend reinvestment]
+    default_materiality: ROUTINE
+  CAPITAL_ACTION:
+    keywords: [share repurchase, share buyback, buy-back, stock split, reverse split, bonus issue, capital reduction, share consolidation]
+    default_materiality: POTENTIALLY_MATERIAL
+  EQUITY_ISSUANCE:
+    keywords: [rights issue, issue of shares, issuance of shares, private placement, share offering, new issue of securities]
+    default_materiality: POTENTIALLY_MATERIAL
+  DEBT_FINANCING:
+    keywords: [debenture, bond, notes issuance, loan agreement, debt financing, credit agreement]
+    default_materiality: POTENTIALLY_MATERIAL
+  M_AND_A:
+    keywords: [acquisition, merger, takeover, tender offer, share swap, disposition of shares]
+    default_materiality: MATERIAL
+  ASSET_TRANSACTION:
+    keywords: [disposition of assets, acquisition of assets, asset sale, asset purchase]
+    default_materiality: POTENTIALLY_MATERIAL
+  MAJOR_CONTRACT:
+    keywords: [major contract, contract award, awarded contract, concession agreement]
+    default_materiality: POTENTIALLY_MATERIAL
+  MANAGEMENT_GOVERNANCE:
+    keywords: [chief executive, ceo, chairman, director, board, audit committee, corporate secretary, appointment, resignation, governance]
+    default_materiality: POTENTIALLY_MATERIAL
+  LEGAL_LITIGATION:
+    keywords: [litigation, lawsuit, legal proceedings, court, arbitration, prosecution]
+    default_materiality: MATERIAL
+  REGULATORY:
+    keywords: [regulator, sanction, penalty, investigation, licence, license, regulatory action]
+    default_materiality: MATERIAL
+  OPERATING_EVENT:
+    keywords: [operations update, operational update, commercial operation, capacity expansion]
+    default_materiality: POTENTIALLY_MATERIAL
+  PRODUCTION_DISRUPTION:
+    keywords: [production disruption, plant shutdown, factory shutdown, accident, fire, flood, earthquake, typhoon]
+    default_materiality: MATERIAL
+  CYBER_OR_TECHNICAL_EVENT:
+    keywords: [cyber, ransomware, data breach, system outage, technical incident]
+    default_materiality: MATERIAL
+  SUSPENSION_LISTING:
+    keywords: [trading halt, trading suspension, suspension of trading, resumption of trading, delisting, listing notice]
+    default_materiality: MATERIAL
+  OWNERSHIP_CONTROL:
+    keywords: [change of control, substantial shareholder, major shareholder, beneficial ownership]
+    default_materiality: POTENTIALLY_MATERIAL
+  CREDIT_RATING:
+    keywords: [credit rating, rating upgrade, rating downgrade]
+    default_materiality: POTENTIALLY_MATERIAL
+  RESTRUCTURING:
+    keywords: [restructuring, reorganization, reorganisation, scheme of arrangement]
+    default_materiality: MATERIAL
+  DEFAULT_DISTRESS:
+    keywords: [default, insolvency, bankruptcy, winding up, going concern]
+    default_materiality: MATERIAL
+  OTHER_MATERIAL_EVENT:
+    keywords: [material information, material fact, material transaction, extraordinary event]
+    default_materiality: NOT_ASSESSABLE
+legacy_fallback_mapping:
+  EARNINGS: EARNINGS
+  GOVERNANCE: MANAGEMENT_GOVERNANCE
+  MANAGEMENT: MANAGEMENT_GOVERNANCE
+  M_AND_A: M_AND_A
+  FINANCING: DEBT_FINANCING
+  CORPORATE_ACTION: CAPITAL_ACTION
+  LEGAL: LEGAL_LITIGATION
+  REGULATORY: REGULATORY
+  DISASTER: PRODUCTION_DISRUPTION
+  OPERATIONAL: OPERATING_EVENT
+  OTHER_MATERIAL: OTHER_MATERIAL_EVENT
+subcategory_rule: FIRST_MATCHED_NORMALIZED_KEYWORD
+unknown_rule: OTHER_MATERIAL_EVENT_WITH_NOT_ASSESSABLE_SEMANTICS
+

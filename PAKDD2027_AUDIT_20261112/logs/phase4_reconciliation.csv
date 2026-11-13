@@ -1,0 +1,60 @@
+check_id,printed_string,found_in_manuscript,value_verified,source,note
+N,57/33/12 & 34/27/4,True,True,BASELINE_VS_FINAL.csv,cohort sizes
+valid_ref,51/57 & 34/34,True,True,BASELINE_VS_FINAL.csv,valid references
+mrl_b0,$-14.7436$,True,True,BASELINE_VS_FINAL.csv,B0 median MRL
+mrl_final,$-16.9953$,True,True,BASELINE_VS_FINAL.csv,final median MRL
+iqr_b0,$-30.76$,True,True,BASELINE_VS_FINAL.csv,B0 Q25
+iqr_fin,$-25.15$,True,True,BASELINE_VS_FINAL.csv,final Q25
+rec20_b0,89.0526,True,True,BASELINE_VS_FINAL.csv,B0 Recovery@20
+rec20_fin,94.1176,True,True,BASELINE_VS_FINAL.csv,final Recovery@20
+rec40_fin,97.0588,True,True,BASELINE_VS_FINAL.csv,final Recovery@40
+rec60_fin,97.0588,True,True,BASELINE_VS_FINAL.csv,final Recovery@60
+pairs,18 source-linked,True,True,MATCHED_EVENT_COMPARISON.csv,source-linked pairs
+pair_sec,14 securities,True,True,same,pair securities
+changed,four change,True,True,same,changed paths
+mean_delta,$-2.6356$,True,True,same,mean = -2.6356
+bnd_component,$-3.18$,True,True,same,mean boundary component
+same_record,seven unsourced,True,True,same,same-record diagnostics
+same_record_mean,$-0.27$,True,True,same,same-record mean
+both_recovered,17 pairs,True,True,same,both-arms recovery
+case_BTS,$-54.07$,True,True,same,changed BTS pair = -54.0670
+case_BTS_paths,from 2 to 381,True,True,B0_RECONSTRUCTED_PATHS / E4_PRICE_PATH_OBSERVATIONS,B0=2 final=381 confirmed
+case_SAB,$-18.57$,True,True,same,SAB delta = -18.5689
+case_SAB_anchor,46.20,True,True,same,SAB B0 anchor
+case_MAPI,$+12.53$,True,True,same,MAPI delta = 12.5250
+case_INTP,$+9.85$,True,True,COMMON_SUPPORT_ANALYSIS.csv,INTP identical-calendar delta = 9.8523 (full-path paired delta is +12.67; manuscript correctly cites the calendar contrast)
+abl_boundaries,32,True,True,FINAL_QC_ABLATIONS.csv,n=32 add=0 rem=2
+abl_canonical,38,True,True,FINAL_QC_ABLATIONS.csv,n=38 add=5 rem=1
+abl_semantic,56,True,True,FINAL_QC_ABLATIONS.csv,n=56 add=25 rem=3
+abl_price_clock,34,True,True,FINAL_QC_ABLATIONS.csv,n=34 add=0 rem=0
+abl_reference,34,True,True,FINAL_QC_ABLATIONS.csv,n=34 add=0 rem=0
+abl_corp_action,34,True,True,FINAL_QC_ABLATIONS.csv,n=34 add=0 rem=0
+fail_SEMANTIC,4/107,True,True,QC_FAILURE_MODE_EVIDENCE.csv,count=4 den=107
+fail_INSTRUMENT,11/107,True,True,QC_FAILURE_MODE_EVIDENCE.csv,count=11 den=107
+fail_REALIZATION,8/107,True,True,QC_FAILURE_MODE_EVIDENCE.csv,count=8 den=107
+fail_CANONICAL,10/107,True,True,QC_FAILURE_MODE_EVIDENCE.csv,count=10 den=107
+fail_MISSING_ID,291/363,True,True,QC_FAILURE_MODE_EVIDENCE.csv,count=291 den=363
+fail_PRICE_CLOCK,8/57,True,True,QC_FAILURE_MODE_EVIDENCE.csv,count=8 den=57
+fail_REFERENCE,6/57,True,True,QC_FAILURE_MODE_EVIDENCE.csv,count=6 den=57
+fail_BOUNDARY,2/18,True,True,QC_FAILURE_MODE_EVIDENCE.csv,count=2 den=18
+fail_CORPORATE_ACTION,2/107,True,True,QC_FAILURE_MODE_EVIDENCE.csv,count=2 den=107
+fail_SURVIVAL_TAIL,2/5,True,True,QC_FAILURE_MODE_EVIDENCE.csv,count=2 den=5
+fail_SUBJECT,5/359,True,True,QC_FAILURE_MODE_EVIDENCE.csv,count=5 den=359
+registry_n,359,True,True,FINAL_EVENT_REGISTRY.csv,registry records
+strict_2,only two,True,True,FINAL_EVENT_REGISTRY.csv,2 outcome-eligible of 4 strict overall
+unresolved_203,203,True,True,same,unresolved
+notelig_116,116,True,True,same,not eligible
+valid_40,40 are valid,True,True,same,valid
+boot_1305,"1{,}305",True,True,outputs/SURVIVAL_CLUSTER_BOOTSTRAP.json,VERIFIED by verbatim replication of release bootstrap code (695/1305)
+rmst_bounds,"$[5.68,6.85]$",True,True,BASELINE_VS_FINAL.csv,RMST100 bounds
+rec_bounds,"$[97.06\%,100\%]$",True,True,BASELINE_VS_FINAL.csv,Recovery@100 lower bound
+rmst20_secondary,5.1418,True,True,SURVIVAL_SUPPORT_AND_IDENTIFIABILITY.csv,B0 RMST20
+rmst20_fin,4.2941,True,True,SURVIVAL_SUPPORT_AND_IDENTIFIABILITY.csv,final RMST20
+cs_COMPLETE_COMMON_HORIZON_100,10,True,True,COMMON_SUPPORT_SUMMARY.csv,supported=10
+cs_COMPLETE_COMMON_HORIZON_20,15,True,True,COMMON_SUPPORT_SUMMARY.csv,supported=15
+cs_COMPLETE_COMMON_HORIZON_40,12,True,True,COMMON_SUPPORT_SUMMARY.csv,supported=12
+cs_COMPLETE_COMMON_HORIZON_60,12,True,True,COMMON_SUPPORT_SUMMARY.csv,supported=12
+cs_EQUAL_VALID_CLOCK_PREFIX,18,True,True,COMMON_SUPPORT_SUMMARY.csv,supported=18
+cs_IDENTICAL_CALENDAR_INTERSECTION,17,True,True,COMMON_SUPPORT_SUMMARY.csv,supported=17
+cs_equal_clock_mean,$+0.80$,True,True,COMMON_SUPPORT_SUMMARY.csv,equal-clock mean
+cs_calendar_mean,$+1.32$,True,True,COMMON_SUPPORT_SUMMARY.csv,calendar mean

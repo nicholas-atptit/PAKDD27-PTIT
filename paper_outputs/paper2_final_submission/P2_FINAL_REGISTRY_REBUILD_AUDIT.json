@@ -1,0 +1,19 @@
+{
+  "adversarial_validation_reapplied": true,
+  "audited_primary_n_before_final_scope": 249,
+  "clustering_reapplied": true,
+  "deduplication_reapplied": true,
+  "duplicate_primary_event_id_n": 0,
+  "frozen_ontology_classification_reapplied": true,
+  "future_leakage_primary_n": 0,
+  "hash_match": true,
+  "mode": "FULL_FROZEN_SOURCE_REBUILD",
+  "price_or_outcome_input_used": false,
+  "rebuilt_registry_sha256": "b7e4b7a6bdce16f13faadf07b3b26dcd5247fb4e94ef6836ed5f38cc985aef15",
+  "schema": "P2_FINAL_REGISTRY_SOURCE_REBUILD_AUDIT_1.0",
+  "sealed_parent_registry_sha256": "b7e4b7a6bdce16f13faadf07b3b26dcd5247fb4e94ef6836ed5f38cc985aef15",
+  "semantic_validation_reapplied": true,
+  "source_filtering_reapplied": true,
+  "status": "PASS",
+  "update_chain_logic_reapplied": true
+}

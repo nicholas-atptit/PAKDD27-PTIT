@@ -1,0 +1,19 @@
+{
+  "artifacts_compared": 171,
+  "builder": "scripts/event_recovery/recovery_v9/build_v9.py",
+  "deterministic_replay_pass": true,
+  "frozen_at_utc": "2026-08-24T00:00:00+00:00",
+  "mismatch_count": 0,
+  "mismatches": [],
+  "runs": [
+    {
+      "return_code": 0,
+      "stdout": "V9_STAGE=VERIFY_START\nV9_STAGE=TRUST_ROOT\nV9_STAGE=A1_INPUT_FREEZE\nV9_STAGE=ACQUISITION_PACKS\nV9_STAGE=MANUAL_INGESTION\nV9_STAGE=DERIVED_EVIDENCE\nV9_STAGE=REGISTRY_AND_GATES\n{\n  \"authorized_sample\": 0,\n  \"exhausted_routes\": 8,\n  \"human_acquisition_cells\": 717,\n  \"manual_evidence_files\": 0,\n  \"open_recall_assignments\": 400,\n  \"positive_controls\": 200,\n  \"recovery_restart\": \"FALSE\",\n  \"semantic_blinded_records\": 600,\n  \"status\": \"PASS_FAIL_CLOSED\",\n  \"strict_amended_technical_sample\": 11,\n  \"technical_sample\": 44,\n  \"terminal_cells\": 771,\n  \"trust_root_sha256\": \"59502339ea90d856a795ab82028d02a234fbd0ada944bb973bd141ae9a403fba\",\n  \"v7_mismatch_classification\": \"A. NON_ANALYTICAL_POST_SEAL_DRIFT\"\n}"
+    },
+    {
+      "return_code": 0,
+      "stdout": "V9_STAGE=VERIFY_START\nV9_STAGE=TRUST_ROOT\nV9_STAGE=A1_INPUT_FREEZE\nV9_STAGE=ACQUISITION_PACKS\nV9_STAGE=MANUAL_INGESTION\nV9_STAGE=DERIVED_EVIDENCE\nV9_STAGE=REGISTRY_AND_GATES\n{\n  \"authorized_sample\": 0,\n  \"exhausted_routes\": 8,\n  \"human_acquisition_cells\": 717,\n  \"manual_evidence_files\": 0,\n  \"open_recall_assignments\": 400,\n  \"positive_controls\": 200,\n  \"recovery_restart\": \"FALSE\",\n  \"semantic_blinded_records\": 600,\n  \"status\": \"PASS_FAIL_CLOSED\",\n  \"strict_amended_technical_sample\": 11,\n  \"technical_sample\": 44,\n  \"terminal_cells\": 771,\n  \"trust_root_sha256\": \"59502339ea90d856a795ab82028d02a234fbd0ada944bb973bd141ae9a403fba\",\n  \"v7_mismatch_classification\": \"A. NON_ANALYTICAL_POST_SEAL_DRIFT\"\n}"
+    }
+  ],
+  "schema": "ASEAN_EVENT_RECOVERY_V9_DETERMINISTIC_REPLAY_1.0"
+}

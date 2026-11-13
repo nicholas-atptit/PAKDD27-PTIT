@@ -1,0 +1,177 @@
+eval_id,P_primary_under_ontology,I_insider_or_holder_trade,W_warrant_admin,D_routine_debt_doc,note,adjudicator
+H000,N,N,N,Y,,Claude (AI) provisional; not human-verified
+H001,N,Y,N,N,,Claude (AI) provisional; not human-verified
+H002,N,N,N,N,,Claude (AI) provisional; not human-verified
+H003,U,N,N,N,"major contract or tariff agreement, scope unclear",Claude (AI) provisional; not human-verified
+H004,N,Y,N,N,,Claude (AI) provisional; not human-verified
+H005,N,N,N,Y,,Claude (AI) provisional; not human-verified
+H006,U,N,N,N,capital restructuring record date under rehabilitation plan,Claude (AI) provisional; not human-verified
+H007,N,N,N,N,,Claude (AI) provisional; not human-verified
+H008,U,N,N,N,"tender offer for affiliate securities, focal issuer unclear",Claude (AI) provisional; not human-verified
+H009,N,N,N,N,,Claude (AI) provisional; not human-verified
+H010,N,N,N,Y,,Claude (AI) provisional; not human-verified
+H011,N,N,N,N,,Claude (AI) provisional; not human-verified
+H012,N,N,N,N,,Claude (AI) provisional; not human-verified
+H013,N,N,N,N,,Claude (AI) provisional; not human-verified
+H014,Y,N,N,N,PKPU insolvency proceeding against issuer,Claude (AI) provisional; not human-verified
+H015,N,N,N,N,,Claude (AI) provisional; not human-verified
+H016,N,Y,N,N,,Claude (AI) provisional; not human-verified
+H017,N,N,N,N,,Claude (AI) provisional; not human-verified
+H018,N,N,N,N,,Claude (AI) provisional; not human-verified
+H019,N,N,N,N,,Claude (AI) provisional; not human-verified
+H020,N,N,N,N,,Claude (AI) provisional; not human-verified
+H021,U,N,N,N,proposed major acquisition,Claude (AI) provisional; not human-verified
+H022,N,N,N,N,,Claude (AI) provisional; not human-verified
+H023,N,N,N,N,,Claude (AI) provisional; not human-verified
+H024,Y,N,N,N,administrative court order in material dispute,Claude (AI) provisional; not human-verified
+H025,N,N,N,N,,Claude (AI) provisional; not human-verified
+H026,N,N,N,N,,Claude (AI) provisional; not human-verified
+H027,N,N,N,N,,Claude (AI) provisional; not human-verified
+H028,N,N,N,N,,Claude (AI) provisional; not human-verified
+H029,U,N,N,N,"rating report, action unclear",Claude (AI) provisional; not human-verified
+H030,U,N,N,N,"acquisition by subsidiary, materiality unclear",Claude (AI) provisional; not human-verified
+H031,N,N,N,Y,,Claude (AI) provisional; not human-verified
+H032,N,N,N,N,,Claude (AI) provisional; not human-verified
+H033,N,N,N,N,,Claude (AI) provisional; not human-verified
+H034,N,N,N,N,,Claude (AI) provisional; not human-verified
+H035,N,N,N,N,,Claude (AI) provisional; not human-verified
+H036,N,N,N,Y,,Claude (AI) provisional; not human-verified
+H037,U,N,N,Y,bondholder meeting during debt distress,Claude (AI) provisional; not human-verified
+H038,N,N,N,N,,Claude (AI) provisional; not human-verified
+H039,N,N,N,N,,Claude (AI) provisional; not human-verified
+H040,N,N,N,Y,,Claude (AI) provisional; not human-verified
+H041,U,N,N,N,proposed acquisition,Claude (AI) provisional; not human-verified
+H042,U,N,N,Y,"bondholder meeting adjourned, high-risk bonds",Claude (AI) provisional; not human-verified
+H043,N,Y,N,N,,Claude (AI) provisional; not human-verified
+H044,U,N,N,N,rating report for distressed issuer,Claude (AI) provisional; not human-verified
+H045,N,N,N,N,,Claude (AI) provisional; not human-verified
+H046,N,N,N,N,,Claude (AI) provisional; not human-verified
+H047,U,N,N,N,"court decision, content unknown",Claude (AI) provisional; not human-verified
+H048,N,N,N,N,,Claude (AI) provisional; not human-verified
+H049,N,N,N,N,,Claude (AI) provisional; not human-verified
+H050,N,Y,N,N,,Claude (AI) provisional; not human-verified
+H051,N,N,N,Y,,Claude (AI) provisional; not human-verified
+H052,N,N,N,N,,Claude (AI) provisional; not human-verified
+H053,U,N,N,N,merger plan,Claude (AI) provisional; not human-verified
+H054,N,N,N,N,,Claude (AI) provisional; not human-verified
+H055,N,N,N,Y,,Claude (AI) provisional; not human-verified
+H056,N,N,N,N,,Claude (AI) provisional; not human-verified
+H057,N,N,N,Y,,Claude (AI) provisional; not human-verified
+H058,U,N,N,N,shareholding restructuring,Claude (AI) provisional; not human-verified
+H059,U,N,N,N,proposed acquisition,Claude (AI) provisional; not human-verified
+H060,N,N,N,N,,Claude (AI) provisional; not human-verified
+H061,U,N,N,N,rating report,Claude (AI) provisional; not human-verified
+H062,N,N,N,N,,Claude (AI) provisional; not human-verified
+H063,N,Y,N,N,,Claude (AI) provisional; not human-verified
+H064,U,N,N,N,acquisition of subsidiary,Claude (AI) provisional; not human-verified
+H065,N,N,N,N,,Claude (AI) provisional; not human-verified
+H066,N,N,N,Y,,Claude (AI) provisional; not human-verified
+H067,N,N,N,N,,Claude (AI) provisional; not human-verified
+H068,U,N,N,N,proposed acquisition,Claude (AI) provisional; not human-verified
+H069,Y,N,N,N,rights offering subscription documents,Claude (AI) provisional; not human-verified
+H070,U,N,N,N,"tender offer, object unclear",Claude (AI) provisional; not human-verified
+H071,U,N,N,Y,bondholder meeting during distress,Claude (AI) provisional; not human-verified
+H072,N,N,N,Y,,Claude (AI) provisional; not human-verified
+H073,Y,N,N,N,PKPU insolvency petition,Claude (AI) provisional; not human-verified
+H074,N,N,N,N,,Claude (AI) provisional; not human-verified
+H075,Y,N,N,N,important contract acquired,Claude (AI) provisional; not human-verified
+H076,N,N,N,N,,Claude (AI) provisional; not human-verified
+H077,N,N,N,N,,Claude (AI) provisional; not human-verified
+H078,N,N,N,N,,Claude (AI) provisional; not human-verified
+H079,N,N,N,Y,,Claude (AI) provisional; not human-verified
+H080,N,Y,N,N,,Claude (AI) provisional; not human-verified
+H081,N,N,N,N,,Claude (AI) provisional; not human-verified
+H082,Y,N,N,N,issuer rights offering record date,Claude (AI) provisional; not human-verified
+H083,N,N,N,N,,Claude (AI) provisional; not human-verified
+H084,N,N,N,N,,Claude (AI) provisional; not human-verified
+H085,U,N,N,N,IFA report on amalgamation (process update),Claude (AI) provisional; not human-verified
+H086,N,Y,N,N,,Claude (AI) provisional; not human-verified
+H087,N,N,N,N,,Claude (AI) provisional; not human-verified
+H088,Y,N,N,N,result of takeover tender offer,Claude (AI) provisional; not human-verified
+H089,N,N,N,N,,Claude (AI) provisional; not human-verified
+H090,N,N,N,Y,,Claude (AI) provisional; not human-verified
+H091,N,Y,N,N,,Claude (AI) provisional; not human-verified
+H092,N,Y,N,N,,Claude (AI) provisional; not human-verified
+H093,U,N,N,N,rating report,Claude (AI) provisional; not human-verified
+H094,N,N,N,Y,,Claude (AI) provisional; not human-verified
+H095,U,N,N,N,proposed acquisition,Claude (AI) provisional; not human-verified
+H096,N,Y,N,N,,Claude (AI) provisional; not human-verified
+H097,N,N,N,N,,Claude (AI) provisional; not human-verified
+H098,N,N,N,Y,,Claude (AI) provisional; not human-verified
+H099,N,Y,N,N,,Claude (AI) provisional; not human-verified
+H100,N,Y,N,N,,Claude (AI) provisional; not human-verified
+H101,N,Y,N,N,,Claude (AI) provisional; not human-verified
+H102,N,N,N,N,,Claude (AI) provisional; not human-verified
+H103,U,N,N,N,proposed acquisition,Claude (AI) provisional; not human-verified
+H104,N,N,N,Y,,Claude (AI) provisional; not human-verified
+H105,N,N,N,N,,Claude (AI) provisional; not human-verified
+H106,U,N,N,N,proposed acquisition,Claude (AI) provisional; not human-verified
+H107,N,N,N,N,,Claude (AI) provisional; not human-verified
+H108,N,N,N,N,,Claude (AI) provisional; not human-verified
+H109,Y,N,N,N,major long-term contract,Claude (AI) provisional; not human-verified
+H110,N,N,N,N,,Claude (AI) provisional; not human-verified
+H111,N,N,N,N,,Claude (AI) provisional; not human-verified
+H112,Y,N,N,N,amended takeover tender offer (update of registered event),Claude (AI) provisional; not human-verified
+H113,N,N,N,Y,,Claude (AI) provisional; not human-verified
+H114,U,N,N,N,proposed JV acquisition,Claude (AI) provisional; not human-verified
+H115,N,N,N,N,,Claude (AI) provisional; not human-verified
+H116,U,N,N,N,acquisition of subsidiaries,Claude (AI) provisional; not human-verified
+H117,N,N,N,N,,Claude (AI) provisional; not human-verified
+H118,N,N,N,Y,,Claude (AI) provisional; not human-verified
+H119,N,N,N,N,,Claude (AI) provisional; not human-verified
+H120,N,N,N,N,,Claude (AI) provisional; not human-verified
+H121,N,N,N,N,,Claude (AI) provisional; not human-verified
+H122,U,N,N,N,court proceedings on blacklist sanction,Claude (AI) provisional; not human-verified
+H123,N,N,N,N,,Claude (AI) provisional; not human-verified
+H124,N,N,N,N,,Claude (AI) provisional; not human-verified
+H125,N,N,N,N,,Claude (AI) provisional; not human-verified
+H126,U,N,N,N,rating report,Claude (AI) provisional; not human-verified
+H127,N,N,N,Y,,Claude (AI) provisional; not human-verified
+H128,N,N,N,N,,Claude (AI) provisional; not human-verified
+H129,N,Y,N,N,,Claude (AI) provisional; not human-verified
+H130,N,N,N,N,,Claude (AI) provisional; not human-verified
+H131,N,N,N,N,,Claude (AI) provisional; not human-verified
+H132,N,N,N,N,,Claude (AI) provisional; not human-verified
+H133,N,N,N,N,,Claude (AI) provisional; not human-verified
+H134,U,N,N,N,acquisition of indirect subsidiary,Claude (AI) provisional; not human-verified
+H135,N,N,N,N,,Claude (AI) provisional; not human-verified
+H136,N,N,N,Y,,Claude (AI) provisional; not human-verified
+H137,N,N,N,N,,Claude (AI) provisional; not human-verified
+H138,N,Y,N,N,,Claude (AI) provisional; not human-verified
+H139,N,N,N,N,,Claude (AI) provisional; not human-verified
+H140,N,N,Y,N,,Claude (AI) provisional; not human-verified
+H141,N,N,N,N,,Claude (AI) provisional; not human-verified
+H142,U,N,N,N,proposed acquisition,Claude (AI) provisional; not human-verified
+H143,U,N,N,N,"litigation developments, not a judgment",Claude (AI) provisional; not human-verified
+H144,Y,N,N,N,securities-regulator administrative penalty,Claude (AI) provisional; not human-verified
+H145,N,N,N,N,,Claude (AI) provisional; not human-verified
+H146,N,N,N,N,,Claude (AI) provisional; not human-verified
+H147,N,N,N,Y,,Claude (AI) provisional; not human-verified
+H148,Y,N,N,N,court refuses to annul arbitral award,Claude (AI) provisional; not human-verified
+H149,Y,N,N,N,PKPU insolvency proceeding,Claude (AI) provisional; not human-verified
+H150,N,Y,N,N,,Claude (AI) provisional; not human-verified
+H151,N,N,N,N,,Claude (AI) provisional; not human-verified
+H152,N,N,N,N,,Claude (AI) provisional; not human-verified
+H153,N,N,N,N,,Claude (AI) provisional; not human-verified
+H154,N,N,N,N,,Claude (AI) provisional; not human-verified
+H155,N,N,N,N,,Claude (AI) provisional; not human-verified
+H156,N,N,N,N,,Claude (AI) provisional; not human-verified
+H157,N,Y,N,N,,Claude (AI) provisional; not human-verified
+H158,N,N,N,N,,Claude (AI) provisional; not human-verified
+H159,N,N,N,N,,Claude (AI) provisional; not human-verified
+H160,U,N,N,N,sale and purchase agreement by subsidiary,Claude (AI) provisional; not human-verified
+H161,N,Y,N,N,,Claude (AI) provisional; not human-verified
+H162,N,Y,N,N,,Claude (AI) provisional; not human-verified
+H163,N,N,N,N,,Claude (AI) provisional; not human-verified
+H164,N,N,N,Y,,Claude (AI) provisional; not human-verified
+H165,N,N,N,N,,Claude (AI) provisional; not human-verified
+H166,U,N,N,N,acquisition of shares in TNS,Claude (AI) provisional; not human-verified
+H167,N,Y,N,N,,Claude (AI) provisional; not human-verified
+H168,N,N,N,N,,Claude (AI) provisional; not human-verified
+H169,Y,N,N,N,customs administrative penalty,Claude (AI) provisional; not human-verified
+H170,N,N,N,N,,Claude (AI) provisional; not human-verified
+H171,N,N,N,N,,Claude (AI) provisional; not human-verified
+H172,N,N,N,N,,Claude (AI) provisional; not human-verified
+H173,N,N,Y,N,,Claude (AI) provisional; not human-verified
+H174,U,N,N,N,merger of subsidiary,Claude (AI) provisional; not human-verified
+H175,Y,N,N,N,PKPU insolvency proceeding,Claude (AI) provisional; not human-verified

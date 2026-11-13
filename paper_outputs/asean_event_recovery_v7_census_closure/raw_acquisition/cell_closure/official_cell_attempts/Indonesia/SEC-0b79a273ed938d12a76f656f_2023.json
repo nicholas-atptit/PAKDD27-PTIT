@@ -1,0 +1,300 @@
+{
+  "access_control_bypass_used": false,
+  "acquisition_method": "OFFICIAL_IDX_CANONICAL_MIRROR_EXACT_GAP_QUERY",
+  "archive_pages_inspected": 1,
+  "attempt_timestamp": "2026-08-24T05:29:37.228006+00:00",
+  "closure_evidence": "NONTERMINAL_EXACT_GAP_ATTEMPT;NO_COMPLETE_ENUMERATION_EVIDENCE",
+  "date_range_observed_end": "2023-08-24",
+  "date_range_observed_start": "2023-01-01",
+  "final_url": "https://block.idx.id/primary/NewsAnnouncement/GetAllAnnouncement?keywords=ISAT&pageNumber=1&pageSize=1000&dateFrom=20230101&dateTo=20230824&lang=en",
+  "http_access_result": "HTTP_200",
+  "http_status": 200,
+  "market": "Indonesia",
+  "notes": "Old-window IDX response cannot establish full archive enumeration.",
+  "ontology_filter_applied": false,
+  "primary_status_after": "PARTIAL",
+  "primary_status_before": "PARTIAL",
+  "provider_declared_total": 6,
+  "records_retrieved": 6,
+  "request_error": "",
+  "request_params": {
+    "dateFrom": "20230101",
+    "dateTo": "20230824",
+    "keywords": "ISAT",
+    "lang": "en",
+    "pageNumber": 1,
+    "pageSize": 1000
+  },
+  "request_url": "https://block.idx.id/primary/NewsAnnouncement/GetAllAnnouncement",
+  "response_bytes": 13985,
+  "response_headers": {
+    "Age": "0",
+    "CF-RAY": "a2fff5e3cad7069f-HKG",
+    "Cache-Control": "public, max-age=300",
+    "Connection": "keep-alive",
+    "Content-Encoding": "gzip",
+    "Content-Type": "application/json; charset=utf-8",
+    "Date": "Mon, 24 Aug 2026 05:29:39 GMT",
+    "Expires": "-1",
+    "Permissions-Policy": "geolocation=(), camera=(), microphone=()",
+    "Referrer-Policy": "strict-origin-when-cross-origin",
+    "Server": "cloudflare",
+    "Set-Cookie": "EGRUM_BTM=16806a9b-82db-4573-a063-03ee12ec8e0c#~#1.B.11||0; path=/; secure, __cf_bm=_lKCnf133JNblUPO89SsV7QHS697XeZpr7jWsomrnsE-1787549379.1680493-1.0.1.1-yFsIXS6gdRuQkdHGMmXgVtu0QAp9FW0m2V3_VaMhRegQKjxbEkPc6PCRogPFW4Q7AbjVtjCXPINi94DEDCI9gmT6u_biRdLtyO4953iSWVMSver5d3R.QfbmtRO2P2m3; HttpOnly; SameSite=None; Secure; Path=/; Domain=idx.id; Expires=Mon, 24 Aug 2026 05:59:39 GMT",
+    "Strict-Transport-Security": "max-age=63072000; includeSubDomains; preload, max-age=31536000; includeSubDomains; preload",
+    "Transfer-Encoding": "chunked",
+    "X-Cache": "MISS",
+    "X-Cache-Hits": "0",
+    "X-Content-Type-Options": "nosniff, nosniff",
+    "X-Frame-Options": "SAMEORIGIN, SAMEORIGIN",
+    "X-Permitted-Cross-Domain-Policies": "strict-origin-when-cross-origin;",
+    "X-Served-By": "app1",
+    "X-XSS-Protection": "0",
+    "cf-cache-status": "DYNAMIC"
+  },
+  "response_json": {
+    "ItemCount": 6,
+    "Items": [
+      {
+        "AnnouncementNo": "137/AY0-AYD/LGL/23",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/67e15ef1b8_bd537ef4a1.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230819_ISAT_Pemanggilan RUPS_31372396.pdf",
+            "PDFFilename": "67e15ef1b8_bd537ef4a1.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/7631751377_087df29ac4.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230819_ISAT_Pemanggilan RUPS_31372396_lamp1.pdf",
+            "PDFFilename": "7631751377_087df29ac4.pdf"
+          }
+        ],
+        "Code": "ISAT                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230819043314-137/AY0-AYD/LGL/23_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31372396-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31372396-0\",\"PDFFilename\":\"67e15ef1b8_bd537ef4a1.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/67e15ef1b8_bd537ef4a1.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230819_ISAT_Pemanggilan RUPS_31372396.pdf\"},{\"JMSXGroupID\":\"f-31372396-0\",\"PDFFilename\":\"7631751377_087df29ac4.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/7631751377_087df29ac4.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230819_ISAT_Pemanggilan RUPS_31372396_lamp1.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-08-19T04:33:14",
+        "Title": "Invitation of Extraordinary General Meeting of Shareholders"
+      },
+      {
+        "AnnouncementNo": "135/AY0-AYD/LGL/23",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/3f5b0763a4_96cb846d2e.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230809_ISAT_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31359983.pdf",
+            "PDFFilename": "3f5b0763a4_96cb846d2e.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/1aa6afab90_051992d8d4.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230809_ISAT_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31359983_lamp1.pdf",
+            "PDFFilename": "1aa6afab90_051992d8d4.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/b5cc24d19b_7272b1c3f5.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230809_ISAT_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31359983_lamp2.pdf",
+            "PDFFilename": "b5cc24d19b_7272b1c3f5.pdf"
+          }
+        ],
+        "Code": "ISAT                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230809174255-135/AY0-AYD/LGL/23_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31359983-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31359983-0\",\"PDFFilename\":\"3f5b0763a4_96cb846d2e.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/3f5b0763a4_96cb846d2e.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230809_ISAT_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31359983.pdf\"},{\"JMSXGroupID\":\"f-31359983-0\",\"PDFFilename\":\"1aa6afab90_051992d8d4.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/1aa6afab90_051992d8d4.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230809_ISAT_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31359983_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31359983-0\",\"PDFFilename\":\"b5cc24d19b_7272b1c3f5.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/b5cc24d19b_7272b1c3f5.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230809_ISAT_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31359983_lamp2.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-08-09T17:42:55",
+        "Title": "Monthly Report of Securities Holders Registration"
+      },
+      {
+        "AnnouncementNo": "134/AY0-AYD/LGL/23",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/a335e77187_59f3a3520f.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230807_ISAT_Laporan Informasi dan Fakta Material_31358655.pdf",
+            "PDFFilename": "a335e77187_59f3a3520f.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/ce75071250_227328a923.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230807_ISAT_Laporan Informasi dan Fakta Material_31358655_lamp1.pdf",
+            "PDFFilename": "ce75071250_227328a923.pdf"
+          }
+        ],
+        "Code": "ISAT                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230807141703-134/AY0-AYD/LGL/23_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31358655-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31358655-0\",\"PDFFilename\":\"ce75071250_227328a923.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/ce75071250_227328a923.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230807_ISAT_Laporan Informasi dan Fakta Material_31358655_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31358655-0\",\"PDFFilename\":\"a335e77187_59f3a3520f.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/a335e77187_59f3a3520f.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230807_ISAT_Laporan Informasi dan Fakta Material_31358655.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-08-07T14:17:03",
+        "Title": "Material Information or Facts Report Readiness of Funds for Payment of Bonds"
+      },
+      {
+        "AnnouncementNo": "133/AY0-AYD/LGL/23",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/ce6eae42b3_d52c33da77.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230804_ISAT_Pengumuman RUPS_31358171.pdf",
+            "PDFFilename": "ce6eae42b3_d52c33da77.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/da006f8cae_e67b7c56e2.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230804_ISAT_Pengumuman RUPS_31358171_lamp1.pdf",
+            "PDFFilename": "da006f8cae_e67b7c56e2.pdf"
+          }
+        ],
+        "Code": "ISAT                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230804161558-133/AY0-AYD/LGL/23_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31358171-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31358171-0\",\"PDFFilename\":\"da006f8cae_e67b7c56e2.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/da006f8cae_e67b7c56e2.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230804_ISAT_Pengumuman RUPS_31358171_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31358171-0\",\"PDFFilename\":\"ce6eae42b3_d52c33da77.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/ce6eae42b3_d52c33da77.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230804_ISAT_Pengumuman RUPS_31358171.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-08-04T16:15:58",
+        "Title": "Announcement of Planning of Extraordinary General Meeting of Shareholders"
+      },
+      {
+        "AnnouncementNo": "127/AY0-AYD/LGL/23",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/a4a19e1ff4_6b92571897.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230728_ISAT_Laporan Informasi dan Fakta Material_31355089.pdf",
+            "PDFFilename": "a4a19e1ff4_6b92571897.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/704de3eaab_2c1e93005f.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230728_ISAT_Laporan Informasi dan Fakta Material_31355089_lamp2.pdf",
+            "PDFFilename": "704de3eaab_2c1e93005f.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/0d2ce74bc2_22db221d21.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230728_ISAT_Laporan Informasi dan Fakta Material_31355089_lamp1.pdf",
+            "PDFFilename": "0d2ce74bc2_22db221d21.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/144b3c73b4_125c178165.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230728_ISAT_Laporan Informasi dan Fakta Material_31355089_lamp4.pdf",
+            "PDFFilename": "144b3c73b4_125c178165.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/ed1abb534f_c71982adc1.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230728_ISAT_Laporan Informasi dan Fakta Material_31355089_lamp3.pdf",
+            "PDFFilename": "ed1abb534f_c71982adc1.pdf"
+          }
+        ],
+        "Code": "ISAT                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230728113635-127/AY0-AYD/LGL/23_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31355089-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31355089-0\",\"PDFFilename\":\"704de3eaab_2c1e93005f.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/704de3eaab_2c1e93005f.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230728_ISAT_Laporan Informasi dan Fakta Material_31355089_lamp2.pdf\"},{\"JMSXGroupID\":\"f-31355089-0\",\"PDFFilename\":\"0d2ce74bc2_22db221d21.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/0d2ce74bc2_22db221d21.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230728_ISAT_Laporan Informasi dan Fakta Material_31355089_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31355089-0\",\"PDFFilename\":\"144b3c73b4_125c178165.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/144b3c73b4_125c178165.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230728_ISAT_Laporan Informasi dan Fakta Material_31355089_lamp4.pdf\"},{\"JMSXGroupID\":\"f-31355089-0\",\"PDFFilename\":\"ed1abb534f_c71982adc1.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/ed1abb534f_c71982adc1.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230728_ISAT_Laporan Informasi dan Fakta Material_31355089_lamp3.pdf\"},{\"JMSXGroupID\":\"f-31355089-0\",\"PDFFilename\":\"a4a19e1ff4_6b92571897.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/a4a19e1ff4_6b92571897.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230728_ISAT_Laporan Informasi dan Fakta Material_31355089.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-07-28T11:36:35",
+        "Title": "Material Information or Facts Report Submission of Financial Statements for the First Semester of 2023 and Info Memo"
+      },
+      {
+        "AnnouncementNo": "118/AY0-AYD/LGL/23",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/8e5ba0ea7a_298b9d8d37.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230710_ISAT_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31339944.pdf",
+            "PDFFilename": "8e5ba0ea7a_298b9d8d37.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/5564776a34_570020686f.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230710_ISAT_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31339944_lamp2.pdf",
+            "PDFFilename": "5564776a34_570020686f.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/65970513bd_43a58dfc8b.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230710_ISAT_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31339944_lamp1.pdf",
+            "PDFFilename": "65970513bd_43a58dfc8b.pdf"
+          }
+        ],
+        "Code": "ISAT                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230710171419-118/AY0-AYD/LGL/23_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31339944-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31339944-0\",\"PDFFilename\":\"5564776a34_570020686f.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/5564776a34_570020686f.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230710_ISAT_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31339944_lamp2.pdf\"},{\"JMSXGroupID\":\"f-31339944-0\",\"PDFFilename\":\"65970513bd_43a58dfc8b.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/65970513bd_43a58dfc8b.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230710_ISAT_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31339944_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31339944-0\",\"PDFFilename\":\"8e5ba0ea7a_298b9d8d37.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/8e5ba0ea7a_298b9d8d37.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230710_ISAT_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31339944.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-07-10T17:14:19",
+        "Title": "Monthly Report of Securities Holders Registration"
+      }
+    ],
+    "PageCount": 1,
+    "PageNumber": 1,
+    "PageSize": 1000
+  },
+  "response_sha256": "feb311fa9a6207d183d49f27654955ef345c0cac2792bac33ce031ff23d33ae4",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CELL_CLOSURE_CAPTURE_1.0",
+  "secondary_diagnostic_flags": "ARCHIVE_TRUNCATION;HISTORICAL_EXPORT_REQUIRED",
+  "security_id": "SEC-0b79a273ed938d12a76f656f",
+  "source": "IDX",
+  "source_type": "TIER_1_EXCHANGE",
+  "structurally_unresolved": true,
+  "ticker": "ISAT",
+  "warm_http_status": null,
+  "year": 2023
+}

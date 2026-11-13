@@ -1,0 +1,32 @@
+{
+  "declared_set_n": 58,
+  "declared_identical": 57,
+  "declared_differing": [
+    "RECOVERED_DOCUMENT_REVIEW.csv"
+  ],
+  "declared_missing_in_fresh": [],
+  "diff_details": [
+    {
+      "artifact": "RECOVERED_DOCUMENT_REVIEW.csv",
+      "shape_rel": [
+        115,
+        40
+      ],
+      "shape_fresh": [
+        115,
+        40
+      ],
+      "cols_only_release": [],
+      "cols_only_fresh": [],
+      "col_order_same": true,
+      "raw_cell_diffs": 29,
+      "normalised_cell_diffs": 0,
+      "cells_compared": 4600,
+      "differing_cols": {}
+    }
+  ],
+  "tree_common_paths": 1074,
+  "tree_identical": 1033,
+  "tree_rel_only": [],
+  "tree_fresh_only_count": 7
+}

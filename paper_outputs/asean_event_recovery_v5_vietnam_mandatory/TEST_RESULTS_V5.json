@@ -1,0 +1,17 @@
+{
+  "focused_v5": {
+    "errors": 0,
+    "failures": 0,
+    "skipped": 0,
+    "tests": 22
+  },
+  "full_repository": {
+    "errors": 0,
+    "failures": 0,
+    "skipped": 0,
+    "tests": 379
+  },
+  "recorded_at_utc": "2026-08-24T00:00:00+00:00",
+  "status": "COMPLETE",
+  "substantive_failures": 0
+}

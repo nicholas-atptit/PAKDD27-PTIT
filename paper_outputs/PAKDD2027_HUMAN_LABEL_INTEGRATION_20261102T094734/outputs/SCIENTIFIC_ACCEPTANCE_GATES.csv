@@ -1,0 +1,13 @@
+﻿gate,verdict,basis
+Actual human import and agreement,PASS,Workbook validated; all questions scored; user attestation recorded
+Semantic QC effectiveness,PASS_WITH_LIMITATIONS,Independent reviewer reference exists; literal and screened denominators separated; low held-out resolution
+Event-validity claims for a corrected universe,FAIL,Most potential valid events remain UNSURE or source/ontology conflicts; only one supported affirmative event
+Registry completeness,FAIL,Weighted disclosure sensitivity computed; event-cluster total not estimable; wide exact envelope
+Price integrity,PASS_WITH_LIMITATIONS,All flags reproduced; historical independent official/marketwide evidence retained; five runs unverified
+Timeline and outcome execution,PASS,All base conditions and ablations regenerated from prices and rebuilt event timelines
+Survival-estimand reporting,PASS_WITH_LIMITATIONS,Identifiability enforced; conditional censoring assumptions remain unverified
+Incremental QC value,PASS_WITH_LIMITATIONS,Independent defects and measurement changes exist; some gate effects overlap; no generalization claim
+Transferable failure-analysis lessons,PASS_WITH_LIMITATIONS,"Subject/instrument ambiguity, event-role dependence, source availability and unsupported tail inference demonstrated locally"
+Final human adjudication,NOT_VERIFIABLE,H4 not available; no final labels supplied
+Reproducibility and preservation,PASS,50 executed tests; 1798 independent checks; historical current-state bytes unchanged
+Author-led manuscript finalization,FAIL,Critical semantic adjudication and completeness claims remain unresolved

@@ -1,0 +1,11 @@
+table_id,title,analytical_unit,status,denominator_check,caption_notes_check
+P2-T01,PIT universe and current census,Security-year cell,PASS,PASS,PASS
+P2-T02A,Vietnam overlapping diagnostics,Disclosure candidate / diagnostic flag,PASS,PASS,PASS
+P2-T02B,Vietnam exclusive adjudication,Disclosure candidate disposition,PASS,PASS,PASS
+P2-T03,Audited registry and current cohorts,Canonical event,PASS,PASS,PASS
+P2-T04,Vietnam V7 event-family distribution,Canonical event,PASS,PASS,PASS
+P2-T05,Technical exclusions,Excluded canonical event,PASS,PASS,PASS
+P2-T06,Structural adequacy and concentration,Declared per row,PASS,PASS,PASS
+P2-T07,Estimand definitions,Scientific object,PASS,PASS,PASS
+P2-T08,Readiness gates,Gate/state,PASS,PASS,PASS
+P2-T09,Reserved analyses,Planned analytical output,PASS,PASS,PASS

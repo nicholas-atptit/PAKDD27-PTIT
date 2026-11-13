@@ -1,0 +1,80 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:45:01.673194+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-027",
+  "final_url": "https://www.bing.com/search?format=rss&q=site%3Aweb.archive.org+%22%22+%227106%22+2021",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "site:web.archive.org \"\" \"7106\" 2021",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-027/LEGITIMATE_HISTORICAL_WEB_ARCHIVE.xml",
+  "response_bytes": 4555,
+  "response_sha256": "7370193efacf485907e84923973e4a631667ce6c2e16e62fdae12439797f8091",
+  "result_count": 10,
+  "results": [
+    {
+      "description": "Download the latest version of TeamViewer for Windows. Control and access your devices remotely.",
+      "published_at": "CN, 23 thg 8 2026 13:12:00 GMT",
+      "title": "Windows download | TeamViewer",
+      "url": "https://www.teamviewer.com/en/download/windows/"
+    },
+    {
+      "description": "Securely connect to any device from any device. No matter where you are",
+      "published_at": "CN, 23 thg 8 2026 23:49:00 GMT",
+      "title": "TeamViewer",
+      "url": "https://web.teamviewer.com/"
+    },
+    {
+      "description": "Remote desktop access solutions by TeamViewer: connect to remote computers, provide remote support, and collaborate online Free for personal use!",
+      "published_at": "Th 2, 24 thg 8 2026 02:41:00 GMT",
+      "title": "TeamViewer\u2014The Digital Workplace Platform",
+      "url": "https://www.teamviewer.com/en/"
+    },
+    {
+      "description": "Access TeamViewer's web client to connect to remote devices directly from your browser.",
+      "published_at": "Th 6, 21 thg 8 2026 03:06:00 GMT",
+      "title": "TeamViewer",
+      "url": "https://web.teamviewer.com/Connect"
+    },
+    {
+      "description": "Oops! JavaScript is disabled To browse the Teamviewer, enable JavaScript in your browser.",
+      "published_at": "Th 7, 22 thg 8 2026 15:07:00 GMT",
+      "title": "TeamViewer",
+      "url": "https://service.teamviewer.com/front/en-us/customer"
+    },
+    {
+      "description": "Investor Relations Annual General Meeting 2026 of TeamViewer SE \u2013 Shareholders elect new Supervisory Board member and approve all agenda items with a large majority",
+      "published_at": "CN, 23 thg 8 2026 22:51:00 GMT",
+      "title": "TeamViewer - Investor Relations",
+      "url": "https://ir.teamviewer.com/"
+    },
+    {
+      "description": "Welcome to TeamViewer's home for real-time and historical data on system performance.",
+      "published_at": "Th 2, 24 thg 8 2026 04:42:00 GMT",
+      "title": "TeamViewer Status",
+      "url": "https://status.teamviewer.com/"
+    },
+    {
+      "description": "Hi everyone! I have free TeamViewer and I need it to help a friend who lives far away and provide assistance. I can't provide support on the other PC that's asking for assistance. When my friend's TeamViewer enters my ID, it says: SESSION CODE EXPIRED. Can anyone help? Thanks so much, Sara",
+      "published_at": "CN, 23 thg 8 2026 04:43:00 GMT",
+      "title": "Error: Session code expired - TeamViewer Community",
+      "url": "https://community.teamviewer.com/English/discussion/143069/error-session-code-expired"
+    },
+    {
+      "description": "Explore TeamViewer's financial performance, including revenue, enterprise ARR, adjusted EBITDA growth, and FY guidance updates.",
+      "published_at": "CN, 23 thg 8 2026 04:51:00 GMT",
+      "title": "TeamViewer - Financial Results",
+      "url": "https://ir.teamviewer.com/publications/financial-results"
+    },
+    {
+      "description": "In the TeamViewer Community, you will find everything about TeamViewer, including help on all TeamViewer topics from other TeamViewer users and experts. All questions TeamViewer-related can be asked here in our community. Become a TeamViewer expert yourself!",
+      "published_at": "CN, 23 thg 8 2026 07:35:00 GMT",
+      "title": "Home - TeamViewer Community",
+      "url": "https://community.teamviewer.com/English"
+    }
+  ],
+  "route": "LEGITIMATE_HISTORICAL_WEB_ARCHIVE",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

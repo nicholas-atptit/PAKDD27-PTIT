@@ -1,0 +1,80 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:44:54.091700+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-012",
+  "final_url": "https://www.bing.com/search?format=rss&q=site%3Aweb.archive.org+%22%22+%22AMRT%22+2025",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "site:web.archive.org \"\" \"AMRT\" 2025",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-012/LEGITIMATE_HISTORICAL_WEB_ARCHIVE.xml",
+  "response_bytes": 6713,
+  "response_sha256": "fb8f4528bcb7b35422bb0183c1f4a30cd002ae66acdefc425a6342491bc3e200",
+  "result_count": 10,
+  "results": [
+    {
+      "description": "\uc774\ubc88 \uae00\uc5d0\uc11c\ub294 dxdiag\ub97c \ud65c\uc6a9\ud574 \ucef4\ud4e8\ud130 \uc131\ub2a5 \ubc0f \uc0ac\uc591\uc744 \ud655\uc778\ud558\ub294 \ubc29\ubc95\uc744 \uc0c1\uc138\ud788 \uc124\uba85\ud55c\ub2e4.1. dxdiag\ub780?dxdiag\ub294 DirectX Diagnostic Tool (DirectX \uc9c4\ub2e8 \ub3c4\uad6c)\uc758 \uc57d\uc790\ub85c, Windows\uc5d0\uc11c \uc81c\uacf5\ud558\ub294 \uae30\ubcf8 \uc2dc\uc2a4\ud15c \uc815\ubcf4 \ubc0f \uc9c4\ub2e8 \ub3c4\uad6c\ub2e4.dxdiag\ub85c \ud655\uc778\ud560 \uc218 \uc788\ub294 \uc815\ubcf4\uc6b4\uc601\uccb4\uc81c (OS) \ubc84\uc804 ...",
+      "published_at": "Th 4, 05 thg 8 2026 11:24:00 GMT",
+      "title": "dxdiag\ub85c \ucef4\ud4e8\ud130 \uc131\ub2a5 \ubc0f \uc0ac\uc591 \ud655\uc778 \ubc29\ubc95",
+      "url": "https://oopaque.tistory.com/489"
+    },
+    {
+      "description": "Windows \ub85c\uace0 + R \ud0a4\ub97c \ub20c\ub7ec \uc2e4\ud589 \ucc3d\uc744 \uc5f4\uc5b4\uc8fc\uac70\ub098 Windows \ub85c\uace0\uc5d0 \ub9c8\uc6b0\uc2a4 \uc6b0 \ud074\ub9ad \ud6c4 \uc2e4\ud589\uc744 \ub20c\ub7ec \uc2e4\ud589 \ucc3d\uc744 \uc5f4\uc5b4\uc900 \ub4a4 \uc0ac\uc9c4\uacfc \uac19\uc774 \"dxdiag\"\ub77c\uace0 \uc785\ub825\uc744 \ud574\uc900 \ub4a4 \ud655\uc778\ucc3d\uc744 \ub20c\ub7ec \uc90d\ub2c8\ub2e4.",
+      "published_at": "CN, 23 thg 8 2026 05:12:00 GMT",
+      "title": "Windows 10/11 \ub2e4\uc774\ub809\ud2b8 X \ubc84\uc804 \ud655\uc778 \ubc29\ubc95 - \ub124\uc774\ubc84 \ube14\ub85c\uadf8",
+      "url": "https://m.blog.naver.com/itcode21/222526202065"
+    },
+    {
+      "description": "\uc2e4\ud589 \ucc3d\uc774 \uc5f4\ub9ac\uba74 dxdiag \uc785\ub825 \ud6c4 \ud655\uc778 \uc744 \ub204\ub985\ub2c8\ub2e4. DirectX \uc9c4\ub2e8 \ub3c4\uad6c \uc2dc\uc2a4\ud15c \ud0ed\uc5d0\uc11c \uc2dc\uc2a4\ud15c \uc815\ubcf4\ub97c \ubcfc \uc218 \uc788\uc2b5\ub2c8\ub2e4. \uc6d0\ud558\ub294 \uc815\ubcf4\uac00 \uc5ec\uae30\uc5d0 \ub2e4 \uc788\uc5c8\ub124\uc694. \uc6b4\uc601 \uccb4\uc81c, \ud504\ub85c\uc138\uc11c, \uba54\ubaa8\ub9ac, DirectX \ubc84\uc804 \ud655\uc778\uc774 \ud544\uc694\ud588\uc2b5\ub2c8\ub2e4. \uadf8\ub798\ud53d \uce74\ub4dc\ub294 \ub514\uc2a4\ud50c\ub808\uc774 \ud0ed\uc5d0\uc11c \ubcfc \uc218 ...",
+      "published_at": "CN, 23 thg 8 2026 16:54:00 GMT",
+      "title": "\ub0b4 \ucef4\ud4e8\ud130 \uc0ac\uc591 \ud655\uc778 \ubc29\ubc95 (\uc124\uc815, \uc791\uc5c5 \uad00\ub9ac\uc790, DirectX \uc9c4\ub2e8\ub3c4\uad6c)",
+      "url": "https://www.adaysnote.com/%EB%82%B4-%EC%BB%B4%ED%93%A8%ED%84%B0-%EC%82%AC%EC%96%91-%ED%99%95%EC%9D%B8-%EB%B0%A9%EB%B2%95-%EC%84%A4%EC%A0%95-%EC%9E%91%EC%97%85-%EA%B4%80%EB%A6%AC%EC%9E%90-directx-%EC%A7%84%EB%8B%A8%EB%8F%84/"
+    },
+    {
+      "description": "\uc9c0\uae08\uae4c\uc9c0 \ub0b4 \ucef4\ud4e8\ud130 \uc0ac\uc591 \ud655\uc778\ud558\ub294 2\uac00\uc9c0 \ubc29\ubc95\uc744 \uc18c\uac1c\ud574\ub4dc\ub838\uc2b5\ub2c8\ub2e4. \uae30\ubcf8\uc801\uc73c\ub85c\ub294 \uc2dc\uc2a4\ud15c \uc18d\uc131\uc5d0\uc11c \ubcfc \uc218 \uc788\uc5c8\uc73c\uba70 \ub354 \ub514\ud14c\uc77c\ud55c \uc815\ubcf4\ub294 Dxdiag \ub97c \ud1b5\ud574 \ud655\uc778\uc774 \uac00\ub2a5\ud588\ub294\ub370\uc694.",
+      "published_at": "Th 7, 22 thg 8 2026 21:48:00 GMT",
+      "title": "\ub0b4 \ucef4\ud4e8\ud130 \uc0ac\uc591 \ud655\uc778 2\uac00\uc9c0 \ubc29\ubc95 : Dxdiag : \ub124\uc774\ubc84 \ube14\ub85c\uadf8",
+      "url": "https://blog.naver.com/ssogone/223547380936"
+    },
+    {
+      "description": "\uc774\ubc88\uc2dc\uac04\uc5d0\ub294 \ub2e4\uc774\ub809\ud2b8\uc5d1\uc2a4 \uc9c4\ub2e8\ub3c4\uad6c\ucc3d (dxdiag)\uc744 \uc5ec\ub294 \ubc29\ubc95\uc744 \uc54c\uc544\ubcf4\ub3c4\ub85d \ud558\uaca0\uc2b5\ub2c8\ub2e4. \ud574\ub2f9 \ucc3d\uc744 \uc5f4\uba74 \uc2dc\uc2a4\ud15c, \ub514\uc2a4\ud50c\ub808\uc774, \uc0ac\uc6b4\ub4dc, \uc785\ub825\uacfc \uac19\uc740 \uc815\ubcf4\ub4e4\uc744 \ubcf4\uc5ec\uc8fc\uae30\ub54c\ubb38\uc5d0 PC\uc758 \uc0ac\uc591\uc774\ub77c\ub4e0\uc9c0 \ud604\uc7ac \uc0ac\uc6a9\uc911\uc778 \ubaa8\ub378 \ubc0f \ub4dc\ub77c\uc774\ubc84 \ub4f1\uc744 \ud655\uc778\ud560 \uc218 \uc788\uc2b5\ub2c8\ub2e4.",
+      "published_at": "Th 2, 24 thg 8 2026 05:32:00 GMT",
+      "title": "dxdiag \uc2e4\ud589",
+      "url": "https://todaytip.tistory.com/644"
+    },
+    {
+      "description": "\ubc84\uc804 \ud655\uc778 \ub2e4\uc74c \ub2e8\uacc4\uc5d0 \ub530\ub77c DirectX \uc9c4\ub2e8 \ub3c4\uad6c\ub97c \uc0ac\uc6a9\ud558\uc5ec DirectX \ubc84\uc804\uc744 \ud655\uc778\ud558\ub824\uba74: \ub3c4\uad6c \ubaa8\uc74c\uc758 \uac80\uc0c9 \uc0c1\uc790\uc5d0 dxdiag \ub97c \uc785\ub825\ud55c \ub2e4\uc74c \uacb0\uacfc \ubaa9\ub85d\uc5d0\uc11c dxdiag \ub97c \uc120\ud0dd\ud569\ub2c8\ub2e4. DirectX \uc9c4\ub2e8 \ub3c4\uad6c \uc5d0\uc11c \uc2dc\uc2a4\ud15c \ud0ed\uc744 \uc120\ud0dd\ud55c \ub2e4\uc74c \uc2dc\uc2a4\ud15c \uc815\ubcf4 \uc5d0\uc11c DirectX \ubc84\uc804\uc744 \uac80\uc0ac\ud569\ub2c8\ub2e4.",
+      "published_at": "CN, 23 thg 8 2026 14:59:00 GMT",
+      "title": "PC\uc5d0 \uc124\uce58\ub41c DirectX \ubc84\uc804 | Microsoft Support",
+      "url": "https://support.microsoft.com/ko-KR/Windows/Hardware/Display-Graphics/which-version-of-directx-is-on-your-pc"
+    },
+    {
+      "description": "dxdiag\ub97c \uc785\ub825\ud558\uba74 DirectX \uc9c4\ub2e8 \ub3c4\uad6c\uac00 \uc2e4\ud589\ub418\uba70 \uc2dc\uc2a4\ud15c \ud0ed\uc5d0\uc11c \uc708\ub3c4\uc6b0 \ubc84\uc804, CPU\uc640 \uba54\ubaa8\ub9ac, DirectX\uc758 \ubc84\uc804\ub4f1 \ucef4\ud4e8\ud130\uc758 \uc8fc\uc694 \uc815\ubcf4\ub97c \ubcfc\uc218 \uc788\uc2b5\ub2c8\ub2e4. \ub514\uc2a4\ud50c\ub808\uc774 \ud0ed\uc73c\ub85c \ub118\uc5b4\uac00\uba74 \uadf8\ub798\ud53d\uce74\ub4dc\uc758 \uc774\ub984\uacfc \uce69\uc14b\uc885\ub958, \uadf8\ub798\ud53d\uce74\ub4dc\uc758 \uba54\ubaa8\ub9ac\uc640 \ud604\uc7ac \ud574\uc0c1\ub3c4\ub97c \ud655\uc778\ud560\uc218 \uc788\uc2b5\ub2c8\ub2e4.",
+      "published_at": "Th 7, 22 thg 8 2026 14:24:00 GMT",
+      "title": "dxdiag \uadf8\ub798\ud53d\uce74\ub4dc \ucef4\ud4e8\ud130 \uc0ac\uc591 DirectX \ubc84\uc804 \ud655\uc778\ud558\uae30",
+      "url": "https://extrememanual.net/4760"
+    },
+    {
+      "description": "This post includes answers for what is dxdiag, how to run dxdiag in Windows 10/11, DirectX Diagnostic Tool\u2019s main functions, and how to update dxdiag.exe driver.",
+      "published_at": "CN, 23 thg 8 2026 11:31:00 GMT",
+      "title": "How to Open and Run dxdiag.exe on Windows 10/11 - MiniTool",
+      "url": "https://www.minitool.com/news/dxdiag.html"
+    },
+    {
+      "description": "\ud604\uc7ac \uc708\ub3c4\uc6b0\uc758\uc124\uce58\ub41c \ub2e4\uc774\ub809\ud2b8x \ubc84\uc804\uc744 \ud655\uc778\ud558\ub294 \ubc29\ubc95\uc785\ub2c8\ub2e4. 1\ufe0f\u20e3 \ud0a4\ubcf4\ub4dc Windows\ud0a4\uc640 R\ud0a4\ub97c \ub3d9\uc2dc\uc5d0 \ub204\ub985\ub2c8\ub2e4. 2\ufe0f\u20e3\uc2e4\ud589\ucc3d\uc5d0 Dxdiag \ub77c\uace0 \uc785\ub825\ud569\ub2c8\ub2e4. 3\ufe0f\u20e3\ub2e4\uc774\ub809\ud2b8X12 \ubc84\uc804\uc744 \ud655\uc778\ud558\uba74 \ub429\ub2c8\ub2e4.",
+      "published_at": "Th 3, 18 thg 8 2026 22:57:00 GMT",
+      "title": "DirectX 12 \ub2e4\uc6b4\ub85c\ub4dc \ubc0f \uc124\uce58 \ubc29\ubc95 \ucd1d\uc815\ub9ac (\uc708\ub3c4\uc6b0 10\u00b711 \uc804\uc6a9)",
+      "url": "https://gnanggnang3.tistory.com/entry/DirectX-12-%EB%8B%A4%EC%9A%B4%EB%A1%9C%EB%93%9C-%EB%B0%8F-%EC%84%A4%EC%B9%98-%EB%B0%A9%EB%B2%95-%EC%B4%9D%EC%A0%95%EB%A6%AC-%EC%9C%88%EB%8F%84%EC%9A%B0-10%C2%B711-%EC%A0%84%EC%9A%A9"
+    },
+    {
+      "description": "\uc708\ub3c4\uc6b0 11\uc5d0\uc11c\ub294 Dxdiag\ub77c\ub294 \uc720\uc6a9\ud55c \ub3c4\uad6c\ub97c \ud1b5\ud574 \uc5ec\ub7ec\ubd84\uc758 \ucef4\ud4e8\ud130 \uc0ac\uc591\uc744 \uc190\uc27d\uac8c \ud655\uc778\ud560 \uc218 \uc788\uc2b5\ub2c8\ub2e4. \uc774 \uae00\uc5d0\uc11c\ub294 \uc708\ub3c4\uc6b0 11\uc5d0\uc11c Dxdiag\ub97c \ud65c\uc6a9\ud574 \ucef4\ud4e8\ud130 \uc0ac\uc591\uc744 \uac04\ud3b8\ud558\uac8c \uccb4\ud06c\ud558\ub294 \ubc29\ubc95\uc744 \uc790\uc138\ud788 \uc548\ub0b4\ud574 \ub4dc\ub9b4\uac8c\uc694.",
+      "published_at": "CN, 23 thg 8 2026 21:18:00 GMT",
+      "title": "\uc708\ub3c4\uc6b0 11\uc5d0\uc11c Dxdiag \uc644\ubcbd \uac00\uc774\ub4dc",
+      "url": "https://bangaehyoung.tistory.com/815"
+    }
+  ],
+  "route": "LEGITIMATE_HISTORICAL_WEB_ARCHIVE",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

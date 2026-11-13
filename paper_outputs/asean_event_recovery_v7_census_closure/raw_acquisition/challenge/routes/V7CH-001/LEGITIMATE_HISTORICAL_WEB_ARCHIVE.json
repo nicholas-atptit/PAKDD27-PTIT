@@ -1,0 +1,80 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:44:51.255510+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-001",
+  "final_url": "https://www.bing.com/search?format=rss&q=site%3Aweb.archive.org+%22Jasa+Marga+%28Persero%29+Tbk.%22+%22JSMR%22+2024",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "site:web.archive.org \"Jasa Marga (Persero) Tbk.\" \"JSMR\" 2024",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-001/LEGITIMATE_HISTORICAL_WEB_ARCHIVE.xml",
+  "response_bytes": 5747,
+  "response_sha256": "7f1bc28461258041d182d3a9ad2530ff4aed75d35b5fdec6c1a57afc26f6f1ee",
+  "result_count": 10,
+  "results": [
+    {
+      "description": "Join the Vivaldi Community to connect with friends from around the world and discuss technology, the future of the web, and development of the Vivaldi Browser.",
+      "published_at": "CN, 23 thg 8 2026 21:40:00 GMT",
+      "title": "web.whatsapp.com - Vivaldi Forum",
+      "url": "https://forum.vivaldi.net/topic/37179/web-whatsapp-com?page=2"
+    },
+    {
+      "description": "Hi, whatsapp.com - site indicates that you should use a different browser for Whatsapp Web. Any Solutions ? Thanks... Version: 7.7.3851.52 (Offizieller Bu...",
+      "published_at": "CN, 23 thg 8 2026 12:07:00 GMT",
+      "title": "whatsapp.com Web - use another Browser - Browser unsupported for ...",
+      "url": "https://forum.vivaldi.net/topic/113545/whatsapp.com-web-use-another-browser-browser-unsupported-for-whatsapp-web"
+    },
+    {
+      "description": "A family of Microsoft word processing software products for creating web, email, and print documents.",
+      "published_at": "Th 2, 02 thg 3 2026 09:00:00 GMT",
+      "title": "Printing word document with embedded excel chart - Microsoft Q&A",
+      "url": "https://answers.microsoft.com/en-us/msoffice/forum/all/printing-word-document-with-embedded-excel-chart/553007de-7e8d-43ce-960b-83adea69223e"
+    },
+    {
+      "description": "Microsoft Community",
+      "published_at": "Th 7, 15 thg 8 2026 14:04:00 GMT",
+      "title": "Microsoft Community",
+      "url": "https://answers.microsoft.com/en-us/windows/forum/all/cumulative-updates-february-27-2020-kb4535996/612f510a-0b26-4281-9f94-34b53ae98275"
+    },
+    {
+      "description": "Suddenly Whatsapp's web version in desktop mode that I use for web panels became extremely slow and unresponsive, and I cannot find a reason to blame for it. Everything from the text cursor selecting the typing area to image pasting is taking upwards of 15 seconds on a decent desktop.",
+      "published_at": "Th 4, 19 thg 8 2026 23:39:00 GMT",
+      "title": "Whatsapp web on web panel became extremely slow - Vivaldi Forum",
+      "url": "https://forum.vivaldi.net/topic/78815/whatsapp-web-on-web-panel-became-extremely-slow"
+    },
+    {
+      "description": "Almost everyday after start up, Whatsapp Web logged out and showing the QR-Code for reconnecting. It gets really frustrating, but I don't want to change my B...",
+      "published_at": "CN, 23 thg 8 2026 23:49:00 GMT",
+      "title": "Whatsapp Web logging out constantly - Vivaldi Forum",
+      "url": "https://forum.vivaldi.net/topic/112404/whatsapp-web-logging-out-constantly"
+    },
+    {
+      "description": "Here is the web page screenshot of crash. It keeps crashing on web.whatsapp.com when I click a chat everytime. It occurs after the last update. //MODEDIT: m...",
+      "published_at": "CN, 23 thg 8 2026 15:56:00 GMT",
+      "title": "Web Whatsapp keeps crashing after the last update.",
+      "url": "https://forum.vivaldi.net/topic/78284/web-whatsapp-keeps-crashing-after-the-last-update"
+    },
+    {
+      "description": "Vivaldi 3.4.2066.106 (Stable channel) (64-bit) does not permit files to be dragged and dropped into Whatsapp Web. The only way to add files to a Whatsapp chat is through the attachment feature of the chat.",
+      "published_at": "CN, 23 thg 8 2026 19:31:00 GMT",
+      "title": "Can't drag files into Whatsapp Web - Vivaldi Forum",
+      "url": "https://forum.vivaldi.net/topic/53153/can-t-drag-files-into-whatsapp-web"
+    },
+    {
+      "description": "I use whatsapp web with a bussines account on a fixed tab on vivaldi. If I have to download files from wathsapp, I have to download one file, then reload the webpage to download a second file.",
+      "published_at": "CN, 23 thg 8 2026 00:19:00 GMT",
+      "title": "Problem downloading files on whatsapp web - Vivaldi Forum",
+      "url": "https://forum.vivaldi.net/topic/73837/problem-downloading-files-on-whatsapp-web"
+    },
+    {
+      "description": "Open web.whatsapp.com Connect/login your phone/whatsapp Select a contact Instead of writing him/her click the emoticon icon Select \"GIF\" When the list of gifs is loading try to change the category, i.e. \"reaction\" After few seconds the Vivaldi stops to react and the cpu usage raises to 100%. Only killing the process helps. Thanks for your help.",
+      "published_at": "Th 3, 18 thg 8 2026 14:29:00 GMT",
+      "title": "Whatsapp Web gif problem - Vivaldi Forum",
+      "url": "https://forum.vivaldi.net/topic/31812/whatsapp-web-gif-problem"
+    }
+  ],
+  "route": "LEGITIMATE_HISTORICAL_WEB_ARCHIVE",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

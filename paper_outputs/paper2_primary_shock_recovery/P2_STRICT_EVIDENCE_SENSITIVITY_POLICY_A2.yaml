@@ -1,0 +1,89 @@
+schema: ASEAN_PAPER2_STRICT_EVIDENCE_SENSITIVITY_POLICY_A2_1.0
+terminology:
+  current: STRICT_EVIDENCE_SENSITIVITY_COHORT
+  deprecated_interpretation: STRICT_ROBUSTNESS_COHORT_as_fully_powered_inferential_robustness_sample
+  legacy_artifact_preserved_for_backward_compatibility: P2_STRICT_ROBUSTNESS_COHORT_A2.csv
+  current_artifact: P2_STRICT_EVIDENCE_SENSITIVITY_COHORT_A2.csv
+gates:
+  P2_STRICT_EVIDENCE_SENSITIVITY_READY:
+    definition: strict cohort contains valid events passing stricter semantic/census/overlap/price-quality/reference
+      conditions and descriptive estimates are legitimately computable
+    requires_arbitrary_total_n_threshold: false
+  P2_STRICT_INFERENTIAL_ROBUSTNESS_READY:
+    definition: FINAL strict cohort supports inferential analysis based on market-specific
+      N, market presence, risk-set N at 20/40/60/100, observed recoveries, censoring,
+      unique issuers, confidence-interval precision, and model-parameter requirements
+      where applicable
+    assessed_only_after:
+    - final_census_acquisition
+    - new_primary_shock_discovery
+    - semantic_classification
+    - price_eligibility
+    - event_order_rebuild
+    - final_cohort_freeze
+    - first_outcome_computation
+    recomputed_fields_final_census:
+    - strict_total_n
+    - strict_n_by_market
+    - strict_unique_issuers
+    - strict_event_year_distribution
+    post_outcome_fields:
+    - strict_risk_set_20
+    - strict_risk_set_40
+    - strict_risk_set_60
+    - strict_risk_set_100
+    - strict_recovered_n
+    - strict_censored_n
+    - strict_KM_CI_width
+    - strict_RMST_uncertainty
+    unsupported_status_label: NOT_RUN_SAMPLE_UNSUPPORTED
+    never_labeled_FAIL_when_unsupported: true
+main_analysis_dependency:
+  blocks_main_paper2_analysis: false
+  is_global_restart_condition: false
+  main_may_proceed_when_all_main_gates_pass_even_if_strict_inference_unsupported: true
+  example_allowed_status:
+    MAIN_ANALYSIS: READY
+    STRICT_EVIDENCE_SENSITIVITY: READY
+    STRICT_INFERENTIAL_ROBUSTNESS: NOT_RUN_SAMPLE_UNSUPPORTED
+permitted_descriptive_outputs_when_strict_inference_unsupported:
+- STRICT_N
+- MARKET_COMPOSITION
+- EVENT_COMPOSITION
+- MDD_DISTRIBUTION
+- TIME_TO_BOTTOM_DISTRIBUTION
+- RECOVERY_AT_20
+- RECOVERY_AT_40
+- RECOVERY_AT_60
+- RECOVERY_AT_100
+- CENSORING_SUMMARY
+- OVERALL_RMST_IF_ESTIMABLE
+- INDIVIDUAL_EVENT_OUTCOME_TABLE
+- DIRECTION_AND_MAGNITUDE_COMPARISON_WITH_MAIN_COHORT
+prohibited_until_inferential_upgrade:
+- FOUR_MARKET_LOGRANK
+- PAIRWISE_MARKET_HYPOTHESIS_TESTS
+- COX
+- AFT
+- STATISTICAL_REPLICATION_CLAIMS
+upgrade_rule_if_final_strict_sample_becomes_adequate:
+  permitted:
+  - KM_BY_MARKET
+  - RMST_BY_MARKET
+  - GLOBAL_LOGRANK
+  - PAIRWISE_WITH_MULTIPLICITY_CORRECTION
+  - COX_AFT_ONLY_IF_THEIR_OWN_GATES_PASS
+  trigger: AUTOMATIC_AND_RULE_BASED_NOT_OUTCOME_DRIVEN
+  sample_selection_may_never_change_based_on_outcomes: true
+approved_methods_wording: A high-stringency evidence subset was prespecified as a
+  sensitivity analysis requiring stricter semantic, census, overlap, price-quality,
+  and reference-price conditions. Because its final size and market composition may
+  be limited, it is not automatically treated as a fully powered inferential replication.
+  Inferential analyses are conducted only when final market-specific risk sets and
+  sample adequacy support them.
+approved_results_wording_small_strict_n: The strict evidence subset is interpreted
+  descriptively rather than as an independent inferential replication. Its estimates
+  are used to assess the directional and magnitude sensitivity of the primary findings
+  to stricter evidence requirements.
+forbidden_wording_unless_inferentially_supported: the robustness test confirms the
+  result

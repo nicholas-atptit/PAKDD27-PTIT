@@ -1,0 +1,80 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:45:25.761639+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-080",
+  "final_url": "https://www.bing.com/search?format=rss&q=%22%22+%22VIC%22+2025+investor+relations+announcement",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "\"\" \"VIC\" 2025 investor relations announcement",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-080/ISSUER_IR.xml",
+  "response_bytes": 6036,
+  "response_sha256": "95ef3df40c2f9df7ab24782a826c77d2c77429d6d3fe74e866c5876822a91c7d",
+  "result_count": 10,
+  "results": [
+    {
+      "description": "T\u1eadp \u0111o\u00e0n VINGROUP - CTCP (HOSE: VIC) ti\u1ec1n th\u00e2n l\u00e0 T\u1eadp \u0111o\u00e0n Technocom, th\u00e0nh l\u1eadp n\u0103m 1993 t\u1ea1i Ucraina. \u0110\u1ea7u nh\u1eefng n\u0103m 2000, Technocom tr\u1edf v\u1ec1 Vi\u1ec7t Nam, t\u1eadp trung \u0111\u1ea7u t\u01b0 v\u00e0o l\u0129nh v\u1ef1c du l\u1ecbch v\u00e0 b\u1ea5t \u0111\u1ed9ng s\u1ea3n v\u1edbi hai th\u01b0\u01a1ng hi\u1ec7u chi\u1ebfn l\u01b0\u1ee3c ban \u0111\u1ea7u l\u00e0 Vinpearl v\u00e0 Vincom.",
+      "published_at": "CN, 23 thg 8 2026 16:18:00 GMT",
+      "title": "VIC: T\u1eadp \u0111o\u00e0n VINGROUP - CTCP - VietstockFinance",
+      "url": "https://finance.vietstock.vn/VIC-tap-doan-vingroup-ctcp.htm"
+    },
+    {
+      "description": "T\u1eadp \u0111o\u00e0n Vingroup - C\u00f4ng ty C\u1ed5 ph\u1ea7n (M\u00e3 HOSE: VIC). Gi\u00e1 c\u1ed5 phi\u1ebfu ( chi\u1ec1u 21/08/2026): 205.000 VN\u0110. Kh\u1ed1i l\u01b0\u1ee3ng 3.196.900. V\u1ed1n h\u00f3a tt: 1.591.248,2 t\u1ef7 VN\u0110. Tra c\u1ee9u c\u1ed5 phi\u1ebfu - GD c\u1ed5 \u0111\u00f4ng - T\u1ea3i BCTC tr\u00ean CafeF",
+      "published_at": "CN, 23 thg 8 2026 23:34:00 GMT",
+      "title": "VIC: T\u1eadp \u0111o\u00e0n Vingroup - C\u00f4ng ty C\u1ed5 ph\u1ea7n (HOSE) - CafeF",
+      "url": "https://cafef.vn/du-lieu/hose/vic-tap-doan-vingroup-cong-ty-co-phan.chn"
+    },
+    {
+      "description": "T\u1eadp \u0111o\u00e0n VINGROUP - CTCP (HOSE: VIC) ti\u1ec1n th\u00e2n l\u00e0 T\u1eadp \u0111o\u00e0n Technocom, th\u00e0nh l\u1eadp n\u0103m 1993 t\u1ea1i Ucraina. \u0110\u1ea7u nh\u1eefng n\u0103m 2000, Technocom tr\u1edf v\u1ec1 Vi\u1ec7t Nam, t\u1eadp trung \u0111\u1ea7u t\u01b0 v\u00e0o l\u0129nh v\u1ef1c du l\u1ecbch v\u00e0 b\u1ea5t \u0111\u1ed9ng s\u1ea3n v\u1edbi hai th\u01b0\u01a1ng hi\u1ec7u chi\u1ebfn l\u01b0\u1ee3c ban \u0111\u1ea7u l\u00e0 Vinpearl v\u00e0 Vincom.",
+      "published_at": "Th 3, 28 thg 7 2026 21:13:00 GMT",
+      "title": "VIC: T\u1eadp \u0111o\u00e0n VINGROUP - CTCP - VietstockFinance",
+      "url": "https://finance.vietstock.vn/VIC-vingroup-joint-stock-company.htm"
+    },
+    {
+      "description": "Xem th\u00f4ng tin chi ti\u1ebft v\u1ec1 c\u1ed5 phi\u1ebfu T\u1eadp \u0111o\u00e0n VINGROUP - CTCP (Ch\u1ee9ng kho\u00e1n VIC) g\u1ed3m \u0110\u1ecbnh Gi\u00e1, Bi\u1ec3u \u0110\u1ed3, L\u1ecbch Tr\u1ea3 C\u1ed5 T\u1ee9c, B\u00e1o C\u00e1o v\u1ec1 T\u1eadp \u0111o\u00e0n VINGROUP - CTCP v\u00e0 h\u01a1n th\u1ebf n\u1eefa.",
+      "published_at": "Th 2, 24 thg 8 2026 00:32:00 GMT",
+      "title": "Gi\u00e1 C\u1ed5 Phi\u1ebfu VIC H\u00f4m Nay + Bi\u1ec3u \u0110\u1ed3 & L\u1ecbch Tr\u1ea3 C\u1ed5 T\u1ee9c",
+      "url": "https://simplize.vn/co-phieu/VIC"
+    },
+    {
+      "description": "Tin t\u1ee9c Tin t\u1ee9c li\u00ean quan VIC HPG + 2.60 % Ph\u1ea1m Nh\u1eadt V\u01b0\u1ee3ng Tr\u1ea7n \u0110\u00ecnh Long Ph\u1ea1m Thu H\u01b0\u01a1ng Nguy\u1ec5n Th\u1ecb Ph\u01b0\u01a1ng Th\u1ea3o Nhi\u1ec1u t\u1ec9 ph\u00fa Vi\u1ec7t t\u0103ng t\u00e0i s\u1ea3n, \u00f4ng Ph\u1ea1m Nh\u1eadt V\u01b0\u1ee3ng th\u00eam 900 tri\u1ec7u USD sau 4 ng\u00e0y",
+      "published_at": "CN, 23 thg 8 2026 10:48:00 GMT",
+      "title": "VIC - T\u1eadp \u0111o\u00e0n Vingroup - CTCP",
+      "url": "https://fireant.vn/ma-chung-khoan/VIC"
+    },
+    {
+      "description": "VIC: T\u1ed5ng quan d\u1eef li\u1ec7u doanh nghi\u1ec7p. C\u1eadp nh\u1eadt gi\u00e1 c\u1ed5 phi\u1ebfu. \u0110\u1ed3 th\u1ecb, ph\u00e2n t\u00edch, th\u1ed1ng k\u00ea ch\u1ec9 s\u1ed1 t\u00e0i ch\u00ednh. Tin t\u1ee9c, s\u1ef1 ki\u1ec7n. L\u1ecbch s\u1eed gi\u00e1, giao d\u1ecbch. H\u1ed3 s\u01a1 doanh nghi\u1ec7p. T\u00e0i li\u1ec7u c\u1ed5 \u0111\u00f4ng",
+      "published_at": "Th 2, 24 thg 8 2026 00:32:00 GMT",
+      "title": "VIC: T\u1eadp \u0111o\u00e0n VINGROUP - CTCP | T\u1ed5ng quan | 24HMoney",
+      "url": "https://24hmoney.vn/stock/VIC"
+    },
+    {
+      "description": "C\u1ed5 phi\u1ebfu VIC thu\u1ed9c T\u1eadp \u0111o\u00e0n VINGROUP - CTCP (HOSE). Xem th\u00eam th\u00f4ng tin chi ti\u1ebft v\u1ec1 VIC bao g\u1ed3m Gi\u00e1, Bi\u1ec3u \u0111\u1ed3, B\u00e1o c\u00e1o kinh doanh, ph\u00e2n t\u00edch k\u1ef9 thu\u1eadt,...",
+      "published_at": "CN, 23 thg 8 2026 09:15:00 GMT",
+      "title": "VIC (HOSE) - T\u1eadp \u0111o\u00e0n VINGROUP - CTCP | Senses DNSE",
+      "url": "https://www.dnse.com.vn/senses/co-phieu-VIC"
+    },
+    {
+      "description": "Vingroup v\u00e0 LPBank c\u00f9ng v\u01b0\u1ee3t \u0111\u1ec9nh l\u1ecbch s\u1eed 24/06/2026 11:59 C\u1ea3 VIC v\u00e0 LPB \u0111\u1ec1u l\u00e0 nh\u1eefng c\u1ed5 phi\u1ebfu \u0111\u00f3ng g\u00f3p t\u1ed1t nh\u1ea5t v\u00e0o s\u1eafc xanh c\u1ee7a th\u1ecb tr\u01b0\u1eddng chung.",
+      "published_at": "CN, 23 thg 8 2026 20:00:00 GMT",
+      "title": "Vic : T\u1eeb h\u00f4m nay, Vingroup ch\u00ednh th\u1ee9c c\u00f3 m\u1eabu con d\u1ea5u m\u1edbi",
+      "url": "https://cafef.vn/vic.html"
+    },
+    {
+      "description": "VIC g\u00f3c nh\u00ecn k\u1ef9 thu\u1eadt Nh\u00ecn v\u00e0o bi\u1ec3u \u0111\u1ed3 cho th\u1ea5y VIC \u0111\u00e3 c\u00f3 1 kho\u1ea3ng th\u1eddi gian d\u00e0i \u0111i ngang v\u00e0 gi\u1eef n\u1ec1n gi\u00e1 quanh 40,000. N\u1ebfu VIC t\u1ea1o \u0111\u00e1y th\u00e0nh c\u00f4ng t\u1ea1i m\u1ee9c gi\u00e1 38,700 th\u00ec kh\u1ea3 n\u0103ng gi\u00e1 s\u1ebd t\u0103ng d\u1ea7n t\u1eeb n\u1ec1n gi\u00e1 40,000.",
+      "published_at": "CN, 23 thg 8 2026 23:27:00 GMT",
+      "title": "VIC Gi\u00e1 c\u1ed5 phi\u1ebfu v\u00e0 Bi\u1ec3u \u0111\u1ed3 \u2014 HOSE:VIC \u2014 TradingView",
+      "url": "https://vn.tradingview.com/symbols/HOSE-VIC/"
+    },
+    {
+      "description": "Th\u00f4ng tin v\u1ec1 c\u1ed5 phi\u1ebfu Vingroup (VIC), bao g\u1ed3m b\u1ea3ng gi\u00e1 tr\u1ef1c tuy\u1ebfn mi\u1ec5n ph\u00ed, d\u1eef li\u1ec7u l\u1ecbch s\u1eed c\u1ee7a Vingroup JSC (ISIN: VN000000VIC9), bi\u1ec3u \u0111\u1ed3, ph\u00e2n t\u00edch k\u1ef9 thu\u1eadt, nh\u1eadn \u0111\u1ecbnh chuy\u00ean s\u00e2u v\u00e0 nhi\u1ec1u n\u1ed9i...",
+      "published_at": "CN, 23 thg 8 2026 18:55:00 GMT",
+      "title": "Gi\u00e1 c\u1ed5 phi\u1ebfu Vingroup JSC | Ch\u1ee9ng kho\u00e1n VIC - Investing.com",
+      "url": "https://vn.investing.com/equities/vingroup-jsc"
+    }
+  ],
+  "route": "ISSUER_IR",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

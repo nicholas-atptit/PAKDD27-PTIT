@@ -1,0 +1,75 @@
+{
+  "all_prior_numbers_reproduce": true,
+  "max_abs_delta_vs_prior_claim_over_all_quantities": 4.9e-05,
+  "mechanism_grades_revised": 5,
+  "factual_errors_in_manuscript": 2,
+  "summary": "Every number in the prior analysis reproduces to within rounding. The evidentiary grading does not: two claimed 'isolated / directly verified' contrasts (INTP calendar, SAB non-separability) are mis-graded, the BTS machine-zero residual certifies an algebraic identity rather than a measurement, one SAB component the prior audit declared uncomputable is computable, and two manuscript sentences are factually wrong about registry state and about which dates are root dates."
+}
+
+per-case deltas vs prior claim:
+
+BTS:
+   b0_path_n                    0.0
+   fin_path_n                   0.0
+   b0_reference                 -0.0
+   fin_reference                -0.0
+   b0_mrl_pct                   -1.5e-05
+   fin_mrl_pct                  -8e-06
+   delta_pp                     7e-06
+   b0_boundary                  MATCH
+   fin_boundary                 MATCH
+   boundary_component_pp        7e-06
+   calendar_n                   0
+   calendar_pp                  0.0
+   prefix_n                     0
+   prefix_pp                    0.0
+
+SAB:
+   b0_path_n                    0.0
+   fin_path_n                   0.0
+   b0_reference                 0.0
+   fin_reference                0.0
+   b0_mrl_pct                   -3.2e-05
+   fin_mrl_pct                  4.9e-05
+   delta_pp                     -1.9e-05
+   b0_boundary                  MATCH
+   fin_boundary                 MATCH
+   boundary_component_pp        None
+   calendar_n                   0
+   calendar_pp                  None
+   prefix_n                     0
+   prefix_pp                    4.6e-05
+
+MAPI:
+   b0_path_n                    0.0
+   fin_path_n                   0.0
+   b0_reference                 0.0
+   fin_reference                -0.0
+   b0_mrl_pct                   -2.2e-05
+   fin_mrl_pct                  1.3e-05
+   delta_pp                     3.5e-05
+   b0_boundary                  MATCH
+   fin_boundary                 MATCH
+   boundary_component_pp        0.0
+   calendar_n                   0
+   calendar_pp                  0.0
+   prefix_n                     0
+   prefix_pp                    0.0
+
+INTP:
+   b0_path_n                    0.0
+   fin_path_n                   0.0
+   b0_reference                 0.0
+   fin_reference                0.0
+   b0_mrl_pct                   -1.9e-05
+   fin_mrl_pct                  -2e-06
+   delta_pp                     1.7e-05
+   b0_boundary                  MATCH
+   fin_boundary                 MATCH
+   boundary_component_pp        0.0
+   calendar_n                   0
+   calendar_pp                  2.2e-05
+   prefix_n                     0
+   prefix_pp                    3.6e-05
+
+written: K:\VSEF NEW PAPER\PAKDD2027_FINAL_ADVERSARIAL_AUDIT_20261112\outputs\contrasts\contrast_recompute.json

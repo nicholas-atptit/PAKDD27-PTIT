@@ -1,0 +1,22 @@
+﻿requirement,verified,authoritative_evidence,scope_limit
+"Named final data, evaluation and author deliverables",True,FINAL_EVENT_REGISTRY.csv;FINAL_EVENT_TIMELINE.csv;FINAL_ANALYTICAL_COHORT.parquet;FINAL_EVENT_LEVEL_OUTCOMES.csv;SOURCE_TO_EVENT_LINEAGE.csv;FINAL_CORRECTION_LEDGER.csv;BASELINE_VS_FINAL.csv;MATCHED_EVENT_COMPARISON.csv;COMMON_SUPPORT_ANALYSIS.csv;QC_FAILURE_MODE_EVIDENCE.csv;FINAL_QC_ABLATIONS.csv;SURVIVAL_SUPPORT_AND_IDENTIFIABILITY.csv;REGISTRY_COMPLETENESS_LIMITS.csv;PAKDD_EMPIRICAL_CLAIM_EVIDENCE_MATRIX.md;PAKDD_AUTHOR_RESULTS_HANDOFF.md;FINAL_SCIENTIFIC_CLOSEOUT.md;FINAL_SCOPE_CLOSEOUT.csv;README_REPRODUCE.md;ENVIRONMENT_MANIFEST.json,
+Sealed E4 verified against reconciliation targets,True,evidence/SEALED_E4_RECONCILIATION.json; sealed baseline manifest,
+"Historical inputs, original labels and sealed E4 preserved",True,evidence/INITIAL_PRESERVATION_MANIFEST.csv; evidence/FINAL_PRESERVATION_VERIFICATION.json,"Seven pre-existing historical mismatches remain disclosed, not rewritten."
+53 initially missing originals prioritized by actual exposure,True,SOURCE_MISSING_EXPOSURE_AND_PRIORITY.csv; outputs/CONDITIONAL_MISSING_SOURCE_BOUNDARY_EXPOSURE.csv; actual request log,Context is distinct from exact originals; conditional exposure is not a classification.
+"Sources map to actual bytes, roles and downstream IDs",True,SOURCE_TO_EVENT_LINEAGE.csv; RECOVERED_DOCUMENT_REVIEW.csv; source bytes,Later contextual publications do not prove point-in-time availability of all attributes.
+Corrections implemented with before/after lineage,True,FINAL_CORRECTION_LEDGER.csv; config/e4_policy_v1.json; tests/test_finalization.py,
+"Full-cohort, composition and reference support calculated",True,BASELINE_VS_FINAL.csv; outputs/COHORT_COMPOSITION.csv; Figure3,Different cohorts; aggregate contrast is not paired.
+Source-linked pairing separate from unsourced same-record diagnostics,True,MATCHED_EVENT_COMPARISON.csv; outputs/MATCHED_COMPARISON_SUMMARY.csv; Figure4,Working membership/materiality remains explicit; no unmatched pseudo-pairs.
+Common-support estimands and actual support separated,True,COMMON_SUPPORT_ANALYSIS.csv; outputs/COMMON_SUPPORT_SUMMARY.csv,"Calendar intersection, equal clock and complete horizons are distinct conditional samples."
+Saved B0 paths independently reconstructed and reconciled,True,outputs/HISTORICAL_PATH_RECONSTRUCTION_CHECK.csv; tolerance1e-12,
+Unsupported survival points excluded and risk sets present,True,SURVIVAL_SUPPORT_AND_IDENTIFIABILITY.csv; Figure6,
+Headline horizon determined by support criterion,True,config/final_analysis_v1.json; outputs/HEADLINE_ESTIMAND_DECISION.json,RMST20 remains secondary with sparse later support; no favorable-horizon replacement.
+Recurrent-security bootstrap diagnostics executed,True,outputs/SURVIVAL_CLUSTER_BOOTSTRAP.json; outputs/PAIRED_SECURITY_BOOTSTRAP.json,Conditional exploratory intervals are not unconditional coverage or significance tests.
+Six actual matched-design ablations and gate interactions,True,FINAL_QC_ABLATIONS.csv; outputs/ABLATION_MATCHED_PATH_DETAILS.csv; Figure5,Intake fixed; root/role/boundary interactions are not additive accuracy contributions.
+All required failure mechanisms have actual denominator/evidence,True,QC_FAILURE_MODE_EVIDENCE.csv; outputs/FAILURE_CASE_LEDGER.csv; Figure2,Control behavior is not falsely promoted into an original-registry defect.
+Independent reference inspected without fabrication,True,outputs/INDEPENDENT_REFERENCE_INSPECTION.json; REGISTRY_COMPLETENESS_LIMITS.csv,Independent accuracy and H4 remain NOT_ESTABLISHED.
+Six figures with complete formats and actual visual inspection,True,figures/FIGURE_MANIFEST.csv; figures/VISUAL_QA.json; PNG/PDF/SVG exports,Figure counts use explicit mixed units and display crosswalk.
+"Claim categories, evidence and prohibited overinterpretations",True,PAKDD_EMPIRICAL_CLAIM_EVIDENCE_MATRIX.md; PAKDD_AUTHOR_RESULTS_HANDOFF.md,"No substantive manuscript prose, significance, population accuracy or full registry certification."
+All tests actually executed without skips/disabled assertions,True,logs/TEST_EXECUTION_RECEIPT.json; isolated legacy and extended final suites,
+"Full fresh repeat covers final tables, paths, bootstrap and figures",True,outputs/FINAL_REPEATABILITY.json; outputs/FINAL_REPEATABILITY_ARTIFACTS.csv,
+Eight closeout questions answered with scope-specific statuses,True,FINAL_SCOPE_CLOSEOUT.csv; FINAL_SCIENTIFIC_CLOSEOUT.md,Intended failure-analysis completion is separate from stronger benchmark claims.

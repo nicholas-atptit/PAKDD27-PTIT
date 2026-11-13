@@ -1,0 +1,80 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:44:50.719501+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-002",
+  "final_url": "https://www.bing.com/search?format=rss&q=%22Erajaya+Swasembada+Tbk.%22+%22ERAA%22+2024+%28default+OR+merger+OR+fire+OR+suspension+OR+acquisition+OR+sanction+OR+rights+issue%29",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "\"Erajaya Swasembada Tbk.\" \"ERAA\" 2024 (default OR merger OR fire OR suspension OR acquisition OR sanction OR rights issue)",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-002/WEB_SEARCH_DISCOVERY.xml",
+  "response_bytes": 6400,
+  "response_sha256": "08da718c430466f7727acb7e254a671921194df8dc0aafda3076fe5571ef2e89",
+  "result_count": 10,
+  "results": [
+    {
+      "description": "The Indian numbering system is used in India, Pakistan, Nepal, Sri Lanka, and Bangladesh to express large numbers, which differs from the International System of Units. Commonly used quantities include lakh (one hundred thousand, 10 5) and crore (ten million, 10 7) \u2013 written as 1,00,000 and 1,00,00,000 respectively in some locales. [1] For example: 150,000 rupees is \"1.5 lakh rupees\" which can be written as \"1,50,000 rupees\", and 30,000,000 (thirty million) rupees is referred to as \"3 ...",
+      "published_at": "CN, 23 thg 8 2026 11:10:00 GMT",
+      "title": "Indian numbering system - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Indian_numbering_system"
+    },
+    {
+      "description": "Wolfram|Alpha brings expert-level knowledge and capabilities to the broadest possible range of people\u2014spanning all professions and education levels.",
+      "published_at": "CN, 23 thg 8 2026 06:31:00 GMT",
+      "title": "0000000000000000000000000000000000000 - Wolfram|Alpha",
+      "url": "https://www.wolframalpha.com/input/?i=0000000000000000000000000000000000000"
+    },
+    {
+      "description": "Count all the way up to One Quadrillion with our big numbers, math for kids counting video! Your child will learn all the big numbers like million, billion, ...",
+      "published_at": "Th 7, 22 thg 8 2026 23:07:00 GMT",
+      "title": "Big NUMBERS & COUNTING for KIDS! (FUN Math Learning Video for Children)",
+      "url": "https://www.youtube.com/watch?v=lHyiRVQGqpc"
+    },
+    {
+      "description": "Ever wonder how many zeros are in a million, billion, or even a vigintillion? Explore our comprehensive chart detailing the number of zeros for large numbers.",
+      "published_at": "CN, 23 thg 8 2026 13:04:00 GMT",
+      "title": "Amounts of Zeros in a Million, Billion, Trillion, and More",
+      "url": "https://www.theedadvocate.org/amounts-of-zeros-in-a-million-billion-trillion-and-more/"
+    },
+    {
+      "description": "Million Calculator A million calculator is a free online tool that converts between number scales including million, billion, trillion, thousand, lakh, crore, and arab. This calculator bridges the Western numbering system (million/billion) with the Indian numbering system (lakh/crore). To convert any raw number into millions, use our number to million converter. For currency conversions, use our currency converter or count physical cash with the money counter calculator.",
+      "published_at": "CN, 23 thg 8 2026 05:12:00 GMT",
+      "title": "Million Calculator | Convert Million, Billion, Lakh, Crore",
+      "url": "https://www.easyunitconverter.com/million-calculator"
+    },
+    {
+      "description": "Learn what million, billion, and trillion is easily with easy examples, conversion tips, and a useful chart. Perfect for students and beginners.",
+      "published_at": "Th 2, 24 thg 8 2026 02:48:00 GMT",
+      "title": "Million, Billion, Trillion Definition, Conversion Chart & Table",
+      "url": "https://testbook.com/maths/million-billion-trillion"
+    },
+    {
+      "description": "Last modified August 23 02:18 EDT 2026. Contains 398552 sequences.",
+      "published_at": "CN, 23 thg 8 2026 07:50:00 GMT",
+      "title": "The On-Line Encyclopedia of Integer Sequences (OEIS)",
+      "url": "https://oeis.org/"
+    },
+    {
+      "description": "Most people know 1,000 is called a thousand, and 1,000,000 is called a million, but what is a quadrillion? Or a sextillion? I have compiled this list for that purpose. There is not a standard naming scheme for numbers over a million, and different countries call numbers different things. There are two common naming conventions, most countries use one or the other. They are the Short Scale system (formerly called the American system), and the Long Scale system (formerly called the British ...",
+      "published_at": "Th 2, 24 thg 8 2026 02:05:00 GMT",
+      "title": "Online Conversion - Large Numbers",
+      "url": "https://onlineconversion.com/large_numbers.htm"
+    },
+    {
+      "description": "Learn how many zeros are in million, billion, trillion, and more. Covers common numbers, digital storage, Indian numbering, and polynomial zeros.",
+      "published_at": "CN, 23 thg 8 2026 22:09:00 GMT",
+      "title": "How Many Zeros - Count Zeros in Large Numbers",
+      "url": "https://howmanyzeros.org/"
+    },
+    {
+      "description": "Very Large Number Calculator: Online Big Integer Math Tool This very large number calculator lets you work with numbers that go far beyond what a normal calculator or phone app can handle. Standard calculators usually break down after 15 or 16 digits. This tool has no such limit.",
+      "published_at": "Th 2, 24 thg 8 2026 02:05:00 GMT",
+      "title": "Very Large Number Calculator - Big Integer Math Tool",
+      "url": "https://jcalculator.com/very-large-number-calculator/"
+    }
+  ],
+  "route": "WEB_SEARCH_DISCOVERY",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

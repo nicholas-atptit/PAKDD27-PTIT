@@ -1,0 +1,80 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:45:03.623575+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-034",
+  "final_url": "https://www.bing.com/search?format=rss&q=site%3Asc.com.my+%22%22+OR+%223816%22+2023",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "site:sc.com.my \"\" OR \"3816\" 2023",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-034/REGULATOR_ARCHIVE.xml",
+  "response_bytes": 4516,
+  "response_sha256": "7bfc5fe61a5e13726166b05c4643ca5cd2ff985377b2baa542860ec260b7310d",
+  "result_count": 10,
+  "results": [
+    {
+      "description": "Not your computer? Use a private browsing window to sign in. Learn more about using Guest mode Next Create account",
+      "published_at": "CN, 23 thg 8 2026 13:04:00 GMT",
+      "title": "Sign in - Google Accounts",
+      "url": "https://accounts.google.com/"
+    },
+    {
+      "description": "Gmail is email that\u2019s intuitive, efficient, and useful. 15 GB of storage, less spam, and mobile access.",
+      "published_at": "CN, 23 thg 8 2026 18:19:00 GMT",
+      "title": "Gmail - Google Accounts",
+      "url": "https://accounts.google.com/login?service=mail"
+    },
+    {
+      "description": "Recover your Google Account username if you have forgotten it by following the steps provided on this page.",
+      "published_at": "CN, 23 thg 8 2026 13:04:00 GMT",
+      "title": "Sign in - Google Accounts",
+      "url": "https://accounts.google.com/signin/usernamerecovery"
+    },
+    {
+      "description": "Gmail ist ein intuitiver, effizienter und n\u00fctzlicher E-Mail-Dienst mit 15 GB Speicherplatz, weniger Spam und mobilem Zugriff.",
+      "published_at": "CN, 23 thg 8 2026 16:25:00 GMT",
+      "title": "Gmail - Google Accounts",
+      "url": "https://accounts.google.com/login?service=mail&hl=de"
+    },
+    {
+      "description": "Nicht Ihr Computer? Dann k\u00f6nnen Sie f\u00fcr die Anmeldung ein Fenster zum privaten Surfen \u00f6ffnen. Weitere Informationen zur Verwendung des Gastmodus Weiter Konto erstellen",
+      "published_at": "CN, 23 thg 8 2026 11:24:00 GMT",
+      "title": "Anmelden \u2013 Google Konten",
+      "url": "https://accounts.google.com/login?hl=de"
+    },
+    {
+      "description": "\u0e43\u0e0a\u0e49\u0e1a\u0e31\u0e0d\u0e0a\u0e35 Google \u0e02\u0e2d\u0e07\u0e04\u0e38\u0e13 \u0e2d\u0e35\u0e40\u0e21\u0e25\u0e2b\u0e23\u0e37\u0e2d\u0e42\u0e17\u0e23\u0e28\u0e31\u0e1e\u0e17\u0e4c \u0e2b\u0e32\u0e01\u0e25\u0e37\u0e21\u0e2d\u0e35\u0e40\u0e21\u0e25 \u0e1e\u0e34\u0e21\u0e1e\u0e4c ...",
+      "published_at": "CN, 23 thg 8 2026 09:01:00 GMT",
+      "title": "\u0e25\u0e07\u0e0a\u0e37\u0e48\u0e2d\u0e40\u0e02\u0e49\u0e32\u0e43\u0e0a\u0e49 - \u0e1a\u0e31\u0e0d\u0e0a\u0e35 Google",
+      "url": "https://accounts.google.com/login?hl=th"
+    },
+    {
+      "description": "Bukan komputer Anda? Gunakan jendela penjelajahan rahasia untuk login. Pelajari lebih lanjut cara menggunakan Mode tamu Berikutnya Buat akun",
+      "published_at": "CN, 23 thg 8 2026 08:18:00 GMT",
+      "title": "Login - Akun Google",
+      "url": "https://accounts.google.com/login?hl=id"
+    },
+    {
+      "description": "N\u00e3o est\u00e1 no seu computador? Use uma janela de navega\u00e7\u00e3o privada para fazer login. Saiba como usar o modo visitante. Avan\u00e7ar Criar conta",
+      "published_at": "CN, 23 thg 8 2026 13:04:00 GMT",
+      "title": "Fazer login nas Contas do Google",
+      "url": "https://accounts.google.com/login?hl=pt-BR"
+    },
+    {
+      "description": "\ub0b4 \ucef4\ud4e8\ud130\uac00 \uc544\ub2cc\uac00\uc694? \uc2dc\ud06c\ub9bf \ube0c\ub77c\uc6b0\uc9d5 \ucc3d\uc744 \uc0ac\uc6a9\ud558\uc5ec \ub85c\uadf8\uc778\ud558\uc138\uc694. \uac8c\uc2a4\ud2b8 \ubaa8\ub4dc \uc0ac\uc6a9 \ubc29\ubc95 \uc790\uc138\ud788 \uc54c\uc544\ubcf4\uae30 \ub2e4\uc74c \uacc4\uc815 ...",
+      "published_at": "CN, 23 thg 8 2026 16:25:00 GMT",
+      "title": "\ub85c\uadf8\uc778 - Google \uacc4\uc815",
+      "url": "https://accounts.google.com/login?hl=ko"
+    },
+    {
+      "description": "Niet jouw computer? Gebruik een venster voor priv\u00e9 browsen om in te loggen. Meer informatie over het gebruik van de gastmodus Volgende Account maken",
+      "published_at": "CN, 23 thg 8 2026 11:03:00 GMT",
+      "title": "Inloggen - Google Accounts",
+      "url": "https://accounts.google.com/login?hl=nl"
+    }
+  ],
+  "route": "REGULATOR_ARCHIVE",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

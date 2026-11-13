@@ -1,0 +1,80 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:45:10.174292+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-046",
+  "final_url": "https://www.bing.com/search?format=rss&q=site%3Aweb.archive.org+%22%22+%221961%22+2025",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "site:web.archive.org \"\" \"1961\" 2025",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-046/LEGITIMATE_HISTORICAL_WEB_ARCHIVE.xml",
+  "response_bytes": 5224,
+  "response_sha256": "fa29a5d724c441cbad12f7610a62ca50ac7f528110eb1ff3943d803483fb75f9",
+  "result_count": 10,
+  "results": [
+    {
+      "description": "Take the Bing Jazz Quiz and test your knowledge of jazz history, legendary musicians, iconic albums, Bebop, Swing, and the evolution of jazz music.",
+      "published_at": "CN, 23 thg 8 2026 18:27:00 GMT",
+      "title": "Bing Jazz Quiz | Play Interactive Jazz Trivia Questions",
+      "url": "https://popularnowonbing.com/bing-jazz-quiz-test-your-knowledge-of-jazz-music/"
+    },
+    {
+      "description": "Test your jazz music knowledge with the uDiscover Jazz Music Quiz! Do you know your Miles from your Dukes? Your Thelonious from your Coleman.",
+      "published_at": "Th 6, 21 thg 8 2026 22:47:00 GMT",
+      "title": "The uDiscover Jazz Music Quiz",
+      "url": "https://www.udiscovermusic.com/quizzes/jazz-quiz/"
+    },
+    {
+      "description": "Jazz originated in New Orleans during the second half of the 19th century as a music genre based on improvization and emotion. Whether master or newcomer, this jazz quiz will test your knowledge and hopefully teach you something new!",
+      "published_at": "Th 6, 21 thg 8 2026 17:53:00 GMT",
+      "title": "Ultimate Jazz Quiz Questions and Answers",
+      "url": "https://www.ultimatequizquestions.com/jazz-quiz/"
+    },
+    {
+      "description": "Jazz permeated adult contemporary radio in the early 2000s, and both Diana Krall and Norah Jones were major names of this genre. In this quiz, tell me which songs belong to which artists...or if neither of them played these jazzy tracks.",
+      "published_at": "Th 7, 22 thg 8 2026 14:10:00 GMT",
+      "title": "62 Jazz Trivia Quizzes | 868 Questions & Answers | Music",
+      "url": "https://www.funtrivia.com/quizzes/music/other_music/jazz.html"
+    },
+    {
+      "description": "Looking for the best Jazz Quiz? Here it is! We are testing your musical knowledge with these 5 rounds of questions about Jazz (and answers of course!). Have fun!",
+      "published_at": "CN, 23 thg 8 2026 03:10:00 GMT",
+      "title": "50 Jazz Quiz Questions and Answers - Quiz Trivia Games",
+      "url": "https://www.quiztriviagames.com/jazz-quiz/"
+    },
+    {
+      "description": "This quiz will take you on a journey through the ages of jazz, celebrating the legends who have shaped this dynamic and expressive form of music. So put on your thinking cap, grab your imaginary saxophone, and get ready to swing through some fascinating facts about the icons of jazz.",
+      "published_at": "Th 4, 19 thg 8 2026 07:04:00 GMT",
+      "title": "Jazz Legends Quiz: Swing Through the Ages with These Musical ... - QuizGriz",
+      "url": "https://grizly.com/quizzes/jazz-legends-quiz-swing-through-the-ages-with-these-musical-icons"
+    },
+    {
+      "description": "Which jazz style developed in the 1930s with big bands and dance music? Which jazz style developed in the 1950s with cool, relaxed tempos? Which jazz style developed in the 1960s with free improvisation?",
+      "published_at": "Th 5, 13 thg 8 2026 08:30:00 GMT",
+      "title": "Bing jazz quiz trivia questions and answers today",
+      "url": "https://www.interestingfootball.com/2026/06/heres-bing-jazz-quiz-trivia-questions.html"
+    },
+    {
+      "description": "Jazz isn't a genre you merely listen to \u2014 it's one you study, debate, and eventually surrender to.",
+      "published_at": "CN, 23 thg 8 2026 17:29:00 GMT",
+      "title": "Jazz Music Quiz Hub",
+      "url": "https://music.quizmyday.com/category/jazz"
+    },
+    {
+      "description": "21 different Jazz Quizzes on JetPunk.com. Check out our popular trivia games like Title in the Lyrics - Frank Sinatra, and Who Did That Jazz Song",
+      "published_at": "CN, 23 thg 8 2026 18:41:00 GMT",
+      "title": "Jazz Quizzes - JetPunk",
+      "url": "https://www.jetpunk.com/tags/jazz"
+    },
+    {
+      "description": "Can you find the jazz artists in this themed word hunt to reveal another jazz legend at the end?",
+      "published_at": "CN, 23 thg 8 2026 12:14:00 GMT",
+      "title": "All Jazz Quizzes, Trivia, and Games - Sporcle",
+      "url": "https://www.sporcle.com/games/tags/jazz"
+    }
+  ],
+  "route": "LEGITIMATE_HISTORICAL_WEB_ARCHIVE",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

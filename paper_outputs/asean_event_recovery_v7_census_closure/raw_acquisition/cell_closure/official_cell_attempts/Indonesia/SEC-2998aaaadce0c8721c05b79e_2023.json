@@ -1,0 +1,330 @@
+{
+  "access_control_bypass_used": false,
+  "acquisition_method": "OFFICIAL_IDX_CANONICAL_MIRROR_EXACT_GAP_QUERY",
+  "archive_pages_inspected": 1,
+  "attempt_timestamp": "2026-08-24T05:29:39.772612+00:00",
+  "closure_evidence": "NONTERMINAL_EXACT_GAP_ATTEMPT;NO_COMPLETE_ENUMERATION_EVIDENCE",
+  "date_range_observed_end": "2023-08-24",
+  "date_range_observed_start": "2023-01-01",
+  "final_url": "https://block.idx.id/primary/NewsAnnouncement/GetAllAnnouncement?keywords=PWON&pageNumber=1&pageSize=1000&dateFrom=20230101&dateTo=20230824&lang=en",
+  "http_access_result": "HTTP_200",
+  "http_status": 200,
+  "market": "Indonesia",
+  "notes": "Old-window IDX response cannot establish full archive enumeration.",
+  "ontology_filter_applied": false,
+  "primary_status_after": "PARTIAL",
+  "primary_status_before": "PARTIAL",
+  "provider_declared_total": 8,
+  "records_retrieved": 8,
+  "request_error": "",
+  "request_params": {
+    "dateFrom": "20230101",
+    "dateTo": "20230824",
+    "keywords": "PWON",
+    "lang": "en",
+    "pageNumber": 1,
+    "pageSize": 1000
+  },
+  "request_url": "https://block.idx.id/primary/NewsAnnouncement/GetAllAnnouncement",
+  "response_bytes": 13324,
+  "response_headers": {
+    "Age": "0",
+    "CF-RAY": "a2fff5f3c92808dd-HKG",
+    "Cache-Control": "public, max-age=300",
+    "Connection": "keep-alive",
+    "Content-Encoding": "gzip",
+    "Content-Type": "application/json; charset=utf-8",
+    "Date": "Mon, 24 Aug 2026 05:29:41 GMT",
+    "Expires": "-1",
+    "Permissions-Policy": "geolocation=(), camera=(), microphone=()",
+    "Referrer-Policy": "strict-origin-when-cross-origin",
+    "Server": "cloudflare",
+    "Set-Cookie": "EGRUM_BTM=f9fd7b89-c76c-4ab0-a95d-751cba8a9753#~#1.B.11||0; path=/; secure, __cf_bm=O.56t8b26rphAtfWMgCboOFVzs19nXbSU3RrDAh8K5E-1787549381.7251666-1.0.1.1-_n_TiVsaoDZQHl40kv7cUIMMvlyTOwDBrgMveEdKgHlKS9eo4nnaD.t0OPZglO8hfoVNcFkcKCS5HvqZyqY0RqQ4zWejuMa4gGuIYkZ0KZe46uySkvk9DiR_vSyDwSCh; HttpOnly; SameSite=None; Secure; Path=/; Domain=idx.id; Expires=Mon, 24 Aug 2026 05:59:41 GMT",
+    "Strict-Transport-Security": "max-age=63072000; includeSubDomains; preload, max-age=31536000; includeSubDomains; preload",
+    "Transfer-Encoding": "chunked",
+    "X-Cache": "MISS",
+    "X-Cache-Hits": "0",
+    "X-Content-Type-Options": "nosniff, nosniff",
+    "X-Frame-Options": "SAMEORIGIN, SAMEORIGIN",
+    "X-Permitted-Cross-Domain-Policies": "strict-origin-when-cross-origin;",
+    "X-Served-By": "app1",
+    "X-XSS-Protection": "0",
+    "cf-cache-status": "DYNAMIC"
+  },
+  "response_json": {
+    "ItemCount": 8,
+    "Items": [
+      {
+        "AnnouncementNo": "39A/PJ-CS/VIII/2023",
+        "AnnouncementType": "(Form Koreksi)",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/24991dcf36_7d8f54eb97.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230821_PWON_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31382463.pdf",
+            "PDFFilename": "24991dcf36_7d8f54eb97.pdf"
+          }
+        ],
+        "Code": "PWON                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230821165125-39A/PJ-CS/VIII/2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31382463-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "{\"JMSXGroupID\":\"f-31382463-0\",\"PDFFilename\":\"24991dcf36_7d8f54eb97.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/24991dcf36_7d8f54eb97.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230821_PWON_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31382463.pdf\"}",
+        "Perihal": null,
+        "PublishDate": "2023-08-21T16:51:25",
+        "Title": "Monthly Report of Securities Holders Registration (CORRECTION)"
+      },
+      {
+        "AnnouncementNo": "39/PJ-CS/VIII/2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/36c1c15f38_c01c23d7b7.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230804_PWON_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31357951.pdf",
+            "PDFFilename": "36c1c15f38_c01c23d7b7.pdf"
+          }
+        ],
+        "Code": "PWON                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230804110559-39/PJ-CS/VIII/2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31357951-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "{\"JMSXGroupID\":\"f-31357951-0\",\"PDFFilename\":\"36c1c15f38_c01c23d7b7.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/36c1c15f38_c01c23d7b7.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230804_PWON_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31357951.pdf\"}",
+        "Perihal": null,
+        "PublishDate": "2023-08-04T11:05:59",
+        "Title": "Monthly Report of Securities Holders Registration"
+      },
+      {
+        "AnnouncementNo": "38/PJ-CS/VII/2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/7051615ece_b05f77a907.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230731_PWON_Laporan Informasi dan Fakta Material_31355999.pdf",
+            "PDFFilename": "7051615ece_b05f77a907.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/c663d3b3ed_4f8679e198.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230731_PWON_Laporan Informasi dan Fakta Material_31355999_lamp1.pdf",
+            "PDFFilename": "c663d3b3ed_4f8679e198.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/704f40dcba_dee1807201.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230731_PWON_Laporan Informasi dan Fakta Material_31355999_lamp2.pdf",
+            "PDFFilename": "704f40dcba_dee1807201.pdf"
+          }
+        ],
+        "Code": "PWON                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230731172117-38/PJ-CS/VII/2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31355999-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31355999-0\",\"PDFFilename\":\"c663d3b3ed_4f8679e198.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/c663d3b3ed_4f8679e198.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230731_PWON_Laporan Informasi dan Fakta Material_31355999_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31355999-0\",\"PDFFilename\":\"704f40dcba_dee1807201.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/704f40dcba_dee1807201.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230731_PWON_Laporan Informasi dan Fakta Material_31355999_lamp2.pdf\"},{\"JMSXGroupID\":\"f-31355999-0\",\"PDFFilename\":\"7051615ece_b05f77a907.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/7051615ece_b05f77a907.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230731_PWON_Laporan Informasi dan Fakta Material_31355999.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-07-31T17:21:17",
+        "Title": "Material Information or Facts Report null"
+      },
+      {
+        "AnnouncementNo": "36/PJ-CS/VII/2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/97087a19b1_4731ceb62e.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230710_PWON_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31339594.pdf",
+            "PDFFilename": "97087a19b1_4731ceb62e.pdf"
+          }
+        ],
+        "Code": "PWON                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230710172704-36/PJ-CS/VII/2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31339594-0-1",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "{\"JMSXGroupID\":\"f-31339594-0-1\",\"PDFFilename\":\"97087a19b1_4731ceb62e.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/97087a19b1_4731ceb62e.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230710_PWON_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31339594.pdf\"}",
+        "Perihal": null,
+        "PublishDate": "2023-07-10T17:27:04",
+        "Title": "Monthly Report of Securities Holders Registration"
+      },
+      {
+        "AnnouncementNo": "34A/PJ-CS/VII/2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/c3e243c589_722b9fa397.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230706_PWON_Penyampaian Bukti Iklan_31337842.pdf",
+            "PDFFilename": "c3e243c589_722b9fa397.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/c312fa6e1f_df320c5ab1.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230706_PWON_Penyampaian Bukti Iklan_31337842_lamp1.pdf",
+            "PDFFilename": "c312fa6e1f_df320c5ab1.pdf"
+          }
+        ],
+        "Code": "PWON                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230706101830-34A/PJ-CS/VII/2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31337842-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31337842-0\",\"PDFFilename\":\"c312fa6e1f_df320c5ab1.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/c312fa6e1f_df320c5ab1.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230706_PWON_Penyampaian Bukti Iklan_31337842_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31337842-0\",\"PDFFilename\":\"c3e243c589_722b9fa397.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/c3e243c589_722b9fa397.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230706_PWON_Penyampaian Bukti Iklan_31337842.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-07-06T10:18:30",
+        "Title": "Advertisement Submission"
+      },
+      {
+        "AnnouncementNo": "34/PJ-CS/VII/2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/4656076448_87082e0bc0.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230704_PWON_Public Expose_31336682.pdf",
+            "PDFFilename": "4656076448_87082e0bc0.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/4a67798e2f_1a50690dbf.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230704_PWON_Public Expose_31336682_lamp1.pdf",
+            "PDFFilename": "4a67798e2f_1a50690dbf.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/b94487e1d4_f2aed0246a.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230704_PWON_Public Expose_31336682_lamp2.pdf",
+            "PDFFilename": "b94487e1d4_f2aed0246a.pdf"
+          }
+        ],
+        "Code": "PWON                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230705205542-34/PJ-CS/VII/2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31336682-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31336682-0\",\"PDFFilename\":\"4a67798e2f_1a50690dbf.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/4a67798e2f_1a50690dbf.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230704_PWON_Public Expose_31336682_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31336682-0\",\"PDFFilename\":\"b94487e1d4_f2aed0246a.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/b94487e1d4_f2aed0246a.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230704_PWON_Public Expose_31336682_lamp2.pdf\"},{\"JMSXGroupID\":\"f-31336682-0\",\"PDFFilename\":\"4656076448_87082e0bc0.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/4656076448_87082e0bc0.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230704_PWON_Public Expose_31336682.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-07-05T20:55:42",
+        "Title": "Public Expose Report Disclosure - Annual"
+      },
+      {
+        "AnnouncementNo": "33/PJ-CS/VI/2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/176423ec73_db15b75b3c.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230704_PWON_Keterbukaan Informasi terkait Aksi Korporasi_31336605.pdf",
+            "PDFFilename": "176423ec73_db15b75b3c.pdf"
+          }
+        ],
+        "Code": "PWON                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230704142235-33/PJ-CS/VI/2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31336605-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "{\"JMSXGroupID\":\"f-31336605-0\",\"PDFFilename\":\"176423ec73_db15b75b3c.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/176423ec73_db15b75b3c.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230704_PWON_Keterbukaan Informasi terkait Aksi Korporasi_31336605.pdf\"}",
+        "Perihal": null,
+        "PublishDate": "2023-07-04T14:22:35",
+        "Title": "Keterbukaan Informasi terkait Aksi Korporasi"
+      },
+      {
+        "AnnouncementNo": "32/PJ-CS/VI/2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/24722bd51e_c7df56d3d4.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230703_PWON_Ringkasan Risalah/Risalah RUPS_31336242.pdf",
+            "PDFFilename": "24722bd51e_c7df56d3d4.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/08d4eae682_5506a3bf03.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230703_PWON_Ringkasan Risalah/Risalah RUPS_31336242_lamp2.pdf",
+            "PDFFilename": "08d4eae682_5506a3bf03.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/76885bda8e_977bf0175b.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230703_PWON_Ringkasan Risalah/Risalah RUPS_31336242_lamp1.pdf",
+            "PDFFilename": "76885bda8e_977bf0175b.pdf"
+          }
+        ],
+        "Code": "PWON                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230704120025-32/PJ-CS/VI/2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31336242-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31336242-0\",\"PDFFilename\":\"08d4eae682_5506a3bf03.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/08d4eae682_5506a3bf03.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230703_PWON_Ringkasan Risalah/Risalah RUPS_31336242_lamp2.pdf\"},{\"JMSXGroupID\":\"f-31336242-0\",\"PDFFilename\":\"76885bda8e_977bf0175b.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/76885bda8e_977bf0175b.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230703_PWON_Ringkasan Risalah/Risalah RUPS_31336242_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31336242-0\",\"PDFFilename\":\"24722bd51e_c7df56d3d4.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/24722bd51e_c7df56d3d4.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230703_PWON_Ringkasan Risalah/Risalah RUPS_31336242.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-07-04T12:00:25",
+        "Title": "Treatise Summary/Treatise General Meeting of Shareholder's"
+      }
+    ],
+    "PageCount": 1,
+    "PageNumber": 1,
+    "PageSize": 1000
+  },
+  "response_sha256": "fc4ef78781d136dc5d0f9bc6cdda7fc73785365abebe4aa6b1c2d2d9cfe5b8e2",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CELL_CLOSURE_CAPTURE_1.0",
+  "secondary_diagnostic_flags": "ARCHIVE_TRUNCATION;HISTORICAL_EXPORT_REQUIRED",
+  "security_id": "SEC-2998aaaadce0c8721c05b79e",
+  "source": "IDX",
+  "source_type": "TIER_1_EXCHANGE",
+  "structurally_unresolved": true,
+  "ticker": "PWON",
+  "warm_http_status": null,
+  "year": 2023
+}

@@ -1,0 +1,32 @@
+# Executed downstream measurement impact
+
+| condition | N | securities | Recovery20 | Recovery60 | Recovery100 | median_MRL | RMST100 | relapse | next_censor | admin_censor |
+|---|---|---|---|---|---|---|---|---|---|---|
+| B0_ORIGINAL_FROZEN | 57 | 33 | 89.05% | 91.79% | 91.79% | -14.74% | 12.70 | 11/48 | 3 | 1 |
+| B3_PRICE_VALIDITY_CORRECTED | 51 | 32 | 87.76% | 90.82% | 90.82% | -18.01% | 14.07 | 12/43 | 3 | 1 |
+| B5C_EVIDENCE_CONFIRMED_CORRECTIONS_ONLY | 37 | 25 | 89.19% | 91.89% | 91.89% | -18.25% | 12.24 | 9/32 | 1 | 1 |
+| B5_INTEGRATED_CORRECTED | 33 | 25 | 90.91% | 93.94% | NOT_IDENTIFIABLE | -19.51% | NOT_IDENTIFIABLE | 8/28 | 1 | 1 |
+| B6_B5_PLUS_SOURCE_SUPPORTED_FALSE_NEGATIVES | 38 | 29 | 92.11% | 94.74% | NOT_IDENTIFIABLE | -18.13% | NOT_IDENTIFIABLE | 9/33 | 1 | 1 |
+| H1_HUMAN_DECISIVE_CORRECTIONS | 35 | 24 | 88.57% | 91.43% | 91.43% | -19.51% | 12.60 | 8/30 | 1 | 1 |
+| H2_HUMAN_CONSERVATIVE | 1 | 1 | 100.00% | 100.00% | 100.00% | -32.49% | 5.00 | 1/1 | 0 | 0 |
+| H3_HUMAN_UNCERTAINTY_SENSITIVITY_ALL_POSSIBLE | 56 | 42 | 90.08% | 94.05% | 94.05% | -17.57% | 9.65 | 14/50 | 1 | 2 |
+| H3_HUMAN_UNCERTAINTY_SENSITIVITY_REVIEWER_LITERAL | 3 | 3 | 66.67% | 100.00% | 100.00% | -5.03% | 11.00 | 1/3 | 0 | 0 |
+| H3_HUMAN_UNCERTAINTY_SENSITIVITY_BOUNDARIES_ONLY | 1 | 1 | 100.00% | 100.00% | 100.00% | -32.49% | 5.00 | 1/1 | 0 | 0 |
+
+H1 retains unresolved frozen registry memberships under the source-attribute correction baseline. It is human-informed, not a validated universe. H2 retains only supported affirmative eligibility and excludes unresolved semantic memberships from both cohort and next-primary boundaries. H3 ALL_POSSIBLE conditionally includes unresolved registry records and ontology-bearing candidates/traced first disclosures; historical AI families are used only as conditional hypotheses where human Q2 is NONE. H3 REVIEWER_LITERAL conditionally applies all decisive human YES including source conflicts. H3 BOUNDARIES_ONLY retains possible original-registry next boundaries but restricts outcomes to the supported affirmative subset. These scenarios are evidence-defined alternatives, not extrema over every possible registry. H4 is NOT_AVAILABLE because no final adjudication was supplied.
+
+Every run uses the original v1.2.0 estimator and independently reclassified prices. It rebuilds active canonical identities, effective sessions, reference searches, discontinuity truncation, next-primary boundaries, administrative censoring, observation clocks and outcomes. No original outcome CSV was merely filtered. Duplicate identities of supported inactive updates are retained in the registry; aliases of one population record never add events.
+
+KM/RMST identification is checked separately in every condition. A horizon is supported when it is no later than the last observed time, or estimated survival has reached zero. B5/B6 unsupported Recovery100 and RMST100 remain NaN with explicit statuses and mathematical bounds. New scenarios reaching survival zero can be empirically identified without having a subject still at risk at 100. Empirical support does not establish an independent-censoring assumption; next-primary censoring may be informative. H2's one-event estimate is a path description and has no defensible population inference or security-cluster interval.
+
+Pointwise Greenwood log-log intervals from the existing engine are preserved but assume independent event paths. Recurrence counts and security cluster sizes are output; no independence of repeated events is asserted. A collapsed 0/1 pointwise interval in a tiny all-recovered cohort is not evidence of population certainty. No new significance, equivalence, improvement, or causal claim is made. No contrast confidence intervals are manufactured for the condition-dependent selection. The existing historical exploratory intervals remain historical; new joint comparative intervals are not supported by this incomplete semantic reference.
+
+- `B0_ORIGINAL_FROZEN` -> `B5C_EVIDENCE_CONFIRMED_CORRECTIONS_ONLY`: 1 additions, 21 removals, 36 matched eligible events, 5 changed matched paths, 51 changed recorded boundaries. Median matched MRL change: 0.00%. Attribution is not additive across interacting gates.
+- `B0_ORIGINAL_FROZEN` -> `H1_HUMAN_DECISIVE_CORRECTIONS`: 1 additions, 23 removals, 34 matched eligible events, 5 changed matched paths, 52 changed recorded boundaries. Median matched MRL change: 0.00%. Attribution is not additive across interacting gates.
+- `B0_ORIGINAL_FROZEN` -> `H2_HUMAN_CONSERVATIVE`: 0 additions, 56 removals, 1 matched eligible events, 0 changed matched paths, 67 changed recorded boundaries. Median matched MRL change: 0.00%. Attribution is not additive across interacting gates.
+- `B5C_EVIDENCE_CONFIRMED_CORRECTIONS_ONLY` -> `H1_HUMAN_DECISIVE_CORRECTIONS`: 0 additions, 2 removals, 35 matched eligible events, 0 changed matched paths, 1 changed recorded boundaries. Median matched MRL change: 0.00%. Attribution is not additive across interacting gates.
+- `H1_HUMAN_DECISIVE_CORRECTIONS` -> `H3_HUMAN_UNCERTAINTY_SENSITIVITY_ALL_POSSIBLE`: 25 additions, 4 removals, 31 matched eligible events, 3 changed matched paths, 36 changed recorded boundaries. Median matched MRL change: 0.00%. Attribution is not additive across interacting gates.
+- `H1_HUMAN_DECISIVE_CORRECTIONS` -> `H3_HUMAN_UNCERTAINTY_SENSITIVITY_BOUNDARIES_ONLY`: 0 additions, 34 removals, 1 matched eligible events, 0 changed matched paths, 7 changed recorded boundaries. Median matched MRL change: 0.00%. Attribution is not additive across interacting gates.
+- `H1_HUMAN_DECISIVE_CORRECTIONS` -> `H3_HUMAN_UNCERTAINTY_SENSITIVITY_REVIEWER_LITERAL`: 2 additions, 34 removals, 1 matched eligible events, 0 changed matched paths, 21 changed recorded boundaries. Median matched MRL change: 0.00%. Attribution is not additive across interacting gates.
+
+Full horizon20/40/60/100 estimates and bounds, MRL IQR, time-to-bottom distributions, reference-at-first-observation attainment, relapse denominators, family distributions, support and risk-set changes are in the CSVs. Percentage changes are descriptive; percentage-point changes apply to rates. `QC_ABLATION_HUMAN.csv` includes six original gates, joint clock/reference removal and a separate focal/instrument-control removal for H1/H2, all actually rerun. Lower cohort N is not a quality score. Interactions prevent individual impacts summing to the integrated effect.

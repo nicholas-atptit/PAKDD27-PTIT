@@ -1,0 +1,80 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:45:11.379035+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-051",
+  "final_url": "https://www.bing.com/search?format=rss&q=site%3Asec.or.th+%22%22+OR+%22TPIPL%22+2022",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "site:sec.or.th \"\" OR \"TPIPL\" 2022",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-051/REGULATOR_ARCHIVE.xml",
+  "response_bytes": 4965,
+  "response_sha256": "45bfef5740bc0dccae1c3f1b21dc9573cf3019be3219e4b1cd9c63660878b636",
+  "result_count": 10,
+  "results": [
+    {
+      "description": "Outline \u00b7 [ Standard ] \u00b7 Linear+ Whatsapp Desktop dah jadi fb app 177.4k views",
+      "published_at": "CN, 23 thg 8 2026 09:15:00 GMT",
+      "title": "Whatsapp Desktop dah jadi fb app - Lowyat.NET",
+      "url": "https://forum.lowyat.net/topic/5565190"
+    },
+    {
+      "description": "My friend said her gf see his WhatsApp message instantly after replied or new message.I just confused, don&#39;t know how to respond on this.Why?This post has been edited by JimmyX: Jun 18 2026, 03:28 PM",
+      "published_at": "Th 4, 19 thg 8 2026 20:26:00 GMT",
+      "title": "Why someone instantly see WhatsApp message? - Lowyat.NET",
+      "url": "https://forum.lowyat.net/topic/5568207"
+    },
+    {
+      "description": "A family of Microsoft word processing software products for creating web, email, and print documents.",
+      "published_at": "Th 2, 02 thg 3 2026 09:00:00 GMT",
+      "title": "Printing word document with embedded excel chart - Microsoft Q&A",
+      "url": "https://answers.microsoft.com/en-us/msoffice/forum/all/printing-word-document-with-embedded-excel-chart/553007de-7e8d-43ce-960b-83adea69223e"
+    },
+    {
+      "description": "Microsoft Community",
+      "published_at": "Th 7, 15 thg 8 2026 12:31:00 GMT",
+      "title": "Microsoft Community",
+      "url": "https://answers.microsoft.com/en-us/msoffice/forum/all/excel-2013-problem-with-border-lines-print-and/1e6e2448-3618-4114-bc0c-5bc3f7bca0ee"
+    },
+    {
+      "description": "Outline \u00b7 [ Standard ] \u00b7 Linear+ [found sos] cant login whatsapp browser, from iphone",
+      "published_at": "CN, 23 thg 8 2026 19:45:00 GMT",
+      "title": "[found sos] cant login whatsapp browser - Lowyat.NET",
+      "url": "https://forum.lowyat.net/topic/5556445"
+    },
+    {
+      "description": "Outline \u00b7 [ Standard ] \u00b7 Linear+ FB, IG & Whatsapp Subscriptions Are Here!, From $2.99 onwards",
+      "published_at": "Th 6, 21 thg 8 2026 06:55:00 GMT",
+      "title": "FB, IG & Whatsapp Subscriptions Are Here! - Lowyat.NET",
+      "url": "https://forum.lowyat.net/topic/5566080"
+    },
+    {
+      "description": "Hello serious /k :blush: I\u2019m back again and this time I would like to seek your opinion and recommendationsI\u2019m looking to get a secondary phone for work purposes mainly to contact clients and use WhatsApp WebMy budget is around RM500.00 - 800.00.00I\u2019m currently leaning towards the Samsung A07 5G as Samsung provides 6 major OS updates",
+      "published_at": "Th 3, 18 thg 8 2026 04:21:00 GMT",
+      "title": "Secondary Phone for Work - Lowyat.NET",
+      "url": "https://forum.lowyat.net/topic/5562126"
+    },
+    {
+      "description": "Outline \u00b7 [ Standard ] \u00b7 Linear+ Chat From 21 April 2025, Shopee Express delivery, notification",
+      "published_at": "Th 6, 21 thg 8 2026 23:08:00 GMT",
+      "title": "From 21 April 2025, Shopee Express delivery - Lowyat.NET",
+      "url": "https://forum.lowyat.net/topic/5519991"
+    },
+    {
+      "description": "LOL? Menteri Dalam Negeri? WhatsApp kena Hacked? WTF? Resign je lah. Memalukan national security. Ptui yhtan, netflix2019, and 6 others liked this post Card PM Report Top Like Quote Reply kopitiamtardx May 27 2025, 10:09 AM Show posts by this member only | Post #5 New Member Junior Member 3 posts Joined: Nov 2021 China hacked him to black mail ...",
+      "published_at": "Th 4, 09 thg 7 2025 01:30:00 GMT",
+      "title": "Saifuddin's Whatsapp kena hack - Lowyat.NET",
+      "url": "https://forum.lowyat.net/topic/5524806"
+    },
+    {
+      "description": "Ada Zhuang Returns To Arena of Stars This November With Her Brand-New 0.25 \u03bcM Live Concert",
+      "published_at": "CN, 23 thg 8 2026 22:16:00 GMT",
+      "title": "kbky buy - Lowyat.NET",
+      "url": "https://forum.lowyat.net/topic/5574607"
+    }
+  ],
+  "route": "REGULATOR_ARCHIVE",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

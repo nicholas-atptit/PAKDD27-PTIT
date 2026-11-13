@@ -1,0 +1,12 @@
+Installed 10 packages in 1.79s
+set           evidence_tier                
+HELDOUT_176   T1_OBJECTIVE_SOURCE_ATTRIBUTE    45
+              T2_SOURCE_TEXT_PLUS_ONTOLOGY     73
+              T3_AI_JUDGMENT_CONTEXT_NEEDED    24
+              T4_INSUFFICIENT_SOURCE           34
+REGISTRY_107  T1_OBJECTIVE_SOURCE_ATTRIBUTE    55
+              T2_SOURCE_TEXT_PLUS_ONTOLOGY     38
+              T3_AI_JUDGMENT_CONTEXT_NEEDED    12
+              T4_INSUFFICIENT_SOURCE            2
+raw source found: {'HELDOUT_176': 0.75, 'REGISTRY_107': 0.981}
+raw records loaded: 31012 {'Indonesia': 9965, 'Thailand': 14764, 'Vietnam': 6283}

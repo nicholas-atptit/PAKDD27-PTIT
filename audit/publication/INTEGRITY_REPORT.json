@@ -1,0 +1,12 @@
+{
+  "publishable_paths": 14400,
+  "manifest_rows": 14400,
+  "restored_after_path_blind_dedupe": 2630,
+  "problems": [
+    [
+      "PAKDD2027_FINAL_ADVERSARIAL_AUDIT_20261112/outputs/pakdd_corpus_classification.json",
+      "post-copy hash mismatch"
+    ]
+  ],
+  "policy": "deduplicate only when the SAME relative path exists with identical bytes"
+}

@@ -1,0 +1,13 @@
+{
+  "SEMANTIC_INGESTION_DEFECT_SUSPECTED": true,
+  "dominant_reason": "LANGUAGE_OR_ENCODING_FAILURE",
+  "dominant_reason_n": 16143,
+  "dominant_reason_share": 1.0,
+  "mutually_exclusive": true,
+  "nearly_all_threshold": 0.9,
+  "population_n": 16143,
+  "reason_count_sum": 16143,
+  "schema": "P2_A31_NOT_ASSESSABLE_REASON_SUMMARY_1.0",
+  "technical_reason_n": 16143,
+  "technical_reason_share": 1.0
+}

@@ -1,0 +1,64 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:45:04.333754+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-036",
+  "http_status": "NOT_APPLICABLE_LOCAL_FROZEN_SOURCE",
+  "provider": "FROZEN_REPOSITORY_V1_3_AND_V1_6",
+  "query": "security_id=SEC-08863f411d37ca7648da2ade;year=2023",
+  "result_count": 7,
+  "results": [
+    {
+      "description": "",
+      "published_at": "2023-07-11T13:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.juniorminingnetwork.com/junior-miner-news/press-releases/1961-tsx-venture/gsvr/144665-guanajuato-silver-targets-high-grade-pillars-at-the-valenciana-mines-complex.html"
+    },
+    {
+      "description": "",
+      "published_at": "2023-07-11T18:30:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://telegrafi.com/viti-1961-muri-berlinit-gara-hapesinore-dhe-brss-ja-e-turperuar-nga-shqiperia/"
+    },
+    {
+      "description": "",
+      "published_at": "2023-07-11T18:30:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://telegrafi.com/viti-1961-muri-berlinit-gara-hapesinore-dhe-brss-ja-e-turperuar-nga-shqiperia/"
+    },
+    {
+      "description": "",
+      "published_at": "2023-07-11T18:30:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://telegrafi.com/viti-1961-muri-berlinit-gara-hapesinore-dhe-brss-ja-e-turperuar-nga-shqiperia/"
+    },
+    {
+      "description": "",
+      "published_at": "2023-07-11T18:30:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://telegrafi.com/viti-1961-muri-berlinit-gara-hapesinore-dhe-brss-ja-e-turperuar-nga-shqiperia/"
+    },
+    {
+      "description": "",
+      "published_at": "2023-07-11T18:30:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://telegrafi.com/viti-1961-muri-berlinit-gara-hapesinore-dhe-brss-ja-e-turperuar-nga-shqiperia/"
+    },
+    {
+      "description": "",
+      "published_at": "2023-10-10T17:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://thewesternnews.com/news/2023/oct/10/libbys-high-school-class-1961-reunion/"
+    }
+  ],
+  "route": "REPUTABLE_FINANCIAL_NEWS_ARCHIVE",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

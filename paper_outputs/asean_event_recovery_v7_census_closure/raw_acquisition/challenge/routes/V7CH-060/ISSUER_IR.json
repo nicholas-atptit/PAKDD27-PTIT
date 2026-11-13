@@ -1,0 +1,80 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:45:16.463878+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-060",
+  "final_url": "https://www.bing.com/search?format=rss&q=%22%22+%22MINT%22+2023+investor+relations+announcement",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "\"\" \"MINT\" 2023 investor relations announcement",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-060/ISSUER_IR.xml",
+  "response_bytes": 5018,
+  "response_sha256": "2c9f06f980ab97f38393b7716dff936079f792c5d10c57222c8e3591ec993c97",
+  "result_count": 10,
+  "results": [
+    {
+      "description": "At Attune Hearing, we have more than 60 audiology clinics across Australia, providing a range of hearing health services. Find out more today.",
+      "published_at": "Th 2, 24 thg 8 2026 03:52:00 GMT",
+      "title": "Attune Hearing | Medical Audiology Clinics Australia",
+      "url": "https://www.attune.com.au/"
+    },
+    {
+      "description": "At our Brisbane clinic, Attune offer a range of audiology services including hearing tests, hearing fittings and more. Book your appointment today.",
+      "published_at": "Th 4, 19 thg 8 2026 21:37:00 GMT",
+      "title": "Audiology Clinic Brisbane | Attune Hearing",
+      "url": "https://www.attune.com.au/location/brisbane/"
+    },
+    {
+      "description": "At our Jandakot clinic, Attune offer a range of audiology services including hearing tests, hearing fittings and more. Book your appointment today.",
+      "published_at": "Th 7, 22 thg 8 2026 10:07:00 GMT",
+      "title": "Audiology Clinic Jandakot | Attune Hearing",
+      "url": "https://www.attune.com.au/location/jandakot/"
+    },
+    {
+      "description": "At our Mount Barker clinic, Attune offer a range of audiology services including hearing tests, hearing fittings and more. Book your appointment today.",
+      "published_at": "CN, 23 thg 8 2026 02:42:00 GMT",
+      "title": "Attune Hearing Mount Barker Clinic",
+      "url": "https://www.attune.com.au/location/mount-barker/"
+    },
+    {
+      "description": "Attune has over 50+ audiology locations nationwide to help with all your hearing needs. Find out more about your closest audiology clinic.",
+      "published_at": "CN, 23 thg 8 2026 14:09:00 GMT",
+      "title": "Find An Audiology Clinic Near You | Audiology Clinics - Attune",
+      "url": "https://www.attune.com.au/locations/"
+    },
+    {
+      "description": "Get a comprehensive picture of your health with Attune's full medical diagnostic assessment. Accurate results, expert guidance, and peace of mind. Book now.",
+      "published_at": "Th 7, 22 thg 8 2026 14:10:00 GMT",
+      "title": "Full Medical Diagnostic Assessment - Attune",
+      "url": "https://www.attune.com.au/full-medical-diagnostic-assessment/"
+    },
+    {
+      "description": "At our Rockhampton clinic, Attune offer a range of audiology services including hearing tests, hearing fittings and more. Book your appointment today.",
+      "published_at": "CN, 23 thg 8 2026 02:42:00 GMT",
+      "title": "Attune Hearing Rockhampton Clinic",
+      "url": "https://www.attune.com.au/location/rockhampton/"
+    },
+    {
+      "description": "The Attune Difference Our Audiologists Our Clinics Charity Initiative | Donate Your Old Device Blog Careers GP Hub Reasons GP\u2019s Choose Attune Hearing Only QIP Accredited Provider Support for Pensioners Independent of Manufacturers Hearing Services Hearing Services Program (HSP) NDIS Support 1300 736 702 Menu",
+      "published_at": "Th 7, 22 thg 8 2026 14:17:00 GMT",
+      "title": "Contact Us - Attune",
+      "url": "https://www.attune.com.au/contact-us-2/"
+    },
+    {
+      "description": "At our Wesley Hospital clinic, Attune offer a range of audiology services including hearing tests, hearing fittings and more. Book your appointment today.",
+      "published_at": "CN, 23 thg 8 2026 18:12:00 GMT",
+      "title": "Attune Hearing Wesley Hospital Clinic",
+      "url": "https://www.attune.com.au/location/wesley/"
+    },
+    {
+      "description": "At Attune, we have a range of different hearing aid styles and types to help you find the one best suited for your specific requirements. Find out more today.",
+      "published_at": "Th 7, 22 thg 8 2026 13:41:00 GMT",
+      "title": "Hearing Aid Styles & Types | How They Work | Attune Hearing",
+      "url": "https://www.attune.com.au/services/hearing-aids/"
+    }
+  ],
+  "route": "ISSUER_IR",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

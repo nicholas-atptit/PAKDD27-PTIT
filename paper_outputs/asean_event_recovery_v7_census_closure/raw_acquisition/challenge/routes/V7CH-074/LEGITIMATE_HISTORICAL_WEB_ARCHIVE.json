@@ -1,0 +1,80 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:45:25.153333+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-074",
+  "final_url": "https://www.bing.com/search?format=rss&q=site%3Aweb.archive.org+%22%22+%22SCCC%22+2026",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "site:web.archive.org \"\" \"SCCC\" 2026",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-074/LEGITIMATE_HISTORICAL_WEB_ARCHIVE.xml",
+  "response_bytes": 4284,
+  "response_sha256": "7eb253e47fc2d2408f57adacc5861f0269457198417a350f42c92aec507db1f8",
+  "result_count": 10,
+  "results": [
+    {
+      "description": "At Microsoft our mission and values are to help people and businesses throughout the world realize their full potential.",
+      "published_at": "",
+      "title": "Microsoft - Official Home Page",
+      "url": "https://www.microsoft.com/en-us/"
+    },
+    {
+      "description": "Explore Microsoft products and services and support for your home or business. Shop Microsoft 365, Copilot, Teams, Xbox, Windows, Azure, Surface and more.",
+      "published_at": "CN, 23 thg 8 2026 21:47:00 GMT",
+      "title": "Microsoft \u2013 AI, Cloud, Productivity, Computing, Gaming & Apps",
+      "url": "https://www.microsoft.com/en-in/"
+    },
+    {
+      "description": "Access and manage your Microsoft account, subscriptions, and settings all in one place.",
+      "published_at": "CN, 23 thg 8 2026 13:47:00 GMT",
+      "title": "Sign in to your account",
+      "url": "https://myaccount.microsoft.com/"
+    },
+    {
+      "description": "Sign in to manage your Microsoft account and access free online services like Outlook, Word, Excel, and PowerPoint securely from any device.",
+      "published_at": "CN, 23 thg 8 2026 08:11:00 GMT",
+      "title": "Sign in to your account - myaccount.microsoft.com",
+      "url": "https://myaccount.microsoft.com/login"
+    },
+    {
+      "description": "Do what you love. Create the future you want. Explore the career options that Microsoft has to offer Stage.",
+      "published_at": "Th 7, 22 thg 8 2026 19:18:00 GMT",
+      "title": "Home | Microsoft Careers",
+      "url": "https://careers.microsoft.com/"
+    },
+    {
+      "description": "Microsoft 365",
+      "published_at": "CN, 23 thg 8 2026 14:16:00 GMT",
+      "title": "Microsoft 365",
+      "url": "https://www.office.com/login"
+    },
+    {
+      "description": "Microsoft Corporation is an American multinational technology company headquartered in Redmond, Washington. The company became influential in the rise of personal computers through software like Windows and has since expanded into areas such as Internet services, cloud computing, artificial intelligence, video gaming, and more. A Big Tech company, Microsoft is the largest software company by ...",
+      "published_at": "CN, 23 thg 8 2026 11:31:00 GMT",
+      "title": "Microsoft - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Microsoft"
+    },
+    {
+      "description": "Create your Microsoft account to access various services and features.",
+      "published_at": "CN, 23 thg 8 2026 13:47:00 GMT",
+      "title": "Create your Microsoft account",
+      "url": "https://signup.live.com/"
+    },
+    {
+      "description": "Sign in to check and manage your Microsoft account settings with the Account Checkup Wizard.",
+      "published_at": "CN, 23 thg 8 2026 17:58:00 GMT",
+      "title": "Sign in - account.microsoft.com",
+      "url": "https://account.microsoft.com/account-checkup"
+    },
+    {
+      "description": "Access and manage your Microsoft account sign-ins securely.",
+      "published_at": "CN, 23 thg 8 2026 08:04:00 GMT",
+      "title": "Sign in to your account",
+      "url": "https://mysignins.microsoft.com/"
+    }
+  ],
+  "route": "LEGITIMATE_HISTORICAL_WEB_ARCHIVE",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

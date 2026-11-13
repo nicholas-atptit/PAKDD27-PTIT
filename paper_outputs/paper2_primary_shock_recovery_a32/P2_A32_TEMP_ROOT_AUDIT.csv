@@ -1,0 +1,7 @@
+path,file_count,byte_count,scientific_content,release_dependency,cleanup_attempted,cleanup_success,failure_reason
+.pytest_p2a31_event_recovery_20260827_1,0,0,False,False,True,False,OS_BLOCKED:PermissionError:[WinError 5] Access is denied: 'K:\\VSEF NEW PAPER\\.pytest_p2a31_event_recovery_20260827_1'
+.pytest_p2a31_final_event_20260827,0,0,False,False,True,False,OS_BLOCKED:PermissionError:[WinError 5] Access is denied: 'K:\\VSEF NEW PAPER\\.pytest_p2a31_final_event_20260827'
+.pytest_p2a31_final_p2_20260827,0,0,False,False,True,False,OS_BLOCKED:PermissionError:[WinError 5] Access is denied: 'K:\\VSEF NEW PAPER\\.pytest_p2a31_final_p2_20260827'
+.pytest_p2a31_final_repo_20260827,0,0,False,False,True,False,OS_BLOCKED:PermissionError:[WinError 5] Access is denied: 'K:\\VSEF NEW PAPER\\.pytest_p2a31_final_repo_20260827'
+.pytest_p2a31_full_repo_20260827_1,0,0,False,False,True,False,OS_BLOCKED:PermissionError:[WinError 5] Access is denied: 'K:\\VSEF NEW PAPER\\.pytest_p2a31_full_repo_20260827_1'
+.pytest_p2a31_p2focused_20260827_1,0,0,False,False,True,False,OS_BLOCKED:PermissionError:[WinError 5] Access is denied: 'K:\\VSEF NEW PAPER\\.pytest_p2a31_p2focused_20260827_1'

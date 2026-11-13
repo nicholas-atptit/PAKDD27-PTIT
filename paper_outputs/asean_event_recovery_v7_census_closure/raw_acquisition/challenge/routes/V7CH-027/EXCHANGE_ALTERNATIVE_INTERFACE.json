@@ -1,0 +1,80 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:45:00.239879+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-027",
+  "final_url": "https://www.bing.com/search?format=rss&q=site%3Abursamalaysia.com+%227106%22+2021+company+announcement",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "site:bursamalaysia.com \"7106\" 2021 company announcement",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-027/EXCHANGE_ALTERNATIVE_INTERFACE.xml",
+  "response_bytes": 5468,
+  "response_sha256": "ca70953c039f107646b448ea20016275a3380642692b03d3f7a3a9d7c876392f",
+  "result_count": 10,
+  "results": [
+    {
+      "description": "Payment advice of new employees\u2019 page Click the button to view the payment advice summary information. Summary Information Page ays the CPF Contribution total of all employees plus various levy,donation, or fund. The data is editable on these fields, and then click the button to re-compute the T Click the button to save the record.",
+      "published_at": "Th 4, 12 thg 8 2026 13:46:00 GMT",
+      "title": "Chapter 6 of PDF version of User Guide. Create payment advice Pay m ...",
+      "url": "https://pat.com.sg/govt/cpf/html/forms/Short_Pay_PA_Creation_Screens.pdf"
+    },
+    {
+      "description": "\u7231\u58f9\u5e06\u56fd\u9645\u7248\u662f\u5206\u53d1,\u4e0a\u4f20,\u793e\u533a\u4e00\u4f53\u7684\u5728\u7ebf\u89c6\u9891\u5e73\u53f0,\u53ef\u514d\u8d39\u5728\u7ebf\u89c2\u770b\u6700\u65b0\u7535\u5f71,\u7535\u89c6\u5267,\u7efc\u827a,\u52a8\u6f2b,\u89c6\u9891",
+      "published_at": "Th 4, 19 thg 8 2026 01:35:00 GMT",
+      "title": "\u7231\u58f9\u5e06\u56fd\u9645\u7248-\u6d77\u91cf\u9ad8\u6e05\u89c6\u9891\u514d\u8d39\u5728\u7ebf\u89c2\u770b",
+      "url": "https://m.yfsp.tv/search/pay+Advice-Zapper+0826"
+    },
+    {
+      "description": "This chapter will guide you in uploading, creating, updating, deleting, browsing/printing and submitting of a Payment Advice. This chapter covers the following topics:",
+      "published_at": "Th 7, 08 thg 8 2026 00:15:00 GMT",
+      "title": "Payment Advice - pat.com.sg",
+      "url": "https://pat.com.sg/govt/cpf/html/webhelp/Payment_Advice/Payment_Advice.htm"
+    },
+    {
+      "description": "After examining this \"Pay Advice\" email, we determined that it is spam. It is presented as a notification concerning the recipient's payroll. It must be emphasized that this fake message is not associated with any legitimate service providers.",
+      "published_at": "Th 7, 22 thg 8 2026 09:09:00 GMT",
+      "title": "Pay Advice Email Scam - Removal and recovery steps (updated) - PCrisk",
+      "url": "https://www.pcrisk.com/removal-guides/31778-pay-advice-email-scam"
+    },
+    {
+      "description": "Employee ID Employee ID Password Password",
+      "published_at": "Th 3, 18 thg 8 2026 15:34:00 GMT",
+      "title": "Pay Advice - apps.nextcenturi.com",
+      "url": "https://apps.nextcenturi.com/payadvice/"
+    },
+    {
+      "description": "Call 1799 to check when you are unsure if something is a scam. Saw something suspicious? Find out how to check on the ScamShield App or call the ScamShield Helpline.",
+      "published_at": "CN, 23 thg 8 2026 21:18:00 GMT",
+      "title": "Check for scams | ScamShield Website",
+      "url": "https://www.scamshield.gov.sg/check-for-scams/"
+    },
+    {
+      "description": "Scam Alert Watch out for scams impersonating the Committee Against Profiteering (CAP). Learn how to spot fake calls, emails, and visits, and what to do if you encounter one.",
+      "published_at": "Th 4, 19 thg 8 2026 06:43:00 GMT",
+      "title": "Scam Alert | Committee Against Profiteering (CAP)",
+      "url": "https://www.cap.gov.sg/scamalert/"
+    },
+    {
+      "description": "If you are submitting more than one file within the same day for the same CPF Submission Number (CSN), you will need to assign a different Advice Code for each file.",
+      "published_at": "Th 6, 21 thg 8 2026 21:06:00 GMT",
+      "title": "CPFB | What are Advice Codes and how do I use them when I upload my ...",
+      "url": "https://www.cpf.gov.sg/service/article/what-are-advice-codes-and-how-do-i-use-them-when-i-upload-my-submission-file-via-cpf-ezpay-ftp"
+    },
+    {
+      "description": "AdvicePay makes it easy to get paid for your advice. Accept credit cards and ACH payments for one-time, retainer, or subscription invoices, making your expertise accessible to more clients than ever. Review and report on every plan, no spreadsheets required.",
+      "published_at": "CN, 23 thg 8 2026 14:09:00 GMT",
+      "title": "AdvicePay",
+      "url": "https://advicepay.com/"
+    },
+    {
+      "description": "We have noticed that you are using Internet Explorer (IE11 or earlier) as your Browser. IE11 has been superseded by Microsoft Edge. The recommended Browsers for PeoplePay, in order of preference, are; Chrome, Edge, Firefox and Safari.",
+      "published_at": "Th 2, 24 thg 8 2026 01:29:00 GMT",
+      "title": "PeoplePay - Ascender HCM Pty Ltd",
+      "url": "https://www.peoplepay.asia/login/"
+    }
+  ],
+  "route": "EXCHANGE_ALTERNATIVE_INTERFACE",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

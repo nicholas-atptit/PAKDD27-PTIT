@@ -1,0 +1,61 @@
+estimand,market,stratum,N_h,n_h,weight_N_over_n,y_h,p_h,p_h_wilson95,contribution_N_p,variance_term_fpc,cp95_lo,cp95_hi
+A_original_AI_label_P_eq_Y (as reported earlier),Indonesia,C+,244,20,12.2,5,0.25,"[0.112, 0.469]",61.0,539.3684210526316,0.08657146910143462,0.49104587170795755
+A_original_AI_label_P_eq_Y (as reported earlier),Indonesia,C-,7473,12,622.75,0,0.0,"[0.000, 0.242]",0.0,0.0,0.0,0.2646484693970512
+A_original_AI_label_P_eq_Y (as reported earlier),Indonesia,R+,339,12,28.25,0,0.0,"[0.000, 0.242]",0.0,0.0,0.0,0.2646484693970512
+A_original_AI_label_P_eq_Y (as reported earlier),Malaysia,C+,39,20,1.95,0,0.0,"[0.000, 0.161]",0.0,0.0,0.0,0.16843347098308528
+A_original_AI_label_P_eq_Y (as reported earlier),Malaysia,C-,5151,12,429.25,1,0.08333333333333333,"[0.015, 0.354]",429.25,183826.31249999997,0.002107593231860227,0.38479616515094406
+A_original_AI_label_P_eq_Y (as reported earlier),Malaysia,R+,53,12,4.416666666666667,0,0.0,"[0.000, 0.242]",0.0,0.0,0.0,0.2646484693970512
+A_original_AI_label_P_eq_Y (as reported earlier),Thailand,C+,318,20,15.9,4,0.2,"[0.081, 0.416]",63.6,798.0126315789473,0.05733399705003276,0.43661400299666825
+A_original_AI_label_P_eq_Y (as reported earlier),Thailand,C-,7387,12,615.5833333333334,0,0.0,"[0.000, 0.242]",0.0,0.0,0.0,0.2646484693970512
+A_original_AI_label_P_eq_Y (as reported earlier),Thailand,R+,158,12,13.166666666666666,0,0.0,"[0.000, 0.242]",0.0,0.0,0.0,0.2646484693970512
+A_original_AI_label_P_eq_Y (as reported earlier),Vietnam,C+,179,20,8.95,4,0.2,"[0.081, 0.416]",35.800000000000004,239.67157894736843,0.05733399705003276,0.43661400299666825
+A_original_AI_label_P_eq_Y (as reported earlier),Vietnam,C-,3152,12,262.6666666666667,0,0.0,"[0.000, 0.242]",0.0,0.0,0.0,0.2646484693970512
+A_original_AI_label_P_eq_Y (as reported earlier),Vietnam,R+,1057,12,88.08333333333333,0,0.0,"[0.000, 0.242]",0.0,0.0,0.0,0.2646484693970512
+B_qualifying_rejected_disclosures_after_source_review,Indonesia,C+,244,20,12.2,4,0.2,"[0.081, 0.416]",48.800000000000004,460.261052631579,0.05733399705003276,0.43661400299666825
+B_qualifying_rejected_disclosures_after_source_review,Indonesia,C-,7473,12,622.75,0,0.0,"[0.000, 0.242]",0.0,0.0,0.0,0.2646484693970512
+B_qualifying_rejected_disclosures_after_source_review,Indonesia,R+,339,12,28.25,0,0.0,"[0.000, 0.242]",0.0,0.0,0.0,0.2646484693970512
+B_qualifying_rejected_disclosures_after_source_review,Malaysia,C+,39,20,1.95,0,0.0,"[0.000, 0.161]",0.0,0.0,0.0,0.16843347098308528
+B_qualifying_rejected_disclosures_after_source_review,Malaysia,C-,5151,12,429.25,0,0.0,"[0.000, 0.242]",0.0,0.0,0.0,0.2646484693970512
+B_qualifying_rejected_disclosures_after_source_review,Malaysia,R+,53,12,4.416666666666667,0,0.0,"[0.000, 0.242]",0.0,0.0,0.0,0.2646484693970512
+B_qualifying_rejected_disclosures_after_source_review,Thailand,C+,318,20,15.9,4,0.2,"[0.081, 0.416]",63.6,798.0126315789473,0.05733399705003276,0.43661400299666825
+B_qualifying_rejected_disclosures_after_source_review,Thailand,C-,7387,12,615.5833333333334,0,0.0,"[0.000, 0.242]",0.0,0.0,0.0,0.2646484693970512
+B_qualifying_rejected_disclosures_after_source_review,Thailand,R+,158,12,13.166666666666666,0,0.0,"[0.000, 0.242]",0.0,0.0,0.0,0.2646484693970512
+B_qualifying_rejected_disclosures_after_source_review,Vietnam,C+,179,20,8.95,4,0.2,"[0.081, 0.416]",35.800000000000004,239.67157894736843,0.05733399705003276,0.43661400299666825
+B_qualifying_rejected_disclosures_after_source_review,Vietnam,C-,3152,12,262.6666666666667,0,0.0,"[0.000, 0.242]",0.0,0.0,0.0,0.2646484693970512
+B_qualifying_rejected_disclosures_after_source_review,Vietnam,R+,1057,12,88.08333333333333,0,0.0,"[0.000, 0.242]",0.0,0.0,0.0,0.2646484693970512
+C_disclosures_of_events_omitted_from_registry,Indonesia,C+,244,20,12.2,4,0.2,"[0.081, 0.416]",48.800000000000004,460.261052631579,0.05733399705003276,0.43661400299666825
+C_disclosures_of_events_omitted_from_registry,Indonesia,C-,7473,12,622.75,0,0.0,"[0.000, 0.242]",0.0,0.0,0.0,0.2646484693970512
+C_disclosures_of_events_omitted_from_registry,Indonesia,R+,339,12,28.25,0,0.0,"[0.000, 0.242]",0.0,0.0,0.0,0.2646484693970512
+C_disclosures_of_events_omitted_from_registry,Malaysia,C+,39,20,1.95,0,0.0,"[0.000, 0.161]",0.0,0.0,0.0,0.16843347098308528
+C_disclosures_of_events_omitted_from_registry,Malaysia,C-,5151,12,429.25,0,0.0,"[0.000, 0.242]",0.0,0.0,0.0,0.2646484693970512
+C_disclosures_of_events_omitted_from_registry,Malaysia,R+,53,12,4.416666666666667,0,0.0,"[0.000, 0.242]",0.0,0.0,0.0,0.2646484693970512
+C_disclosures_of_events_omitted_from_registry,Thailand,C+,318,20,15.9,3,0.15,"[0.052, 0.360]",47.699999999999996,635.9163157894737,0.03207093718546371,0.378926826545314
+C_disclosures_of_events_omitted_from_registry,Thailand,C-,7387,12,615.5833333333334,0,0.0,"[0.000, 0.242]",0.0,0.0,0.0,0.2646484693970512
+C_disclosures_of_events_omitted_from_registry,Thailand,R+,158,12,13.166666666666666,0,0.0,"[0.000, 0.242]",0.0,0.0,0.0,0.2646484693970512
+C_disclosures_of_events_omitted_from_registry,Vietnam,C+,179,20,8.95,4,0.2,"[0.081, 0.416]",35.800000000000004,239.67157894736843,0.05733399705003276,0.43661400299666825
+C_disclosures_of_events_omitted_from_registry,Vietnam,C-,3152,12,262.6666666666667,0,0.0,"[0.000, 0.242]",0.0,0.0,0.0,0.2646484693970512
+C_disclosures_of_events_omitted_from_registry,Vietnam,R+,1057,12,88.08333333333333,0,0.0,"[0.000, 0.242]",0.0,0.0,0.0,0.2646484693970512
+D_initial_disclosures_of_omitted_events (approx. omitted distinct events),Indonesia,C+,244,20,12.2,2,0.1,"[0.028, 0.301]",24.400000000000002,258.89684210526315,0.012348527170294808,0.31698271401908235
+D_initial_disclosures_of_omitted_events (approx. omitted distinct events),Indonesia,C-,7473,12,622.75,0,0.0,"[0.000, 0.242]",0.0,0.0,0.0,0.2646484693970512
+D_initial_disclosures_of_omitted_events (approx. omitted distinct events),Indonesia,R+,339,12,28.25,0,0.0,"[0.000, 0.242]",0.0,0.0,0.0,0.2646484693970512
+D_initial_disclosures_of_omitted_events (approx. omitted distinct events),Malaysia,C+,39,20,1.95,0,0.0,"[0.000, 0.161]",0.0,0.0,0.0,0.16843347098308528
+D_initial_disclosures_of_omitted_events (approx. omitted distinct events),Malaysia,C-,5151,12,429.25,0,0.0,"[0.000, 0.242]",0.0,0.0,0.0,0.2646484693970512
+D_initial_disclosures_of_omitted_events (approx. omitted distinct events),Malaysia,R+,53,12,4.416666666666667,0,0.0,"[0.000, 0.242]",0.0,0.0,0.0,0.2646484693970512
+D_initial_disclosures_of_omitted_events (approx. omitted distinct events),Thailand,C+,318,20,15.9,2,0.1,"[0.028, 0.301]",31.8,448.8821052631579,0.012348527170294808,0.31698271401908235
+D_initial_disclosures_of_omitted_events (approx. omitted distinct events),Thailand,C-,7387,12,615.5833333333334,0,0.0,"[0.000, 0.242]",0.0,0.0,0.0,0.2646484693970512
+D_initial_disclosures_of_omitted_events (approx. omitted distinct events),Thailand,R+,158,12,13.166666666666666,0,0.0,"[0.000, 0.242]",0.0,0.0,0.0,0.2646484693970512
+D_initial_disclosures_of_omitted_events (approx. omitted distinct events),Vietnam,C+,179,20,8.95,4,0.2,"[0.081, 0.416]",35.800000000000004,239.67157894736843,0.05733399705003276,0.43661400299666825
+D_initial_disclosures_of_omitted_events (approx. omitted distinct events),Vietnam,C-,3152,12,262.6666666666667,0,0.0,"[0.000, 0.242]",0.0,0.0,0.0,0.2646484693970512
+D_initial_disclosures_of_omitted_events (approx. omitted distinct events),Vietnam,R+,1057,12,88.08333333333333,0,0.0,"[0.000, 0.242]",0.0,0.0,0.0,0.2646484693970512
+E_upper_bound_C_plus_human_review_plus_all_U,Indonesia,C+,244,20,12.2,13,0.65,"[0.433, 0.819]",158.6,654.4336842105263,0.40781146546717184,0.8460907952154588
+E_upper_bound_C_plus_human_review_plus_all_U,Indonesia,C-,7473,12,622.75,1,0.08333333333333333,"[0.015, 0.354]",622.75,387194.81249999994,0.002107593231860227,0.38479616515094406
+E_upper_bound_C_plus_human_review_plus_all_U,Indonesia,R+,339,12,28.25,1,0.08333333333333333,"[0.015, 0.354]",28.25,769.8124999999999,0.002107593231860227,0.38479616515094406
+E_upper_bound_C_plus_human_review_plus_all_U,Malaysia,C+,39,20,1.95,2,0.1,"[0.028, 0.301]",3.9000000000000004,3.5100000000000007,0.012348527170294808,0.31698271401908235
+E_upper_bound_C_plus_human_review_plus_all_U,Malaysia,C-,5151,12,429.25,1,0.08333333333333333,"[0.015, 0.354]",429.25,183826.31249999997,0.002107593231860227,0.38479616515094406
+E_upper_bound_C_plus_human_review_plus_all_U,Malaysia,R+,53,12,4.416666666666667,8,0.6666666666666666,"[0.391, 0.862]",35.33333333333333,43.898989898989896,0.3488755064188155,0.9007539088504167
+E_upper_bound_C_plus_human_review_plus_all_U,Thailand,C+,318,20,15.9,12,0.6,"[0.387, 0.781]",190.79999999999998,1197.018947368421,0.36054258730748967,0.8088099392746928
+E_upper_bound_C_plus_human_review_plus_all_U,Thailand,C-,7387,12,615.5833333333334,0,0.0,"[0.000, 0.242]",0.0,0.0,0.0,0.2646484693970512
+E_upper_bound_C_plus_human_review_plus_all_U,Thailand,R+,158,12,13.166666666666666,2,0.16666666666666666,"[0.047, 0.448]",26.333333333333332,291.2626262626262,0.020862525460092374,0.48413774868596715
+E_upper_bound_C_plus_human_review_plus_all_U,Vietnam,C+,179,20,8.95,6,0.3,"[0.145, 0.519]",53.699999999999996,314.568947368421,0.1189315904057277,0.5427891822762891
+E_upper_bound_C_plus_human_review_plus_all_U,Vietnam,C-,3152,12,262.6666666666667,0,0.0,"[0.000, 0.242]",0.0,0.0,0.0,0.2646484693970512
+E_upper_bound_C_plus_human_review_plus_all_U,Vietnam,R+,1057,12,88.08333333333333,0,0.0,"[0.000, 0.242]",0.0,0.0,0.0,0.2646484693970512

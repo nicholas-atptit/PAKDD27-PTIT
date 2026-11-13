@@ -1,0 +1,16 @@
+{
+  "created_at_utc": "2026-11-02T06:27:23.591085+00:00",
+  "protected_files": 2567,
+  "original_documents": 86,
+  "human_workbook_matches_prior": true,
+  "preexisting_historical_parent_mismatches": [
+    "K:\\VSEF NEW PAPER\\paper_outputs\\PAKDD2027_DATA_VALIDITY_EXPERIMENTS_20261101T104910\\logs\\CHANGE_LOG.txt",
+    "K:\\VSEF NEW PAPER\\paper_outputs\\PAKDD2027_DATA_VALIDITY_EXPERIMENTS_20261101T104910\\logs\\run_experiments.log",
+    "K:\\VSEF NEW PAPER\\paper_outputs\\PAKDD2027_DATA_VALIDITY_EXPERIMENTS_20261101T104910\\scripts\\run_experiments.py",
+    "K:\\VSEF NEW PAPER\\paper_outputs\\PAKDD2027_DATA_VALIDITY_EXPERIMENTS_20261101T104910\\tests\\test_vdq.py",
+    "K:\\VSEF NEW PAPER\\paper_outputs\\PAKDD2027_DATA_VALIDITY_EXPERIMENTS_20261101T104910\\vdq\\__init__.py",
+    "K:\\VSEF NEW PAPER\\paper_outputs\\PAKDD2027_DATA_VALIDITY_EXPERIMENTS_20261101T104910\\vdq\\estimands.py",
+    "K:\\VSEF NEW PAPER\\paper_outputs\\PAKDD2027_DATA_VALIDITY_EXPERIMENTS_20261101T104910\\vdq\\registry_qc.py"
+  ],
+  "historical_parent_mismatches_repaired": false
+}

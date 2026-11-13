@@ -1,0 +1,80 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:45:22.242264+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-069",
+  "final_url": "https://www.bing.com/search?format=rss&q=site%3Aweb.archive.org+%22%22+%22OR%22+2025",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "site:web.archive.org \"\" \"OR\" 2025",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-069/LEGITIMATE_HISTORICAL_WEB_ARCHIVE.xml",
+  "response_bytes": 5525,
+  "response_sha256": "4f4dc52547c93cc5e0f46e686044c13bc2920051dac407bbc2b430ce3e30d6d7",
+  "result_count": 10,
+  "results": [
+    {
+      "description": "OR definition: 1. used to connect different possibilities: 2. used after a negative verb to mean not one thing\u2026. Learn more.",
+      "published_at": "CN, 23 thg 8 2026 14:59:00 GMT",
+      "title": "OR | English meaning - Cambridge Dictionary",
+      "url": "https://dictionary.cambridge.org/dictionary/english/or"
+    },
+    {
+      "description": "Or - English Grammar Today - a reference to written and spoken English grammar and usage - Cambridge Dictionary",
+      "published_at": "CN, 23 thg 8 2026 17:36:00 GMT",
+      "title": "Or - Grammar - Cambridge Dictionary",
+      "url": "https://dictionary.cambridge.org/grammar/british-grammar/or"
+    },
+    {
+      "description": "Venn diagram of In logic, disjunction (also known as logical disjunction, logical or, logical addition, or inclusive disjunction) is a logical connective typically notated as \u2228 and read aloud as \"or\". For instance, the English language sentence \"it is sunny or it is warm\" can be represented in logic using the disjunctive formula S \u2228 W, assuming that S abbreviates \"it is sunny\" and W ...",
+      "published_at": "CN, 23 thg 8 2026 11:03:00 GMT",
+      "title": "Logical disjunction - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Logical_disjunction"
+    },
+    {
+      "description": "A subreddit for questions and discussions about grammar, language, style, conventions [,] and punctuation.",
+      "published_at": "Th 7, 17 thg 8 2024 04:07:00 GMT",
+      "title": "?! or !? : r/grammar - Reddit",
+      "url": "https://www.reddit.com/r/grammar/comments/g855gx/or/"
+    },
+    {
+      "description": "The meaning of OR is \u2014used as a function word to indicate an alternative, the equivalent or substitutive character of two words or phrases, or approximation or uncertainty. How to use or in a sentence.",
+      "published_at": "CN, 23 thg 8 2026 21:54:00 GMT",
+      "title": "OR Definition & Meaning - Merriam-Webster",
+      "url": "https://www.merriam-webster.com/dictionary/or"
+    },
+    {
+      "description": "View more videos, download resources, read guides and book a consultation at https://littlelearners.education/ Let's sound out some 'or' words! If you want y...",
+      "published_at": "Th 3, 11 thg 8 2026 04:43:00 GMT",
+      "title": "'or' Words | Blending Phonics Phase 3 - YouTube",
+      "url": "https://www.youtube.com/watch?v=0TKWxjU0UgQ"
+    },
+    {
+      "description": "And/or is an English grammatical conjunction used to indicate that one, more, or all of the cases it connects may occur. It is used as an inclusive or (as in logic and mathematics), because or in spoken or written English might be inclusive or exclusive. The construction has been used in official, legal, and business documents since the mid-19th century, and evidence of broader use appears in ...",
+      "published_at": "Th 5, 20 thg 8 2026 22:41:00 GMT",
+      "title": "And/or - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/And/or"
+    },
+    {
+      "description": "(connecting alternative terms): When not implied by the meaning of the conjoins, it is generally ambiguous whether \u201cor\u201d is intended in an exclusive or inclusive sense. In speech, various means may be used to convey exclusivity, such as stress on the word \u201cor\u201d or a rising intonation before it. [1] In a formal or technical register, and/or may be used to specify inclusivity.",
+      "published_at": "Th 7, 22 thg 8 2026 20:01:00 GMT",
+      "title": "or - Wiktionary, the free dictionary",
+      "url": "https://en.wiktionary.org/wiki/or"
+    },
+    {
+      "description": "Help your children learn how to pronounce the \u201cor\u201d Level 6 phonetic sound with this fun educational video!\u2600 Best Kids Songs & Stories [Free Download]: https:...",
+      "published_at": "Th 7, 15 thg 8 2026 08:49:00 GMT",
+      "title": "or | Fun Phonics | How to Read | Made by Kids vs Phonics",
+      "url": "https://www.youtube.com/watch?v=-48G217E0fQ"
+    },
+    {
+      "description": "15 meanings: 1. used to join alternatives 2. used to join rephrasings of the same thing 3. used to join two alternatives when.... Click for more definitions.",
+      "published_at": "Th 7, 08 thg 8 2026 15:45:00 GMT",
+      "title": "OR definition and meaning | Collins English Dictionary",
+      "url": "https://www.collinsdictionary.com/dictionary/english/or"
+    }
+  ],
+  "route": "LEGITIMATE_HISTORICAL_WEB_ARCHIVE",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

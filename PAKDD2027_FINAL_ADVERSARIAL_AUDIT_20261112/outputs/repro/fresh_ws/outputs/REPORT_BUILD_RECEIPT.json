@@ -1,0 +1,9 @@
+{
+  "at_utc": "2026-11-12T15:51:21.072034+00:00",
+  "status": "VALIDATION_IN_PROGRESS_UNSEALED",
+  "condition_rows": 17,
+  "underlying_comparisons": 215,
+  "test_pass": true,
+  "source_artifacts": 115,
+  "original_source_artifacts": 114
+}

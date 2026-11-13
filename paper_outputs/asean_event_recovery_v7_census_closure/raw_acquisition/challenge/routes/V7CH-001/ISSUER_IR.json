@@ -1,0 +1,62 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:44:48.943477+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-001",
+  "final_url": "https://www.bing.com/search?format=rss&q=%22Jasa+Marga+%28Persero%29+Tbk.%22+%22JSMR%22+2024+investor+relations+announcement",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "\"Jasa Marga (Persero) Tbk.\" \"JSMR\" 2024 investor relations announcement",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-001/ISSUER_IR.xml",
+  "response_bytes": 4943,
+  "response_sha256": "3a8103039bfc6a33a27598a83205f018395f92a7402e6fdbb4d51a6e0673b14a",
+  "result_count": 7,
+  "results": [
+    {
+      "description": "Searchers looking for State of Louisiana vs. Kenneth Collins or State of Louisiana v. Kenneth Collins are generally looking for the June 18, 2025 Louisiana Fourth Circuit opinion arising from Orleans Parish Criminal District Court.",
+      "published_at": "CN, 23 thg 8 2026 13:55:00 GMT",
+      "title": "Louisiana Court Records 2026 state of louisiana vs. kenneth collins",
+      "url": "https://court-records.org/louisiana-court-records/"
+    },
+    {
+      "description": "CourtCaseFinder.com is not operated by, affiliated with, or associated with any federal, state, or local government or agency. Because we are not the original source of the information provided through CourtCaseFinder.com, we cannot ensure or guarantee that the information is correct, accurate, comprehensive, or current.",
+      "published_at": "Th 2, 24 thg 8 2026 05:04:00 GMT",
+      "title": "Instant Court Case Lookup - CourtCaseFinder.com",
+      "url": "https://courtcasefinder.com/"
+    },
+    {
+      "description": "The PACER Case Locator (PCL) is a national index for district, bankruptcy, and appellate courts. The PCL serves as a search tool for PACER. You may conduct nationwide searches to determine whether or not a party is involved in federal litigation. Each night, subsets of data are collected from the courts and transferred to the PCL. The PACER Case Locator (PCL) is a national index for district ...",
+      "published_at": "Th 2, 24 thg 8 2026 04:57:00 GMT",
+      "title": "PACER Case Locator - United States Courts",
+      "url": "https://pcl.uscourts.gov/pcl/pages/search/results/cases.jsf"
+    },
+    {
+      "description": "Docket Online Court \u2014 4th Judicial District Court Online Court. Home . Judges . Judge B. Scott Leehy . Judge Sharon I. Marchman . Judge J. Wilson Rambo . Judge H. Stephens Winters . Judge Walter M. Caldwell, IV .",
+      "published_at": "Th 2, 24 thg 8 2026 05:04:00 GMT",
+      "title": "Docket Online Court \u2014 4th Judicial District Court Online Court",
+      "url": "https://www.4jdc.com/docket/"
+    },
+    {
+      "description": "There are currently three Parish Courts in Louisiana \u2013 two in Jefferson and one in Ascension. These courts typically handle civil matters of up to $20,000 and criminal cases punishable by a fine of up to $1,000, imprisonment of up to six months, or a combination of fines and imprisonment.",
+      "published_at": "CN, 23 thg 8 2026 20:50:00 GMT",
+      "title": "Search Court Records in Louisiana | Civil, Criminal & More",
+      "url": "https://recordsfinder.com/court/courthouses/la/"
+    },
+    {
+      "description": "Fifth Circuit Court of Appeal, State of Louisiana. Provides court information, case records, opinions and court docket. Mission Statement T he mission of the Fifth Circuit Court of Appeal is to provide meaningful access to all who seek review under this Court's appellate and supervisory jurisdiction granted by the Louisiana Constitution, while protecting and promoting the rule of law ...",
+      "published_at": "CN, 23 thg 8 2026 15:56:00 GMT",
+      "title": "Fifth Circuit Court of Appeal - State of Louisiana",
+      "url": "https://www.fifthcircuit.org/default.aspx/dmzdocs/dmzdocs/WI/Writ%20Disposition/PDF/dmzdocs/RE/2026/dmzdocs/OI/PO/PDF/divD.aspx"
+    },
+    {
+      "description": "August 31, 2026 - Criminal Jury Docket and Priority List - Div.",
+      "published_at": "Th 2, 24 thg 8 2026 03:16:00 GMT",
+      "title": "21st Judicial District Attorney's Office | Scott M. Perrilloux > Court Dockets",
+      "url": "https://www.21jdda.org/Court-Dockets"
+    }
+  ],
+  "route": "ISSUER_IR",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

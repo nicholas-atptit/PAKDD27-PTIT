@@ -1,0 +1,228 @@
+{
+  "access_control_bypass_used": false,
+  "acquisition_method": "OFFICIAL_IDX_CANONICAL_MIRROR_EXACT_GAP_QUERY",
+  "archive_pages_inspected": 1,
+  "attempt_timestamp": "2026-08-24T05:29:39.317899+00:00",
+  "closure_evidence": "NONTERMINAL_EXACT_GAP_ATTEMPT;NO_COMPLETE_ENUMERATION_EVIDENCE",
+  "date_range_observed_end": "2023-08-24",
+  "date_range_observed_start": "2023-01-01",
+  "final_url": "https://block.idx.id/primary/NewsAnnouncement/GetAllAnnouncement?keywords=INTP&pageNumber=1&pageSize=1000&dateFrom=20230101&dateTo=20230824&lang=en",
+  "http_access_result": "HTTP_200",
+  "http_status": 200,
+  "market": "Indonesia",
+  "notes": "Old-window IDX response cannot establish full archive enumeration.",
+  "ontology_filter_applied": false,
+  "primary_status_after": "PARTIAL",
+  "primary_status_before": "PARTIAL",
+  "provider_declared_total": 4,
+  "records_retrieved": 4,
+  "request_error": "",
+  "request_params": {
+    "dateFrom": "20230101",
+    "dateTo": "20230824",
+    "keywords": "INTP",
+    "lang": "en",
+    "pageNumber": 1,
+    "pageSize": 1000
+  },
+  "request_url": "https://block.idx.id/primary/NewsAnnouncement/GetAllAnnouncement",
+  "response_bytes": 9985,
+  "response_headers": {
+    "Age": "0",
+    "CF-RAY": "a2fff5f06b1708e5-HKG",
+    "Cache-Control": "public, max-age=300",
+    "Connection": "keep-alive",
+    "Content-Encoding": "gzip",
+    "Content-Type": "application/json; charset=utf-8",
+    "Date": "Mon, 24 Aug 2026 05:29:41 GMT",
+    "Expires": "-1",
+    "Permissions-Policy": "geolocation=(), camera=(), microphone=()",
+    "Referrer-Policy": "strict-origin-when-cross-origin",
+    "Server": "cloudflare",
+    "Set-Cookie": "EGRUM_BTM=d7e356ef-1172-47ba-924e-2140712e2a4f#~#1.B.11||0; path=/; secure, __cf_bm=Lzz_zulTGx_HDbGSvXVPliLYuDy4xHLCKG0ZVJEq8CU-1787549381.1853802-1.0.1.1-LnVQtvqkTJgh28IGoT0RRLFBnYECO1LaKvacJxoY2dl47doAsGn0uKEVkop2MfgQwaQ6CYHYyYVPUb.sCFBWBlwYWG9IopgxzeQsV_h_ERwGijVzSc2GlhhR8PauXzKF; HttpOnly; SameSite=None; Secure; Path=/; Domain=idx.id; Expires=Mon, 24 Aug 2026 05:59:41 GMT",
+    "Strict-Transport-Security": "max-age=63072000; includeSubDomains; preload, max-age=31536000; includeSubDomains; preload",
+    "Transfer-Encoding": "chunked",
+    "X-Cache": "MISS",
+    "X-Cache-Hits": "0",
+    "X-Content-Type-Options": "nosniff, nosniff",
+    "X-Frame-Options": "SAMEORIGIN, SAMEORIGIN",
+    "X-Permitted-Cross-Domain-Policies": "strict-origin-when-cross-origin;",
+    "X-Served-By": "app1",
+    "X-XSS-Protection": "0",
+    "cf-cache-status": "DYNAMIC"
+  },
+  "response_json": {
+    "ItemCount": 4,
+    "Items": [
+      {
+        "AnnouncementNo": "080/ITP-CLCC/VIII/2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/83f8dcf012_3872684c23.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230808_INTP_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31359010.pdf",
+            "PDFFilename": "83f8dcf012_3872684c23.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/1806ab7d15_17e24b0407.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230808_INTP_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31359010_lamp1.pdf",
+            "PDFFilename": "1806ab7d15_17e24b0407.pdf"
+          }
+        ],
+        "Code": "INTP                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230808151705-080/ITP-CLCC/VIII/2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31359010-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31359010-0\",\"PDFFilename\":\"1806ab7d15_17e24b0407.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/1806ab7d15_17e24b0407.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230808_INTP_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31359010_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31359010-0\",\"PDFFilename\":\"83f8dcf012_3872684c23.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/83f8dcf012_3872684c23.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230808_INTP_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31359010.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-08-08T15:17:05",
+        "Title": "Monthly Report of Securities Holders Registration"
+      },
+      {
+        "AnnouncementNo": "078/ITP-CLCC/VII/2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/e92adc6298_78851a61f6.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230731_INTP_Laporan Informasi dan Fakta Material_31356404.pdf",
+            "PDFFilename": "e92adc6298_78851a61f6.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/28b3018200_7ef7414724.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230731_INTP_Laporan Informasi dan Fakta Material_31356404_lamp1.pdf",
+            "PDFFilename": "28b3018200_7ef7414724.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/e671ac5b02_e8783e60da.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230731_INTP_Laporan Informasi dan Fakta Material_31356404_lamp3.pdf",
+            "PDFFilename": "e671ac5b02_e8783e60da.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/fc9c3a5b59_26bb817c4a.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230731_INTP_Laporan Informasi dan Fakta Material_31356404_lamp5.pdf",
+            "PDFFilename": "fc9c3a5b59_26bb817c4a.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/b27c01a2b8_5f1f16f0bc.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230731_INTP_Laporan Informasi dan Fakta Material_31356404_lamp2.pdf",
+            "PDFFilename": "b27c01a2b8_5f1f16f0bc.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/32c5985e91_991947ec9a.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230731_INTP_Laporan Informasi dan Fakta Material_31356404_lamp4.pdf",
+            "PDFFilename": "32c5985e91_991947ec9a.pdf"
+          }
+        ],
+        "Code": "INTP                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230731211005-078/ITP-CLCC/VII/2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31356404-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31356404-0\",\"PDFFilename\":\"28b3018200_7ef7414724.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/28b3018200_7ef7414724.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230731_INTP_Laporan Informasi dan Fakta Material_31356404_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31356404-0\",\"PDFFilename\":\"e671ac5b02_e8783e60da.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/e671ac5b02_e8783e60da.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230731_INTP_Laporan Informasi dan Fakta Material_31356404_lamp3.pdf\"},{\"JMSXGroupID\":\"f-31356404-0\",\"PDFFilename\":\"fc9c3a5b59_26bb817c4a.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/fc9c3a5b59_26bb817c4a.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230731_INTP_Laporan Informasi dan Fakta Material_31356404_lamp5.pdf\"},{\"JMSXGroupID\":\"f-31356404-0\",\"PDFFilename\":\"b27c01a2b8_5f1f16f0bc.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/b27c01a2b8_5f1f16f0bc.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230731_INTP_Laporan Informasi dan Fakta Material_31356404_lamp2.pdf\"},{\"JMSXGroupID\":\"f-31356404-0\",\"PDFFilename\":\"32c5985e91_991947ec9a.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/32c5985e91_991947ec9a.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230731_INTP_Laporan Informasi dan Fakta Material_31356404_lamp4.pdf\"},{\"JMSXGroupID\":\"f-31356404-0\",\"PDFFilename\":\"e92adc6298_78851a61f6.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/e92adc6298_78851a61f6.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230731_INTP_Laporan Informasi dan Fakta Material_31356404.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-07-31T21:10:05",
+        "Title": "Material Information or Facts Report The Semi-Annual Financial Statements Consolidated (unaudited) for the financial year ending on 30 June 2023 and 2022"
+      },
+      {
+        "AnnouncementNo": "073/ITP-CLCC/VII/2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/868e15bb85_c82c4f6e93.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230710_INTP_Laporan Informasi dan Fakta Material_31339833.pdf",
+            "PDFFilename": "868e15bb85_c82c4f6e93.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/0902ba4391_6c61e13774.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230710_INTP_Laporan Informasi dan Fakta Material_31339833_lamp1.pdf",
+            "PDFFilename": "0902ba4391_6c61e13774.pdf"
+          }
+        ],
+        "Code": "INTP                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230710155416-073/ITP-CLCC/VII/2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31339833-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31339833-0\",\"PDFFilename\":\"868e15bb85_c82c4f6e93.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/868e15bb85_c82c4f6e93.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230710_INTP_Laporan Informasi dan Fakta Material_31339833.pdf\"},{\"JMSXGroupID\":\"f-31339833-0\",\"PDFFilename\":\"0902ba4391_6c61e13774.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/0902ba4391_6c61e13774.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230710_INTP_Laporan Informasi dan Fakta Material_31339833_lamp1.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-07-10T15:54:16",
+        "Title": "Material Information or Facts Report Changes in the Board of Directors of Subsidiaries PT Indocement Tunggal Prakarsa Tbk."
+      },
+      {
+        "AnnouncementNo": "070/ITP-CLCC/VII/2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/06d9154410_db03475b53.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230707_INTP_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31339073.pdf",
+            "PDFFilename": "06d9154410_db03475b53.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/5d53c91704_27f268b115.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230707_INTP_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31339073_lamp1.pdf",
+            "PDFFilename": "5d53c91704_27f268b115.pdf"
+          }
+        ],
+        "Code": "INTP                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230710153535-070/ITP-CLCC/VII/2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31339073-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31339073-0\",\"PDFFilename\":\"06d9154410_db03475b53.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/06d9154410_db03475b53.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230707_INTP_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31339073.pdf\"},{\"JMSXGroupID\":\"f-31339073-0\",\"PDFFilename\":\"5d53c91704_27f268b115.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/5d53c91704_27f268b115.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230707_INTP_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31339073_lamp1.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-07-10T15:35:35",
+        "Title": "Monthly Report of Securities Holders Registration"
+      }
+    ],
+    "PageCount": 1,
+    "PageNumber": 1,
+    "PageSize": 1000
+  },
+  "response_sha256": "d07003aca965f4895923644c266b9109a5289bc53842694affe7ff5bdf978e90",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CELL_CLOSURE_CAPTURE_1.0",
+  "secondary_diagnostic_flags": "ARCHIVE_TRUNCATION;HISTORICAL_EXPORT_REQUIRED",
+  "security_id": "SEC-1feb622c37c5a6f9ed0e8a31",
+  "source": "IDX",
+  "source_type": "TIER_1_EXCHANGE",
+  "structurally_unresolved": true,
+  "ticker": "INTP",
+  "warm_http_status": null,
+  "year": 2023
+}

@@ -1,0 +1,13 @@
+﻿acceptance_id,issue,status,evidence,downstream_consequence
+A01,Prior release/input preservation,RESOLVED_TECHNICAL,1853 prior-manifest files; zero missing/changed; 54 source inputs match,No historical release repaired or overwritten
+A02,Public source bytes,RESOLVED_FOR_RECOVERED_DOCUMENTS,78 PDFs + 8 verified issuer HTML announcements; 79/145 pending packets have originals,Facts can be checked; final event labels remain blank
+A03,Reviewer read-claim existence,CORROBORATED_WITH_LIMIT,19/19 packet read claims now have original document bytes,Does not prove reviewers opened/read them or worked independently
+A04,Frozen materiality/instrument axes,RESOLVED_RULE_BOUNDARY,Markdown material-change clause and YAML no numeric cutoff; mentioned instrument separated from studied security,Prior blanket conflict claims qualified; no automatic reclassification
+A05,QC4 blank-ID defect,RESOLVED_TECHNICAL,231/232 old apparent FPs are blank-equality artifacts; 310 missing-ID pairs N/A,Historical pair table cannot be used as clustering accuracy
+A06,"Final event unit, materiality, focal/stapled scope",AUTHOR_DECISIONS_REQUIRED,Six blank author interpretation topics; amendments versioned separately,Final cohort/event boundaries not yet identified
+A07,Third-party final decisions,THIRD_HUMAN_REQUIRED,147 blank packet decisions; 107 blank registry assembly approvals; three blank pair reviews,H4 NOT_AVAILABLE; H1 not fully human-validated
+A08,Missing original documents,BLOCKED_SOURCE_ACQUISITION,66 packet rows: Malaysia 37; Indonesia 29,No inaccessible/UNSURE record recoded to NO; event facts and chronology unresolved
+A09,Earlier underlying-event chronology,CONDITIONAL_MANUAL_DEPENDENCY,Five explicit earlier-letter/order/decision chains in supplemental queue,Earliest canonical timestamp or separate-stage status may change
+A10,Probability sample and event completeness,INDEPENDENT_EVALUATION_REQUIRED,Original 176 weights preserved; new 3488-document remainder plan and 400-cluster initial QA design,No event-level completeness from disclosure counts or reused development labels
+A11,H4 machinery,PREPARED_FAIL_CLOSED,Actual blank-input validation executed; future estimator branch unexecuted,No fabricated H4; genuine input/schema pass precedes estimation
+A12,Historical comparisons and technical gates,RETAINED_WITH_LIMITS,B0/B5C historical only; GULF no series; rights outcomes still gated,Source recovery alone changes no observed outcomes or price adjustments

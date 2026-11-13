@@ -1,0 +1,22 @@
+2026-11-12T11:56:27.223430+00:00 Execute assemble_evidence.py
+2026-11-12T11:56:31.752130+00:00 Execute run_e4.py
+2026-11-12T11:57:26.370897+00:00 Execute evaluate_e4.py
+2026-11-12T11:57:30.370392+00:00 Execute build_chronology.py
+2026-11-12T11:57:32.239150+00:00 Execute final_analysis.py
+2026-11-12T11:57:47.171813+00:00 Execute build_failure_evidence.py
+2026-11-12T11:57:48.031976+00:00 Execute make_final_figures.py
+2026-11-12T11:57:53.689792+00:00 Finalize verify_e4_baseline.py
+2026-11-12T11:58:36.612851+00:00 Finalize verify_preservation.py
+2026-11-12T11:59:35.172700+00:00 Finalize build_author_handoff.py
+2026-11-12T11:59:35.612164+00:00 Finalize run_validation.py
+Traceback (most recent call last):
+  File "K:\VSEF NEW PAPER\PAKDD2027_AUDIT_20261112\reproduced_outputs\run1_workspace\scripts\run_finalization.py", line 28, in <module>
+    if __name__=='__main__':main()
+                            ~~~~^^
+  File "K:\VSEF NEW PAPER\PAKDD2027_AUDIT_20261112\reproduced_outputs\run1_workspace\scripts\run_finalization.py", line 12, in main
+    log('Finalize '+script);run(script,'pipeline_')
+                            ~~~^^^^^^^^^^^^^^^^^^^^
+  File "K:\VSEF NEW PAPER\PAKDD2027_AUDIT_20261112\reproduced_outputs\run1_workspace\scripts\repeat_final.py", line 12, in run
+    assert r.returncode==0,(script,r.returncode,str(path))
+           ^^^^^^^^^^^^^^^
+AssertionError: ('run_validation.py', 1, 'K:\\VSEF NEW PAPER\\PAKDD2027_AUDIT_20261112\\reproduced_outputs\\run1_workspace\\logs\\pipeline_run_validation.log')

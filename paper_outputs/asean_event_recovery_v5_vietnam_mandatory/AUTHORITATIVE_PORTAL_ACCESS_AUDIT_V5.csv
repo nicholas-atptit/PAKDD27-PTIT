@@ -1,0 +1,5 @@
+market,portal,url,access_observation,v5_terminal_status
+Indonesia,IDX/OJK/issuer IR,https://www.idx.co.id/en/listed-companies/announcements,No complete frozen symbol-year result; prior ledger records paid/manual constraints,PAID_REQUIRED
+Malaysia,Bursa Malaysia company announcements,https://www.bursamalaysia.com/market_information/announcements/company_announcement,Public endpoint returned HTTP 403 to the research client; no technical controls bypassed,MANUAL_REQUIRED
+Thailand,SET company news,https://www.set.or.th/en/market/news-and-alert/news?newsType=company,Official UI exposes symbol/category search and states a five-year back-search boundary; exhaustive 49-symbol year cells are not frozen,PARTIAL
+Vietnam,HOSE/HNX/SSC/issuer IR,https://www.hsx.vn/Modules/Cms/Web/NewsByCat/254960507,No complete HOSE/HNX symbol-year search result is frozen; missing archive hits are not treated as zero events,MANUAL_REQUIRED

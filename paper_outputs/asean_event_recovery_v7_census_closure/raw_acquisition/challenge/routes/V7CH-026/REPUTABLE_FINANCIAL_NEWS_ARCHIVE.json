@@ -1,0 +1,99 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:44:59.424705+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-026",
+  "http_status": "NOT_APPLICABLE_LOCAL_FROZEN_SOURCE",
+  "provider": "FROZEN_REPOSITORY_V1_3_AND_V1_6",
+  "query": "security_id=SEC-1c216504ab5e40058856279c;year=2021",
+  "result_count": 12,
+  "results": [
+    {
+      "description": "",
+      "published_at": "2021-01-22T15:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.iol.co.za/news/south-africa/mpumalanga/official-category-1-funeral-for-jackson-mthembu-to-take-place-on-sunday-25aa44ce-be2c-4677-ad91-d19a466fa41b"
+    },
+    {
+      "description": "",
+      "published_at": "2021-01-22T15:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.iol.co.za/news/south-africa/mpumalanga/official-category-1-funeral-for-jackson-mthembu-to-take-place-on-sunday-25aa44ce-be2c-4677-ad91-d19a466fa41b"
+    },
+    {
+      "description": "",
+      "published_at": "2021-01-22T15:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.iol.co.za/news/south-africa/mpumalanga/official-category-1-funeral-for-jackson-mthembu-to-take-place-on-sunday-25aa44ce-be2c-4677-ad91-d19a466fa41b"
+    },
+    {
+      "description": "",
+      "published_at": "2021-03-31T03:30:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.spiegel.de/wirtschaft/china-so-funktionieren-die-kredite-fuer-entwicklungslaender-a-b115b1c7-3fdd-4677-b2e4-50b9e6da295e"
+    },
+    {
+      "description": "",
+      "published_at": "2021-03-31T03:30:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.spiegel.de/wirtschaft/china-so-funktionieren-die-kredite-fuer-entwicklungslaender-a-b115b1c7-3fdd-4677-b2e4-50b9e6da295e"
+    },
+    {
+      "description": "",
+      "published_at": "2021-04-30T15:00:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "http://vicepresidencia.gob.ve/?p=4677"
+    },
+    {
+      "description": "",
+      "published_at": "2021-05-18T17:30:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.rainews.it/dl/rainews/articoli/letta-salvini-fattore-di-instabilita-intervista-abc-67e91605-84df-4677-8f5a-51c49aa94f93.html"
+    },
+    {
+      "description": "",
+      "published_at": "2021-06-25T14:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.iol.co.za/news/bogus-doctor-nabbed-in-kzn-for-allegedly-issuing-medicals-for-pdps-2ad27901-f373-4677-85d9-fac64c35133c"
+    },
+    {
+      "description": "",
+      "published_at": "2021-06-25T18:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "http://ottawacitizen.com/pmn/news-pmn/canada-news-pmn/newsalert-student-found-guilty-in-sexual-assault-at-torontos-st-mikes-school/wcm/21f04dbc-6b22-4677-9cc8-9856bc362dc2"
+    },
+    {
+      "description": "",
+      "published_at": "2021-06-25T18:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "http://ottawacitizen.com/pmn/news-pmn/canada-news-pmn/newsalert-student-found-guilty-in-sexual-assault-at-torontos-st-mikes-school/wcm/21f04dbc-6b22-4677-9cc8-9856bc362dc2"
+    },
+    {
+      "description": "",
+      "published_at": "2021-06-25T18:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "http://ottawacitizen.com/pmn/news-pmn/canada-news-pmn/newsalert-student-found-guilty-in-sexual-assault-at-torontos-st-mikes-school/wcm/21f04dbc-6b22-4677-9cc8-9856bc362dc2"
+    },
+    {
+      "description": "",
+      "published_at": "2021-11-19T18:30:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.iif.com/Publications/ID/4677/FRT-Episode-110-Annual-Download-with-FinTech-Beat"
+    }
+  ],
+  "route": "REPUTABLE_FINANCIAL_NEWS_ARCHIVE",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

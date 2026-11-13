@@ -1,0 +1,23 @@
+{
+  "observed": {
+    "rows": 294,
+    "p1": 201,
+    "q1": {
+      "NO": 229,
+      "UNSURE": 61,
+      "YES": 4
+    },
+    "all_q1_q6_identical": true
+  },
+  "expected": {
+    "rows": 294,
+    "p1": 201,
+    "q1": {
+      "YES": 4,
+      "NO": 229,
+      "UNSURE": 61
+    },
+    "all_q1_q6_identical": true
+  },
+  "matches": true
+}

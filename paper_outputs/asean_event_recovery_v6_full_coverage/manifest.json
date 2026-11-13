@@ -1,0 +1,3166 @@
+{
+  "artifact_count": 626,
+  "artifacts": [
+    {
+      "bytes": 29085206,
+      "path": "CANONICAL_EVENT_REGISTRY_V6.csv",
+      "sha256": "620dec858dfb56631b68e6396c523c86d70001483646c3f5e9778881c2026127"
+    },
+    {
+      "bytes": 1111561,
+      "path": "CORPORATE_ACTION_MASTER_V6.csv",
+      "sha256": "fa8196f9d55008ce507a22f1f2c828c0017e6db808f4cdc18be7d39a4571fdf7"
+    },
+    {
+      "bytes": 20100,
+      "path": "DETERMINISTIC_REPLAY_V6.json",
+      "sha256": "a486507c006ad91589942e4abfcf33f3e401f271efd520fa87dfacd08de13c57"
+    },
+    {
+      "bytes": 1009418,
+      "path": "EVENT_CAPTURE_AUDIT_V6.csv",
+      "sha256": "622beed77c05dbf267d705d154d08f675e2e765b9db459f5c0422f23be0152b2"
+    },
+    {
+      "bytes": 885,
+      "path": "EVENT_CAPTURE_RECAPTURE_DIAGNOSTIC_V6.csv",
+      "sha256": "16078c40d2eb22bb437da06d55a1818d3d2fd252fa33d47d330e0590f7d0e2e2"
+    },
+    {
+      "bytes": 412,
+      "path": "EVENT_CENSUS_COVERAGE_SUMMARY_V6.csv",
+      "sha256": "e8ed867592c1b0cbcdee357717c2df94388f91679036a8abf20b0bf57115eaca"
+    },
+    {
+      "bytes": 13516184,
+      "path": "EVENT_CLUSTER_AUDIT_V6.csv",
+      "sha256": "ce0baad3b45a86674515629447b6b2408a0ee7b8a39d48ecbb48b8361984696e"
+    },
+    {
+      "bytes": 6671870,
+      "path": "EVENT_ENTITY_RESOLUTION_AUDIT_V6.csv",
+      "sha256": "a3e0640e310c15ed042cc4a76edcc5140ef7c83ebbd56a15c256e34363006c1d"
+    },
+    {
+      "bytes": 7396595,
+      "path": "EVENT_PRICE_ELIGIBILITY_V6.csv",
+      "sha256": "0ccc7ed120bb387ae8d8eb7e96293cb9a6166d1c871d00ad5d4c14a9e35312bb"
+    },
+    {
+      "bytes": 1100,
+      "path": "EVENT_RECALL_QA_POLICY_V6.md",
+      "sha256": "9fdb8d74b1d3afb37ccfa6846ad87ad91caa4fabe1483cf46fea64749b8fc0a5"
+    },
+    {
+      "bytes": 2168,
+      "path": "EVENT_RECALL_QA_POLICY_V6.yaml",
+      "sha256": "33f6f3e0cf4b1c262a21178a5318e7a7f6cb1097e981c655948945de519ad71c"
+    },
+    {
+      "bytes": 348,
+      "path": "EVENT_RECOVERY_ATTRITION_V6.csv",
+      "sha256": "320e19a8a88f1c6d26776a4af03b5cdd74b45d74bee15a603761ae569a87758f"
+    },
+    {
+      "bytes": 4288,
+      "path": "focused-v6-junit.xml",
+      "sha256": "36d1ed99b0507b3673c5f58e75e0d445d39ec259ed694b7da4fc0a2bf8999331"
+    },
+    {
+      "bytes": 14249923,
+      "path": "FOUR_MARKET_RECOVERY_PRICE_PANEL_V6.parquet",
+      "sha256": "f357219c8483e2564f52c75c70d2dd6333b0a8550d217857e420227293c93848"
+    },
+    {
+      "bytes": 61058,
+      "path": "full-repo-v6-junit.xml",
+      "sha256": "ba560ac02b081005a9b5c7fcfd209eb198ea400a09b6b4647037f5a10e0d8f2e"
+    },
+    {
+      "bytes": 501131,
+      "path": "FULL_248_EVENT_ACQUISITION_COVERAGE_V6.csv",
+      "sha256": "f1b412ead0994fc5d502c9855a3d49877c592c8dd7a67616f5429de272082ac6"
+    },
+    {
+      "bytes": 19419,
+      "path": "FULL_LARGE_PRICE_JUMP_AUDIT_V6.csv",
+      "sha256": "9ef81ba1cf32f28ec9500b8d4e58020083333841c36c1f09098e67d447637d14"
+    },
+    {
+      "bytes": 170095,
+      "path": "FULL_PRICE_SOURCE_INVENTORY_V6.csv",
+      "sha256": "a23e45a2602b75b3b20385db69b4f93c11b778853ab0a943a13251a2130f8469"
+    },
+    {
+      "bytes": 221191,
+      "path": "LEGACY_IMMUTABILITY_AUDIT_V6.csv",
+      "sha256": "8a30d2b7d904add92d3c8e4b75e52c1dde9d5262a09923f9ca907b456f409702"
+    },
+    {
+      "bytes": 663,
+      "path": "MANUSCRIPT_FIGURE_MAP_V6.md",
+      "sha256": "4fbea2f7a0e76045faedc922ae0c3e2922cfc4c3f6d9fc992232e3d92cf7edad"
+    },
+    {
+      "bytes": 1402,
+      "path": "MANUSCRIPT_FINDINGS_V6.md",
+      "sha256": "a2b86fdd6db149c5628a4c904aba31b6a2e287fc142bb8b1fb34fd70508f3da7"
+    },
+    {
+      "bytes": 729,
+      "path": "MANUSCRIPT_TABLE_MAP_V6.md",
+      "sha256": "3a07d8ef2e552e58c4a266617803281534e78f34ace579f1332b307d54300a0d"
+    },
+    {
+      "bytes": 12004,
+      "path": "MISSED_EVENT_CHALLENGE_AUDIT_V6.csv",
+      "sha256": "f13fa6a1952c01cd19d6b61153083d0f2103c4687d351b3a83be92370b389c20"
+    },
+    {
+      "bytes": 20437021,
+      "path": "OFFICIAL_DISCLOSURE_RECORDS_V6.csv",
+      "sha256": "7a761cd224e49f5f6aeec30200f05f5347a11c85ddb6b06a330bdca9c3cd7623"
+    },
+    {
+      "bytes": 638,
+      "path": "PRICE_BUILD_METADATA_V6.json",
+      "sha256": "45401c5878779961fd2351a49f93f4345d6145bfd75bd934976f2a842a388600"
+    },
+    {
+      "bytes": 610,
+      "path": "PRICE_COVERAGE_SUMMARY_V6.csv",
+      "sha256": "aec99425c322f0170a25af8cd48f2bb8464bbeb624a64464e0ce901d93e51435"
+    },
+    {
+      "bytes": 192620,
+      "path": "raw_acquisition/control/LEGACY_BASELINE_V6.csv",
+      "sha256": "dbc74e3dc33956b8b18ae225b3064a25a8def04b2db6b17c34f10f09ae99597a"
+    },
+    {
+      "bytes": 297625,
+      "path": "raw_acquisition/control/LEGACY_BASELINE_V6.json",
+      "sha256": "c2c5c4cfeaae4c5f4bda0f9138593818add81287a20a883e2e305135bd0abe1c"
+    },
+    {
+      "bytes": 19991,
+      "path": "raw_acquisition/events/challenge/CHALLENGE_CELLS_V6.csv",
+      "sha256": "755147651b414e8008d3b96f73dc8abe28ff182f3371aff59396293d0bbd570f"
+    },
+    {
+      "bytes": 13668,
+      "path": "raw_acquisition/events/challenge/CHALLENGE_DISCOVERY_ACQUISITION_V6.csv",
+      "sha256": "c067f158218d49c1695f6a06a65e1709cd066e4e509c5d9e0f4ea27de450246c"
+    },
+    {
+      "bytes": 905,
+      "path": "raw_acquisition/events/challenge/gdelt_doc/V6CH-001.json",
+      "sha256": "2a511da4f1f565221db17e2fc0cc23f8b793ad8f9aed2aacc0bc29a1332a75b6"
+    },
+    {
+      "bytes": 916,
+      "path": "raw_acquisition/events/challenge/gdelt_doc/V6CH-002.json",
+      "sha256": "6ef6b953f09e67d00d35ad9aaec2d0ced7b1fd125415474990f12a90c3f467f1"
+    },
+    {
+      "bytes": 844,
+      "path": "raw_acquisition/events/challenge/gdelt_doc/V6CH-003.json",
+      "sha256": "a49daa936db3b462d0b002e54e8d4f719fc8607a1bcf034f8f325b04f848d5c3"
+    },
+    {
+      "bytes": 844,
+      "path": "raw_acquisition/events/challenge/gdelt_doc/V6CH-004.json",
+      "sha256": "86cbf31f7accaf95971ecc6c299e182605bd1f75d8f3edc5d969d4e7a8725168"
+    },
+    {
+      "bytes": 844,
+      "path": "raw_acquisition/events/challenge/gdelt_doc/V6CH-005.json",
+      "sha256": "495ea3cbf6254f1ead3915e9993278a9dcc14c3115c83e126daaa06596caf1aa"
+    },
+    {
+      "bytes": 844,
+      "path": "raw_acquisition/events/challenge/gdelt_doc/V6CH-006.json",
+      "sha256": "4f18ad8510f300dd2ce2ea2f20883c48d487bb21793b5e7bbca0a58a446a1db7"
+    },
+    {
+      "bytes": 843,
+      "path": "raw_acquisition/events/challenge/gdelt_doc/V6CH-007.json",
+      "sha256": "61f0938b06969c535d3eb35b864af891bf08024495cb065020394ff85e9bdf0c"
+    },
+    {
+      "bytes": 843,
+      "path": "raw_acquisition/events/challenge/gdelt_doc/V6CH-008.json",
+      "sha256": "15cc1fb7c2068cf388c0ab3755614b65c495a27eda3da6a5205e9f8d9906099c"
+    },
+    {
+      "bytes": 843,
+      "path": "raw_acquisition/events/challenge/gdelt_doc/V6CH-009.json",
+      "sha256": "e7f8735fa1ffcfebaeb0f4bfe0dbf25d53349bd825c736afb95a59c6de482199"
+    },
+    {
+      "bytes": 843,
+      "path": "raw_acquisition/events/challenge/gdelt_doc/V6CH-010.json",
+      "sha256": "1d28db469f71820da04bf33db1730449a05d4ebfa6bd7d8a19aac31b0342fb2f"
+    },
+    {
+      "bytes": 843,
+      "path": "raw_acquisition/events/challenge/gdelt_doc/V6CH-011.json",
+      "sha256": "3d3227c34c23077e8edcdcd5995a53ebe7c61b04ea20aaa1fae9176bfd0c1c87"
+    },
+    {
+      "bytes": 843,
+      "path": "raw_acquisition/events/challenge/gdelt_doc/V6CH-012.json",
+      "sha256": "36dc1ee46a70e9af33839edb466a811f49865d09a4c9fe1fda4d5bb31a94ea2f"
+    },
+    {
+      "bytes": 843,
+      "path": "raw_acquisition/events/challenge/gdelt_doc/V6CH-013.json",
+      "sha256": "84c9e360647e52b886cd42799be0fdefa0feb532f60b24376c8fd9f9136f5dff"
+    },
+    {
+      "bytes": 843,
+      "path": "raw_acquisition/events/challenge/gdelt_doc/V6CH-014.json",
+      "sha256": "ea3fe597fd39752c35d127231cbd9a65bfe6d06462d1d0a9c02b7e10fe3fc183"
+    },
+    {
+      "bytes": 843,
+      "path": "raw_acquisition/events/challenge/gdelt_doc/V6CH-015.json",
+      "sha256": "ebda44b42d774d3c4ae9ae285b44a405ca02e66b4b2e7a2960f56f46ae79cf29"
+    },
+    {
+      "bytes": 843,
+      "path": "raw_acquisition/events/challenge/gdelt_doc/V6CH-016.json",
+      "sha256": "4f90405065421d9a5bc6b3632c913fa1548281950eff5b16dd61b664f9f73615"
+    },
+    {
+      "bytes": 843,
+      "path": "raw_acquisition/events/challenge/gdelt_doc/V6CH-017.json",
+      "sha256": "b401b4faeb914c66ee20c9d3d13234c8a0dedaa1a7ed884338f2240ef7af56a4"
+    },
+    {
+      "bytes": 843,
+      "path": "raw_acquisition/events/challenge/gdelt_doc/V6CH-018.json",
+      "sha256": "566c17472a2c5630d341f099d79881003fcc24a3136ab1f317b190a185376a84"
+    },
+    {
+      "bytes": 845,
+      "path": "raw_acquisition/events/challenge/gdelt_doc/V6CH-019.json",
+      "sha256": "e699b693590e93fa07b4e28880122147d0ef97c2ac5277403382626564cd0858"
+    },
+    {
+      "bytes": 843,
+      "path": "raw_acquisition/events/challenge/gdelt_doc/V6CH-020.json",
+      "sha256": "34520afdc1d0962e83434ccfe117b4308893fdffc15727398fbeea095e8bcb65"
+    },
+    {
+      "bytes": 841,
+      "path": "raw_acquisition/events/challenge/gdelt_doc/V6CH-021.json",
+      "sha256": "03fb9755852690fac511472eb07339cdfe5deac4f6456e0f7578bcad4934f100"
+    },
+    {
+      "bytes": 842,
+      "path": "raw_acquisition/events/challenge/gdelt_doc/V6CH-022.json",
+      "sha256": "ac4bc7492f9f566fc9cc210d0fac327404db7e4b267488927a804e67ba936ef2"
+    },
+    {
+      "bytes": 841,
+      "path": "raw_acquisition/events/challenge/gdelt_doc/V6CH-023.json",
+      "sha256": "9bbd71b39a0529c4f2601d36e889b039ef024a9e8ee9cd4984affb6fc1d1ef2c"
+    },
+    {
+      "bytes": 843,
+      "path": "raw_acquisition/events/challenge/gdelt_doc/V6CH-024.json",
+      "sha256": "21c5ad1ababf2ea3c8e9c7001fb7d3ceaed40ae4f09ce6512845460fd39fb5f7"
+    },
+    {
+      "bytes": 843,
+      "path": "raw_acquisition/events/challenge/gdelt_doc/V6CH-025.json",
+      "sha256": "a22476f8f7a50da2bcdf55358a4bbc97e1ba119dadf7362527720d9e2cb17e4c"
+    },
+    {
+      "bytes": 842,
+      "path": "raw_acquisition/events/challenge/gdelt_doc/V6CH-026.json",
+      "sha256": "a3c3f093102a33831772232d74893157c87a432660cac48d45903eb8986e8734"
+    },
+    {
+      "bytes": 845,
+      "path": "raw_acquisition/events/challenge/gdelt_doc/V6CH-027.json",
+      "sha256": "4bc8f131c59aff9d0dc1d511f7b308d90a7e9135482e9949c9a58cea93f6a8ee"
+    },
+    {
+      "bytes": 843,
+      "path": "raw_acquisition/events/challenge/gdelt_doc/V6CH-028.json",
+      "sha256": "2afbd45e5649309d45e47b6592fc0f499ef00c02c3765c00ec24647f806c1da4"
+    },
+    {
+      "bytes": 842,
+      "path": "raw_acquisition/events/challenge/gdelt_doc/V6CH-029.json",
+      "sha256": "72ead02eb6662a83498551ff05d168372349464957a37f972bb8b60f31a600e9"
+    },
+    {
+      "bytes": 844,
+      "path": "raw_acquisition/events/challenge/gdelt_doc/V6CH-030.json",
+      "sha256": "2be335305c2bf1f1e3f42652f440b54ebcb54f8f689827024fce753c6de8f644"
+    },
+    {
+      "bytes": 841,
+      "path": "raw_acquisition/events/challenge/gdelt_doc/V6CH-031.json",
+      "sha256": "8e7c6a61e20ecce64af44401959e356be078feecb63b3614d87ba25610a4fccf"
+    },
+    {
+      "bytes": 844,
+      "path": "raw_acquisition/events/challenge/gdelt_doc/V6CH-032.json",
+      "sha256": "60392b95868ef49bb21a25ccd5e0abc1b3d33ef5e624d0977a50b4f11c6f1f42"
+    },
+    {
+      "bytes": 841,
+      "path": "raw_acquisition/events/challenge/gdelt_doc/V6CH-033.json",
+      "sha256": "080f0e997857671b4b0e56e3b59929329680c114ed3011b80e4e37c2d7056d48"
+    },
+    {
+      "bytes": 841,
+      "path": "raw_acquisition/events/challenge/gdelt_doc/V6CH-034.json",
+      "sha256": "7150017fa5246c900cbc2d409e7045ddda649293fedfd9c8612e7e6e949c157c"
+    },
+    {
+      "bytes": 841,
+      "path": "raw_acquisition/events/challenge/gdelt_doc/V6CH-035.json",
+      "sha256": "7e83b0d57e5ae02de96ccb5c0d339610c54c99e174c949413450fc166254d6a1"
+    },
+    {
+      "bytes": 841,
+      "path": "raw_acquisition/events/challenge/gdelt_doc/V6CH-036.json",
+      "sha256": "a9dcbe14719a6738c8cd061d46e0ea0f57036c0855ead12dfed38606e810b0c6"
+    },
+    {
+      "bytes": 841,
+      "path": "raw_acquisition/events/challenge/gdelt_doc/V6CH-037.json",
+      "sha256": "7a353d45a88eeca32c661db64446ee5379d8dee56a28daa9de4e01761e1df5cc"
+    },
+    {
+      "bytes": 841,
+      "path": "raw_acquisition/events/challenge/gdelt_doc/V6CH-038.json",
+      "sha256": "06ca8d6333715b454915fd800f2a01ac7e4ea5042a0515e9b2dbbe6f80a12c4d"
+    },
+    {
+      "bytes": 841,
+      "path": "raw_acquisition/events/challenge/gdelt_doc/V6CH-039.json",
+      "sha256": "63d441bd6925764287ca08323b67229889b3491dd467df5875e821a0ae06eb1d"
+    },
+    {
+      "bytes": 841,
+      "path": "raw_acquisition/events/challenge/gdelt_doc/V6CH-040.json",
+      "sha256": "da4b18f455513bbc2ebbb3987eda20e04a42c47deb5bf1ec8246e3b8a8fd2496"
+    },
+    {
+      "bytes": 885,
+      "path": "raw_acquisition/events/manual_public/BURSA_PUBLIC_ACCESS_PROBE_V6.json",
+      "sha256": "9800fda5d8720c2d2837247dc712a72689fc6a2f5803b0f95c295f471c6fc6ae"
+    },
+    {
+      "bytes": 678972,
+      "path": "raw_acquisition/events/official/Indonesia/SEC-027eabda98a689fe8396e27b.json",
+      "sha256": "5c3183d287973f2d06981c90bb06444d858cdaf5dbbe0d69513442fbddff43ac"
+    },
+    {
+      "bytes": 467870,
+      "path": "raw_acquisition/events/official/Indonesia/SEC-05ad7d9e2837d3954ff1613d.json",
+      "sha256": "9f50f2ed71e0cb679e3f65c24633687ab628a7c4d9e327f5b62593e02f4df4d3"
+    },
+    {
+      "bytes": 391634,
+      "path": "raw_acquisition/events/official/Indonesia/SEC-099a267b49cc7d813479da6a.json",
+      "sha256": "2dc1f93b6112d0401136aa24058213ab3a457a3c412560d4bbd4968676f8013d"
+    },
+    {
+      "bytes": 554942,
+      "path": "raw_acquisition/events/official/Indonesia/SEC-0b79a273ed938d12a76f656f.json",
+      "sha256": "9b1bc750cfc0b81f739d2199e971c448ce272a062b6f9a66a10b12be042c65dc"
+    },
+    {
+      "bytes": 943452,
+      "path": "raw_acquisition/events/official/Indonesia/SEC-0c6c4580a4f071c54e7e21a1.json",
+      "sha256": "2382ee9e8b752133ac74a3b9ec447a9302dcf77fc9bd363420a774d9f34ab3b9"
+    },
+    {
+      "bytes": 269491,
+      "path": "raw_acquisition/events/official/Indonesia/SEC-0d15fc682996f82766797af4.json",
+      "sha256": "70741c75c71fe8ea3fc37db7b38c085e4c2e903d8e06a687dcd64a9b2b075f4e"
+    },
+    {
+      "bytes": 306970,
+      "path": "raw_acquisition/events/official/Indonesia/SEC-1ba6dc1703fa300fde31b636.json",
+      "sha256": "1a9cfb34f001912249937ebbc63787f6ee4a3527528bb15427278a31af1cb300"
+    },
+    {
+      "bytes": 643261,
+      "path": "raw_acquisition/events/official/Indonesia/SEC-1f8ef4a4b2230c2d46165bb6.json",
+      "sha256": "f6d0d440eaaf7837dab694eebb53360239a3585e94712f2132235b71c7954412"
+    },
+    {
+      "bytes": 407706,
+      "path": "raw_acquisition/events/official/Indonesia/SEC-1feb622c37c5a6f9ed0e8a31.json",
+      "sha256": "b05c626b37589af0c6614df71e9c4b61034d6323fe44d588d3b1a305638d0f59"
+    },
+    {
+      "bytes": 225259,
+      "path": "raw_acquisition/events/official/Indonesia/SEC-2998aaaadce0c8721c05b79e.json",
+      "sha256": "1fe01b048c5e6b3bb04194c2a359b0b90a6f564c1f264f3e7f97cc80ea89ea1d"
+    },
+    {
+      "bytes": 793045,
+      "path": "raw_acquisition/events/official/Indonesia/SEC-2b48e4fa74ca881701b7098c.json",
+      "sha256": "5a9cb1f5ec544ef29df10682ce5bfd015d9ba13acd792b1fd0d2701a824dd2b1"
+    },
+    {
+      "bytes": 974087,
+      "path": "raw_acquisition/events/official/Indonesia/SEC-2e0e305d077f23f9025aa969.json",
+      "sha256": "4ddaaeff8eef8c70b23d31e5bd9794be458fa7636046f0d9fd8e1776c0f4c9ce"
+    },
+    {
+      "bytes": 492560,
+      "path": "raw_acquisition/events/official/Indonesia/SEC-2e5e86c91053ec64efb9a99d.json",
+      "sha256": "a6674cca309ed76cb02f47e07fbd3190676ddd6ac5906fe1d4df73900f6695b4"
+    },
+    {
+      "bytes": 761355,
+      "path": "raw_acquisition/events/official/Indonesia/SEC-32712f5a01c735fb9ac622c6.json",
+      "sha256": "0fe9a5b08d72c202ec6db5f689045d0baa8bb618de6c51bd4987c413e9d9b0aa"
+    },
+    {
+      "bytes": 305305,
+      "path": "raw_acquisition/events/official/Indonesia/SEC-3359f0ef765520eed9b0b1a3.json",
+      "sha256": "b1fa619a3e54658bf74d8dda708d5a61cff4c77e977adbc935a497b496a2cbd8"
+    },
+    {
+      "bytes": 716105,
+      "path": "raw_acquisition/events/official/Indonesia/SEC-35b83a971158b6f0eea4609f.json",
+      "sha256": "ccad36e54e4ba27667f849c90a54697cc13e3ac247cbbffbbe2d0279e1689b3b"
+    },
+    {
+      "bytes": 200875,
+      "path": "raw_acquisition/events/official/Indonesia/SEC-40c5d4ec8356f66206f7c12f.json",
+      "sha256": "e1b7c805d0f3cc699438533150856894961d4a73097242b69c188ae2d4b36903"
+    },
+    {
+      "bytes": 1957394,
+      "path": "raw_acquisition/events/official/Indonesia/SEC-48c446c163315a1057a2e8c4.json",
+      "sha256": "ce5927a89a4f54104fc892ff02ea540eec45addced7d98e5b3e7523d2616c1e1"
+    },
+    {
+      "bytes": 523490,
+      "path": "raw_acquisition/events/official/Indonesia/SEC-54f92a7e59103d0270b575be.json",
+      "sha256": "63c8bc49d6313e9ba218a5a1382fc62eefbc40a09b885cdb886df84078b23313"
+    },
+    {
+      "bytes": 877755,
+      "path": "raw_acquisition/events/official/Indonesia/SEC-551be9accbc11867c212e82c.json",
+      "sha256": "ebffb313bf06bc69bd72348bbcac083142f1332847b808a677a7cc25c51f1ba6"
+    },
+    {
+      "bytes": 348891,
+      "path": "raw_acquisition/events/official/Indonesia/SEC-5dcee3d116f0ee391e2b75e1.json",
+      "sha256": "3f3409706017dff9c8592634f14bbd9400d839bd2547a15e1d1667689b3865ba"
+    },
+    {
+      "bytes": 880039,
+      "path": "raw_acquisition/events/official/Indonesia/SEC-64405fcbf3d9740308879407.json",
+      "sha256": "08d6251e25c4aaf40049ef9b99afc55482a78ffbf0a3e3db767a68d69eeb58d7"
+    },
+    {
+      "bytes": 245810,
+      "path": "raw_acquisition/events/official/Indonesia/SEC-6592c2d0e710f5f34efe8f80.json",
+      "sha256": "d8e9c1ff7ea99b148bb6aecd45438c71d9fe3600f7935bfbe198ac881974da68"
+    },
+    {
+      "bytes": 866042,
+      "path": "raw_acquisition/events/official/Indonesia/SEC-67b48c5897c996b6377f1fcb.json",
+      "sha256": "bc01c7cdc80807254c89a5dfd969f8da14ac0a0c2fbec61fcf7a1ebb5421990a"
+    },
+    {
+      "bytes": 411279,
+      "path": "raw_acquisition/events/official/Indonesia/SEC-6b1cef61ea421feab06f47bf.json",
+      "sha256": "2b708eb72b2075ba159f26fadc2aa78b88a6d4b41c412b322a9abbbe77e35343"
+    },
+    {
+      "bytes": 320091,
+      "path": "raw_acquisition/events/official/Indonesia/SEC-73e3431c6cda8a0294942d99.json",
+      "sha256": "6486575e32b6c36382530438a7ec9180ecf5ce1a1e2859366ef55676b339f9fd"
+    },
+    {
+      "bytes": 198597,
+      "path": "raw_acquisition/events/official/Indonesia/SEC-7c04c272b84c789147673d40.json",
+      "sha256": "6950885dfd574c4c30ae45a1868f1b4b18221d88d6d84b8f4a4a851d470fd7b1"
+    },
+    {
+      "bytes": 993952,
+      "path": "raw_acquisition/events/official/Indonesia/SEC-7eed1ac8a1b3b6e572b87cde.json",
+      "sha256": "57b68f6a50f417e87e7c228ce98f8274dccf07b9a9a44e0fe82cb116dc8e8831"
+    },
+    {
+      "bytes": 563050,
+      "path": "raw_acquisition/events/official/Indonesia/SEC-8673a7803f86cd8b1aa0a698.json",
+      "sha256": "51a86cc0db13d99058199f05b6f3bdf8dac8bd07fd0b4f4df663b74f30b447f4"
+    },
+    {
+      "bytes": 254147,
+      "path": "raw_acquisition/events/official/Indonesia/SEC-893ddd22677fb3480f3f6066.json",
+      "sha256": "b57277ffda72ca52b6d7eadaa35115a315f837dca0ad01ed64e5ee99d9ca073a"
+    },
+    {
+      "bytes": 581461,
+      "path": "raw_acquisition/events/official/Indonesia/SEC-8e4cf3a869299e3c86deba74.json",
+      "sha256": "89528b71f628934dc7685b95b58d609e2769ea4417519d68437d532a4a9e5138"
+    },
+    {
+      "bytes": 519264,
+      "path": "raw_acquisition/events/official/Indonesia/SEC-91da5324c402e38fcec8d3d0.json",
+      "sha256": "fe623831101bd9fb383a872b94947aa5e9f0485d0f976d65e66c691d4d609a89"
+    },
+    {
+      "bytes": 983338,
+      "path": "raw_acquisition/events/official/Indonesia/SEC-9755ff8390bf9758bd8e73c4.json",
+      "sha256": "9341a56bcd95127ed12a5f2631ecb6ab239435a8a594e74ba86d806fb8ab48dd"
+    },
+    {
+      "bytes": 182175,
+      "path": "raw_acquisition/events/official/Indonesia/SEC-9b9990b9552f6eda3fa8ce04.json",
+      "sha256": "4567509fabac68c106138dc38f33663410831a431ca22f0aa2d35c97b6d40f70"
+    },
+    {
+      "bytes": 348674,
+      "path": "raw_acquisition/events/official/Indonesia/SEC-a071f08fc61a8b900db9134c.json",
+      "sha256": "23de29b2890a4305c8063d8cbaee3958675c77abbf2e56ab7bd640d4c9b4db9f"
+    },
+    {
+      "bytes": 829974,
+      "path": "raw_acquisition/events/official/Indonesia/SEC-a11cdb68d72a26687e18551f.json",
+      "sha256": "0243773c16d361f8ec000d25e6d85e25613cff46a3fbb24fbcec01dec5ab604e"
+    },
+    {
+      "bytes": 283159,
+      "path": "raw_acquisition/events/official/Indonesia/SEC-a230abc647cdd693f0663fe7.json",
+      "sha256": "c07529ad1e9625d6b2f4d2a8e93cde890fbfcf2e3b80cd3de788c442630ffc6d"
+    },
+    {
+      "bytes": 697406,
+      "path": "raw_acquisition/events/official/Indonesia/SEC-a58bd746e4ed653da4cbea07.json",
+      "sha256": "9c80ae85b391ef6564124410b77f582f61a3286cf16ee3bbc331bccfa57afafc"
+    },
+    {
+      "bytes": 902116,
+      "path": "raw_acquisition/events/official/Indonesia/SEC-a9d78885a90c143c0e1a573f.json",
+      "sha256": "54aa208c62d7c604029d5ca4f1708b3c53536166eca61399d7b4b270e812bd42"
+    },
+    {
+      "bytes": 543445,
+      "path": "raw_acquisition/events/official/Indonesia/SEC-ae81127fdd8e289604278471.json",
+      "sha256": "b162bdc18eb1629f3c962b10c4a802a5099bdedd65c8af60b8143fc333ee4c99"
+    },
+    {
+      "bytes": 349593,
+      "path": "raw_acquisition/events/official/Indonesia/SEC-af0bba3ed5b610054d28b00d.json",
+      "sha256": "4e59d5bd3fa8482042c5f143cff7c28b6a25c94d3e1c2db0e9e8b7407e30088f"
+    },
+    {
+      "bytes": 805992,
+      "path": "raw_acquisition/events/official/Indonesia/SEC-b2c99960473da880914c4dad.json",
+      "sha256": "251e09fda2b4e705ae4454dc2fb20a38c09772a2b0aa990973af8273ffc02c59"
+    },
+    {
+      "bytes": 859860,
+      "path": "raw_acquisition/events/official/Indonesia/SEC-b7ab67872efb3d7bd3a04c83.json",
+      "sha256": "31727a192345bd3c61a75f0d1081a7a523b61c3e53579eebfb987f3953bcf163"
+    },
+    {
+      "bytes": 216647,
+      "path": "raw_acquisition/events/official/Indonesia/SEC-c0574bd9cf96284cc8749b88.json",
+      "sha256": "ef7d841e6000af066404cc101dc49109d2a7879ba8846da56ff58e478a86906e"
+    },
+    {
+      "bytes": 450900,
+      "path": "raw_acquisition/events/official/Indonesia/SEC-c6dd49c94d5b8be51990b900.json",
+      "sha256": "c676252e7815aa6cfc0a63ca1e4810a9bd9df05193199b8d65aa67de0304efb8"
+    },
+    {
+      "bytes": 411213,
+      "path": "raw_acquisition/events/official/Indonesia/SEC-c7d9ea8c3c3df0c1bca61d0f.json",
+      "sha256": "fbab832a72a9448ed611d71957664d876ae86d61808867fad5007ca466000f62"
+    },
+    {
+      "bytes": 684097,
+      "path": "raw_acquisition/events/official/Indonesia/SEC-cbf849f24437e7d28ae53ba0.json",
+      "sha256": "498563a87cc350c1b5600f015faa7b86203626f94526bd1665ed78eb1f3225ed"
+    },
+    {
+      "bytes": 939565,
+      "path": "raw_acquisition/events/official/Indonesia/SEC-cf055d10983264b9fd32de92.json",
+      "sha256": "16d5f6bfa1b4c49f7cb2fd5ce16350f5d69d5f16ded95ca81113b758d6f61668"
+    },
+    {
+      "bytes": 200954,
+      "path": "raw_acquisition/events/official/Indonesia/SEC-cf4f4ecd23cb9a5eeb22ee4f.json",
+      "sha256": "1d56c7d508bdba0c239a541bf9cbfe390803d177606c15b80ba0b7ff7d1b8c78"
+    },
+    {
+      "bytes": 590907,
+      "path": "raw_acquisition/events/official/Indonesia/SEC-d3d1503c26eae0a833bac4da.json",
+      "sha256": "328ae695c5abc21500ee728e20b06e1d411c76c8bb4f797251d11c7ef5265da7"
+    },
+    {
+      "bytes": 461329,
+      "path": "raw_acquisition/events/official/Indonesia/SEC-d7eea832776e6721c4fe6b68.json",
+      "sha256": "23faa3d8253cf96a3a08698a112f2b17c3057c7ddc60199e5c685b4a34d204e6"
+    },
+    {
+      "bytes": 500738,
+      "path": "raw_acquisition/events/official/Indonesia/SEC-e48412de6500528bba609cda.json",
+      "sha256": "6b57b0e08cb1f258efe289899147e87fa1f9678ca256a231766dc026fd92a856"
+    },
+    {
+      "bytes": 776959,
+      "path": "raw_acquisition/events/official/Indonesia/SEC-e69030fb1d953064d15c79ba.json",
+      "sha256": "cd1518abd9c67f4366249dcba3ef6e642d4d7ec6055224673bfbc048fc94f881"
+    },
+    {
+      "bytes": 180521,
+      "path": "raw_acquisition/events/official/Indonesia/SEC-e92f7978b886c2f8bfc9fdf8.json",
+      "sha256": "df53a213b705356dad652777a898dedadb7474b103f0535d4196809c61f95b61"
+    },
+    {
+      "bytes": 302945,
+      "path": "raw_acquisition/events/official/Indonesia/SEC-ecd448b7f0425bda4fb15d59.json",
+      "sha256": "337c67452652d33614a1065ef4b353abcc5818a27692ce9c8755c48f40637adc"
+    },
+    {
+      "bytes": 526424,
+      "path": "raw_acquisition/events/official/Indonesia/SEC-f05e405c5599d985cd87c48c.json",
+      "sha256": "0e895875144b230da430423acdfd88a0b788275358d7c38e6e2faff15212f345"
+    },
+    {
+      "bytes": 578716,
+      "path": "raw_acquisition/events/official/Indonesia/SEC-f1fe9d27ebc08c6709bce8ab.json",
+      "sha256": "cbc7a71c5fe9e9f2a149d7ecc36c7508aab9a43bc24cb97294a7f70562e2fed3"
+    },
+    {
+      "bytes": 1110426,
+      "path": "raw_acquisition/events/official/Indonesia/SEC-f2d0ef0a0a26fcfe07132e05.json",
+      "sha256": "d1735f4118fb135770dbc7a349461eb8b35a56349cdf242e3465f4a1b5d5430a"
+    },
+    {
+      "bytes": 1589355,
+      "path": "raw_acquisition/events/official/Indonesia/SEC-fc323287a114df109e296ce3.json",
+      "sha256": "a01d4aaac9b64e969b0ea4a6e565d4287c8babc7ac3f750658ff8e2003eeac13"
+    },
+    {
+      "bytes": 8042,
+      "path": "raw_acquisition/events/official/Malaysia/SEC-01f949e2fda28b06d768cf8e.json",
+      "sha256": "3294bb05d6a53555727c7ef48db87006047e468070b5922683f004f578e79e4b"
+    },
+    {
+      "bytes": 8042,
+      "path": "raw_acquisition/events/official/Malaysia/SEC-08863f411d37ca7648da2ade.json",
+      "sha256": "8f7607e6684c533c059d06c0b9f3fa26c662f7976c68176103732af66183c82a"
+    },
+    {
+      "bytes": 8042,
+      "path": "raw_acquisition/events/official/Malaysia/SEC-12ed6a39a79c1743ea18e5ee.json",
+      "sha256": "784a1258981cfb041a9e9dd9a7fb4e8266b8c592200a9102b4a8baf149a50c48"
+    },
+    {
+      "bytes": 8042,
+      "path": "raw_acquisition/events/official/Malaysia/SEC-1c216504ab5e40058856279c.json",
+      "sha256": "4565c61a1ce7cd98f4147c5ca85e95ddae3f2cc315ee6d9e17133b1be71a66b4"
+    },
+    {
+      "bytes": 8063,
+      "path": "raw_acquisition/events/official/Malaysia/SEC-281c4eaa51f352213902151d.json",
+      "sha256": "0a325303eeda0faa2552b0b9673b1d71dd3d861a425cc022bf84514b14ad0c36"
+    },
+    {
+      "bytes": 8042,
+      "path": "raw_acquisition/events/official/Malaysia/SEC-2ed8b92fb4add2ae7de4c58b.json",
+      "sha256": "30b451dd2c267ae9f59feb0ab4420a5a9a758822efb0411bd1fc0c3cc10357a8"
+    },
+    {
+      "bytes": 8042,
+      "path": "raw_acquisition/events/official/Malaysia/SEC-30f556ea0dac583e9324055b.json",
+      "sha256": "3f6b773660e4de39cf026e040a5b5cb1c52ff4da6bbf5f6b942a50d7f61b99b2"
+    },
+    {
+      "bytes": 8042,
+      "path": "raw_acquisition/events/official/Malaysia/SEC-3390c0dd9d44a7e226c6e8aa.json",
+      "sha256": "f9b207455b2199ae7eba21b28328d65ca3d80ce659628888bfdb311c68d4e5c6"
+    },
+    {
+      "bytes": 8042,
+      "path": "raw_acquisition/events/official/Malaysia/SEC-35f0ae18adb3d2f54c949ffd.json",
+      "sha256": "2d148fc2ccb52364aafe7b3779c9000dce6a3791d5588a522aa3e6180d24c619"
+    },
+    {
+      "bytes": 8042,
+      "path": "raw_acquisition/events/official/Malaysia/SEC-35fbeaa766ce1e1fd8bb581c.json",
+      "sha256": "8c911ba6b5d2c3fc5f68449b2deabbe3dfabf6fd4f1f4c41ab5e15dfa4a9d12d"
+    },
+    {
+      "bytes": 8042,
+      "path": "raw_acquisition/events/official/Malaysia/SEC-364c3dc30a7d40918d406089.json",
+      "sha256": "73e5a115f3469083501ad4eeaf1d00b14a8eac7cee1bd81eeb419ea24c08058e"
+    },
+    {
+      "bytes": 8042,
+      "path": "raw_acquisition/events/official/Malaysia/SEC-37e0f7517dee7c230ea2a5a2.json",
+      "sha256": "7c7470e6ba459be947f71b092428662e638ef62a7c3224d1092c823af4ee4cb8"
+    },
+    {
+      "bytes": 8042,
+      "path": "raw_acquisition/events/official/Malaysia/SEC-3e28190c1e8f2be966e3c1ea.json",
+      "sha256": "e3c103e77ee0133155323f859edbfd9f42aea38255bd6bdf9c5cc3638770b2ff"
+    },
+    {
+      "bytes": 8042,
+      "path": "raw_acquisition/events/official/Malaysia/SEC-452cfa84fe78268a6e097f15.json",
+      "sha256": "dabd1f4d6b821eea7bfa808cd6a5badfb89dfdf1735fbc1f6f91952c68b12673"
+    },
+    {
+      "bytes": 8042,
+      "path": "raw_acquisition/events/official/Malaysia/SEC-476f21afa94e2e2841d70a98.json",
+      "sha256": "129f7d60231b9d5196f3d2cb95c7bca034b261b97b1d308aa26009cecb6210dd"
+    },
+    {
+      "bytes": 8042,
+      "path": "raw_acquisition/events/official/Malaysia/SEC-4c4a4adcc3ae9f64d5f9b89a.json",
+      "sha256": "e1d4fa13042dc4855e2c59e5e927693c4346e66ff83048725d536a1f10b53459"
+    },
+    {
+      "bytes": 8054,
+      "path": "raw_acquisition/events/official/Malaysia/SEC-55d103f9e7f79edd87fa7146.json",
+      "sha256": "c0bed232da60458391aef71ae6b0ac63f04c6cc513bf02497a847d1c70ccf44f"
+    },
+    {
+      "bytes": 8042,
+      "path": "raw_acquisition/events/official/Malaysia/SEC-658903f71b0dbf38c300467e.json",
+      "sha256": "c3b856ac05753efcaf7103a4d41198d8f5246f79e8845fe9a2d512353d760a69"
+    },
+    {
+      "bytes": 8042,
+      "path": "raw_acquisition/events/official/Malaysia/SEC-66b38c16957ee480f4930191.json",
+      "sha256": "00294824eb89616bc4d08ed2ae25ccd95f2505f05535ae36e950033220bb9978"
+    },
+    {
+      "bytes": 8042,
+      "path": "raw_acquisition/events/official/Malaysia/SEC-68ece70f03addb3a360648a6.json",
+      "sha256": "be55f4120cf7163a6380c8396c1fd00c5c963bafc1f3d7a14f0a1d35baf2278d"
+    },
+    {
+      "bytes": 8042,
+      "path": "raw_acquisition/events/official/Malaysia/SEC-690623ca6f14ce509d2d76f2.json",
+      "sha256": "03600de3853fc199185c14338027fd9ba3e86c6a203390b351249d95c95538df"
+    },
+    {
+      "bytes": 8042,
+      "path": "raw_acquisition/events/official/Malaysia/SEC-782d6a3529d2c84e3c45e81f.json",
+      "sha256": "a4bad68f8f50ecd942b46808a5c6ffc098aa2b7b6bb1906102c7478cea38a166"
+    },
+    {
+      "bytes": 8042,
+      "path": "raw_acquisition/events/official/Malaysia/SEC-7e26e8d9af147b700b5695e0.json",
+      "sha256": "e950cfa00c10e9c7c41a269709c4eae0ffcd9b6862e60e30c7e56b454f24c56f"
+    },
+    {
+      "bytes": 8042,
+      "path": "raw_acquisition/events/official/Malaysia/SEC-8437969c879415b8e6843213.json",
+      "sha256": "44fe7ce44f2ea8ef25aa6b068e9b5bcc06531464840b8b9c91ece5af6c0a7cc4"
+    },
+    {
+      "bytes": 8042,
+      "path": "raw_acquisition/events/official/Malaysia/SEC-8ad718dfa3303007d7564895.json",
+      "sha256": "0a395eb7bad13f2a41bb60ac757f6f09150a16b96d367f298ce33f571595cc7c"
+    },
+    {
+      "bytes": 8042,
+      "path": "raw_acquisition/events/official/Malaysia/SEC-905748dba58cb8d1fb84b994.json",
+      "sha256": "4dcf87eeb53a7728fcd6f216ab6707133515a0893a5c075f94d7e7ec963ae5f0"
+    },
+    {
+      "bytes": 8042,
+      "path": "raw_acquisition/events/official/Malaysia/SEC-90a32b31b8e7b66c4d3db280.json",
+      "sha256": "be8051401339a62681f9429522d1f248e3d208167290783366fd17890b6664b2"
+    },
+    {
+      "bytes": 8063,
+      "path": "raw_acquisition/events/official/Malaysia/SEC-93206f733433e85cf645248b.json",
+      "sha256": "c5435876c7420a38b8ab29998b5695d89784f2bd470c39d025b583f393b2f4af"
+    },
+    {
+      "bytes": 8042,
+      "path": "raw_acquisition/events/official/Malaysia/SEC-9dc0dc28149b6e9e7e532eb1.json",
+      "sha256": "7368f5d78e8901711952a055773b8a63688c73e043f97bf4539d8ef145fc5497"
+    },
+    {
+      "bytes": 8042,
+      "path": "raw_acquisition/events/official/Malaysia/SEC-a09240383c52c8e7595656ed.json",
+      "sha256": "d0bc93fe8ee07ba1338198bc5473bd91f9c779a3b2659c3bc61e0a8e33e229c9"
+    },
+    {
+      "bytes": 8042,
+      "path": "raw_acquisition/events/official/Malaysia/SEC-a4c262ebac6f0febe0c4431e.json",
+      "sha256": "7bd5ab99d676132ed9fc4093b10dd9636fe68e508cdd1f7a5e0f8e981af7371b"
+    },
+    {
+      "bytes": 8042,
+      "path": "raw_acquisition/events/official/Malaysia/SEC-a8fbbaf5500c95a71f93c43c.json",
+      "sha256": "5a020b7140923376ca0cc0e54fffe27491eff07dbf8a427eed5ce7126e78da0e"
+    },
+    {
+      "bytes": 8042,
+      "path": "raw_acquisition/events/official/Malaysia/SEC-ac2bc3ee950f4b66ad0eb0f3.json",
+      "sha256": "ea42b79a1832cab489206bbccb7c8789368e687f4a1f9a2e0b7ea1be6ee819fd"
+    },
+    {
+      "bytes": 8042,
+      "path": "raw_acquisition/events/official/Malaysia/SEC-bdd396076fad191047b02844.json",
+      "sha256": "dcc674b90fc6dac249ca1555295784afabb1eafe64cface99b7a906a2b3ccd6f"
+    },
+    {
+      "bytes": 8042,
+      "path": "raw_acquisition/events/official/Malaysia/SEC-cde7a40b6daeba3dbfd9c52c.json",
+      "sha256": "7f1eb880660a64fb80db07b747f080816147bc2b660c3d8abd769a7c43809a3c"
+    },
+    {
+      "bytes": 8042,
+      "path": "raw_acquisition/events/official/Malaysia/SEC-d3e3bf09b7d02389be894d0c.json",
+      "sha256": "7f5bdf7954d2d4214d0b256515833e09217603781798e42e7b229f7083d81afb"
+    },
+    {
+      "bytes": 8042,
+      "path": "raw_acquisition/events/official/Malaysia/SEC-d7f98fb63e124773e7473cba.json",
+      "sha256": "eeae11e685ca55ffc51c71ca4248177c6c03ffdbaffb273dc1ffb2b1c3094348"
+    },
+    {
+      "bytes": 8042,
+      "path": "raw_acquisition/events/official/Malaysia/SEC-dc4ab5457f71e96260002ace.json",
+      "sha256": "cccaf1301c9403593c78b01df40bde6f1899615db97c47c95adebfc2740ccc66"
+    },
+    {
+      "bytes": 8042,
+      "path": "raw_acquisition/events/official/Malaysia/SEC-e09a573304564b6c61c181c3.json",
+      "sha256": "6b963ee27b9f7d7612694db8a37b19b33d2c3badb75d75d19e487e2ee0b58e10"
+    },
+    {
+      "bytes": 8042,
+      "path": "raw_acquisition/events/official/Malaysia/SEC-e368dba21e1d87310545d691.json",
+      "sha256": "694478985d57672593d89fa0a586ca450f6ceebf93f9dac3189ad71d7654d666"
+    },
+    {
+      "bytes": 8042,
+      "path": "raw_acquisition/events/official/Malaysia/SEC-e4b15cfa9d78d193eceb5a8a.json",
+      "sha256": "03692e9dc05a9f0454244dbb4328008e22912f8d9511f5534e171cb5644c1f4f"
+    },
+    {
+      "bytes": 8042,
+      "path": "raw_acquisition/events/official/Malaysia/SEC-f4d844e79ebf41fe6d515e84.json",
+      "sha256": "5aa61f8b243f1c29096b5ca75e6ff7c13fcf3f12a49de07030ce1b1a7be216cf"
+    },
+    {
+      "bytes": 8042,
+      "path": "raw_acquisition/events/official/Malaysia/SEC-ff08bbef0067e2bf7507f335.json",
+      "sha256": "8182a5ad051f7fa3443d20338d0a758a8fb52651c8f6ab406b1df6a0364ab450"
+    },
+    {
+      "bytes": 687141,
+      "path": "raw_acquisition/events/official/Thailand/SEC-036e842257c594d8cea6b2cc.json",
+      "sha256": "b7eb99df243c5691e00add452c2b1ac66dc25403bd4d9e3796d2d76c48d19bda"
+    },
+    {
+      "bytes": 1338419,
+      "path": "raw_acquisition/events/official/Thailand/SEC-08f53841309d82a39cbcd2f6.json",
+      "sha256": "c71474982a9a2759b66bfa8bddffc9c846cd0f57f1ccea8f8d835099056a5d63"
+    },
+    {
+      "bytes": 992979,
+      "path": "raw_acquisition/events/official/Thailand/SEC-0abf4d245983c55165239970.json",
+      "sha256": "c24efed5cab666cf9c6d8afe334059e84c38243fe42671d309c55dbc1f28bda8"
+    },
+    {
+      "bytes": 773371,
+      "path": "raw_acquisition/events/official/Thailand/SEC-10abd94972c956b1a760e3f8.json",
+      "sha256": "d6d737219a297f29aee17c6d8f636a7b45d4731003791df964ec3ea0a5b36c85"
+    },
+    {
+      "bytes": 995577,
+      "path": "raw_acquisition/events/official/Thailand/SEC-118d6fba544f01b223a738ff.json",
+      "sha256": "476d962a0acc02f16401b2ed3f8338216f25777af47aebe416fb5a0755ef60a4"
+    },
+    {
+      "bytes": 654401,
+      "path": "raw_acquisition/events/official/Thailand/SEC-13bc6625e13a8ff9d6fc8d75.json",
+      "sha256": "669ecae5094214992ee36c891d03a13acaf8732b3d42774f1041144719063028"
+    },
+    {
+      "bytes": 554295,
+      "path": "raw_acquisition/events/official/Thailand/SEC-175b68757ae8282438eface3.json",
+      "sha256": "37f2822b455e46c0836bd5c730fe4d9c55bc7c193c0109359e5f3c23c94992e3"
+    },
+    {
+      "bytes": 881437,
+      "path": "raw_acquisition/events/official/Thailand/SEC-17b973e7b3b4f1c3a5b94160.json",
+      "sha256": "d1691a6df8b53aaecc49e1c9e59f5cbcfdb115d6c74dfd6edf7390cd62915545"
+    },
+    {
+      "bytes": 853658,
+      "path": "raw_acquisition/events/official/Thailand/SEC-184aa559d986b57abcaec1d8.json",
+      "sha256": "361090c6f498980fad87f8634fabd02e03cd8910abc8080e4d8d5383f5efb31b"
+    },
+    {
+      "bytes": 471267,
+      "path": "raw_acquisition/events/official/Thailand/SEC-1c10a93d982e3928b1ce8353.json",
+      "sha256": "0b1a5b09009b99fb1db543ac87264f30031eda11d64d1bda4b2f247395d42a37"
+    },
+    {
+      "bytes": 1045558,
+      "path": "raw_acquisition/events/official/Thailand/SEC-1d88902af7d3da5ef6213413.json",
+      "sha256": "4ed203dd2a47e2c5cce3a4447f6accc9d106dea84ecaa1c12156b45f88ebd70c"
+    },
+    {
+      "bytes": 691201,
+      "path": "raw_acquisition/events/official/Thailand/SEC-29c9824276ecf0bf17d7f2ef.json",
+      "sha256": "668b9bdd333d69a49ce6018a080fb0ec6e3b5d3f1c3ea8e543adf18bd02b6ead"
+    },
+    {
+      "bytes": 689542,
+      "path": "raw_acquisition/events/official/Thailand/SEC-2b3662948a35fd5f24b271b7.json",
+      "sha256": "0f1e12eedd6d19fcd483a683ceedbe636b1ae6c025141cac1fb951064894af0e"
+    },
+    {
+      "bytes": 612323,
+      "path": "raw_acquisition/events/official/Thailand/SEC-2bf7bc87a0439c9f7555c7f8.json",
+      "sha256": "6306db920eee5fa05f480117d1129105839f18e7e229e81cb9d458de1be981ee"
+    },
+    {
+      "bytes": 907442,
+      "path": "raw_acquisition/events/official/Thailand/SEC-2d0c4673e428368dfd15c951.json",
+      "sha256": "ed10f8b32826c1b4852d3d5a6c4e5ad640cee9e2addd596c2d7b7a6257d3e3b8"
+    },
+    {
+      "bytes": 963375,
+      "path": "raw_acquisition/events/official/Thailand/SEC-2e4b2473a86c555c03d26202.json",
+      "sha256": "4e633e30a8327244c6b3b4cab929fbafc72d611b7973bff8ccdf805f345c3348"
+    },
+    {
+      "bytes": 926168,
+      "path": "raw_acquisition/events/official/Thailand/SEC-30f7687455b1fda1d919569f.json",
+      "sha256": "51b5f26be96fa779df7b2685ae02b5645f42e3d1fe978065dd81b278d2d64791"
+    },
+    {
+      "bytes": 720466,
+      "path": "raw_acquisition/events/official/Thailand/SEC-312649fa65c021de26895a9f.json",
+      "sha256": "50800ed0a570014a3acbd15c9d3c2dfc3da8aa42916fbe47abefb9f8d0e353a3"
+    },
+    {
+      "bytes": 866544,
+      "path": "raw_acquisition/events/official/Thailand/SEC-3388233ea8942473c922d88a.json",
+      "sha256": "5be5e43a61b2fbbdcc3d8a906cd174e5dbc0ee922d298d28b4358b8f82fc1fc8"
+    },
+    {
+      "bytes": 471139,
+      "path": "raw_acquisition/events/official/Thailand/SEC-370130f94c53df821402c16a.json",
+      "sha256": "59b75228a5c3bd888f02c05aa7861bc6160608217f2eb2b533de481ae70b7724"
+    },
+    {
+      "bytes": 752553,
+      "path": "raw_acquisition/events/official/Thailand/SEC-398ab5d8000338c0347ce774.json",
+      "sha256": "fd8e48ada3b03bf50f310d2cf3badee64fbff9632a58300c7d88a7a96accb4af"
+    },
+    {
+      "bytes": 987763,
+      "path": "raw_acquisition/events/official/Thailand/SEC-3a77d7d80535f821456a0f19.json",
+      "sha256": "5339a8f04a880e3ff73b674e36b9bc433e86f1f98bbe2a252c797fb0d02cc9a7"
+    },
+    {
+      "bytes": 1038081,
+      "path": "raw_acquisition/events/official/Thailand/SEC-3c09de3d952f92602904df2d.json",
+      "sha256": "e98ab63a78e5ea3a654bf26655df564d6c17da70010c3657058f623c71860037"
+    },
+    {
+      "bytes": 471119,
+      "path": "raw_acquisition/events/official/Thailand/SEC-3e8e27536a827f6d464bed63.json",
+      "sha256": "002f866508334f2b45a27737fb8289103988597ea3c5093dbf501a718ab6c3f9"
+    },
+    {
+      "bytes": 730824,
+      "path": "raw_acquisition/events/official/Thailand/SEC-3e9b6957160a3aa27472b6ce.json",
+      "sha256": "a82d661045149e49d6c75e2935836c3e40c38e253b6b89d83af60588b61c4987"
+    },
+    {
+      "bytes": 754193,
+      "path": "raw_acquisition/events/official/Thailand/SEC-4607857e33761a46c1c9fc87.json",
+      "sha256": "1bf0a39ef566498ce38e4b7bf6fd545be5c6621a5bd10a035a797056533dd77f"
+    },
+    {
+      "bytes": 748220,
+      "path": "raw_acquisition/events/official/Thailand/SEC-47168c8428bafa186b39162a.json",
+      "sha256": "d3df6e7ab2a71eaf1c17838c3a85376fe2c81629bd002f950ddeabc69dfbc7fe"
+    },
+    {
+      "bytes": 748145,
+      "path": "raw_acquisition/events/official/Thailand/SEC-4b2f559ab8f407c2d5d0eba5.json",
+      "sha256": "38bcd15f22e2d166d3ca028173dd5ee2132933dae8b35b6e7a86727c2cf4f53c"
+    },
+    {
+      "bytes": 994555,
+      "path": "raw_acquisition/events/official/Thailand/SEC-4db8c06517dbbdae42b477f1.json",
+      "sha256": "4ed44d4793c0cc5877d697273f9e60d06bda356af26c5546c5b4c16686dd1cd2"
+    },
+    {
+      "bytes": 614544,
+      "path": "raw_acquisition/events/official/Thailand/SEC-5071fc93775ae77c7c898b57.json",
+      "sha256": "c7061ff72affdce363fb72e72fb84fd126082e41420157e3b2ca09e46bc46ef5"
+    },
+    {
+      "bytes": 786536,
+      "path": "raw_acquisition/events/official/Thailand/SEC-5296dc6a0245a1fb04d1143d.json",
+      "sha256": "9643238cb3bc6b22b7f665ec51d9bce06df9e3e404cae39db6d27e25c79cb8df"
+    },
+    {
+      "bytes": 710874,
+      "path": "raw_acquisition/events/official/Thailand/SEC-54501a930b4c7edd9365a9ea.json",
+      "sha256": "fd46813244cba18a09166eb2dfbce117ced4bc02cffb582c6d2e4e0229c38519"
+    },
+    {
+      "bytes": 720391,
+      "path": "raw_acquisition/events/official/Thailand/SEC-5989d891cad6815695e6c764.json",
+      "sha256": "5006dd3716fe279988ad5fcbd77b9be4a69db91626205710af9d004d00f95ac4"
+    },
+    {
+      "bytes": 1171413,
+      "path": "raw_acquisition/events/official/Thailand/SEC-5cfdcc8dd4f2c65a125defbd.json",
+      "sha256": "2d9d4964a9c0ac324dead1fce2dd6508869a8ba77bb637e8d1d6b2d9e84058c8"
+    },
+    {
+      "bytes": 676842,
+      "path": "raw_acquisition/events/official/Thailand/SEC-6117630e1d439b554549d5dc.json",
+      "sha256": "98649f1bc048f0d50a4662497fec2b8a39bd5e64abfea5a1afbfecae2759b6b2"
+    },
+    {
+      "bytes": 678754,
+      "path": "raw_acquisition/events/official/Thailand/SEC-6d099c770c15aa3d14f447c9.json",
+      "sha256": "82850a5e92f84a68f59b86c1ee8f2247175883dbad91c20fe3b4fd91056914d7"
+    },
+    {
+      "bytes": 833550,
+      "path": "raw_acquisition/events/official/Thailand/SEC-794590d29558953f29280681.json",
+      "sha256": "652e08f947f887f7d69011776b094cf1e69ed250f98019d05333ec8d45c9c21f"
+    },
+    {
+      "bytes": 1091054,
+      "path": "raw_acquisition/events/official/Thailand/SEC-79dd77e06128816b38e0424c.json",
+      "sha256": "d45439983634f0b8f3c686e7ce6148d727b8b03beb3ef03c8d166c2e54b2778c"
+    },
+    {
+      "bytes": 926662,
+      "path": "raw_acquisition/events/official/Thailand/SEC-897af7e3788b56cda0312cfd.json",
+      "sha256": "ce55a909da0fbc9e8415d67247ec9e61b2bca2cde42890f6b272109058fabb83"
+    },
+    {
+      "bytes": 775375,
+      "path": "raw_acquisition/events/official/Thailand/SEC-8b7b27205334748e1f14f5ce.json",
+      "sha256": "5a413aa6c7502184f6b0a911893b250a23f345a4f10b3246d4856b9a11707453"
+    },
+    {
+      "bytes": 1045863,
+      "path": "raw_acquisition/events/official/Thailand/SEC-8bd9a79d4ebea0cb64b780ec.json",
+      "sha256": "bddae8afa578dc9e6218b9bb737c65bf6fa0a1cb78edcde43dbba0adcaf18bb2"
+    },
+    {
+      "bytes": 871836,
+      "path": "raw_acquisition/events/official/Thailand/SEC-8da90b79f14352c6a7945a87.json",
+      "sha256": "e1a8a54f44c094be9a076569dee5c2796f1d392bbf8ed530fce48884f648f83e"
+    },
+    {
+      "bytes": 783470,
+      "path": "raw_acquisition/events/official/Thailand/SEC-8db79f42028ace420c9d102a.json",
+      "sha256": "6549026aedaffc96525f9819b3fa28ce256653a6f3a211c331cd966b66199cc0"
+    },
+    {
+      "bytes": 752584,
+      "path": "raw_acquisition/events/official/Thailand/SEC-958e2ef924f31cde1e5cccc6.json",
+      "sha256": "61c774931249ec2631a6f9f7105a9ae317dcd5f8694a3dd7e7b27475572fdd25"
+    },
+    {
+      "bytes": 791877,
+      "path": "raw_acquisition/events/official/Thailand/SEC-961a02f719b612e0e9529a35.json",
+      "sha256": "038e3a8f2d14f0d8946e549ff04e9dbb25f85abc76d95d510d9e0f0f3a6269ed"
+    },
+    {
+      "bytes": 759078,
+      "path": "raw_acquisition/events/official/Thailand/SEC-976dd20ad2e94c2dc14a8ddc.json",
+      "sha256": "28f3a34b2eaeca846392b4b795d3162a4813cb5974ad7542a1a3a4d09cb71849"
+    },
+    {
+      "bytes": 924418,
+      "path": "raw_acquisition/events/official/Thailand/SEC-9832d1b51ad25e3c271816cc.json",
+      "sha256": "428e5a9dbd7bb55c4ab23ba87a005ea4d96b404c1552f54759e66ac7ab7f6e6d"
+    },
+    {
+      "bytes": 714271,
+      "path": "raw_acquisition/events/official/Thailand/SEC-9aabaf9bc3e7e754378540e5.json",
+      "sha256": "974f63183634c23e915e24bdb1783e2217f9a254ab04cdce56558c8afdef6f6c"
+    },
+    {
+      "bytes": 668178,
+      "path": "raw_acquisition/events/official/Thailand/SEC-9b8a21c5e33da9541ae4abf0.json",
+      "sha256": "5901420300489f177b19c768d849e0de883d516d24ef44aa45ca7a795f9f2f69"
+    },
+    {
+      "bytes": 803163,
+      "path": "raw_acquisition/events/official/Thailand/SEC-9bdf675a5fb15bb32638cf1a.json",
+      "sha256": "49153e7bdd8b5a368fb5f6f0a51bad1f06bc5bda004273a6c56ed626e8922a6b"
+    },
+    {
+      "bytes": 719946,
+      "path": "raw_acquisition/events/official/Thailand/SEC-a0570a172c827faf4956cbdf.json",
+      "sha256": "9974d81bc9b647738c54abf100d35c26888662cef1c5982d16eed08858f9906a"
+    },
+    {
+      "bytes": 691685,
+      "path": "raw_acquisition/events/official/Thailand/SEC-a197dfc4960ef8abfcade4d6.json",
+      "sha256": "ccee5267b885708d5154c412a554575a34b74ac08d08ef5d756b1967fd46c071"
+    },
+    {
+      "bytes": 696313,
+      "path": "raw_acquisition/events/official/Thailand/SEC-a228e8599b75f97e568a02f4.json",
+      "sha256": "44ad0edf7c566ce02610c5f1a29f67d216f29530decfd7e2806ea11a70367eaa"
+    },
+    {
+      "bytes": 471139,
+      "path": "raw_acquisition/events/official/Thailand/SEC-a57a3b91a89ae1e0dbefddc0.json",
+      "sha256": "666ca7b92081da7196455219be69ad00ec022ea5f916c2f6dd4151042bd184a0"
+    },
+    {
+      "bytes": 663587,
+      "path": "raw_acquisition/events/official/Thailand/SEC-a64e05c74e3337a1a1704079.json",
+      "sha256": "524886cd5b0e0406f1d55b90bdc699dd5ea14e728607f72a0d72569a359a7e78"
+    },
+    {
+      "bytes": 937430,
+      "path": "raw_acquisition/events/official/Thailand/SEC-a6e2fb0f72c7ab6ba0a455e9.json",
+      "sha256": "1eb27782b47de1cefa63d9d1806d534833cf3ae16ad805440b0b1a4a28e9c411"
+    },
+    {
+      "bytes": 876154,
+      "path": "raw_acquisition/events/official/Thailand/SEC-ab8b12a6fe53a16700ff38c7.json",
+      "sha256": "6d74ce8ae167994740453cea3ace6756a4f748699d790dc342700bb05c1d9b6c"
+    },
+    {
+      "bytes": 865241,
+      "path": "raw_acquisition/events/official/Thailand/SEC-ad6b83483b33ee68b07d86fe.json",
+      "sha256": "f45415da9c9402a87937e2c43232054733a2dd48acb5166440401097f7c1cc21"
+    },
+    {
+      "bytes": 687150,
+      "path": "raw_acquisition/events/official/Thailand/SEC-ae2e360957f1ca1c53b4e452.json",
+      "sha256": "38cb0189ee8de5015902409075612cf23ca23d4b596844f8f8080b5e72be8c7c"
+    },
+    {
+      "bytes": 471045,
+      "path": "raw_acquisition/events/official/Thailand/SEC-b2857b1eae4abb70706b2639.json",
+      "sha256": "d77e3baa152232e7c7305f94497385e581254dd87c4220a5ff82ce6c24e16938"
+    },
+    {
+      "bytes": 743967,
+      "path": "raw_acquisition/events/official/Thailand/SEC-b81347c507dd9ba46f2dd18e.json",
+      "sha256": "3a2ea9713022c1c830b81f7ed3a8cc23c2b28903bb4da5758c55fcf2a38c64a5"
+    },
+    {
+      "bytes": 775832,
+      "path": "raw_acquisition/events/official/Thailand/SEC-ba828e8e9c36c9242150aa28.json",
+      "sha256": "d1c61642c45f6783667fabfd1ae66f7f499c8a6e38a95048e0af79d6f96cf8e4"
+    },
+    {
+      "bytes": 670542,
+      "path": "raw_acquisition/events/official/Thailand/SEC-bab1d27f00d53f6b69627e4a.json",
+      "sha256": "8bc6007747eb29aa72b57007d9e2b68497a9eb878626cd66535dc70fa44231c7"
+    },
+    {
+      "bytes": 757954,
+      "path": "raw_acquisition/events/official/Thailand/SEC-bc6ac642d5842308472242ca.json",
+      "sha256": "3d25b9fddcb87a3c611e727a8e360d14a1512625c7be5ae4230ab4b6be247a55"
+    },
+    {
+      "bytes": 678041,
+      "path": "raw_acquisition/events/official/Thailand/SEC-bda2389daac2528f0b3a9e88.json",
+      "sha256": "2b77649e672108beb9a8dc5ce95c73a53bcb794f30a7b539ffb20de410f20abc"
+    },
+    {
+      "bytes": 726322,
+      "path": "raw_acquisition/events/official/Thailand/SEC-bf7ef9ab30ccf32b1f18e9f8.json",
+      "sha256": "b1a3ce860947f3f2526bae034fac100e464b2a277d6036da742e4ee8c73e78f0"
+    },
+    {
+      "bytes": 899037,
+      "path": "raw_acquisition/events/official/Thailand/SEC-ca76e72f73f961c9c2c8c02b.json",
+      "sha256": "44e85603c2f87380f801dc639edec9bfbe537b20803e2c7640f1e6178ca36c00"
+    },
+    {
+      "bytes": 733858,
+      "path": "raw_acquisition/events/official/Thailand/SEC-cb28a5d44a01cffc69df5b4a.json",
+      "sha256": "bea67cca01d30ac21d08d84bec5588c10b55be4c041787cc932e0fa1ac2f3cd0"
+    },
+    {
+      "bytes": 741562,
+      "path": "raw_acquisition/events/official/Thailand/SEC-cedec3398d13005057740832.json",
+      "sha256": "3864eecd2ecc414f848285871cdab594ac0eed918735cdc0151e7a7a64f9af91"
+    },
+    {
+      "bytes": 1026477,
+      "path": "raw_acquisition/events/official/Thailand/SEC-d100df749ed6343058cf43fe.json",
+      "sha256": "2fc37a4cfddf848cb3e00c93025871cf8d300ba2504cbd5d3d13a54e4dc606dd"
+    },
+    {
+      "bytes": 471159,
+      "path": "raw_acquisition/events/official/Thailand/SEC-d6bedc278253faa97dbb563e.json",
+      "sha256": "c6c6fe7f3b612dd5ac116d80e53e2285dc55db40222adb3c3654f54ee93402be"
+    },
+    {
+      "bytes": 881771,
+      "path": "raw_acquisition/events/official/Thailand/SEC-d834c972ddbf4d7e484b858f.json",
+      "sha256": "a7f1a8bd3328a1e47f674bb5a28adf72f83ea14b13a20eabce0b1d4395c32fcb"
+    },
+    {
+      "bytes": 866094,
+      "path": "raw_acquisition/events/official/Thailand/SEC-ddad7e1548daffd502e5edca.json",
+      "sha256": "34daf1bdeb8bdb264d652d929ee80aafb9ca1e32ec2eb2369d61bb00a6f9d1e0"
+    },
+    {
+      "bytes": 785103,
+      "path": "raw_acquisition/events/official/Thailand/SEC-df0a760aff5678f57c6c515b.json",
+      "sha256": "19fcb837d30cda54a12d7567afbbc164e1f25bb605d3a296296c6f086e7560ea"
+    },
+    {
+      "bytes": 471239,
+      "path": "raw_acquisition/events/official/Thailand/SEC-df4e2a10b46534aef87731e5.json",
+      "sha256": "7ce7d5c02e77aac6c2d8ba4b241c5bfa400ad692dd4ce64b7a8f0529f3ff100f"
+    },
+    {
+      "bytes": 719521,
+      "path": "raw_acquisition/events/official/Thailand/SEC-e6b153027dd1058fe5fe9bf6.json",
+      "sha256": "5f89aae447b2ec56b7204ebbafbab8b554fe73754308fc1a4a2d422158e44e6d"
+    },
+    {
+      "bytes": 837875,
+      "path": "raw_acquisition/events/official/Thailand/SEC-e78eb782e89961ae50855fe5.json",
+      "sha256": "efa05a0a02f81b0756ee29dbd37dca4783dc4dc64f098a59c296761efdc874d9"
+    },
+    {
+      "bytes": 743446,
+      "path": "raw_acquisition/events/official/Thailand/SEC-eab3c1a68295675da062bc27.json",
+      "sha256": "2d537a7043bdb343b4e11e995aa7c438a1e1fe4cfc2ab1f15a7f996c87411378"
+    },
+    {
+      "bytes": 635721,
+      "path": "raw_acquisition/events/official/Thailand/SEC-f1bfd9aa2a4209f1faeb1e4f.json",
+      "sha256": "2522553729e215acbfd286a8103242e665d6c69b1feb20867422eb5a9c35d241"
+    },
+    {
+      "bytes": 979803,
+      "path": "raw_acquisition/events/official/Thailand/SEC-f3766b6a56b0db2ad836b0bc.json",
+      "sha256": "c187946e6738a8de2f7062548c0e840bab08b8988a704f6361eba5aff17c35b5"
+    },
+    {
+      "bytes": 772431,
+      "path": "raw_acquisition/events/official/Thailand/SEC-f5326b9cb591852999a06a84.json",
+      "sha256": "0c64e1ae43ddcfe8749390e341a52fa60389a6d7f26878452d7088284146d546"
+    },
+    {
+      "bytes": 776734,
+      "path": "raw_acquisition/events/official/Thailand/SEC-f66dc582af244a57d62882b5.json",
+      "sha256": "54e36513f8766abbc9f6ac6b3a70c57cff05e71bcbf9b553a04f21c19a561770"
+    },
+    {
+      "bytes": 471149,
+      "path": "raw_acquisition/events/official/Thailand/SEC-f9657216299779312a065635.json",
+      "sha256": "9daba7881c2ca1d9753bb5ef3f68948a7773dc2f5056f3ed77f18375fa9b69b5"
+    },
+    {
+      "bytes": 819253,
+      "path": "raw_acquisition/events/official/Thailand/SEC-f9b16e519605b12ba5a3918d.json",
+      "sha256": "05e155d1965f6361b923aae53117c1fb741954be7b182bed4e18b0df87f4da8d"
+    },
+    {
+      "bytes": 368771,
+      "path": "raw_acquisition/events/official/Vietnam/SEC-0029721e6acfc2a850af9e04.json",
+      "sha256": "e36f27e863e2bb2fe2c7f14e7de4b428d4a12fc2095e6f3f9c99ff4e700d34bd"
+    },
+    {
+      "bytes": 112741,
+      "path": "raw_acquisition/events/official/Vietnam/SEC-02584df6d574e75e2446413a.json",
+      "sha256": "cad4cff2770295ebf3a55e2a645784f5e8515b3b552e4d2b4c42120ff4f46f94"
+    },
+    {
+      "bytes": 122557,
+      "path": "raw_acquisition/events/official/Vietnam/SEC-134bf7fffe1e027414a5a4fd.json",
+      "sha256": "2dfe17fd37686ca151cf8519540b661f344552922ec2201018eaec38e4b51727"
+    },
+    {
+      "bytes": 406241,
+      "path": "raw_acquisition/events/official/Vietnam/SEC-1b41cf9f6dc7877217a25814.json",
+      "sha256": "75ba01b49e15227c297d40249de3ec384c8c7f64e9aa9e5f8890d11c48560a6f"
+    },
+    {
+      "bytes": 216899,
+      "path": "raw_acquisition/events/official/Vietnam/SEC-1fcb2e93095969314448c790.json",
+      "sha256": "762ba00ab3a242d814f785e4703dc5479e52eb38e9f85602556a235ca0ce2533"
+    },
+    {
+      "bytes": 270342,
+      "path": "raw_acquisition/events/official/Vietnam/SEC-2125388db5aa53dd5b65454b.json",
+      "sha256": "9b8dd66a90057df3c0e6c2f325b5e29de45c21b46695f1384027118224a6faf6"
+    },
+    {
+      "bytes": 372076,
+      "path": "raw_acquisition/events/official/Vietnam/SEC-235f5a66b3e4c26bb30a87c0.json",
+      "sha256": "d6c134736767bb7bc4d35837f1175f0847eb6d3ef419045b166f7d536cf2d90d"
+    },
+    {
+      "bytes": 161805,
+      "path": "raw_acquisition/events/official/Vietnam/SEC-353be8531bfb1f8d905aa74f.json",
+      "sha256": "5f4d8c9d072ac6677f04817dc7bfc2edc8775bab0060a2b819ea1ccde385a7c8"
+    },
+    {
+      "bytes": 127774,
+      "path": "raw_acquisition/events/official/Vietnam/SEC-38bbcd138a2e4192715f775b.json",
+      "sha256": "ef97bac9e2801559d4e1a7141401135ded1512dc767da3f999f78995c9164bac"
+    },
+    {
+      "bytes": 309119,
+      "path": "raw_acquisition/events/official/Vietnam/SEC-3954c563bf2b071168b18b7e.json",
+      "sha256": "007fbe4c591ccefc765f1e9455a37ecf2f132476e242081c556067db6313d55f"
+    },
+    {
+      "bytes": 399760,
+      "path": "raw_acquisition/events/official/Vietnam/SEC-3a51048b46c8a5313b7a99d9.json",
+      "sha256": "b8f6cc9c80ce82a446de9f73e224f9830833876685330446065c169dfd9aa9f9"
+    },
+    {
+      "bytes": 373785,
+      "path": "raw_acquisition/events/official/Vietnam/SEC-3c2738731259d2d5afb1ecc2.json",
+      "sha256": "76f20a2e333079f74713c764d02c2da16ab868feba1c7b42088d551874f56f99"
+    },
+    {
+      "bytes": 471732,
+      "path": "raw_acquisition/events/official/Vietnam/SEC-3c3ab79020a675016bd4a6ab.json",
+      "sha256": "1071564836fbfbd20b2f1b34df2e866443f46014b8958c967c8405b152490570"
+    },
+    {
+      "bytes": 149396,
+      "path": "raw_acquisition/events/official/Vietnam/SEC-42fa24dec73815144d99f861.json",
+      "sha256": "2c2183c789f6b22473b157da97c98c893594dd954d499421be1f989da2d63c15"
+    },
+    {
+      "bytes": 194594,
+      "path": "raw_acquisition/events/official/Vietnam/SEC-4bf70a40ed7534a85566874e.json",
+      "sha256": "766e8972e1d9b47f0905513f45c51db06e37e59a833a8e3afde85e4a01bf1a98"
+    },
+    {
+      "bytes": 1173,
+      "path": "raw_acquisition/events/official/Vietnam/SEC-514002b1614d08042f91b999.json",
+      "sha256": "a8bd48bfcc8f734d2e7cc8206b523fa36c1d79580dd2471f5174892b9b478293"
+    },
+    {
+      "bytes": 246133,
+      "path": "raw_acquisition/events/official/Vietnam/SEC-51aabb8cc917eb36f8a5061f.json",
+      "sha256": "44075907df527d47c10cb6fc063ba863f631a3d0683de3f3678d99e8c16629e0"
+    },
+    {
+      "bytes": 153730,
+      "path": "raw_acquisition/events/official/Vietnam/SEC-58cecbcd0a7b99a913b6b78f.json",
+      "sha256": "a13a1e47202bf6d1a00760ad8f9f6b3977b1dffabd66a33fda908dbc3e214403"
+    },
+    {
+      "bytes": 215659,
+      "path": "raw_acquisition/events/official/Vietnam/SEC-5b992556081e4e57c6e18458.json",
+      "sha256": "a81eb338337c7445f6660bcea6242ddcb02019de0e950a4db4ce97ea85719e25"
+    },
+    {
+      "bytes": 313364,
+      "path": "raw_acquisition/events/official/Vietnam/SEC-607a315577486c298478344b.json",
+      "sha256": "fd13f62cb015139e5240dba27a606d47dd504864b17284ccb52664df9aab60c0"
+    },
+    {
+      "bytes": 129709,
+      "path": "raw_acquisition/events/official/Vietnam/SEC-637cefd62e10b303b46480ac.json",
+      "sha256": "09ef4e0ba41a229e5578b557a25842554cc0d4a4478160dfdbfa4a361f519fab"
+    },
+    {
+      "bytes": 393147,
+      "path": "raw_acquisition/events/official/Vietnam/SEC-6535acccb0d84938befb332b.json",
+      "sha256": "7078824f3292cd32b6faa6c8d6b6a0793d5b885844aaf66e13e566afa9ebb455"
+    },
+    {
+      "bytes": 1173,
+      "path": "raw_acquisition/events/official/Vietnam/SEC-68d1f7709a862573141d2622.json",
+      "sha256": "b2abea20006852789dc365d70d69b5128674fdeea7b282a200259c76ed3db4ff"
+    },
+    {
+      "bytes": 1173,
+      "path": "raw_acquisition/events/official/Vietnam/SEC-6dd8c231659f1e7992d827ff.json",
+      "sha256": "c97d76b651b4d52b861e4a844c139285cf3d7e547a0f3e8d7dd688351ccdf74c"
+    },
+    {
+      "bytes": 380246,
+      "path": "raw_acquisition/events/official/Vietnam/SEC-73499400e0c5f104ec7fd651.json",
+      "sha256": "90e808095016f1efa85d7748db5d04c497f82de24c108b7bd7326dda0727483b"
+    },
+    {
+      "bytes": 97734,
+      "path": "raw_acquisition/events/official/Vietnam/SEC-7c92d00f915f900f415b0009.json",
+      "sha256": "4c06a9bc2b2db51ce21939acef41e16440975cf2a53619cf67b5df53657dcea1"
+    },
+    {
+      "bytes": 299350,
+      "path": "raw_acquisition/events/official/Vietnam/SEC-83dddebbe6138a4e28e13e19.json",
+      "sha256": "2259788293cee9b3bec4af4f1a8b0d26a2c94f731c1edd2ae3334eb0845b40e0"
+    },
+    {
+      "bytes": 444203,
+      "path": "raw_acquisition/events/official/Vietnam/SEC-85094b3612e7e27391259058.json",
+      "sha256": "61c75f68dc295d35b4a8aea80dd6d3ba80774e7b4669738e9ca24ae6f7cb8ea3"
+    },
+    {
+      "bytes": 189037,
+      "path": "raw_acquisition/events/official/Vietnam/SEC-856b4c1efdcdf40dbda896c3.json",
+      "sha256": "76434f474a6c7eba37940b0c8654dcce7430f077f43eb09ec3e44ba35123e293"
+    },
+    {
+      "bytes": 233561,
+      "path": "raw_acquisition/events/official/Vietnam/SEC-8802f91a8ef1fa560b416910.json",
+      "sha256": "3d62445321d4de95b5f19ffb8f3ff7f7f756554d9c5bfcf2b05827544fcd59ac"
+    },
+    {
+      "bytes": 185179,
+      "path": "raw_acquisition/events/official/Vietnam/SEC-8a396eff117225ee29826a98.json",
+      "sha256": "b7ef65a78c0f90c4dc9bfae2112d5b7828586ec853738b5136da21b46e83ff32"
+    },
+    {
+      "bytes": 89382,
+      "path": "raw_acquisition/events/official/Vietnam/SEC-8b0718c77997f8886ac3081e.json",
+      "sha256": "7eb1bc4796fc276534bfc2ae870ae89db7659d1fda48fb94afc205c8b9b76ed8"
+    },
+    {
+      "bytes": 240463,
+      "path": "raw_acquisition/events/official/Vietnam/SEC-8d870aad62b5aa0e142b46f6.json",
+      "sha256": "6a0f7d58371ee80a78d1c4a16cad6704c891b4c92d3615a8748621e62e6193db"
+    },
+    {
+      "bytes": 86817,
+      "path": "raw_acquisition/events/official/Vietnam/SEC-925cc5c3e1a235a38a69e978.json",
+      "sha256": "e51273797af6d72b6d0d8cb8113f5e3df1bb024e13d033e8c91a935042ccd990"
+    },
+    {
+      "bytes": 148284,
+      "path": "raw_acquisition/events/official/Vietnam/SEC-9624e1ce3c51d531839c677e.json",
+      "sha256": "675fa92aa8f83a32e0023407c328d01e91a826ae22372ee798828cea0f599c60"
+    },
+    {
+      "bytes": 96419,
+      "path": "raw_acquisition/events/official/Vietnam/SEC-a52e53bdfdd12692e0b09103.json",
+      "sha256": "e68bcc2ae1bc66410693581f67389ee358d3707e048e48cdfa67f7b31ce710da"
+    },
+    {
+      "bytes": 277455,
+      "path": "raw_acquisition/events/official/Vietnam/SEC-a5da541489365294476966d3.json",
+      "sha256": "26ef65e0ba08d017ac6fa2a60ab8c3664a21e316842629a90e8cce3f8632e1b4"
+    },
+    {
+      "bytes": 516052,
+      "path": "raw_acquisition/events/official/Vietnam/SEC-a61565b741f5b3cb41cc1a4d.json",
+      "sha256": "aa06c610ea7f047324379df5ffb22b7bce517b800b83d58a77fed2657c62efdc"
+    },
+    {
+      "bytes": 207858,
+      "path": "raw_acquisition/events/official/Vietnam/SEC-abb819e2fdb4c2b7e81cec61.json",
+      "sha256": "df45938d88bf51dcd2d550059a2a10eb981c3499cc34d887962593c270a45f35"
+    },
+    {
+      "bytes": 226293,
+      "path": "raw_acquisition/events/official/Vietnam/SEC-ac12b2ee801890cbc3316b9e.json",
+      "sha256": "d03cf2d2c96ba36ae7112addf8bd83fab44a629b33181084879a7cacf3b7ffca"
+    },
+    {
+      "bytes": 95853,
+      "path": "raw_acquisition/events/official/Vietnam/SEC-b10cef4e8b7b7b616e70d454.json",
+      "sha256": "1c0712cf486dd6b57623d6f10f7e7db72e55751e79c291f21f1157104150b58b"
+    },
+    {
+      "bytes": 90427,
+      "path": "raw_acquisition/events/official/Vietnam/SEC-b3e938aa48d213d9f46df666.json",
+      "sha256": "64857a7ec5128d94230cafcb1bc258aa9250f8b987c46f05ddbf0814c9cc4f18"
+    },
+    {
+      "bytes": 398925,
+      "path": "raw_acquisition/events/official/Vietnam/SEC-bc61a842a351259bd8d4c244.json",
+      "sha256": "25d73413a2bb1346c4dd855af32652ec81fb15bdd3eabb234dda019f55bc8356"
+    },
+    {
+      "bytes": 318618,
+      "path": "raw_acquisition/events/official/Vietnam/SEC-bcc387d8ba045979fe3a8bd1.json",
+      "sha256": "a26861bd63d170bbb9c8da9e058728928e9e646f187cff10fe44d04bc4825bd1"
+    },
+    {
+      "bytes": 168573,
+      "path": "raw_acquisition/events/official/Vietnam/SEC-bfe87a5506b839971960741f.json",
+      "sha256": "541e62af8a3dabede33ba6508adc75aa21c24f08d3969091a1b2a9da2567e041"
+    },
+    {
+      "bytes": 145391,
+      "path": "raw_acquisition/events/official/Vietnam/SEC-c1846a5d7a3b0e4ea8a2158a.json",
+      "sha256": "6cb992c42629aed9483a5264ddbf057a29268d99cf46ecf5031775c049aec234"
+    },
+    {
+      "bytes": 237804,
+      "path": "raw_acquisition/events/official/Vietnam/SEC-c277b3bcb02195972945c1da.json",
+      "sha256": "b3cb0089a6dbf7f2b3db5c78c5a7ec08ab2093499cc171501609bcbad739261e"
+    },
+    {
+      "bytes": 198083,
+      "path": "raw_acquisition/events/official/Vietnam/SEC-caa74bc795b65d0337c7f715.json",
+      "sha256": "6787bf050d50e7a7c160ff148a192686c11e810c13370b944a7f0629b352243d"
+    },
+    {
+      "bytes": 121280,
+      "path": "raw_acquisition/events/official/Vietnam/SEC-d0d4128e08dc16571514f410.json",
+      "sha256": "605cac632ba4b93ec6c096fa6acc3b9bdfc103027a58ab330b0a4a2e66e42360"
+    },
+    {
+      "bytes": 278368,
+      "path": "raw_acquisition/events/official/Vietnam/SEC-d1ad842586beb88e24ae8b49.json",
+      "sha256": "608c6b6e7c0ca9d7f4f29f44e79c52240a4ae891446864334aa20dc71c1a93e0"
+    },
+    {
+      "bytes": 263005,
+      "path": "raw_acquisition/events/official/Vietnam/SEC-d38216905af938403e13de46.json",
+      "sha256": "683de6ecba0bc9ec66bd6fb9f5eb32c2fd8b41958e062cb4dc739feb6963acdc"
+    },
+    {
+      "bytes": 1173,
+      "path": "raw_acquisition/events/official/Vietnam/SEC-d808e77c271d6da35823666c.json",
+      "sha256": "84152b3a6414a6f9f2f26b3ac3c22d0ecdea015e855228df514f74c9c365cf74"
+    },
+    {
+      "bytes": 79531,
+      "path": "raw_acquisition/events/official/Vietnam/SEC-de6e5b0b2e4f5d8589d56297.json",
+      "sha256": "e53bd0c1cb6e02c3b1cd5ffc47a26626321baf6a446af6cd4b9bc6583eeb66b3"
+    },
+    {
+      "bytes": 1173,
+      "path": "raw_acquisition/events/official/Vietnam/SEC-df6efffc2390002a5920e12a.json",
+      "sha256": "30dba3e0842f9af4eba5b9f0f4c088e39761b4da32b14f24dd27f299cb937803"
+    },
+    {
+      "bytes": 160986,
+      "path": "raw_acquisition/events/official/Vietnam/SEC-e512063209e2a2a8f0e008d0.json",
+      "sha256": "b27454f277b21e33a1ce9df63389d53cf9cfe4b814b2fcd0646f1059b3b6b269"
+    },
+    {
+      "bytes": 177758,
+      "path": "raw_acquisition/events/official/Vietnam/SEC-e5ad215fd5436b8d417229df.json",
+      "sha256": "e771ea5d4877a88986b0b92b94aff946cf552fe25374d58462ab29f63c94806f"
+    },
+    {
+      "bytes": 67724,
+      "path": "raw_acquisition/events/official/Vietnam/SEC-f44071c501b6d629003ac9eb.json",
+      "sha256": "8a95cdaa39ed272d651b114567720205dc7843b1f773d27477317ef9bb07aee7"
+    },
+    {
+      "bytes": 163353,
+      "path": "raw_acquisition/events/official/Vietnam/SEC-f5870dfbf6452d24e1e09a03.json",
+      "sha256": "2451271d1f8b84641c00267cb29817503a443ae688f13384d0f11692e38e4571"
+    },
+    {
+      "bytes": 146252,
+      "path": "raw_acquisition/events/official/Vietnam/SEC-f7c28190edb5eed77e1abb22.json",
+      "sha256": "5801f4d9117795bf9a331dfa7d61efd0e7885f273ad0cfc85f09591b70159757"
+    },
+    {
+      "bytes": 310321,
+      "path": "raw_acquisition/events/official/Vietnam/SEC-faa69b44571f699c5fac5338.json",
+      "sha256": "b1d40515ba81c6060805dd9ea63a032cc673b6a28f709e65e2316e21d054ac51"
+    },
+    {
+      "bytes": 79323,
+      "path": "raw_acquisition/events/official/Vietnam/SEC-fae396e84ab5ad0a7244a623.json",
+      "sha256": "f86f2c7795e048006c66314e270e9601aca9e2afe4df9e3c07b3033ae7083c1a"
+    },
+    {
+      "bytes": 117680,
+      "path": "raw_acquisition/events/official/Vietnam/SEC-fe867b4855db61a2eb900a30.json",
+      "sha256": "4b736c8b001a9f749f978bddb74be81de506f5ed9e87f608af54370065a39544"
+    },
+    {
+      "bytes": 95141,
+      "path": "raw_acquisition/events/OFFICIAL_DISCLOSURE_ACQUISITION_MANIFEST_V6.csv",
+      "sha256": "b52e15d673188991bc40d635a2417ca0913bfe27f0df456282e5a92a9f3b8ced"
+    },
+    {
+      "bytes": 184974,
+      "path": "raw_acquisition/events/OFFICIAL_DISCLOSURE_ACQUISITION_MANIFEST_V6.json",
+      "sha256": "9b941e7578dd8e7b498fc3a6818a131734530852749b5c64daf8cb3244bf7c9f"
+    },
+    {
+      "bytes": 56986,
+      "path": "raw_acquisition/prices/kbs_vn/SEC-0029721e6acfc2a850af9e04.csv",
+      "sha256": "61d7c38c735b1d4a4c960a24e48edbab1fdd0d7c773ee1a232699705ffff8364"
+    },
+    {
+      "bytes": 53467,
+      "path": "raw_acquisition/prices/kbs_vn/SEC-02584df6d574e75e2446413a.csv",
+      "sha256": "354334d91fcdeef9bfc410f410c6ee9fb56deb76a1a091a4ff65ca46e8e4fd49"
+    },
+    {
+      "bytes": 57822,
+      "path": "raw_acquisition/prices/kbs_vn/SEC-134bf7fffe1e027414a5a4fd.csv",
+      "sha256": "023afdf538b3aafcf72c3dc9a23c657c5212954f1fc508826f67152f4c1ade2b"
+    },
+    {
+      "bytes": 56466,
+      "path": "raw_acquisition/prices/kbs_vn/SEC-1b41cf9f6dc7877217a25814.csv",
+      "sha256": "5bede5901c0770cbb22717a7f3eb648fddab800f39cda0555d33e65317cb1ff5"
+    },
+    {
+      "bytes": 58275,
+      "path": "raw_acquisition/prices/kbs_vn/SEC-1fcb2e93095969314448c790.csv",
+      "sha256": "f4753871a30669c9bcc2dd3c05f60ba3808babf03769eb55d77eb5e5fe7209dc"
+    },
+    {
+      "bytes": 57733,
+      "path": "raw_acquisition/prices/kbs_vn/SEC-2125388db5aa53dd5b65454b.csv",
+      "sha256": "af322f9cbfbccb40bac86221c5c8c274fe97faa483a4f6a4a8fcb7f2f598195b"
+    },
+    {
+      "bytes": 58332,
+      "path": "raw_acquisition/prices/kbs_vn/SEC-235f5a66b3e4c26bb30a87c0.csv",
+      "sha256": "0bad18f77b44ea15e95424384943009b1716f569cdbfac7d70d723e50cb43f1b"
+    },
+    {
+      "bytes": 58239,
+      "path": "raw_acquisition/prices/kbs_vn/SEC-353be8531bfb1f8d905aa74f.csv",
+      "sha256": "c76e9b172df72909699e8f8cef58c355627b9f28288ff0ea06fa2535532b54e2"
+    },
+    {
+      "bytes": 57996,
+      "path": "raw_acquisition/prices/kbs_vn/SEC-38bbcd138a2e4192715f775b.csv",
+      "sha256": "9e71d450271855bae830efe1bc14b271c4557b48b88e5e3f45a3c5ba4975e21b"
+    },
+    {
+      "bytes": 56801,
+      "path": "raw_acquisition/prices/kbs_vn/SEC-3954c563bf2b071168b18b7e.csv",
+      "sha256": "8395056ed8a37bf869b974d3993f9df975b79e3a09b2f9f7acb770266269ac6c"
+    },
+    {
+      "bytes": 58032,
+      "path": "raw_acquisition/prices/kbs_vn/SEC-3a51048b46c8a5313b7a99d9.csv",
+      "sha256": "b3e3055fea74d6cfcce3c02d0846a87be2c5ac35878a01ae4ee5f7bd46146a43"
+    },
+    {
+      "bytes": 59106,
+      "path": "raw_acquisition/prices/kbs_vn/SEC-3c2738731259d2d5afb1ecc2.csv",
+      "sha256": "7cf1fb9a20e522a0b14391b3094afe1243a04d745d8c8a73793adc681df54812"
+    },
+    {
+      "bytes": 57005,
+      "path": "raw_acquisition/prices/kbs_vn/SEC-3c3ab79020a675016bd4a6ab.csv",
+      "sha256": "6fd18cace73a7b74b50658340802d5d7adbc0405bd9c5cd9594c983c1a652e1c"
+    },
+    {
+      "bytes": 58342,
+      "path": "raw_acquisition/prices/kbs_vn/SEC-42fa24dec73815144d99f861.csv",
+      "sha256": "0db842cb21b4950be123c22a706e26bc4c4a0114c4d0a1d14f4fef891c8919c6"
+    },
+    {
+      "bytes": 56455,
+      "path": "raw_acquisition/prices/kbs_vn/SEC-4bf70a40ed7534a85566874e.csv",
+      "sha256": "1647d9e364bf012d053df2557c3f6f9a45fc657cb5782dcf9260ad17c2e84fde"
+    },
+    {
+      "bytes": 36892,
+      "path": "raw_acquisition/prices/kbs_vn/SEC-514002b1614d08042f91b999.csv",
+      "sha256": "db937483d9b269f9b92b132ddca89e7f7d732505d3848967cd6c42e155c01a5d"
+    },
+    {
+      "bytes": 57963,
+      "path": "raw_acquisition/prices/kbs_vn/SEC-51aabb8cc917eb36f8a5061f.csv",
+      "sha256": "8d333dc73f2ebd8d9354d48c8c3dbb3595aee55fb80b0c5252eb4238c4faf609"
+    },
+    {
+      "bytes": 56970,
+      "path": "raw_acquisition/prices/kbs_vn/SEC-58cecbcd0a7b99a913b6b78f.csv",
+      "sha256": "2bffc1470695ce804816b04c9c97cc544e47a6f7eb384071110dd312a6257872"
+    },
+    {
+      "bytes": 57809,
+      "path": "raw_acquisition/prices/kbs_vn/SEC-5b992556081e4e57c6e18458.csv",
+      "sha256": "08a9727c93c1530970199b55f1b8f866ac773c721c79ff61f8a3d040e82a7ea2"
+    },
+    {
+      "bytes": 58145,
+      "path": "raw_acquisition/prices/kbs_vn/SEC-607a315577486c298478344b.csv",
+      "sha256": "c60a0267a74b8f1a003ee9eb286b994f038fed1d9ac46b54f77b891741760186"
+    },
+    {
+      "bytes": 58343,
+      "path": "raw_acquisition/prices/kbs_vn/SEC-637cefd62e10b303b46480ac.csv",
+      "sha256": "d6edf019357fcc0225c2d66a7e049fa271a692657f52f0e253b00b1ac155efaa"
+    },
+    {
+      "bytes": 55824,
+      "path": "raw_acquisition/prices/kbs_vn/SEC-6535acccb0d84938befb332b.csv",
+      "sha256": "a5936248072e8bd40e8fc1c8de7b40865a090433e7cd805e1c5aba049d514e9b"
+    },
+    {
+      "bytes": 1336,
+      "path": "raw_acquisition/prices/kbs_vn/SEC-68d1f7709a862573141d2622.csv",
+      "sha256": "2ab477b56692e078d95e2dccca7636cfb3bedaeaf477602e5fcb6953749dd51b"
+    },
+    {
+      "bytes": 17799,
+      "path": "raw_acquisition/prices/kbs_vn/SEC-6dd8c231659f1e7992d827ff.csv",
+      "sha256": "9608ec5e8fd4851382ff9677548ba18387a83e5c695760207502cc5fcc37f8fd"
+    },
+    {
+      "bytes": 58325,
+      "path": "raw_acquisition/prices/kbs_vn/SEC-73499400e0c5f104ec7fd651.csv",
+      "sha256": "1c33b4643f7d881525511f39bf90df66a14cd253a8f4392a36e17eb505efc534"
+    },
+    {
+      "bytes": 58434,
+      "path": "raw_acquisition/prices/kbs_vn/SEC-7c92d00f915f900f415b0009.csv",
+      "sha256": "4fb16cc529a2c7cd64f35da8a233bd30f9cf3776fca6bf7334bb630fd43ee99c"
+    },
+    {
+      "bytes": 58690,
+      "path": "raw_acquisition/prices/kbs_vn/SEC-83dddebbe6138a4e28e13e19.csv",
+      "sha256": "0111b65619138a7b9fa8dbbf192e423686ffda0bbef17eae2414746b9818e0e7"
+    },
+    {
+      "bytes": 57711,
+      "path": "raw_acquisition/prices/kbs_vn/SEC-85094b3612e7e27391259058.csv",
+      "sha256": "a3ee4089325b89632e8f8eeba07fcf22f30f8bba8008e80eeb6277ddeca5268e"
+    },
+    {
+      "bytes": 57021,
+      "path": "raw_acquisition/prices/kbs_vn/SEC-856b4c1efdcdf40dbda896c3.csv",
+      "sha256": "82848bb53631a707f75db1e9eb7920634c6c2364482f7e16ae3ce31790663657"
+    },
+    {
+      "bytes": 57572,
+      "path": "raw_acquisition/prices/kbs_vn/SEC-8802f91a8ef1fa560b416910.csv",
+      "sha256": "b71220fe0fedaaebd1c2f4589c469cfde2ccf71b53cd7bc2cd9a497d661400ab"
+    },
+    {
+      "bytes": 54858,
+      "path": "raw_acquisition/prices/kbs_vn/SEC-8a396eff117225ee29826a98.csv",
+      "sha256": "e05b595194d8849ded07c77548e67f4275d3e340e76e1d5fff9d863be1046670"
+    },
+    {
+      "bytes": 57067,
+      "path": "raw_acquisition/prices/kbs_vn/SEC-8b0718c77997f8886ac3081e.csv",
+      "sha256": "feaaa0505e04b832444fe634e5d5767767d71124b37071328f10b9c8c0611f2d"
+    },
+    {
+      "bytes": 57917,
+      "path": "raw_acquisition/prices/kbs_vn/SEC-8d870aad62b5aa0e142b46f6.csv",
+      "sha256": "67056e23879d114d50a7ba4699e5694c5a45d0003b3f4b88902c0ecbf05d2dd4"
+    },
+    {
+      "bytes": 58525,
+      "path": "raw_acquisition/prices/kbs_vn/SEC-925cc5c3e1a235a38a69e978.csv",
+      "sha256": "755984d45969957bfcfa98493a3c329ae3b30682c8600d303a06e7ba99560c67"
+    },
+    {
+      "bytes": 59622,
+      "path": "raw_acquisition/prices/kbs_vn/SEC-9624e1ce3c51d531839c677e.csv",
+      "sha256": "b9f62d2feb82c1b08fb6f5e1d64ed7737a3246bbfc5f502e648d58247de227f4"
+    },
+    {
+      "bytes": 56962,
+      "path": "raw_acquisition/prices/kbs_vn/SEC-a52e53bdfdd12692e0b09103.csv",
+      "sha256": "36169ab6f816a52c23b0ca7395740f589c19d940acf5597e3bf14ff391e370da"
+    },
+    {
+      "bytes": 56187,
+      "path": "raw_acquisition/prices/kbs_vn/SEC-a5da541489365294476966d3.csv",
+      "sha256": "f170ad74d6821288d4dc0c6710c1a71d09111a6a36b8c8d6cebfe8cc8c6a4960"
+    },
+    {
+      "bytes": 58879,
+      "path": "raw_acquisition/prices/kbs_vn/SEC-a61565b741f5b3cb41cc1a4d.csv",
+      "sha256": "1c9ddae2f984634ce53ad43ce437af03937f2b7da94bf143c4b28c4d5c167a09"
+    },
+    {
+      "bytes": 57243,
+      "path": "raw_acquisition/prices/kbs_vn/SEC-abb819e2fdb4c2b7e81cec61.csv",
+      "sha256": "5e527fc5432b974f3f670ce2711f8a0c5b1980752f9e76799b16d735b7b8f993"
+    },
+    {
+      "bytes": 57808,
+      "path": "raw_acquisition/prices/kbs_vn/SEC-ac12b2ee801890cbc3316b9e.csv",
+      "sha256": "5b2678c8a3df876d002c3cf9523c2479aaba99d494843a5183c3a52889a37d35"
+    },
+    {
+      "bytes": 55200,
+      "path": "raw_acquisition/prices/kbs_vn/SEC-b10cef4e8b7b7b616e70d454.csv",
+      "sha256": "facf68ef1a266b611cf410cafed290d2f6004798de9ecc7896e61d157795f104"
+    },
+    {
+      "bytes": 56074,
+      "path": "raw_acquisition/prices/kbs_vn/SEC-b3e938aa48d213d9f46df666.csv",
+      "sha256": "a7f4dc772c349d392ed36414f05a2108e94cf569140a9c5c77cd1a77d6490c51"
+    },
+    {
+      "bytes": 54955,
+      "path": "raw_acquisition/prices/kbs_vn/SEC-bc61a842a351259bd8d4c244.csv",
+      "sha256": "98350f829d793eaa9c80dca4e8c4f304fa48b2aeecd3219a1efc52322a974821"
+    },
+    {
+      "bytes": 57140,
+      "path": "raw_acquisition/prices/kbs_vn/SEC-bcc387d8ba045979fe3a8bd1.csv",
+      "sha256": "a783613d3e8f935eafceb52a1e0dcb309d522cdccbaa5f66b107f6cfce0d9335"
+    },
+    {
+      "bytes": 56451,
+      "path": "raw_acquisition/prices/kbs_vn/SEC-bfe87a5506b839971960741f.csv",
+      "sha256": "00d0cf963e0d4a83a613bb200eacaff644d04822d3845a691eac9b49838f2c0f"
+    },
+    {
+      "bytes": 56960,
+      "path": "raw_acquisition/prices/kbs_vn/SEC-c1846a5d7a3b0e4ea8a2158a.csv",
+      "sha256": "b77eaf95a28d969757fdd47141526534dae5454e357afad8a01e0e64bbcb152b"
+    },
+    {
+      "bytes": 57339,
+      "path": "raw_acquisition/prices/kbs_vn/SEC-c277b3bcb02195972945c1da.csv",
+      "sha256": "5de101896a50feffd37a6ec34bc324fd775fac3772cb3cd6529132fb26252610"
+    },
+    {
+      "bytes": 58153,
+      "path": "raw_acquisition/prices/kbs_vn/SEC-caa74bc795b65d0337c7f715.csv",
+      "sha256": "64e58eaf99464247f4127dfb84538d7977b15d67d12833de8f72c4168b043148"
+    },
+    {
+      "bytes": 55768,
+      "path": "raw_acquisition/prices/kbs_vn/SEC-d0d4128e08dc16571514f410.csv",
+      "sha256": "b8a0e82c55b7af5b5f88961b36ee7450785482293e93dcc644732156f73f6c61"
+    },
+    {
+      "bytes": 57769,
+      "path": "raw_acquisition/prices/kbs_vn/SEC-d1ad842586beb88e24ae8b49.csv",
+      "sha256": "b9cdaac044cd213554b9036db5f2c38c49a4e07d363ef3ad322c44818d50158e"
+    },
+    {
+      "bytes": 57141,
+      "path": "raw_acquisition/prices/kbs_vn/SEC-d38216905af938403e13de46.csv",
+      "sha256": "6110fd1ad8f0b1f98a942ab52dc660a1c396d4de65f373262189d5b6ab7dc6c9"
+    },
+    {
+      "bytes": 51232,
+      "path": "raw_acquisition/prices/kbs_vn/SEC-d808e77c271d6da35823666c.csv",
+      "sha256": "3e4fc51cc6efcb3f13425d02dfb4a9589fabe055f756858e324f6077f540df2e"
+    },
+    {
+      "bytes": 57991,
+      "path": "raw_acquisition/prices/kbs_vn/SEC-de6e5b0b2e4f5d8589d56297.csv",
+      "sha256": "2327adbd884f5956425a1debb784d694120d71576f1b662f4c870e2d870d7dc1"
+    },
+    {
+      "bytes": 4289,
+      "path": "raw_acquisition/prices/kbs_vn/SEC-df6efffc2390002a5920e12a.csv",
+      "sha256": "c5a4d1f576f7da8becdd9af886e7ef64fdad38ca7a18ca14622d19e10ed349bf"
+    },
+    {
+      "bytes": 59369,
+      "path": "raw_acquisition/prices/kbs_vn/SEC-e512063209e2a2a8f0e008d0.csv",
+      "sha256": "78b006b024efd9897097afa1908fac785b0e4e9317d76929bb26468721068693"
+    },
+    {
+      "bytes": 57078,
+      "path": "raw_acquisition/prices/kbs_vn/SEC-e5ad215fd5436b8d417229df.csv",
+      "sha256": "960b61490a01325fa340ee76ccaf3916bd7742cb513b4576a16a40d6e80861a8"
+    },
+    {
+      "bytes": 10096,
+      "path": "raw_acquisition/prices/kbs_vn/SEC-f44071c501b6d629003ac9eb.csv",
+      "sha256": "e3b37c0e8068726a1511574d4c834379c064b001c4d7e41bc82cf39aa99e1ef9"
+    },
+    {
+      "bytes": 58818,
+      "path": "raw_acquisition/prices/kbs_vn/SEC-f5870dfbf6452d24e1e09a03.csv",
+      "sha256": "e7e6229749ba8ed34099b44e69f060734c888e09b4d98aa37f085fe79b66d234"
+    },
+    {
+      "bytes": 56837,
+      "path": "raw_acquisition/prices/kbs_vn/SEC-f7c28190edb5eed77e1abb22.csv",
+      "sha256": "a42836ba22b77448e353b37dffc087d4384d15dfd4004cefd18a27098d590d26"
+    },
+    {
+      "bytes": 59025,
+      "path": "raw_acquisition/prices/kbs_vn/SEC-faa69b44571f699c5fac5338.csv",
+      "sha256": "f0e1ef290145d1d3c52fbb4c27a46d638cb40ec6e3fc9596d01197f8590181ba"
+    },
+    {
+      "bytes": 20466,
+      "path": "raw_acquisition/prices/KBS_VN_COMPARATOR_ACQUISITION_V6.csv",
+      "sha256": "c21c23a8fc0c3c68bddf8c0c0639a0bac015f7e606d48919f3d2e479b44a2e4a"
+    },
+    {
+      "bytes": 44293,
+      "path": "raw_acquisition/prices/KBS_VN_COMPARATOR_ACQUISITION_V6.json",
+      "sha256": "2184c89700dbac77b8bfe9f0ec02a1c221285db48aa9a2f8de6793b233492926"
+    },
+    {
+      "bytes": 66868,
+      "path": "raw_acquisition/prices/yahoo_chart/Indonesia/SEC-027eabda98a689fe8396e27b.csv",
+      "sha256": "4aaae41b12fcc58c90acd449d752786623ae520df1d100029c0c55bd61226728"
+    },
+    {
+      "bytes": 95069,
+      "path": "raw_acquisition/prices/yahoo_chart/Indonesia/SEC-05ad7d9e2837d3954ff1613d.csv",
+      "sha256": "a821b12e00b26d38ace8e00f39be35cc2dc596e00dc951008d41dadfe7522888"
+    },
+    {
+      "bytes": 91652,
+      "path": "raw_acquisition/prices/yahoo_chart/Indonesia/SEC-099a267b49cc7d813479da6a.csv",
+      "sha256": "55e8f3163c60883c82d3c284f5246e7611ecc88136208e78ad7084b17d8e3265"
+    },
+    {
+      "bytes": 96913,
+      "path": "raw_acquisition/prices/yahoo_chart/Indonesia/SEC-0b79a273ed938d12a76f656f.csv",
+      "sha256": "7315662445534cc42cbe5bf32aa527c2d24e73a5341667e2ad6a370c50638bcb"
+    },
+    {
+      "bytes": 95215,
+      "path": "raw_acquisition/prices/yahoo_chart/Indonesia/SEC-0c6c4580a4f071c54e7e21a1.csv",
+      "sha256": "7c9ee7df13fad8db05c7dadf571ea0ee516e8a1c3c40f85ca59f346604e691ae"
+    },
+    {
+      "bytes": 94586,
+      "path": "raw_acquisition/prices/yahoo_chart/Indonesia/SEC-0d15fc682996f82766797af4.csv",
+      "sha256": "ef1df77a5a5d78c231dcbaee6c55ffa769002591e550a165a3b326f022db5ae4"
+    },
+    {
+      "bytes": 95902,
+      "path": "raw_acquisition/prices/yahoo_chart/Indonesia/SEC-1ba6dc1703fa300fde31b636.csv",
+      "sha256": "0ec3b0551b9271f1225c79e1416831420b9a87a69b881e4e2e0606e15beb082c"
+    },
+    {
+      "bytes": 95788,
+      "path": "raw_acquisition/prices/yahoo_chart/Indonesia/SEC-1f8ef4a4b2230c2d46165bb6.csv",
+      "sha256": "7f5961b06fab82d9526e3335ff6119d3b925e8ccfafcad4683b68ee83955c672"
+    },
+    {
+      "bytes": 93593,
+      "path": "raw_acquisition/prices/yahoo_chart/Indonesia/SEC-1feb622c37c5a6f9ed0e8a31.csv",
+      "sha256": "e3bf2a4811b41a30d1fee17ea43fad247f82db1b18bac5436ae5733850057c4b"
+    },
+    {
+      "bytes": 91078,
+      "path": "raw_acquisition/prices/yahoo_chart/Indonesia/SEC-2998aaaadce0c8721c05b79e.csv",
+      "sha256": "2ff2c971b5ae87db041db7dd7e8a042f7234816ef9a619fb6b74d5fe9e20f915"
+    },
+    {
+      "bytes": 42302,
+      "path": "raw_acquisition/prices/yahoo_chart/Indonesia/SEC-2b48e4fa74ca881701b7098c.csv",
+      "sha256": "8a50a4eb8c8f23c1cfdf42ce848d1677063d4a857b52142796340986639fc661"
+    },
+    {
+      "bytes": 94368,
+      "path": "raw_acquisition/prices/yahoo_chart/Indonesia/SEC-2e0e305d077f23f9025aa969.csv",
+      "sha256": "f0d58231eb23344d9809d826a21624a2664489e8fd56053f0abc364df77eaaa5"
+    },
+    {
+      "bytes": 93523,
+      "path": "raw_acquisition/prices/yahoo_chart/Indonesia/SEC-2e5e86c91053ec64efb9a99d.csv",
+      "sha256": "e23edc56419c9fc4923aa7a53b6206834f57469fe9509b4f810988f4051b41fd"
+    },
+    {
+      "bytes": 96482,
+      "path": "raw_acquisition/prices/yahoo_chart/Indonesia/SEC-32712f5a01c735fb9ac622c6.csv",
+      "sha256": "cd06e849668b60d315ce81436e65d10baef98877f93da0771b639d3f6d356ee4"
+    },
+    {
+      "bytes": 85857,
+      "path": "raw_acquisition/prices/yahoo_chart/Indonesia/SEC-3359f0ef765520eed9b0b1a3.csv",
+      "sha256": "27ff8e3f907021757d9e64113934ee63a1d36bb5cbb062a2e71121bed52f1b4f"
+    },
+    {
+      "bytes": 93043,
+      "path": "raw_acquisition/prices/yahoo_chart/Indonesia/SEC-35b83a971158b6f0eea4609f.csv",
+      "sha256": "9bcb56962b12e9f0453913318881f68d19d2f242a4206dee6927760a42f5bf69"
+    },
+    {
+      "bytes": 94102,
+      "path": "raw_acquisition/prices/yahoo_chart/Indonesia/SEC-40c5d4ec8356f66206f7c12f.csv",
+      "sha256": "5508f8c7cb5a33e89b0a55f95d012c1d6a5078c599e13405eda5949d7611dad9"
+    },
+    {
+      "bytes": 93991,
+      "path": "raw_acquisition/prices/yahoo_chart/Indonesia/SEC-48c446c163315a1057a2e8c4.csv",
+      "sha256": "9c784fa968c2554c57e88bd216e51821193dadd3a6450cfac8faa19fb80084fd"
+    },
+    {
+      "bytes": 94431,
+      "path": "raw_acquisition/prices/yahoo_chart/Indonesia/SEC-54f92a7e59103d0270b575be.csv",
+      "sha256": "4bbb0b0ab04d7f61474924d0c5c7b68ff0c79e03cbe214374a72d752bfb8475e"
+    },
+    {
+      "bytes": 96650,
+      "path": "raw_acquisition/prices/yahoo_chart/Indonesia/SEC-551be9accbc11867c212e82c.csv",
+      "sha256": "9a4715952a0c4f2af4c29c401639e59680f60190206669516fff898d0b72b7db"
+    },
+    {
+      "bytes": 96252,
+      "path": "raw_acquisition/prices/yahoo_chart/Indonesia/SEC-5dcee3d116f0ee391e2b75e1.csv",
+      "sha256": "ae9a9e498d5a7a5d53d6228194f8ac41a89543a08b5c89760e84e7e4e11ca89c"
+    },
+    {
+      "bytes": 74148,
+      "path": "raw_acquisition/prices/yahoo_chart/Indonesia/SEC-64405fcbf3d9740308879407.csv",
+      "sha256": "e1dbcb3c91ffebc44d3d480d075a42bc587842cd409639f80e8c6358f299a89e"
+    },
+    {
+      "bytes": 92663,
+      "path": "raw_acquisition/prices/yahoo_chart/Indonesia/SEC-6592c2d0e710f5f34efe8f80.csv",
+      "sha256": "7f6935818597da351596ea8d5252b8035bf4c218ac7e6b035168383dbc4e19f6"
+    },
+    {
+      "bytes": 93558,
+      "path": "raw_acquisition/prices/yahoo_chart/Indonesia/SEC-67b48c5897c996b6377f1fcb.csv",
+      "sha256": "c6b520cf8005e2961a40e23630f492de6f9cd6e4fcbcdf84837e9164e1984369"
+    },
+    {
+      "bytes": 94029,
+      "path": "raw_acquisition/prices/yahoo_chart/Indonesia/SEC-6b1cef61ea421feab06f47bf.csv",
+      "sha256": "589ef87fff9de243b11c13a53aa018cbaf20b3bd1bd94b6ab4ecd307f5176c9f"
+    },
+    {
+      "bytes": 96322,
+      "path": "raw_acquisition/prices/yahoo_chart/Indonesia/SEC-73e3431c6cda8a0294942d99.csv",
+      "sha256": "88ec7165279dd73c9d27d37c677a5696a6ff100741ea53f3e7d6e94047aa534e"
+    },
+    {
+      "bytes": 93980,
+      "path": "raw_acquisition/prices/yahoo_chart/Indonesia/SEC-7eed1ac8a1b3b6e572b87cde.csv",
+      "sha256": "33e3f41cb012af4d06973b218c439d7e21e6e657b82f34b5b5df89a9a25df2e8"
+    },
+    {
+      "bytes": 110747,
+      "path": "raw_acquisition/prices/yahoo_chart/Indonesia/SEC-8673a7803f86cd8b1aa0a698.csv",
+      "sha256": "91bb1fe0d50e218f76e75197af587febe31c6ba6beebacf12e0bbc6d713867cb"
+    },
+    {
+      "bytes": 92592,
+      "path": "raw_acquisition/prices/yahoo_chart/Indonesia/SEC-893ddd22677fb3480f3f6066.csv",
+      "sha256": "182de70ae2c8e8d72de19e1db0dc79a6a6457ccb31cf234b0b7cd029df59cb0c"
+    },
+    {
+      "bytes": 54656,
+      "path": "raw_acquisition/prices/yahoo_chart/Indonesia/SEC-8e4cf3a869299e3c86deba74.csv",
+      "sha256": "bcd6a58e1db6e4e77d2336ba59f2eb054e7e61c79eb5d6f60bc81232326c361d"
+    },
+    {
+      "bytes": 91218,
+      "path": "raw_acquisition/prices/yahoo_chart/Indonesia/SEC-91da5324c402e38fcec8d3d0.csv",
+      "sha256": "42f8a43447a26f746ad63412a09bbe4825b61a58e2d1f3ebb9307e4ccf919865"
+    },
+    {
+      "bytes": 96731,
+      "path": "raw_acquisition/prices/yahoo_chart/Indonesia/SEC-9755ff8390bf9758bd8e73c4.csv",
+      "sha256": "b640c1ab2d785c469578fb9ff444e6aca03e9c3a3bc79a43c52adc729486490a"
+    },
+    {
+      "bytes": 94734,
+      "path": "raw_acquisition/prices/yahoo_chart/Indonesia/SEC-9b9990b9552f6eda3fa8ce04.csv",
+      "sha256": "89c0d2fad3975ef96b9acf52c77aa2e08cbe3915f5963537701b19b43442d038"
+    },
+    {
+      "bytes": 92336,
+      "path": "raw_acquisition/prices/yahoo_chart/Indonesia/SEC-a071f08fc61a8b900db9134c.csv",
+      "sha256": "b29f5eda7369cee2bd008c35f9e0cdd5d34e5a0d56ec351b85f0cb3822edd63a"
+    },
+    {
+      "bytes": 115363,
+      "path": "raw_acquisition/prices/yahoo_chart/Indonesia/SEC-a11cdb68d72a26687e18551f.csv",
+      "sha256": "746c3df33413672aa01e524ff86586db4235290cb5fc1ce9a48f98f52597e854"
+    },
+    {
+      "bytes": 94973,
+      "path": "raw_acquisition/prices/yahoo_chart/Indonesia/SEC-a230abc647cdd693f0663fe7.csv",
+      "sha256": "8feb891c02e0dc9e59a9e2dd2f446c741e1a37106434586853e04bcbd2447b0f"
+    },
+    {
+      "bytes": 95079,
+      "path": "raw_acquisition/prices/yahoo_chart/Indonesia/SEC-a58bd746e4ed653da4cbea07.csv",
+      "sha256": "a2d77dc76f38ab7dc6d44d3a291a80941029c371d2b2fd85cc46fb15c4d64d22"
+    },
+    {
+      "bytes": 92830,
+      "path": "raw_acquisition/prices/yahoo_chart/Indonesia/SEC-a9d78885a90c143c0e1a573f.csv",
+      "sha256": "c99d7024b619d28eabc11afe45f98a4e2f7aca6512013ed075c0a529c1026789"
+    },
+    {
+      "bytes": 95479,
+      "path": "raw_acquisition/prices/yahoo_chart/Indonesia/SEC-ae81127fdd8e289604278471.csv",
+      "sha256": "33d1df3b3727431ae1cc6c86844952b6c0fb58000db810e5dc68b60b1073c0fd"
+    },
+    {
+      "bytes": 76080,
+      "path": "raw_acquisition/prices/yahoo_chart/Indonesia/SEC-af0bba3ed5b610054d28b00d.csv",
+      "sha256": "857a33d971ae597605babdafc04224b38adbb903e5957c3d64355c2994f978dd"
+    },
+    {
+      "bytes": 102882,
+      "path": "raw_acquisition/prices/yahoo_chart/Indonesia/SEC-b2c99960473da880914c4dad.csv",
+      "sha256": "0a7e9986641a7233f787543f61e4fb92cf68bc73dc863eeaf5226ecd74ce8d63"
+    },
+    {
+      "bytes": 95029,
+      "path": "raw_acquisition/prices/yahoo_chart/Indonesia/SEC-b7ab67872efb3d7bd3a04c83.csv",
+      "sha256": "0b9b931f7f180c317c388930972b8f5a735ba3765b3027e655a2a4edb987e215"
+    },
+    {
+      "bytes": 24696,
+      "path": "raw_acquisition/prices/yahoo_chart/Indonesia/SEC-c0574bd9cf96284cc8749b88.csv",
+      "sha256": "79df73576241700a4aa108a1d6f2c2fa504c25b9445608ce5b200fbfcfd9fd12"
+    },
+    {
+      "bytes": 94267,
+      "path": "raw_acquisition/prices/yahoo_chart/Indonesia/SEC-c6dd49c94d5b8be51990b900.csv",
+      "sha256": "cf36b04eb772197cae8814a8d9f4d885069053a5f1db9244be0eef5145b1fdf0"
+    },
+    {
+      "bytes": 93913,
+      "path": "raw_acquisition/prices/yahoo_chart/Indonesia/SEC-c7d9ea8c3c3df0c1bca61d0f.csv",
+      "sha256": "79aacfc965342ed86a1f8ded98dd70c25d2627f6e9eaee0c210772c1ce80f1d8"
+    },
+    {
+      "bytes": 108557,
+      "path": "raw_acquisition/prices/yahoo_chart/Indonesia/SEC-cbf849f24437e7d28ae53ba0.csv",
+      "sha256": "f5cf7a61678d46d99c121d9a7e1366f7fdf3aeea63d9f8af992585e57d991786"
+    },
+    {
+      "bytes": 54943,
+      "path": "raw_acquisition/prices/yahoo_chart/Indonesia/SEC-cf055d10983264b9fd32de92.csv",
+      "sha256": "e9fac8e6c950d77b67ff2ae76c312eec55e71489ee6f758828116e46bf20dc12"
+    },
+    {
+      "bytes": 82893,
+      "path": "raw_acquisition/prices/yahoo_chart/Indonesia/SEC-cf4f4ecd23cb9a5eeb22ee4f.csv",
+      "sha256": "1e8ca993fc0796246a5baf7e99992d73e114c63858d049aceaedd25391a79320"
+    },
+    {
+      "bytes": 85636,
+      "path": "raw_acquisition/prices/yahoo_chart/Indonesia/SEC-d3d1503c26eae0a833bac4da.csv",
+      "sha256": "36641ec09972e00ce0bb807146374fbe217f97d499effaea7919172584e24c07"
+    },
+    {
+      "bytes": 132805,
+      "path": "raw_acquisition/prices/yahoo_chart/Indonesia/SEC-d7eea832776e6721c4fe6b68.csv",
+      "sha256": "a0d420c9f46ec4c61b1814e14a4e71122cd8ba30f3bb0a9c5d21900adb5cbc6b"
+    },
+    {
+      "bytes": 94516,
+      "path": "raw_acquisition/prices/yahoo_chart/Indonesia/SEC-e48412de6500528bba609cda.csv",
+      "sha256": "c4ba83d76a292ac88b14ed7c4ef94c35312423535cc7b1765f8539735c5df02d"
+    },
+    {
+      "bytes": 94590,
+      "path": "raw_acquisition/prices/yahoo_chart/Indonesia/SEC-e69030fb1d953064d15c79ba.csv",
+      "sha256": "6b4152466e0c3df652c00d5cdd51e1a7a6924d3c32dda7b69161d969506ef02a"
+    },
+    {
+      "bytes": 92911,
+      "path": "raw_acquisition/prices/yahoo_chart/Indonesia/SEC-e92f7978b886c2f8bfc9fdf8.csv",
+      "sha256": "72e9abbe3654c2bd63511248a42ddf443652c2cbebc81d8ae6f76d31dcfec1ce"
+    },
+    {
+      "bytes": 91090,
+      "path": "raw_acquisition/prices/yahoo_chart/Indonesia/SEC-ecd448b7f0425bda4fb15d59.csv",
+      "sha256": "5a91e9ebf0c63cfc139803708ed2867be7347446f6f43c63d7c5e5f3a79ceb2d"
+    },
+    {
+      "bytes": 96443,
+      "path": "raw_acquisition/prices/yahoo_chart/Indonesia/SEC-f05e405c5599d985cd87c48c.csv",
+      "sha256": "751e1b23d52d0ecf15b54aa3410690c1b427559af252c3a5326f5663b5820c11"
+    },
+    {
+      "bytes": 94048,
+      "path": "raw_acquisition/prices/yahoo_chart/Indonesia/SEC-f1fe9d27ebc08c6709bce8ab.csv",
+      "sha256": "44c6d0f74e979817e54c4b1ba6e8dd68774d0480db83a603c8d33b04bfbf2801"
+    },
+    {
+      "bytes": 76330,
+      "path": "raw_acquisition/prices/yahoo_chart/Indonesia/SEC-f2d0ef0a0a26fcfe07132e05.csv",
+      "sha256": "9bdf882eb94b8377a2ed4bcfac4914c3af76bf538491f094ffa8a884e5cffa3c"
+    },
+    {
+      "bytes": 152198,
+      "path": "raw_acquisition/prices/yahoo_chart/Malaysia/SEC-01f949e2fda28b06d768cf8e.csv",
+      "sha256": "9469b883674e3851c32673b8ae357fc430da88908b80add625ab72531a2eacf8"
+    },
+    {
+      "bytes": 153282,
+      "path": "raw_acquisition/prices/yahoo_chart/Malaysia/SEC-08863f411d37ca7648da2ade.csv",
+      "sha256": "cb7cc7e522cd007e04eedf5f3a4dd37c609cd42b0775495e8be45e8dd91e17c1"
+    },
+    {
+      "bytes": 153852,
+      "path": "raw_acquisition/prices/yahoo_chart/Malaysia/SEC-12ed6a39a79c1743ea18e5ee.csv",
+      "sha256": "e6e372e1c4bd98e93f1fc2981352b91a1cb83223de90524c667294cebfcfef48"
+    },
+    {
+      "bytes": 159040,
+      "path": "raw_acquisition/prices/yahoo_chart/Malaysia/SEC-1c216504ab5e40058856279c.csv",
+      "sha256": "c7136cf26bde6b7e5bbc11c8c5d6111b7bd65ac071b7b590793959e57911c063"
+    },
+    {
+      "bytes": 159289,
+      "path": "raw_acquisition/prices/yahoo_chart/Malaysia/SEC-281c4eaa51f352213902151d.csv",
+      "sha256": "36015096576224356f62e7bf54af94c4568aa28e01084694168634327747024c"
+    },
+    {
+      "bytes": 151054,
+      "path": "raw_acquisition/prices/yahoo_chart/Malaysia/SEC-2ed8b92fb4add2ae7de4c58b.csv",
+      "sha256": "7b0f884a47c36d8f65768951bf020cafae584c3ade157fd8290996f03de4d776"
+    },
+    {
+      "bytes": 156886,
+      "path": "raw_acquisition/prices/yahoo_chart/Malaysia/SEC-30f556ea0dac583e9324055b.csv",
+      "sha256": "493f563f7196cdd698ff1c2ca28b7b282f3e4b84ecc2ab24954c440b1fe85f42"
+    },
+    {
+      "bytes": 158610,
+      "path": "raw_acquisition/prices/yahoo_chart/Malaysia/SEC-3390c0dd9d44a7e226c6e8aa.csv",
+      "sha256": "e8fabefc1009b3b93cff419ad17666ae0b8008efcaae7c58e7e4b96a98c0a938"
+    },
+    {
+      "bytes": 157006,
+      "path": "raw_acquisition/prices/yahoo_chart/Malaysia/SEC-35f0ae18adb3d2f54c949ffd.csv",
+      "sha256": "3b7eeb0a7b56831d4dcb1e336dde1439014bc0cfd715d83e4ab7f6fd0136ea90"
+    },
+    {
+      "bytes": 155141,
+      "path": "raw_acquisition/prices/yahoo_chart/Malaysia/SEC-35fbeaa766ce1e1fd8bb581c.csv",
+      "sha256": "ccf84fcd36d190e80e20cdbccf3b50df993338f21e8b58c54a3b9efc6e7c8f86"
+    },
+    {
+      "bytes": 152882,
+      "path": "raw_acquisition/prices/yahoo_chart/Malaysia/SEC-37e0f7517dee7c230ea2a5a2.csv",
+      "sha256": "1c2be2a4f7582ec09c0c5b41abba8ef595dfc7fc22a221939e198efd5a5a6a79"
+    },
+    {
+      "bytes": 157595,
+      "path": "raw_acquisition/prices/yahoo_chart/Malaysia/SEC-3e28190c1e8f2be966e3c1ea.csv",
+      "sha256": "420c64191d69eceab5084278cdcfcfd41be4ac6898bc95c9e6cf1fedb7429ddb"
+    },
+    {
+      "bytes": 152123,
+      "path": "raw_acquisition/prices/yahoo_chart/Malaysia/SEC-452cfa84fe78268a6e097f15.csv",
+      "sha256": "8a397578600b73a8eb2dd73e3caacc5ba699d1c2f65abe16937837382d86224b"
+    },
+    {
+      "bytes": 152183,
+      "path": "raw_acquisition/prices/yahoo_chart/Malaysia/SEC-476f21afa94e2e2841d70a98.csv",
+      "sha256": "fe941f62e2f96c18d30cdb664000f85c5b4eb8c0d7fbb5a656d9dcdb938dd23f"
+    },
+    {
+      "bytes": 134642,
+      "path": "raw_acquisition/prices/yahoo_chart/Malaysia/SEC-4c4a4adcc3ae9f64d5f9b89a.csv",
+      "sha256": "c95d00f23e683af365d73fddcd99d44a32bc126b68fefd2fd867a41eef5bb37b"
+    },
+    {
+      "bytes": 146511,
+      "path": "raw_acquisition/prices/yahoo_chart/Malaysia/SEC-55d103f9e7f79edd87fa7146.csv",
+      "sha256": "acf6c2540560bab0a4d111e0bf9e3f5f2bafa0da09c9aef79090a075a1890b2b"
+    },
+    {
+      "bytes": 156449,
+      "path": "raw_acquisition/prices/yahoo_chart/Malaysia/SEC-658903f71b0dbf38c300467e.csv",
+      "sha256": "8df79ff405c260c2e022a6494db3bf436faed929b2f50cebabdfd082930c5202"
+    },
+    {
+      "bytes": 157899,
+      "path": "raw_acquisition/prices/yahoo_chart/Malaysia/SEC-66b38c16957ee480f4930191.csv",
+      "sha256": "4929e35d233aad610d30b37fdaf0020decd2d650f269776602792d258ef3b150"
+    },
+    {
+      "bytes": 154417,
+      "path": "raw_acquisition/prices/yahoo_chart/Malaysia/SEC-68ece70f03addb3a360648a6.csv",
+      "sha256": "4b581248bba080b8b527e3ead827f951059628e53eed10e8c99e64e4d5297322"
+    },
+    {
+      "bytes": 153947,
+      "path": "raw_acquisition/prices/yahoo_chart/Malaysia/SEC-690623ca6f14ce509d2d76f2.csv",
+      "sha256": "d99af0ed1b183b3c05dc65e89f51a427a527f47a6254c57f7ad66dd67163de44"
+    },
+    {
+      "bytes": 156785,
+      "path": "raw_acquisition/prices/yahoo_chart/Malaysia/SEC-782d6a3529d2c84e3c45e81f.csv",
+      "sha256": "3d78c0bf43512a8e0fa5631b5ea4906dee1eec7d72ca8812bf31a74ff60050f2"
+    },
+    {
+      "bytes": 157886,
+      "path": "raw_acquisition/prices/yahoo_chart/Malaysia/SEC-7e26e8d9af147b700b5695e0.csv",
+      "sha256": "e54559205e5fab8d98521d3bc4515425584b664aadab518e54e4e978361bb239"
+    },
+    {
+      "bytes": 154994,
+      "path": "raw_acquisition/prices/yahoo_chart/Malaysia/SEC-8437969c879415b8e6843213.csv",
+      "sha256": "857367fa52f5a1b78d485eb1302e90a04bce3f39bdad20043d619b6080f22f11"
+    },
+    {
+      "bytes": 153647,
+      "path": "raw_acquisition/prices/yahoo_chart/Malaysia/SEC-8ad718dfa3303007d7564895.csv",
+      "sha256": "14fa8bf302fb4ff710c68af664b344e8d8b45ee59cc03e8b43881b1e7f6ac295"
+    },
+    {
+      "bytes": 154254,
+      "path": "raw_acquisition/prices/yahoo_chart/Malaysia/SEC-905748dba58cb8d1fb84b994.csv",
+      "sha256": "acb6471a8e13b2aad7196b44598014c4fbd86447ff6543361a477179ec1d712d"
+    },
+    {
+      "bytes": 161577,
+      "path": "raw_acquisition/prices/yahoo_chart/Malaysia/SEC-90a32b31b8e7b66c4d3db280.csv",
+      "sha256": "ae6506796f73b0072c270248d77e1f2136d11c2f2d165eb0e1538e0f3c81cf3b"
+    },
+    {
+      "bytes": 152744,
+      "path": "raw_acquisition/prices/yahoo_chart/Malaysia/SEC-93206f733433e85cf645248b.csv",
+      "sha256": "fdc8cb69a642c4d33e5a198c10a9c717a9bd1256a45d1f0fac18ed069aff4743"
+    },
+    {
+      "bytes": 151580,
+      "path": "raw_acquisition/prices/yahoo_chart/Malaysia/SEC-9dc0dc28149b6e9e7e532eb1.csv",
+      "sha256": "5554bf6305a763b0b95f0913fdc6e035566dd4d1d5668a9f7a154272c1fc416f"
+    },
+    {
+      "bytes": 154101,
+      "path": "raw_acquisition/prices/yahoo_chart/Malaysia/SEC-a09240383c52c8e7595656ed.csv",
+      "sha256": "693924a945a92f97670797d58df836a04746fe997828a96da9e632c74addbd3a"
+    },
+    {
+      "bytes": 151301,
+      "path": "raw_acquisition/prices/yahoo_chart/Malaysia/SEC-a4c262ebac6f0febe0c4431e.csv",
+      "sha256": "9410cdbe062aa5bd5cd49c901ae07408a5663b0d6976419ef897599b4ad05c1b"
+    },
+    {
+      "bytes": 155652,
+      "path": "raw_acquisition/prices/yahoo_chart/Malaysia/SEC-a8fbbaf5500c95a71f93c43c.csv",
+      "sha256": "0cfb8734e95580efc54ad5f3d4e743f014a70a29919b8fe5bb4432fc1ea577bb"
+    },
+    {
+      "bytes": 153250,
+      "path": "raw_acquisition/prices/yahoo_chart/Malaysia/SEC-ac2bc3ee950f4b66ad0eb0f3.csv",
+      "sha256": "f6878ea781db7f55020103108e8f38d934e6aaa9dcc776c9ca214879fc4efd71"
+    },
+    {
+      "bytes": 151741,
+      "path": "raw_acquisition/prices/yahoo_chart/Malaysia/SEC-bdd396076fad191047b02844.csv",
+      "sha256": "90d1162ffe74f3b046148abbe932a6114a6c15329c4c83c50e2251fe9a8fe546"
+    },
+    {
+      "bytes": 49223,
+      "path": "raw_acquisition/prices/yahoo_chart/Malaysia/SEC-cde7a40b6daeba3dbfd9c52c.csv",
+      "sha256": "30bdd38aa6e900827050e0d976384f0756895a8911aeeffae6f73bbdc2fd4eb1"
+    },
+    {
+      "bytes": 156205,
+      "path": "raw_acquisition/prices/yahoo_chart/Malaysia/SEC-d3e3bf09b7d02389be894d0c.csv",
+      "sha256": "3e191f8d47478b5991a1d0f6a6788eb25b73470bc7c31868ca5ea2a40280e618"
+    },
+    {
+      "bytes": 151009,
+      "path": "raw_acquisition/prices/yahoo_chart/Malaysia/SEC-d7f98fb63e124773e7473cba.csv",
+      "sha256": "86ec1f4e2608bdf3d9d973bd9eb25f7f8be2b4e79d9deb372c201a4ca7a31e01"
+    },
+    {
+      "bytes": 153090,
+      "path": "raw_acquisition/prices/yahoo_chart/Malaysia/SEC-dc4ab5457f71e96260002ace.csv",
+      "sha256": "4dafed20cb06c8f8d57c8ea4e0991b2fa42cbf3db966f5df5c076b630844edfc"
+    },
+    {
+      "bytes": 154899,
+      "path": "raw_acquisition/prices/yahoo_chart/Malaysia/SEC-e09a573304564b6c61c181c3.csv",
+      "sha256": "e2d53556c7bdf2db7f3b996740d5a90440890f6587e92b53048a6f0cc29083ed"
+    },
+    {
+      "bytes": 151411,
+      "path": "raw_acquisition/prices/yahoo_chart/Malaysia/SEC-e368dba21e1d87310545d691.csv",
+      "sha256": "c2f0fc7dd424e62541d07cb159ae95b0edee464718042bb9d11f5d3c383a5b6d"
+    },
+    {
+      "bytes": 154428,
+      "path": "raw_acquisition/prices/yahoo_chart/Malaysia/SEC-e4b15cfa9d78d193eceb5a8a.csv",
+      "sha256": "388037dab94288a6349fc41329d513f2c254d75a71019ac78e072dfba159c4c5"
+    },
+    {
+      "bytes": 153523,
+      "path": "raw_acquisition/prices/yahoo_chart/Malaysia/SEC-f4d844e79ebf41fe6d515e84.csv",
+      "sha256": "e933b57338ab25fdd9844679322c3fa7f08f98a8deb678b060f1bc85995fb28f"
+    },
+    {
+      "bytes": 151793,
+      "path": "raw_acquisition/prices/yahoo_chart/Malaysia/SEC-ff08bbef0067e2bf7507f335.csv",
+      "sha256": "7a81a59425c8492bc56d7311cfe524c75f6d02b843bdd2abdd5bae171094bbd9"
+    },
+    {
+      "bytes": 85356,
+      "path": "raw_acquisition/prices/yahoo_chart/Thailand/SEC-036e842257c594d8cea6b2cc.csv",
+      "sha256": "8ca0a9c85850e797e6ced2241a5b49172865e96b2e7ab5e05725aecc6ecbd4dc"
+    },
+    {
+      "bytes": 87757,
+      "path": "raw_acquisition/prices/yahoo_chart/Thailand/SEC-08f53841309d82a39cbcd2f6.csv",
+      "sha256": "1b346b34824dceee65f39d6879dad5548c6c0c32f203dc44257f29eb385bb03e"
+    },
+    {
+      "bytes": 88086,
+      "path": "raw_acquisition/prices/yahoo_chart/Thailand/SEC-0abf4d245983c55165239970.csv",
+      "sha256": "7cbfea750f8c0ef524704c738508fc0dbce18b2b0cbadd5cbc3255d16b0a1df2"
+    },
+    {
+      "bytes": 141498,
+      "path": "raw_acquisition/prices/yahoo_chart/Thailand/SEC-10abd94972c956b1a760e3f8.csv",
+      "sha256": "8c45263a3d3c6db564377707957144ea62cd4176fc62a7603b9eb0737bd902ef"
+    },
+    {
+      "bytes": 88501,
+      "path": "raw_acquisition/prices/yahoo_chart/Thailand/SEC-118d6fba544f01b223a738ff.csv",
+      "sha256": "7aae984a4e2d07fa7e526d0dec2a0ccf99b61d2f9f4a2133dbac47ebf53a6389"
+    },
+    {
+      "bytes": 127597,
+      "path": "raw_acquisition/prices/yahoo_chart/Thailand/SEC-13bc6625e13a8ff9d6fc8d75.csv",
+      "sha256": "e58eb5b89f7926a2e3e645a3588c84800096bfa128fab4ae15caa03b64fd2aa4"
+    },
+    {
+      "bytes": 27053,
+      "path": "raw_acquisition/prices/yahoo_chart/Thailand/SEC-175b68757ae8282438eface3.csv",
+      "sha256": "b93a3d5e7c64ad537e3da6c16076e87f40eea85bd287c6ca0276c147badf1601"
+    },
+    {
+      "bytes": 124381,
+      "path": "raw_acquisition/prices/yahoo_chart/Thailand/SEC-17b973e7b3b4f1c3a5b94160.csv",
+      "sha256": "b865ebef9c35dcd4ec30041087a7aac61ec36b02de57dda1d6db2608c0d8c330"
+    },
+    {
+      "bytes": 103275,
+      "path": "raw_acquisition/prices/yahoo_chart/Thailand/SEC-184aa559d986b57abcaec1d8.csv",
+      "sha256": "109d3163f0f17698b2b1667c496a17dddd3fcf186dec3ebb22da877df05293d2"
+    },
+    {
+      "bytes": 143637,
+      "path": "raw_acquisition/prices/yahoo_chart/Thailand/SEC-1d88902af7d3da5ef6213413.csv",
+      "sha256": "8093bf30e9fadf484552cf4dc6fd126e1e5837b470c5f1447934b1a512f26e5f"
+    },
+    {
+      "bytes": 144513,
+      "path": "raw_acquisition/prices/yahoo_chart/Thailand/SEC-29c9824276ecf0bf17d7f2ef.csv",
+      "sha256": "c69c6d50c417affe0da5441d70c4cf9f6f938560893942ec304958389d3412fd"
+    },
+    {
+      "bytes": 141692,
+      "path": "raw_acquisition/prices/yahoo_chart/Thailand/SEC-2b3662948a35fd5f24b271b7.csv",
+      "sha256": "cae4bf4fc785923f2f47958c0834bf7cbbcc2eec39c64dc227d76e26c900fc51"
+    },
+    {
+      "bytes": 17312,
+      "path": "raw_acquisition/prices/yahoo_chart/Thailand/SEC-2bf7bc87a0439c9f7555c7f8.csv",
+      "sha256": "f919d785cf3a9f6cea225b52570d4f85df36f5d1d0ce28e9e2842f8472362dec"
+    },
+    {
+      "bytes": 111911,
+      "path": "raw_acquisition/prices/yahoo_chart/Thailand/SEC-2d0c4673e428368dfd15c951.csv",
+      "sha256": "3a0297fed9e8a3eff1ceb41b2f26a23c661e3c876f9506d400c449f772e3c620"
+    },
+    {
+      "bytes": 108966,
+      "path": "raw_acquisition/prices/yahoo_chart/Thailand/SEC-2e4b2473a86c555c03d26202.csv",
+      "sha256": "bf63d04d5be3d50306f75c6a1ef069d14696dd0f87f284d136344f0def6f7d8b"
+    },
+    {
+      "bytes": 88520,
+      "path": "raw_acquisition/prices/yahoo_chart/Thailand/SEC-30f7687455b1fda1d919569f.csv",
+      "sha256": "4847d9794c770d6f85dce44dda1d3837f02850703c5fd53e170b2466d69ba4c1"
+    },
+    {
+      "bytes": 145330,
+      "path": "raw_acquisition/prices/yahoo_chart/Thailand/SEC-312649fa65c021de26895a9f.csv",
+      "sha256": "b40aa2b1cfea2a9b4b7e11e2af2203bf5cd290f573088c9b27c27945b5481ac5"
+    },
+    {
+      "bytes": 152735,
+      "path": "raw_acquisition/prices/yahoo_chart/Thailand/SEC-3388233ea8942473c922d88a.csv",
+      "sha256": "b9d3bfad184f17f46e7264acd61360f1cb6c4ccf19227d5e95c36528b91f0fc0"
+    },
+    {
+      "bytes": 84689,
+      "path": "raw_acquisition/prices/yahoo_chart/Thailand/SEC-3a77d7d80535f821456a0f19.csv",
+      "sha256": "4bfc94e770fcb166335e31b06415109c3960d46ad3f1278352b4597539a9a700"
+    },
+    {
+      "bytes": 102792,
+      "path": "raw_acquisition/prices/yahoo_chart/Thailand/SEC-3c09de3d952f92602904df2d.csv",
+      "sha256": "f9bcfa9b44dd9c8cea3fa9e1ccf6bdc8cfd12e3d4b9578d35ae3fa868f91e5a2"
+    },
+    {
+      "bytes": 97838,
+      "path": "raw_acquisition/prices/yahoo_chart/Thailand/SEC-3e9b6957160a3aa27472b6ce.csv",
+      "sha256": "1f39f87c79b62c76fce091ffeb78681eb72b51c8a6afc1e20abd6ba5b15e3cbb"
+    },
+    {
+      "bytes": 142209,
+      "path": "raw_acquisition/prices/yahoo_chart/Thailand/SEC-4607857e33761a46c1c9fc87.csv",
+      "sha256": "b5f52eda0ff493dc25b811bbbd26d7ea668433ce0b276bbb96cd6c878554711b"
+    },
+    {
+      "bytes": 86328,
+      "path": "raw_acquisition/prices/yahoo_chart/Thailand/SEC-47168c8428bafa186b39162a.csv",
+      "sha256": "17cb5d64dd8b2724ff558c896843999dfb762dff437e4de21afecfd49021fdd7"
+    },
+    {
+      "bytes": 153368,
+      "path": "raw_acquisition/prices/yahoo_chart/Thailand/SEC-4b2f559ab8f407c2d5d0eba5.csv",
+      "sha256": "4d33557c034d529b4c398154ad25d1f8b86fcdbf25670656edbeedc61638aab6"
+    },
+    {
+      "bytes": 135452,
+      "path": "raw_acquisition/prices/yahoo_chart/Thailand/SEC-4db8c06517dbbdae42b477f1.csv",
+      "sha256": "1a60a26ae25632be22c56f5d5414094b2ee0c1eb2ffc9ee5fe56ff2720ed33b1"
+    },
+    {
+      "bytes": 109330,
+      "path": "raw_acquisition/prices/yahoo_chart/Thailand/SEC-5296dc6a0245a1fb04d1143d.csv",
+      "sha256": "d000b844b5ccf54fc9ab088142b53ede3083f1bf03c619818c5fc6b262acf3fc"
+    },
+    {
+      "bytes": 116024,
+      "path": "raw_acquisition/prices/yahoo_chart/Thailand/SEC-54501a930b4c7edd9365a9ea.csv",
+      "sha256": "5396340972bfd41500d207ecd76de41dfe966e60876c5245e1338d5c59e3e712"
+    },
+    {
+      "bytes": 149975,
+      "path": "raw_acquisition/prices/yahoo_chart/Thailand/SEC-5989d891cad6815695e6c764.csv",
+      "sha256": "2e6bb1a2446b9212e821b515ce35a9b143374a2ecb186a96620cc277a0f7ebfa"
+    },
+    {
+      "bytes": 156231,
+      "path": "raw_acquisition/prices/yahoo_chart/Thailand/SEC-5cfdcc8dd4f2c65a125defbd.csv",
+      "sha256": "2a38a24217b6feb5fcd4a9109d680051438ce5c384cb0e9fa4cbac3018c48a4e"
+    },
+    {
+      "bytes": 153475,
+      "path": "raw_acquisition/prices/yahoo_chart/Thailand/SEC-6117630e1d439b554549d5dc.csv",
+      "sha256": "459a0b929465aca2d368c6c5154d6a614ae46c3a4023f2dfd8edccfcaf04ce5a"
+    },
+    {
+      "bytes": 87534,
+      "path": "raw_acquisition/prices/yahoo_chart/Thailand/SEC-6d099c770c15aa3d14f447c9.csv",
+      "sha256": "c7d288147afabe99f361a4089ee3fc38782f0e8e04aff45b7db2174de529574f"
+    },
+    {
+      "bytes": 149232,
+      "path": "raw_acquisition/prices/yahoo_chart/Thailand/SEC-794590d29558953f29280681.csv",
+      "sha256": "4635678d5ed737f572aaaeb93a1da14ab54471b1e21537fd1e6916bf88d46bcf"
+    },
+    {
+      "bytes": 88521,
+      "path": "raw_acquisition/prices/yahoo_chart/Thailand/SEC-79dd77e06128816b38e0424c.csv",
+      "sha256": "bc03f3b75e2366e1281d2a40e0040207223cae261abef2dc508d3f3be7bfe597"
+    },
+    {
+      "bytes": 96073,
+      "path": "raw_acquisition/prices/yahoo_chart/Thailand/SEC-897af7e3788b56cda0312cfd.csv",
+      "sha256": "27ed3d4ce7ef8863a0d94a318cb3bfa3ac4c82621bbb90e91335050e4f5c62f4"
+    },
+    {
+      "bytes": 85382,
+      "path": "raw_acquisition/prices/yahoo_chart/Thailand/SEC-8b7b27205334748e1f14f5ce.csv",
+      "sha256": "06394f9148bbf86ff8b9077562fa6cbc31fca4523fd46401752e927869d443d9"
+    },
+    {
+      "bytes": 84658,
+      "path": "raw_acquisition/prices/yahoo_chart/Thailand/SEC-8bd9a79d4ebea0cb64b780ec.csv",
+      "sha256": "d2c4a4c29bae1d27c3ebf7a7847ada5e953ef87c6521d48f0be3317939559438"
+    },
+    {
+      "bytes": 97158,
+      "path": "raw_acquisition/prices/yahoo_chart/Thailand/SEC-8da90b79f14352c6a7945a87.csv",
+      "sha256": "ac29f8b1d8cd01b951ffd37afedf97436af9a2e55511dd285744aec807a800c3"
+    },
+    {
+      "bytes": 88166,
+      "path": "raw_acquisition/prices/yahoo_chart/Thailand/SEC-8db79f42028ace420c9d102a.csv",
+      "sha256": "18696045da880d0344eb45675fffefbbc5cc55eaa8fb0dfca9861803b1250285"
+    },
+    {
+      "bytes": 137975,
+      "path": "raw_acquisition/prices/yahoo_chart/Thailand/SEC-958e2ef924f31cde1e5cccc6.csv",
+      "sha256": "2709036e00901beb0934af87832ffb5a25b917b4d01a8a45518484f4c32b82ee"
+    },
+    {
+      "bytes": 126394,
+      "path": "raw_acquisition/prices/yahoo_chart/Thailand/SEC-961a02f719b612e0e9529a35.csv",
+      "sha256": "b525d2bef5c6a674ef6850ffc0ec30b1c8e00b716db14e2c691b3b73c3f09a89"
+    },
+    {
+      "bytes": 143607,
+      "path": "raw_acquisition/prices/yahoo_chart/Thailand/SEC-976dd20ad2e94c2dc14a8ddc.csv",
+      "sha256": "50d4ac732467fade6c2361823e5e2b51f6b67725a7e1c416e8b28d781af55b4d"
+    },
+    {
+      "bytes": 150248,
+      "path": "raw_acquisition/prices/yahoo_chart/Thailand/SEC-9832d1b51ad25e3c271816cc.csv",
+      "sha256": "6d35e8cdffc9ef5e0833fbe0e4ba59c440dae65e41c38de0ebdd6ffe4ade7b22"
+    },
+    {
+      "bytes": 141456,
+      "path": "raw_acquisition/prices/yahoo_chart/Thailand/SEC-9aabaf9bc3e7e754378540e5.csv",
+      "sha256": "7e224e96efb23c7e5e35effd9f6b44986acd0062cdaf471a844169b6d87395b4"
+    },
+    {
+      "bytes": 98507,
+      "path": "raw_acquisition/prices/yahoo_chart/Thailand/SEC-9b8a21c5e33da9541ae4abf0.csv",
+      "sha256": "c38a3674fc905f16df601f471389006209ef700feb3442b9f163d32952fe9cd9"
+    },
+    {
+      "bytes": 108383,
+      "path": "raw_acquisition/prices/yahoo_chart/Thailand/SEC-9bdf675a5fb15bb32638cf1a.csv",
+      "sha256": "9486c4a2b4c87e626e93f49842a30d6041d4e0566c1a92328a570ecc85ab76d6"
+    },
+    {
+      "bytes": 140063,
+      "path": "raw_acquisition/prices/yahoo_chart/Thailand/SEC-a0570a172c827faf4956cbdf.csv",
+      "sha256": "a2a1bec901a25be004ee0d463360431892d268738eb13c7e00a0392320e51704"
+    },
+    {
+      "bytes": 152410,
+      "path": "raw_acquisition/prices/yahoo_chart/Thailand/SEC-a197dfc4960ef8abfcade4d6.csv",
+      "sha256": "3cad6830d683915ec8efa065c13794dec66176def334beeb376007f7cc1c690f"
+    },
+    {
+      "bytes": 114370,
+      "path": "raw_acquisition/prices/yahoo_chart/Thailand/SEC-a228e8599b75f97e568a02f4.csv",
+      "sha256": "29e62e3486a56e1ce3bdf7005c039c35791a2ca8dad4fdb1297ed650afb6da89"
+    },
+    {
+      "bytes": 87689,
+      "path": "raw_acquisition/prices/yahoo_chart/Thailand/SEC-a64e05c74e3337a1a1704079.csv",
+      "sha256": "d23d710c112ee219b5a5c23a758ce61e149dbd63fc1e7a2b54c027899be92005"
+    },
+    {
+      "bytes": 67426,
+      "path": "raw_acquisition/prices/yahoo_chart/Thailand/SEC-a6e2fb0f72c7ab6ba0a455e9.csv",
+      "sha256": "d9a53c702cd6a73b1bec091d25512133eeeb71fbabb30319c6d1e79eb0631be3"
+    },
+    {
+      "bytes": 121378,
+      "path": "raw_acquisition/prices/yahoo_chart/Thailand/SEC-ab8b12a6fe53a16700ff38c7.csv",
+      "sha256": "9d2cd6a34f68be38e39751903bcb93cd80b5332600900ed1adda528a2ed4f6fd"
+    },
+    {
+      "bytes": 142973,
+      "path": "raw_acquisition/prices/yahoo_chart/Thailand/SEC-ad6b83483b33ee68b07d86fe.csv",
+      "sha256": "d7d020ccbd1352d0c163e75d3451c4855c39c15c218b70f1d34f1c5a41a3cc33"
+    },
+    {
+      "bytes": 85410,
+      "path": "raw_acquisition/prices/yahoo_chart/Thailand/SEC-ae2e360957f1ca1c53b4e452.csv",
+      "sha256": "9b532ade1df09cd4cfefa0c20771bc24fd73547a3859842e6c5a8fae332da919"
+    },
+    {
+      "bytes": 108691,
+      "path": "raw_acquisition/prices/yahoo_chart/Thailand/SEC-b81347c507dd9ba46f2dd18e.csv",
+      "sha256": "24ff9d07fcea50cf5836c32de5ae11f32085b55b2141c9176bfcb39dc549e50a"
+    },
+    {
+      "bytes": 84684,
+      "path": "raw_acquisition/prices/yahoo_chart/Thailand/SEC-ba828e8e9c36c9242150aa28.csv",
+      "sha256": "ae4a0ad48b7152f7cca15d0230bfe40178cc9740a764293f335921030ec4c6a6"
+    },
+    {
+      "bytes": 115455,
+      "path": "raw_acquisition/prices/yahoo_chart/Thailand/SEC-bab1d27f00d53f6b69627e4a.csv",
+      "sha256": "96a30a011a0e97f0c07858fa2db4a12b1e50bf46e2f87009bc827c7c9171e9f0"
+    },
+    {
+      "bytes": 108451,
+      "path": "raw_acquisition/prices/yahoo_chart/Thailand/SEC-bc6ac642d5842308472242ca.csv",
+      "sha256": "2e9c584a3519fa56a525624933ef60de2792c0bb74d1ce66215b6f35e954505b"
+    },
+    {
+      "bytes": 86867,
+      "path": "raw_acquisition/prices/yahoo_chart/Thailand/SEC-bda2389daac2528f0b3a9e88.csv",
+      "sha256": "ea62f392fd6b1bcf0dea7b9d75cfb468c33489a9a641744c3ee71565f600ed63"
+    },
+    {
+      "bytes": 84446,
+      "path": "raw_acquisition/prices/yahoo_chart/Thailand/SEC-bf7ef9ab30ccf32b1f18e9f8.csv",
+      "sha256": "c1b77dd1ac5c2eb819d769c701464945585a81d228981f0da487462c51b00472"
+    },
+    {
+      "bytes": 142512,
+      "path": "raw_acquisition/prices/yahoo_chart/Thailand/SEC-ca76e72f73f961c9c2c8c02b.csv",
+      "sha256": "83135550420a082fc9e283ea381f23ea3899938cc20a5bbf8aeaa70a64f3f2a0"
+    },
+    {
+      "bytes": 86667,
+      "path": "raw_acquisition/prices/yahoo_chart/Thailand/SEC-cb28a5d44a01cffc69df5b4a.csv",
+      "sha256": "793651ea5f055b74173527b28b767db30960f024f0345eab6ca4c20fc74e270c"
+    },
+    {
+      "bytes": 98046,
+      "path": "raw_acquisition/prices/yahoo_chart/Thailand/SEC-cedec3398d13005057740832.csv",
+      "sha256": "6e4cc6f9049beb7017bb7bbff9b1b142ef5dad9f96faa1f7760658cefabb4334"
+    },
+    {
+      "bytes": 120280,
+      "path": "raw_acquisition/prices/yahoo_chart/Thailand/SEC-d100df749ed6343058cf43fe.csv",
+      "sha256": "a457b3abdb2072769d7c95b427f840be103d6f1192009418b9b3ff536d641543"
+    },
+    {
+      "bytes": 107016,
+      "path": "raw_acquisition/prices/yahoo_chart/Thailand/SEC-d834c972ddbf4d7e484b858f.csv",
+      "sha256": "f69f39e8819ddf2e8588c6a7cdb622704a8ea2926fa7b56e5a05944b707414e5"
+    },
+    {
+      "bytes": 122166,
+      "path": "raw_acquisition/prices/yahoo_chart/Thailand/SEC-ddad7e1548daffd502e5edca.csv",
+      "sha256": "6d8e72809953b017364f4dddd93802aafb754dc99a669b0e9239ec9e227147f9"
+    },
+    {
+      "bytes": 84423,
+      "path": "raw_acquisition/prices/yahoo_chart/Thailand/SEC-df0a760aff5678f57c6c515b.csv",
+      "sha256": "7227fbd25473b1da42332454623b7733dd8db6350146ab64538bbf6172f00e0e"
+    },
+    {
+      "bytes": 140139,
+      "path": "raw_acquisition/prices/yahoo_chart/Thailand/SEC-e6b153027dd1058fe5fe9bf6.csv",
+      "sha256": "67f18ea47721b29328e345732734d3349550f8e9ff49d148fa5ff2dde9dc6d9b"
+    },
+    {
+      "bytes": 86111,
+      "path": "raw_acquisition/prices/yahoo_chart/Thailand/SEC-e78eb782e89961ae50855fe5.csv",
+      "sha256": "817a91eadf153892ddec55a229545355bf2219e907bcec6327f40597ae593ace"
+    },
+    {
+      "bytes": 153928,
+      "path": "raw_acquisition/prices/yahoo_chart/Thailand/SEC-f1bfd9aa2a4209f1faeb1e4f.csv",
+      "sha256": "b5b94ed1fd7bf961c02cba8e5bd17e381fb61e69e9e3d2131ae77d3d42d557f5"
+    },
+    {
+      "bytes": 86086,
+      "path": "raw_acquisition/prices/yahoo_chart/Thailand/SEC-f3766b6a56b0db2ad836b0bc.csv",
+      "sha256": "dd5c8aa6319ca3df995ba25669fbec4b450653805166c0d217117c477a98e239"
+    },
+    {
+      "bytes": 153466,
+      "path": "raw_acquisition/prices/yahoo_chart/Thailand/SEC-f5326b9cb591852999a06a84.csv",
+      "sha256": "edbe5cc878e28c78460af572b6ac3ca25b51e92c84459da1167c861fbf12733e"
+    },
+    {
+      "bytes": 108436,
+      "path": "raw_acquisition/prices/yahoo_chart/Thailand/SEC-f66dc582af244a57d62882b5.csv",
+      "sha256": "77a694be7158c3d7e8e71f8cc1479c4220a669cbf1c205ea5063516682d32275"
+    },
+    {
+      "bytes": 141658,
+      "path": "raw_acquisition/prices/yahoo_chart/Thailand/SEC-f9657216299779312a065635.csv",
+      "sha256": "8b01b813b3282d1d0c66030480b2015ac4df7ff50436ce300f02535f2cd66de4"
+    },
+    {
+      "bytes": 85625,
+      "path": "raw_acquisition/prices/yahoo_chart/Thailand/SEC-f9b16e519605b12ba5a3918d.csv",
+      "sha256": "bc6eba6e8f7538581cc8bc9f62b744309fdf5f87fd4f4482b77e5b644cd77e91"
+    },
+    {
+      "bytes": 146603,
+      "path": "raw_acquisition/prices/yahoo_chart/Vietnam/SEC-0029721e6acfc2a850af9e04.csv",
+      "sha256": "ba5b4fc4c471e7627f247270d1e2cb3df5b2025f5c693f1b014e0d91d2d36cf8"
+    },
+    {
+      "bytes": 119143,
+      "path": "raw_acquisition/prices/yahoo_chart/Vietnam/SEC-02584df6d574e75e2446413a.csv",
+      "sha256": "e7844c53f49a6d90b8841db3742fdc37fc4e32e0aa8f5783b903ba42e654b8aa"
+    },
+    {
+      "bytes": 101783,
+      "path": "raw_acquisition/prices/yahoo_chart/Vietnam/SEC-134bf7fffe1e027414a5a4fd.csv",
+      "sha256": "c8a70f4cf7c722ddd417f4fd67731a547d3496538b6e21c678e3f271fb74e1ad"
+    },
+    {
+      "bytes": 126798,
+      "path": "raw_acquisition/prices/yahoo_chart/Vietnam/SEC-1b41cf9f6dc7877217a25814.csv",
+      "sha256": "168fdddfd7904ca530b001dcff30c4a5be8ada1c89073f5c098b9bb5bf29dbeb"
+    },
+    {
+      "bytes": 102169,
+      "path": "raw_acquisition/prices/yahoo_chart/Vietnam/SEC-1fcb2e93095969314448c790.csv",
+      "sha256": "198be3bb010a831a01136ed93708ad325df3a80314ad05bb9cc3cece285e3b25"
+    },
+    {
+      "bytes": 128154,
+      "path": "raw_acquisition/prices/yahoo_chart/Vietnam/SEC-2125388db5aa53dd5b65454b.csv",
+      "sha256": "abe40d999297febb6b3b4fbd2609f42d1d622f7b6a45b8941f7e49fbd7c8992a"
+    },
+    {
+      "bytes": 140588,
+      "path": "raw_acquisition/prices/yahoo_chart/Vietnam/SEC-235f5a66b3e4c26bb30a87c0.csv",
+      "sha256": "d41eb27aedbb46a38a1457b08e144f13c98c06107ddcd553767a87d579ccf6f3"
+    },
+    {
+      "bytes": 145324,
+      "path": "raw_acquisition/prices/yahoo_chart/Vietnam/SEC-353be8531bfb1f8d905aa74f.csv",
+      "sha256": "5ca73b79b6b1f7c9fa98f65e80c08a9e575e5f96237e8ec32d7783c15284f2cb"
+    },
+    {
+      "bytes": 145577,
+      "path": "raw_acquisition/prices/yahoo_chart/Vietnam/SEC-38bbcd138a2e4192715f775b.csv",
+      "sha256": "910b418475f8abc226441d1431b6e0eaa9d00971c9e16c053ea1ca95400a12f0"
+    },
+    {
+      "bytes": 97400,
+      "path": "raw_acquisition/prices/yahoo_chart/Vietnam/SEC-3954c563bf2b071168b18b7e.csv",
+      "sha256": "0d968ed176d0ab4d7b8bd8dbac019a9acf64ce3cb0792431db0291aa60de46c0"
+    },
+    {
+      "bytes": 138127,
+      "path": "raw_acquisition/prices/yahoo_chart/Vietnam/SEC-3a51048b46c8a5313b7a99d9.csv",
+      "sha256": "c68c635f2b7b5b864b0588fcea9c99789711e09f472a642c0c4e1086d4905643"
+    },
+    {
+      "bytes": 116989,
+      "path": "raw_acquisition/prices/yahoo_chart/Vietnam/SEC-3c2738731259d2d5afb1ecc2.csv",
+      "sha256": "449ea8f7b72cc0e79a4527a784bd7a5ffbb1cb6ec3e782c5544a9c5829ba572b"
+    },
+    {
+      "bytes": 141233,
+      "path": "raw_acquisition/prices/yahoo_chart/Vietnam/SEC-3c3ab79020a675016bd4a6ab.csv",
+      "sha256": "21a0f068acdd8e7be9c38cacc7c405af08a597dab99db25e4f852e96a1414136"
+    },
+    {
+      "bytes": 126584,
+      "path": "raw_acquisition/prices/yahoo_chart/Vietnam/SEC-42fa24dec73815144d99f861.csv",
+      "sha256": "34658ac6a669b506685eee371180ab817722a9a966cc669a33b3896558c10e18"
+    },
+    {
+      "bytes": 93851,
+      "path": "raw_acquisition/prices/yahoo_chart/Vietnam/SEC-4bf70a40ed7534a85566874e.csv",
+      "sha256": "703a440a3795e32cbd9d6183d313dfe7e4bc6edd69fe465b985055a86af14f8c"
+    },
+    {
+      "bytes": 116058,
+      "path": "raw_acquisition/prices/yahoo_chart/Vietnam/SEC-51aabb8cc917eb36f8a5061f.csv",
+      "sha256": "9382e69d14e48a1c07f098ba4e742eb99ed9a28ef77a979341b44acb762c8834"
+    },
+    {
+      "bytes": 141883,
+      "path": "raw_acquisition/prices/yahoo_chart/Vietnam/SEC-58cecbcd0a7b99a913b6b78f.csv",
+      "sha256": "6514946875618504d9628b2074556da5c5a39281f1974547fa03affd194c35bf"
+    },
+    {
+      "bytes": 101471,
+      "path": "raw_acquisition/prices/yahoo_chart/Vietnam/SEC-5b992556081e4e57c6e18458.csv",
+      "sha256": "e55f89197263d58cafbbbd66bc571edb326d215530cfa404a4f5a5ca5174ffa4"
+    },
+    {
+      "bytes": 133167,
+      "path": "raw_acquisition/prices/yahoo_chart/Vietnam/SEC-607a315577486c298478344b.csv",
+      "sha256": "85d77a13d18bb62d81bde0b7eedeaf87811492d4be4a12900c2d151850726986"
+    },
+    {
+      "bytes": 145131,
+      "path": "raw_acquisition/prices/yahoo_chart/Vietnam/SEC-637cefd62e10b303b46480ac.csv",
+      "sha256": "c1cf1209dc7ace4f69c1eb962f6772fdd26dbfb8d615272857d2c241a775b872"
+    },
+    {
+      "bytes": 139868,
+      "path": "raw_acquisition/prices/yahoo_chart/Vietnam/SEC-6535acccb0d84938befb332b.csv",
+      "sha256": "a9d32bf4ebab390feeed00b55e22f7e624c12cc7407508a808c5f0763d32ee52"
+    },
+    {
+      "bytes": 138109,
+      "path": "raw_acquisition/prices/yahoo_chart/Vietnam/SEC-73499400e0c5f104ec7fd651.csv",
+      "sha256": "08f4372ffaa0698a32a2bdedf2adf4e3c6bc087e047ac8e4ef182a9bde743284"
+    },
+    {
+      "bytes": 106226,
+      "path": "raw_acquisition/prices/yahoo_chart/Vietnam/SEC-7c92d00f915f900f415b0009.csv",
+      "sha256": "c6fc36d27bc3973c38b0d3ef0b70f8886e3d6765adb14759a5c5a0c5079c9dba"
+    },
+    {
+      "bytes": 138779,
+      "path": "raw_acquisition/prices/yahoo_chart/Vietnam/SEC-83dddebbe6138a4e28e13e19.csv",
+      "sha256": "e5e779529bded7abfa9b994d96db39946fff6059d5ee2884f8a3bab3104e9156"
+    },
+    {
+      "bytes": 145268,
+      "path": "raw_acquisition/prices/yahoo_chart/Vietnam/SEC-85094b3612e7e27391259058.csv",
+      "sha256": "f358ab7be548b510f5e96a7b327e89c2395744989be885e6aba698a28f2ee728"
+    },
+    {
+      "bytes": 142517,
+      "path": "raw_acquisition/prices/yahoo_chart/Vietnam/SEC-856b4c1efdcdf40dbda896c3.csv",
+      "sha256": "36f7eba7d5b7177203bd16cb8b2c85a50b96fa990efa719ff5afcf16d8a6322e"
+    },
+    {
+      "bytes": 146818,
+      "path": "raw_acquisition/prices/yahoo_chart/Vietnam/SEC-8802f91a8ef1fa560b416910.csv",
+      "sha256": "c0e62c961cf4bf9fb246b3d0c6a5f7c6cd09a609a89bc547a1af4dc8906a5012"
+    },
+    {
+      "bytes": 91158,
+      "path": "raw_acquisition/prices/yahoo_chart/Vietnam/SEC-8a396eff117225ee29826a98.csv",
+      "sha256": "901c7b45b17e42601f617fa359f6d0da4ea55562a84872b17df871d9af2ff570"
+    },
+    {
+      "bytes": 101617,
+      "path": "raw_acquisition/prices/yahoo_chart/Vietnam/SEC-8b0718c77997f8886ac3081e.csv",
+      "sha256": "326cb3ef6731cf38cf4a951727e73ea65bb5504b5e53e89de050e2984f737167"
+    },
+    {
+      "bytes": 142087,
+      "path": "raw_acquisition/prices/yahoo_chart/Vietnam/SEC-8d870aad62b5aa0e142b46f6.csv",
+      "sha256": "7b9c3c9d362d337170ef47da1fd20280dc6b96f74f4a5903737374ee49c1a674"
+    },
+    {
+      "bytes": 103611,
+      "path": "raw_acquisition/prices/yahoo_chart/Vietnam/SEC-925cc5c3e1a235a38a69e978.csv",
+      "sha256": "b579431864c6e20e2746f8fbc42a7695b598d8f4051f0c9cfcf0fe9406fd9bc5"
+    },
+    {
+      "bytes": 143826,
+      "path": "raw_acquisition/prices/yahoo_chart/Vietnam/SEC-9624e1ce3c51d531839c677e.csv",
+      "sha256": "1337133c55539f8af361eadaaa62651536a5d0bbafd719fef16f76c55283fc9a"
+    },
+    {
+      "bytes": 100897,
+      "path": "raw_acquisition/prices/yahoo_chart/Vietnam/SEC-a52e53bdfdd12692e0b09103.csv",
+      "sha256": "a44f25cc6c13afefabaa8fdfa8857c5cacce494acea895b525e0122c2bbdcdb4"
+    },
+    {
+      "bytes": 94458,
+      "path": "raw_acquisition/prices/yahoo_chart/Vietnam/SEC-a5da541489365294476966d3.csv",
+      "sha256": "6983f922323dc29833e3bfffe546b53397b46cfbb608c173753723bdeb91f6dc"
+    },
+    {
+      "bytes": 103269,
+      "path": "raw_acquisition/prices/yahoo_chart/Vietnam/SEC-a61565b741f5b3cb41cc1a4d.csv",
+      "sha256": "b3ee3989dc7dfa3df1b53024a382744a5dc78b30aacb3b70f218714bed0c3df2"
+    },
+    {
+      "bytes": 131491,
+      "path": "raw_acquisition/prices/yahoo_chart/Vietnam/SEC-abb819e2fdb4c2b7e81cec61.csv",
+      "sha256": "ef9d24b9ed738f0fd4ce2e8423539d3511956cd2e636e7359929fc06bba9b688"
+    },
+    {
+      "bytes": 138900,
+      "path": "raw_acquisition/prices/yahoo_chart/Vietnam/SEC-ac12b2ee801890cbc3316b9e.csv",
+      "sha256": "4cb81cecc797e36f462a8662f5438541c83646b06631ef56f39d32cd0399dd71"
+    },
+    {
+      "bytes": 101326,
+      "path": "raw_acquisition/prices/yahoo_chart/Vietnam/SEC-b10cef4e8b7b7b616e70d454.csv",
+      "sha256": "3baf71a1ae1fb86f3bb173978198fb19e1b27a991804c2b870fdd204c785e56f"
+    },
+    {
+      "bytes": 101933,
+      "path": "raw_acquisition/prices/yahoo_chart/Vietnam/SEC-b3e938aa48d213d9f46df666.csv",
+      "sha256": "0b7b2bd118625d9e6a4431cd30effafd66d01f5ad3fd41c20cbbbac3f7bf0ba4"
+    },
+    {
+      "bytes": 136599,
+      "path": "raw_acquisition/prices/yahoo_chart/Vietnam/SEC-bc61a842a351259bd8d4c244.csv",
+      "sha256": "f93a98de6243551f76914b778e7ac239c069c9625cbf2baaee075e78d716d772"
+    },
+    {
+      "bytes": 114834,
+      "path": "raw_acquisition/prices/yahoo_chart/Vietnam/SEC-bcc387d8ba045979fe3a8bd1.csv",
+      "sha256": "03a3dfc4e7e110f628f5168af8e53edcf61fa38c7b4c2fa9a440419229b3cc23"
+    },
+    {
+      "bytes": 94417,
+      "path": "raw_acquisition/prices/yahoo_chart/Vietnam/SEC-bfe87a5506b839971960741f.csv",
+      "sha256": "1db76797a8efbabadcd0444ac9106a3a3e7155c9e092e94a051d7fa5d6a50399"
+    },
+    {
+      "bytes": 122711,
+      "path": "raw_acquisition/prices/yahoo_chart/Vietnam/SEC-c1846a5d7a3b0e4ea8a2158a.csv",
+      "sha256": "cd5fff70db38b960474214b75ad481bbf1b166f086944b12ddac367e45de34b0"
+    },
+    {
+      "bytes": 122299,
+      "path": "raw_acquisition/prices/yahoo_chart/Vietnam/SEC-c277b3bcb02195972945c1da.csv",
+      "sha256": "f5e2d7106f7272c69a7a2eb30bfe35868e451a1a51855f93ccbe8b17bd6c0293"
+    },
+    {
+      "bytes": 105724,
+      "path": "raw_acquisition/prices/yahoo_chart/Vietnam/SEC-caa74bc795b65d0337c7f715.csv",
+      "sha256": "6b310e63a1bccb2d511e7687cd02af521f88ea96bfd7fcb729beb328a52800eb"
+    },
+    {
+      "bytes": 102648,
+      "path": "raw_acquisition/prices/yahoo_chart/Vietnam/SEC-d0d4128e08dc16571514f410.csv",
+      "sha256": "41a4ee8168032b5b51d62bc7de3737da8143010270b277b0da52ee2b075f427a"
+    },
+    {
+      "bytes": 132914,
+      "path": "raw_acquisition/prices/yahoo_chart/Vietnam/SEC-d1ad842586beb88e24ae8b49.csv",
+      "sha256": "1a951cb3f2b4315e8f553ad0617712816053548a9c981aa2e1815fae6a79aa2e"
+    },
+    {
+      "bytes": 134739,
+      "path": "raw_acquisition/prices/yahoo_chart/Vietnam/SEC-d38216905af938403e13de46.csv",
+      "sha256": "ab5d4f5c4a3c3a31d2184047b31bdc0478e6615bacbcdfcf43b9e5c73c01a3c7"
+    },
+    {
+      "bytes": 102168,
+      "path": "raw_acquisition/prices/yahoo_chart/Vietnam/SEC-de6e5b0b2e4f5d8589d56297.csv",
+      "sha256": "da3503e5c729e038e2e7c6f8b8bc4f13a3a833f969d89402421266c8a938979a"
+    },
+    {
+      "bytes": 128212,
+      "path": "raw_acquisition/prices/yahoo_chart/Vietnam/SEC-e512063209e2a2a8f0e008d0.csv",
+      "sha256": "310b92ac3f47cc43e0a02b6811abcc39c44878f26c1bc43f827f23f3fbdc3572"
+    },
+    {
+      "bytes": 100510,
+      "path": "raw_acquisition/prices/yahoo_chart/Vietnam/SEC-e5ad215fd5436b8d417229df.csv",
+      "sha256": "4ef4211329757c33fd49b56cf4737e6135b7ce60813b1dd615590023305ecac4"
+    },
+    {
+      "bytes": 3528,
+      "path": "raw_acquisition/prices/yahoo_chart/Vietnam/SEC-f44071c501b6d629003ac9eb.csv",
+      "sha256": "52d7c8bce4e4b37f8b8009d606ef25af595d94fccd037bb5a8c490cc976953e1"
+    },
+    {
+      "bytes": 111912,
+      "path": "raw_acquisition/prices/yahoo_chart/Vietnam/SEC-f5870dfbf6452d24e1e09a03.csv",
+      "sha256": "1418fe4304618e579397acb9ef7240ca53cf872e2175cc6d065c82feb2e69072"
+    },
+    {
+      "bytes": 100476,
+      "path": "raw_acquisition/prices/yahoo_chart/Vietnam/SEC-f7c28190edb5eed77e1abb22.csv",
+      "sha256": "923fd121a1821c6db96cb514bf872c92bc14c112c2489235e5866dfa73d4c230"
+    },
+    {
+      "bytes": 144077,
+      "path": "raw_acquisition/prices/yahoo_chart/Vietnam/SEC-faa69b44571f699c5fac5338.csv",
+      "sha256": "7a262e7d4e95862d589f1fcc36f29d480ee06f405d16063d96ed258da1875579"
+    },
+    {
+      "bytes": 102469,
+      "path": "raw_acquisition/prices/yahoo_chart/Vietnam/SEC-fae396e84ab5ad0a7244a623.csv",
+      "sha256": "43d7e3b2ada9ade64b2bd7037ded52cb433c4eaf62ea7ad784959bf736ff5b3b"
+    },
+    {
+      "bytes": 136273,
+      "path": "raw_acquisition/prices/yahoo_chart/Vietnam/SEC-fe867b4855db61a2eb900a30.csv",
+      "sha256": "9bae80ffff98e3fe70c0e5abea1564c40b15bae4c21d3048d6c52aa48f17eb09"
+    },
+    {
+      "bytes": 85553,
+      "path": "raw_acquisition/prices/YAHOO_PRICE_ACQUISITION_V6.csv",
+      "sha256": "dd227918fb22c3c15bd903014e1944695ca1bee6412457cfaad73e398d040940"
+    },
+    {
+      "bytes": 187843,
+      "path": "raw_acquisition/prices/YAHOO_PRICE_ACQUISITION_V6.json",
+      "sha256": "b3f2a68b3c2adb100b8c64c774e709ba34ff1ebec36cb1267ad3d2669b37f404"
+    },
+    {
+      "bytes": 977,
+      "path": "README_V6.md",
+      "sha256": "ac68f8ca4dbde00996e29d8814064ba25427ed97f2261395b1365defa6c5a411"
+    },
+    {
+      "bytes": 688,
+      "path": "REPRODUCIBILITY_REPORT_V6.md",
+      "sha256": "65faa5805cc203db8167f2549c6325751a219c6c49a21c9d32f0d20e1e2c79e5"
+    },
+    {
+      "bytes": 6034372,
+      "path": "SECONDARY_DISCOVERY_CANDIDATES_V6.csv",
+      "sha256": "be6a281a4bbdfb8ddf2e2074d11e36994124fa6f99a830116b2f90a84e3b0127"
+    },
+    {
+      "bytes": 63453,
+      "path": "SECURITY_PRICE_READINESS_V6.csv",
+      "sha256": "8a65eac77f7e7545b5454bc4687f0807c479f480ae1a8388e19ee313735ee57a"
+    },
+    {
+      "bytes": 151636,
+      "path": "V6_FINAL_ACQUISITION_REQUIREMENTS.csv",
+      "sha256": "06b896dfc02b632a4a3c5dc0b96e79a9e4c80f31bc16ec964699c6c1588d4ce1"
+    },
+    {
+      "bytes": 11157,
+      "path": "V6_FULL_RESULTS_REPORT.md",
+      "sha256": "814309b9eca58ca0ade7f0f3887b75841b06fc5f44c9069b0b2d9d7d00993a8e"
+    },
+    {
+      "bytes": 5191,
+      "path": "V6_INPUT_PROVENANCE_AUDIT.csv",
+      "sha256": "80be52f3891dc3bbacdb61366d8eeee59beaed0453b668936c620b15f7a504e2"
+    },
+    {
+      "bytes": 3093,
+      "path": "V6_INPUT_PROVENANCE_REPORT.md",
+      "sha256": "db593b2a52c5c6ef24463937e96fda710cc95a95a8a801b7fc9d6ef30bdb54af"
+    },
+    {
+      "bytes": 1682,
+      "path": "V6_READINESS_GATES.json",
+      "sha256": "6f1040abf7493eade14686d288cd275dbb8c43a40be081501ad85c4ba71f318b"
+    },
+    {
+      "bytes": 979,
+      "path": "V6_VALIDATION_REPORT.md",
+      "sha256": "a50a4e5f8e2e9366a424f84606ef616a2cd271982de4a2fa21bf928f34f338a0"
+    },
+    {
+      "bytes": 13298,
+      "path": "VN_PRICE_EXPANSION_AUDIT_V6.csv",
+      "sha256": "0c24c01327838d99544362755589805fd8baa432e79e9bedefe020c5d09c86c4"
+    }
+  ],
+  "conditional_recovery_outputs_created": false,
+  "deterministic_replay": "PASS",
+  "frozen_at_utc": "2026-08-24T00:00:00+00:00",
+  "gates": {
+    "EVENT_RECALL_AUDIT_READY": "FALSE",
+    "FULL_FOUR_MARKET_EVENT_CENSUS_READY": "FALSE",
+    "FULL_FOUR_MARKET_PRICE_SCOPE_READY": "PASS_WITH_WARNINGS",
+    "FULL_PRICE_COVERAGE_CLASS": "NEAR_FULL",
+    "PAPER_EMPIRICAL_CORE_READY": "FALSE",
+    "PRICE_LAYER_ID_READY": "TRUE",
+    "PRICE_LAYER_MY_READY": "TRUE",
+    "PRICE_LAYER_TH_READY": "PASS_WITH_WARNINGS",
+    "PRICE_LAYER_VN_READY": "TRUE",
+    "PRIMARY_RECOVERY_SAMPLE_ADEQUATE": "FALSE",
+    "RECOVERY_ANALYSIS_READY": "NOT_RUN",
+    "RECOVERY_EVENT_ONTOLOGY_READY": "TRUE",
+    "RECOVERY_RESTART_ALLOWED": "FALSE"
+  },
+  "schema": "ASEAN_EVENT_RECOVERY_V6_MANIFEST_1.0",
+  "strict_universe": {
+    "Indonesia": 59,
+    "Malaysia": 43,
+    "Thailand": 84,
+    "Vietnam": 62,
+    "total": 248
+  },
+  "target_period": {
+    "end": "2026-06-01",
+    "start": "2021-01-01"
+  },
+  "version": "6.0.0"
+}

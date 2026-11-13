@@ -1,0 +1,3 @@
+# Reference-price policy A2
+
+The conceptual definition is unchanged: last valid analysis close strictly before the effective session. A missing immediately-preceding observation no longer discards an event; the last UNCONTAMINATED close within a frozen lookback is used and its staleness recorded. Primary maximum lookback: **5 sessions**; strict-cohort sensitivity: **<= 1 session**; references aged 2-5 sessions: 0 events (separately reported). If no valid close exists within the bound the event FAILS CLOSED. Interpolation, future prices, and post-event backfill are forbidden, and no price movement influenced any reference choice. Per-event staleness appears in P2_REFERENCE_PRICE_RESCUE.csv.

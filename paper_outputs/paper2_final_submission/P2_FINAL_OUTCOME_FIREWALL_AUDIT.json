@@ -1,0 +1,10 @@
+{
+  "observability_selection_only": true,
+  "outcome_files_present_before_authorization": [],
+  "outcome_n_at_authorization": 0,
+  "outcome_n_at_universe_freeze": 0,
+  "post_event_price_values_read_for_universe_selection": false,
+  "schema": "P2_FINAL_OUTCOME_FIREWALL_AUDIT_1.0",
+  "status": "PASS",
+  "universe_selection_outcome_driven": false
+}

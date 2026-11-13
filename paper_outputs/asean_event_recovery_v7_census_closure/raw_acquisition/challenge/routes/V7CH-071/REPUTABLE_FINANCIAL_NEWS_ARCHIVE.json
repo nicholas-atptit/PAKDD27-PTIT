@@ -1,0 +1,176 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:45:20.538153+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-071",
+  "http_status": "NOT_APPLICABLE_LOCAL_FROZEN_SOURCE",
+  "provider": "FROZEN_REPOSITORY_V1_3_AND_V1_6",
+  "query": "security_id=SEC-3e8e27536a827f6d464bed63;year=2026",
+  "result_count": 23,
+  "results": [
+    {
+      "description": "DISASTER",
+      "published_at": "2026-01-13T12:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "URL_METADATA_KEYWORD_RULE",
+      "url": "https://www.jacarandafm.com/news/news/ff-plus-wants-state-disaster-declaration-contain-fmd/"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T12:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.irishtimes.com/politics/2026/01/13/housing-pressures-ff-unrest-and-a-tricky-meeting-with-trump-in-prospect-as-dail-returns/"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T12:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.irishtimes.com/politics/2026/01/13/housing-pressures-ff-unrest-and-a-tricky-meeting-with-trump-in-prospect-as-dail-returns/"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T12:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.irishtimes.com/politics/2026/01/13/housing-pressures-ff-unrest-and-a-tricky-meeting-with-trump-in-prospect-as-dail-returns/"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T12:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.irishtimes.com/politics/2026/01/13/housing-pressures-ff-unrest-and-a-tricky-meeting-with-trump-in-prospect-as-dail-returns/"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T12:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.irishtimes.com/politics/2026/01/13/housing-pressures-ff-unrest-and-a-tricky-meeting-with-trump-in-prospect-as-dail-returns/"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T12:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.irishtimes.com/politics/2026/01/13/housing-pressures-ff-unrest-and-a-tricky-meeting-with-trump-in-prospect-as-dail-returns/"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T12:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.irishtimes.com/politics/2026/01/13/housing-pressures-ff-unrest-and-a-tricky-meeting-with-trump-in-prospect-as-dail-returns/"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T12:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.irishtimes.com/politics/2026/01/13/housing-pressures-ff-unrest-and-a-tricky-meeting-with-trump-in-prospect-as-dail-returns/"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T12:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.irishtimes.com/politics/2026/01/13/housing-pressures-ff-unrest-and-a-tricky-meeting-with-trump-in-prospect-as-dail-returns/"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T12:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.irishtimes.com/politics/2026/01/13/housing-pressures-ff-unrest-and-a-tricky-meeting-with-trump-in-prospect-as-dail-returns/"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T12:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.irishtimes.com/politics/2026/01/13/housing-pressures-ff-unrest-and-a-tricky-meeting-with-trump-in-prospect-as-dail-returns/"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T12:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.irishtimes.com/politics/2026/01/13/housing-pressures-ff-unrest-and-a-tricky-meeting-with-trump-in-prospect-as-dail-returns/"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T12:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.irishtimes.com/politics/2026/01/13/housing-pressures-ff-unrest-and-a-tricky-meeting-with-trump-in-prospect-as-dail-returns/"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T12:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.irishtimes.com/politics/2026/01/13/housing-pressures-ff-unrest-and-a-tricky-meeting-with-trump-in-prospect-as-dail-returns/"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T13:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.con-telegraph.ie/2026/01/13/ff-official-hits-back-at-claims-party-in-mayo-county-town-lacks-direction/"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T13:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.con-telegraph.ie/2026/01/13/ff-official-hits-back-at-claims-party-in-mayo-county-town-lacks-direction/"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T13:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.con-telegraph.ie/2026/01/13/ff-official-hits-back-at-claims-party-in-mayo-county-town-lacks-direction/"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T13:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.con-telegraph.ie/2026/01/13/ff-official-hits-back-at-claims-party-in-mayo-county-town-lacks-direction/"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T13:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.con-telegraph.ie/2026/01/13/ff-official-hits-back-at-claims-party-in-mayo-county-town-lacks-direction/"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T13:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.con-telegraph.ie/2026/01/13/ff-official-hits-back-at-claims-party-in-mayo-county-town-lacks-direction/"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T12:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.eltiempo.com/podcast/el-cafe-de-hoy/lucha-contra-el-narcotrafico-ff-mm-reconocen-que-no-se-estan-cumpliendo-las-metas-3547654"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T12:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.eltiempo.com/podcast/el-cafe-de-hoy/lucha-contra-el-narcotrafico-ff-mm-reconocen-que-no-se-estan-cumpliendo-las-metas-3547654"
+    }
+  ],
+  "route": "REPUTABLE_FINANCIAL_NEWS_ARCHIVE",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

@@ -1,0 +1,549 @@
+{
+  "access_control_bypass_used": false,
+  "acquisition_method": "OFFICIAL_IDX_CANONICAL_MIRROR_EXACT_GAP_QUERY",
+  "archive_pages_inspected": 1,
+  "attempt_timestamp": "2026-08-24T05:29:45.489209+00:00",
+  "closure_evidence": "NONTERMINAL_EXACT_GAP_ATTEMPT;NO_COMPLETE_ENUMERATION_EVIDENCE",
+  "date_range_observed_end": "2023-08-24",
+  "date_range_observed_start": "2023-01-01",
+  "final_url": "https://block.idx.id/primary/NewsAnnouncement/GetAllAnnouncement?keywords=JSMR&pageNumber=1&pageSize=1000&dateFrom=20230101&dateTo=20230824&lang=en",
+  "http_access_result": "HTTP_200",
+  "http_status": 200,
+  "market": "Indonesia",
+  "notes": "Old-window IDX response cannot establish full archive enumeration.",
+  "ontology_filter_applied": false,
+  "primary_status_after": "PARTIAL",
+  "primary_status_before": "PARTIAL",
+  "provider_declared_total": 11,
+  "records_retrieved": 11,
+  "request_error": "",
+  "request_params": {
+    "dateFrom": "20230101",
+    "dateTo": "20230824",
+    "keywords": "JSMR",
+    "lang": "en",
+    "pageNumber": 1,
+    "pageSize": 1000
+  },
+  "request_url": "https://block.idx.id/primary/NewsAnnouncement/GetAllAnnouncement",
+  "response_bytes": 31364,
+  "response_headers": {
+    "Age": "0",
+    "CF-RAY": "a2fff6178ba609e8-HKG",
+    "Cache-Control": "public, max-age=300",
+    "Connection": "keep-alive",
+    "Content-Encoding": "gzip",
+    "Content-Type": "application/json; charset=utf-8",
+    "Date": "Mon, 24 Aug 2026 05:29:47 GMT",
+    "Expires": "-1",
+    "Permissions-Policy": "geolocation=(), camera=(), microphone=()",
+    "Referrer-Policy": "strict-origin-when-cross-origin",
+    "Server": "cloudflare",
+    "Set-Cookie": "EGRUM_BTM=32b78951-5825-4fc2-8523-817e19288814#~#1.B.11||0; path=/; secure, __cf_bm=GFcfJ9RCa6lMW_TUh92rNxR7e4mzXMCCJ7Qh4pjLi1s-1787549387.4434888-1.0.1.1-cMz.LHsVaGf4KSmgmthV.rXnk3cuzywdFlQbp58Y.xLl8Sa3bjAKueAb9MwnsMPDEM3BoexW6.6IHtia96LWvuHx8ikuMGv9ajQEDie7SfVyow7eB_U4QPXjyO7rT4TC; HttpOnly; SameSite=None; Secure; Path=/; Domain=idx.id; Expires=Mon, 24 Aug 2026 05:59:47 GMT",
+    "Strict-Transport-Security": "max-age=63072000; includeSubDomains; preload, max-age=31536000; includeSubDomains; preload",
+    "Transfer-Encoding": "chunked",
+    "X-Cache": "MISS",
+    "X-Cache-Hits": "0",
+    "X-Content-Type-Options": "nosniff, nosniff",
+    "X-Frame-Options": "SAMEORIGIN, SAMEORIGIN",
+    "X-Permitted-Cross-Domain-Policies": "strict-origin-when-cross-origin;",
+    "X-Served-By": "app1",
+    "X-XSS-Protection": "0",
+    "cf-cache-status": "DYNAMIC"
+  },
+  "response_json": {
+    "ItemCount": 11,
+    "Items": [
+      {
+        "AnnouncementNo": "AB.HM.04.322",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/59a4edb732_637dc7dcc9.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230816_JSMR_Laporan Informasi dan Fakta Material_31372010.pdf",
+            "PDFFilename": "59a4edb732_637dc7dcc9.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/d7d8a08c65_42f225a081.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230816_JSMR_Laporan Informasi dan Fakta Material_31372010_lamp1.pdf",
+            "PDFFilename": "d7d8a08c65_42f225a081.pdf"
+          }
+        ],
+        "Code": "JSMR                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230816202607-AB.HM.04.322_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31372010-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31372010-0\",\"PDFFilename\":\"d7d8a08c65_42f225a081.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/d7d8a08c65_42f225a081.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230816_JSMR_Laporan Informasi dan Fakta Material_31372010_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31372010-0\",\"PDFFilename\":\"59a4edb732_637dc7dcc9.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/59a4edb732_637dc7dcc9.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230816_JSMR_Laporan Informasi dan Fakta Material_31372010.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-08-16T20:26:07",
+        "Title": "Material Information or Facts Report Significant Transaction"
+      },
+      {
+        "AnnouncementNo": "AB.KU09.01.321",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/b95da4d72e_e39c21fd5d.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230816_JSMR_Laporan Informasi dan Fakta Material_31371678.pdf",
+            "PDFFilename": "b95da4d72e_e39c21fd5d.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/4ff1de3175_81ef199696.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230816_JSMR_Laporan Informasi dan Fakta Material_31371678_lamp1.pdf",
+            "PDFFilename": "4ff1de3175_81ef199696.pdf"
+          }
+        ],
+        "Code": "JSMR                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230816083123-AB.KU09.01.321_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31371678-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31371678-0\",\"PDFFilename\":\"4ff1de3175_81ef199696.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/4ff1de3175_81ef199696.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230816_JSMR_Laporan Informasi dan Fakta Material_31371678_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31371678-0\",\"PDFFilename\":\"b95da4d72e_e39c21fd5d.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/b95da4d72e_e39c21fd5d.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230816_JSMR_Laporan Informasi dan Fakta Material_31371678.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-08-16T08:31:23",
+        "Title": "Material Information or Facts Report Buyback or Payment of  Bond(s) and Sukuk(s)"
+      },
+      {
+        "AnnouncementNo": "AB.HM.04.286",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/6cc520892d_df11f5e276.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230809_JSMR_Informasi Transaksi Afiliasi_31360142.pdf",
+            "PDFFilename": "6cc520892d_df11f5e276.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/a62f56fe8a_72147690a7.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230809_JSMR_Informasi Transaksi Afiliasi_31360142_lamp1.pdf",
+            "PDFFilename": "a62f56fe8a_72147690a7.pdf"
+          }
+        ],
+        "Code": "JSMR                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230809222338-AB.HM.04.286_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31360142-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31360142-0\",\"PDFFilename\":\"a62f56fe8a_72147690a7.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/a62f56fe8a_72147690a7.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230809_JSMR_Informasi Transaksi Afiliasi_31360142_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31360142-0\",\"PDFFilename\":\"6cc520892d_df11f5e276.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/6cc520892d_df11f5e276.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230809_JSMR_Informasi Transaksi Afiliasi_31360142.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-08-09T22:23:38",
+        "Title": "Submission of Affiliate/Conflict of Interest Transaction Information"
+      },
+      {
+        "AnnouncementNo": "AB.KU11.IDX-2023.008",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/65cb870687_279ccb3b9b.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230804_JSMR_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31358098.pdf",
+            "PDFFilename": "65cb870687_279ccb3b9b.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/0a36d2fbb5_13b285f101.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230804_JSMR_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31358098_lamp2.pdf",
+            "PDFFilename": "0a36d2fbb5_13b285f101.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/750fc233e4_639dc350db.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230804_JSMR_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31358098_lamp4.pdf",
+            "PDFFilename": "750fc233e4_639dc350db.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/4558671829_287c3d4af4.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230804_JSMR_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31358098_lamp3.pdf",
+            "PDFFilename": "4558671829_287c3d4af4.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/479fcfde51_9341d2350e.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230804_JSMR_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31358098_lamp1.pdf",
+            "PDFFilename": "479fcfde51_9341d2350e.pdf"
+          }
+        ],
+        "Code": "JSMR                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230804145429-AB.KU11.IDX-2023.008_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31358098-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31358098-0\",\"PDFFilename\":\"0a36d2fbb5_13b285f101.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/0a36d2fbb5_13b285f101.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230804_JSMR_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31358098_lamp2.pdf\"},{\"JMSXGroupID\":\"f-31358098-0\",\"PDFFilename\":\"750fc233e4_639dc350db.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/750fc233e4_639dc350db.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230804_JSMR_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31358098_lamp4.pdf\"},{\"JMSXGroupID\":\"f-31358098-0\",\"PDFFilename\":\"4558671829_287c3d4af4.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/4558671829_287c3d4af4.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230804_JSMR_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31358098_lamp3.pdf\"},{\"JMSXGroupID\":\"f-31358098-0\",\"PDFFilename\":\"479fcfde51_9341d2350e.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/479fcfde51_9341d2350e.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230804_JSMR_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31358098_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31358098-0\",\"PDFFilename\":\"65cb870687_279ccb3b9b.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/65cb870687_279ccb3b9b.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230804_JSMR_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31358098.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-08-04T14:54:29",
+        "Title": "Monthly Report of Securities Holders Registration"
+      },
+      {
+        "AnnouncementNo": "AB.KU.14.06.279",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/e94aa9e39f_a54b080470.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230725_JSMR_Rencana Penyampaian Laporan Keuangan_31354118.pdf",
+            "PDFFilename": "e94aa9e39f_a54b080470.pdf"
+          }
+        ],
+        "Code": "JSMR                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230725152738-AB.KU.14.06.279_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31354118-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "{\"JMSXGroupID\":\"f-31354118-0\",\"PDFFilename\":\"e94aa9e39f_a54b080470.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/e94aa9e39f_a54b080470.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230725_JSMR_Rencana Penyampaian Laporan Keuangan_31354118.pdf\"}",
+        "Perihal": null,
+        "PublishDate": "2023-07-25T15:27:38",
+        "Title": "Submission Plan of Financial Statement"
+      },
+      {
+        "AnnouncementNo": "AB.HM.04.261",
+        "AnnouncementType": "(Form Koreksi)",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/be4454f769_6e4622da04.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230714_JSMR_Informasi Transaksi Afiliasi_31341823.pdf",
+            "PDFFilename": "be4454f769_6e4622da04.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/b19c9b1f01_84d58773a8.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230714_JSMR_Informasi Transaksi Afiliasi_31341823_lamp3.pdf",
+            "PDFFilename": "b19c9b1f01_84d58773a8.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/aee2ba7f76_540648daac.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230714_JSMR_Informasi Transaksi Afiliasi_31341823_lamp2.pdf",
+            "PDFFilename": "aee2ba7f76_540648daac.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/a0d9ceafc2_5a65b37f68.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230714_JSMR_Informasi Transaksi Afiliasi_31341823_lamp1.pdf",
+            "PDFFilename": "a0d9ceafc2_5a65b37f68.pdf"
+          }
+        ],
+        "Code": "JSMR                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230714162606-AB.HM.04.261_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31341823-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31341823-0\",\"PDFFilename\":\"b19c9b1f01_84d58773a8.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/b19c9b1f01_84d58773a8.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230714_JSMR_Informasi Transaksi Afiliasi_31341823_lamp3.pdf\"},{\"JMSXGroupID\":\"f-31341823-0\",\"PDFFilename\":\"aee2ba7f76_540648daac.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/aee2ba7f76_540648daac.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230714_JSMR_Informasi Transaksi Afiliasi_31341823_lamp2.pdf\"},{\"JMSXGroupID\":\"f-31341823-0\",\"PDFFilename\":\"a0d9ceafc2_5a65b37f68.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/a0d9ceafc2_5a65b37f68.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230714_JSMR_Informasi Transaksi Afiliasi_31341823_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31341823-0\",\"PDFFilename\":\"be4454f769_6e4622da04.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/be4454f769_6e4622da04.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230714_JSMR_Informasi Transaksi Afiliasi_31341823.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-07-14T16:26:06",
+        "Title": "Submission of Affiliate/Conflict of Interest Transaction Information"
+      },
+      {
+        "AnnouncementNo": "AB.HM.04.252.1",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/9c4c31bdf9_7ac83b3133.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230712_JSMR_Tanggapan atas Permintaan Penjelasan Bursa_31340794.pdf",
+            "PDFFilename": "9c4c31bdf9_7ac83b3133.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/501b066cac_c530d13f73.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230712_JSMR_Tanggapan atas Permintaan Penjelasan Bursa_31340794_lamp1.pdf",
+            "PDFFilename": "501b066cac_c530d13f73.pdf"
+          }
+        ],
+        "Code": "JSMR                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230712094507-AB.HM.04.252.1_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31340794-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31340794-0\",\"PDFFilename\":\"501b066cac_c530d13f73.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/501b066cac_c530d13f73.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230712_JSMR_Tanggapan atas Permintaan Penjelasan Bursa_31340794_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31340794-0\",\"PDFFilename\":\"9c4c31bdf9_7ac83b3133.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/9c4c31bdf9_7ac83b3133.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230712_JSMR_Tanggapan atas Permintaan Penjelasan Bursa_31340794.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-07-12T09:45:07",
+        "Title": "Explanation on Request for Explanation of the Exchange"
+      },
+      {
+        "AnnouncementNo": "AB.HM.04.244",
+        "AnnouncementType": "(Form Koreksi)",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/e570d8ce12_a77066e252.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230706_JSMR_Informasi Transaksi Afiliasi_31338274.pdf",
+            "PDFFilename": "e570d8ce12_a77066e252.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/08fc3b7374_ffe3982310.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230706_JSMR_Informasi Transaksi Afiliasi_31338274_lamp2.pdf",
+            "PDFFilename": "08fc3b7374_ffe3982310.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/e0b3a940c6_0dbdd7c516.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230706_JSMR_Informasi Transaksi Afiliasi_31338274_lamp1.pdf",
+            "PDFFilename": "e0b3a940c6_0dbdd7c516.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/967abc29f9_6611e19f23.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230706_JSMR_Informasi Transaksi Afiliasi_31338274_lamp3.pdf",
+            "PDFFilename": "967abc29f9_6611e19f23.pdf"
+          }
+        ],
+        "Code": "JSMR                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230706173601-AB.HM.04.244_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31338274-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31338274-0\",\"PDFFilename\":\"08fc3b7374_ffe3982310.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/08fc3b7374_ffe3982310.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230706_JSMR_Informasi Transaksi Afiliasi_31338274_lamp2.pdf\"},{\"JMSXGroupID\":\"f-31338274-0\",\"PDFFilename\":\"e0b3a940c6_0dbdd7c516.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/e0b3a940c6_0dbdd7c516.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230706_JSMR_Informasi Transaksi Afiliasi_31338274_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31338274-0\",\"PDFFilename\":\"967abc29f9_6611e19f23.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/967abc29f9_6611e19f23.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230706_JSMR_Informasi Transaksi Afiliasi_31338274_lamp3.pdf\"},{\"JMSXGroupID\":\"f-31338274-0\",\"PDFFilename\":\"e570d8ce12_a77066e252.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/e570d8ce12_a77066e252.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230706_JSMR_Informasi Transaksi Afiliasi_31338274.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-07-06T17:36:01",
+        "Title": "Submission of Affiliate/Conflict of Interest Transaction Information"
+      },
+      {
+        "AnnouncementNo": "AB.HM.04.243",
+        "AnnouncementType": "(Form Koreksi)",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/11fa7a7d37_5f02012bc0.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230706_JSMR_Informasi Transaksi Afiliasi_31338270.pdf",
+            "PDFFilename": "11fa7a7d37_5f02012bc0.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/a237b63279_7715bb1995.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230706_JSMR_Informasi Transaksi Afiliasi_31338270_lamp1.pdf",
+            "PDFFilename": "a237b63279_7715bb1995.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/70d54828b0_8a8a355432.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230706_JSMR_Informasi Transaksi Afiliasi_31338270_lamp7.pdf",
+            "PDFFilename": "70d54828b0_8a8a355432.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/eb84af77f5_2e9332036f.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230706_JSMR_Informasi Transaksi Afiliasi_31338270_lamp5.pdf",
+            "PDFFilename": "eb84af77f5_2e9332036f.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/979298b446_375994170c.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230706_JSMR_Informasi Transaksi Afiliasi_31338270_lamp4.pdf",
+            "PDFFilename": "979298b446_375994170c.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/0f21e1320c_6ce6e83029.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230706_JSMR_Informasi Transaksi Afiliasi_31338270_lamp6.pdf",
+            "PDFFilename": "0f21e1320c_6ce6e83029.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/6644daec8b_dc50db70e2.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230706_JSMR_Informasi Transaksi Afiliasi_31338270_lamp2.pdf",
+            "PDFFilename": "6644daec8b_dc50db70e2.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/6745c7ba3d_eee25465c3.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230706_JSMR_Informasi Transaksi Afiliasi_31338270_lamp3.pdf",
+            "PDFFilename": "6745c7ba3d_eee25465c3.pdf"
+          }
+        ],
+        "Code": "JSMR                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230706173400-AB.HM.04.243_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31338270-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31338270-0\",\"PDFFilename\":\"a237b63279_7715bb1995.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/a237b63279_7715bb1995.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230706_JSMR_Informasi Transaksi Afiliasi_31338270_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31338270-0\",\"PDFFilename\":\"70d54828b0_8a8a355432.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/70d54828b0_8a8a355432.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230706_JSMR_Informasi Transaksi Afiliasi_31338270_lamp7.pdf\"},{\"JMSXGroupID\":\"f-31338270-0\",\"PDFFilename\":\"eb84af77f5_2e9332036f.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/eb84af77f5_2e9332036f.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230706_JSMR_Informasi Transaksi Afiliasi_31338270_lamp5.pdf\"},{\"JMSXGroupID\":\"f-31338270-0\",\"PDFFilename\":\"979298b446_375994170c.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/979298b446_375994170c.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230706_JSMR_Informasi Transaksi Afiliasi_31338270_lamp4.pdf\"},{\"JMSXGroupID\":\"f-31338270-0\",\"PDFFilename\":\"0f21e1320c_6ce6e83029.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/0f21e1320c_6ce6e83029.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230706_JSMR_Informasi Transaksi Afiliasi_31338270_lamp6.pdf\"},{\"JMSXGroupID\":\"f-31338270-0\",\"PDFFilename\":\"6644daec8b_dc50db70e2.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/6644daec8b_dc50db70e2.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230706_JSMR_Informasi Transaksi Afiliasi_31338270_lamp2.pdf\"},{\"JMSXGroupID\":\"f-31338270-0\",\"PDFFilename\":\"6745c7ba3d_eee25465c3.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/6745c7ba3d_eee25465c3.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230706_JSMR_Informasi Transaksi Afiliasi_31338270_lamp3.pdf\"},{\"JMSXGroupID\":\"f-31338270-0\",\"PDFFilename\":\"11fa7a7d37_5f02012bc0.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/11fa7a7d37_5f02012bc0.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230706_JSMR_Informasi Transaksi Afiliasi_31338270.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-07-06T17:34:00",
+        "Title": "Submission of Affiliate/Conflict of Interest Transaction Information"
+      },
+      {
+        "AnnouncementNo": "AB.HM.04.237",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/0d7be3296f_ded4a36329.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230704_JSMR_Informasi Transaksi Afiliasi_31337036.pdf",
+            "PDFFilename": "0d7be3296f_ded4a36329.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/f37dc6b75a_175c43f6a5.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230704_JSMR_Informasi Transaksi Afiliasi_31337036_lamp1.pdf",
+            "PDFFilename": "f37dc6b75a_175c43f6a5.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/bc0dc09163_c3e67f7598.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230704_JSMR_Informasi Transaksi Afiliasi_31337036_lamp3.pdf",
+            "PDFFilename": "bc0dc09163_c3e67f7598.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/d59aae852c_8a38a7de16.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230704_JSMR_Informasi Transaksi Afiliasi_31337036_lamp4.pdf",
+            "PDFFilename": "d59aae852c_8a38a7de16.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/369e5bb9a6_b6947d355f.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230704_JSMR_Informasi Transaksi Afiliasi_31337036_lamp2.pdf",
+            "PDFFilename": "369e5bb9a6_b6947d355f.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/1f9b46b5c4_a6f1fc8869.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230704_JSMR_Informasi Transaksi Afiliasi_31337036_lamp5.pdf",
+            "PDFFilename": "1f9b46b5c4_a6f1fc8869.pdf"
+          }
+        ],
+        "Code": "JSMR                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230704194622-AB.HM.04.237_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31337036-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31337036-0\",\"PDFFilename\":\"f37dc6b75a_175c43f6a5.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/f37dc6b75a_175c43f6a5.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230704_JSMR_Informasi Transaksi Afiliasi_31337036_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31337036-0\",\"PDFFilename\":\"bc0dc09163_c3e67f7598.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/bc0dc09163_c3e67f7598.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230704_JSMR_Informasi Transaksi Afiliasi_31337036_lamp3.pdf\"},{\"JMSXGroupID\":\"f-31337036-0\",\"PDFFilename\":\"d59aae852c_8a38a7de16.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/d59aae852c_8a38a7de16.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230704_JSMR_Informasi Transaksi Afiliasi_31337036_lamp4.pdf\"},{\"JMSXGroupID\":\"f-31337036-0\",\"PDFFilename\":\"369e5bb9a6_b6947d355f.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/369e5bb9a6_b6947d355f.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230704_JSMR_Informasi Transaksi Afiliasi_31337036_lamp2.pdf\"},{\"JMSXGroupID\":\"f-31337036-0\",\"PDFFilename\":\"1f9b46b5c4_a6f1fc8869.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/1f9b46b5c4_a6f1fc8869.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230704_JSMR_Informasi Transaksi Afiliasi_31337036_lamp5.pdf\"},{\"JMSXGroupID\":\"f-31337036-0\",\"PDFFilename\":\"0d7be3296f_ded4a36329.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/0d7be3296f_ded4a36329.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230704_JSMR_Informasi Transaksi Afiliasi_31337036.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-07-04T19:46:22",
+        "Title": "Submission of Affiliate/Conflict of Interest Transaction Information"
+      },
+      {
+        "AnnouncementNo": "AB.KU11.IDX-2023.007",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/8ee3705422_46c415cf43.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230704_JSMR_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31336907.pdf",
+            "PDFFilename": "8ee3705422_46c415cf43.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/15f8e4d818_52903ef0a9.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230704_JSMR_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31336907_lamp2.pdf",
+            "PDFFilename": "15f8e4d818_52903ef0a9.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/3ae55aae1f_3e679e7cc9.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230704_JSMR_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31336907_lamp3.pdf",
+            "PDFFilename": "3ae55aae1f_3e679e7cc9.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/b10cbb6e1a_ed0da579a7.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230704_JSMR_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31336907_lamp4.pdf",
+            "PDFFilename": "b10cbb6e1a_ed0da579a7.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/15778437d8_62597e8879.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230704_JSMR_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31336907_lamp1.pdf",
+            "PDFFilename": "15778437d8_62597e8879.pdf"
+          }
+        ],
+        "Code": "JSMR                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230704170418-AB.KU11.IDX-2023.007_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31336907-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31336907-0\",\"PDFFilename\":\"15f8e4d818_52903ef0a9.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/15f8e4d818_52903ef0a9.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230704_JSMR_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31336907_lamp2.pdf\"},{\"JMSXGroupID\":\"f-31336907-0\",\"PDFFilename\":\"3ae55aae1f_3e679e7cc9.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/3ae55aae1f_3e679e7cc9.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230704_JSMR_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31336907_lamp3.pdf\"},{\"JMSXGroupID\":\"f-31336907-0\",\"PDFFilename\":\"b10cbb6e1a_ed0da579a7.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/b10cbb6e1a_ed0da579a7.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230704_JSMR_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31336907_lamp4.pdf\"},{\"JMSXGroupID\":\"f-31336907-0\",\"PDFFilename\":\"15778437d8_62597e8879.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/15778437d8_62597e8879.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230704_JSMR_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31336907_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31336907-0\",\"PDFFilename\":\"8ee3705422_46c415cf43.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/8ee3705422_46c415cf43.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230704_JSMR_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31336907.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-07-04T17:04:18",
+        "Title": "Monthly Report of Securities Holders Registration"
+      }
+    ],
+    "PageCount": 1,
+    "PageNumber": 1,
+    "PageSize": 1000
+  },
+  "response_sha256": "9b7f02e85c4b38a5d616852873f09f11aaa6d78545ccae490b42edf0e60b148f",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CELL_CLOSURE_CAPTURE_1.0",
+  "secondary_diagnostic_flags": "ARCHIVE_TRUNCATION;HISTORICAL_EXPORT_REQUIRED",
+  "security_id": "SEC-67b48c5897c996b6377f1fcb",
+  "source": "IDX",
+  "source_type": "TIER_1_EXCHANGE",
+  "structurally_unresolved": true,
+  "ticker": "JSMR",
+  "warm_http_status": null,
+  "year": 2023
+}

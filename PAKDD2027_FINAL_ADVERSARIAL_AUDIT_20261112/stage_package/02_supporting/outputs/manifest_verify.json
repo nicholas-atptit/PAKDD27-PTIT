@@ -1,0 +1,34 @@
+{
+  "manifest_lines": 1072,
+  "declared_entries": 1072,
+  "duplicate_entries": 0,
+  "malformed_lines": [],
+  "verified_ok": 1071,
+  "changed": [
+    "README_REPRODUCE.md"
+  ],
+  "missing": [],
+  "files_in_tree": 1074,
+  "outside_manifest": [
+    "SEAL_VERIFICATION.json",
+    "SHA256SUMS.txt"
+  ],
+  "files_newer_than_manifest": [
+    [
+      "2026-11-02T18:26:28.911865+00:00",
+      "SHA256SUMS.txt"
+    ],
+    [
+      "2026-11-02T18:52:57.413658+00:00",
+      "README_REPRODUCE.md"
+    ],
+    [
+      "2026-11-12T11:25:48.986123+00:00",
+      "SEAL_VERIFICATION.json"
+    ],
+    [
+      "2026-11-12T15:41:50.407865+00:00",
+      "legacy_validation/source_reconciliation/outputs/H4_CONTRACT_VALIDATION.json"
+    ]
+  ]
+}

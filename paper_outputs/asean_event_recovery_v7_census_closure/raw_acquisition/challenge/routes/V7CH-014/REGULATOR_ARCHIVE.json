@@ -1,0 +1,80 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:44:55.388173+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-014",
+  "final_url": "https://www.bing.com/search?format=rss&q=site%3Aojk.go.id+%22%22+OR+%22TOWR%22+2025",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "site:ojk.go.id \"\" OR \"TOWR\" 2025",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-014/REGULATOR_ARCHIVE.xml",
+  "response_bytes": 5838,
+  "response_sha256": "830ab522546ab949cdba116de3a626e0d76ee58fe1db69afdd770d0a3f0f03bd",
+  "result_count": 10,
+  "results": [
+    {
+      "description": "Hi, I use anydesk on Thinkpad L450 windows 10 and have some problems. Some of window (programs) is ok, but some has no content For example Rust desk\u2026",
+      "published_at": "Th 7, 18 thg 5 2024 10:06:00 GMT",
+      "title": "Anydesk - no content in some windows : r/AnyDesk - Reddit",
+      "url": "https://www.reddit.com/r/AnyDesk/comments/t5pnrr/anydesk_no_content_in_some_windows/"
+    },
+    {
+      "description": "AnyDesk is a blazing-fast and the most comfortable Remote Desktop Software. Download now: https://anydesk.com/en/downloads Our official Helpcenter: https://help ...",
+      "published_at": "Th 7, 17 thg 8 2024 06:09:00 GMT",
+      "title": "AnyDesk - Reddit",
+      "url": "https://www.reddit.com/r/AnyDesk/"
+    },
+    {
+      "description": "The latest news about AnyDesk Akira hackers disable EDR with Safe Mode, steal data but fail to encrypt An Akira ransomware affiliate disabled the endpoint detection and response (EDR) solution on ...",
+      "published_at": "Th 3, 18 thg 8 2026 06:30:00 GMT",
+      "title": "Latest AnyDesk news - BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/tag/anydesk/"
+    },
+    {
+      "description": "I am trying to break free from the shackles of Windows and am using Ubuntu for the first time. I am having a tough time installing Anydesk 5.5.1 in Ubuntu 18.04. I have read some of the posts which...",
+      "published_at": "Th 5, 20 thg 8 2026 21:15:00 GMT",
+      "title": "Unable to install Anydesk 5.5.1 in Ubuntu 18.04",
+      "url": "https://askubuntu.com/questions/1201251/unable-to-install-anydesk-5-5-1-in-ubuntu-18-04"
+    },
+    {
+      "description": "How can I download, install and open Anydesk? From the homepage of Anydesk to the Software Center of Ubuntu and installation / download everything is fine but then I couldn't open it.",
+      "published_at": "Th 7, 22 thg 8 2026 16:12:00 GMT",
+      "title": "How can I install Anydesk desktop? - Ask Ubuntu",
+      "url": "https://askubuntu.com/questions/893263/how-can-i-install-anydesk-desktop"
+    },
+    {
+      "description": "AnyDesk confirmed today that it suffered a recent cyberattack that allowed hackers to gain access to the company's production systems. BleepingComputer has learned that source code and private ...",
+      "published_at": "Th 6, 02 thg 2 2024 17:12:00 GMT",
+      "title": "AnyDesk says hackers breached its production servers, reset passwords",
+      "url": "https://www.bleepingcomputer.com/news/security/anydesk-says-hackers-breached-its-production-servers-reset-passwords/"
+    },
+    {
+      "description": "They probably want you to leave AnyDesk on in case you have issues they won't need you to re-download it. Depending on how they set up AnyDesk, they can just remote in and see whats up at anytime with or without your permission. Is AnyDesk safe? Sure I guess. It's as safe as any of the Remote Desktop software like TeamViewer or LogMeIn.",
+      "published_at": "Th 4, 10 thg 4 2024 21:13:00 GMT",
+      "title": "I was forced to download AnyDesk at work. : r/hacking - Reddit",
+      "url": "https://www.reddit.com/r/hacking/comments/pn9rw9/i_was_forced_to_download_anydesk_at_work/"
+    },
+    {
+      "description": "On Windows you can grab them at ?:\\Users\\XYZ\\Pictures\\AnyDesk in PNG-format (with names like anydesk00000.png, anydesk00001.png, etc.). I wish the app showed a kind of popup notification when a screenshot was being captured.",
+      "published_at": "Th 3, 18 thg 6 2024 14:08:00 GMT",
+      "title": "Take screen shot on remote computer. : r/AnyDesk - Reddit",
+      "url": "https://www.reddit.com/r/AnyDesk/comments/j6gfvk/take_screen_shot_on_remote_computer/"
+    },
+    {
+      "description": "anydesk unattended access android bypass (Samsung)? I have a Samsung Smartphoen which i need to connect from my Windows PC I could only connect if the device screen is unlocked and anydesk app opened and the popup window allowed on user smarpthone click. I just wanted to do all in automation without any action requied on the smartphone!",
+      "published_at": "Th 7, 17 thg 8 2024 18:40:00 GMT",
+      "title": "anydesk unattended access android bypass (Samsung)?",
+      "url": "https://www.reddit.com/r/AnyDesk/comments/og497e/anydesk_unattended_access_android_bypass_samsung/"
+    },
+    {
+      "description": "true Anydesk - How To Reset AnyDesk Remote Desktop ID Address 100% Work",
+      "published_at": "Th 7, 17 thg 8 2024 05:19:00 GMT",
+      "title": "Anydesk - How To Reset AnyDesk Remote Desktop ID Address 100% Work",
+      "url": "https://www.reddit.com/r/AnyDesk/comments/q4e06h/anydesk_how_to_reset_anydesk_remote_desktop_id/"
+    }
+  ],
+  "route": "REGULATOR_ARCHIVE",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

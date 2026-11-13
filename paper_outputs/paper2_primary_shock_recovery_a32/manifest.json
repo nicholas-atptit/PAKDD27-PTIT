@@ -1,0 +1,254 @@
+{
+  "artifacts": [
+    {
+      "bytes": 16420954,
+      "path": "P2_A32_ATTACHMENT_TEXT_EXTRACTION_AUDIT.csv",
+      "sha256": "ce3e6dc9d35985624fc663a2b784c5458011a3d9d5e22d1f23c773f6fea1d72b"
+    },
+    {
+      "bytes": 1428,
+      "path": "P2_A32_BILINGUAL_TEST_FIXTURES.csv",
+      "sha256": "a336a1f5715c8aa4d328a04c7a7d0b8811a1b652aabf64e32a004b4f83c5f85a"
+    },
+    {
+      "bytes": 16753687,
+      "path": "P2_A32_CANONICAL_SEMANTIC_INPUT.csv",
+      "sha256": "d4aa009e342170dc62a3963343cac791e61eb5cd8f24e87301441f609d8a7480"
+    },
+    {
+      "bytes": 11055336,
+      "path": "P2_A32_DUAL_PATH_RESULTS.csv",
+      "sha256": "3d8b9da108b64127191f32ad62d43f1a4f6e4e486d21d821d2504e845a99ab24"
+    },
+    {
+      "bytes": 359,
+      "path": "P2_A32_EVIDENCE_LEVEL_POLICY.md",
+      "sha256": "6c047a8871e788e53d1aea6f005aee49975ab2c581f1b9251cadba24976319ba"
+    },
+    {
+      "bytes": 556,
+      "path": "P2_A32_EVIDENCE_LEVEL_POLICY.yaml",
+      "sha256": "78576c1c453906f8a1b13e723d186bb995dca3b02d2795f74e4e02b97e022a79"
+    },
+    {
+      "bytes": 2612,
+      "path": "P2_A32_EVIDENCE_SUFFICIENCY_MATRIX.csv",
+      "sha256": "50bad5317b1709ca294864aa690fa9876ce5bda85dc6a41848b62521f72f34f6"
+    },
+    {
+      "bytes": 2739,
+      "path": "P2_A32_FINAL_REPORT.md",
+      "sha256": "ba89590c1d73ee45acb71a4d093f0f07e6f74f38e1ac54d5481613bca7b06f6a"
+    },
+    {
+      "bytes": 2220047,
+      "path": "P2_A32_FULL_DOCUMENT_TEXT_REGISTRY.csv",
+      "sha256": "4452ec49ca1bb82c60d1632f3d9a5e177975270b1152774261b5046c4430ec07"
+    },
+    {
+      "bytes": 10599,
+      "path": "P2_A32_LEGACY_MULTICLASS_INVARIANCE.csv",
+      "sha256": "d86c1ab75aaba150a7b29fc2c24e0e1c3f83fd49828272fd39c944522308a186"
+    },
+    {
+      "bytes": 13286,
+      "path": "P2_A32_LEGACY_PRIMARY_INVARIANCE.csv",
+      "sha256": "6b9f16417db895bf97a432bb2fae7423a1c68bc6f751e5318749719bb952c485"
+    },
+    {
+      "bytes": 32979,
+      "path": "P2_A32_MAIN_TECHNICAL_COHORT.csv",
+      "sha256": "afb7437e857ec2031145b7bf8309e46b2b77599faf24cff65ba1b1314692abcd"
+    },
+    {
+      "bytes": 612,
+      "path": "P2_A32_PRIMARY_REGISTRY_STATUS.json",
+      "sha256": "ac77d094900d09d2e3f6c9f9fe39648e600ce12a5b6d6ddbb3d0a15ba884056a"
+    },
+    {
+      "bytes": 36906176,
+      "path": "P2_A32_PRIMARY_SHOCK_REGISTRY.csv",
+      "sha256": "79a7f714e9b54b18f15b8fc51ef4b7656d40da80ace265a3ff964700457a111e"
+    },
+    {
+      "bytes": 1161,
+      "path": "P2_A32_PROTOCOL_FROZEN.md",
+      "sha256": "c38173d756195b77e0cbda7c9c55b52579fc53838a4e151646f76abbefdd3d9c"
+    },
+    {
+      "bytes": 188,
+      "path": "P2_A32_PROTOCOL_FROZEN.sha256",
+      "sha256": "5beb706bb464c049bd6a88972ced1ab4cbbc2841422ebb265dceef7a24f9d4dc"
+    },
+    {
+      "bytes": 1313,
+      "path": "P2_A32_PROTOCOL_FROZEN.yaml",
+      "sha256": "516f3929941549eaa228db67bb19ec31d34968e937a7688aae3d18c27b746053"
+    },
+    {
+      "bytes": 1469,
+      "path": "P2_A32_SEMANTIC_LEAKAGE_AUDIT.json",
+      "sha256": "c14ba452ce5b2d13e3142e6fc7f9e4f6b8d8bbb1a7da38ef4db0c3594e7e03d4"
+    },
+    {
+      "bytes": 2060,
+      "path": "P2_A32_SOURCE_FIELD_PRESERVATION_AUDIT.csv",
+      "sha256": "db3da6039415f6ab26dd6b77245ac7010fcc425a4f8d9c3178e2a4f161f1516f"
+    },
+    {
+      "bytes": 3873,
+      "path": "P2_A32_STRICT_EVIDENCE_COHORT.csv",
+      "sha256": "8792adfba5aec2e148fc5234e3a95dc8cfed3c309260c2bf5ca49a0d61f1dc62"
+    },
+    {
+      "bytes": 1178,
+      "path": "P2_A32_TEMP_ROOT_AUDIT.csv",
+      "sha256": "d634bd4224df0f7e68522a97c788ace45006eb7b7534d36968c2327b4bf26cb0"
+    },
+    {
+      "bytes": 4045119,
+      "path": "P2_A32_TEXT_QUALITY_AUDIT.csv",
+      "sha256": "e8138a963fe6dd153077940226e4be12d406d59789c503e3c5f233306d788ad2"
+    },
+    {
+      "bytes": 243,
+      "path": "P2_A32_TEXT_QUALITY_POLICY.md",
+      "sha256": "4e792633db0ddae2b093532d094c958be70619972b10dbdfc6e75c06bed09e93"
+    },
+    {
+      "bytes": 475,
+      "path": "P2_A32_TEXT_QUALITY_POLICY.yaml",
+      "sha256": "1aaad25342348f7f593bb416214cc5084b0d0af25594ee901078c5daa83d0c96"
+    },
+    {
+      "bytes": 886,
+      "path": "P2_A32_UTF8_INTEGRITY_AUDIT.csv",
+      "sha256": "4251580bbbc9cf273d33221d7ff7bbadde825f75601082a8f3b105eccb998311"
+    },
+    {
+      "bytes": 520,
+      "path": "P2_A32_VALIDATION_REPORT.md",
+      "sha256": "ff1c44304b732a92553bb3ed69f0bf85e0c2e76f7155d37ba91a623233234dc8"
+    },
+    {
+      "bytes": 10017,
+      "path": "P2_A32_VIETNAMESE_V7_CONCEPT_LEXICON.csv",
+      "sha256": "f9c70df2b01947cac16e7f5c71980b6fca0dad2a7d3a02c92499100f7b81356a"
+    },
+    {
+      "bytes": 6464,
+      "path": "P2_A32_VIETNAMESE_V7_CONCEPT_LEXICON.md",
+      "sha256": "9be68595e19db6857d0f604b5a71fff311997e826829d6cfbe7a656c36f1ba3d"
+    },
+    {
+      "bytes": 11879,
+      "path": "P2_A32_VN_34_OPEN_CELL_AUDIT.csv",
+      "sha256": "eae3d24cbc88d33ecd3d677e6e876b68891c476dde16c69da706599b73f4a1fa"
+    },
+    {
+      "bytes": 68840,
+      "path": "P2_A32_VN_CANONICAL_PRIMARY_EVENTS.csv",
+      "sha256": "7c1a53f49798c34abed277058b4813e464979c9a65e7b199e8c6db15605a3683"
+    },
+    {
+      "bytes": 1103,
+      "path": "P2_A32_VN_CLASS_DISTRIBUTION.csv",
+      "sha256": "79e31c6f36842da313cc4680b56fd948cd0e488c877013193a88d5f0cbcd985e"
+    },
+    {
+      "bytes": 4049331,
+      "path": "P2_A32_VN_CLUSTER_AUDIT.csv",
+      "sha256": "9cc5067f3eb7536110574ef7ebc27151893e202ba9910a03cdc45f84fad76ffe"
+    },
+    {
+      "bytes": 1162599,
+      "path": "P2_A32_VN_EVIDENCE_LEVEL_REGISTRY.csv",
+      "sha256": "088038f50552a7114b125e9dd8c3919017dfc8ce6f4ba8959418dd8fcd1d3731"
+    },
+    {
+      "bytes": 7128890,
+      "path": "P2_A32_VN_FULL_CLASSIFICATION.csv",
+      "sha256": "7577e1054ba6319db8419a81347508a55a533938271ad876b61bcf3b4d11328e"
+    },
+    {
+      "bytes": 35815373,
+      "path": "P2_A32_VN_RAW_SOURCE_REGISTRY.csv",
+      "sha256": "6c1a14183200f5e28a548afcdde60694c7c69a926ed363e7004437de56d70282"
+    }
+  ],
+  "contains_recovery_outcomes": false,
+  "event_definition_changed": false,
+  "future_market_information_accessible_to_classifier": false,
+  "ontology_changed": false,
+  "pre_outcome": true,
+  "price_information_accessible_to_classifier": false,
+  "recovery_information_accessible_to_classifier": false,
+  "release": "P2_A32_VIETNAMESE_SEMANTIC_BRIDGE",
+  "schema": "P2_A32_PRE_OUTCOME_MANIFEST_1.0",
+  "semantic_threshold_changed": false,
+  "summary": {
+    "P2_VIETNAM_SEMANTIC_INTERPRETABILITY_READY": true,
+    "attachment_format_distribution": {
+      "HTML": 2,
+      "PDF": 17547
+    },
+    "candidate_primary_clusters": 330,
+    "canonical_semantic_input_available_n": 16143,
+    "canonical_vietnam_primary_events": 330,
+    "category_available_n": 16124,
+    "current_main_technical_cohort_n": 76,
+    "current_strict_evidence_cohort_n": 8,
+    "embedded_text_extraction_success_n": 2,
+    "evidence_level_distribution": {
+      "LEVEL_2_OFFICIAL_BODY": 16141,
+      "LEVEL_3_FULL_DOCUMENT_TEXT": 2
+    },
+    "external_acquisition_status": "OPEN_NOT_ACQUIRED",
+    "indonesia_gap_to_80": 107,
+    "joint_four_market_gap_to_80": 254,
+    "leakage_audit": "PASS",
+    "legacy_multiclass_invariance": "PASS",
+    "legacy_primary_invariance": "PASS",
+    "malaysia_gap_to_80": 147,
+    "ocr_attempted_n": 0,
+    "official_body_available_n": 16143,
+    "old_primary_registry_sha256": "4fd23dad19d1812af5a76e5f917dabe8cdfbd5c088b821658a4df5d73e2f4cbd",
+    "path_a_processing_n": 16143,
+    "path_agreement": {
+      "BOTH_NOT_ASSESSABLE": 13715,
+      "EXACT_AGREEMENT": 2428
+    },
+    "path_b_processing_n": 16143,
+    "population_n": 16143,
+    "post_repair_final_distribution": {
+      "NOT_ASSESSABLE": 13715,
+      "PRIMARY_SHOCK": 330,
+      "ROUTINE_EVENT": 2098
+    },
+    "pre_outcome": true,
+    "pre_repair_final_distribution": {
+      "NOT_ASSESSABLE": 16143
+    },
+    "primary_registry_changed": true,
+    "primary_relevant_disagreement_n": 0,
+    "raw_candidate_primary_disclosures": 330,
+    "recovery_outcomes_generated": 0,
+    "release": "P2_A32_VIETNAMESE_SEMANTIC_BRIDGE",
+    "remaining_price_cases": [
+      "GULF",
+      "WSKT",
+      "INTUCH_EVENT_A",
+      "INTUCH_EVENT_B"
+    ],
+    "remaining_vietnam_cells": 34,
+    "schema": "P2_A32_FINAL_SUMMARY_1.0",
+    "semantic_bridge_integrity": "PASS",
+    "source_field_preservation": "PASS",
+    "temporary_root_cleanup": "AUDITED_RUNTIME_RESIDUE_ONLY",
+    "title_available_n": 16143,
+    "usable_full_document_text_n": 2,
+    "usable_vietnam_primary_events": 330,
+    "utf8_integrity": "PASS",
+    "vietnam_census": "338/372"
+  }
+}

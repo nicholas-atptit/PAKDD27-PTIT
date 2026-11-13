@@ -1,0 +1,1 @@
+Observed failure mechanisms, their counting units and the controls applied. Units: orig.\ = 107 original registry disclosures; review = 359 review-registry disclosures; pairs = 363 historical comparison pairs; B0 = 57 original outcomes; matched = 18 matched events; estimands = five main survival estimands. Column B0 gives the original outcomes exposed. Counts are not additive.

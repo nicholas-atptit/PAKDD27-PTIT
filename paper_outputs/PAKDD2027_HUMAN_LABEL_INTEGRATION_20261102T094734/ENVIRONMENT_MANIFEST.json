@@ -1,0 +1,10 @@
+{
+  "python": "3.13.5 (tags/v3.13.5:6cb20a2, Jun 11 2025, 16:15:46) [MSC v.1943 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "numpy": "2.2.6",
+  "pandas": "3.0.1",
+  "reviewer_independence": "USER_ATTESTED_TWO_DIFFERENT_PEOPLE_INDEPENDENT_REVIEW",
+  "openscience": "openscience_research tool not available in this session; Codex executes quantitative analysis directly",
+  "workbook_sha256": "21793f45f759f70064f06eb7b32ad6ed22add8bd6d6c6e52a35d24bc91ff43eb",
+  "historical_semantic_rules_changed": false
+}

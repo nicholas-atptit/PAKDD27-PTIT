@@ -1,0 +1,80 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:44:54.720195+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-013",
+  "final_url": "https://www.bing.com/search?format=rss&q=site%3Aidx.co.id+%22PGAS%22+2025+company+announcement",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "site:idx.co.id \"PGAS\" 2025 company announcement",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-013/EXCHANGE_ALTERNATIVE_INTERFACE.xml",
+  "response_bytes": 5717,
+  "response_sha256": "a344d7771f795a72352b348cc18b895d5f521f35e49cef1c6f6174c5cec0b28b",
+  "result_count": 10,
+  "results": [
+    {
+      "description": "Discover Prada Re-Nylon: refined, sustainable nylon pieces\u2014meticulously crafted from regenerated fibers to elevate your style, endlessly.",
+      "published_at": "Th 3, 21 thg 7 2026 00:51:00 GMT",
+      "title": "Prada Re-nylon Collection | PRADA - Australia",
+      "url": "https://www.prada.com/au/en/womens/womens-collection/the-re-nylon-project/c/10549AU"
+    },
+    {
+      "description": "Discover all the most iconic designs from Prada's collections.",
+      "published_at": "Th 6, 31 thg 7 2026 19:30:00 GMT",
+      "title": "prada-re-nylon | PRADA",
+      "url": "https://www.prada.com/ww/en/sustainability/prada-re-nylon.html"
+    },
+    {
+      "description": "The Prada Re-Nylon project is the result of a partnership between Prada and Aquafil, an Italian textile yarn producer with over half a century of expertise in creating synthetic fibres.",
+      "published_at": "Th 7, 22 thg 8 2026 17:59:00 GMT",
+      "title": "Sustainability: Prada Re-Nylon | Prada Group",
+      "url": "https://www.pradagroup.com/en/sustainability/environment-csr/prada-re-nylon.html"
+    },
+    {
+      "description": "Reflecting changing times and a shifting world, Prada launches Re-Nylon, a new project introducing the iconic Prada bags executed in a new regenerated nylon, ECONYL\u00ae, produced by the textile yarn producer Aquafil.",
+      "published_at": "CN, 23 thg 8 2026 17:58:00 GMT",
+      "title": "Prada presents the Re-Nylon project | Prada Group",
+      "url": "https://www.pradagroup.com/en/news-media/news-section/re-nylon-project.html"
+    },
+    {
+      "description": "Then, in 2019, Prada introduced Re-Nylon \u2013 a high-quality, sustainable nylon textile that can be infinitely regenerated, hence the name, by recycling and purifying the considerable amount of plastic waste on our planet.",
+      "published_at": "CN, 23 thg 8 2026 16:11:00 GMT",
+      "title": "The Harry Rosen Guide to: Prada Re-Nylon | Harry Rosen",
+      "url": "https://www.harryrosen.com/en/editorial/harrys-guide-to-prada-renylon"
+    },
+    {
+      "description": "The men\u2019s and women\u2019s Prada Re-Nylon collections are available right now at select stores around the world, including Prada Westfield in Sydney, and includes everything from a water bottle, through to sneakers, jackets, and more.",
+      "published_at": "CN, 23 thg 8 2026 23:13:00 GMT",
+      "title": "Prada\u2019s New Re-Nylon Line Is The Most Stylish Innovation In Fashion",
+      "url": "https://www.gq.com.au/style/trends/pradas-new-renylon-line-is-the-most-stylish-innovation-in-fashion/news-story/a010238f22b8a110b2f504517daba66d"
+    },
+    {
+      "description": "Prada transforms ocean waste into high-end fashion, redefining sustainability with its latest Re-Nylon initiative.",
+      "published_at": "Th 6, 21 thg 8 2026 01:04:00 GMT",
+      "title": "Re-Loving Luxury: Prada\u2019s Re-Nylon and the Future of Sustainable ...",
+      "url": "https://smagazineofficial.com/fashion/prada-re-nylon-2025-031859523"
+    },
+    {
+      "description": "Since launching Re-Nylon in 2019, the House has developed its signature textile from 100 per cent recycled materials. Made of regenerated plastic waste sourced from oceans, landfills and textile fibres, it is designed to be broken down and remade repeatedly without losing quality.",
+      "published_at": "CN, 23 thg 8 2026 20:57:00 GMT",
+      "title": "Prada's Re-Nylon Collection Is 100 Per Cent Recyclable - ELLE Singapore",
+      "url": "https://elle.com.sg/fashion/designers/benedict-cumberbatch-letitia-wright-star-prada-re-nylon-collection-2026/"
+    },
+    {
+      "description": "Regenerated from plastic waste sourced from ocean and landfills, Prada Re-Nylon testifies the Prada Group\u2019s aim to create products without using new resources.",
+      "published_at": "Th 7, 22 thg 8 2026 23:57:00 GMT",
+      "title": "Prada\u2019s Re-Nylon campaign continues to raise awareness for ocean ...",
+      "url": "https://www.marieclaire.co.uk/fashion/prada-re-nylon-campaign"
+    },
+    {
+      "description": "The Prada Re-Nylon project is connecting with upcycling initiatives around the world to turn harmful waste - from old carpets to fishing nets - into ECONYL thread for the iconic Prada pieces.",
+      "published_at": "CN, 27 thg 10 2019 23:55:00 GMT",
+      "title": "The nylon manufacturer pioneering the trash to treasure economy of the ...",
+      "url": "https://www.nationalgeographic.com/science/article/paid-content-prada-renylon-ljubljana-slovenia"
+    }
+  ],
+  "route": "EXCHANGE_ALTERNATIVE_INTERFACE",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

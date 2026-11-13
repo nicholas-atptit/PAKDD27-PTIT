@@ -1,0 +1,8 @@
+packet rows 294 {'P1_REQUIRED': 201, 'P4_OPTIONAL': 45, 'P2_CONFIRM': 38, 'P3_SPOT_CHECK': 10} {'HELDOUT_176': 176, 'REGISTRY_107': 107, 'FN_TRACED_FIRST_DISCLOSURE': 11}
+queue 267 {'HELDOUT_176': 176, 'UNSAMPLED_CANDIDATE_DISCOVERED_DURING_FN_TRACING': 66, 'REGISTRY_107': 14, 'FN_TRACED_FIRST_DISCLOSURE': 11}
+evidence_tier  T1_OBJECTIVE_SOURCE_ATTRIBUTE  T2_SOURCE_TEXT_PLUS_ONTOLOGY  T3_AI_JUDGMENT_CONTEXT_NEEDED  T4_INSUFFICIENT_SOURCE
+set                                                                                                                              
+HELDOUT_176                               45                            73                             24                      34
+REGISTRY_107                              55                            38                             12                       2
+ TP  FP  FN  TN  precision  recall
+ 12  46   0  83   0.206897     1.0

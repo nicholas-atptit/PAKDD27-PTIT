@@ -1,0 +1,3 @@
+# Deterioration metric forensic audit
+
+`recovery_math.deterioration` computes the reference-relative path on valid closes strictly after the effective event session, applies NumPy `argmin`, and therefore selects the first tied minimum. It returns a one-based valid post-event observation/session number, the corresponding observed price, and the maximum reference-relative loss. The input must already be truncated at the earliest next-shock, last-observation, administrative, or horizon boundary. Raw-price and reference-relative argmins coincide because the reference is a positive constant. Missing and suspended sessions are not synthesized; elapsed time is therefore counted in valid observed analysis sessions, not calendar days.

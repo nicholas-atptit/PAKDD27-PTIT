@@ -1,0 +1,74 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:45:21.823880+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-067",
+  "final_url": "https://www.bing.com/search?format=rss&q=site%3Aweb.archive.org+%22%22+%22TRUE%22+2025",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "site:web.archive.org \"\" \"TRUE\" 2025",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-067/LEGITIMATE_HISTORICAL_WEB_ARCHIVE.xml",
+  "response_bytes": 5727,
+  "response_sha256": "360920e91b0b3643705bafcb1cfdbe0eab8c596c53d14c3ed3d17f15fe452fa5",
+  "result_count": 9,
+  "results": [
+    {
+      "description": "\u0e04\u0e49\u0e19\u0e2b\u0e32 \u0e40\u0e1b\u0e23\u0e35\u0e22\u0e1a\u0e40\u0e17\u0e35\u0e22\u0e1a \u0e41\u0e25\u0e30\u0e08\u0e31\u0e14\u0e01\u0e32\u0e23\u0e41\u0e1e\u0e47\u0e01\u0e40\u0e01\u0e08\u0e21\u0e37\u0e2d\u0e16\u0e37\u0e2d\u0e02\u0e2d\u0e07\u0e04\u0e38\u0e13\u0e44\u0e14\u0e49\u0e07\u0e48\u0e32\u0e22 \u0e46 \u0e43\u0e19\u0e17\u0e35\u0e48\u0e40\u0e14\u0e35\u0e22\u0e27 \u0e1e\u0e23\u0e49\u0e2d\u0e21\u0e02\u0e49\u0e2d\u0e21\u0e39\u0e25\u0e2a\u0e34\u0e17\u0e18\u0e34\u0e1b\u0e23\u0e30\u0e42\u0e22\u0e0a\u0e19\u0e4c \u0e01\u0e32\u0e23\u0e2a\u0e21\u0e31\u0e04\u0e23 \u0e41\u0e25\u0e30\u0e01\u0e32\u0e23\u0e43\u0e0a\u0e49\u0e07\u0e32\u0e19\u0e1c\u0e48\u0e32\u0e19 True App",
+      "published_at": "CN, 23 thg 8 2026 20:28:00 GMT",
+      "title": "\u0e17\u0e23\u0e39 \u0e14\u0e35\u0e41\u0e17\u0e04 \u0e40\u0e1e\u0e37\u0e48\u0e2d\u0e0a\u0e35\u0e27\u0e34\u0e15\u0e17\u0e35\u0e48\u0e14\u0e35\u0e01\u0e27\u0e48\u0e32 \u0e1a\u0e19\u0e40\u0e04\u0e23\u0e37\u0e2d\u0e02\u0e48\u0e32\u0e22\u0e2d\u0e31\u0e08\u0e09\u0e23\u0e34\u0e22\u0e30\u0e2d\u0e31\u0e19\u0e14\u0e31\u0e1a 1 | True-dtac",
+      "url": "https://www.true.th/home"
+    },
+    {
+      "description": "\u00a9True Corporation Public Company Limited All rights reserved. \u0e40\u0e07\u0e37\u0e48\u0e2d\u0e19\u0e44\u0e02\u0e01\u0e32\u0e23\u0e43\u0e0a\u0e49\u0e07\u0e32\u0e19\u0e17\u0e23\u0e39\u0e44\u0e2d\u0e40\u0e0b\u0e2d\u0e23\u0e4c\u0e27\u0e34\u0e2a",
+      "published_at": "Th 2, 24 thg 8 2026 02:33:00 GMT",
+      "title": "True iService \u0e1a\u0e23\u0e34\u0e01\u0e32\u0e23\u0e2d\u0e2d\u0e19\u0e44\u0e25\u0e19\u0e4c\u0e2a\u0e33\u0e2b\u0e23\u0e31\u0e1a\u0e25\u0e39\u0e01\u0e04\u0e49\u0e32\u0e17\u0e23\u0e39 | true",
+      "url": "https://iservice.true.th/"
+    },
+    {
+      "description": "\u0e04\u0e49\u0e19\u0e2b\u0e32 \u0e40\u0e1b\u0e23\u0e35\u0e22\u0e1a\u0e40\u0e17\u0e35\u0e22\u0e1a \u0e41\u0e25\u0e30\u0e08\u0e31\u0e14\u0e01\u0e32\u0e23\u0e41\u0e1e\u0e47\u0e01\u0e40\u0e01\u0e08\u0e21\u0e37\u0e2d\u0e16\u0e37\u0e2d\u0e02\u0e2d\u0e07\u0e04\u0e38\u0e13\u0e44\u0e14\u0e49\u0e07\u0e48\u0e32\u0e22 \u0e46 \u0e43\u0e19\u0e17\u0e35\u0e48\u0e40\u0e14\u0e35\u0e22\u0e27 \u0e1e\u0e23\u0e49\u0e2d\u0e21\u0e02\u0e49\u0e2d\u0e21\u0e39\u0e25\u0e2a\u0e34\u0e17\u0e18\u0e34\u0e1b\u0e23\u0e30\u0e42\u0e22\u0e0a\u0e19\u0e4c \u0e01\u0e32\u0e23\u0e2a\u0e21\u0e31\u0e04\u0e23 \u0e41\u0e25\u0e30\u0e01\u0e32\u0e23\u0e43\u0e0a\u0e49\u0e07\u0e32\u0e19\u0e1c\u0e48\u0e32\u0e19 True App",
+      "published_at": "Th 2, 24 thg 8 2026 00:46:00 GMT",
+      "title": "Better Life on the #1 Smart Network in Thailand | True-dtac",
+      "url": "https://www.true.th/en"
+    },
+    {
+      "description": "\u0e2a\u0e31\u0e21\u0e1c\u0e31\u0e2a\u0e1b\u0e23\u0e30\u0e2a\u0e1a\u0e01\u0e32\u0e23\u0e13\u0e4c\u0e04\u0e27\u0e32\u0e21\u0e1a\u0e31\u0e19\u0e40\u0e17\u0e34\u0e07\u0e04\u0e23\u0e1a\u0e27\u0e07\u0e08\u0e23 \u0e14\u0e39\u0e2b\u0e19\u0e31\u0e07\u0e1f\u0e23\u0e35 \u0e17\u0e35\u0e27\u0e35\u0e2d\u0e2d\u0e19\u0e44\u0e25\u0e19\u0e4c \u0e1e\u0e23\u0e49\u0e2d\u0e21\u0e2a\u0e34\u0e17\u0e18\u0e34\u0e1e\u0e34\u0e40\u0e28\u0e29\u0e17\u0e35\u0e48\u0e14\u0e35\u0e01\u0e27\u0e48\u0e32 \u0e04\u0e23\u0e1a\u0e08\u0e1a\u0e43\u0e19\u0e17\u0e35\u0e48\u0e40\u0e14\u0e35\u0e22\u0e27\u0e01\u0e31\u0e1a TrueID.",
+      "published_at": "CN, 23 thg 8 2026 11:03:00 GMT",
+      "title": "TrueID | \u0e2a\u0e31\u0e21\u0e1c\u0e31\u0e2a\u0e42\u0e25\u0e01\u0e44\u0e23\u0e49\u0e02\u0e35\u0e14\u0e08\u0e33\u0e01\u0e31\u0e14\u0e01\u0e31\u0e1a\u0e17\u0e23\u0e39\u0e44\u0e2d\u0e14\u0e35",
+      "url": "https://www.trueid.net/th-th"
+    },
+    {
+      "description": "True is a leading provider of digital services and intelligent network solutions, offering innovative packages and devices for a better lifestyle.",
+      "published_at": "CN, 23 thg 8 2026 16:03:00 GMT",
+      "title": "True",
+      "url": "https://app.true.th/home"
+    },
+    {
+      "description": "\u0e02\u0e49\u0e2d\u0e21\u0e39\u0e25\u0e23\u0e32\u0e04\u0e32\u0e2b\u0e38\u0e49\u0e19 TRUE \u0e23\u0e32\u0e04\u0e32 \u0e1a\u0e23\u0e34\u0e29\u0e31\u0e17 \u0e17\u0e23\u0e39 \u0e04\u0e2d\u0e23\u0e4c\u0e1b\u0e2d\u0e40\u0e23\u0e0a\u0e31\u0e48\u0e19 \u0e08\u0e33\u0e01\u0e31\u0e14 (\u0e21\u0e2b\u0e32\u0e0a\u0e19) Favorites \u0e1a\u0e23\u0e34\u0e29\u0e31\u0e17 \u0e17\u0e23\u0e39 \u0e04\u0e2d\u0e23\u0e4c\u0e1b\u0e2d\u0e40\u0e23\u0e0a\u0e31\u0e48\u0e19 \u0e08\u0e33\u0e01\u0e31\u0e14 (\u0e21\u0e2b\u0e32\u0e0a\u0e19)",
+      "published_at": "CN, 23 thg 8 2026 19:24:00 GMT",
+      "title": "TRUE - \u0e23\u0e32\u0e04\u0e32 - \u0e15\u0e25\u0e32\u0e14\u0e2b\u0e25\u0e31\u0e01\u0e17\u0e23\u0e31\u0e1e\u0e22\u0e4c\u0e41\u0e2b\u0e48\u0e07\u0e1b\u0e23\u0e30\u0e40\u0e17\u0e28\u0e44\u0e17\u0e22",
+      "url": "https://www.set.or.th/th/market/product/stock/quote/TRUE/price"
+    },
+    {
+      "description": "All services from True are included here: TrueMove H, True 5G, TrueWiFi, TrueOnline, TrueID, TrueYou, TrueVisions. No.1 intelligent network in Asia-Pacific. Find the latest packages, devices, and more.",
+      "published_at": "CN, 23 thg 8 2026 18:34:00 GMT",
+      "title": "True - No.1 Best Mobile Network. Leader of Convergence Lifestyle",
+      "url": "https://prod-trueth-frontend.ascendcorp.com/en/"
+    },
+    {
+      "description": "True\u662f\u82f1\u8bed\u4e2d\u517c\u5177\u5f62\u5bb9\u8bcd\u3001\u526f\u8bcd\u3001\u540d\u8bcd\u4e0e\u52a8\u8bcd\u529f\u80fd\u7684\u591a\u4e49\u8bcd\uff0c\u53d1\u97f3\u4e3a\u82f1 [tru\u02d0]/\u7f8e [tru\u02d0]\uff0c\u5176\u57fa\u672c\u8bed\u4e49\u6db5\u76d6\u201c\u771f\u5b9e\u7684\u201d\u201c\u6b63\u786e\u7684\u201d\u201c\u51c6\u786e\u201d\u7b49\uff0c\u8bcd\u5f62\u53d8\u5316\u5305\u62ec\u6bd4\u8f83\u7ea7truer/more true\u548c\u6700\u9ad8\u7ea7truest/most true\u3002",
+      "published_at": "CN, 23 thg 8 2026 14:16:00 GMT",
+      "title": "True\uff08\u82f1\u8bed\u5355\u8bcd\uff09_\u767e\u5ea6\u767e\u79d1",
+      "url": "https://baike.baidu.com/item/True/63389755"
+    },
+    {
+      "description": "\u0e41\u0e08\u0e49\u0e07\u0e1b\u0e31\u0e0d\u0e2b\u0e32\u0e01\u0e32\u0e23\u0e43\u0e0a\u0e49\u0e07\u0e32\u0e19 True Future Journalist Award True Young Producer Award \u0e15\u0e34\u0e14\u0e15\u0e48\u0e2d\u0e42\u0e04\u0e23\u0e07\u0e01\u0e32\u0e23\u0e42\u0e23\u0e07\u0e40\u0e23\u0e35\u0e22\u0e19\u0e17\u0e23\u0e39\u0e1b\u0e25\u0e39\u0e01\u0e1b\u0e31\u0e0d\u0e0d\u0e32 Call Center \u0e42\u0e17\u0e23. 02-700-9055 \u0e41\u0e2d\u0e1b\u0e1e\u0e25\u0e34\u0e40\u0e04\u0e0a\u0e31\u0e19 TruePlookpanya \u0e14\u0e32\u0e27\u0e19\u0e4c\u0e42\u0e2b\u0e25\u0e14\u0e1f\u0e23\u0e35",
+      "published_at": "Th 2, 24 thg 8 2026 02:12:00 GMT",
+      "title": "\u0e17\u0e23\u0e39\u0e1b\u0e25\u0e39\u0e01\u0e1b\u0e31\u0e0d\u0e0d\u0e32 : \u0e04\u0e25\u0e31\u0e07\u0e04\u0e27\u0e32\u0e21\u0e23\u0e39\u0e49\u0e2d\u0e2d\u0e19\u0e44\u0e25\u0e19\u0e4c",
+      "url": "https://www.trueplookpanya.com/"
+    }
+  ],
+  "route": "LEGITIMATE_HISTORICAL_WEB_ARCHIVE",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

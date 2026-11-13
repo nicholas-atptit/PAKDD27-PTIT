@@ -1,0 +1,55 @@
+schema: ASEAN_PAPER2_FINAL_COHORT_FREEZE_POLICY_A2_1.0
+frozen_at_utc: '2026-08-25T00:00:00+00:00'
+trigger: ANY_LEGITIMATE_CENSUS_EXPANSION_THAT_CHANGES_THE_DISCLOSURE_EVENT_UNIVERSE
+invalidates_immediately:
+- current_final_primary_assumptions
+- current_chronological_event_ordering
+- current_next_shock_censor_plan
+- current_overlap_status
+- current_main_cohort
+- current_strict_cohort
+ordered_steps:
+- INGEST_ALL_FINAL_EVIDENCE
+- DEDUPLICATE
+- REBUILD_UPDATE_CHAINS
+- REBUILD_DISCLOSURE_CLUSTERS
+- RERUN_FROZEN_SEMANTIC_PRIMARY_SHOCK_PROCESS
+- REBUILD_FINAL_PRIMARY_REGISTRY
+- PERMIT_FINAL_PRIMARY_N_GT_80
+- CHRONOLOGICALLY_ORDER_PRIMARIES_WITHIN_SECURITY
+- RECOMPUTE_NEXT_PRIMARY_SHOCK_SESSION
+- RECOMPUTE_OVERLAP_AND_CENSOR_PLAN
+- RECOMPUTE_PRICE_ELIGIBILITY
+- RECOMPUTE_TIMING_ELIGIBILITY
+- RECOMPUTE_REFERENCE_PRICE_ELIGIBILITY
+- REBUILD_FINAL_MAIN_COHORT
+- REBUILD_FINAL_STRICT_EVIDENCE_SENSITIVITY_COHORT
+- HASH_FINAL_REGISTRY_AND_BOTH_COHORTS
+- FREEZE_ALL
+- AUTHORIZE_RECOVERY_ONLY_AFTERWARD
+final_primary_registry_permitted_to_exceed_80: true
+stale_censor_plan_invariant:
+  every_next_shock_censor_plan_records_parent_primary_registry_sha256: true
+  if_parent_registry_hash_differs_from_final_registry_hash: P2_FINAL_NEXT_SHOCK_CENSOR_PLAN_REBUILT=FALSE
+    AND RECOVERY_CODE_MUST_REFUSE_EXECUTION
+  no_stale_censor_plan_may_enter_outcome_computation: true
+lineage_requirement: MAIN_AND_STRICT_FINAL_COHORTS_MUST_SHARE_IDENTICAL_PARENT_FINAL_REGISTRY_SHA256
+new_gates_added_all_false_until_freeze:
+- P2_FINAL_PRIMARY_REGISTRY_REBUILT
+- P2_FINAL_EVENT_ORDER_REBUILT_AFTER_CENSUS
+- P2_FINAL_NEXT_SHOCK_CENSOR_PLAN_REBUILT
+- P2_FINAL_MAIN_COHORT_FROZEN
+- P2_STRICT_FINAL_COHORT_REBUILT
+- P2_FINAL_ANALYSIS_COHORT_FROZEN
+restart_requires_all_new_gates_true: true
+lineage_state_rule:
+  current: INTERIM_PRE_FINAL_CENSUS
+  final_lineage_authorized_pre_freeze: false
+  no_recovery_code_may_execute_while_lineage_state_is_not_FINAL_FROZEN: true
+  final_fields_remain_null_until_full_final_rebuild:
+  - final_primary_registry_version
+  - final_primary_registry_sha256
+  - final_main_parent_registry_sha256
+  - final_strict_parent_registry_sha256
+  - final_same_parent_registry
+  census_expansion_invalidates_any_previous_final_lineage_candidate: true

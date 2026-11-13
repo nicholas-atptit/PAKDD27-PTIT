@@ -1,0 +1,75 @@
+schema: ASEAN_EVENT_RECOVERY_V7_PRIMARY_SHOCK_SEMANTIC_POLICY_1.0
+frozen_at_utc: "2026-08-24T00:00:00+00:00"
+frozen_before_v7_semantic_adjudication: true
+price_outcomes_permitted: false
+candidate_population: TITLE_METADATA_PRIMARY_CANDIDATE
+
+final_classes:
+  - PRIMARY_SHOCK
+  - SECONDARY_ECONOMIC_EVENT
+  - ROUTINE_EVENT
+  - NOT_ASSESSABLE
+
+semantic_statuses:
+  - HIGH_CONFIDENCE_PRIMARY_SHOCK
+  - PRIMARY_SHOCK_MANUAL_VALIDATED
+  - SECONDARY_EVENT
+  - ROUTINE_EVENT
+  - NOT_ASSESSABLE
+  - REJECTED_AS_PRIMARY
+
+automatic_high_confidence:
+  evidence_required: authoritative_title_or_metadata_is_unambiguous
+  qualifying_concepts:
+    - BANKRUPTCY_OR_INSOLVENCY
+    - PAYMENT_DEFAULT
+    - FORMAL_TRADING_SUSPENSION
+    - PLANT_FIRE_OR_EXPLOSION
+    - FACTORY_OR_MINE_SHUTDOWN
+    - FORMAL_MERGER_OR_TAKEOVER
+    - REGULATORY_SANCTION_OR_PENALTY
+    - MATERIAL_LITIGATION_JUDGMENT
+    - MAJOR_ASSET_SALE_OR_ACQUISITION
+    - RIGHTS_OFFERING
+    - CAPITAL_REDUCTION
+    - CREDIT_RATING_ACTION
+    - MATERIAL_CYBER_BREACH
+    - MAJOR_CONTRACT_GAIN_OR_TERMINATION
+  generic_category_label_is_sufficient: false
+
+routine_or_rejected:
+  - ORDINARY_DIVIDEND
+  - REGULAR_EARNINGS_WITHOUT_IDENTIFIED_SHOCK
+  - ROUTINE_AGM_OR_EGM
+  - ORDINARY_MANAGEMENT_APPOINTMENT
+  - ROUTINE_DEBT_DOCUMENTATION
+  - ADMINISTRATIVE_LISTING_NOTICE
+  - MINOR_SHAREHOLDING_NOTIFICATION
+  - PERIODIC_REPORTING
+
+ambiguity_rule:
+  requires_context_status: REQUIRES_SEMANTIC_REVIEW
+  unresolved_final_status: NOT_ASSESSABLE
+  unresolved_primary_shock_final: false
+
+qa:
+  selection_seed: 20260824
+  preferred_sample_size: 400
+  minimum_sample_size: 300
+  stratify_by: [market, event_category, automatic_or_manual, ambiguity, year]
+  reviewer_a: deterministic_concept_and_negation_rules
+  reviewer_b: independently_encoded_conservative_lexical_rules
+  true:
+    minimum_overall_agreement: 0.90
+    minimum_primary_precision: 0.90
+    maximum_false_primary_rate: 0.05
+    minimum_each_market_agreement: 0.85
+  warning:
+    minimum_overall_agreement: 0.80
+    minimum_primary_precision: 0.85
+    maximum_false_primary_rate: 0.10
+    minimum_each_market_agreement: 0.75
+  hard_fail:
+    ambiguous_event_classified_primary: true
+    price_outcome_used: true
+    systematic_category_error: true

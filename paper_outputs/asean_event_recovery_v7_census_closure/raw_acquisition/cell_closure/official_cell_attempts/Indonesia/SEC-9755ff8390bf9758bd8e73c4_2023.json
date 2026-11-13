@@ -1,0 +1,522 @@
+{
+  "access_control_bypass_used": false,
+  "acquisition_method": "OFFICIAL_IDX_CANONICAL_MIRROR_EXACT_GAP_QUERY",
+  "archive_pages_inspected": 1,
+  "attempt_timestamp": "2026-08-24T05:29:48.909419+00:00",
+  "closure_evidence": "NONTERMINAL_EXACT_GAP_ATTEMPT;NO_COMPLETE_ENUMERATION_EVIDENCE",
+  "date_range_observed_end": "2023-08-24",
+  "date_range_observed_start": "2023-01-01",
+  "final_url": "https://block.idx.id/primary/NewsAnnouncement/GetAllAnnouncement?keywords=ANTM&pageNumber=1&pageSize=1000&dateFrom=20230101&dateTo=20230824&lang=en",
+  "http_access_result": "HTTP_200",
+  "http_status": 200,
+  "market": "Indonesia",
+  "notes": "Old-window IDX response cannot establish full archive enumeration.",
+  "ontology_filter_applied": false,
+  "primary_status_after": "PARTIAL",
+  "primary_status_before": "PARTIAL",
+  "provider_declared_total": 12,
+  "records_retrieved": 12,
+  "request_error": "",
+  "request_params": {
+    "dateFrom": "20230101",
+    "dateTo": "20230824",
+    "keywords": "ANTM",
+    "lang": "en",
+    "pageNumber": 1,
+    "pageSize": 1000
+  },
+  "request_url": "https://block.idx.id/primary/NewsAnnouncement/GetAllAnnouncement",
+  "response_bytes": 27289,
+  "response_headers": {
+    "Age": "0",
+    "CF-RAY": "a2fff62c9a4d75cb-HKG",
+    "Cache-Control": "public, max-age=300",
+    "Connection": "keep-alive",
+    "Content-Encoding": "gzip",
+    "Content-Type": "application/json; charset=utf-8",
+    "Date": "Mon, 24 Aug 2026 05:29:51 GMT",
+    "Expires": "-1",
+    "Permissions-Policy": "geolocation=(), camera=(), microphone=()",
+    "Referrer-Policy": "strict-origin-when-cross-origin",
+    "Server": "cloudflare",
+    "Set-Cookie": "EGRUM_BTM=5e8feadb-bc44-464c-a0f2-2842ad43c52f#~#1.B.11||0; path=/; secure, __cf_bm=2e0ZMPpKhiCdmeeuqcX69.0u.DvI.rxhrIyWOwxeSOs-1787549390.8174403-1.0.1.1-IZsdEOzOHY9n1vjeH6cKxEVTAdhenE1hM02oRqnkz8pGwqJ5SG_qCKsKPuaMZ_vT0T6TMfLEE984zgpYacliJzdeyDpqZemY6OhB09XB7NdbyqfIAyh3wmQh9TfVoVk5; HttpOnly; SameSite=None; Secure; Path=/; Domain=idx.id; Expires=Mon, 24 Aug 2026 05:59:51 GMT",
+    "Strict-Transport-Security": "max-age=63072000; includeSubDomains; preload, max-age=31536000; includeSubDomains; preload",
+    "Transfer-Encoding": "chunked",
+    "X-Cache": "MISS",
+    "X-Cache-Hits": "0",
+    "X-Content-Type-Options": "nosniff, nosniff",
+    "X-Frame-Options": "SAMEORIGIN, SAMEORIGIN",
+    "X-Permitted-Cross-Domain-Policies": "strict-origin-when-cross-origin;",
+    "X-Served-By": "app1",
+    "X-XSS-Protection": "0",
+    "cf-cache-status": "DYNAMIC"
+  },
+  "response_json": {
+    "ItemCount": 12,
+    "Items": [
+      {
+        "AnnouncementNo": "2290/692/DCS/2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/47afbf82ea_d38384890a.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230809_ANTM_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31359822.pdf",
+            "PDFFilename": "47afbf82ea_d38384890a.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/37cbe00416_899c681d1f.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230809_ANTM_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31359822_lamp1.pdf",
+            "PDFFilename": "37cbe00416_899c681d1f.pdf"
+          }
+        ],
+        "Code": "ANTM                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230809155211-2290/692/DCS/2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31359822-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31359822-0\",\"PDFFilename\":\"37cbe00416_899c681d1f.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/37cbe00416_899c681d1f.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230809_ANTM_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31359822_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31359822-0\",\"PDFFilename\":\"47afbf82ea_d38384890a.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/47afbf82ea_d38384890a.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230809_ANTM_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31359822.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-08-09T15:52:11",
+        "Title": "Monthly Report of Securities Holders Registration"
+      },
+      {
+        "AnnouncementNo": "2206/692/DCS/2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/71bba80633_c0b68c0c48.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230731_ANTM_Laporan Informasi dan Fakta Material_31356200.pdf",
+            "PDFFilename": "71bba80633_c0b68c0c48.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/09e3c91cdd_01d0bc5796.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230731_ANTM_Laporan Informasi dan Fakta Material_31356200_lamp1.pdf",
+            "PDFFilename": "09e3c91cdd_01d0bc5796.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/d4427295ef_2b7c224153.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230731_ANTM_Laporan Informasi dan Fakta Material_31356200_lamp2.pdf",
+            "PDFFilename": "d4427295ef_2b7c224153.pdf"
+          }
+        ],
+        "Code": "ANTM                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230731182214-2206/692/DCS/2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31356200-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31356200-0\",\"PDFFilename\":\"09e3c91cdd_01d0bc5796.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/09e3c91cdd_01d0bc5796.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230731_ANTM_Laporan Informasi dan Fakta Material_31356200_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31356200-0\",\"PDFFilename\":\"d4427295ef_2b7c224153.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/d4427295ef_2b7c224153.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230731_ANTM_Laporan Informasi dan Fakta Material_31356200_lamp2.pdf\"},{\"JMSXGroupID\":\"f-31356200-0\",\"PDFFilename\":\"71bba80633_c0b68c0c48.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/71bba80633_c0b68c0c48.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230731_ANTM_Laporan Informasi dan Fakta Material_31356200.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-07-31T18:22:14",
+        "Title": "Material Information or Facts Report Submission of Quarterly Report for the Second Quarter of 2023"
+      },
+      {
+        "AnnouncementNo": "2208/692/DCS/2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/1c2549a6a4_dcb14b32c5.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230728_ANTM_Laporan Informasi dan Fakta Material_31355439.pdf",
+            "PDFFilename": "1c2549a6a4_dcb14b32c5.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/d41b2af55c_7016d54061.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230728_ANTM_Laporan Informasi dan Fakta Material_31355439_lamp1.pdf",
+            "PDFFilename": "d41b2af55c_7016d54061.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/f740e76aee_57cd978bb0.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230728_ANTM_Laporan Informasi dan Fakta Material_31355439_lamp2.pdf",
+            "PDFFilename": "f740e76aee_57cd978bb0.pdf"
+          }
+        ],
+        "Code": "ANTM                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230728202010-2208/692/DCS/2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31355439-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31355439-0\",\"PDFFilename\":\"d41b2af55c_7016d54061.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/d41b2af55c_7016d54061.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230728_ANTM_Laporan Informasi dan Fakta Material_31355439_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31355439-0\",\"PDFFilename\":\"f740e76aee_57cd978bb0.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/f740e76aee_57cd978bb0.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230728_ANTM_Laporan Informasi dan Fakta Material_31355439_lamp2.pdf\"},{\"JMSXGroupID\":\"f-31355439-0\",\"PDFFilename\":\"1c2549a6a4_dcb14b32c5.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/1c2549a6a4_dcb14b32c5.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230728_ANTM_Laporan Informasi dan Fakta Material_31355439.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-07-28T20:20:10",
+        "Title": "Material Information or Facts Report ANTAM and BNI Hold MSMEs Bazaar for Indonesia"
+      },
+      {
+        "AnnouncementNo": "2207/692/DCS/2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/d0311fcc6e_c3b578ef44.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230727_ANTM_Laporan Informasi dan Fakta Material_31354894.pdf",
+            "PDFFilename": "d0311fcc6e_c3b578ef44.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/ee9107ad3f_e115a3f110.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230727_ANTM_Laporan Informasi dan Fakta Material_31354894_lamp1.pdf",
+            "PDFFilename": "ee9107ad3f_e115a3f110.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/f5192949db_eee2aa5d18.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230727_ANTM_Laporan Informasi dan Fakta Material_31354894_lamp2.pdf",
+            "PDFFilename": "f5192949db_eee2aa5d18.pdf"
+          }
+        ],
+        "Code": "ANTM                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230727162749-2207/692/DCS/2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31354894-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31354894-0\",\"PDFFilename\":\"ee9107ad3f_e115a3f110.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/ee9107ad3f_e115a3f110.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230727_ANTM_Laporan Informasi dan Fakta Material_31354894_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31354894-0\",\"PDFFilename\":\"f5192949db_eee2aa5d18.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/f5192949db_eee2aa5d18.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230727_ANTM_Laporan Informasi dan Fakta Material_31354894_lamp2.pdf\"},{\"JMSXGroupID\":\"f-31354894-0\",\"PDFFilename\":\"d0311fcc6e_c3b578ef44.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/d0311fcc6e_c3b578ef44.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230727_ANTM_Laporan Informasi dan Fakta Material_31354894.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-07-27T16:27:49",
+        "Title": "Material Information or Facts Report ANTAM Launches New Silver and Gold Collection: The Enchanting Cultural Heritage of Indonesia"
+      },
+      {
+        "AnnouncementNo": "2050/692/DCS/2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/2a71128400_51f4653524.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230714_ANTM_Laporan Informasi dan Fakta Material_31341953.pdf",
+            "PDFFilename": "2a71128400_51f4653524.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/5bc271eb99_847589f55a.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230714_ANTM_Laporan Informasi dan Fakta Material_31341953_lamp1.pdf",
+            "PDFFilename": "5bc271eb99_847589f55a.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/60279b09d9_f07ee447af.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230714_ANTM_Laporan Informasi dan Fakta Material_31341953_lamp2.pdf",
+            "PDFFilename": "60279b09d9_f07ee447af.pdf"
+          }
+        ],
+        "Code": "ANTM                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230714195813-2050/692/DCS/2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31341953-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31341953-0\",\"PDFFilename\":\"5bc271eb99_847589f55a.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/5bc271eb99_847589f55a.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230714_ANTM_Laporan Informasi dan Fakta Material_31341953_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31341953-0\",\"PDFFilename\":\"60279b09d9_f07ee447af.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/60279b09d9_f07ee447af.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230714_ANTM_Laporan Informasi dan Fakta Material_31341953_lamp2.pdf\"},{\"JMSXGroupID\":\"f-31341953-0\",\"PDFFilename\":\"2a71128400_51f4653524.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/2a71128400_51f4653524.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230714_ANTM_Laporan Informasi dan Fakta Material_31341953.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-07-14T19:58:13",
+        "Title": "Material Information or Facts Report ANTAM Distributes Cash Dividend to Shareholders of Rp1.91 Trillion"
+      },
+      {
+        "AnnouncementNo": "1970/692/DCS/2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/7705ce8f1b_883db16b60.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230714_ANTM_Laporan Informasi dan Fakta Material_31341914.pdf",
+            "PDFFilename": "7705ce8f1b_883db16b60.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/d736467e54_3d67ef6d8b.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230714_ANTM_Laporan Informasi dan Fakta Material_31341914_lamp1.pdf",
+            "PDFFilename": "d736467e54_3d67ef6d8b.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/c4cfe7e543_0903c8233a.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230714_ANTM_Laporan Informasi dan Fakta Material_31341914_lamp2.pdf",
+            "PDFFilename": "c4cfe7e543_0903c8233a.pdf"
+          }
+        ],
+        "Code": "ANTM                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230714175123-1970/692/DCS/2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31341914-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31341914-0\",\"PDFFilename\":\"d736467e54_3d67ef6d8b.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/d736467e54_3d67ef6d8b.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230714_ANTM_Laporan Informasi dan Fakta Material_31341914_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31341914-0\",\"PDFFilename\":\"c4cfe7e543_0903c8233a.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/c4cfe7e543_0903c8233a.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230714_ANTM_Laporan Informasi dan Fakta Material_31341914_lamp2.pdf\"},{\"JMSXGroupID\":\"f-31341914-0\",\"PDFFilename\":\"7705ce8f1b_883db16b60.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/7705ce8f1b_883db16b60.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230714_ANTM_Laporan Informasi dan Fakta Material_31341914.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-07-14T17:51:23",
+        "Title": "Material Information or Facts Report Consistent in Implementing ESG, ANTAM Remains Part of the SRI-KEHATI Index, ESG Sector Leaders IDX KEHATI Index, and ESG Quality 45 IDX KEHATI Index"
+      },
+      {
+        "AnnouncementNo": "2057/692/KAT/2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/af6dd526f4_de8cce26c3.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230714_ANTM_Laporan Penggunaan Dana Hasil Penawaran Umum_31341894.pdf",
+            "PDFFilename": "af6dd526f4_de8cce26c3.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/a6dc7ff28b_01331bde31.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230714_ANTM_Laporan Penggunaan Dana Hasil Penawaran Umum_31341894_lamp1.pdf",
+            "PDFFilename": "a6dc7ff28b_01331bde31.pdf"
+          }
+        ],
+        "Code": "ANTM                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230714171848-2057/692/KAT/2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31341894-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31341894-0\",\"PDFFilename\":\"a6dc7ff28b_01331bde31.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/a6dc7ff28b_01331bde31.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230714_ANTM_Laporan Penggunaan Dana Hasil Penawaran Umum_31341894_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31341894-0\",\"PDFFilename\":\"af6dd526f4_de8cce26c3.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/af6dd526f4_de8cce26c3.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230714_ANTM_Laporan Penggunaan Dana Hasil Penawaran Umum_31341894.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-07-14T17:18:48",
+        "Title": "Report of Use of Fund from The Public Offering"
+      },
+      {
+        "AnnouncementNo": "2049/692/DCS/2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/4083a675d9_4db980441b.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230714_ANTM_Laporan Informasi dan Fakta Material_31341698.pdf",
+            "PDFFilename": "4083a675d9_4db980441b.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/142416ee35_889306ba8f.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230714_ANTM_Laporan Informasi dan Fakta Material_31341698_lamp1.pdf",
+            "PDFFilename": "142416ee35_889306ba8f.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/9140ee8a60_d5ed70b0ca.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230714_ANTM_Laporan Informasi dan Fakta Material_31341698_lamp2.pdf",
+            "PDFFilename": "9140ee8a60_d5ed70b0ca.pdf"
+          }
+        ],
+        "Code": "ANTM                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230714115059-2049/692/DCS/2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31341698-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31341698-0\",\"PDFFilename\":\"142416ee35_889306ba8f.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/142416ee35_889306ba8f.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230714_ANTM_Laporan Informasi dan Fakta Material_31341698_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31341698-0\",\"PDFFilename\":\"9140ee8a60_d5ed70b0ca.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/9140ee8a60_d5ed70b0ca.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230714_ANTM_Laporan Informasi dan Fakta Material_31341698_lamp2.pdf\"},{\"JMSXGroupID\":\"f-31341698-0\",\"PDFFilename\":\"4083a675d9_4db980441b.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/4083a675d9_4db980441b.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230714_ANTM_Laporan Informasi dan Fakta Material_31341698.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-07-14T11:50:59",
+        "Title": "Material Information or Facts Report ANTAM Received the 2023 Marketeers Sustainable Marketing Excellence Award"
+      },
+      {
+        "AnnouncementNo": "1969/692/DCS/2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/7b68567688_191fa89966.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230710_ANTM_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31340238.pdf",
+            "PDFFilename": "7b68567688_191fa89966.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/a22b50e132_cb1a23ce51.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230710_ANTM_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31340238_lamp1.pdf",
+            "PDFFilename": "a22b50e132_cb1a23ce51.pdf"
+          }
+        ],
+        "Code": "ANTM                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230710214109-1969/692/DCS/2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31340238-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31340238-0\",\"PDFFilename\":\"a22b50e132_cb1a23ce51.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/a22b50e132_cb1a23ce51.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230710_ANTM_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31340238_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31340238-0\",\"PDFFilename\":\"7b68567688_191fa89966.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/7b68567688_191fa89966.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230710_ANTM_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31340238.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-07-10T21:41:09",
+        "Title": "Monthly Report of Securities Holders Registration"
+      },
+      {
+        "AnnouncementNo": "1996/692/DCS/2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/117f3924ca_4e12743771.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230710_ANTM_Laporan Bulanan Aktivitas Eksplorasi_31340199.pdf",
+            "PDFFilename": "117f3924ca_4e12743771.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/4fd06de955_5401944cc1.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230710_ANTM_Laporan Bulanan Aktivitas Eksplorasi_31340199_lamp2.pdf",
+            "PDFFilename": "4fd06de955_5401944cc1.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/4cf7993c74_ab0c41e3a0.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230710_ANTM_Laporan Bulanan Aktivitas Eksplorasi_31340199_lamp1.pdf",
+            "PDFFilename": "4cf7993c74_ab0c41e3a0.pdf"
+          }
+        ],
+        "Code": "ANTM                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230710192116-1996/692/DCS/2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31340199-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31340199-0\",\"PDFFilename\":\"4fd06de955_5401944cc1.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/4fd06de955_5401944cc1.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230710_ANTM_Laporan Bulanan Aktivitas Eksplorasi_31340199_lamp2.pdf\"},{\"JMSXGroupID\":\"f-31340199-0\",\"PDFFilename\":\"4cf7993c74_ab0c41e3a0.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/4cf7993c74_ab0c41e3a0.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230710_ANTM_Laporan Bulanan Aktivitas Eksplorasi_31340199_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31340199-0\",\"PDFFilename\":\"117f3924ca_4e12743771.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/117f3924ca_4e12743771.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230710_ANTM_Laporan Bulanan Aktivitas Eksplorasi_31340199.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-07-10T19:21:16",
+        "Title": "Monthly Exploration Activities Report"
+      },
+      {
+        "AnnouncementNo": "535/DCS/09/2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/a64966e5bd_91af42faee.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230708_ANTM_Laporan Informasi dan Fakta Material_31339231.pdf",
+            "PDFFilename": "a64966e5bd_91af42faee.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/c26c3255e3_fcbf2b3f98.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230708_ANTM_Laporan Informasi dan Fakta Material_31339231_lamp2.pdf",
+            "PDFFilename": "c26c3255e3_fcbf2b3f98.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/8bb4500224_ac2b2f93f9.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230708_ANTM_Laporan Informasi dan Fakta Material_31339231_lamp1.pdf",
+            "PDFFilename": "8bb4500224_ac2b2f93f9.pdf"
+          }
+        ],
+        "Code": "ANTM                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230708092845-535/DCS/09/2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31339231-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31339231-0\",\"PDFFilename\":\"c26c3255e3_fcbf2b3f98.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/c26c3255e3_fcbf2b3f98.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230708_ANTM_Laporan Informasi dan Fakta Material_31339231_lamp2.pdf\"},{\"JMSXGroupID\":\"f-31339231-0\",\"PDFFilename\":\"8bb4500224_ac2b2f93f9.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/8bb4500224_ac2b2f93f9.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230708_ANTM_Laporan Informasi dan Fakta Material_31339231_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31339231-0\",\"PDFFilename\":\"a64966e5bd_91af42faee.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/a64966e5bd_91af42faee.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230708_ANTM_Laporan Informasi dan Fakta Material_31339231.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-07-08T09:28:45",
+        "Title": "Material Information or Facts Report ANTAM Starts Initial Phase of Haltim Ferronickel Plant Commissioning "
+      },
+      {
+        "AnnouncementNo": "1927/00/DCS/2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/808bcf8ea0_2a652108a0.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230703_ANTM_Laporan Informasi dan Fakta Material_31336269.pdf",
+            "PDFFilename": "808bcf8ea0_2a652108a0.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/d3759fbe4f_9489e16800.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230703_ANTM_Laporan Informasi dan Fakta Material_31336269_lamp1.pdf",
+            "PDFFilename": "d3759fbe4f_9489e16800.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/f1c73c7ba0_88bcceb271.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230703_ANTM_Laporan Informasi dan Fakta Material_31336269_lamp2.pdf",
+            "PDFFilename": "f1c73c7ba0_88bcceb271.pdf"
+          }
+        ],
+        "Code": "ANTM                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230703173750-1927/00/DCS/2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31336269-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31336269-0\",\"PDFFilename\":\"d3759fbe4f_9489e16800.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/d3759fbe4f_9489e16800.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230703_ANTM_Laporan Informasi dan Fakta Material_31336269_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31336269-0\",\"PDFFilename\":\"f1c73c7ba0_88bcceb271.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/f1c73c7ba0_88bcceb271.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230703_ANTM_Laporan Informasi dan Fakta Material_31336269_lamp2.pdf\"},{\"JMSXGroupID\":\"f-31336269-0\",\"PDFFilename\":\"808bcf8ea0_2a652108a0.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/808bcf8ea0_2a652108a0.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230703_ANTM_Laporan Informasi dan Fakta Material_31336269.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-07-03T17:37:50",
+        "Title": "Material Information or Facts Report Eid al-Adha 1444 H, ANTAM Distributes 207 Sacrifice of Livestock Throughout the Operational Area"
+      }
+    ],
+    "PageCount": 1,
+    "PageNumber": 1,
+    "PageSize": 1000
+  },
+  "response_sha256": "d41011eed4859de43015172bd79494f965c59d77f340a9ebc3c7a5442f09eb0e",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CELL_CLOSURE_CAPTURE_1.0",
+  "secondary_diagnostic_flags": "ARCHIVE_TRUNCATION;HISTORICAL_EXPORT_REQUIRED",
+  "security_id": "SEC-9755ff8390bf9758bd8e73c4",
+  "source": "IDX",
+  "source_type": "TIER_1_EXCHANGE",
+  "structurally_unresolved": true,
+  "ticker": "ANTM",
+  "warm_http_status": null,
+  "year": 2023
+}

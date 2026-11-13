@@ -1,0 +1,80 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:45:13.278366+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-053",
+  "final_url": "https://www.bing.com/search?format=rss&q=site%3Aweb.archive.org+%22%22+%22DELTA%22+2022",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "site:web.archive.org \"\" \"DELTA\" 2022",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-053/LEGITIMATE_HISTORICAL_WEB_ARCHIVE.xml",
+  "response_bytes": 5603,
+  "response_sha256": "93fc33a7e5a26e48b3a2c4fb98d29d451787ee7dcdebf113e507845195524d0e",
+  "result_count": 10,
+  "results": [
+    {
+      "description": "Account Suspended! Please contact our support team for further assistance. *If you\u2019re the owner of this website and have questions, reach out to Bluehost. We\u2019re happy to help.",
+      "published_at": "Th 7, 22 thg 8 2026 01:38:00 GMT",
+      "title": "ITI Education",
+      "url": "https://www.itieducation.com/"
+    },
+    {
+      "description": "NALCO Recruitment 2022- NALCO at Smelter & Power Complex, Angul is looking for committed, promising and result oriented candidates to join the organization as per details given below.",
+      "published_at": "Th 2, 29 thg 6 2026 02:57:00 GMT",
+      "title": "NALCO Recruitment 2022 - ITI Education",
+      "url": "https://www.itieducation.com/nalco-recruitment-2022/"
+    },
+    {
+      "description": "Gujarat Metro ITI Maintainer Recruitment 2021- 33 Post, Eligibility, Salary, Selection Process and Full Notification- Gujarat Metro Rail Corporation Limited (GMRC) Are Invited Online Application Form for the Post of ITI Maintainer on contractual basis. Those Candidates Are Interested to the Following Recruitment Can Read the Full Notification Before Apply Online Application Form.",
+      "published_at": "Th 7, 18 thg 7 2026 13:40:00 GMT",
+      "title": "Gujarat Metro ITI Maintainer Recruitment 2021 - ITI Education",
+      "url": "https://www.itieducation.com/gujarat-metro-iti-maintainer-recruitment-2021/"
+    },
+    {
+      "description": "IFFCO Apprentice 2022- IFFCO Phulpur Unit, Post-Ghiyanagar, Distt-Prayagraj 212404(UP) invites application for Apprenticeship Training as per The Apprentices",
+      "published_at": "Th 7, 01 thg 8 2026 11:36:00 GMT",
+      "title": "IFFCO Apprentice 2022 - ITI Education",
+      "url": "https://www.itieducation.com/iffco-apprentice-2022/"
+    },
+    {
+      "description": "NFL Recruitment 2021- 55 Post, Eligibility, Salary, Selection Process and Full Notification- National Fertilizers Limited (NFL) Are Invited Online Application Form for the Post of Attendant Grade-I on Permanent Basis. Those Candidates Are Interested to the Following Recruitment Can Read the Full Notification Before Apply Online Application Form.",
+      "published_at": "Th 7, 11 thg 7 2026 18:35:00 GMT",
+      "title": "NFL Recruitment 2021 - ITI Education",
+      "url": "https://www.itieducation.com/nfl-recruitment-2021/"
+    },
+    {
+      "description": "RPCAU Technician Recruitment 2023- 16 Post, Eligibility, Salary, Selection Process and Full Notification- Dr. Rajendra Prasad Central Agricultural University",
+      "published_at": "Th 7, 01 thg 8 2026 12:19:00 GMT",
+      "title": "RPCAU Technician Recruitment 2023 - ITI Education",
+      "url": "https://www.itieducation.com/rpcau-technician-recruitment-2023/"
+    },
+    {
+      "description": "MNNIT Allahabad Technician/Senior Technician Recruitment 2023- 43 Post, Qualification, Salary, Selection Process and Full Notification- Motilal Nehru National",
+      "published_at": "Th 3, 21 thg 7 2026 16:14:00 GMT",
+      "title": "MNNIT Allahabad Technician Recruitment 2023 - ITI Education",
+      "url": "https://www.itieducation.com/mnnit-allahabad-technician-recruitment-2023/"
+    },
+    {
+      "description": "BIS Recruitment 2024- 19 Post, Qualification, Salary, Selection Process and Full Notification- Bureau of Indian Standards (BIS) Are Invited Online Application",
+      "published_at": "Th 6, 24 thg 7 2026 06:02:00 GMT",
+      "title": "BIS Recruitment 2024 - ITI Education",
+      "url": "https://www.itieducation.com/bis-recruitment-2024/"
+    },
+    {
+      "description": "SSB Recruitment 2023- 311 Post, Qualification, Salary, Selection Process and Full Notification- Sashastra Seema Bal (SSB) Are Invited Online Application Form",
+      "published_at": "Th 5, 16 thg 7 2026 15:08:00 GMT",
+      "title": "SSB Recruitment 2023 - ITI Education",
+      "url": "https://www.itieducation.com/ssb-recruitment-2023/"
+    },
+    {
+      "description": "Step-2 Subsequent to registration in the portal mentioned above, the interested eligible candidates shall submit the physical application form along with required certificates at ECIL counter-Govt.ITI Musheerabad on 08.08.2022 or at ECIL counter- Govt.QQS ITI-Girls Mehadipatnam on 12.09.2022.",
+      "published_at": "Th 7, 11 thg 7 2026 10:21:00 GMT",
+      "title": "ECIL Apprentice Form 2022 - ITI Education",
+      "url": "https://www.itieducation.com/ecil-apprentice-form-2022/"
+    }
+  ],
+  "route": "LEGITIMATE_HISTORICAL_WEB_ARCHIVE",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

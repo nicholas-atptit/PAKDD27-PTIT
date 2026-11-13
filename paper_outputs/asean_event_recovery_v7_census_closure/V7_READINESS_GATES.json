@@ -1,0 +1,39 @@
+{
+  "conditional_recovery_outputs_created": false,
+  "gates": {
+    "EVENT_RECALL_AUDIT_READY": "TRUE",
+    "FULL_FOUR_MARKET_EVENT_CENSUS_READY": "FALSE",
+    "FULL_FOUR_MARKET_PRICE_SCOPE_READY": "PASS_WITH_WARNINGS",
+    "PAPER_EMPIRICAL_CORE_READY": "FALSE",
+    "PRICE_LAYER_ID_READY": "TRUE",
+    "PRICE_LAYER_MY_READY": "TRUE",
+    "PRICE_LAYER_TH_READY": "PASS_WITH_WARNINGS",
+    "PRICE_LAYER_VN_READY": "TRUE",
+    "PRIMARY_RECOVERY_SAMPLE_ADEQUATE": "FALSE",
+    "PRIMARY_SHOCK_SEMANTIC_VALIDATION_READY": "PASS_WITH_WARNINGS",
+    "RECOVERY_ANALYSIS_READY": "NOT_RUN",
+    "RECOVERY_EVENT_ONTOLOGY_READY": "TRUE",
+    "RECOVERY_RESTART_ALLOWED": "FALSE"
+  },
+  "metrics": {
+    "canonical_events": 39496,
+    "challenge_cells_evaluable": 100,
+    "challenge_cells_selected": 100,
+    "critical_missed_events": 0,
+    "event_cells": 1488,
+    "future_leakage": 0,
+    "primary_recovery_sample": 0,
+    "semantic_primary_by_market": {
+      "Indonesia": 14,
+      "Malaysia": 2,
+      "Thailand": 64
+    },
+    "semantic_primary_shocks": 80,
+    "strict_universe_securities": 248,
+    "terminal_event_cells": 771,
+    "terminal_event_share": 0.5181451612903226,
+    "vietnam_semantic_primary_observations": 0
+  },
+  "recovery_block_reason": "FULL_FOUR_MARKET_EVENT_CENSUS_READY;PRIMARY_RECOVERY_SAMPLE_ADEQUATE;RECOVERY_RESTART_ALLOWED;PAPER_EMPIRICAL_CORE_READY",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_READINESS_GATES_1.0"
+}

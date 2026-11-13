@@ -1,0 +1,80 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:45:00.966111+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-029",
+  "final_url": "https://www.bing.com/search?format=rss&q=site%3Asc.com.my+%22%22+OR+%221961%22+2021",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "site:sc.com.my \"\" OR \"1961\" 2021",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-029/REGULATOR_ARCHIVE.xml",
+  "response_bytes": 4848,
+  "response_sha256": "0dec03d87008fbd6c05561b2bd512aeef155c18d1ba26429cdefd1b3ce42b5c8",
+  "result_count": 10,
+  "results": [
+    {
+      "description": "Blooket is an exciting new take on the modern classroom review game. It aims to match action with education to create the ultimate learning experience!",
+      "published_at": "CN, 23 thg 8 2026 05:55:00 GMT",
+      "title": "Blooket \u2013 Fun, Free, Educational Games for Everyone",
+      "url": "https://www.blooket.com/"
+    },
+    {
+      "description": "Log in to your Blooket account to create sets, host games, discover new sets, unlock Blooks, view stats, update your account, and manage your Blooks",
+      "published_at": "CN, 23 thg 8 2026 08:18:00 GMT",
+      "title": "Log in - Blooket",
+      "url": "https://id.blooket.com/login"
+    },
+    {
+      "description": "Join a game of Blooket to answer questions and compete in a fierce clash to determine who is the best and what Blook will come out victorious.",
+      "published_at": "Th 2, 24 thg 8 2026 04:21:00 GMT",
+      "title": "Play Blooket | Blooket",
+      "url": "https://play.blooket.com/play"
+    },
+    {
+      "description": "Sign up for a Blooket account to create sets, host games, discover new sets, unlock Blooks, view stats, update your account, and manage your Blooks",
+      "published_at": "CN, 23 thg 8 2026 08:04:00 GMT",
+      "title": "Sign up | Blooket",
+      "url": "https://id.blooket.com/signup"
+    },
+    {
+      "description": "How to Host a Blooket Game Trying to host a game right now? To get started, find a set by visiting \"My Sets\" or \"Discover\" Question sets are the building blocks for all Blooket games. You can browse the 20+ million question sets that have been created by other users or create your own set. 1.",
+      "published_at": "CN, 23 thg 8 2026 02:13:00 GMT",
+      "title": "How to Host a Blooket Game",
+      "url": "https://help.blooket.com/hc/en-us/articles/15984215236503-How-to-Host-a-Blooket-Game"
+    },
+    {
+      "description": "Hosting Games How to host live games, view reports, assign homework, and more!",
+      "published_at": "CN, 23 thg 8 2026 14:30:00 GMT",
+      "title": "Hosting Games \u2013 Blooket",
+      "url": "https://help.blooket.com/hc/en-us/sections/15973925358103-Hosting-Games"
+    },
+    {
+      "description": "Request an email to reset your password if you have lost or forgotten it. An email will then be sent with instructions on how to reset your password",
+      "published_at": "Th 7, 22 thg 8 2026 12:59:00 GMT",
+      "title": "Password Reset | Blooket",
+      "url": "https://id.blooket.com/forgot"
+    },
+    {
+      "description": "Or view Blooket Verified sets organized by Subject & Grade in the Blooket Curriculum section 4. Click on the set to be taken to the set page 5. Select \"Host\" 6. Select a game mode 7. After selecting a game mode, click \"Host\" 8. Adjust the settings to fit your needs 9. Select \"Host Now\" when you are ready to begin 9.",
+      "published_at": "CN, 23 thg 8 2026 15:06:00 GMT",
+      "title": "Blooket Quick Start Guide for Teachers",
+      "url": "https://help.blooket.com/hc/en-us/articles/16015371934487-Blooket-Quick-Start-Guide-for-Teachers"
+    },
+    {
+      "description": "Blooket Quick Start Guide for Teachers How to Sign Up for Blooket What is a Blook?",
+      "published_at": "Th 4, 19 thg 8 2026 21:02:00 GMT",
+      "title": "Getting Started \u2013 Blooket",
+      "url": "https://help.blooket.com/hc/en-us/sections/15973899748375-Getting-Started"
+    },
+    {
+      "description": "Your quick-start guide to Blooket Getting Started Your quick-start guide to Blooket",
+      "published_at": "CN, 23 thg 8 2026 14:30:00 GMT",
+      "title": "Getting Started \u2013 Blooket",
+      "url": "https://help.blooket.com/hc/en-us/sections/16281684530711-Getting-Started"
+    }
+  ],
+  "route": "REGULATOR_ARCHIVE",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

@@ -1,0 +1,6 @@
+stale_run_min_sessions,rows_flagged,rows_flagged_with_official_or_marketwide_evidence,rows_flagged_unverified,coverage_retained,B5_outcome_n,B5_R100,B5_mrl_median,B5_rmst100,B5_relapse,note
+2,2737,2438,299,0.9908005750060456,33,0.9545454545454546,-0.19512192350246083,,9/28,"prespecified default 5 (config v1.0); grid reported, not used to select a value"
+3,1711,1568,143,0.9942465808635839,33,0.9545454545454546,-0.19512192350246083,,8/28,"prespecified default 5 (config v1.0); grid reported, not used to select a value"
+5,1211,1121,90,0.9959259209501035,33,0.9393939393939393,-0.19512192350246083,,8/28,"prespecified default 5 (config v1.0); grid reported, not used to select a value"
+10,1052,1021,31,0.9964633097777897,33,0.9393939393939393,-0.19512192350246083,,8/28,"prespecified default 5 (config v1.0); grid reported, not used to select a value"
+20,1052,1021,31,0.9964633097777897,33,0.9393939393939393,-0.19512192350246083,,8/28,"prespecified default 5 (config v1.0); grid reported, not used to select a value"

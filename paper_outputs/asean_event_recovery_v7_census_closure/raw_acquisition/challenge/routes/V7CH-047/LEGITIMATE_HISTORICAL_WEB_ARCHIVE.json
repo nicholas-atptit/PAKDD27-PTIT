@@ -1,0 +1,80 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:45:10.152237+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-047",
+  "final_url": "https://www.bing.com/search?format=rss&q=site%3Aweb.archive.org+%22%22+%223034%22+2026",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "site:web.archive.org \"\" \"3034\" 2026",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-047/LEGITIMATE_HISTORICAL_WEB_ARCHIVE.xml",
+  "response_bytes": 5110,
+  "response_sha256": "7b561bb1f6160bb9d4327c38beb73db2ea9c54d8689cb14b8b54b29748177dd7",
+  "result_count": 10,
+  "results": [
+    {
+      "description": "With this enhancement, taxpayers can conveniently make payments under the existing Income\u2011tax Act, 1961 for dues up to FY 2025\u201126, as well as under the Income\u2011tax Act, 2025 for Tax Year 2026\u201127 onwards\u2014all from a single interface.",
+      "published_at": "CN, 23 thg 8 2026 01:01:00 GMT",
+      "title": "Home | Income Tax Department",
+      "url": "https://www.incometax.gov.in/iec/foportal/"
+    },
+    {
+      "description": "Opps! JavaScript is either disabled or not supported in your browser. To access this site, please enable JavaScript in your browser settings or switch to a supported ...",
+      "published_at": "CN, 23 thg 8 2026 07:57:00 GMT",
+      "title": "e-Filing Home Page, Income Tax Department, Government of India",
+      "url": "https://eportal.incometax.gov.in/"
+    },
+    {
+      "description": "Login with net banking (Your Bank, Your Gateway \u2013 Login Now) 1 User Manual View All",
+      "published_at": "CN, 23 thg 8 2026 13:12:00 GMT",
+      "title": "Login - Income Tax Department",
+      "url": "https://www.incometax.gov.in/iec/foportal/newdownloads/login"
+    },
+    {
+      "description": "You can login to new portal using user ID & password and in case you have enabled login using Aadhaar OTP, ensure that your PAN is linked with Aadhaar and you have access to the Aadhaar linked mobile number to generate Aadhaar OTP and login to e-filing portal.",
+      "published_at": "Th 7, 22 thg 8 2026 17:59:00 GMT",
+      "title": "Login - Income Tax Department",
+      "url": "https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/login"
+    },
+    {
+      "description": "Income Tax Department of India portal for e-filing ITR, PAN/TAN services, tax payments, refund & status checks, forms, rules and taxpayer assistance.",
+      "published_at": "CN, 23 thg 8 2026 05:12:00 GMT",
+      "title": "Income Tax Department of India \u2013 e-Filing, Tax Services & Returns",
+      "url": "https://www.incometaxindia.gov.in/"
+    },
+    {
+      "description": "The official website for e-Filing of income tax returns and related services in India.",
+      "published_at": "Th 7, 22 thg 8 2026 18:06:00 GMT",
+      "title": "e-Filing Home Page, Income Tax Department, Government of India",
+      "url": "https://www.incometax.gov.in/iec/foservices/"
+    },
+    {
+      "description": "Access online Income Tax services including PAN, ITR filing, refunds and tax payments.",
+      "published_at": "CN, 23 thg 8 2026 13:04:00 GMT",
+      "title": "Income Tax Services Online | PAN, ITR & Tax",
+      "url": "https://incometaxindia.gov.in/tax-services"
+    },
+    {
+      "description": "The Login service enables a registered user of the e-Filing portal to access the e-Filing portal and all the services provided within the portal. There are various methods to login to the e-Filing portal.",
+      "published_at": "Th 7, 22 thg 8 2026 20:08:00 GMT",
+      "title": "Login User Manual - Income Tax Department",
+      "url": "https://www.incometax.gov.in/iec/foportal/help/how-to-log-in-e-filing-portal"
+    },
+    {
+      "description": "File Income Tax Return online easily. Learn ITR filing process, eligibility and return status.",
+      "published_at": "CN, 23 thg 8 2026 12:07:00 GMT",
+      "title": "File Income Tax Return Online | ITR Filing",
+      "url": "https://www.incometaxindia.gov.in/tax-services/file-income-tax-return"
+    },
+    {
+      "description": "How to File Tax Returns How to File Tax Returns For information on How to File Returns, please refer to the following resources: ITR-1 User Manual ITR-1 Frequently Asked Questions ITR-4 User Manual ITR-4 Frequently Asked Questions",
+      "published_at": "Th 7, 22 thg 8 2026 19:25:00 GMT",
+      "title": "How to File Tax Returns - Income Tax Department",
+      "url": "https://www.incometax.gov.in/iec/foportal/help/all-topics/tax-payer/individual/how-to-file-tax-returns"
+    }
+  ],
+  "route": "LEGITIMATE_HISTORICAL_WEB_ARCHIVE",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

@@ -1,0 +1,22 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:45:10.158226+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-050",
+  "http_status": "NOT_APPLICABLE_LOCAL_FROZEN_SOURCE",
+  "provider": "FROZEN_REPOSITORY_V1_3_AND_V1_6",
+  "query": "security_id=SEC-3390c0dd9d44a7e226c6e8aa;year=2026",
+  "result_count": 1,
+  "results": [
+    {
+      "description": "",
+      "published_at": "2026-04-14T14:00:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.aiwaegypt.com/5296"
+    }
+  ],
+  "route": "REPUTABLE_FINANCIAL_NEWS_ARCHIVE",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

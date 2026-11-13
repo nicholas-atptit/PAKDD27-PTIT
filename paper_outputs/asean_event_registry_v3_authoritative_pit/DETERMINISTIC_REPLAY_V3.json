@@ -1,0 +1,43 @@
+{
+  "checks": {
+    "CANONICAL_EVENT_REGISTRY_V3.csv": {
+      "first_sha256": "277abc53dfb0db5b30afc04c1e7aaad760dc12774373beafb9ae7272504fcd9c",
+      "match": true,
+      "replay_sha256": "277abc53dfb0db5b30afc04c1e7aaad760dc12774373beafb9ae7272504fcd9c"
+    },
+    "EVENT_ACQUISITION_COVERAGE_MATRIX.csv": {
+      "first_sha256": "c430f800d658689728f84e589a34612365c4a21929326ea4e29ebb150b72a019",
+      "match": true,
+      "replay_sha256": "c430f800d658689728f84e589a34612365c4a21929326ea4e29ebb150b72a019"
+    },
+    "EVENT_CLUSTER_AUDIT.csv": {
+      "first_sha256": "47d1fc69de08fe25c4cf5d4ca2fd61727538cf7ff0a472b3fa69f7fd6d8ab567",
+      "match": true,
+      "replay_sha256": "47d1fc69de08fe25c4cf5d4ca2fd61727538cf7ff0a472b3fa69f7fd6d8ab567"
+    },
+    "EVENT_EVIDENCE_LINKS_V3.csv": {
+      "first_sha256": "fec6ecdaab64bdebff7346e78307a74de8db2bb2937280d622e3fad319c14244",
+      "match": true,
+      "replay_sha256": "fec6ecdaab64bdebff7346e78307a74de8db2bb2937280d622e3fad319c14244"
+    },
+    "PRICE_SOURCE_PROVENANCE_V3.csv": {
+      "first_sha256": "3085720e525a26a8360c6b55b03bd40b8c2eb91b829b975a2ea13ffb8eaa65dc",
+      "match": true,
+      "replay_sha256": "3085720e525a26a8360c6b55b03bd40b8c2eb91b829b975a2ea13ffb8eaa65dc"
+    },
+    "SOURCE_INDEPENDENCE_AUDIT.csv": {
+      "first_sha256": "bfad47d091713cec743c3a77abb5f1e710c523c23f3931f12c08f866a505c6d6",
+      "match": true,
+      "replay_sha256": "bfad47d091713cec743c3a77abb5f1e710c523c23f3931f12c08f866a505c6d6"
+    },
+    "V12_CANDIDATE_FORENSIC_AUDIT.csv": {
+      "first_sha256": "43cd60df1ca75381373bdfbfdef71a280f3e1591c1dc84ad73396bded9adf561",
+      "match": true,
+      "replay_sha256": "43cd60df1ca75381373bdfbfdef71a280f3e1591c1dc84ad73396bded9adf561"
+    }
+  },
+  "live_acquisition_in_replay": false,
+  "pipeline_version": "ASEAN_EVENT_REGISTRY_V3_3.0.0",
+  "replay_boundary": "FROZEN_LOCAL_INPUTS_TO_DETERMINISTIC_ADJUDICATION",
+  "status": "PASS"
+}

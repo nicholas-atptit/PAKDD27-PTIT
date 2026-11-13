@@ -1,0 +1,80 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:44:58.450595+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-020",
+  "final_url": "https://www.bing.com/search?format=rss&q=%22Barito+Pacific+Tbk.%22+%22BRPT%22+2026+%28default+OR+merger+OR+fire+OR+suspension+OR+acquisition+OR+sanction+OR+rights+issue%29",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "\"Barito Pacific Tbk.\" \"BRPT\" 2026 (default OR merger OR fire OR suspension OR acquisition OR sanction OR rights issue)",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-020/WEB_SEARCH_DISCOVERY.xml",
+  "response_bytes": 6234,
+  "response_sha256": "66b4c5ec6f4280a3163179ec8fc9f5bc580265a0a159ffb9a9c8330476e01fb2",
+  "result_count": 10,
+  "results": [
+    {
+      "description": "\u73b0\u5728\uff0c\u8fd4\u56de\u5230\u670d\u52a1\u5e94\u7528\u7a0b\u5e8f\u4e2d\u6253\u5f00\u7684\u5c5e\u6027\u7a97\u53e3\uff0c\u7136\u540e\u5355\u51fb\u201c\u542f\u52a8\u201d\u4ee5\u91cd\u65b0\u542f\u52a8Print Spooler\u670d\u52a1\u3002 \u5355\u51fb\u201c\u786e\u5b9a\u201d\u5173\u95ed\u5c5e\u6027\u7a97\u53e3\uff0c\u4f60\u4e5f\u53ef\u4ee5\u7ee7\u7eed\u5e76\u9000\u51fa\u670d\u52a1\u5e94\u7528\u7a0b\u5e8f\u3002 \u4e00\u65e6\u91cd\u65b0\u542f\u52a8\u540e\u53f0\u6253\u5370\u7a0b\u5e8f\u670d\u52a1\uff0c\u961f\u5217\u4e2d\u7684\u6240\u6709\u6587\u6863\u90fd\u4f1a\u7acb\u5373\u91cd\u65b0\u542f\u52a8\u5e76\u53d1\u9001\u5230\u6253\u5370\u673a\u3002",
+      "published_at": "CN, 23 thg 8 2026 16:32:00 GMT",
+      "title": "\u5982\u4f55\u5728Windows\u4e2d\u53d6\u6d88\u6216\u5220\u9664\u5361\u4f4f\u7684\u6253\u5370\u4f5c\u4e1a - \u767e\u5ea6\u7ecf\u9a8c",
+      "url": "https://jingyan.baidu.com/article/9f7e7ec0de55552e29155467.html"
+    },
+    {
+      "description": "\u5bf9\u4e8e\u4e0d\u652f\u6301\u53cc\u9762\u6253\u5370\u529f\u80fd\u7684\u6253\u5370\u673a\uff0c\u8fd9\u91cc\u6709\u4e24\u79cd\u65b9\u6cd5\u5b9e\u73b0\u53cc\u9762\u6253\u5370\uff0c\u4e0b\u9762\u5c0f\u7f16\u4f1a\u5206\u522b\u4ecb\u7ecd\uff0c\u53ef\u80fd\u4f1a\u6709\u4e00\u70b9\u4e71\uff0c\u5982\u679c\u6709\u4ec0\u4e48\u4e0d\u660e\u767d\u7684\uff0c\u5927\u5bb6\u53ef\u4ee5\u548c\u5c0f\u7f16\u8054\u7cfb\u3002\u8fd9\u91cc\u9700\u8981\u5148\u8bf4\u660e\u4e00\u4e0b\uff1a\u6bcf\u53f0\u6253\u5370\u673a\u7684\u8fdb\u7eb8\u3001\u51fa\u7eb8\u65b9\u5411\u53ef\u80fd\u662f\u4e0d\u4e00\u6837\u7684\uff0c\u4f46\u662f\u6b63\u89c4\u7684\u6253\u5370\u673a\u7eb8\u76d2\u5e95\u90e8\u90fd\u4f1a\u6709\u6807\u8bc6\uff0c\u56fe\u4e2d\u662f\u5c0f\u7f16\u7684\u6253\u5370\u673a\u7eb8\u76d2\u5e95\u90e8\u7684 ...",
+      "published_at": "CN, 23 thg 8 2026 21:04:00 GMT",
+      "title": "\u6253\u5370\u673a\u5982\u4f55\u6b63\u53cd\u9762\u6253\u5370\uff08\u53cc\u9762\u6253\u5370\uff09\uff1f - \u767e\u5ea6\u7ecf\u9a8c",
+      "url": "https://jingyan.baidu.com/article/295430f19fb4bb0c7f005065.html"
+    },
+    {
+      "description": "\u4ee5\u4e0b\u5185\u5bb9\u662fCSDN\u793e\u533a\u5173\u4e8ePytest----\u5982\u4f55\u4f7f\u7528--capture\u53c2\u6570\u8bbe\u7f6e\u5b9e\u65f6\u6253\u5370\u53caCapture Log\u6253\u5370\u76f8\u5173\u5185\u5bb9\uff0c\u5982\u679c\u60f3\u4e86\u89e3\u66f4\u591a\u5173\u4e8eDevOps\u6280\u672f\u793e\u533a\u793e\u533a\u5176\u4ed6\u5185\u5bb9\uff0c\u8bf7\u8bbf\u95eeCSDN\u793e\u533a\u3002",
+      "published_at": "Th 2, 24 thg 8 2026 04:28:00 GMT",
+      "title": "Pytest----\u5982\u4f55\u4f7f\u7528--capture\u53c2\u6570\u8bbe\u7f6e\u5b9e\u65f6\u6253\u5370\u53caCapture Log\u6253\u5370",
+      "url": "https://bbs.csdn.net/topics/607940083"
+    },
+    {
+      "description": "\u4ee5\u4e0b\u5185\u5bb9\u662fCSDN\u793e\u533a\u5173\u4e8e\u3010\u7ecf\u9a8c\u3011Overleaf\u7684PDF\u6e32\u67d3\u4e0d\u51fa\u6765\u7684\u89e3\u51b3\u529e\u6cd5\u6c47\u603b\u76f8\u5173\u5185\u5bb9\uff0c\u5982\u679c\u60f3\u4e86\u89e3\u66f4\u591a\u5173\u4e8eshandianchengzi\u793e\u533a\u5176\u4ed6\u5185\u5bb9\uff0c\u8bf7\u8bbf\u95eeCSDN\u793e\u533a\u3002",
+      "published_at": "CN, 23 thg 8 2026 17:58:00 GMT",
+      "title": "\u3010\u7ecf\u9a8c\u3011Overleaf\u7684PDF\u6e32\u67d3\u4e0d\u51fa\u6765\u7684\u89e3\u51b3\u529e\u6cd5\u6c47\u603b-CSDN\u793e\u533a",
+      "url": "https://bbs.csdn.net/topics/611434029"
+    },
+    {
+      "description": "Microsoft Community",
+      "published_at": "Th 2, 10 thg 8 2026 07:29:00 GMT",
+      "title": "Microsoft Community",
+      "url": "https://answers.microsoft.com/en-us/microsoftedge/forum/all/outlook-live-email-print-function/f50a7225-5809-4129-bb92-9bb947843ac3"
+    },
+    {
+      "description": "Microsoft Community",
+      "published_at": "Th 4, 05 thg 8 2026 21:40:00 GMT",
+      "title": "Microsoft Community",
+      "url": "https://answers.microsoft.com/en-us/windows/forum/all/problem-with-windows-11-activation-and-microsoft/3cb94eda-0c6f-4df3-985b-9c2f2253c19a"
+    },
+    {
+      "description": "\u7535\u8111\u4e0a\u56fe\u7247\u600e\u4e48\u6253\u5370,\u6709\u65f6\u6211\u4eec\u9700\u8981\u6253\u5370\u7535\u8111\u4e0a\u9762\u7684\u56fe\u7247\uff0c\u4f46\u662f\u4e00\u4e9b\u4eba\u4e0d\u77e5\u9053\u600e\u4e48\u6253\u5370\uff0c\u90a3\u4e48\uff0c\u7535\u8111\u4e0a\u56fe\u7247\u600e\u4e48\u6253\u5370\u5462\uff0c\u4e0b\u9762\u672c\u6587\u5c31\u4ecb\u7ecd\u4e00\u4e0b\u3002ti\uff1a\u672c\u6587\u57fa\u4e8ewi10\u7cfb\u7edf\u4ecb\u7ecd\u7535\u8111\u4e0a\u56fe\u7247\u600e\u4e48\u6253\u5370\uff0c\u5176\u4ed6\u64cd\u4f5c\u7cfb\u7edf\u53ef\u4ee5\u53c2\u8003\u672c\u6587\u8fdb\u884c\u64cd\u4f5c\uff01",
+      "published_at": "Th 7, 22 thg 8 2026 15:57:00 GMT",
+      "title": "\u7535\u8111\u4e0a\u56fe\u7247\u600e\u4e48\u6253\u5370 - \u767e\u5ea6\u7ecf\u9a8c",
+      "url": "https://jingyan.baidu.com/article/6b182309033117fa58e159d7.html"
+    },
+    {
+      "description": "\u600e\u4e48\u8bbe\u7f6e\u6253\u5370\u673a\u53cc\u9762\u6253\u5370 \u53cc\u9762\u6253\u5370\u5982\u4f55\u8bbe\u7f6e,\u6253\u5370\u673a\u4f5c\u4e3a\u529e\u516c\u6700\u5e38\u7528\u7684\u5de5\u5177\uff0c\u6211\u4eec\u7ecf\u5e38\u4f1a\u9047\u5230\u53cc\u9762\u6253\u5370\u7684\u95ee\u9898\u3002\u8fd9\u91cc\u5497\u569b\u7b80\u5355\u4ee5\u529e\u516c\u7684\u6253\u5370\u673a\u8bbe\u7f6e\uff0c\u5982\u4f55\u8bbe\u7f6e\u6253\u5370\u673a\u53cc\u9762\u6253\u5370\u3002\u5176\u4ed6\u6253\u5370\u673a\u8bbe\u7f6e\uff0c\u4ee5\u6b64\u7c7b\u63a8\u53ef\u80fd\u4f4d\u7f6e\u7a0d\u5fae\u4e0d\u4e00\u6837",
+      "published_at": "Th 6, 21 thg 8 2026 20:38:00 GMT",
+      "title": "\u600e\u4e48\u8bbe\u7f6e\u6253\u5370\u673a\u53cc\u9762\u6253\u5370 \u53cc\u9762\u6253\u5370\u5982\u4f55\u8bbe\u7f6e-\u767e\u5ea6\u7ecf\u9a8c",
+      "url": "https://jingyan.baidu.com/article/495ba841d7d50538b30ede26.html"
+    },
+    {
+      "description": "Word\u4e2d\u600e\u4e48\u8bbe\u7f6e\u5f69\u8272\u6253\u5370,\u5982\u679cWord\u6587\u6863\u4e2d\u4f7f\u7528\u4e86\u5f69\u8272\u7684\u6587\u5b57\u6216\u8005\u56fe\u5f62\u7b49\uff0c\u5728\u7528\u5f69\u8272\u6253\u5370\u673a\u6253\u5370\u65f6\u53d1\u73b0\u6253\u5370\u51fa\u6765\u7684\u662f\u9ed1\u767d\u6548\u679c\uff0c\u53ef\u80fd\u662f\u56e0\u4e3a\u6253\u5370\u673a\u8bbe\u7f6e\u95ee\u9898\uff0c\u8fd9\u91cc\u4ecb\u7ecdWord\u4e2d\u600e\u4e48\u8bbe\u7f6e\u5f69\u8272\u6253\u5370\uff0c\u4ee5\u4f9b\u53c2\u8003\u3002",
+      "published_at": "Th 7, 22 thg 8 2026 00:13:00 GMT",
+      "title": "Word\u4e2d\u600e\u4e48\u8bbe\u7f6e\u5f69\u8272\u6253\u5370 - \u767e\u5ea6\u7ecf\u9a8c",
+      "url": "https://jingyan.baidu.com/article/d169e186f627f4036711d814.html"
+    },
+    {
+      "description": "Ctrl+Print Screen \u8fd9\u662fwin\u7535\u8111\u7cfb\u7edf\u81ea\u5e26\u7684\u622a\u56fe\u5feb\u6377\u64cd\u4f5c\u952e\uff0c\u952e\u76d8\u6309\u4f4f\u3010Ctrl+Print Screen\u3011\u952e\uff08\u901a\u5e38\u7b80\u5199\u4e3aPrtscr\uff09\u53ef\u622a\u53d6\u6574\u4e2a\u7535\u8111\u5c4f\u5e55\u3002",
+      "published_at": "CN, 23 thg 8 2026 16:32:00 GMT",
+      "title": "\u7535\u8111\u622a\u56fe\u5feb\u6377\u952eCtrl\u52a0\u4ec0\u4e48\uff1f - \u767e\u5ea6\u7ecf\u9a8c",
+      "url": "https://jingyan.baidu.com/article/9f7e7ec0d58a482e281554bc.html"
+    }
+  ],
+  "route": "WEB_SEARCH_DISCOVERY",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

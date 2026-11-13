@@ -1,0 +1,36 @@
+{
+  "deterministic_replay_pass": true,
+  "results": [
+    {
+      "paper1": {
+        "content_mismatch": [],
+        "extra": [],
+        "missing": []
+      },
+      "paper2": {
+        "content_mismatch": [],
+        "extra": [],
+        "missing": []
+      },
+      "run": 1,
+      "zero_mismatch": true
+    },
+    {
+      "paper1": {
+        "content_mismatch": [],
+        "extra": [],
+        "missing": []
+      },
+      "paper2": {
+        "content_mismatch": [],
+        "extra": [],
+        "missing": []
+      },
+      "run": 2,
+      "zero_mismatch": true
+    }
+  ],
+  "runs_completed": 2,
+  "runs_requested": 2,
+  "schema": "FULL_MANUSCRIPT_EXPORT_DETERMINISTIC_REPLAY_1.0"
+}

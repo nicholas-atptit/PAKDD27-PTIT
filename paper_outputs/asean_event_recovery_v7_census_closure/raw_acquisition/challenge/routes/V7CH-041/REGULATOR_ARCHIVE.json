@@ -1,0 +1,80 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:45:06.463584+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-041",
+  "final_url": "https://www.bing.com/search?format=rss&q=site%3Asc.com.my+%22%22+OR+%225235SS%22+2024",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "site:sc.com.my \"\" OR \"5235SS\" 2024",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-041/REGULATOR_ARCHIVE.xml",
+  "response_bytes": 5248,
+  "response_sha256": "0693301a656a1289eb09b507c2111c8d7758982ac4e0e155cceba491d74d46f8",
+  "result_count": 10,
+  "results": [
+    {
+      "description": "US News is a recognized leader in college, grad school, hospital, mutual fund, and car rankings. Track elected officials, research health conditions, and find news you can use in politics ...",
+      "published_at": "CN, 11 thg 6 2023 22:20:00 GMT",
+      "title": "U.S. News & World Report: News, Rankings and Analysis on Politics ...",
+      "url": "https://www.usnews.com/"
+    },
+    {
+      "description": "See our top picks for the best SUVs for 2026. Browse through our expert ratings of the top-ranked SUVs to find the vehicle that is right for you.",
+      "published_at": "Th 6, 07 thg 8 2026 04:12:00 GMT",
+      "title": "Best SUVs for 2026 - Top-Rated SUV Models | U.S. News",
+      "url": "https://cars.usnews.com/cars-trucks/rankings/suvs"
+    },
+    {
+      "description": "U.S. News Best Hospitals 2026-2027 Helping patients and families find the best healthcare for more than 30 years. Find the best hospital near you.",
+      "published_at": "Th 7, 27 thg 8 2022 21:00:00 GMT",
+      "title": "Best Hospitals | U.S. News Hospital Rankings and Ratings",
+      "url": "https://health.usnews.com/best-hospitals"
+    },
+    {
+      "description": "US News ranks the best hospitals in the U.S. by specialty, including cancer, neurology, rheumatology and more.",
+      "published_at": "Th 3, 05 thg 11 2024 01:49:00 GMT",
+      "title": "Best Hospitals by Specialty: National Rankings | US News",
+      "url": "https://health.usnews.com/best-hospitals/rankings"
+    },
+    {
+      "description": "US News has breaking world news on the war in Iraq and Afghanistan, international business news about the European and Asian economic market, and more.",
+      "published_at": "Th 2, 12 thg 1 2026 23:41:00 GMT",
+      "title": "World News Headlines - US News and World Report",
+      "url": "https://www.usnews.com/news/world"
+    },
+    {
+      "description": "Find out which cars are #1 in our rankings of best cars, read the latest car reviews, find the best deals and use our shopping tools to find your next car.",
+      "published_at": "Th 2, 06 thg 2 2023 16:13:00 GMT",
+      "title": "Best Cars, Best Trucks, and Best SUVs | U.S. News & World Report",
+      "url": "https://cars.usnews.com/cars-trucks"
+    },
+    {
+      "description": "With SpaceX losing altitude and several big IPOs on the docket, investors have much to mull over for the remainder of 2026.",
+      "published_at": "Th 2, 15 thg 6 2026 18:30:00 GMT",
+      "title": "7 Best Recent and Upcoming IPOs in 2026 - U.S. News",
+      "url": "https://money.usnews.com/investing/articles/new-and-upcoming-ipos-in-2026"
+    },
+    {
+      "description": "The latest business news and financial news on the market and economy. Get financial advice to wisely invest and manage your personal finances to pay for college, retirement, buying a car, and more.",
+      "published_at": "Th 2, 24 thg 8 2026 03:38:00 GMT",
+      "title": "U.S. News\u2019 Rankings & Advice: Credit Cards, Loans, & Investing",
+      "url": "https://money.usnews.com/"
+    },
+    {
+      "description": "It includes a press release template, sample social media posts, and information about obtaining permission to display the relevant U.S. News-trademarked Best Places award \"badge\" (logo). City officials, chambers of commerce, and economic-development agencies may contact permissions@usnews.com for a copy.",
+      "published_at": "Th 5, 13 thg 8 2020 03:51:00 GMT",
+      "title": "Living in Charlotte, NC | U.S. News",
+      "url": "https://realestate.usnews.com/places/north-carolina/charlotte"
+    },
+    {
+      "description": "US News is a recognized leader in college, grad school, hospital, mutual fund, and car rankings. Track elected officials, research health conditions, and find news you can use in politics, business, health, and education.",
+      "published_at": "Th 4, 28 thg 1 2026 23:58:00 GMT",
+      "title": "The 2025 Relocation Map: America\u2019s Most Desirable Cities, States and ...",
+      "url": "https://realestate.usnews.com/home-services/moving/moving-trends"
+    }
+  ],
+  "route": "REGULATOR_ARCHIVE",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

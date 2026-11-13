@@ -1,0 +1,3034 @@
+{
+  "acquisition_status": "OBSERVED",
+  "aliases_queried": [
+    "SRIL"
+  ],
+  "attempts": [
+    {
+      "alias": "SRIL",
+      "effective_end": "2026-06-01",
+      "effective_start": "2023-08-25",
+      "market": "Indonesia",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "reason": "IDX_PUBLIC_WINDOW_ROWS_OBSERVED",
+      "records": 57,
+      "request_reference": "https://block.idx.id/primary/NewsAnnouncement/GetAllAnnouncement",
+      "requested_end": "2026-06-01",
+      "requested_start": "2021-01-01",
+      "retrieved_at": "2026-08-24T04:26:29.914109+00:00",
+      "security_id": "SEC-7c04c272b84c789147673d40",
+      "status": "OBSERVED"
+    }
+  ],
+  "full_disclosure_enumeration": true,
+  "market": "Indonesia",
+  "ontology_filter_applied": false,
+  "provider": "IDX_DISCLOSURE_PROVIDER",
+  "query_end": "2026-06-01",
+  "query_start": "2021-01-01",
+  "record_count": 56,
+  "records": [
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "SRIL",
+      "language": "en",
+      "matched_alias": "SRIL",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2023-09-08T09:36:43+07:00",
+      "published_at_original": "2023-09-08T09:36:43",
+      "published_at_utc": "2023-09-08T02:36:43+00:00",
+      "raw": {
+        "AnnouncementNo": "001/CoS/IX/2023/SRIL",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202309/5730e09b36_f351dc9378.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230905_SRIL_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31396660.pdf",
+            "PDFFilename": "5730e09b36_f351dc9378.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202309/2794f0aa71_981c251e0a.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230905_SRIL_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31396660_lamp1.pdf",
+            "PDFFilename": "2794f0aa71_981c251e0a.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202309/ff2844c500_31371dd68f.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230905_SRIL_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31396660_lamp2.pdf",
+            "PDFFilename": "ff2844c500_31371dd68f.pdf"
+          }
+        ],
+        "Code": "SRIL                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230908093643-001/CoS/IX/2023/SRIL_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31396660-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31396660-0\",\"PDFFilename\":\"2794f0aa71_981c251e0a.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202309/2794f0aa71_981c251e0a.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230905_SRIL_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31396660_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31396660-0\",\"PDFFilename\":\"ff2844c500_31371dd68f.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202309/ff2844c500_31371dd68f.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230905_SRIL_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31396660_lamp2.pdf\"},{\"JMSXGroupID\":\"f-31396660-0\",\"PDFFilename\":\"5730e09b36_f351dc9378.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202309/5730e09b36_f351dc9378.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230905_SRIL_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31396660.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-09-08T09:36:43",
+        "Title": "Monthly Report of Securities Holders Registration"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Monthly Report of Securities Holders Registration",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202309/5730e09b36_f351dc9378.pdf",
+      "v6_record_day": "2023-09-08"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "SRIL",
+      "language": "en",
+      "matched_alias": "SRIL",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2023-10-09T15:48:32+07:00",
+      "published_at_original": "2023-10-09T15:48:32",
+      "published_at_utc": "2023-10-09T08:48:32+00:00",
+      "raw": {
+        "AnnouncementNo": "001/CoS/X/2023/SRIL",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202310/7d0b98dd97_75c7bb7cf4.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20231009_SRIL_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31446636.pdf",
+            "PDFFilename": "7d0b98dd97_75c7bb7cf4.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202310/a71ad578c7_58c457fe31.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20231009_SRIL_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31446636_lamp2.pdf",
+            "PDFFilename": "a71ad578c7_58c457fe31.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202310/8de1b326ef_27ca4de2cb.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20231009_SRIL_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31446636_lamp1.pdf",
+            "PDFFilename": "8de1b326ef_27ca4de2cb.pdf"
+          }
+        ],
+        "Code": "SRIL                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20231009154832-001/CoS/X/2023/SRIL_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31446636-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31446636-0\",\"PDFFilename\":\"a71ad578c7_58c457fe31.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202310/a71ad578c7_58c457fe31.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20231009_SRIL_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31446636_lamp2.pdf\"},{\"JMSXGroupID\":\"f-31446636-0\",\"PDFFilename\":\"8de1b326ef_27ca4de2cb.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202310/8de1b326ef_27ca4de2cb.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20231009_SRIL_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31446636_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31446636-0\",\"PDFFilename\":\"7d0b98dd97_75c7bb7cf4.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202310/7d0b98dd97_75c7bb7cf4.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20231009_SRIL_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31446636.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-10-09T15:48:32",
+        "Title": "Monthly Report of Securities Holders Registration"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Monthly Report of Securities Holders Registration",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202310/7d0b98dd97_75c7bb7cf4.pdf",
+      "v6_record_day": "2023-10-09"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "SRIL",
+      "language": "en",
+      "matched_alias": "SRIL",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2023-11-08T14:35:57+07:00",
+      "published_at_original": "2023-11-08T14:35:57",
+      "published_at_utc": "2023-11-08T07:35:57+00:00",
+      "raw": {
+        "AnnouncementNo": "002/CoS/XI/2023/SRIL",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202311/ce9e5c5ef9_d37159de27.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20231106_SRIL_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31505624.pdf",
+            "PDFFilename": "ce9e5c5ef9_d37159de27.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202311/e3e68b9834_fefa558e8c.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20231106_SRIL_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31505624_lamp1.pdf",
+            "PDFFilename": "e3e68b9834_fefa558e8c.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202311/16fc7d08ab_afbdd8e83d.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20231106_SRIL_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31505624_lamp2.pdf",
+            "PDFFilename": "16fc7d08ab_afbdd8e83d.pdf"
+          }
+        ],
+        "Code": "SRIL                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20231108143557-002/CoS/XI/2023/SRIL_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31505624-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31505624-0\",\"PDFFilename\":\"ce9e5c5ef9_d37159de27.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202311/ce9e5c5ef9_d37159de27.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20231106_SRIL_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31505624.pdf\"},{\"JMSXGroupID\":\"f-31505624-0\",\"PDFFilename\":\"e3e68b9834_fefa558e8c.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202311/e3e68b9834_fefa558e8c.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20231106_SRIL_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31505624_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31505624-0\",\"PDFFilename\":\"16fc7d08ab_afbdd8e83d.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202311/16fc7d08ab_afbdd8e83d.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20231106_SRIL_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31505624_lamp2.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-11-08T14:35:57",
+        "Title": "Monthly Report of Securities Holders Registration"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Monthly Report of Securities Holders Registration",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202311/ce9e5c5ef9_d37159de27.pdf",
+      "v6_record_day": "2023-11-08"
+    },
+    {
+      "category": "(Form Koreksi)",
+      "issuer_id": "SRIL",
+      "language": "en",
+      "matched_alias": "SRIL",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2023-11-14T10:38:16+07:00",
+      "published_at_original": "2023-11-14T10:38:16",
+      "published_at_utc": "2023-11-14T03:38:16+00:00",
+      "raw": {
+        "AnnouncementNo": "005/CoS/XI/2023/SRIL",
+        "AnnouncementType": "(Form Koreksi)",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202311/08c34f2355_cf26afc727.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20231114_SRIL_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31519019.pdf",
+            "PDFFilename": "08c34f2355_cf26afc727.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202311/c9e036aec6_3b1614ae11.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20231114_SRIL_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31519019_lamp1.pdf",
+            "PDFFilename": "c9e036aec6_3b1614ae11.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202311/5a6c69e9ad_40ca0d1aed.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20231114_SRIL_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31519019_lamp2.pdf",
+            "PDFFilename": "5a6c69e9ad_40ca0d1aed.pdf"
+          }
+        ],
+        "Code": "SRIL                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20231114103816-005/CoS/XI/2023/SRIL_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31519019-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31519019-0\",\"PDFFilename\":\"08c34f2355_cf26afc727.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202311/08c34f2355_cf26afc727.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20231114_SRIL_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31519019.pdf\"},{\"JMSXGroupID\":\"f-31519019-0\",\"PDFFilename\":\"c9e036aec6_3b1614ae11.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202311/c9e036aec6_3b1614ae11.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20231114_SRIL_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31519019_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31519019-0\",\"PDFFilename\":\"5a6c69e9ad_40ca0d1aed.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202311/5a6c69e9ad_40ca0d1aed.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20231114_SRIL_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31519019_lamp2.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-11-14T10:38:16",
+        "Title": "Monthly Report of Securities Holders Registration (CORRECTION)"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Monthly Report of Securities Holders Registration (CORRECTION)",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202311/08c34f2355_cf26afc727.pdf",
+      "v6_record_day": "2023-11-14"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "SRIL",
+      "language": "en",
+      "matched_alias": "SRIL",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2023-11-20T20:13:26+07:00",
+      "published_at_original": "2023-11-20T20:13:26",
+      "published_at_utc": "2023-11-20T13:13:26+00:00",
+      "raw": {
+        "AnnouncementNo": "Peng-00093/BEI.PP3/11-2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202311/25cd00b1b4_ed7de2d0fe.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20231120_SRIL_Pengumuman Bursa_31530886.pdf",
+            "PDFFilename": "25cd00b1b4_ed7de2d0fe.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202311/350899cc7b_c62d769764.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20231120_SRIL_Pengumuman Bursa_31530886_lamp1.pdf",
+            "PDFFilename": "350899cc7b_c62d769764.pdf"
+          }
+        ],
+        "Code": "SRIL                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20231120201326-Peng-00093/BEI.PP3/11-2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31530886-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31530886-0\",\"PDFFilename\":\"25cd00b1b4_ed7de2d0fe.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202311/25cd00b1b4_ed7de2d0fe.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20231120_SRIL_Pengumuman Bursa_31530886.pdf\"},{\"JMSXGroupID\":\"f-31530886-0\",\"PDFFilename\":\"350899cc7b_c62d769764.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202311/350899cc7b_c62d769764.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20231120_SRIL_Pengumuman Bursa_31530886_lamp1.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-11-20T20:13:26",
+        "Title": "Delisting Potential"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Delisting Potential",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202311/25cd00b1b4_ed7de2d0fe.pdf",
+      "v6_record_day": "2023-11-20"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "SRIL",
+      "language": "en",
+      "matched_alias": "SRIL",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2023-12-07T10:52:30+07:00",
+      "published_at_original": "2023-12-07T10:52:30",
+      "published_at_utc": "2023-12-07T03:52:30+00:00",
+      "raw": {
+        "AnnouncementNo": "001/CoS/XII/2023/SRIL",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202312/e14af70c4d_4a80021e40.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20231206_SRIL_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31546182.pdf",
+            "PDFFilename": "e14af70c4d_4a80021e40.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202312/0bda8f72fd_ff2438eff9.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20231206_SRIL_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31546182_lamp2.pdf",
+            "PDFFilename": "0bda8f72fd_ff2438eff9.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202312/94a92fb2b1_3dd0e3adfd.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20231206_SRIL_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31546182_lamp1.pdf",
+            "PDFFilename": "94a92fb2b1_3dd0e3adfd.pdf"
+          }
+        ],
+        "Code": "SRIL                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20231207105230-001/CoS/XII/2023/SRIL_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31546182-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31546182-0\",\"PDFFilename\":\"0bda8f72fd_ff2438eff9.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202312/0bda8f72fd_ff2438eff9.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20231206_SRIL_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31546182_lamp2.pdf\"},{\"JMSXGroupID\":\"f-31546182-0\",\"PDFFilename\":\"94a92fb2b1_3dd0e3adfd.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202312/94a92fb2b1_3dd0e3adfd.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20231206_SRIL_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31546182_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31546182-0\",\"PDFFilename\":\"e14af70c4d_4a80021e40.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202312/e14af70c4d_4a80021e40.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20231206_SRIL_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31546182.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-12-07T10:52:30",
+        "Title": "Monthly Report of Securities Holders Registration"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Monthly Report of Securities Holders Registration",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202312/e14af70c4d_4a80021e40.pdf",
+      "v6_record_day": "2023-12-07"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "SRIL",
+      "language": "en",
+      "matched_alias": "SRIL",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2024-01-08T10:40:15+07:00",
+      "published_at_original": "2024-01-08T10:40:15",
+      "published_at_utc": "2024-01-08T03:40:15+00:00",
+      "raw": {
+        "AnnouncementNo": "001/CoS/I/2024/SRIL",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202401/f4494dec64_d952609944.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20240108_SRIL_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31565628.pdf",
+            "PDFFilename": "f4494dec64_d952609944.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202401/df921f1023_ce12906ba0.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20240108_SRIL_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31565628_lamp2.pdf",
+            "PDFFilename": "df921f1023_ce12906ba0.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202401/b65e3406a1_52ddaa36e0.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20240108_SRIL_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31565628_lamp1.pdf",
+            "PDFFilename": "b65e3406a1_52ddaa36e0.pdf"
+          }
+        ],
+        "Code": "SRIL                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20240108104015-001/CoS/I/2024/SRIL_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31565628-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31565628-0\",\"PDFFilename\":\"df921f1023_ce12906ba0.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202401/df921f1023_ce12906ba0.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20240108_SRIL_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31565628_lamp2.pdf\"},{\"JMSXGroupID\":\"f-31565628-0\",\"PDFFilename\":\"b65e3406a1_52ddaa36e0.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202401/b65e3406a1_52ddaa36e0.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20240108_SRIL_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31565628_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31565628-0\",\"PDFFilename\":\"f4494dec64_d952609944.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202401/f4494dec64_d952609944.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20240108_SRIL_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31565628.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2024-01-08T10:40:15",
+        "Title": "Monthly Report of Securities Holders Registration"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Monthly Report of Securities Holders Registration",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202401/f4494dec64_d952609944.pdf",
+      "v6_record_day": "2024-01-08"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "SRIL",
+      "language": "en",
+      "matched_alias": "SRIL",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2024-02-07T10:12:09+07:00",
+      "published_at_original": "2024-02-07T10:12:09",
+      "published_at_utc": "2024-02-07T03:12:09+00:00",
+      "raw": {
+        "AnnouncementNo": "001/CoS/II/2024/SRIL",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202402/5da7781a80_c1cb52b80e.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20240207_SRIL_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31575795.pdf",
+            "PDFFilename": "5da7781a80_c1cb52b80e.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202402/0e6f0b062a_bbeca021c1.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20240207_SRIL_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31575795_lamp1.pdf",
+            "PDFFilename": "0e6f0b062a_bbeca021c1.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202402/a241a38441_b04c92ccf8.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20240207_SRIL_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31575795_lamp2.pdf",
+            "PDFFilename": "a241a38441_b04c92ccf8.pdf"
+          }
+        ],
+        "Code": "SRIL                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20240207101209-001/CoS/II/2024/SRIL_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31575795-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31575795-0\",\"PDFFilename\":\"0e6f0b062a_bbeca021c1.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202402/0e6f0b062a_bbeca021c1.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20240207_SRIL_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31575795_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31575795-0\",\"PDFFilename\":\"a241a38441_b04c92ccf8.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202402/a241a38441_b04c92ccf8.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20240207_SRIL_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31575795_lamp2.pdf\"},{\"JMSXGroupID\":\"f-31575795-0\",\"PDFFilename\":\"5da7781a80_c1cb52b80e.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202402/5da7781a80_c1cb52b80e.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20240207_SRIL_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31575795.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2024-02-07T10:12:09",
+        "Title": "Monthly Report of Securities Holders Registration"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Monthly Report of Securities Holders Registration",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202402/5da7781a80_c1cb52b80e.pdf",
+      "v6_record_day": "2024-02-07"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "SRIL",
+      "language": "en",
+      "matched_alias": "SRIL",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2024-03-06T13:56:23+07:00",
+      "published_at_original": "2024-03-06T13:56:23",
+      "published_at_utc": "2024-03-06T06:56:23+00:00",
+      "raw": {
+        "AnnouncementNo": "003/CoS/III/2024/SRIL",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202403/7662649077_73dcebf0e4.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20240306_SRIL_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31593899.pdf",
+            "PDFFilename": "7662649077_73dcebf0e4.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202403/d76ccbc231_5f62807e79.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20240306_SRIL_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31593899_lamp1.pdf",
+            "PDFFilename": "d76ccbc231_5f62807e79.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202403/2283ffc329_fd1cb263ee.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20240306_SRIL_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31593899_lamp2.pdf",
+            "PDFFilename": "2283ffc329_fd1cb263ee.pdf"
+          }
+        ],
+        "Code": "SRIL                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20240306135623-003/CoS/III/2024/SRIL_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31593899-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31593899-0\",\"PDFFilename\":\"d76ccbc231_5f62807e79.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202403/d76ccbc231_5f62807e79.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20240306_SRIL_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31593899_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31593899-0\",\"PDFFilename\":\"2283ffc329_fd1cb263ee.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202403/2283ffc329_fd1cb263ee.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20240306_SRIL_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31593899_lamp2.pdf\"},{\"JMSXGroupID\":\"f-31593899-0\",\"PDFFilename\":\"7662649077_73dcebf0e4.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202403/7662649077_73dcebf0e4.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20240306_SRIL_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31593899.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2024-03-06T13:56:23",
+        "Title": "Monthly Report of Securities Holders Registration"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Monthly Report of Securities Holders Registration",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202403/7662649077_73dcebf0e4.pdf",
+      "v6_record_day": "2024-03-06"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "SRIL",
+      "language": "en",
+      "matched_alias": "SRIL",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2024-04-04T08:43:51+07:00",
+      "published_at_original": "2024-04-04T08:43:51",
+      "published_at_utc": "2024-04-04T01:43:51+00:00",
+      "raw": {
+        "AnnouncementNo": "002/CoS/IV/2024/SRIL",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202404/bab11d0289_c07ede5b8e.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20240403_SRIL_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31623423.pdf",
+            "PDFFilename": "bab11d0289_c07ede5b8e.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202404/6109274cde_6abd566af4.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20240403_SRIL_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31623423_lamp1.pdf",
+            "PDFFilename": "6109274cde_6abd566af4.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202404/295c7871c1_b1e28e8603.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20240403_SRIL_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31623423_lamp2.pdf",
+            "PDFFilename": "295c7871c1_b1e28e8603.pdf"
+          }
+        ],
+        "Code": "SRIL                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20240404084351-002/CoS/IV/2024/SRIL_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31623423-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31623423-0\",\"PDFFilename\":\"6109274cde_6abd566af4.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202404/6109274cde_6abd566af4.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20240403_SRIL_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31623423_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31623423-0\",\"PDFFilename\":\"295c7871c1_b1e28e8603.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202404/295c7871c1_b1e28e8603.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20240403_SRIL_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31623423_lamp2.pdf\"},{\"JMSXGroupID\":\"f-31623423-0\",\"PDFFilename\":\"bab11d0289_c07ede5b8e.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202404/bab11d0289_c07ede5b8e.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20240403_SRIL_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31623423.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2024-04-04T08:43:51",
+        "Title": "Monthly Report of Securities Holders Registration"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Monthly Report of Securities Holders Registration",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202404/bab11d0289_c07ede5b8e.pdf",
+      "v6_record_day": "2024-04-04"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "SRIL",
+      "language": "en",
+      "matched_alias": "SRIL",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2024-05-07T13:42:36+07:00",
+      "published_at_original": "2024-05-07T13:42:36",
+      "published_at_utc": "2024-05-07T06:42:36+00:00",
+      "raw": {
+        "AnnouncementNo": "003/CoS/V/2024/SRIL",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202405/a50cb2ad0f_d67d548bb9.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20240430_SRIL_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31631962.pdf",
+            "PDFFilename": "a50cb2ad0f_d67d548bb9.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202405/181b7a19d0_32eaf7c0d6.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20240430_SRIL_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31631962_lamp1.pdf",
+            "PDFFilename": "181b7a19d0_32eaf7c0d6.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202405/92bce5d8d3_8a6f9709e8.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20240430_SRIL_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31631962_lamp2.pdf",
+            "PDFFilename": "92bce5d8d3_8a6f9709e8.pdf"
+          }
+        ],
+        "Code": "SRIL                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20240507134236-003/CoS/V/2024/SRIL_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31631962-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31631962-0\",\"PDFFilename\":\"181b7a19d0_32eaf7c0d6.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202405/181b7a19d0_32eaf7c0d6.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20240430_SRIL_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31631962_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31631962-0\",\"PDFFilename\":\"92bce5d8d3_8a6f9709e8.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202405/92bce5d8d3_8a6f9709e8.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20240430_SRIL_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31631962_lamp2.pdf\"},{\"JMSXGroupID\":\"f-31631962-0\",\"PDFFilename\":\"a50cb2ad0f_d67d548bb9.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202405/a50cb2ad0f_d67d548bb9.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20240430_SRIL_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31631962.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2024-05-07T13:42:36",
+        "Title": "Monthly Report of Securities Holders Registration"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Monthly Report of Securities Holders Registration",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202405/a50cb2ad0f_d67d548bb9.pdf",
+      "v6_record_day": "2024-05-07"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "SRIL",
+      "language": "en",
+      "matched_alias": "SRIL",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2024-05-17T11:05:01+07:00",
+      "published_at_original": "2024-05-17T11:05:01",
+      "published_at_utc": "2024-05-17T04:05:01+00:00",
+      "raw": {
+        "AnnouncementNo": "008/CoS/V/2024/SRIL",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202405/4e7e4582f5_8e2700b66d.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20240517_SRIL_Pengumuman RUPS_31640199.pdf",
+            "PDFFilename": "4e7e4582f5_8e2700b66d.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202405/7d7f399194_2c711b3d92.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20240517_SRIL_Pengumuman RUPS_31640199_lamp1.pdf",
+            "PDFFilename": "7d7f399194_2c711b3d92.pdf"
+          }
+        ],
+        "Code": "SRIL                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20240517110501-008/CoS/V/2024/SRIL_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31640199-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31640199-0\",\"PDFFilename\":\"7d7f399194_2c711b3d92.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202405/7d7f399194_2c711b3d92.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20240517_SRIL_Pengumuman RUPS_31640199_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31640199-0\",\"PDFFilename\":\"4e7e4582f5_8e2700b66d.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202405/4e7e4582f5_8e2700b66d.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20240517_SRIL_Pengumuman RUPS_31640199.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2024-05-17T11:05:01",
+        "Title": "Announcement of Planning of Annual General Meeting of Shareholders"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Announcement of Planning of Annual General Meeting of Shareholders",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202405/4e7e4582f5_8e2700b66d.pdf",
+      "v6_record_day": "2024-05-17"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "SRIL",
+      "language": "en",
+      "matched_alias": "SRIL",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2024-05-29T18:12:43+07:00",
+      "published_at_original": "2024-05-29T18:12:43",
+      "published_at_utc": "2024-05-29T11:12:43+00:00",
+      "raw": {
+        "AnnouncementNo": "011/CoS/V/2024/SRIL",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202405/28627e9c8b_cbfb76250e.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "AnnualReport2023-SRIL.pdf",
+            "PDFFilename": "28627e9c8b_cbfb76250e.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202405/744f883e42_e07c3248ce.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "AnnualReport2023-SRIL-att1.pdf",
+            "PDFFilename": "744f883e42_e07c3248ce.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202405/c2d73733e9_a24c100941.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "AnnualReport2023-SRIL-att2.pdf",
+            "PDFFilename": "c2d73733e9_a24c100941.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202405/8f480bdb21_69ba2b43d7.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "AnnualReport2023-SRIL-att3.pdf",
+            "PDFFilename": "8f480bdb21_69ba2b43d7.pdf"
+          }
+        ],
+        "Code": "SRIL                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20240529181243-011/CoS/V/2024/SRIL_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31643701-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31643701-0\",\"PDFFilename\":\"744f883e42_e07c3248ce.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202405/744f883e42_e07c3248ce.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"AnnualReport2023-SRIL-att1.pdf\"},{\"JMSXGroupID\":\"f-31643701-0\",\"PDFFilename\":\"c2d73733e9_a24c100941.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202405/c2d73733e9_a24c100941.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"AnnualReport2023-SRIL-att2.pdf\"},{\"JMSXGroupID\":\"f-31643701-0\",\"PDFFilename\":\"8f480bdb21_69ba2b43d7.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202405/8f480bdb21_69ba2b43d7.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"AnnualReport2023-SRIL-att3.pdf\"},{\"JMSXGroupID\":\"f-31643701-0\",\"PDFFilename\":\"28627e9c8b_cbfb76250e.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202405/28627e9c8b_cbfb76250e.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"AnnualReport2023-SRIL.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2024-05-29T18:12:43",
+        "Title": "Submission of Annual Report"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Submission of Annual Report",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202405/28627e9c8b_cbfb76250e.pdf",
+      "v6_record_day": "2024-05-29"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "SRIL",
+      "language": "en",
+      "matched_alias": "SRIL",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2024-06-03T08:24:57+07:00",
+      "published_at_original": "2024-06-03T08:24:57",
+      "published_at_utc": "2024-06-03T01:24:57+00:00",
+      "raw": {
+        "AnnouncementNo": "001/CoS/VI/2024/SRIL",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202406/bc65e45a64_8337e5a29a.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20240530_SRIL_Pemanggilan RUPS_31644135.pdf",
+            "PDFFilename": "bc65e45a64_8337e5a29a.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202406/f6e12ff485_9ee310071e.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20240530_SRIL_Pemanggilan RUPS_31644135_lamp1.pdf",
+            "PDFFilename": "f6e12ff485_9ee310071e.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202406/e5b0347019_b9870f636c.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20240530_SRIL_Pemanggilan RUPS_31644135_lamp2.pdf",
+            "PDFFilename": "e5b0347019_b9870f636c.pdf"
+          }
+        ],
+        "Code": "SRIL                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20240603082457-001/CoS/VI/2024/SRIL_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31644135-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31644135-0\",\"PDFFilename\":\"f6e12ff485_9ee310071e.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202406/f6e12ff485_9ee310071e.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20240530_SRIL_Pemanggilan RUPS_31644135_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31644135-0\",\"PDFFilename\":\"e5b0347019_b9870f636c.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202406/e5b0347019_b9870f636c.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20240530_SRIL_Pemanggilan RUPS_31644135_lamp2.pdf\"},{\"JMSXGroupID\":\"f-31644135-0\",\"PDFFilename\":\"bc65e45a64_8337e5a29a.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202406/bc65e45a64_8337e5a29a.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20240530_SRIL_Pemanggilan RUPS_31644135.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2024-06-03T08:24:57",
+        "Title": "Invitation of Annual General Meeting of Shareholders"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Invitation of Annual General Meeting of Shareholders",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202406/bc65e45a64_8337e5a29a.pdf",
+      "v6_record_day": "2024-06-03"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "SRIL",
+      "language": "en",
+      "matched_alias": "SRIL",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2024-06-03T14:26:44+07:00",
+      "published_at_original": "2024-06-03T14:26:44",
+      "published_at_utc": "2024-06-03T07:26:44+00:00",
+      "raw": {
+        "AnnouncementNo": "002/CoS/VI/2024/SRIL",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202406/c605a479a7_38d6319460.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20240603_SRIL_Pemanggilan RUPS_31645467.pdf",
+            "PDFFilename": "c605a479a7_38d6319460.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202406/78295ea120_bc0d81e0af.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20240603_SRIL_Pemanggilan RUPS_31645467_lamp1.pdf",
+            "PDFFilename": "78295ea120_bc0d81e0af.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202406/2b1e098930_7e2d5b0d2f.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20240603_SRIL_Pemanggilan RUPS_31645467_lamp2.pdf",
+            "PDFFilename": "2b1e098930_7e2d5b0d2f.pdf"
+          }
+        ],
+        "Code": "SRIL                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20240603142644-002/CoS/VI/2024/SRIL_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31645467-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31645467-0\",\"PDFFilename\":\"78295ea120_bc0d81e0af.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202406/78295ea120_bc0d81e0af.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20240603_SRIL_Pemanggilan RUPS_31645467_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31645467-0\",\"PDFFilename\":\"2b1e098930_7e2d5b0d2f.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202406/2b1e098930_7e2d5b0d2f.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20240603_SRIL_Pemanggilan RUPS_31645467_lamp2.pdf\"},{\"JMSXGroupID\":\"f-31645467-0\",\"PDFFilename\":\"c605a479a7_38d6319460.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202406/c605a479a7_38d6319460.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20240603_SRIL_Pemanggilan RUPS_31645467.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2024-06-03T14:26:44",
+        "Title": "Changing of Annual General Meeting of Shareholders"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Changing of Annual General Meeting of Shareholders",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202406/c605a479a7_38d6319460.pdf",
+      "v6_record_day": "2024-06-03"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "SRIL",
+      "language": "en",
+      "matched_alias": "SRIL",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2024-06-04T09:21:06+07:00",
+      "published_at_original": "2024-06-04T09:21:06",
+      "published_at_utc": "2024-06-04T02:21:06+00:00",
+      "raw": {
+        "AnnouncementNo": "003/CoS/VI/2024/SRIL",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202406/c391053125_e384e79c14.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20240604_SRIL_Pemanggilan RUPS_31645925.pdf",
+            "PDFFilename": "c391053125_e384e79c14.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202406/b5f2a3f66b_2aec23ed0d.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20240604_SRIL_Pemanggilan RUPS_31645925_lamp2.pdf",
+            "PDFFilename": "b5f2a3f66b_2aec23ed0d.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202406/85c1ea82cf_3d76afecd3.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20240604_SRIL_Pemanggilan RUPS_31645925_lamp1.pdf",
+            "PDFFilename": "85c1ea82cf_3d76afecd3.pdf"
+          }
+        ],
+        "Code": "SRIL                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20240604092106-003/CoS/VI/2024/SRIL_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31645925-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31645925-0\",\"PDFFilename\":\"b5f2a3f66b_2aec23ed0d.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202406/b5f2a3f66b_2aec23ed0d.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20240604_SRIL_Pemanggilan RUPS_31645925_lamp2.pdf\"},{\"JMSXGroupID\":\"f-31645925-0\",\"PDFFilename\":\"85c1ea82cf_3d76afecd3.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202406/85c1ea82cf_3d76afecd3.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20240604_SRIL_Pemanggilan RUPS_31645925_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31645925-0\",\"PDFFilename\":\"c391053125_e384e79c14.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202406/c391053125_e384e79c14.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20240604_SRIL_Pemanggilan RUPS_31645925.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2024-06-04T09:21:06",
+        "Title": "Changing of Annual General Meeting of Shareholders"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Changing of Annual General Meeting of Shareholders",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202406/c391053125_e384e79c14.pdf",
+      "v6_record_day": "2024-06-04"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "SRIL",
+      "language": "en",
+      "matched_alias": "SRIL",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2024-06-07T10:36:39+07:00",
+      "published_at_original": "2024-06-07T10:36:39",
+      "published_at_utc": "2024-06-07T03:36:39+00:00",
+      "raw": {
+        "AnnouncementNo": "005/CoS/VI/2024/SRIL",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202406/3e017f6db2_6030f9bb02.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20240607_SRIL_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31648270.pdf",
+            "PDFFilename": "3e017f6db2_6030f9bb02.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202406/a441e770aa_16876571ec.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20240607_SRIL_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31648270_lamp1.pdf",
+            "PDFFilename": "a441e770aa_16876571ec.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202406/8082d81c79_f75936401e.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20240607_SRIL_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31648270_lamp2.pdf",
+            "PDFFilename": "8082d81c79_f75936401e.pdf"
+          }
+        ],
+        "Code": "SRIL                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20240607103639-005/CoS/VI/2024/SRIL_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31648270-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31648270-0\",\"PDFFilename\":\"a441e770aa_16876571ec.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202406/a441e770aa_16876571ec.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20240607_SRIL_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31648270_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31648270-0\",\"PDFFilename\":\"8082d81c79_f75936401e.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202406/8082d81c79_f75936401e.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20240607_SRIL_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31648270_lamp2.pdf\"},{\"JMSXGroupID\":\"f-31648270-0\",\"PDFFilename\":\"3e017f6db2_6030f9bb02.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202406/3e017f6db2_6030f9bb02.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20240607_SRIL_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31648270.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2024-06-07T10:36:39",
+        "Title": "Monthly Report of Securities Holders Registration"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Monthly Report of Securities Holders Registration",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202406/3e017f6db2_6030f9bb02.pdf",
+      "v6_record_day": "2024-06-07"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "SRIL",
+      "language": "en",
+      "matched_alias": "SRIL",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2024-06-07T10:28:53+07:00",
+      "published_at_original": "2024-06-07T10:28:53",
+      "published_at_utc": "2024-06-07T03:28:53+00:00",
+      "raw": {
+        "AnnouncementNo": "004/CoS/VI/2024/SRIL",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202406/cf1d592fd5_5ea42cda69.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20240607_SRIL_Public Expose_31648204.pdf",
+            "PDFFilename": "cf1d592fd5_5ea42cda69.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202406/791b386a75_65b228a6ab.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20240607_SRIL_Public Expose_31648204_lamp1.pdf",
+            "PDFFilename": "791b386a75_65b228a6ab.pdf"
+          }
+        ],
+        "Code": "SRIL                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20240607102853-004/CoS/VI/2024/SRIL_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31648204-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31648204-0\",\"PDFFilename\":\"791b386a75_65b228a6ab.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202406/791b386a75_65b228a6ab.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20240607_SRIL_Public Expose_31648204_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31648204-0\",\"PDFFilename\":\"cf1d592fd5_5ea42cda69.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202406/cf1d592fd5_5ea42cda69.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20240607_SRIL_Public Expose_31648204.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2024-06-07T10:28:53",
+        "Title": "General Announcement Public Expose - Annual"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "General Announcement Public Expose - Annual",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202406/cf1d592fd5_5ea42cda69.pdf",
+      "v6_record_day": "2024-06-07"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "SRIL",
+      "language": "en",
+      "matched_alias": "SRIL",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2024-06-20T09:49:37+07:00",
+      "published_at_original": "2024-06-20T09:49:37",
+      "published_at_utc": "2024-06-20T02:49:37+00:00",
+      "raw": {
+        "AnnouncementNo": "008/CoS/VI/2024/SRIL",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202406/f3b57ebad2_b57fa492f9.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20240620_SRIL_Public Expose_31662827.pdf",
+            "PDFFilename": "f3b57ebad2_b57fa492f9.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202406/08570b65ce_fd5c4e8c3a.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20240620_SRIL_Public Expose_31662827_lamp1.pdf",
+            "PDFFilename": "08570b65ce_fd5c4e8c3a.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202406/c47ce5f2d5_e188cd7b60.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20240620_SRIL_Public Expose_31662827_lamp2.pdf",
+            "PDFFilename": "c47ce5f2d5_e188cd7b60.pdf"
+          }
+        ],
+        "Code": "SRIL                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20240620094937-008/CoS/VI/2024/SRIL_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31662827-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31662827-0\",\"PDFFilename\":\"08570b65ce_fd5c4e8c3a.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202406/08570b65ce_fd5c4e8c3a.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20240620_SRIL_Public Expose_31662827_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31662827-0\",\"PDFFilename\":\"c47ce5f2d5_e188cd7b60.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202406/c47ce5f2d5_e188cd7b60.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20240620_SRIL_Public Expose_31662827_lamp2.pdf\"},{\"JMSXGroupID\":\"f-31662827-0\",\"PDFFilename\":\"f3b57ebad2_b57fa492f9.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202406/f3b57ebad2_b57fa492f9.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20240620_SRIL_Public Expose_31662827.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2024-06-20T09:49:37",
+        "Title": "Public Expose Material Submission - Annual"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Public Expose Material Submission - Annual",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202406/f3b57ebad2_b57fa492f9.pdf",
+      "v6_record_day": "2024-06-20"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "SRIL",
+      "language": "en",
+      "matched_alias": "SRIL",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2024-06-24T15:36:17+07:00",
+      "published_at_original": "2024-06-24T15:36:17",
+      "published_at_utc": "2024-06-24T08:36:17+00:00",
+      "raw": {
+        "AnnouncementNo": "010/CoS/VI/2024/SRIL.",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202406/c9d20c8cef_fe7f2d9705.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20240624_SRIL_Tanggapan atas Permintaan Penjelasan Bursa_31674176.pdf",
+            "PDFFilename": "c9d20c8cef_fe7f2d9705.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202406/c9d20c8cef_fe7f2d9705.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20240624_SRIL_Tanggapan atas Permintaan Penjelasan Bursa_31674176.pdf",
+            "PDFFilename": "c9d20c8cef_fe7f2d9705.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202406/8d1606fd50_9dabdcd469.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20240624_SRIL_Tanggapan atas Permintaan Penjelasan Bursa_31674176.pdf",
+            "PDFFilename": "8d1606fd50_9dabdcd469.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202406/8d1606fd50_9dabdcd469.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20240624_SRIL_Tanggapan atas Permintaan Penjelasan Bursa_31674176.pdf",
+            "PDFFilename": "8d1606fd50_9dabdcd469.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202406/8d1606fd50_9dabdcd469.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20240624_SRIL_Tanggapan atas Permintaan Penjelasan Bursa_31674176.pdf",
+            "PDFFilename": "8d1606fd50_9dabdcd469.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202406/31830eac5c_53b3da7fce.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20240624_SRIL_Tanggapan atas Permintaan Penjelasan Bursa_31674176.pdf",
+            "PDFFilename": "31830eac5c_53b3da7fce.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202406/31830eac5c_53b3da7fce.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20240624_SRIL_Tanggapan atas Permintaan Penjelasan Bursa_31674176.pdf",
+            "PDFFilename": "31830eac5c_53b3da7fce.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202406/31830eac5c_53b3da7fce.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20240624_SRIL_Tanggapan atas Permintaan Penjelasan Bursa_31674176.pdf",
+            "PDFFilename": "31830eac5c_53b3da7fce.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202406/c9d20c8cef_fe7f2d9705.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20240624_SRIL_Tanggapan atas Permintaan Penjelasan Bursa_31674176.pdf",
+            "PDFFilename": "c9d20c8cef_fe7f2d9705.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202406/dd01060853_d668cd8645.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20240624_SRIL_Tanggapan atas Permintaan Penjelasan Bursa_31674176_lamp1.pdf",
+            "PDFFilename": "dd01060853_d668cd8645.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202406/dd01060853_d668cd8645.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20240624_SRIL_Tanggapan atas Permintaan Penjelasan Bursa_31674176_lamp1.pdf",
+            "PDFFilename": "dd01060853_d668cd8645.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202406/dd01060853_d668cd8645.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20240624_SRIL_Tanggapan atas Permintaan Penjelasan Bursa_31674176_lamp1.pdf",
+            "PDFFilename": "dd01060853_d668cd8645.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202406/387c1f841b_e8fb0020f5.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20240624_SRIL_Tanggapan atas Permintaan Penjelasan Bursa_31674176_lamp1.pdf",
+            "PDFFilename": "387c1f841b_e8fb0020f5.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202406/387c1f841b_e8fb0020f5.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20240624_SRIL_Tanggapan atas Permintaan Penjelasan Bursa_31674176_lamp1.pdf",
+            "PDFFilename": "387c1f841b_e8fb0020f5.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202406/387c1f841b_e8fb0020f5.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20240624_SRIL_Tanggapan atas Permintaan Penjelasan Bursa_31674176_lamp1.pdf",
+            "PDFFilename": "387c1f841b_e8fb0020f5.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202406/b7429362f2_6c3ac1499b.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20240624_SRIL_Tanggapan atas Permintaan Penjelasan Bursa_31674176_lamp1.pdf",
+            "PDFFilename": "b7429362f2_6c3ac1499b.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202406/b7429362f2_6c3ac1499b.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20240624_SRIL_Tanggapan atas Permintaan Penjelasan Bursa_31674176_lamp1.pdf",
+            "PDFFilename": "b7429362f2_6c3ac1499b.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202406/b7429362f2_6c3ac1499b.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20240624_SRIL_Tanggapan atas Permintaan Penjelasan Bursa_31674176_lamp1.pdf",
+            "PDFFilename": "b7429362f2_6c3ac1499b.pdf"
+          }
+        ],
+        "Code": "SRIL                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20240624153617-010/CoS/VI/2024/SRIL._en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31674176-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31674176-0\",\"PDFFilename\":\"c9d20c8cef_fe7f2d9705.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202406/c9d20c8cef_fe7f2d9705.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20240624_SRIL_Tanggapan atas Permintaan Penjelasan Bursa_31674176.pdf\"},{\"JMSXGroupID\":\"f-31674176-0\",\"PDFFilename\":\"c9d20c8cef_fe7f2d9705.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202406/c9d20c8cef_fe7f2d9705.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20240624_SRIL_Tanggapan atas Permintaan Penjelasan Bursa_31674176.pdf\"},{\"JMSXGroupID\":\"f-31674176-0\",\"PDFFilename\":\"dd01060853_d668cd8645.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202406/dd01060853_d668cd8645.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20240624_SRIL_Tanggapan atas Permintaan Penjelasan Bursa_31674176_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31674176-0\",\"PDFFilename\":\"dd01060853_d668cd8645.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202406/dd01060853_d668cd8645.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20240624_SRIL_Tanggapan atas Permintaan Penjelasan Bursa_31674176_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31674176-0\",\"PDFFilename\":\"dd01060853_d668cd8645.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202406/dd01060853_d668cd8645.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20240624_SRIL_Tanggapan atas Permintaan Penjelasan Bursa_31674176_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31674176-0\",\"PDFFilename\":\"387c1f841b_e8fb0020f5.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202406/387c1f841b_e8fb0020f5.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20240624_SRIL_Tanggapan atas Permintaan Penjelasan Bursa_31674176_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31674176-0\",\"PDFFilename\":\"387c1f841b_e8fb0020f5.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202406/387c1f841b_e8fb0020f5.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20240624_SRIL_Tanggapan atas Permintaan Penjelasan Bursa_31674176_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31674176-0\",\"PDFFilename\":\"387c1f841b_e8fb0020f5.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202406/387c1f841b_e8fb0020f5.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20240624_SRIL_Tanggapan atas Permintaan Penjelasan Bursa_31674176_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31674176-0\",\"PDFFilename\":\"b7429362f2_6c3ac1499b.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202406/b7429362f2_6c3ac1499b.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20240624_SRIL_Tanggapan atas Permintaan Penjelasan Bursa_31674176_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31674176-0\",\"PDFFilename\":\"b7429362f2_6c3ac1499b.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202406/b7429362f2_6c3ac1499b.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20240624_SRIL_Tanggapan atas Permintaan Penjelasan Bursa_31674176_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31674176-0\",\"PDFFilename\":\"b7429362f2_6c3ac1499b.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202406/b7429362f2_6c3ac1499b.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20240624_SRIL_Tanggapan atas Permintaan Penjelasan Bursa_31674176_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31674176-0\",\"PDFFilename\":\"8d1606fd50_9dabdcd469.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202406/8d1606fd50_9dabdcd469.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20240624_SRIL_Tanggapan atas Permintaan Penjelasan Bursa_31674176.pdf\"},{\"JMSXGroupID\":\"f-31674176-0\",\"PDFFilename\":\"8d1606fd50_9dabdcd469.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202406/8d1606fd50_9dabdcd469.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20240624_SRIL_Tanggapan atas Permintaan Penjelasan Bursa_31674176.pdf\"},{\"JMSXGroupID\":\"f-31674176-0\",\"PDFFilename\":\"8d1606fd50_9dabdcd469.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202406/8d1606fd50_9dabdcd469.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20240624_SRIL_Tanggapan atas Permintaan Penjelasan Bursa_31674176.pdf\"},{\"JMSXGroupID\":\"f-31674176-0\",\"PDFFilename\":\"31830eac5c_53b3da7fce.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202406/31830eac5c_53b3da7fce.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20240624_SRIL_Tanggapan atas Permintaan Penjelasan Bursa_31674176.pdf\"},{\"JMSXGroupID\":\"f-31674176-0\",\"PDFFilename\":\"31830eac5c_53b3da7fce.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202406/31830eac5c_53b3da7fce.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20240624_SRIL_Tanggapan atas Permintaan Penjelasan Bursa_31674176.pdf\"},{\"JMSXGroupID\":\"f-31674176-0\",\"PDFFilename\":\"31830eac5c_53b3da7fce.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202406/31830eac5c_53b3da7fce.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20240624_SRIL_Tanggapan atas Permintaan Penjelasan Bursa_31674176.pdf\"},{\"JMSXGroupID\":\"f-31674176-0\",\"PDFFilename\":\"c9d20c8cef_fe7f2d9705.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202406/c9d20c8cef_fe7f2d9705.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20240624_SRIL_Tanggapan atas Permintaan Penjelasan Bursa_31674176.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2024-06-24T15:36:17",
+        "Title": "Explanation on Request for Explanation of the Exchange"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Explanation on Request for Explanation of the Exchange",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202406/c9d20c8cef_fe7f2d9705.pdf",
+      "v6_record_day": "2024-06-24"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "SRIL",
+      "language": "en",
+      "matched_alias": "SRIL",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2024-06-24T09:26:04+07:00",
+      "published_at_original": "2024-06-24T09:26:04",
+      "published_at_utc": "2024-06-24T02:26:04+00:00",
+      "raw": {
+        "AnnouncementNo": "009/CoS/VI/2024/SRIL",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202406/e261616d01_28d9d418c0.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20240624_SRIL_Laporan Informasi dan Fakta Material_31673939.pdf",
+            "PDFFilename": "e261616d01_28d9d418c0.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202406/ac72451f63_2aaa9d98f0.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20240624_SRIL_Laporan Informasi dan Fakta Material_31673939_lamp1.pdf",
+            "PDFFilename": "ac72451f63_2aaa9d98f0.pdf"
+          }
+        ],
+        "Code": "SRIL                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20240624092604-009/CoS/VI/2024/SRIL_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31673939-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31673939-0\",\"PDFFilename\":\"ac72451f63_2aaa9d98f0.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202406/ac72451f63_2aaa9d98f0.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20240624_SRIL_Laporan Informasi dan Fakta Material_31673939_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31673939-0\",\"PDFFilename\":\"e261616d01_28d9d418c0.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202406/e261616d01_28d9d418c0.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20240624_SRIL_Laporan Informasi dan Fakta Material_31673939.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2024-06-24T09:26:04",
+        "Title": "Disclosure of Information Regarding Latest Developments on Resolving Causes of Suspension and Copies of PKPU Review Decisions in Indonesia"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Disclosure of Information Regarding Latest Developments on Resolving Causes of Suspension and Copies of PKPU Review Decisions in Indonesia",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202406/e261616d01_28d9d418c0.pdf",
+      "v6_record_day": "2024-06-24"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "SRIL",
+      "language": "en",
+      "matched_alias": "SRIL",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2024-06-25T13:13:10+07:00",
+      "published_at_original": "2024-06-25T13:13:10",
+      "published_at_utc": "2024-06-25T06:13:10+00:00",
+      "raw": {
+        "AnnouncementNo": "011/CoS/VI/2024/SRIL",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202406/894a5b3521_2038c4ac23.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20240625_SRIL_Laporan Informasi dan Fakta Material_31674683.pdf",
+            "PDFFilename": "894a5b3521_2038c4ac23.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202406/cb8869adc6_a5162fc1c6.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20240625_SRIL_Laporan Informasi dan Fakta Material_31674683_lamp2.pdf",
+            "PDFFilename": "cb8869adc6_a5162fc1c6.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202406/5d93fab171_4e878bd0b7.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20240625_SRIL_Laporan Informasi dan Fakta Material_31674683_lamp1.pdf",
+            "PDFFilename": "5d93fab171_4e878bd0b7.pdf"
+          }
+        ],
+        "Code": "SRIL                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20240625131310-011/CoS/VI/2024/SRIL_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31674683-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31674683-0\",\"PDFFilename\":\"cb8869adc6_a5162fc1c6.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202406/cb8869adc6_a5162fc1c6.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20240625_SRIL_Laporan Informasi dan Fakta Material_31674683_lamp2.pdf\"},{\"JMSXGroupID\":\"f-31674683-0\",\"PDFFilename\":\"5d93fab171_4e878bd0b7.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202406/5d93fab171_4e878bd0b7.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20240625_SRIL_Laporan Informasi dan Fakta Material_31674683_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31674683-0\",\"PDFFilename\":\"894a5b3521_2038c4ac23.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202406/894a5b3521_2038c4ac23.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20240625_SRIL_Laporan Informasi dan Fakta Material_31674683.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2024-06-25T13:13:10",
+        "Title": "Press Release RUPST 2024"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Press Release RUPST 2024",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202406/894a5b3521_2038c4ac23.pdf",
+      "v6_record_day": "2024-06-25"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "SRIL",
+      "language": "en",
+      "matched_alias": "SRIL",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2024-06-27T11:50:07+07:00",
+      "published_at_original": "2024-06-27T11:50:07",
+      "published_at_utc": "2024-06-27T04:50:07+00:00",
+      "raw": {
+        "AnnouncementNo": "013/CoS/VI/2024/SRIL",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202406/a6e2f5877f_8414d1f39e.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20240626_SRIL_Ringkasan Risalah/Risalah RUPS_31675486.pdf",
+            "PDFFilename": "a6e2f5877f_8414d1f39e.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202406/3e17843feb_f3cbcca99e.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20240626_SRIL_Ringkasan Risalah/Risalah RUPS_31675486_lamp1.pdf",
+            "PDFFilename": "3e17843feb_f3cbcca99e.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202406/552aeba697_d8baadd33c.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20240626_SRIL_Ringkasan Risalah/Risalah RUPS_31675486_lamp2.pdf",
+            "PDFFilename": "552aeba697_d8baadd33c.pdf"
+          }
+        ],
+        "Code": "SRIL                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20240627115007-013/CoS/VI/2024/SRIL_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31675486-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31675486-0\",\"PDFFilename\":\"3e17843feb_f3cbcca99e.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202406/3e17843feb_f3cbcca99e.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20240626_SRIL_Ringkasan Risalah/Risalah RUPS_31675486_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31675486-0\",\"PDFFilename\":\"552aeba697_d8baadd33c.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202406/552aeba697_d8baadd33c.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20240626_SRIL_Ringkasan Risalah/Risalah RUPS_31675486_lamp2.pdf\"},{\"JMSXGroupID\":\"f-31675486-0\",\"PDFFilename\":\"a6e2f5877f_8414d1f39e.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202406/a6e2f5877f_8414d1f39e.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20240626_SRIL_Ringkasan Risalah/Risalah RUPS_31675486.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2024-06-27T11:50:07",
+        "Title": "Treatise Summary/Treatise General Meeting of Shareholder's"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Treatise Summary/Treatise General Meeting of Shareholder's",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202406/a6e2f5877f_8414d1f39e.pdf",
+      "v6_record_day": "2024-06-27"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "SRIL",
+      "language": "en",
+      "matched_alias": "SRIL",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2024-06-28T14:14:40+07:00",
+      "published_at_original": "2024-06-28T14:14:40",
+      "published_at_utc": "2024-06-28T07:14:40+00:00",
+      "raw": {
+        "AnnouncementNo": "015/CoS/VI/2024/SRIL",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202406/35edb82e23_50ba41d24e.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20240628_SRIL_Public Expose_31676497.pdf",
+            "PDFFilename": "35edb82e23_50ba41d24e.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202406/f91dc8ece5_bfad0bf926.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20240628_SRIL_Public Expose_31676497_lamp1.pdf",
+            "PDFFilename": "f91dc8ece5_bfad0bf926.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202406/bc27565fb0_7ea2d6023d.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20240628_SRIL_Public Expose_31676497_lamp2.pdf",
+            "PDFFilename": "bc27565fb0_7ea2d6023d.pdf"
+          }
+        ],
+        "Code": "SRIL                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20240628141440-015/CoS/VI/2024/SRIL_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31676497-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31676497-0\",\"PDFFilename\":\"f91dc8ece5_bfad0bf926.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202406/f91dc8ece5_bfad0bf926.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20240628_SRIL_Public Expose_31676497_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31676497-0\",\"PDFFilename\":\"bc27565fb0_7ea2d6023d.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202406/bc27565fb0_7ea2d6023d.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20240628_SRIL_Public Expose_31676497_lamp2.pdf\"},{\"JMSXGroupID\":\"f-31676497-0\",\"PDFFilename\":\"35edb82e23_50ba41d24e.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202406/35edb82e23_50ba41d24e.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20240628_SRIL_Public Expose_31676497.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2024-06-28T14:14:40",
+        "Title": "Public Expose Report Disclosure - Annual"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Public Expose Report Disclosure - Annual",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202406/35edb82e23_50ba41d24e.pdf",
+      "v6_record_day": "2024-06-28"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "SRIL",
+      "language": "en",
+      "matched_alias": "SRIL",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2024-06-28T16:32:58+07:00",
+      "published_at_original": "2024-06-28T16:32:58",
+      "published_at_utc": "2024-06-28T09:32:58+00:00",
+      "raw": {
+        "AnnouncementNo": "016/CoS/VI/2024/SRIL.",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202406/f436b864e1_3669696455.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20240628_SRIL_Laporan Informasi dan Fakta Material_31676926.pdf",
+            "PDFFilename": "f436b864e1_3669696455.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202406/4592fb0718_8d26a4ce72.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20240628_SRIL_Laporan Informasi dan Fakta Material_31676926_lamp1.pdf",
+            "PDFFilename": "4592fb0718_8d26a4ce72.pdf"
+          }
+        ],
+        "Code": "SRIL                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20240628163258-016/CoS/VI/2024/SRIL._en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31676926-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31676926-0\",\"PDFFilename\":\"4592fb0718_8d26a4ce72.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202406/4592fb0718_8d26a4ce72.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20240628_SRIL_Laporan Informasi dan Fakta Material_31676926_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31676926-0\",\"PDFFilename\":\"f436b864e1_3669696455.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202406/f436b864e1_3669696455.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20240628_SRIL_Laporan Informasi dan Fakta Material_31676926.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2024-06-28T16:32:58",
+        "Title": "Penyampaian Keterbukaan Informasi Mengenai Perkembangan Realisasi Rencana Pemulihan."
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Penyampaian Keterbukaan Informasi Mengenai Perkembangan Realisasi Rencana Pemulihan.",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202406/f436b864e1_3669696455.pdf",
+      "v6_record_day": "2024-06-28"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "SRIL",
+      "language": "en",
+      "matched_alias": "SRIL",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2024-07-08T09:33:17+07:00",
+      "published_at_original": "2024-07-08T09:33:17",
+      "published_at_utc": "2024-07-08T02:33:17+00:00",
+      "raw": {
+        "AnnouncementNo": "002/CoS/VII/2024/SRIL",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202407/fd91381f9f_7c759a6c6b.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20240708_SRIL_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31680637.pdf",
+            "PDFFilename": "fd91381f9f_7c759a6c6b.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202407/0fde236bd4_282c965f35.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20240708_SRIL_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31680637_lamp1.pdf",
+            "PDFFilename": "0fde236bd4_282c965f35.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202407/a760ebbdd4_81d583cab6.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20240708_SRIL_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31680637_lamp2.pdf",
+            "PDFFilename": "a760ebbdd4_81d583cab6.pdf"
+          }
+        ],
+        "Code": "SRIL                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20240708093317-002/CoS/VII/2024/SRIL_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31680637-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31680637-0\",\"PDFFilename\":\"0fde236bd4_282c965f35.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202407/0fde236bd4_282c965f35.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20240708_SRIL_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31680637_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31680637-0\",\"PDFFilename\":\"a760ebbdd4_81d583cab6.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202407/a760ebbdd4_81d583cab6.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20240708_SRIL_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31680637_lamp2.pdf\"},{\"JMSXGroupID\":\"f-31680637-0\",\"PDFFilename\":\"fd91381f9f_7c759a6c6b.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202407/fd91381f9f_7c759a6c6b.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20240708_SRIL_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31680637.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2024-07-08T09:33:17",
+        "Title": "Monthly Report of Securities Holders Registration"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Monthly Report of Securities Holders Registration",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202407/fd91381f9f_7c759a6c6b.pdf",
+      "v6_record_day": "2024-07-08"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "SRIL",
+      "language": "en",
+      "matched_alias": "SRIL",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2024-07-15T18:27:38+07:00",
+      "published_at_original": "2024-07-15T18:27:38",
+      "published_at_utc": "2024-07-15T11:27:38+00:00",
+      "raw": {
+        "AnnouncementNo": "004/CoS/VII/2024/SRIL.",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202407/502c85fff7_6ba574d709.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20240715_SRIL_Tanggapan atas Permintaan Penjelasan Bursa_31684229.pdf",
+            "PDFFilename": "502c85fff7_6ba574d709.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202407/7d784bdbe7_91c82e6083.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20240715_SRIL_Tanggapan atas Permintaan Penjelasan Bursa_31684229_lamp1.pdf",
+            "PDFFilename": "7d784bdbe7_91c82e6083.pdf"
+          }
+        ],
+        "Code": "SRIL                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20240715182738-004/CoS/VII/2024/SRIL._en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31684229-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31684229-0\",\"PDFFilename\":\"7d784bdbe7_91c82e6083.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202407/7d784bdbe7_91c82e6083.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20240715_SRIL_Tanggapan atas Permintaan Penjelasan Bursa_31684229_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31684229-0\",\"PDFFilename\":\"502c85fff7_6ba574d709.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202407/502c85fff7_6ba574d709.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20240715_SRIL_Tanggapan atas Permintaan Penjelasan Bursa_31684229.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2024-07-15T18:27:38",
+        "Title": "Explanation on Request for Explanation of the Exchange"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Explanation on Request for Explanation of the Exchange",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202407/502c85fff7_6ba574d709.pdf",
+      "v6_record_day": "2024-07-15"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "SRIL",
+      "language": "en",
+      "matched_alias": "SRIL",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2024-07-19T12:16:28+07:00",
+      "published_at_original": "2024-07-19T12:16:28",
+      "published_at_utc": "2024-07-19T05:16:28+00:00",
+      "raw": {
+        "AnnouncementNo": "007/CoS/VII/2024/SRIL",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202407/541b98f789_1ef86e2412.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20240719_SRIL_Laporan Informasi dan Fakta Material_31685724.pdf",
+            "PDFFilename": "541b98f789_1ef86e2412.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202407/9977601330_232cce9414.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20240719_SRIL_Laporan Informasi dan Fakta Material_31685724_lamp1.pdf",
+            "PDFFilename": "9977601330_232cce9414.pdf"
+          }
+        ],
+        "Code": "SRIL                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20240719121628-007/CoS/VII/2024/SRIL_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31685724-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31685724-0\",\"PDFFilename\":\"9977601330_232cce9414.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202407/9977601330_232cce9414.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20240719_SRIL_Laporan Informasi dan Fakta Material_31685724_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31685724-0\",\"PDFFilename\":\"541b98f789_1ef86e2412.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202407/541b98f789_1ef86e2412.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20240719_SRIL_Laporan Informasi dan Fakta Material_31685724.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2024-07-19T12:16:28",
+        "Title": "Menanggapi surat OJK Nomor S-1362/PM.212/2024 tertanggal 12 Juli 2024"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Menanggapi surat OJK Nomor S-1362/PM.212/2024 tertanggal 12 Juli 2024",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202407/541b98f789_1ef86e2412.pdf",
+      "v6_record_day": "2024-07-19"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "SRIL",
+      "language": "en",
+      "matched_alias": "SRIL",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2024-07-20T08:49:54+07:00",
+      "published_at_original": "2024-07-20T08:49:54",
+      "published_at_utc": "2024-07-20T01:49:54+00:00",
+      "raw": {
+        "AnnouncementNo": "009/CoS/VII/2024/SRIL",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202407/071150f446_0baf58a56f.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20240720_SRIL_Tanggapan atas Permintaan Penjelasan Bursa_31686112.pdf",
+            "PDFFilename": "071150f446_0baf58a56f.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202407/fd0111124e_c08925eb87.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20240720_SRIL_Tanggapan atas Permintaan Penjelasan Bursa_31686112_lamp1.pdf",
+            "PDFFilename": "fd0111124e_c08925eb87.pdf"
+          }
+        ],
+        "Code": "SRIL                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20240720084954-009/CoS/VII/2024/SRIL_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31686112-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31686112-0\",\"PDFFilename\":\"fd0111124e_c08925eb87.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202407/fd0111124e_c08925eb87.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20240720_SRIL_Tanggapan atas Permintaan Penjelasan Bursa_31686112_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31686112-0\",\"PDFFilename\":\"071150f446_0baf58a56f.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202407/071150f446_0baf58a56f.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20240720_SRIL_Tanggapan atas Permintaan Penjelasan Bursa_31686112.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2024-07-20T08:49:54",
+        "Title": "Explanation on Request for Explanation of the Exchange"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Explanation on Request for Explanation of the Exchange",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202407/071150f446_0baf58a56f.pdf",
+      "v6_record_day": "2024-07-20"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "SRIL",
+      "language": "en",
+      "matched_alias": "SRIL",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2024-07-24T15:29:04+07:00",
+      "published_at_original": "2024-07-24T15:29:04",
+      "published_at_utc": "2024-07-24T08:29:04+00:00",
+      "raw": {
+        "AnnouncementNo": "SRIL/002-CoF/07/2024",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202407/d381348975_160f951754.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20240724_SRIL_Laporan Informasi dan Fakta Material_31687106.pdf",
+            "PDFFilename": "d381348975_160f951754.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202407/c3f2881f05_17640255de.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20240724_SRIL_Laporan Informasi dan Fakta Material_31687106_lamp1.pdf",
+            "PDFFilename": "c3f2881f05_17640255de.pdf"
+          }
+        ],
+        "Code": "SRIL                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20240724152904-SRIL/002-CoF/07/2024_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31687106-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31687106-0\",\"PDFFilename\":\"c3f2881f05_17640255de.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202407/c3f2881f05_17640255de.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20240724_SRIL_Laporan Informasi dan Fakta Material_31687106_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31687106-0\",\"PDFFilename\":\"d381348975_160f951754.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202407/d381348975_160f951754.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20240724_SRIL_Laporan Informasi dan Fakta Material_31687106.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2024-07-24T15:29:04",
+        "Title": "Terkait Pengunduran Diri Anggota Dewan Komisaris PT Sri Rejeki Isman Tbk"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Terkait Pengunduran Diri Anggota Dewan Komisaris PT Sri Rejeki Isman Tbk",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202407/d381348975_160f951754.pdf",
+      "v6_record_day": "2024-07-24"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "SRIL",
+      "language": "en",
+      "matched_alias": "SRIL",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2024-08-08T09:37:19+07:00",
+      "published_at_original": "2024-08-08T09:37:19",
+      "published_at_utc": "2024-08-08T02:37:19+00:00",
+      "raw": {
+        "AnnouncementNo": "004/CoS/VIII/2024/SRIL",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202408/fd0dfccce5_326c1fac28.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20240808_SRIL_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31692925.pdf",
+            "PDFFilename": "fd0dfccce5_326c1fac28.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202408/a3af765f8d_9d55dbf064.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20240808_SRIL_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31692925_lamp1.pdf",
+            "PDFFilename": "a3af765f8d_9d55dbf064.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202408/41a174ba9e_1ae7643cb8.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20240808_SRIL_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31692925_lamp2.pdf",
+            "PDFFilename": "41a174ba9e_1ae7643cb8.pdf"
+          }
+        ],
+        "Code": "SRIL                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20240808093719-004/CoS/VIII/2024/SRIL_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31692925-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31692925-0\",\"PDFFilename\":\"a3af765f8d_9d55dbf064.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202408/a3af765f8d_9d55dbf064.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20240808_SRIL_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31692925_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31692925-0\",\"PDFFilename\":\"41a174ba9e_1ae7643cb8.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202408/41a174ba9e_1ae7643cb8.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20240808_SRIL_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31692925_lamp2.pdf\"},{\"JMSXGroupID\":\"f-31692925-0\",\"PDFFilename\":\"fd0dfccce5_326c1fac28.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202408/fd0dfccce5_326c1fac28.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20240808_SRIL_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31692925.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2024-08-08T09:37:19",
+        "Title": "Monthly Report of Securities Holders Registration"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Monthly Report of Securities Holders Registration",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202408/fd0dfccce5_326c1fac28.pdf",
+      "v6_record_day": "2024-08-08"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "SRIL",
+      "language": "en",
+      "matched_alias": "SRIL",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2024-08-12T13:18:44+07:00",
+      "published_at_original": "2024-08-12T13:18:44",
+      "published_at_utc": "2024-08-12T06:18:44+00:00",
+      "raw": {
+        "AnnouncementNo": "006/CoS/VIII/2024/SRIL",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202408/a4fdd3c270_2b5d49cf1b.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20240812_SRIL_Pengumuman RUPS_31704448.pdf",
+            "PDFFilename": "a4fdd3c270_2b5d49cf1b.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202408/1c370fd83b_53ee82c0b5.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20240812_SRIL_Pengumuman RUPS_31704448_lamp1.pdf",
+            "PDFFilename": "1c370fd83b_53ee82c0b5.pdf"
+          }
+        ],
+        "Code": "SRIL                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20240812131844-006/CoS/VIII/2024/SRIL_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31704448-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31704448-0\",\"PDFFilename\":\"1c370fd83b_53ee82c0b5.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202408/1c370fd83b_53ee82c0b5.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20240812_SRIL_Pengumuman RUPS_31704448_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31704448-0\",\"PDFFilename\":\"a4fdd3c270_2b5d49cf1b.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202408/a4fdd3c270_2b5d49cf1b.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20240812_SRIL_Pengumuman RUPS_31704448.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2024-08-12T13:18:44",
+        "Title": "Announcement of Planning of Extraordinary General Meeting of Shareholders"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Announcement of Planning of Extraordinary General Meeting of Shareholders",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202408/a4fdd3c270_2b5d49cf1b.pdf",
+      "v6_record_day": "2024-08-12"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "SRIL",
+      "language": "en",
+      "matched_alias": "SRIL",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2024-08-12T16:08:51+07:00",
+      "published_at_original": "2024-08-12T16:08:51",
+      "published_at_utc": "2024-08-12T09:08:51+00:00",
+      "raw": {
+        "AnnouncementNo": "007/CoS/VIII/2024/SRIL",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202408/cbe310625e_4ff9e59561.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20240812_SRIL_Laporan Informasi dan Fakta Material_31704528.pdf",
+            "PDFFilename": "cbe310625e_4ff9e59561.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202408/08721aa1ec_30e9eeec2b.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20240812_SRIL_Laporan Informasi dan Fakta Material_31704528_lamp1.pdf",
+            "PDFFilename": "08721aa1ec_30e9eeec2b.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202408/6298c8b8d0_fb2f46b782.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20240812_SRIL_Laporan Informasi dan Fakta Material_31704528_lamp2.pdf",
+            "PDFFilename": "6298c8b8d0_fb2f46b782.pdf"
+          }
+        ],
+        "Code": "SRIL                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20240812160851-007/CoS/VIII/2024/SRIL_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31704528-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31704528-0\",\"PDFFilename\":\"08721aa1ec_30e9eeec2b.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202408/08721aa1ec_30e9eeec2b.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20240812_SRIL_Laporan Informasi dan Fakta Material_31704528_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31704528-0\",\"PDFFilename\":\"6298c8b8d0_fb2f46b782.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202408/6298c8b8d0_fb2f46b782.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20240812_SRIL_Laporan Informasi dan Fakta Material_31704528_lamp2.pdf\"},{\"JMSXGroupID\":\"f-31704528-0\",\"PDFFilename\":\"cbe310625e_4ff9e59561.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202408/cbe310625e_4ff9e59561.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20240812_SRIL_Laporan Informasi dan Fakta Material_31704528.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2024-08-12T16:08:51",
+        "Title": "Rencana Pemberian Jaminan Kepada Para Kreditur"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Rencana Pemberian Jaminan Kepada Para Kreditur",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202408/cbe310625e_4ff9e59561.pdf",
+      "v6_record_day": "2024-08-12"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "SRIL",
+      "language": "en",
+      "matched_alias": "SRIL",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2024-08-21T12:58:37+07:00",
+      "published_at_original": "2024-08-21T12:58:37",
+      "published_at_utc": "2024-08-21T05:58:37+00:00",
+      "raw": {
+        "AnnouncementNo": "009/CoS/VIII/2024/SRIL",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202408/99181ce193_dbe34f7a62.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20240821_SRIL_Tanggapan atas Permintaan Penjelasan Bursa_31707306.pdf",
+            "PDFFilename": "99181ce193_dbe34f7a62.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202408/5d8918ff39_186c926dcc.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20240821_SRIL_Tanggapan atas Permintaan Penjelasan Bursa_31707306_lamp1.pdf",
+            "PDFFilename": "5d8918ff39_186c926dcc.pdf"
+          }
+        ],
+        "Code": "SRIL                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20240821125837-009/CoS/VIII/2024/SRIL_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31707306-0-1",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31707306-0-1\",\"PDFFilename\":\"5d8918ff39_186c926dcc.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202408/5d8918ff39_186c926dcc.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20240821_SRIL_Tanggapan atas Permintaan Penjelasan Bursa_31707306_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31707306-0-1\",\"PDFFilename\":\"99181ce193_dbe34f7a62.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202408/99181ce193_dbe34f7a62.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20240821_SRIL_Tanggapan atas Permintaan Penjelasan Bursa_31707306.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2024-08-21T12:58:37",
+        "Title": "Explanation on Request for Explanation of the Exchange"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Explanation on Request for Explanation of the Exchange",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202408/99181ce193_dbe34f7a62.pdf",
+      "v6_record_day": "2024-08-21"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "SRIL",
+      "language": "en",
+      "matched_alias": "SRIL",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2024-08-27T14:01:27+07:00",
+      "published_at_original": "2024-08-27T14:01:27",
+      "published_at_utc": "2024-08-27T07:01:27+00:00",
+      "raw": {
+        "AnnouncementNo": "012/CoS/VIII/2024/SRIL",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202408/8abb5af9a6_8971b9dd68.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20240827_SRIL_Pemanggilan RUPS_31718848.pdf",
+            "PDFFilename": "8abb5af9a6_8971b9dd68.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202408/5c891f3094_d4c4d85341.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20240827_SRIL_Pemanggilan RUPS_31718848_lamp1.pdf",
+            "PDFFilename": "5c891f3094_d4c4d85341.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202408/845c28f205_26d06e1f75.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20240827_SRIL_Pemanggilan RUPS_31718848_lamp2.pdf",
+            "PDFFilename": "845c28f205_26d06e1f75.pdf"
+          }
+        ],
+        "Code": "SRIL                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20240827140127-012/CoS/VIII/2024/SRIL_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31718848-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31718848-0\",\"PDFFilename\":\"5c891f3094_d4c4d85341.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202408/5c891f3094_d4c4d85341.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20240827_SRIL_Pemanggilan RUPS_31718848_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31718848-0\",\"PDFFilename\":\"845c28f205_26d06e1f75.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202408/845c28f205_26d06e1f75.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20240827_SRIL_Pemanggilan RUPS_31718848_lamp2.pdf\"},{\"JMSXGroupID\":\"f-31718848-0\",\"PDFFilename\":\"8abb5af9a6_8971b9dd68.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202408/8abb5af9a6_8971b9dd68.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20240827_SRIL_Pemanggilan RUPS_31718848.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2024-08-27T14:01:27",
+        "Title": "Invitation of Extraordinary General Meeting of Shareholders"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Invitation of Extraordinary General Meeting of Shareholders",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202408/8abb5af9a6_8971b9dd68.pdf",
+      "v6_record_day": "2024-08-27"
+    },
+    {
+      "category": "(Form Koreksi)",
+      "issuer_id": "SRIL",
+      "language": "en",
+      "matched_alias": "SRIL",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2024-09-05T12:00:56+07:00",
+      "published_at_original": "2024-09-05T12:00:56",
+      "published_at_utc": "2024-09-05T05:00:56+00:00",
+      "raw": {
+        "AnnouncementNo": "002/CoS/IX/2024/SRIL",
+        "AnnouncementType": "(Form Koreksi)",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202409/0f77232371_5be1f3a15c.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20240905_SRIL_Pemanggilan RUPS_31722297.pdf",
+            "PDFFilename": "0f77232371_5be1f3a15c.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202409/6946d5a6d3_3b45593852.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20240905_SRIL_Pemanggilan RUPS_31722297_lamp2.pdf",
+            "PDFFilename": "6946d5a6d3_3b45593852.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202409/97d3b38dff_e6bdb3feb7.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20240905_SRIL_Pemanggilan RUPS_31722297_lamp1.pdf",
+            "PDFFilename": "97d3b38dff_e6bdb3feb7.pdf"
+          }
+        ],
+        "Code": "SRIL                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20240905120056-002/CoS/IX/2024/SRIL_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31722297-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31722297-0\",\"PDFFilename\":\"6946d5a6d3_3b45593852.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202409/6946d5a6d3_3b45593852.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20240905_SRIL_Pemanggilan RUPS_31722297_lamp2.pdf\"},{\"JMSXGroupID\":\"f-31722297-0\",\"PDFFilename\":\"97d3b38dff_e6bdb3feb7.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202409/97d3b38dff_e6bdb3feb7.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20240905_SRIL_Pemanggilan RUPS_31722297_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31722297-0\",\"PDFFilename\":\"0f77232371_5be1f3a15c.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202409/0f77232371_5be1f3a15c.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20240905_SRIL_Pemanggilan RUPS_31722297.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2024-09-05T12:00:56",
+        "Title": "Invitation of Extraordinary General Meeting of Shareholders (CORRECTION)"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Invitation of Extraordinary General Meeting of Shareholders (CORRECTION)",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202409/0f77232371_5be1f3a15c.pdf",
+      "v6_record_day": "2024-09-05"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "SRIL",
+      "language": "en",
+      "matched_alias": "SRIL",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2024-09-06T09:29:14+07:00",
+      "published_at_original": "2024-09-06T09:29:14",
+      "published_at_utc": "2024-09-06T02:29:14+00:00",
+      "raw": {
+        "AnnouncementNo": "003/CoS/IX/2024/SRIL",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202409/78aa3502b1_b56fd4e324.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20240905_SRIL_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31722188.pdf",
+            "PDFFilename": "78aa3502b1_b56fd4e324.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202409/a4ceb2a5d4_06ddc69291.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20240905_SRIL_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31722188_lamp1.pdf",
+            "PDFFilename": "a4ceb2a5d4_06ddc69291.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202409/4d11247708_23821cb0ad.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20240905_SRIL_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31722188_lamp2.pdf",
+            "PDFFilename": "4d11247708_23821cb0ad.pdf"
+          }
+        ],
+        "Code": "SRIL                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20240906092914-003/CoS/IX/2024/SRIL_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31722188-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31722188-0\",\"PDFFilename\":\"a4ceb2a5d4_06ddc69291.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202409/a4ceb2a5d4_06ddc69291.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20240905_SRIL_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31722188_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31722188-0\",\"PDFFilename\":\"4d11247708_23821cb0ad.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202409/4d11247708_23821cb0ad.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20240905_SRIL_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31722188_lamp2.pdf\"},{\"JMSXGroupID\":\"f-31722188-0\",\"PDFFilename\":\"78aa3502b1_b56fd4e324.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202409/78aa3502b1_b56fd4e324.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20240905_SRIL_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31722188.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2024-09-06T09:29:14",
+        "Title": "Monthly Report of Securities Holders Registration"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Monthly Report of Securities Holders Registration",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202409/78aa3502b1_b56fd4e324.pdf",
+      "v6_record_day": "2024-09-06"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "SRIL",
+      "language": "en",
+      "matched_alias": "SRIL",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2024-09-20T13:24:36+07:00",
+      "published_at_original": "2024-09-20T13:24:36",
+      "published_at_utc": "2024-09-20T06:24:36+00:00",
+      "raw": {
+        "AnnouncementNo": "005/CoS/IX/2024/SRIL",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202409/e33b123129_222ddda4f2.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20240920_SRIL_Ringkasan Risalah/Risalah RUPS_31727483.pdf",
+            "PDFFilename": "e33b123129_222ddda4f2.pdf"
+          }
+        ],
+        "Code": "SRIL                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20240920132436-005/CoS/IX/2024/SRIL_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31727483-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "{\"JMSXGroupID\":\"f-31727483-0\",\"PDFFilename\":\"e33b123129_222ddda4f2.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202409/e33b123129_222ddda4f2.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20240920_SRIL_Ringkasan Risalah/Risalah RUPS_31727483.pdf\"}",
+        "Perihal": null,
+        "PublishDate": "2024-09-20T13:24:36",
+        "Title": "Treatise Summary/Treatise General Meeting of Shareholder's"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Treatise Summary/Treatise General Meeting of Shareholder's",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202409/e33b123129_222ddda4f2.pdf",
+      "v6_record_day": "2024-09-20"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "SRIL",
+      "language": "en",
+      "matched_alias": "SRIL",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2024-09-24T15:30:08+07:00",
+      "published_at_original": "2024-09-24T15:30:08",
+      "published_at_utc": "2024-09-24T08:30:08+00:00",
+      "raw": {
+        "AnnouncementNo": "007/CoS/IX/2024/SRIL",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202409/71004af690_977c78e9cb.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20240924_SRIL_Perubahan Pengurus_31728318.pdf",
+            "PDFFilename": "71004af690_977c78e9cb.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202409/a730e0a93a_09caba4518.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20240924_SRIL_Perubahan Pengurus_31728318_lamp1.pdf",
+            "PDFFilename": "a730e0a93a_09caba4518.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202409/98bcf9debe_f1a279ebf6.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20240924_SRIL_Perubahan Pengurus_31728318_lamp2.pdf",
+            "PDFFilename": "98bcf9debe_f1a279ebf6.pdf"
+          }
+        ],
+        "Code": "SRIL                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20240924153008-007/CoS/IX/2024/SRIL_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31728318-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31728318-0\",\"PDFFilename\":\"a730e0a93a_09caba4518.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202409/a730e0a93a_09caba4518.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20240924_SRIL_Perubahan Pengurus_31728318_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31728318-0\",\"PDFFilename\":\"98bcf9debe_f1a279ebf6.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202409/98bcf9debe_f1a279ebf6.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20240924_SRIL_Perubahan Pengurus_31728318_lamp2.pdf\"},{\"JMSXGroupID\":\"f-31728318-0\",\"PDFFilename\":\"71004af690_977c78e9cb.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202409/71004af690_977c78e9cb.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20240924_SRIL_Perubahan Pengurus_31728318.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2024-09-24T15:30:08",
+        "Title": "Infomation of Changes in Company's Board"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Infomation of Changes in Company's Board",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202409/71004af690_977c78e9cb.pdf",
+      "v6_record_day": "2024-09-24"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "SRIL",
+      "language": "en",
+      "matched_alias": "SRIL",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2024-10-03T11:10:39+07:00",
+      "published_at_original": "2024-10-03T11:10:39",
+      "published_at_utc": "2024-10-03T04:10:39+00:00",
+      "raw": {
+        "AnnouncementNo": "001/CoS/X/2024/SRIL..",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202410/4802009933_50ce4b05c4.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20241003_SRIL_Perubahan Corsec Komite Audit Alamat NPWP Internal Audit_31731502.pdf",
+            "PDFFilename": "4802009933_50ce4b05c4.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202410/9fcb64434e_b3a5562066.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20241003_SRIL_Perubahan Corsec Komite Audit Alamat NPWP Internal Audit_31731502_lamp1.pdf",
+            "PDFFilename": "9fcb64434e_b3a5562066.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202410/cecfd5831a_fe83b13b6e.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20241003_SRIL_Perubahan Corsec Komite Audit Alamat NPWP Internal Audit_31731502_lamp2.pdf",
+            "PDFFilename": "cecfd5831a_fe83b13b6e.pdf"
+          }
+        ],
+        "Code": "SRIL                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20241003111039-001/CoS/X/2024/SRIL.._en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31731502-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31731502-0\",\"PDFFilename\":\"9fcb64434e_b3a5562066.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202410/9fcb64434e_b3a5562066.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20241003_SRIL_Perubahan Corsec Komite Audit Alamat NPWP Internal Audit_31731502_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31731502-0\",\"PDFFilename\":\"cecfd5831a_fe83b13b6e.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202410/cecfd5831a_fe83b13b6e.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20241003_SRIL_Perubahan Corsec Komite Audit Alamat NPWP Internal Audit_31731502_lamp2.pdf\"},{\"JMSXGroupID\":\"f-31731502-0\",\"PDFFilename\":\"4802009933_50ce4b05c4.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202410/4802009933_50ce4b05c4.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20241003_SRIL_Perubahan Corsec Komite Audit Alamat NPWP Internal Audit_31731502.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2024-10-03T11:10:39",
+        "Title": "Change of Corporate Secretary/Audit Committee/Adress/NPWP/Internal Audit"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Change of Corporate Secretary/Audit Committee/Adress/NPWP/Internal Audit",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202410/4802009933_50ce4b05c4.pdf",
+      "v6_record_day": "2024-10-03"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "SRIL",
+      "language": "en",
+      "matched_alias": "SRIL",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2024-10-03T11:08:50+07:00",
+      "published_at_original": "2024-10-03T11:08:50",
+      "published_at_utc": "2024-10-03T04:08:50+00:00",
+      "raw": {
+        "AnnouncementNo": "001/CoS/X/2024/SRIL",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202410/da79c52765_68b2ebef27.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20241003_SRIL_Perubahan Corsec Komite Audit Alamat NPWP Internal Audit_31731493.pdf",
+            "PDFFilename": "da79c52765_68b2ebef27.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202410/dbf774375f_36fdfc12c7.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20241003_SRIL_Perubahan Corsec Komite Audit Alamat NPWP Internal Audit_31731493_lamp1.pdf",
+            "PDFFilename": "dbf774375f_36fdfc12c7.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202410/fca1b44c65_236909845b.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20241003_SRIL_Perubahan Corsec Komite Audit Alamat NPWP Internal Audit_31731493_lamp2.pdf",
+            "PDFFilename": "fca1b44c65_236909845b.pdf"
+          }
+        ],
+        "Code": "SRIL                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20241003110850-001/CoS/X/2024/SRIL_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31731493-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31731493-0\",\"PDFFilename\":\"dbf774375f_36fdfc12c7.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202410/dbf774375f_36fdfc12c7.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20241003_SRIL_Perubahan Corsec Komite Audit Alamat NPWP Internal Audit_31731493_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31731493-0\",\"PDFFilename\":\"fca1b44c65_236909845b.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202410/fca1b44c65_236909845b.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20241003_SRIL_Perubahan Corsec Komite Audit Alamat NPWP Internal Audit_31731493_lamp2.pdf\"},{\"JMSXGroupID\":\"f-31731493-0\",\"PDFFilename\":\"da79c52765_68b2ebef27.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202410/da79c52765_68b2ebef27.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20241003_SRIL_Perubahan Corsec Komite Audit Alamat NPWP Internal Audit_31731493.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2024-10-03T11:08:50",
+        "Title": "Change of Corporate Secretary/Audit Committee/Adress/NPWP/Internal Audit"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Change of Corporate Secretary/Audit Committee/Adress/NPWP/Internal Audit",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202410/da79c52765_68b2ebef27.pdf",
+      "v6_record_day": "2024-10-03"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "SRIL",
+      "language": "en",
+      "matched_alias": "SRIL",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2024-10-08T10:19:29+07:00",
+      "published_at_original": "2024-10-08T10:19:29",
+      "published_at_utc": "2024-10-08T03:19:29+00:00",
+      "raw": {
+        "AnnouncementNo": "003/CoS/X/2024/SRIL",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202410/1167b73a98_dda94700f8.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20241008_SRIL_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31733471.pdf",
+            "PDFFilename": "1167b73a98_dda94700f8.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202410/b9fa830ce0_c0a2d14ea9.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20241008_SRIL_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31733471_lamp1.pdf",
+            "PDFFilename": "b9fa830ce0_c0a2d14ea9.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202410/141665113b_bdb6760a8e.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20241008_SRIL_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31733471_lamp2.pdf",
+            "PDFFilename": "141665113b_bdb6760a8e.pdf"
+          }
+        ],
+        "Code": "SRIL                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20241008101929-003/CoS/X/2024/SRIL_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31733471-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31733471-0\",\"PDFFilename\":\"b9fa830ce0_c0a2d14ea9.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202410/b9fa830ce0_c0a2d14ea9.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20241008_SRIL_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31733471_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31733471-0\",\"PDFFilename\":\"141665113b_bdb6760a8e.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202410/141665113b_bdb6760a8e.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20241008_SRIL_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31733471_lamp2.pdf\"},{\"JMSXGroupID\":\"f-31733471-0\",\"PDFFilename\":\"1167b73a98_dda94700f8.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202410/1167b73a98_dda94700f8.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20241008_SRIL_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31733471.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2024-10-08T10:19:29",
+        "Title": "Monthly Report of Securities Holders Registration"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Monthly Report of Securities Holders Registration",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202410/1167b73a98_dda94700f8.pdf",
+      "v6_record_day": "2024-10-08"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "SRIL",
+      "language": "en",
+      "matched_alias": "SRIL",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2024-10-25T19:24:26+07:00",
+      "published_at_original": "2024-10-25T19:24:26",
+      "published_at_utc": "2024-10-25T12:24:26+00:00",
+      "raw": {
+        "AnnouncementNo": "012/CoS/X/2024/SRIL",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202410/dcbb9d281c_295cce58bd.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20241025_SRIL_Tanggapan atas Permintaan Penjelasan Bursa_31749794.pdf",
+            "PDFFilename": "dcbb9d281c_295cce58bd.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202410/37663206e8_559b74b5c8.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20241025_SRIL_Tanggapan atas Permintaan Penjelasan Bursa_31749794_lamp1.pdf",
+            "PDFFilename": "37663206e8_559b74b5c8.pdf"
+          }
+        ],
+        "Code": "SRIL                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20241025192426-012/CoS/X/2024/SRIL_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31749794-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31749794-0\",\"PDFFilename\":\"37663206e8_559b74b5c8.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202410/37663206e8_559b74b5c8.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20241025_SRIL_Tanggapan atas Permintaan Penjelasan Bursa_31749794_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31749794-0\",\"PDFFilename\":\"dcbb9d281c_295cce58bd.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202410/dcbb9d281c_295cce58bd.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20241025_SRIL_Tanggapan atas Permintaan Penjelasan Bursa_31749794.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2024-10-25T19:24:26",
+        "Title": "Explanation on Request for Explanation of the Exchange"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Explanation on Request for Explanation of the Exchange",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202410/dcbb9d281c_295cce58bd.pdf",
+      "v6_record_day": "2024-10-25"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "SRIL",
+      "language": "en",
+      "matched_alias": "SRIL",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2024-10-28T16:46:28+07:00",
+      "published_at_original": "2024-10-28T16:46:28",
+      "published_at_utc": "2024-10-28T09:46:28+00:00",
+      "raw": {
+        "AnnouncementNo": "Peng-SPT-00010/BEI.PP3/10-2024",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202410/a3035566fd_38ca8dfe3d.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20241028_Suspensi dan Pembukaan Suspensi_31750135.pdf",
+            "PDFFilename": "a3035566fd_38ca8dfe3d.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202410/5078b29f24_49f208dc73.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20241028_Suspensi dan Pembukaan Suspensi_31750135_lamp1.pdf",
+            "PDFFilename": "5078b29f24_49f208dc73.pdf"
+          }
+        ],
+        "Code": "SRIL                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20241028164628-Peng-SPT-00010/BEI.PP3/10-2024_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31750135-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31750135-0\",\"PDFFilename\":\"5078b29f24_49f208dc73.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202410/5078b29f24_49f208dc73.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20241028_Suspensi dan Pembukaan Suspensi_31750135_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31750135-0\",\"PDFFilename\":\"a3035566fd_38ca8dfe3d.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202410/a3035566fd_38ca8dfe3d.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20241028_Suspensi dan Pembukaan Suspensi_31750135.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2024-10-28T16:46:28",
+        "Title": "Temporary Termination of Securities Trading PT Sri Rejeki Isman Tbk"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Temporary Termination of Securities Trading PT Sri Rejeki Isman Tbk",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202410/a3035566fd_38ca8dfe3d.pdf",
+      "v6_record_day": "2024-10-28"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "SRIL",
+      "language": "en",
+      "matched_alias": "SRIL",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2024-10-28T15:32:21+07:00",
+      "published_at_original": "2024-10-28T15:32:21",
+      "published_at_utc": "2024-10-28T08:32:21+00:00",
+      "raw": {
+        "AnnouncementNo": "011/CoS/X/2024/SRIL",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202410/a6e312ea26_2ed14cae6b.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20241024_SRIL_Laporan Informasi dan Fakta Material_31749042.pdf",
+            "PDFFilename": "a6e312ea26_2ed14cae6b.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202410/5e1e87ff2a_7ad956c057.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20241024_SRIL_Laporan Informasi dan Fakta Material_31749042_lamp1.pdf",
+            "PDFFilename": "5e1e87ff2a_7ad956c057.pdf"
+          }
+        ],
+        "Code": "SRIL                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20241028153221-011/CoS/X/2024/SRIL_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31749042-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31749042-0\",\"PDFFilename\":\"5e1e87ff2a_7ad956c057.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202410/5e1e87ff2a_7ad956c057.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20241024_SRIL_Laporan Informasi dan Fakta Material_31749042_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31749042-0\",\"PDFFilename\":\"a6e312ea26_2ed14cae6b.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202410/a6e312ea26_2ed14cae6b.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20241024_SRIL_Laporan Informasi dan Fakta Material_31749042.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2024-10-28T15:32:21",
+        "Title": "Terkait Putusan Pembatalan Homologasi atas Permohonan Pembatalan Homologasi"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Terkait Putusan Pembatalan Homologasi atas Permohonan Pembatalan Homologasi",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202410/a6e312ea26_2ed14cae6b.pdf",
+      "v6_record_day": "2024-10-28"
+    },
+    {
+      "category": "(Form Koreksi)",
+      "issuer_id": "SRIL",
+      "language": "en",
+      "matched_alias": "SRIL",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2024-11-01T21:44:42+07:00",
+      "published_at_original": "2024-11-01T21:44:42",
+      "published_at_utc": "2024-11-01T14:44:42+00:00",
+      "raw": {
+        "AnnouncementNo": "Peng-SPT-00014/BEI.PP3/10-2024",
+        "AnnouncementType": "(Form Koreksi)",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202411/d5015e4709_7b0cad8a04.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20241101_Suspensi dan Pembukaan Suspensi_31752531.pdf",
+            "PDFFilename": "d5015e4709_7b0cad8a04.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202411/6a47c09a57_d099f50184.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20241101_Suspensi dan Pembukaan Suspensi_31752531_lamp1.pdf",
+            "PDFFilename": "6a47c09a57_d099f50184.pdf"
+          }
+        ],
+        "Code": "SRIL                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20241101214442-Peng-SPT-00014/BEI.PP3/10-2024_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31752531-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31752531-0\",\"PDFFilename\":\"6a47c09a57_d099f50184.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202411/6a47c09a57_d099f50184.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20241101_Suspensi dan Pembukaan Suspensi_31752531_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31752531-0\",\"PDFFilename\":\"d5015e4709_7b0cad8a04.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202411/d5015e4709_7b0cad8a04.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20241101_Suspensi dan Pembukaan Suspensi_31752531.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2024-11-01T21:44:42",
+        "Title": "Temporary Termination of Securities Trading (CORRECTION) PT Sri Rejeki Isman Tbk"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Temporary Termination of Securities Trading (CORRECTION) PT Sri Rejeki Isman Tbk",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202411/d5015e4709_7b0cad8a04.pdf",
+      "v6_record_day": "2024-11-01"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "SRIL",
+      "language": "en",
+      "matched_alias": "SRIL",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2024-11-06T14:42:55+07:00",
+      "published_at_original": "2024-11-06T14:42:55",
+      "published_at_utc": "2024-11-06T07:42:55+00:00",
+      "raw": {
+        "AnnouncementNo": "004/CoS/XI/2024/SRIL",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202411/aa02e3f190_c4fe730b4d.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20241106_SRIL_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31753940.pdf",
+            "PDFFilename": "aa02e3f190_c4fe730b4d.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202411/396912a87b_be21fec965.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20241106_SRIL_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31753940_lamp1.pdf",
+            "PDFFilename": "396912a87b_be21fec965.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202411/61babc6eaa_cd77eeebb3.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20241106_SRIL_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31753940_lamp2.pdf",
+            "PDFFilename": "61babc6eaa_cd77eeebb3.pdf"
+          }
+        ],
+        "Code": "SRIL                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20241106144255-004/CoS/XI/2024/SRIL_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31753940-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31753940-0\",\"PDFFilename\":\"396912a87b_be21fec965.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202411/396912a87b_be21fec965.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20241106_SRIL_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31753940_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31753940-0\",\"PDFFilename\":\"61babc6eaa_cd77eeebb3.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202411/61babc6eaa_cd77eeebb3.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20241106_SRIL_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31753940_lamp2.pdf\"},{\"JMSXGroupID\":\"f-31753940-0\",\"PDFFilename\":\"aa02e3f190_c4fe730b4d.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202411/aa02e3f190_c4fe730b4d.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20241106_SRIL_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31753940.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2024-11-06T14:42:55",
+        "Title": "Monthly Report of Securities Holders Registration"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Monthly Report of Securities Holders Registration",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202411/aa02e3f190_c4fe730b4d.pdf",
+      "v6_record_day": "2024-11-06"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "SRIL",
+      "language": "en",
+      "matched_alias": "SRIL",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2024-12-06T11:17:49+07:00",
+      "published_at_original": "2024-12-06T11:17:49",
+      "published_at_utc": "2024-12-06T04:17:49+00:00",
+      "raw": {
+        "AnnouncementNo": "001/CoS/XII/2024/SRIL",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202412/4e82e9d114_42614b6400.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20241206_SRIL_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31806206.pdf",
+            "PDFFilename": "4e82e9d114_42614b6400.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202412/5e9b3e2277_c9671e9050.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20241206_SRIL_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31806206_lamp2.pdf",
+            "PDFFilename": "5e9b3e2277_c9671e9050.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202412/9c126eff2b_abb597a7c3.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20241206_SRIL_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31806206_lamp1.pdf",
+            "PDFFilename": "9c126eff2b_abb597a7c3.pdf"
+          }
+        ],
+        "Code": "SRIL                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20241206111749-001/CoS/XII/2024/SRIL_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31806206-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31806206-0\",\"PDFFilename\":\"5e9b3e2277_c9671e9050.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202412/5e9b3e2277_c9671e9050.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20241206_SRIL_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31806206_lamp2.pdf\"},{\"JMSXGroupID\":\"f-31806206-0\",\"PDFFilename\":\"9c126eff2b_abb597a7c3.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202412/9c126eff2b_abb597a7c3.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20241206_SRIL_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31806206_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31806206-0\",\"PDFFilename\":\"4e82e9d114_42614b6400.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202412/4e82e9d114_42614b6400.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20241206_SRIL_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31806206.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2024-12-06T11:17:49",
+        "Title": "Monthly Report of Securities Holders Registration"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Monthly Report of Securities Holders Registration",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202412/4e82e9d114_42614b6400.pdf",
+      "v6_record_day": "2024-12-06"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "SRIL",
+      "language": "en",
+      "matched_alias": "SRIL",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2024-12-20T18:21:34+07:00",
+      "published_at_original": "2024-12-20T18:21:34",
+      "published_at_utc": "2024-12-20T11:21:34+00:00",
+      "raw": {
+        "AnnouncementNo": "004/CoS/XII/2024/SRIL",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202412/1952250964_05a52ba7e7.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20241220_SRIL_Laporan Informasi dan Fakta Material_31830512.pdf",
+            "PDFFilename": "1952250964_05a52ba7e7.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202412/39e7eef9e9_b8b436b493.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20241220_SRIL_Laporan Informasi dan Fakta Material_31830512_lamp1.pdf",
+            "PDFFilename": "39e7eef9e9_b8b436b493.pdf"
+          }
+        ],
+        "Code": "SRIL                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20241220182134-004/CoS/XII/2024/SRIL_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31830512-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31830512-0\",\"PDFFilename\":\"39e7eef9e9_b8b436b493.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202412/39e7eef9e9_b8b436b493.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20241220_SRIL_Laporan Informasi dan Fakta Material_31830512_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31830512-0\",\"PDFFilename\":\"1952250964_05a52ba7e7.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202412/1952250964_05a52ba7e7.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20241220_SRIL_Laporan Informasi dan Fakta Material_31830512.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2024-12-20T18:21:34",
+        "Title": "Pemberitaan di Media Massa \" MA Tolak Kasasi Sritex (SRIL), Status Pailit Inkrah\" oleh Media CNN Indonesia"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Pemberitaan di Media Massa \" MA Tolak Kasasi Sritex (SRIL), Status Pailit Inkrah\" oleh Media CNN Indonesia",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202412/1952250964_05a52ba7e7.pdf",
+      "v6_record_day": "2024-12-20"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "SRIL",
+      "language": "en",
+      "matched_alias": "SRIL",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2024-12-20T17:10:26+07:00",
+      "published_at_original": "2024-12-20T17:10:26",
+      "published_at_utc": "2024-12-20T10:10:26+00:00",
+      "raw": {
+        "AnnouncementNo": "003/CoS/XII/2024/SRIL",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202412/881d39606a_2f2276e0ad.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20241220_SRIL_Laporan Informasi dan Fakta Material_31830387.pdf",
+            "PDFFilename": "881d39606a_2f2276e0ad.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202412/b440671df5_3d65063675.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20241220_SRIL_Laporan Informasi dan Fakta Material_31830387_lamp1.pdf",
+            "PDFFilename": "b440671df5_3d65063675.pdf"
+          }
+        ],
+        "Code": "SRIL                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20241220171026-003/CoS/XII/2024/SRIL_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31830387-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31830387-0\",\"PDFFilename\":\"b440671df5_3d65063675.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202412/b440671df5_3d65063675.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20241220_SRIL_Laporan Informasi dan Fakta Material_31830387_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31830387-0\",\"PDFFilename\":\"881d39606a_2f2276e0ad.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202412/881d39606a_2f2276e0ad.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20241220_SRIL_Laporan Informasi dan Fakta Material_31830387.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2024-12-20T17:10:26",
+        "Title": "Permintaan Penjelasan terkait Putusan Pailit PT Sri Rejeki Isman Tbk"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Permintaan Penjelasan terkait Putusan Pailit PT Sri Rejeki Isman Tbk",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202412/881d39606a_2f2276e0ad.pdf",
+      "v6_record_day": "2024-12-20"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "SRIL",
+      "language": "en",
+      "matched_alias": "SRIL",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2024-12-23T19:36:38+07:00",
+      "published_at_original": "2024-12-23T19:36:38",
+      "published_at_utc": "2024-12-23T12:36:38+00:00",
+      "raw": {
+        "AnnouncementNo": "005/CoS/XII/2024/SRIL",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202412/46835a24f1_91d7976e64.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20241223_SRIL_Laporan Informasi dan Fakta Material_31830810.pdf",
+            "PDFFilename": "46835a24f1_91d7976e64.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202412/f63d751ebd_90ca073935.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20241223_SRIL_Laporan Informasi dan Fakta Material_31830810_lamp1.pdf",
+            "PDFFilename": "f63d751ebd_90ca073935.pdf"
+          }
+        ],
+        "Code": "SRIL                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20241223193638-005/CoS/XII/2024/SRIL_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31830810-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31830810-0\",\"PDFFilename\":\"f63d751ebd_90ca073935.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202412/f63d751ebd_90ca073935.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20241223_SRIL_Laporan Informasi dan Fakta Material_31830810_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31830810-0\",\"PDFFilename\":\"46835a24f1_91d7976e64.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202412/46835a24f1_91d7976e64.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20241223_SRIL_Laporan Informasi dan Fakta Material_31830810.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2024-12-23T19:36:38",
+        "Title": "Permintaan Penjelasan Atas Pemberitaan di media massa"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Permintaan Penjelasan Atas Pemberitaan di media massa",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202412/46835a24f1_91d7976e64.pdf",
+      "v6_record_day": "2024-12-23"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "SRIL",
+      "language": "en",
+      "matched_alias": "SRIL",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2025-01-02T15:13:27+07:00",
+      "published_at_original": "2025-01-02T15:13:27",
+      "published_at_utc": "2025-01-02T08:13:27+00:00",
+      "raw": {
+        "AnnouncementNo": "001/CoS/I/2025/SRIL",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202501/25bb3f71f9_db98496865.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20250102_SRIL_Laporan Informasi dan Fakta Material_31842141.pdf",
+            "PDFFilename": "25bb3f71f9_db98496865.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202501/de6096f2a8_5d9360d8f2.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20250102_SRIL_Laporan Informasi dan Fakta Material_31842141_lamp1.pdf",
+            "PDFFilename": "de6096f2a8_5d9360d8f2.pdf"
+          }
+        ],
+        "Code": "SRIL                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20250102151327-001/CoS/I/2025/SRIL_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31842141-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31842141-0\",\"PDFFilename\":\"de6096f2a8_5d9360d8f2.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202501/de6096f2a8_5d9360d8f2.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20250102_SRIL_Laporan Informasi dan Fakta Material_31842141_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31842141-0\",\"PDFFilename\":\"25bb3f71f9_db98496865.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202501/25bb3f71f9_db98496865.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20250102_SRIL_Laporan Informasi dan Fakta Material_31842141.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2025-01-02T15:13:27",
+        "Title": "Keterbukaan Informasi Mengenai Perkembangan Realisasi Rencana Pemulihan"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Keterbukaan Informasi Mengenai Perkembangan Realisasi Rencana Pemulihan",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202501/25bb3f71f9_db98496865.pdf",
+      "v6_record_day": "2025-01-02"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "SRIL",
+      "language": "en",
+      "matched_alias": "SRIL",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2025-01-07T16:25:45+07:00",
+      "published_at_original": "2025-01-07T16:25:45",
+      "published_at_utc": "2025-01-07T09:25:45+00:00",
+      "raw": {
+        "AnnouncementNo": "004/CoS/I/2025/SRIL",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202501/2f2e3de4cc_c59663b711.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20250107_SRIL_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31843525.pdf",
+            "PDFFilename": "2f2e3de4cc_c59663b711.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202501/33cd415f85_b47e6c8a80.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20250107_SRIL_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31843525_lamp1.pdf",
+            "PDFFilename": "33cd415f85_b47e6c8a80.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202501/94a923d61f_8cb7910176.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20250107_SRIL_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31843525_lamp2.pdf",
+            "PDFFilename": "94a923d61f_8cb7910176.pdf"
+          }
+        ],
+        "Code": "SRIL                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20250107162545-004/CoS/I/2025/SRIL_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31843525-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31843525-0\",\"PDFFilename\":\"33cd415f85_b47e6c8a80.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202501/33cd415f85_b47e6c8a80.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20250107_SRIL_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31843525_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31843525-0\",\"PDFFilename\":\"94a923d61f_8cb7910176.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202501/94a923d61f_8cb7910176.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20250107_SRIL_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31843525_lamp2.pdf\"},{\"JMSXGroupID\":\"f-31843525-0\",\"PDFFilename\":\"2f2e3de4cc_c59663b711.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202501/2f2e3de4cc_c59663b711.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20250107_SRIL_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31843525.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2025-01-07T16:25:45",
+        "Title": "Monthly Report of Securities Holders Registration"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Monthly Report of Securities Holders Registration",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202501/2f2e3de4cc_c59663b711.pdf",
+      "v6_record_day": "2025-01-07"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "SRIL",
+      "language": "en",
+      "matched_alias": "SRIL",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2025-02-04T11:28:23+07:00",
+      "published_at_original": "2025-02-04T11:28:23",
+      "published_at_utc": "2025-02-04T04:28:23+00:00",
+      "raw": {
+        "AnnouncementNo": "001/CoS/II/2025/SRIL",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202502/983347cf6c_6c3424406e.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20250204_SRIL_Laporan Informasi dan Fakta Material_31849107.pdf",
+            "PDFFilename": "983347cf6c_6c3424406e.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202502/0a7ce6d991_9edc4be837.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20250204_SRIL_Laporan Informasi dan Fakta Material_31849107_lamp2.pdf",
+            "PDFFilename": "0a7ce6d991_9edc4be837.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202502/5dc67f146b_d8b0cce195.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20250204_SRIL_Laporan Informasi dan Fakta Material_31849107_lamp1.pdf",
+            "PDFFilename": "5dc67f146b_d8b0cce195.pdf"
+          }
+        ],
+        "Code": "SRIL                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20250204112823-001/CoS/II/2025/SRIL_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31849107-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31849107-0\",\"PDFFilename\":\"0a7ce6d991_9edc4be837.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202502/0a7ce6d991_9edc4be837.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20250204_SRIL_Laporan Informasi dan Fakta Material_31849107_lamp2.pdf\"},{\"JMSXGroupID\":\"f-31849107-0\",\"PDFFilename\":\"5dc67f146b_d8b0cce195.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202502/5dc67f146b_d8b0cce195.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20250204_SRIL_Laporan Informasi dan Fakta Material_31849107_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31849107-0\",\"PDFFilename\":\"983347cf6c_6c3424406e.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202502/983347cf6c_6c3424406e.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20250204_SRIL_Laporan Informasi dan Fakta Material_31849107.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2025-02-04T11:28:23",
+        "Title": "Pada tanggal 31 Januari 2025, Perseroan telah menerima salinan atas putusan kasasi (terlampir)"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Pada tanggal 31 Januari 2025, Perseroan telah menerima salinan atas putusan kasasi (terlampir)",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202502/983347cf6c_6c3424406e.pdf",
+      "v6_record_day": "2025-02-04"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "SRIL",
+      "language": "en",
+      "matched_alias": "SRIL",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2025-02-06T13:37:41+07:00",
+      "published_at_original": "2025-02-06T13:37:41",
+      "published_at_utc": "2025-02-06T06:37:41+00:00",
+      "raw": {
+        "AnnouncementNo": "003/CoS/II/2025/SRIL",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202502/3b7061ec90_92a7503bee.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20250204_SRIL_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31849193.pdf",
+            "PDFFilename": "3b7061ec90_92a7503bee.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202502/ae8c2ae4fa_a7652b154d.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20250204_SRIL_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31849193_lamp1.pdf",
+            "PDFFilename": "ae8c2ae4fa_a7652b154d.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202502/d950ebf6a2_255c0e63a5.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20250204_SRIL_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31849193_lamp2.pdf",
+            "PDFFilename": "d950ebf6a2_255c0e63a5.pdf"
+          }
+        ],
+        "Code": "SRIL                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20250206133741-003/CoS/II/2025/SRIL_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31849193-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31849193-0\",\"PDFFilename\":\"ae8c2ae4fa_a7652b154d.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202502/ae8c2ae4fa_a7652b154d.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20250204_SRIL_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31849193_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31849193-0\",\"PDFFilename\":\"d950ebf6a2_255c0e63a5.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202502/d950ebf6a2_255c0e63a5.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20250204_SRIL_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31849193_lamp2.pdf\"},{\"JMSXGroupID\":\"f-31849193-0\",\"PDFFilename\":\"3b7061ec90_92a7503bee.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202502/3b7061ec90_92a7503bee.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20250204_SRIL_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31849193.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2025-02-06T13:37:41",
+        "Title": "Monthly Report of Securities Holders Registration"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Monthly Report of Securities Holders Registration",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202502/3b7061ec90_92a7503bee.pdf",
+      "v6_record_day": "2025-02-06"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "SRIL",
+      "language": "en",
+      "matched_alias": "SRIL",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2026-04-11T08:03:17+07:00",
+      "published_at_original": "2026-04-11T08:03:17",
+      "published_at_utc": "2026-04-11T01:03:17+00:00",
+      "raw": {
+        "AnnouncementNo": "Peng-DEL-00001/BEI.PP3/04-2026-SRIL",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202604/60d9de7326_b1f7db6bdf.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20260410_SRIL_Delisting Saham dan SPEI_32070070.pdf",
+            "PDFFilename": "60d9de7326_b1f7db6bdf.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202604/849eb44ec5_7593960d7e.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20260410_SRIL_Delisting Saham dan SPEI_32070070_lamp1.pdf",
+            "PDFFilename": "849eb44ec5_7593960d7e.pdf"
+          }
+        ],
+        "Code": "SRIL                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20260411080317-Peng-DEL-00001/BEI.PP3/04-2026-SRIL_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-32070070-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-32070070-0\",\"PDFFilename\":\"849eb44ec5_7593960d7e.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202604/849eb44ec5_7593960d7e.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20260410_SRIL_Delisting Saham dan SPEI_32070070_lamp1.pdf\"},{\"JMSXGroupID\":\"f-32070070-0\",\"PDFFilename\":\"60d9de7326_b1f7db6bdf.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202604/60d9de7326_b1f7db6bdf.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20260410_SRIL_Delisting Saham dan SPEI_32070070.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2026-04-11T08:03:17",
+        "Title": "Delisting of Stock"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Delisting of Stock",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202604/60d9de7326_b1f7db6bdf.pdf",
+      "v6_record_day": "2026-04-11"
+    }
+  ],
+  "request_count": 1,
+  "retrieved_at_utc": "2026-08-24T04:26:29.927721+00:00",
+  "retry_count": 0,
+  "schema": "ASEAN_EVENT_RECOVERY_V6_OFFICIAL_RAW_1.0",
+  "security_id": "SEC-7c04c272b84c789147673d40",
+  "status_reason": "IDX_PUBLIC_WINDOW_ROWS_OBSERVED",
+  "superseded_attempt": {
+    "acquisition_status": "PROVIDER_UNAVAILABLE",
+    "bytes": 1136,
+    "retrieved_at_utc": "2026-08-24T04:24:02.221092+00:00",
+    "sha256": "dc191d7ba1857816a46c3c5fb7907f8dc16743b13d89ee45d985382bb94cdc9c",
+    "status_reason": "HTTP_503"
+  },
+  "ticker": "SRIL"
+}

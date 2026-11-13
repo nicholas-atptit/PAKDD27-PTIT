@@ -1,0 +1,80 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:45:09.731217+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-045",
+  "final_url": "https://www.bing.com/search?format=rss&q=site%3Aweb.archive.org+%22%22+%227106%22+2025",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "site:web.archive.org \"\" \"7106\" 2025",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-045/LEGITIMATE_HISTORICAL_WEB_ARCHIVE.xml",
+  "response_bytes": 6448,
+  "response_sha256": "4e7ee8c2e865dfdf865550303cfd56fe794546576eadc904981c064bf76b0c61",
+  "result_count": 10,
+  "results": [
+    {
+      "description": "Bonjour, J'ai un probl\u00e8me avec mon \"aide et support windows\" sous Windows 7. En effet, lorsque j'allume mon PC, une fen\u00eatre \"aide et support windows\" s'ouvre toute seule et lorsque je la ferme elle se r\u00e9-ouvre instantan\u00e9ment alors que je n'ai besoin d'aucune aide. . J'ai reformat\u00e9 mon disque dur et r\u00e9install\u00e9 Windows 7 et le probl\u00e8me persiste. Par contre si je maintient la touche F1 enfonc\u00e9e, la fen\u00eatre d'aide arr\u00eate de s'ouvrir mais ce n'est pas pratique du tout. J'esp\u00e8re qu'il ...",
+      "published_at": "CN, 23 thg 8 2026 11:24:00 GMT",
+      "title": "Fen\u00eatre aide et support qui s'ouvre seule [R\u00e9solu] - Windows 7",
+      "url": "https://forums.commentcamarche.net/forum/affich-19363587-fenetre-aide-et-support-qui-s-ouvre-seule"
+    },
+    {
+      "description": "Bonjour, Avant de commencer je tiens \u00e0 pr\u00e9cis\u00e9 que j\u2019ach\u00e8te presque tout mes jeux sur le site Instant gaming, et pour la premier fois je rencontre un petit probl\u00e8me. Comme dit dans le titre, l'achat (G\u00e9n\u00e9ration Zero sur PC) que je viens d'effectuer sur Instant gaming et en attente de paiement. et \u00e0 propos de l'attente de paiement il est dit ceci : Lorsque vous faites une tentative d'achat, un paiement se met en attente pendant 1 heure. Si pendant cette heure, nous ne recevons ...",
+      "published_at": "CN, 23 thg 8 2026 14:59:00 GMT",
+      "title": "Instant gaming => Paiement en attente [R\u00e9solu] - Jeux vid\u00e9o",
+      "url": "https://forums.commentcamarche.net/forum/affich-35956577-instant-gaming-paiement-en-attente"
+    },
+    {
+      "description": "TechNet",
+      "published_at": "Th 6, 15 thg 5 2026 04:19:00 GMT",
+      "title": "TechNet",
+      "url": "https://www.social.technet.microsoft.com/"
+    },
+    {
+      "description": "Microsoft Community",
+      "published_at": "CN, 16 thg 8 2026 18:28:00 GMT",
+      "title": "Microsoft Community",
+      "url": "https://answers.microsoft.com/en-us/msoffice/forum/all/right-click-to-show-open-documents/399a52e8-3b1e-4bca-b121-adfe87a4c605"
+    },
+    {
+      "description": "Microsoft Community",
+      "published_at": "Th 4, 22 thg 7 2026 02:51:00 GMT",
+      "title": "Microsoft Community",
+      "url": "https://answers.microsoft.com/en-us/msoffice/forum/all/bug-in-sharepoint-onlines-new-interface/b50536df-6f5b-4bf4-af68-02faa6068101"
+    },
+    {
+      "description": "I am trying to run a task sequence on a remote distribution point. I have tried to image a physical box and a VM with the same results. It fails on the Setup Windows and ConfigMgr step.",
+      "published_at": "Th 5, 10 thg 8 2023 03:30:00 GMT",
+      "title": "Task Sequence is Failing on Setup Windows and ConfigMgr Step",
+      "url": "https://social.technet.microsoft.com/Forums/en-US/9e889b3c-9b8e-4644-b1e3-afe17b528343/task-sequence-is-failing-on-setup-windows-and-configmgr-step"
+    },
+    {
+      "description": "Bonjour, Mon compte Facebook est bloqu\u00e9 car on me demande un code par Whatsapp (que je n'utilise pas) ou deux pi\u00e8ces d'identit\u00e9. j'ai cr\u00e9e un compte, car hors de question que je transmettre de tels documents pour facebook, et toujours pas de code ..quand je le demande pour acc\u00e9der \u00e0 mon facebook. Comment faire, merci de votre aide Windows / Firefox 133.0",
+      "published_at": "Th 7, 22 thg 8 2026 21:41:00 GMT",
+      "title": "Facebook verrouill\u00e9 et code re\u00e7u par whatsapp - Facebook",
+      "url": "https://forums.commentcamarche.net/forum/affich-38130243-facebook-verrouille-et-code-recu-par-whatsapp"
+    },
+    {
+      "description": "Bonjour, je tente une exp\u00e9rience en mettant du coca au cong\u00e9lateur, dans le bac a gla\u00e7on. Je voudrai savoir, combien de temps met ce coca pour ce congeler, et devenir glace ? Merci de me r\u00e9pondre rapidement.",
+      "published_at": "Th 6, 21 thg 8 2026 21:35:00 GMT",
+      "title": "Combien de temps met un liquide pour geler - CommentCaMarche",
+      "url": "https://forums.commentcamarche.net/forum/affich-30510786-combien-de-temps-met-un-liquide-pour-geler"
+    },
+    {
+      "description": "Bonjour, J'ai un popup d'erreur qui n'arrete pas de s'afficher c:\\Users\\Fofie\\Appdata\\Local\\Temp\\RarSFX0\\installer_msi_win.msi Aucun programme n'est associ\u00e9 \u00e0 ce fichier pour ex\u00e9cuter cette action. Installez un programme ou, si c'est d\u00e9j\u00e0...",
+      "published_at": "Th 4, 19 thg 8 2026 22:06:00 GMT",
+      "title": "RarSFX0 [R\u00e9solu] - Virus - CommentCaMarche",
+      "url": "https://forums.commentcamarche.net/forum/affich-31061193-rarsfx0"
+    },
+    {
+      "description": "Bonjour, Je viens d'installer un watercooling \"Aorus liquid cooler 280\" Mais impossible d'avoir la temp\u00e9rature du processeur sur l\u2019\u00e9cran LCD (il affiche bien le logo aorus et on peux programmer les affichages/ventilateurs via le logiciel \"RGB FUSION 2.0\" mais j'ai toujours le \"00 degr\u00e9s\" \u00e0 l'affichage). J'ai v\u00e9rifi\u00e9 les branchements, chang\u00e9 le branchement usb sur une autre broche, v\u00e9rifi\u00e9 et chang\u00e9 de position le port sata, d\u00e9sinstall\u00e9 et r\u00e9install\u00e9 le logiciel, coup\u00e9 les ...",
+      "published_at": "Th 6, 21 thg 8 2026 10:08:00 GMT",
+      "title": "Probl\u00e8me ecran Aorus Liquid cooler 280 - CommentCaMarche",
+      "url": "https://forums.commentcamarche.net/forum/affich-37109996-probleme-ecran-aorus-liquid-cooler-280"
+    }
+  ],
+  "route": "LEGITIMATE_HISTORICAL_WEB_ARCHIVE",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

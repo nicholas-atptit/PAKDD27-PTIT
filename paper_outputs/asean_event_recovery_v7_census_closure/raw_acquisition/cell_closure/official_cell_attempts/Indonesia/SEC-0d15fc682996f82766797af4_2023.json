@@ -1,0 +1,279 @@
+{
+  "access_control_bypass_used": false,
+  "acquisition_method": "OFFICIAL_IDX_CANONICAL_MIRROR_EXACT_GAP_QUERY",
+  "archive_pages_inspected": 1,
+  "attempt_timestamp": "2026-08-24T05:29:38.266048+00:00",
+  "closure_evidence": "NONTERMINAL_EXACT_GAP_ATTEMPT;NO_COMPLETE_ENUMERATION_EVIDENCE",
+  "date_range_observed_end": "2023-08-24",
+  "date_range_observed_start": "2023-01-01",
+  "final_url": "https://block.idx.id/primary/NewsAnnouncement/GetAllAnnouncement?keywords=MIKA&pageNumber=1&pageSize=1000&dateFrom=20230101&dateTo=20230824&lang=en",
+  "http_access_result": "HTTP_200",
+  "http_status": 200,
+  "market": "Indonesia",
+  "notes": "Old-window IDX response cannot establish full archive enumeration.",
+  "ontology_filter_applied": false,
+  "primary_status_after": "PARTIAL",
+  "primary_status_before": "PARTIAL",
+  "provider_declared_total": 5,
+  "records_retrieved": 5,
+  "request_error": "",
+  "request_params": {
+    "dateFrom": "20230101",
+    "dateTo": "20230824",
+    "keywords": "MIKA",
+    "lang": "en",
+    "pageNumber": 1,
+    "pageSize": 1000
+  },
+  "request_url": "https://block.idx.id/primary/NewsAnnouncement/GetAllAnnouncement",
+  "response_bytes": 13513,
+  "response_headers": {
+    "Age": "0",
+    "CF-RAY": "a2fff5ea0f5385e1-HKG",
+    "Cache-Control": "public, max-age=300",
+    "Connection": "keep-alive",
+    "Content-Encoding": "gzip",
+    "Content-Type": "application/json; charset=utf-8",
+    "Date": "Mon, 24 Aug 2026 05:29:40 GMT",
+    "Expires": "-1",
+    "Permissions-Policy": "geolocation=(), camera=(), microphone=()",
+    "Referrer-Policy": "strict-origin-when-cross-origin",
+    "Server": "cloudflare",
+    "Set-Cookie": "EGRUM_BTM=129417bd-e02f-4c5e-8a18-a0fbb80ae242#~#1.B.11||0; path=/; secure, __cf_bm=G.aFT0m7rvM07WLOvmacx2L82coYejFVXWlmlaG6xlI-1787549380.1629698-1.0.1.1-HKdk6JpufgoGc4v9JFSOEku3.a628_L34_lssZTsKYH6sEFwBhmjpawrUcyCCfh3X3YiMaP8F3jsKdS2KfFBChoAisMX8v2I6uzT5RPjE5Ov_WCmiTF9v48pu4VZawBP; HttpOnly; SameSite=None; Secure; Path=/; Domain=idx.id; Expires=Mon, 24 Aug 2026 05:59:40 GMT",
+    "Strict-Transport-Security": "max-age=63072000; includeSubDomains; preload, max-age=31536000; includeSubDomains; preload",
+    "Transfer-Encoding": "chunked",
+    "X-Cache": "MISS",
+    "X-Cache-Hits": "0",
+    "X-Content-Type-Options": "nosniff, nosniff",
+    "X-Frame-Options": "SAMEORIGIN, SAMEORIGIN",
+    "X-Permitted-Cross-Domain-Policies": "strict-origin-when-cross-origin;",
+    "X-Served-By": "app2",
+    "X-XSS-Protection": "0",
+    "cf-cache-status": "DYNAMIC"
+  },
+  "response_json": {
+    "ItemCount": 5,
+    "Items": [
+      {
+        "AnnouncementNo": "01/MIKA-VIII/2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/913c8698d9_b982936b32.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230807_MIKA_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31358564.pdf",
+            "PDFFilename": "913c8698d9_b982936b32.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/440998fe1e_0cfa0dafa6.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230807_MIKA_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31358564_lamp1.pdf",
+            "PDFFilename": "440998fe1e_0cfa0dafa6.pdf"
+          }
+        ],
+        "Code": "MIKA                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230808160159-01/MIKA-VIII/2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31358564-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31358564-0\",\"PDFFilename\":\"440998fe1e_0cfa0dafa6.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/440998fe1e_0cfa0dafa6.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230807_MIKA_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31358564_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31358564-0\",\"PDFFilename\":\"913c8698d9_b982936b32.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/913c8698d9_b982936b32.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230807_MIKA_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31358564.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-08-08T16:01:59",
+        "Title": "Monthly Report of Securities Holders Registration"
+      },
+      {
+        "AnnouncementNo": "06/MIKA-VII/2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/a263f8f085_21a7a642d7.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230731_MIKA_Laporan Informasi dan Fakta Material_31355969.pdf",
+            "PDFFilename": "a263f8f085_21a7a642d7.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/19d752cd88_ff612520aa.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230731_MIKA_Laporan Informasi dan Fakta Material_31355969_lamp1.pdf",
+            "PDFFilename": "19d752cd88_ff612520aa.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/26ae490ed0_c592ec2d53.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230731_MIKA_Laporan Informasi dan Fakta Material_31355969_lamp2.pdf",
+            "PDFFilename": "26ae490ed0_c592ec2d53.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/617016812b_fb086a2ebb.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230731_MIKA_Laporan Informasi dan Fakta Material_31355969_lamp3.pdf",
+            "PDFFilename": "617016812b_fb086a2ebb.pdf"
+          }
+        ],
+        "Code": "MIKA                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230731180425-06/MIKA-VII/2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31355969-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31355969-0\",\"PDFFilename\":\"a263f8f085_21a7a642d7.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/a263f8f085_21a7a642d7.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230731_MIKA_Laporan Informasi dan Fakta Material_31355969.pdf\"},{\"JMSXGroupID\":\"f-31355969-0\",\"PDFFilename\":\"19d752cd88_ff612520aa.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/19d752cd88_ff612520aa.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230731_MIKA_Laporan Informasi dan Fakta Material_31355969_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31355969-0\",\"PDFFilename\":\"26ae490ed0_c592ec2d53.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/26ae490ed0_c592ec2d53.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230731_MIKA_Laporan Informasi dan Fakta Material_31355969_lamp2.pdf\"},{\"JMSXGroupID\":\"f-31355969-0\",\"PDFFilename\":\"617016812b_fb086a2ebb.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/617016812b_fb086a2ebb.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230731_MIKA_Laporan Informasi dan Fakta Material_31355969_lamp3.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-07-31T18:04:25",
+        "Title": "Material Information or Facts Report 1H23 Financial Report Report"
+      },
+      {
+        "AnnouncementNo": "03/MIKA-VII/2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/0ebc9233bf_38d2bf51b4.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230725_MIKA_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31354246.pdf",
+            "PDFFilename": "0ebc9233bf_38d2bf51b4.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/de468fec7a_1a9836a83c.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230725_MIKA_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31354246_lamp1.pdf",
+            "PDFFilename": "de468fec7a_1a9836a83c.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/e09457bf3d_a264eaf00e.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230725_MIKA_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31354246_lamp2.pdf",
+            "PDFFilename": "e09457bf3d_a264eaf00e.pdf"
+          }
+        ],
+        "Code": "MIKA                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230725175641-03/MIKA-VII/2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31354246-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31354246-0\",\"PDFFilename\":\"0ebc9233bf_38d2bf51b4.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/0ebc9233bf_38d2bf51b4.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230725_MIKA_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31354246.pdf\"},{\"JMSXGroupID\":\"f-31354246-0\",\"PDFFilename\":\"de468fec7a_1a9836a83c.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/de468fec7a_1a9836a83c.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230725_MIKA_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31354246_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31354246-0\",\"PDFFilename\":\"e09457bf3d_a264eaf00e.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/e09457bf3d_a264eaf00e.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230725_MIKA_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31354246_lamp2.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-07-25T17:56:41",
+        "Title": "Ownership Report or Any Changes in Ownership of Public Company Shares"
+      },
+      {
+        "AnnouncementNo": "02/MIKA-VII/2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/d4f15fcf64_50a1c79117.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230626_MIKA_Perubahan Profesi Penunjang_31334564.pdf",
+            "PDFFilename": "d4f15fcf64_50a1c79117.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/1c25cf0a04_ced20b5e76.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230626_MIKA_Perubahan Profesi Penunjang_31334564_lamp1.pdf",
+            "PDFFilename": "1c25cf0a04_ced20b5e76.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/2339730e8a_bcb608ec15.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230626_MIKA_Perubahan Profesi Penunjang_31334564_lamp2.pdf",
+            "PDFFilename": "2339730e8a_bcb608ec15.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/646bc399f2_c103138911.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230626_MIKA_Perubahan Profesi Penunjang_31334564_lamp4.pdf",
+            "PDFFilename": "646bc399f2_c103138911.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/857a4066c0_c7185ab0f9.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230626_MIKA_Perubahan Profesi Penunjang_31334564_lamp3.pdf",
+            "PDFFilename": "857a4066c0_c7185ab0f9.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/3a967830c3_d60a599ff0.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230626_MIKA_Perubahan Profesi Penunjang_31334564_lamp5.pdf",
+            "PDFFilename": "3a967830c3_d60a599ff0.pdf"
+          }
+        ],
+        "Code": "MIKA                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230725175541-02/MIKA-VII/2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31334564-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31334564-0\",\"PDFFilename\":\"d4f15fcf64_50a1c79117.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/d4f15fcf64_50a1c79117.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230626_MIKA_Perubahan Profesi Penunjang_31334564.pdf\"},{\"JMSXGroupID\":\"f-31334564-0\",\"PDFFilename\":\"1c25cf0a04_ced20b5e76.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/1c25cf0a04_ced20b5e76.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230626_MIKA_Perubahan Profesi Penunjang_31334564_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31334564-0\",\"PDFFilename\":\"2339730e8a_bcb608ec15.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/2339730e8a_bcb608ec15.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230626_MIKA_Perubahan Profesi Penunjang_31334564_lamp2.pdf\"},{\"JMSXGroupID\":\"f-31334564-0\",\"PDFFilename\":\"646bc399f2_c103138911.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/646bc399f2_c103138911.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230626_MIKA_Perubahan Profesi Penunjang_31334564_lamp4.pdf\"},{\"JMSXGroupID\":\"f-31334564-0\",\"PDFFilename\":\"857a4066c0_c7185ab0f9.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/857a4066c0_c7185ab0f9.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230626_MIKA_Perubahan Profesi Penunjang_31334564_lamp3.pdf\"},{\"JMSXGroupID\":\"f-31334564-0\",\"PDFFilename\":\"3a967830c3_d60a599ff0.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/3a967830c3_d60a599ff0.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230626_MIKA_Perubahan Profesi Penunjang_31334564_lamp5.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-07-25T17:55:41",
+        "Title": "Change of Supporting Professions"
+      },
+      {
+        "AnnouncementNo": "01/MIKA-VII/2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/6712787716_fb6ba4451e.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230707_MIKA_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31338703.pdf",
+            "PDFFilename": "6712787716_fb6ba4451e.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/c177f8f9e5_76b0a2d91a.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230707_MIKA_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31338703_lamp1.pdf",
+            "PDFFilename": "c177f8f9e5_76b0a2d91a.pdf"
+          }
+        ],
+        "Code": "MIKA                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230707165757-01/MIKA-VII/2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31338703-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31338703-0\",\"PDFFilename\":\"c177f8f9e5_76b0a2d91a.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/c177f8f9e5_76b0a2d91a.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230707_MIKA_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31338703_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31338703-0\",\"PDFFilename\":\"6712787716_fb6ba4451e.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/6712787716_fb6ba4451e.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230707_MIKA_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31338703.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-07-07T16:57:57",
+        "Title": "Monthly Report of Securities Holders Registration"
+      }
+    ],
+    "PageCount": 1,
+    "PageNumber": 1,
+    "PageSize": 1000
+  },
+  "response_sha256": "bd633d701ab05cf78d2dab9cf9f619f58156cd5a5290ffaaf93e1135488db908",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CELL_CLOSURE_CAPTURE_1.0",
+  "secondary_diagnostic_flags": "ARCHIVE_TRUNCATION;HISTORICAL_EXPORT_REQUIRED",
+  "security_id": "SEC-0d15fc682996f82766797af4",
+  "source": "IDX",
+  "source_type": "TIER_1_EXCHANGE",
+  "structurally_unresolved": true,
+  "ticker": "MIKA",
+  "warm_http_status": null,
+  "year": 2023
+}

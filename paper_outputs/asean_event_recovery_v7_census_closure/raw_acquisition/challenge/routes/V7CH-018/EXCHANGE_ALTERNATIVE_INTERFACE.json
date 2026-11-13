@@ -1,0 +1,80 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:44:55.260715+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-018",
+  "final_url": "https://www.bing.com/search?format=rss&q=site%3Aidx.co.id+%22UNTR%22+2026+company+announcement",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "site:idx.co.id \"UNTR\" 2026 company announcement",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-018/EXCHANGE_ALTERNATIVE_INTERFACE.xml",
+  "response_bytes": 5285,
+  "response_sha256": "33b08e630d862e73f902095794e933cfc06dbed1c08fbb81130d23f79d5e0e9c",
+  "result_count": 10,
+  "results": [
+    {
+      "description": "UNTR:IDX check_indeterminate_small Add to list United Tractors Tbk PT IDR 23,900.00",
+      "published_at": "CN, 23 thg 8 2026 01:01:00 GMT",
+      "title": "United Tractors Tbk PT (UNTR) Stock Price & News - Google",
+      "url": "https://www.google.com/finance/beta/quote/UNTR:IDX"
+    },
+    {
+      "description": "Ph\u1ea7n m\u1ec1m \u0111i\u1ec1u khi\u1ec3n m\u00e1y t\u00ednh t\u1eeb xa UltraViewer mi\u1ec5n ph\u00ed, d\u1ec5 s\u1eed d\u1ee5ng, c\u00e0i \u0111\u1eb7t nhanh. Gi\u00fap b\u1ea1n c\u00f3 th\u1ec3 \u0111i\u1ec1u khi\u1ec3n m\u00e1y t\u00ednh, l\u00e0m vi\u1ec7c v\u00e0 h\u1ed7 tr\u1ee3 \u0111\u1ed1i t\u00e1c t\u1eeb xa.",
+      "published_at": "Th 2, 24 thg 8 2026 00:10:00 GMT",
+      "title": "Ph\u1ea7n m\u1ec1m \u0111i\u1ec1u khi\u1ec3n m\u00e1y t\u00ednh t\u1eeb xa - UltraViewer",
+      "url": "https://ultraviewer.vn/vi/index.html"
+    },
+    {
+      "description": "United Tractors berkomitmen dalam melindungi keanekaragaman hayati di wilayah operasionalnya dengan menjunjung tinggi prinsip yang berkelanjutan, guna menjaga kesinambungan yang harmonis antara lingkungan, manusia, dan kegiatan usaha. Lihat bagaimana upaya dan komitmen kami dalam melindungi keanekaragaman hayati untuk masa depan yang berkelanjutan.",
+      "published_at": "CN, 23 thg 8 2026 18:55:00 GMT",
+      "title": "United Tractors",
+      "url": "https://www.unitedtractors.com/"
+    },
+    {
+      "description": "United Tractors is committed to protect biodiversity in its operational areas by upholding sustainable principles in order to maintain harmonious continuity between the environment, people and business activities. See how our programs and commitment in protecting biodiversity for a sustainable future.",
+      "published_at": "Th 7, 22 thg 8 2026 20:44:00 GMT",
+      "title": "United Tractors",
+      "url": "https://www.unitedtractors.com/en/"
+    },
+    {
+      "description": "Theo d\u00f5i gi\u00e1 c\u1ed5 phi\u1ebfu PT United Tractors Tbk h\u00f4m nay tr\u00ean bi\u1ec3u \u0111\u1ed3 tr\u1ef1c ti\u1ebfp. T\u00ecm tin t\u1ee9c, \u00fd t\u01b0\u1edfng giao d\u1ecbch, d\u1ef1 b\u00e1o, b\u00e1o c\u00e1o t\u00e0i ch\u00ednh v\u00e0 nhi\u1ec1u th\u00f4ng tin kh\u00e1c v\u1ec1 UNTR.",
+      "published_at": "Th 6, 21 thg 8 2026 07:09:00 GMT",
+      "title": "UNTR Gi\u00e1 c\u1ed5 phi\u1ebfu v\u00e0 Bi\u1ec3u \u0111\u1ed3 \u2014 IDX:UNTR \u2014 TradingView",
+      "url": "https://vn.tradingview.com/symbols/IDX-UNTR/"
+    },
+    {
+      "description": "Find the latest PT United Tractors Tbk (UNTR.JK) stock quote, history, news and other vital information to help you with your stock trading and investing.",
+      "published_at": "Th 6, 19 thg 4 2024 04:21:00 GMT",
+      "title": "PT United Tractors Tbk (UNTR.JK) - Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/UNTR.JK/"
+    },
+    {
+      "description": "View live PT United Tractors Tbk chart to track its stock's price action. Find market predictions, UNTR financials and market news.",
+      "published_at": "CN, 26 thg 7 2026 11:36:00 GMT",
+      "title": "UNTR Stock Price and Chart \u2014 IDX:UNTR \u2014 TradingView",
+      "url": "https://www.tradingview.com/symbols/IDX-UNTR/"
+    },
+    {
+      "description": "View today's United Tractors Tbk PT stock price and latest UNTR news and analysis. Create real-time notifications to follow any changes in the live stock price.",
+      "published_at": "Th 3, 17 thg 3 2026 19:55:00 GMT",
+      "title": "United Tractors Tbk PT (UNTR) - Investing.com",
+      "url": "https://www.investing.com/equities/united-tractor"
+    },
+    {
+      "description": "Stock analysis for United Tractors Tbk PT (UNTR:Indonesia) including stock price, stock chart, company news, key statistics, fundamentals and company profile.",
+      "published_at": "CN, 23 thg 8 2026 06:52:00 GMT",
+      "title": "UNTR: United Tractors Tbk PT Stock Price Quote - Bloomberg",
+      "url": "https://www.bloomberg.com/quote/UNTR%3AIJ"
+    },
+    {
+      "description": "See the latest PT United Tractors Tbk stock price (UNTR:XIDX), related news, valuation, dividends and more to help you make your investing decisions.",
+      "published_at": "Th 7, 08 thg 8 2026 08:50:00 GMT",
+      "title": "UNTR Stock Price Quote | Morningstar",
+      "url": "https://www.morningstar.com/stocks/XIDX/UNTR/quote"
+    }
+  ],
+  "route": "EXCHANGE_ALTERNATIVE_INTERFACE",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

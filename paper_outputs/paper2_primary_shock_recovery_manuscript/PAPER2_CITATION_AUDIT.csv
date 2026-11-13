@@ -1,0 +1,8 @@
+citation_id,manuscript_section,claim_supported,reference_present,reference_verified,action
+[1],"1, 2",Event-study and financial-market framework,True,True,RETAIN_CANONICAL_REFERENCE
+[2],"1, 2",Econometrics of event studies,True,True,RETAIN_CANONICAL_REFERENCE
+[3],"2, 7",Multi-rater agreement,True,True,RETAIN_CANONICAL_REFERENCE
+[4],"2, 7",Corpus and annotation reliability,True,True,RETAIN_CANONICAL_REFERENCE
+[5],2,Market-efficiency background,True,True,RETAIN_CANONICAL_REFERENCE
+[6],"2, 11",Kaplan–Meier estimation under censoring,True,True,RETAIN_CANONICAL_REFERENCE
+[7],"2, 15",False-discovery-rate control,True,True,RETAIN_CANONICAL_REFERENCE

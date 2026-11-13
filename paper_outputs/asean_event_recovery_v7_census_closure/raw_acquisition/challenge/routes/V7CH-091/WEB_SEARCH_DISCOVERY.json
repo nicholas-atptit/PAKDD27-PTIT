@@ -1,0 +1,80 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:45:32.748555+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-091",
+  "final_url": "https://www.bing.com/search?format=rss&q=%22%22+%22EIB%22+2026+%28default+OR+merger+OR+fire+OR+suspension+OR+acquisition+OR+sanction+OR+rights+issue%29",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "\"\" \"EIB\" 2026 (default OR merger OR fire OR suspension OR acquisition OR sanction OR rights issue)",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-091/WEB_SEARCH_DISCOVERY.xml",
+  "response_bytes": 5513,
+  "response_sha256": "37171ac96a2c2491fee3ae3a8943ad1a65699801d7f72de14566168a2ea777d0",
+  "result_count": 10,
+  "results": [
+    {
+      "description": "D\u1ecbch v\u1ee5 c\u1ee7a Google, \u0111\u01b0\u1ee3c cung c\u1ea5p mi\u1ec5n ph\u00ed, d\u1ecbch nhanh c\u00e1c t\u1eeb, c\u1ee5m t\u1eeb v\u00e0 trang web gi\u1eefa ti\u1ebfng Anh v\u00e0 h\u01a1n 100 ng\u00f4n ng\u1eef kh\u00e1c.",
+      "published_at": "CN, 23 thg 8 2026 08:04:00 GMT",
+      "title": "Google D\u1ecbch",
+      "url": "https://translate.google.com/?hl=vi"
+    },
+    {
+      "description": "C\u00e1c b\u1ea3n d\u1ecbch l\u00e0 cho c\u00e1c gi\u1edbi t\u00ednh c\u1ee5 th\u1ec3. T\u00ecm hi\u1ec3u th\u00eam. C\u00e1c lo\u1ea1i t\u1ec7p \u0111\u01b0\u1ee3c h\u1ed7 tr\u1ee3: .docx, .pdf, .pptx, .xlsx. T\u00ecm hi\u1ec3u th\u00eam.",
+      "published_at": "CN, 23 thg 8 2026 06:02:00 GMT",
+      "title": "Google D\u1ecbch",
+      "url": "https://translate.google.com.vn/details"
+    },
+    {
+      "description": "Google's service, offered free of charge, instantly translates words, phrases, and web pages between English and over 100 other languages.",
+      "published_at": "CN, 23 thg 8 2026 17:51:00 GMT",
+      "title": "Google Translate",
+      "url": "https://translate.google.co.vi/"
+    },
+    {
+      "description": "D\u1ecbch v\u1ee5 c\u1ee7a Google, \u0111\u01b0\u1ee3c cung c\u1ea5p mi\u1ec5n ph\u00ed, d\u1ecbch nhanh c\u00e1c t\u1eeb, c\u1ee5m t\u1eeb v\u00e0 trang web gi\u1eefa ti\u1ebfng Anh v\u00e0 h\u01a1n 100 ng\u00f4n ng\u1eef kh\u00e1c.",
+      "published_at": "CN, 23 thg 8 2026 18:19:00 GMT",
+      "title": "Google D\u1ecbch",
+      "url": "https://translate.google.co.uk/?hl=vi"
+    },
+    {
+      "description": "Trang chu\u0309 Google G\u1eedi \u00fd ki\u1ebfn ph\u1ea3n h\u1ed3i Quy\u00ea\u0300n ri\u00eang t\u01b0 v\u00e0 \u0111i\u1ec1u kho\u1ea3n Chuy\u1ec3n sang trang web \u0111\u1ea7y \u0111\u1ee7",
+      "published_at": "CN, 23 thg 8 2026 13:04:00 GMT",
+      "title": "Google D\u1ecbch",
+      "url": "https://translate.google.com.vn/m"
+    },
+    {
+      "description": "Th\u00f4ng d\u1ecbch tr\u1ef1c tuy\u1ebfn mi\u1ec5n ph\u00ed \u0111\u01b0\u1ee3c ph\u00e1t tri\u1ec3n b\u1edfi c\u00e1c \u0111\u1ecbnh ngh\u0129a t\u1eeb \u0111i\u1ec3n, ph\u00e1t \u00e2m, t\u1eeb \u0111\u1ed3ng ngh\u0129a, c\u00e1c v\u00ed d\u1ee5 v\u00e0 h\u1ed7 tr\u1ee3 19 ng\u00f4n ng\u1eef \u0111\u01b0\u1ee3c s\u1eed d\u1ee5ng nhi\u1ec1u nh\u1ea5t tr\u00ean trang m\u1ea1ng.",
+      "published_at": "Th 6, 21 thg 8 2026 20:02:00 GMT",
+      "title": "D\u1ecaCH THU\u1eacT sang ti\u1ebfng Anh, ti\u1ebfng T\u00e2y Ban Nha, ti\u1ebfng Ph\u00e1p v\u00e0 h\u01a1n th\u1ebf n\u1eefa ...",
+      "url": "https://dictionary.cambridge.org/vi/translate/"
+    },
+    {
+      "description": "Th\u1ea5u hi\u1ec3u th\u1ebf gi\u1edbi v\u00e0 giao ti\u1ebfp b\u1eb1ng nhi\u1ec1u ng\u00f4n ng\u1eef nh\u1edd Google D\u1ecbch. D\u1ecbch v\u0103n b\u1ea3n, l\u1eddi n\u00f3i, h\u00ecnh \u1ea3nh, t\u00e0i li\u1ec7u, trang web, v.v. tr\u00ean nhi\u1ec1u thi\u1ebft b\u1ecb.",
+      "published_at": "Th 2, 24 thg 8 2026 03:23:00 GMT",
+      "title": "Google D\u1ecbch \u2013 Phi\u00ean d\u1ecbch vi\u00ean c\u00e1 nh\u00e2n ngay tr\u00ean \u0111i\u1ec7n tho\u1ea1i v\u00e0 m\u00e1y t\u00ednh ...",
+      "url": "https://translate.google.com/intl/vi/about/"
+    },
+    {
+      "description": "Click the translate icon whenever you want to translate the page you're visiting. The extension also automatically detects if the language of a page you're on is different from the language you're...",
+      "published_at": "CN, 23 thg 8 2026 23:20:00 GMT",
+      "title": "Google D\u1ecbch - C\u1eeda h\u00e0ng Chrome tr\u1ef1c tuy\u1ebfn",
+      "url": "https://chromewebstore.google.com/detail/google-translate/aapbdbdomjkkjkaonfhkkikfgjllcleb?hl=vi"
+    },
+    {
+      "description": "Trang n\u00e0y c\u00f3 th\u1ec3 ch\u1ee9a n\u1ed9i dung do c\u00f4ng ngh\u1ec7 AI d\u1ecbch. B\u1ea3n d\u1ecbch b\u1eb1ng AI c\u00f3 th\u1ec3 c\u00f3 l\u1ed7i. B\u1ea1n c\u00f3 th\u1ec3 d\u1ecbch v\u0103n b\u1ea3n, ch\u1eef vi\u1ebft tay, \u1ea3nh v\u00e0 l\u1eddi n\u00f3i b\u1eb1ng h\u01a1n 200 ng\u00f4n ng\u1eef v\u1edbi \u1ee9ng d\u1ee5ng Google D\u1ecbch, c\u0169ng nh\u01b0...",
+      "published_at": "Th 2, 24 thg 8 2026 01:15:00 GMT",
+      "title": "T\u1ea3i xu\u1ed1ng v\u00e0 s\u1eed d\u1ee5ng Google D\u1ecbch",
+      "url": "https://support.google.com/translate/answer/6350850?hl=vi&co=GENIE.Platform%3DDesktop"
+    },
+    {
+      "description": "Nh\u1ea5p v\u00e0o bi\u1ec3u t\u01b0\u1ee3ng \u0111\u1ec3 b\u1eadt c\u00f4ng c\u1ee5 nh\u1eadp li\u1ec7u ho\u1eb7c chuy\u1ec3n sang c\u00f4ng c\u1ee5 nh\u1eadp li\u1ec7u kh\u00e1c trong tr\u00ecnh \u0111\u01a1n th\u1ea3 xu\u1ed1ng. B\u00e0i vi\u1ebft li\u00ean quan v\u1ec1 c\u00e1ch s\u1eed d\u1ee5ng c\u00f4ng c\u1ee5 nh\u1eadp li\u1ec7u c\u00e1 nh\u00e2n: C\u00e1c b\u00e0i \u0111\u0103ng c\u00f3 li\u00ean...",
+      "published_at": "Th 7, 22 thg 8 2026 15:57:00 GMT",
+      "title": "Google D\u1ecbch \u2013 C\u00f4ng c\u1ee5 nh\u1eadp li\u1ec7u c\u1ee7a Google",
+      "url": "https://www.google.com/intl/vi/inputtools/services/products/translate.html"
+    }
+  ],
+  "route": "WEB_SEARCH_DISCOVERY",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

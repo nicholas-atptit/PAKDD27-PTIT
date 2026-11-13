@@ -1,0 +1,80 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:44:57.193030+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-022",
+  "final_url": "https://www.bing.com/search?format=rss&q=%22%22+%22MAPI%22+2026+investor+relations+announcement",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "\"\" \"MAPI\" 2026 investor relations announcement",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-022/ISSUER_IR.xml",
+  "response_bytes": 4465,
+  "response_sha256": "f259ef19f5bc58879e06c534b7984ba2a9f9f78e0b7f609edd5f8d79e32bfd71",
+  "result_count": 10,
+  "results": [
+    {
+      "description": "Create and edit web-based documents, spreadsheets, and presentations. Store documents online and access them from any computer.",
+      "published_at": "CN, 23 thg 8 2026 08:18:00 GMT",
+      "title": "Google Docs",
+      "url": "https://docs.google.com/"
+    },
+    {
+      "description": "Access Google Docs with a personal Google account or Google Workspace account (for business use).",
+      "published_at": "CN, 23 thg 8 2026 11:17:00 GMT",
+      "title": "Google Docs: Sign-in",
+      "url": "https://docs.google.com/document/"
+    },
+    {
+      "description": "Access Google Drive with a Google account (for personal use) or Google Workspace account (for business use).",
+      "published_at": "CN, 23 thg 8 2026 11:31:00 GMT",
+      "title": "Google Drive: Sign-in",
+      "url": "https://docs.google.com/templates"
+    },
+    {
+      "description": "Access Google Slides with a personal Google account or Google Workspace account (for business use).",
+      "published_at": "CN, 23 thg 8 2026 08:11:00 GMT",
+      "title": "Google Slides: Sign-in",
+      "url": "https://docs.google.com/presentation/u/0/"
+    },
+    {
+      "description": "Not your computer? Use a private browsing window to sign in. Learn more about using Guest mode",
+      "published_at": "CN, 23 thg 8 2026 11:31:00 GMT",
+      "title": "Sign in - Google Accounts",
+      "url": "https://app.docs.google.com/"
+    },
+    {
+      "description": "Choose from a wide variety of shapes to create diagrams and charts.",
+      "published_at": "CN, 23 thg 8 2026 19:24:00 GMT",
+      "title": "Google Drawings - easily create diagrams and charts.",
+      "url": "https://docs.google.com/drawings/"
+    },
+    {
+      "description": "Google Vids is an AI-powered video creation and editing tool. Use it to generate Veo clips, record your screen, convert your presentations to videos, and more. Access Vids with your Workspace account or your personal Google account.",
+      "published_at": "CN, 23 thg 8 2026 08:18:00 GMT",
+      "title": "Google Vids: Sign-in",
+      "url": "https://docs.google.com/videos/create"
+    },
+    {
+      "description": "Not your computer? Use a private browsing window to sign in. Learn more about using Guest mode Next Create account",
+      "published_at": "CN, 23 thg 8 2026 15:49:00 GMT",
+      "title": "Sign in - Google Accounts",
+      "url": "https://docs.google.com/?hl=en"
+    },
+    {
+      "description": "Acesse o Google Docs com uma Conta do Google pessoal ou uma conta do Google Workspace, para uso comercial.",
+      "published_at": "CN, 23 thg 8 2026 02:13:00 GMT",
+      "title": "Google Docs: login",
+      "url": "https://docs.google.com/document/create?hl=pt-br"
+    },
+    {
+      "description": "Your Name Your Teacher\u2019s Name Class Name and Period Date Title of Your Paper Press tab, and begin typing your paper here. As you can see, it is already double-spaced. Don\u2019t forget to use easybib to generate your citations properly, and to put the citations in the Works Cited page at the end. ...",
+      "published_at": "CN, 23 thg 8 2026 18:19:00 GMT",
+      "title": "MLA Template - Google Docs",
+      "url": "https://docs.google.com/document/d/19B-yXT9h9A1hXPugvvmo_X2esoLNWJU5ycqK6Fr65gA/edit"
+    }
+  ],
+  "route": "ISSUER_IR",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

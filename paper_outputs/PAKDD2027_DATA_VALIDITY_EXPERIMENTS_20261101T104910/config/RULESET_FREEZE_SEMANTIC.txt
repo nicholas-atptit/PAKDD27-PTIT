@@ -1,0 +1,4 @@
+# Semantic/canonicalization ruleset freeze (before any held-out evaluation sample was drawn)
+frozen_at_utc: 2026-11-01T03:55:23Z
+5477e816687e5c53d073cdd9037e4f5e7585f806613aca099071b4131b901145 *vdq/lexicon.py
+cffbfb5ab4afd7b495ee32f5ad2dd1ab8d2f6956737ed6d83c586734c21ea88c *vdq/registry_qc.py

@@ -1,0 +1,80 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:45:13.589644+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-057",
+  "final_url": "https://www.bing.com/search?format=rss&q=%22%22+%22TLI%22+2023+investor+relations+announcement",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "\"\" \"TLI\" 2023 investor relations announcement",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-057/ISSUER_IR.xml",
+  "response_bytes": 4865,
+  "response_sha256": "9abeaaa68f63d06759a173fd221b78132df6991ef34b016092d77981d8397323",
+  "result_count": 10,
+  "results": [
+    {
+      "description": "Sohib2 ane jangan lupa join dengan channel ini untuk mendapatkan akses ke berbagai keuntungan: https://www.youtube.com/channel/UCyF5... Kalo kalian punya meme andalan kalian boleh banget tag ke...",
+      "published_at": "Th 6, 21 thg 8 2026 01:11:00 GMT",
+      "title": "Rizky Aulia - YouTube",
+      "url": "https://www.youtube.com/@Al-Rizky"
+    },
+    {
+      "description": "HALLO SOHIB2 ANEE ADA KAH MASIH YANG STAY DI CHANNEL INI SARAN DONG, TETEP UPLOAD KONTEN DI AKUN INI ATAU UP DI AKUN BARU YA? Rizky Aulia. HALLO SEMUANYA, DI TAHUN INI GW AKAN BALIK UNTUK...",
+      "published_at": "Th 3, 18 thg 8 2026 22:57:00 GMT",
+      "title": "Rizky Aulia - YouTube",
+      "url": "https://www.youtube.com/@RizkyAuliaa"
+    },
+    {
+      "description": "Gabung dengan 8.2M pengikut di TikTok untuk melihat konten reactmeme lainnya.",
+      "published_at": "Th 4, 05 thg 8 2026 11:46:00 GMT",
+      "title": "Rizky Aulia (@al.rizkyauliaofficial) | TikTok",
+      "url": "https://www.tiktok.com/@al.rizkyauliaofficial"
+    },
+    {
+      "description": "3M Followers, 625 Following, 4,500 Posts - Rizky Aulia (@callmekyosz) on Instagram: \"\ud83d\udce9PP/Endorsment: dbhsbc@gmail.com\"",
+      "published_at": "CN, 23 thg 8 2026 22:23:00 GMT",
+      "title": "Rizky Aulia (@callmekyosz) \u2022 Instagram photos and videos",
+      "url": "https://www.instagram.com/callmekyosz/"
+    },
+    {
+      "description": "Gabung dengan 3.4M pengikut di TikTok untuk melihat konten reactmeme lainnya.",
+      "published_at": "Th 6, 14 thg 8 2026 14:05:00 GMT",
+      "title": "Rizky Aulia (@al.rizkyauliaofficial23) | TikTok",
+      "url": "https://www.tiktok.com/@al.rizkyauliaofficial23"
+    },
+    {
+      "description": "Rizki Aulia Rahman Natakusumah (lahir 19 November 1994) adalah politikus Indonesia yang menjabat sebagai anggota DPR-RI selama dua periode (2019\u20132024 dan 2024\u20132029).",
+      "published_at": "Th 2, 24 thg 8 2026 04:42:00 GMT",
+      "title": "Rizki Aulia Rahman Natakusumah - Wikipedia bahasa Indonesia ...",
+      "url": "https://id.wikipedia.org/wiki/Rizki_Aulia_Rahman_Natakusumah"
+    },
+    {
+      "description": "Rizky Aulia atau dikenal dengan nama panggilan Kiki Ucup adalah pegiat industri musik asal Indonesia. Ia dikenal sebagai manajer artis Danilla, direktur program festival musik [1] dan pemandu acara.",
+      "published_at": "CN, 23 thg 8 2026 00:19:00 GMT",
+      "title": "Kiki Ucup - Wikipedia bahasa Indonesia, ensiklopedia bebas",
+      "url": "https://id.wikipedia.org/wiki/Kiki_Ucup"
+    },
+    {
+      "description": "Berikut total keseluruhan jumlah tayangan dan total gaji yang dikasih dari Facebook pro, selama 3 bulan terakhir. dan ini adalah hasil yang pernah ditertawain sama mereka waktu awal ngonten Re-up.",
+      "published_at": "Th 2, 04 thg 5 2026 18:15:00 GMT",
+      "title": "Rizky Aulia - Facebook",
+      "url": "https://www.facebook.com/100078340986138/"
+    },
+    {
+      "description": "824K Followers, 992 Following, 1,599 Posts - Rizky Aulia Nazlita (@aulianaazzz) on Instagram: \"@auleeyawear @prelovedbyaulianaz Tiktok: aulianaz_ (700K+) \ud83d\udce9Endorse: 0838-4647-2263 (Admin) Produk yg kupakai (klik)\ud83d\udc47\ud83c\udffb\"",
+      "published_at": "Th 7, 15 thg 8 2026 00:28:00 GMT",
+      "title": "Rizky Aulia Nazlita (@aulianaazzz) \u2022 Instagram photos and videos",
+      "url": "https://www.instagram.com/aulianaazzz/"
+    },
+    {
+      "description": "Alya Zurayya Bukan Untukku - Rio Febrian | Alya Zurayya ft. Luthfi Aulia (Cover)",
+      "published_at": "Th 2, 24 thg 8 2026 01:36:00 GMT",
+      "title": "YouTube Music",
+      "url": "https://music.youtube.com/watch?v=frAxciP0IAU"
+    }
+  ],
+  "route": "ISSUER_IR",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

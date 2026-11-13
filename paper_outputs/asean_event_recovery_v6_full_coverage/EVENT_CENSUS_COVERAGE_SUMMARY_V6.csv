@@ -1,0 +1,6 @@
+market,security_period_cells,terminal_cells,complete_with_events,complete_no_event,partial,manual_remaining,paid_remaining,unavailable,coverage_pct
+Indonesia,354,177,177,0,59,0,118,0,0.5
+Malaysia,258,60,60,0,0,198,0,0,0.23255813953488372
+Thailand,504,420,369,51,84,0,0,0,0.8333333333333334
+Vietnam,372,114,114,0,0,258,0,248,0.3064516129032258
+FOUR_MARKET_TOTAL,1488,771,720,51,143,456,118,248,0.5181451612903226

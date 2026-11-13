@@ -1,0 +1,44 @@
+[
+  {
+    "token": "-16.3866",
+    "claim": "episode-level median MRL",
+    "artifact": "reproduced_outputs/episode_vs_event_stats.csv",
+    "found": "-16.3866 %",
+    "ok": true
+  },
+  {
+    "token": "0.93",
+    "claim": "INTP equal-clock-prefix delta (pp)",
+    "artifact": "COMMON_SUPPORT_ANALYSIS.csv [EQUAL_VALID_CLOCK_PREFIX, INTP]",
+    "found": "0.9321",
+    "ok": true
+  },
+  {
+    "token": "82",
+    "claim": "TPIPL shared price-path length",
+    "artifact": "outputs/E4_PRICE_PATH_OBSERVATIONS.parquet",
+    "found": "n=82/82 same_dates=True same_close=True same_ref=True max|diff|=0.0",
+    "ok": true
+  },
+  {
+    "token": "66",
+    "claim": "packets lacking originals (residual register)",
+    "artifact": "SOURCE_MISSING_RESIDUAL.csv",
+    "found": "rows=66",
+    "ok": true
+  },
+  {
+    "token": "2559, 2560, 2025, 21",
+    "claim": "TPIPL case numbers and notification date",
+    "artifact": "FINAL_EVENT_REGISTRY.csv [TPIPL]",
+    "found": "2 events on 2025-08-21; source_event_key=['TPIPL_CASES_4_AND_6_2559', 'TPIPL_CASE_1_2560']; case numbers in headline={'1/2560': True, '4/2559': True, '6/2559': True}",
+    "ok": true
+  },
+  {
+    "token": "256",
+    "claim": "SHA-256 verification method",
+    "artifact": "logs/p2_input_integrity.json",
+    "found": "n_inputs=14, mismatches=0",
+    "ok": true
+  }
+]

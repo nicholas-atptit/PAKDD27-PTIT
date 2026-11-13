@@ -1,0 +1,8 @@
+{
+  "files_verified": 1853,
+  "mismatches": [],
+  "manifest_sha256": "64088ea6b1ceca4805cc6ef5d242f361dcd616f5f9833d9f1ce61f6952bee9be",
+  "release_checks_passed": 50,
+  "original_test_source_unchanged": true,
+  "scientific_verdict": "FAIL_FOR_FINALIZATION; PASS_WITH_LIMITATIONS_FOR_LOCAL_FAILURE_ANALYSIS"
+}

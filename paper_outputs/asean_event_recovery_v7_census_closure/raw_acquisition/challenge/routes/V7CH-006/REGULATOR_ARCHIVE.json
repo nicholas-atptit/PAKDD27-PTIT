@@ -1,0 +1,56 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:44:50.176409+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-006",
+  "final_url": "https://www.bing.com/search?format=rss&q=site%3Aojk.go.id+%22Gudang+Garam+Tbk.%22+OR+%22GGRM%22+2024",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "site:ojk.go.id \"Gudang Garam Tbk.\" OR \"GGRM\" 2024",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-006/REGULATOR_ARCHIVE.xml",
+  "response_bytes": 4377,
+  "response_sha256": "fce9f6acc21c2ba5e9e9ebc02af7b7273e479caf86b7a48cf903f29236b837b4",
+  "result_count": 6,
+  "results": [
+    {
+      "description": "Louisiana Court of Appeal, Fifth Circuit Decisions 2026 The opinions published on Justia State Caselaw are sourced from individual state court sites. These court opinions may not be the official published versions, and you should check your local court rules before citing to them. We make no warranties or guarantees about the accuracy, completeness, or adequacy of the information contained on ...",
+      "published_at": "CN, 23 thg 8 2026 13:04:00 GMT",
+      "title": "Louisiana Court of Appeal, Fifth Circuit Decisions 2026",
+      "url": "https://law.justia.com/cases/louisiana/fifth-circuit-court-of-appeal/2026/"
+    },
+    {
+      "description": "Louisiana State Court Records vs. Federal Court Records The key difference between a state court record and a federal court record in Louisiana is the source of the record in question.",
+      "published_at": "CN, 23 thg 8 2026 20:50:00 GMT",
+      "title": "Search Court Records in Louisiana | Civil, Criminal & More",
+      "url": "https://recordsfinder.com/court/courthouses/la/"
+    },
+    {
+      "description": "We found 3,924 Kenneth Collins's profiles > Get contact information, phone numbers, home addresses, age, background check, photos, and other public records [Updated: Aug 24, 2026].",
+      "published_at": "Th 2, 24 thg 8 2026 04:21:00 GMT",
+      "title": "Kenneth Collins - Age, Phone Number, Email, Contact, Address, Public Records - Radaris",
+      "url": "https://radaris.com/p/Kenneth/Collins/"
+    },
+    {
+      "description": "Some state appellate courts may make recordings of oral arguments and hearings available on their web sites. The Law Library's ILL Services, a library-to-library resource sharing service, does not order court materials from a court's clerk.",
+      "published_at": "Th 2, 24 thg 8 2026 01:43:00 GMT",
+      "title": "Cases & Courts - Louisiana Resources - Guides at Georgetown Law Library",
+      "url": "https://guides.ll.georgetown.edu/c.php?g=275828&p=1838990"
+    },
+    {
+      "description": "Disclaimer This website contains provisions of law and annotations which are provided for informational purposes. Updating this information is an ongoing process, and no guarantee is made as to its accuracy. This information is maintained primarily for legislative drafting purposes and is not intended to replace professional legal consultation or advanced legal research tools. These provisions ...",
+      "published_at": "Th 7, 22 thg 8 2026 13:27:00 GMT",
+      "title": "Louisiana Laws Search - Louisiana State Legislature",
+      "url": "https://www.legis.la.gov/legis/LawSearch.aspx?u=true"
+    },
+    {
+      "description": "Charles Duke vivi\u00f3 el programa Apolo desde una perspectiva \u00fanica: primero ayud\u00f3 a guiar el hist\u00f3rico alunizaje del Apolo 11 y despu\u00e9s camin\u00f3 personalmente sobre la Luna durante la misi\u00f3n ...",
+      "published_at": "Th 7, 22 thg 8 2026 23:57:00 GMT",
+      "title": "Charles Duke, astronauta del Apolo, revela lo que realmente vio en la Luna - YouTube",
+      "url": "https://www.youtube.com/watch?v=CyvlMtsq4Yo"
+    }
+  ],
+  "route": "REGULATOR_ARCHIVE",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

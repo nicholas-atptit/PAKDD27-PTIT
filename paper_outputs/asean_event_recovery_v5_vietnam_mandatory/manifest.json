@@ -1,0 +1,648 @@
+{
+  "artifacts": [
+    {
+      "bytes": 923,
+      "path": "AUTHORITATIVE_PORTAL_ACCESS_AUDIT_V5.csv",
+      "sha256": "775ab8b735879c9cff5e4a9a6326c085443cf5345e81504742f34fbc6204ca33"
+    },
+    {
+      "bytes": 518108,
+      "path": "CANONICAL_FOUR_MARKET_EVENT_REGISTRY_V5.csv",
+      "sha256": "229a6b55f8429165e95ba368dc46cf9c2a855239c69f8c8926e14d1306875e0a"
+    },
+    {
+      "bytes": 23627,
+      "path": "DETERMINISTIC_REPLAY_V5.json",
+      "sha256": "c687fc121313033ff5c6fcff644479e0575df465a99d9f01bf780977f4ade563"
+    },
+    {
+      "bytes": 576988,
+      "path": "EVENT_ARCHIVE_SELECTION_BIAS_AUDIT_V5.csv",
+      "sha256": "d7c894b1361a61f1547966e13c29fc154c5d93f0662f9ca424abe19f2cfc7035"
+    },
+    {
+      "bytes": 1462,
+      "path": "EVENT_ARCHIVE_SELECTION_BIAS_REPORT_V5.md",
+      "sha256": "80dc405ce6f8ae1525441cb43349796b0de184b743d4022f1e9895b48cf1de4d"
+    },
+    {
+      "bytes": 156572,
+      "path": "EVENT_OVERLAP_AUDIT_V5.csv",
+      "sha256": "a4d23c9f963c6275275bc001a400770c726ce5279ef675f8cde0747379613b6b"
+    },
+    {
+      "bytes": 168147,
+      "path": "EVENT_PRICE_ELIGIBILITY_V5.csv",
+      "sha256": "92ebf4be197098b09675e932aeb2e3967686c58a78d0746602253a24f201116b"
+    },
+    {
+      "bytes": 817,
+      "path": "EVENT_RECOVERY_ATTRITION_V5.csv",
+      "sha256": "936fcd34e4ba61587c188f35813a00cffab9c9d72cad18486f7371cd753cd5a1"
+    },
+    {
+      "bytes": 3275,
+      "path": "focused-v5-junit.xml",
+      "sha256": "cf9ffb24a0bd7f0723e0962e6a3e95c1aa3af714d1b3ea0d49891c9e15829d41"
+    },
+    {
+      "bytes": 18412,
+      "path": "FOUR_MARKET_COMMON_SUPPORT_AUDIT_V5.csv",
+      "sha256": "22fbec0d4ac4425dca440568c506a20b23162d84b29d387d77de75562aa9fe7c"
+    },
+    {
+      "bytes": 650,
+      "path": "FOUR_MARKET_COMMON_SUPPORT_REPORT_V5.md",
+      "sha256": "c6930eb329c5c9f3b2fe9d814ef90182bbb2229f19735825d416840ed8d6b2c2"
+    },
+    {
+      "bytes": 266347,
+      "path": "FOUR_MARKET_EVENT_CENSUS_COVERAGE_V5.csv",
+      "sha256": "3eb9510b9cca93ab32489439230c9a681b9de962406e42c6a63cc2fb07189766"
+    },
+    {
+      "bytes": 366141,
+      "path": "FOUR_MARKET_EVENT_CENSUS_DENOMINATOR_V5.csv",
+      "sha256": "c8dcc487d3cafffc36e33fd00b24e9e006d96324a4d633eea864424635e34884"
+    },
+    {
+      "bytes": 204547,
+      "path": "FOUR_MARKET_EVENT_CLUSTER_AUDIT_V5.csv",
+      "sha256": "aebc03cc168ca0c1a542abac63ef371b76102845242755bbf04f715ab8786791"
+    },
+    {
+      "bytes": 7165,
+      "path": "FOUR_MARKET_EVENT_DENSITY_AUDIT_V5.csv",
+      "sha256": "47a86aa551dc5db32ed19ab4761644a2022411e1d2545db7d071bf059bdc188a"
+    },
+    {
+      "bytes": 59571,
+      "path": "FOUR_MARKET_PRICE_SECURITY_MASTER_V5.csv",
+      "sha256": "61ea0ccbea89845f67f652053d703d455220259d4e55b17c5d61cbe53b13899b"
+    },
+    {
+      "bytes": 14788326,
+      "path": "FOUR_MARKET_RECOVERY_PRICE_PANEL_V5.parquet",
+      "sha256": "2a53134b9246b86e89abbb18be667501bb81ecbfa12553a7bdd6f174a94f8dff"
+    },
+    {
+      "bytes": 37083,
+      "path": "FOUR_MARKET_SAFE_SECURITY_UNIVERSE_V5.csv",
+      "sha256": "110d14870c34feb1216b3181f0837f00213d3114e546141beab1f64d08013422"
+    },
+    {
+      "bytes": 57022,
+      "path": "full-repository-junit.xml",
+      "sha256": "c45dd71b91cf76d68c4eb0f7df5609fba3c211c3f22b1c5de8f4b4948086d3c1"
+    },
+    {
+      "bytes": 184948,
+      "path": "LEGACY_IMMUTABILITY_AUDIT_V5.csv",
+      "sha256": "14da8a5ac7e4facb532f416c67e6a27e87c098457b0aad1fe18b84b3be8e26d6"
+    },
+    {
+      "bytes": 271,
+      "path": "MANUSCRIPT_FIGURE_MAP_V5.md",
+      "sha256": "97588bae31937c3c13d16fb9d9bda2b0b52c61a0f5fff94208401595c4d1deeb"
+    },
+    {
+      "bytes": 1372,
+      "path": "MANUSCRIPT_FINDINGS_V5.md",
+      "sha256": "602873210324537b6484391a0f61ab3316bc1499b2a207d0cc3bac42114483bf"
+    },
+    {
+      "bytes": 843,
+      "path": "MANUSCRIPT_TABLE_MAP_V5.md",
+      "sha256": "7a4f2237de69b7a3b4e7f1dd887eb13264cfd3a138e5f9898f5ccefebf6a0990"
+    },
+    {
+      "bytes": 114589,
+      "path": "raw_acquisition/vci_prices/ACB.csv",
+      "sha256": "d854a11a3dd200051f6df68a82fa34f3cf3d86c3096d0bd2b49739b9a08e80f1"
+    },
+    {
+      "bytes": 84290,
+      "path": "raw_acquisition/vci_prices/BCM.csv",
+      "sha256": "76eafdb19e0f2b228b291c546379ef19c3e3b07e9f96ddf10ec3fba2fbdf7289"
+    },
+    {
+      "bytes": 118530,
+      "path": "raw_acquisition/vci_prices/BID.csv",
+      "sha256": "fd4cb77b911b01c080dde458b0594d6cac833a74c88db79dc6de4c12a4d6c97f"
+    },
+    {
+      "bytes": 118686,
+      "path": "raw_acquisition/vci_prices/BMP.csv",
+      "sha256": "ac5b2142acc2d99f1ad9415a1bc43ca0f819875fb5650bc5561b674450efc8c0"
+    },
+    {
+      "bytes": 118079,
+      "path": "raw_acquisition/vci_prices/BVH.csv",
+      "sha256": "d0c128b5fc2cfbff6aaf46211378bf2fa458a937407eeca317fe01aedc625934"
+    },
+    {
+      "bytes": 120579,
+      "path": "raw_acquisition/vci_prices/CII.csv",
+      "sha256": "f95d9802c2ea061c01a67206b11c6e6d9b6482ab9348916d7a2bf6e352de3d09"
+    },
+    {
+      "bytes": 119478,
+      "path": "raw_acquisition/vci_prices/CTD.csv",
+      "sha256": "818c2a5e79680cc6a4ec55270a386a4b653eacb458e0ec87b22f3d337a3f6ead"
+    },
+    {
+      "bytes": 117242,
+      "path": "raw_acquisition/vci_prices/CTG.csv",
+      "sha256": "f20f15c85a0e28ad786c3b3a404f4d8e600b8caa1aeaa1ca5772f34aa6780c89"
+    },
+    {
+      "bytes": 113638,
+      "path": "raw_acquisition/vci_prices/DGC.csv",
+      "sha256": "faf2a156a934fbd3604fbc3e678f20007990e639b0886efb4c615e61f280bd6c"
+    },
+    {
+      "bytes": 115588,
+      "path": "raw_acquisition/vci_prices/DHG.csv",
+      "sha256": "de15df13b176829ffedc6566c72f0174714acdc0dddb44bcd6f681bbc8252c8f"
+    },
+    {
+      "bytes": 113655,
+      "path": "raw_acquisition/vci_prices/DPM.csv",
+      "sha256": "90bfc76aecee37d9014b149d9e242eeff53b3f02e820dbc6e9822624b75a1cc8"
+    },
+    {
+      "bytes": 114447,
+      "path": "raw_acquisition/vci_prices/EIB.csv",
+      "sha256": "9d5b09085cf2db2cfc7e1dbd85cbdfa6169dcac8486055235c62a6268273b5da"
+    },
+    {
+      "bytes": 89015,
+      "path": "raw_acquisition/vci_prices/FLC.csv",
+      "sha256": "ac7d92703e51226f4cd242d13740f5a9c7407d8821d2d56e539afca343fa7e85"
+    },
+    {
+      "bytes": 119405,
+      "path": "raw_acquisition/vci_prices/FPT.csv",
+      "sha256": "a36e406639a3342d35453d08297c3dac50fb417dee8bbe3a178890b76c98b7c3"
+    },
+    {
+      "bytes": 118519,
+      "path": "raw_acquisition/vci_prices/GAS.csv",
+      "sha256": "c3f126cdb18210b70b9008f9aba8eafb92ecc3bcf466028aba3d41e4fdd47a02"
+    },
+    {
+      "bytes": 118678,
+      "path": "raw_acquisition/vci_prices/GMD.csv",
+      "sha256": "2a2397f0c3cc38cb0578e514915bfe0aca124820323024c00472ce3075a86dc3"
+    },
+    {
+      "bytes": 84581,
+      "path": "raw_acquisition/vci_prices/GVR.csv",
+      "sha256": "1dc6c7a8c8bcb3545d5df7315215f173ac1c7c7cbb4fb06b307d5455279fcfb2"
+    },
+    {
+      "bytes": 110922,
+      "path": "raw_acquisition/vci_prices/HAG.csv",
+      "sha256": "3e8a4f7b58a61637cf120e6550fa88596cc38e9d0068bc24e5d269d1216565d0"
+    },
+    {
+      "bytes": 113848,
+      "path": "raw_acquisition/vci_prices/HCM.csv",
+      "sha256": "cfa5e1293f9c2f87b53075e705a9d77c89051cb470d996f99968ae8d3270706a"
+    },
+    {
+      "bytes": 84900,
+      "path": "raw_acquisition/vci_prices/HDB.csv",
+      "sha256": "b4f7aed20a61061dbba803e5e232831bde4a3a24a3e89e8267a2f47a2e25d04c"
+    },
+    {
+      "bytes": 110398,
+      "path": "raw_acquisition/vci_prices/HHS.csv",
+      "sha256": "13f39d493a9968b2a1732ddf5e07cfd1d63ee074d6afb7c147482100aaa7ee4e"
+    },
+    {
+      "bytes": 102950,
+      "path": "raw_acquisition/vci_prices/HNG.csv",
+      "sha256": "5d949a0648612a958e864950a83dda4433005d59b2fe83f5e8d2dbfe91d12d53"
+    },
+    {
+      "bytes": 116922,
+      "path": "raw_acquisition/vci_prices/HPG.csv",
+      "sha256": "84e69c58de028d96ade5c8cb825ab5183c73350ae4e029381fc84f303cd0a083"
+    },
+    {
+      "bytes": 116366,
+      "path": "raw_acquisition/vci_prices/HSG.csv",
+      "sha256": "3269829f46cdc418f01268adec47dc697efb65de623f706bbc804c367ef25ad1"
+    },
+    {
+      "bytes": 81678,
+      "path": "raw_acquisition/vci_prices/HVG.csv",
+      "sha256": "a8b61a4fc0c6c3b077123f19634323d85856e314585700eee73339fbd5bcd2b9"
+    },
+    {
+      "bytes": 92253,
+      "path": "raw_acquisition/vci_prices/ITA.csv",
+      "sha256": "b5cc1684c99f28ff8c5db68c69d8886aa706a5277e3b879de16b27cf8055ecd6"
+    },
+    {
+      "bytes": 116692,
+      "path": "raw_acquisition/vci_prices/KBC.csv",
+      "sha256": "04e5054c725a99d2a67cce75ed315eaea8b31bfdaf318145bf721ee30ce9ed52"
+    },
+    {
+      "bytes": 118398,
+      "path": "raw_acquisition/vci_prices/KDC.csv",
+      "sha256": "31ff433fc64f9346b4c901661626da7f1bd276bf9438d29ef2dd8cf8649b54b1"
+    },
+    {
+      "bytes": 116003,
+      "path": "raw_acquisition/vci_prices/KDH.csv",
+      "sha256": "8a11c33c7f419f50a558b6bb30112802d2cf0cf25759ff792766d930b164a6b6"
+    },
+    {
+      "bytes": 86467,
+      "path": "raw_acquisition/vci_prices/LPB.csv",
+      "sha256": "b6af92d2074aa92334c06196e34498a94b32bea30e5ace766920408854079bfd"
+    },
+    {
+      "bytes": 113826,
+      "path": "raw_acquisition/vci_prices/MBB.csv",
+      "sha256": "e77369c8967eec78ce2766d14546777ed5f4e332873610d6d110e98c70a827ea"
+    },
+    {
+      "bytes": 117462,
+      "path": "raw_acquisition/vci_prices/MSN.csv",
+      "sha256": "1e15b5d61ccdfdad3f3577312474818c20d4b467961639ab9fef57208eb296b9"
+    },
+    {
+      "bytes": 118307,
+      "path": "raw_acquisition/vci_prices/MWG.csv",
+      "sha256": "0dc4ed08d8f7a971400e3b8d7e406d7e8b5485e2d36f859944d90550c69c754f"
+    },
+    {
+      "bytes": 117595,
+      "path": "raw_acquisition/vci_prices/NT2.csv",
+      "sha256": "d4032048afb3748a5248145cd3371b7ff747e63e7fa3e6dcce9d8f8e08dc9fae"
+    },
+    {
+      "bytes": 99690,
+      "path": "raw_acquisition/vci_prices/NVL.csv",
+      "sha256": "f4a3acb66b08a8df5c582ba6865905cec2eaceb46832f1b09393c707cf74d149"
+    },
+    {
+      "bytes": 116120,
+      "path": "raw_acquisition/vci_prices/PDR.csv",
+      "sha256": "1c241dbabadd7113cd5dcd246b176f2fe21e9bbd6eda1984c6531151e635efb7"
+    },
+    {
+      "bytes": 95807,
+      "path": "raw_acquisition/vci_prices/PLX.csv",
+      "sha256": "9e83ac4e035d5e04865b825a19a11fabc0c7600a8153d4a58931b25c0af119a7"
+    },
+    {
+      "bytes": 117034,
+      "path": "raw_acquisition/vci_prices/PNJ.csv",
+      "sha256": "9706ff392e0f73cbd5ce31245c01833bfbece561daabeea33d7235d1b2574267"
+    },
+    {
+      "bytes": 84643,
+      "path": "raw_acquisition/vci_prices/POW.csv",
+      "sha256": "8b184b86bfea5ca08341d4579dc3cb2581522ac9847f23da976603d2b7b27b0f"
+    },
+    {
+      "bytes": 113264,
+      "path": "raw_acquisition/vci_prices/PPC.csv",
+      "sha256": "29ea51dee9dbf8d7120024a3c486b1816c314626f247393253a1816e412e021f"
+    },
+    {
+      "bytes": 115789,
+      "path": "raw_acquisition/vci_prices/PVD.csv",
+      "sha256": "c2df05fa5761ee57de1ad97d55b4bfccd6978016fd259dd937192f88e095b516"
+    },
+    {
+      "bytes": 114084,
+      "path": "raw_acquisition/vci_prices/PVT.csv",
+      "sha256": "d48707efd5eb9f7d3998320e0994b332e4b8b969b37759e24aaf0d1bc255e996"
+    },
+    {
+      "bytes": 116983,
+      "path": "raw_acquisition/vci_prices/REE.csv",
+      "sha256": "f08d4ce1d025ea27415759b116af0df4939e76024f20454e7805911fb0938a79"
+    },
+    {
+      "bytes": 60545,
+      "path": "raw_acquisition/vci_prices/ROS.csv",
+      "sha256": "9f8a365cdd647bb5ae7e9643f97cb28d46eb32b691619dea59088cef028bc89c"
+    },
+    {
+      "bytes": 97680,
+      "path": "raw_acquisition/vci_prices/SAB.csv",
+      "sha256": "133087c10cfe36e0eade85bb3310dda9cd03c82c242f270f83a069c62f1810c0"
+    },
+    {
+      "bytes": 119266,
+      "path": "raw_acquisition/vci_prices/SBT.csv",
+      "sha256": "0d592ed10e2b7a6f58ddb3e3d4be2c5473f09cad97a460e446324577bd44db67"
+    },
+    {
+      "bytes": 113101,
+      "path": "raw_acquisition/vci_prices/SHB.csv",
+      "sha256": "12f5fd4016dc98ec9d114d8e85d69f7d9e43be0261169d9c96a8894359b683f1"
+    },
+    {
+      "bytes": 54866,
+      "path": "raw_acquisition/vci_prices/SSB.csv",
+      "sha256": "5314305eccf89ca9127cea42d9c608a5a7635626a9db35d198358dbb2abb0400"
+    },
+    {
+      "bytes": 115988,
+      "path": "raw_acquisition/vci_prices/SSI.csv",
+      "sha256": "5ca15b5fa0e086312d0fc08bf4b842573c9d7f6b639e3ba4d9edbd5d758ee22d"
+    },
+    {
+      "bytes": 115681,
+      "path": "raw_acquisition/vci_prices/STB.csv",
+      "sha256": "275b3b981ed3ddf5abc59116fa94ad5c617518295222e9be6aa5259171df3f1f"
+    },
+    {
+      "bytes": 84856,
+      "path": "raw_acquisition/vci_prices/TCB.csv",
+      "sha256": "c8a503741260eb9a73341cae07b455ab9647ccc5d5e3d8f2986121d9145caa28"
+    },
+    {
+      "bytes": 99223,
+      "path": "raw_acquisition/vci_prices/TCH.csv",
+      "sha256": "9ce94554fdc5ad5b8086d7a58c0eb990ea164aac9f58799882a12242778a0c33"
+    },
+    {
+      "bytes": 82580,
+      "path": "raw_acquisition/vci_prices/TPB.csv",
+      "sha256": "cd9a0d76ca040061dbc3947d3d8cae619c649eb48e559b1edc7454c456986ed7"
+    },
+    {
+      "bytes": 120037,
+      "path": "raw_acquisition/vci_prices/VCB.csv",
+      "sha256": "534359c65dbd25224f634566f1a73d4c5b6d45e8074acb9ed1d3a6a944717ab6"
+    },
+    {
+      "bytes": 107049,
+      "path": "raw_acquisition/vci_prices/VHM.csv",
+      "sha256": "057332691f162eb8a355955fd63b3ea082c312d352208de6a5a04fe4e51f8fdc"
+    },
+    {
+      "bytes": 94029,
+      "path": "raw_acquisition/vci_prices/VIB.csv",
+      "sha256": "2cf72c27b6c85a5d65552f57e2124ffab7e3d34c38f955157674a448a11be7ee"
+    },
+    {
+      "bytes": 118749,
+      "path": "raw_acquisition/vci_prices/VIC.csv",
+      "sha256": "8dd69bcd7c6cf0ea4f7cfdb4ea83e893a46e48bd4cedb722761ea6a469f2d884"
+    },
+    {
+      "bytes": 98896,
+      "path": "raw_acquisition/vci_prices/VJC.csv",
+      "sha256": "825401805d852646b035ab1e776b36d84d90e883465c079b65b2ac22653bc936"
+    },
+    {
+      "bytes": 120250,
+      "path": "raw_acquisition/vci_prices/VNM.csv",
+      "sha256": "07909dcd816e41667e9d4e6a0e207948b08320f2677d7a3c2e95d46e753ef194"
+    },
+    {
+      "bytes": 91280,
+      "path": "raw_acquisition/vci_prices/VPB.csv",
+      "sha256": "70c2756d0471683a87c321209c87b1efa2e12182698a0d087ed07f25e453c796"
+    },
+    {
+      "bytes": 10096,
+      "path": "raw_acquisition/vci_prices/VPL.csv",
+      "sha256": "e3b37c0e8068726a1511574d4c834379c064b001c4d7e41bc82cf39aa99e1ef9"
+    },
+    {
+      "bytes": 91174,
+      "path": "raw_acquisition/vci_prices/VRE.csv",
+      "sha256": "b1cb2e8d29148a3523808570392b33f8bcd36cb8a5d60f4800d9f4560534d1d5"
+    },
+    {
+      "bytes": 6419388,
+      "path": "raw_acquisition/vci_vn_corporate_events_2015_2026.csv",
+      "sha256": "dc817d8b0d36a8d65e8f38bc6903fef4476897f7394df499f3522c408c933e13"
+    },
+    {
+      "bytes": 15214,
+      "path": "raw_acquisition/VN_VCI_ACQUISITION_MANIFEST_V5.csv",
+      "sha256": "e56e7f1fb1e4c77e38307d13d5f9d571890eacc278faf9041d147414c53cf6db"
+    },
+    {
+      "bytes": 31063,
+      "path": "raw_acquisition/VN_VCI_ACQUISITION_MANIFEST_V5.json",
+      "sha256": "a053060ca1b41145941364de69cbb3430c074c7a89fe1b3be42e5c8a90b7fcd1"
+    },
+    {
+      "bytes": 798,
+      "path": "README_V5.md",
+      "sha256": "31e0d89dca113d6bfc46346a8a61d6265ccd787ab9983a98bd5e1a1320469a99"
+    },
+    {
+      "bytes": 821,
+      "path": "REPRODUCIBILITY_REPORT_V5.md",
+      "sha256": "a93db0e6bb959805285e34af853bb7eeac38f6302dc840a39b78217aed92c8af"
+    },
+    {
+      "bytes": 108355,
+      "path": "SAFE_SECURITY_SELECTION_BIAS_AUDIT_V5.csv",
+      "sha256": "1ba52aa0dc0c3ed4cdaef23f32744ca07010695b776b2969d8111d9efb1549aa"
+    },
+    {
+      "bytes": 1536,
+      "path": "SAFE_SECURITY_SELECTION_BIAS_REPORT_V5.md",
+      "sha256": "951d6aa30c58b08f4b4810dc9eb2e45c7d048ed935e968b7686cf988f615a9e1"
+    },
+    {
+      "bytes": 315,
+      "path": "TEST_RESULTS_V5.json",
+      "sha256": "6174189f9eee18900962f0286365c85a1cd56b4f8ae46594865d322d6b738603"
+    },
+    {
+      "bytes": 6556,
+      "path": "V5_FULL_RESULTS_REPORT.md",
+      "sha256": "3c331a7544b2736985cb9e74a2b48ca6f8877c36a396e0a3063ce3a242b119ff"
+    },
+    {
+      "bytes": 5348,
+      "path": "V5_INPUT_PROVENANCE_AUDIT.csv",
+      "sha256": "ae34d16e79cfaff0e71e8fa012494676666b39d189fad4dca1c5fc6dff5af768"
+    },
+    {
+      "bytes": 4194,
+      "path": "V5_INPUT_PROVENANCE_REPORT.md",
+      "sha256": "ab9fed34d72ff1ee4313b1298e09aa37a1dfffc8b6abb1d76c2471b2c711bb11"
+    },
+    {
+      "bytes": 756,
+      "path": "V5_READINESS_GATES.json",
+      "sha256": "3c6744a94d9f384834d742840af76b22d22de5d5f87c7019ac67b63d41a86701"
+    },
+    {
+      "bytes": 911,
+      "path": "V5_VALIDATION_REPORT.md",
+      "sha256": "61e89afd6cd417cacbafe9b4ad5baec46dbb1f05218171ab5198908736d93dab"
+    },
+    {
+      "bytes": 710926,
+      "path": "VN_CORPORATE_ACTION_MASTER_V5.csv",
+      "sha256": "24e0d7cf13c7331a2d5aab6f8a8cbf66d99e74bfad4727a32831a33926933207"
+    },
+    {
+      "bytes": 19500,
+      "path": "VN_PRICE_CROSS_SOURCE_VALIDATION_V5.csv",
+      "sha256": "842271b1f5c3a589328bcdf9acb78453a65a8f19d44d20e2593901ceb8a942f5"
+    },
+    {
+      "bytes": 2626,
+      "path": "VN_PRICE_SOURCE_INVENTORY_V5.csv",
+      "sha256": "083c739769509a274f4f9413cb4c02f06052dfbcc00cef12fee2ce291298e0d1"
+    },
+    {
+      "bytes": 8986,
+      "path": "VN_PRICE_SOURCE_REPORT_V5.md",
+      "sha256": "10cee7cf00fa71b26f6bc4ab55391c6dcf31a802b895e0e0e128f8166a176080"
+    },
+    {
+      "bytes": 1457017,
+      "path": "VN_RECOVERY_PRICE_PANEL_V5.parquet",
+      "sha256": "2ed5d0a91dccf39170c2693d9b6dc2ae68a5ae06f860395a9c08752c06888561"
+    },
+    {
+      "bytes": 19500,
+      "path": "VN_SECURITY_PRICE_READINESS_V5.csv",
+      "sha256": "842271b1f5c3a589328bcdf9acb78453a65a8f19d44d20e2593901ceb8a942f5"
+    },
+    {
+      "bytes": 4431,
+      "path": "VN_SPLICE_DEEP_FORENSIC_REPORT_V5.md",
+      "sha256": "aa9099229ca60a1d20abd488c0cdac8f249aabe8c838dd66ec8a7ccd451798e0"
+    },
+    {
+      "bytes": 18414,
+      "path": "VN_SPLICE_DEEP_FORENSIC_V5.csv",
+      "sha256": "2e383995d4ff45ab1c1c81e13ec50c0f10103c74aa956aca752163294dc82483"
+    }
+  ],
+  "deterministic_replay_status": "PASS",
+  "deterministic_runner": "scripts/event_recovery/recovery_v5/run_recovery_v5.py",
+  "external_acquisition": "FROZEN_SEPARATELY_IN_RAW_ACQUISITION",
+  "frozen_at_utc": "2026-08-24T00:00:00+00:00",
+  "gates": {
+    "FOUR_MARKET_COMMON_SUPPORT_READY": "FALSE",
+    "FOUR_MARKET_EVENT_CENSUS_READY": "FALSE",
+    "FOUR_MARKET_PRICE_SCOPE_READY": "TRUE",
+    "PAPER_EMPIRICAL_CORE_READY": "FALSE",
+    "PRICE_LAYER_ID_READY": "PASS_WITH_WARNINGS",
+    "PRICE_LAYER_MY_READY": "PASS_WITH_WARNINGS",
+    "PRICE_LAYER_PH_READY": "FALSE",
+    "PRICE_LAYER_TH_READY": "PASS_WITH_WARNINGS",
+    "PRICE_LAYER_VN_READY": "PASS_WITH_WARNINGS",
+    "RECOVERY_ANALYSIS_READY": "NOT_RUN",
+    "RECOVERY_EVENT_ONTOLOGY_READY": "TRUE",
+    "RECOVERY_RESTART_ALLOWED": "FALSE",
+    "SAFE_SUBSET_SELECTION_AUDITED": "TRUE",
+    "VN_CORPORATE_ACTION_RISK_ACCEPTABLE": "PASS_WITH_WARNINGS",
+    "VN_PRICE_SOURCE_SEMANTICS_RESOLVED": "PASS_WITH_WARNINGS",
+    "VN_PROVIDER_SPLICES_RESOLVED": "TRUE"
+  },
+  "legacy_audit_rows": 517,
+  "legacy_manifests": [
+    {
+      "expected_sha256": "63f04b2aabf697339dae27c73ad6dafe40a1e4322971469652aefd53313e9738",
+      "observed_sha256": "63f04b2aabf697339dae27c73ad6dafe40a1e4322971469652aefd53313e9738",
+      "path": "paper_outputs/asean_event_recovery_v0/manifest.json"
+    },
+    {
+      "expected_sha256": "b58697d2d0c75179b6945516a52106e65c66231dcca021066d033e3a0449df9c",
+      "observed_sha256": "b58697d2d0c75179b6945516a52106e65c66231dcca021066d033e3a0449df9c",
+      "path": "paper_outputs/asean_event_recovery_news_v1/manifest.json"
+    },
+    {
+      "expected_sha256": "6d3525f0807ab00f04c57107befd4fd856560e44aa62d9fe9b3ab169ed1d7754",
+      "observed_sha256": "6d3525f0807ab00f04c57107befd4fd856560e44aa62d9fe9b3ab169ed1d7754",
+      "path": "paper_outputs/asean_event_recovery_news_v1_1_provider_recovery/manifest.json"
+    },
+    {
+      "expected_sha256": "2e81c805f62a39b703aea2cac522b4a1b5229923d9250dd5b29d36aaa45e1997",
+      "observed_sha256": "2e81c805f62a39b703aea2cac522b4a1b5229923d9250dd5b29d36aaa45e1997",
+      "path": "paper_outputs/asean_event_recovery_news_v1_2_historical_coverage_2021/manifest.json"
+    },
+    {
+      "expected_sha256": "990917704bbe2c875cc632f2c5524988cce9838140ed61e82c0f754cbd9fd0a7",
+      "observed_sha256": "990917704bbe2c875cc632f2c5524988cce9838140ed61e82c0f754cbd9fd0a7",
+      "path": "paper_outputs/asean_event_recovery_news_v1_3_common_discovery_2021/manifest.json"
+    },
+    {
+      "expected_sha256": "9fbddace9a42dc2e6cd03830da4ace026b3a49ced9ede1e7e4ece9613867cbd4",
+      "observed_sha256": "9fbddace9a42dc2e6cd03830da4ace026b3a49ced9ede1e7e4ece9613867cbd4",
+      "path": "paper_outputs/asean_event_recovery_news_v1_4_targeted_gkg_recovery/manifest.json"
+    },
+    {
+      "expected_sha256": "87e3e3494a8e03615fda8368cb02027f240cb101c730439b301608571071dd4e",
+      "observed_sha256": "87e3e3494a8e03615fda8368cb02027f240cb101c730439b301608571071dd4e",
+      "path": "paper_outputs/asean_event_recovery_news_v1_5_market_specific_2021/manifest.json"
+    },
+    {
+      "expected_sha256": "247273e33fe7c08fc13361be44e62d44ca0c2ef4d7b13fd1744718db591afbde",
+      "observed_sha256": "247273e33fe7c08fc13361be44e62d44ca0c2ef4d7b13fd1744718db591afbde",
+      "path": "paper_outputs/asean_event_recovery_news_v1_6_public_archive_recovery_2021/manifest.json"
+    },
+    {
+      "expected_sha256": "faf33408a161b4e99734fa9ae642a0806f8247a24b5b8274b04b419a1d311392",
+      "observed_sha256": "faf33408a161b4e99734fa9ae642a0806f8247a24b5b8274b04b419a1d311392",
+      "path": "paper_outputs/asean_event_recovery_analysis_v2_full_292/manifest.json"
+    },
+    {
+      "expected_sha256": "53b7b352e6dc71e54397a7e2039179b78d279ab206e3fb400ec6247299efa08b",
+      "observed_sha256": "53b7b352e6dc71e54397a7e2039179b78d279ab206e3fb400ec6247299efa08b",
+      "path": "paper_outputs/asean_event_registry_v3_authoritative_pit/manifest.json"
+    },
+    {
+      "expected_sha256": "1594d30eeaffa187220f915cc52bd51f0c6adfae78616b5677be47dd4e4ffaef",
+      "observed_sha256": "1594d30eeaffa187220f915cc52bd51f0c6adfae78616b5677be47dd4e4ffaef",
+      "path": "paper_outputs/asean_event_recovery_v4_end_to_end/manifest.json"
+    }
+  ],
+  "modified_legacy_files": 0,
+  "packages": {
+    "PyYAML": "6.0.3",
+    "lifelines": "NOT_INSTALLED",
+    "numpy": "2.2.6",
+    "pandas": "2.3.3",
+    "pyarrow": "23.0.1",
+    "pytest": "9.0.3",
+    "scipy": "1.17.1",
+    "statsmodels": "0.14.6",
+    "vnstock": "3.5.1",
+    "vnstock_data": null
+  },
+  "platform": "Windows-11-10.0.26200-SP0",
+  "python": "3.13.5",
+  "scope": "VIETNAM_MANDATORY_INDONESIA_MALAYSIA_THAILAND_VIETNAM_PRICE_AND_EVENT_RECOVERY_RESCUE",
+  "tests": {
+    "focused_v5": {
+      "errors": 0,
+      "failures": 0,
+      "skipped": 0,
+      "tests": 22
+    },
+    "full_repository": {
+      "errors": 0,
+      "failures": 0,
+      "skipped": 0,
+      "tests": 379
+    },
+    "recorded_at_utc": "2026-08-24T00:00:00+00:00",
+    "status": "COMPLETE",
+    "substantive_failures": 0
+  },
+  "version": "ASEAN_EVENT_RECOVERY_V5_5.0.0"
+}

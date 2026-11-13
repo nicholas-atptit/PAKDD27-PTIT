@@ -1,0 +1,9 @@
+﻿denominator,definition,count,contains_six,note
+EXPOSURE_SET,Packets in SOURCE_MISSING_EXPOSURE_AND_PRIORITY.csv carrying an exposure classification,53,False,Strict subset of RESIDUAL_SET; do not add to it
+RESIDUAL_SET,Packets in SOURCE_MISSING_RESIDUAL.csv (wider register of packets without exact originals),66,False,Superset; the 53 are inside these 66
+INTERSECTION,Packets in both registers,53,False,Equals EXPOSURE_SET exactly (53)
+RESIDUAL_ONLY,Packets in residual but not exposure,13,False,13 packets with an attempt but no exposure classification; none in cohort
+UNION,All packets in either register,66,False,"66, not 53+6"
+COHORT_MISSING_ARTIFACT,Cohort events with no captured artifact,7,True,"7 events; 1 already registered, 6 appended here"
+COHORT_MISSING_IN_REGISTERS,"Of those, present in exposure or residual set",1,False,HA-0191 / PTPP only
+COHORT_MISSING_NOT_IN_ANY_REGISTER,"Of those, absent from both registers (appended here)",6,True,The six appended by this register

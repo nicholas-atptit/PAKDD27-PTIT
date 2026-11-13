@@ -1,0 +1,80 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:45:03.136709+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-035",
+  "final_url": "https://www.bing.com/search?format=rss&q=site%3Abursamalaysia.com+%225296%22+2023+company+announcement",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "site:bursamalaysia.com \"5296\" 2023 company announcement",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-035/EXCHANGE_ALTERNATIVE_INTERFACE.xml",
+  "response_bytes": 5324,
+  "response_sha256": "cad7c8f2a16cc69256b4c2e3c7a06da5ddce30ccd07e9eae7068e4bdb049a8e0",
+  "result_count": 10,
+  "results": [
+    {
+      "description": "\u660e\u308b\u304f\u3001\u6fc0\u3057\u304f\u3001\u65b0\u3057\u304f\u3001\u305d\u3057\u3066\u7f8e\u3057\u304f\uff01\u8f1d\u304f\u5973\u5b50\u30d7\u30ed\u30ec\u30b9\u56e3\u4f53\u300c\u30b9\u30bf\u30fc\u30c0\u30e0\u300d\u516c\u5f0f\u30b5\u30a4\u30c8 2026.09.20 sun STARDOM SILVER WEEK TOUR 2026 in FUKUYAMA \u5e83\u5cf6\u770c\u7acb\u3075\u304f\u3084\u307e\u7523\u696d\u4ea4\u6d41\u9928\u30d3\u30c3\u30b0\u30fb\u30ed\u30fc\u30ba",
+      "published_at": "Th 2, 24 thg 8 2026 02:05:00 GMT",
+      "title": "\u30b9\u30bf\u30fc\u30c0\u30e0 STARDOM | \u660e\u308b\u304f\u3001\u6fc0\u3057\u304f\u3001\u65b0\u3057\u304f\u3001\u305d\u3057\u3066\u7f8e\u3057\u304f ...",
+      "url": "https://wwr-stardom.com/"
+    },
+    {
+      "description": "\u516c\u5f0f\u30b5\u30a4\u30c8\u300c\u30b9\u30bf\u30fc\u30c0\u30e0\u300d\u306e\u30b9\u30b1\u30b8\u30e5\u30fc\u30eb\u30da\u30fc\u30b8\u3067\u3059\u3002 2026.08.14 fri Sammy presents STARDOM 5\u2605STAR GP 2026 in KOBE \u795e\u6238\u30b5\u30f3\u30dc\u30fc\u30db\u30fc\u30eb 2\u968e\u5927\u5c55\u793a\u5834",
+      "published_at": "Th 2, 24 thg 8 2026 03:52:00 GMT",
+      "title": "\u30b9\u30b1\u30b8\u30e5\u30fc\u30eb | \u30b9\u30bf\u30fc\u30c0\u30e0 STARDOM",
+      "url": "https://wwr-stardom.com/schedule/"
+    },
+    {
+      "description": "\u5973\u5b50\u30d7\u30ed\u30ec\u30b9\u300eSTARDOM\u300f\u3092\u6700\u5f37\uff06\u6700\u9ad8\u306b\u697d\u3057\u3081\u308b\u30aa\u30d5\u30a3\u30b7\u30e3\u30eb\u30d5\u30a1\u30f3\u30af\u30e9\u30d6\u300cMy STARDOM\u300d\u3067\u306f\u65b0\u898f\u4f1a\u54e1\u3092\u52df\u96c6\u4e2d\u3067\u3059\uff01",
+      "published_at": "CN, 23 thg 8 2026 22:51:00 GMT",
+      "title": "\u30b9\u30bf\u30fc\u30c0\u30e0\u30aa\u30d5\u30a3\u30b7\u30e3\u30eb\u30d5\u30a1\u30f3\u30af\u30e9\u30d6\u300cMy STARDOM\u300d",
+      "url": "https://mystardom.wwr-stardom.com/"
+    },
+    {
+      "description": "\u4f1a\u54e1\u306e\u65b9\u306f\u3001\u3054\u767b\u9332\u306e\u30e1\u30fc\u30eb\u30a2\u30c9\u30ec\u30b9\u3068\u30d1\u30b9\u30ef\u30fc\u30c9\u3092\u5165\u529b\u3057\u30ed\u30b0\u30a4\u30f3\u3057\u3066\u304f\u3060\u3055\u3044\u3002",
+      "published_at": "CN, 23 thg 8 2026 17:01:00 GMT",
+      "title": "My STARDOM",
+      "url": "https://mystardom.wwr-stardom.com/s/stdmfc/login"
+    },
+    {
+      "description": "\u516c\u5f0f\u30b5\u30a4\u30c8\u300c\u30b9\u30bf\u30fc\u30c0\u30e0\u300d\u306e\u5927\u4f1a\u7d50\u679c\u30da\u30fc\u30b8\u3067\u3059\u3002 2026.08.16 sun Sammy presents STARDOM 5\u2605STAR GP 2026 in HAMAMATSU \u9759\u5ca1\u30fb\u30a2\u30af\u30c8\u30b7\u30c6\u30a3\u6d5c\u677e \u5c55\u793a\u30a4\u30d9\u30f3\u30c8\u30db\u30fc\u30eb\u7b2c2\u30d6\u30ed\u30c3\u30af",
+      "published_at": "Th 2, 24 thg 8 2026 04:21:00 GMT",
+      "title": "\u5927\u4f1a\u7d50\u679c | \u30b9\u30bf\u30fc\u30c0\u30e0 STARDOM",
+      "url": "https://wwr-stardom.com/results/"
+    },
+    {
+      "description": "\u516c\u5f0f\u30b5\u30a4\u30c8\u300c\u30b9\u30bf\u30fc\u30c0\u30e0\u300d\u306e\u30cb\u30e5\u30fc\u30b9\u30da\u30fc\u30b8\u3067\u3059\u3002 2026/08/21 INFO\u30b0\u30c3\u30ba \u3010\u4f1a\u5834\u7269\u8ca9\u60c5\u5831\u3011STARDOM\u00d7FAVESTAR!\u306b\u3088\u308b\u30b3\u30e9\u30dc\u30b0\u30c3\u30ba\u30928\u670823\u65e5\uff08\u65e5\uff095\u2605STAR GP\u512a\u52dd\u6c7a\u5b9a\u6226\u306b\u3066\u62bd\u9078\u4f1a\u3067\u8ca9\u58f2\uff01\u66f4\u306b\u3001\u63cf\u304d\u8d77\u3053\u3057\u30a4\u30e9\u30b9\u30c8\u30a2\u30af\u30ad\u30fc\u30de\u30b0\u30cd\u30c3\u30c8\u304f\u3058\u7b49\u3082\u8ca9\u58f2\uff01",
+      "published_at": "Th 2, 24 thg 8 2026 01:22:00 GMT",
+      "title": "\u30cb\u30e5\u30fc\u30b9 | \u30b9\u30bf\u30fc\u30c0\u30e0 STARDOM",
+      "url": "https://wwr-stardom.com/news/"
+    },
+    {
+      "description": "\u516c\u5f0f\u30b5\u30a4\u30c8\u300c\u30b9\u30bf\u30fc\u30c0\u30e0\u300d\u306e\u9078\u624b\u7d39\u4ecb\u30da\u30fc\u30b8\u3067\u3059\u3002",
+      "published_at": "CN, 23 thg 8 2026 22:16:00 GMT",
+      "title": "\u9078\u624b\u7d39\u4ecb | \u30b9\u30bf\u30fc\u30c0\u30e0 STARDOM",
+      "url": "https://wwr-stardom.com/fighters/"
+    },
+    {
+      "description": "\u516c\u5f0f\u30b5\u30a4\u30c8\u300c\u30b9\u30bf\u30fc\u30c0\u30e0\u300d\u306e\u30b9\u30b1\u30b8\u30e5\u30fc\u30eb\u30da\u30fc\u30b8\u3067\u3059\u3002 2026.07.18 sat Sammy presents STARDOM 5\u2605STAR GP 2026 \uff5e\u958b\u5e55\u6226\uff5e EBARA WAVE \u30a2\u30ea\u30fc\u30ca\u304a\u304a\u305f\uff08\u5927\u7530\u533a\u7dcf\u5408\u4f53\u80b2\u9928\uff09",
+      "published_at": "CN, 23 thg 8 2026 05:55:00 GMT",
+      "title": "\u30b9\u30b1\u30b8\u30e5\u30fc\u30eb | \u30b9\u30bf\u30fc\u30c0\u30e0 STARDOM",
+      "url": "https://wwr-stardom.com/schedule/?ym=202607"
+    },
+    {
+      "description": "\u516c\u5f0f\u30b5\u30a4\u30c8\u300c\u30b9\u30bf\u30fc\u30c0\u30e0\u300d\u306e\u30cb\u30e5\u30fc\u30b9\u30da\u30fc\u30b8\u3067\u3059\u3002 2026/08/19 INFOPPV5star \u3010PPV\u60c5\u5831\u30118\u670823\u65e5\uff08\u65e5\uff09\u4e21\u56fd\u56fd\u6280\u9928\u5927\u4f1a\u306e\u653e\u9001\u5e2d\u30b9\u30da\u30b7\u30e3\u30eb\u30b2\u30b9\u30c8\u306b\u771f\u4e2d\u6e80\u3055\u3093&\u6ff1\u5cb8\u3072\u3088\u308a&\u76f8\u7fbd\u3042\u3044\u306a\u3055\u3093&\u6e21\u702c\u7d50\u6708\u3055\u3093\u304c\u6c7a\u5b9a\uff01",
+      "published_at": "Th 2, 24 thg 8 2026 02:33:00 GMT",
+      "title": "\u30cb\u30e5\u30fc\u30b9 | \u30b9\u30bf\u30fc\u30c0\u30e0 STARDOM",
+      "url": "https://wwr-stardom.com/news/page/2/"
+    },
+    {
+      "description": "\u516c\u5f0f\u30b5\u30a4\u30c8\u300c\u30b9\u30bf\u30fc\u30c0\u30e0\u300d\u306e\u30cb\u30e5\u30fc\u30b9\u30da\u30fc\u30b8\u3067\u3059\u3002 2026/08/14 \u30e1\u30c7\u30a3\u30a2\u51fa\u6f14 \u3010\u30e1\u30c7\u30a3\u30a2\u60c5\u5831\u30118\u670817\u65e5 (\u6708) 26:25\uff5e\u653e\u9001\u300c\u30d2\u30df\u30c4\u306e\u5f8c\u591c\u796d\u300d\u306b\u4e0a\u8c37\u6c99\u5f25\u9078\u624b\u304c\u51fa\u6f14\uff01",
+      "published_at": "CN, 23 thg 8 2026 14:16:00 GMT",
+      "title": "\u30cb\u30e5\u30fc\u30b9 | \u30b9\u30bf\u30fc\u30c0\u30e0 STARDOM",
+      "url": "https://wwr-stardom.com/news/page/3/"
+    }
+  ],
+  "route": "EXCHANGE_ALTERNATIVE_INTERFACE",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

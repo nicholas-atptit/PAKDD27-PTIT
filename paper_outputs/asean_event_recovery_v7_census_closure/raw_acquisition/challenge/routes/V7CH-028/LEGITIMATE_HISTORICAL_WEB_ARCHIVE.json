@@ -1,0 +1,80 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:45:04.265898+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-028",
+  "final_url": "https://www.bing.com/search?format=rss&q=site%3Aweb.archive.org+%22%22+%226742%22+2021",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "site:web.archive.org \"\" \"6742\" 2021",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-028/LEGITIMATE_HISTORICAL_WEB_ARCHIVE.xml",
+  "response_bytes": 6320,
+  "response_sha256": "0e30a5e3bea12aecf3c349f3c77640434d2ca41b334d771569f976a6c19b7d5c",
+  "result_count": 10,
+  "results": [
+    {
+      "description": "Hotmail art\u0131k Outlook.com\u2019dur. Outlook.com, Hotmail, Live veya MSN e-posta hesab\u0131n\u0131za eri\u015fmek i\u00e7in nas\u0131l oturum a\u00e7aca\u011f\u0131n\u0131z\u0131 \u00f6\u011frenin.",
+      "published_at": "CN, 23 thg 8 2026 08:11:00 GMT",
+      "title": "Hotmail\u2019de oturum a\u00e7ma | Microsoft Support",
+      "url": "https://support.microsoft.com/tr-tr/accounts-billing/manage/how-to-sign-in-to-hotmail"
+    },
+    {
+      "description": "Als u zich niet kunt aanmelden bij uw Outlook.com-, Hotmail-, Live- of MSN-e-mailaccount, of als u niet zeker weet hoe u zich moet aan- of afmelden, volgen hier enkele oplossingen. Aanmelden bij uw Hotmail- of Outlook.com-account Als u zich wilt aanmelden bij Outlook.com of Hotmail, hebt u de gebruikersnaam en het wachtwoord van uw Microsoft-account nodig.",
+      "published_at": "CN, 23 thg 8 2026 14:30:00 GMT",
+      "title": "Aanmelden bij Outlook.com | Microsoft Support",
+      "url": "https://support.microsoft.com/nl-nl/accounts-billing/manage/how-to-sign-in-to-outlook-com"
+    },
+    {
+      "description": "What is the meaning of the symbols Sxx S x x ${S}_{xx}$ and Sxy S x y ${S}_{xy}$ in simple linear regression? I know the formula but what is the meaning of those symbols?",
+      "published_at": "CN, 23 thg 8 2026 08:18:00 GMT",
+      "title": "Sxx in linear regression - Mathematics Stack Exchange",
+      "url": "https://math.stackexchange.com/questions/1499752/sxx-in-linear-regression"
+    },
+    {
+      "description": "If you take the exterior product of dx d x $dx$ and dy d y $dy$ you get the desired result. But you may not know how to do that.",
+      "published_at": "CN, 23 thg 8 2026 22:44:00 GMT",
+      "title": "How to prove $dxdy = r dr d \\\\theta$? - Mathematics Stack Exchange",
+      "url": "https://math.stackexchange.com/questions/1656814/how-to-prove-dxdy-r-dr-d-theta"
+    },
+    {
+      "description": "Hotmail is now Outlook.com. Learn how to sign in to access your Outlook.com, Hotmail, Live, or MSN email account.",
+      "published_at": "Th 2, 24 thg 8 2026 04:06:00 GMT",
+      "title": "How to sign in to Hotmail | Microsoft Support",
+      "url": "https://support.microsoft.com/en-us/accounts-billing/manage/how-to-sign-in-to-hotmail"
+    },
+    {
+      "description": "Hotmail est\u00e1 ahora Outlook.com Para iniciar sesi\u00f3n en Hotmail, necesitar\u00e1s el nombre de usuario y la contrase\u00f1a de tu cuenta de Microsoft. Inicia sesi\u00f3n en outlook.live.com",
+      "published_at": "Th 2, 24 thg 8 2026 02:33:00 GMT",
+      "title": "C\u00f3mo iniciar sesi\u00f3n en Hotmail | Microsoft Support",
+      "url": "https://support.microsoft.com/es-ES/accounts-billing/manage/how-to-sign-in-to-hotmail"
+    },
+    {
+      "description": "Hotmail er n\u00e5 Outlook.com. L\u00e6r hvordan du logger p\u00e5 for \u00e5 f\u00e5 tilgang til e-postkontoen din fra Outlook.com, Hotmail, Live eller MSN.",
+      "published_at": "CN, 23 thg 8 2026 11:24:00 GMT",
+      "title": "Slik logger du p\u00e5 Hotmail | Microsoft Support",
+      "url": "https://support.microsoft.com/nb-no/accounts-billing/manage/how-to-sign-in-to-hotmail"
+    },
+    {
+      "description": "\u4f7f Surface \u4fdd\u6301\u6700\u65b0\u72b6\u6001\u6709\u52a9\u4e8e\u5176\u53d1\u6325\u6700\u4f73\u6027\u80fd\u3002 \u9664\u4e86\u9002\u7528\u4e8e Windows \u7684\u8f6f\u4ef6\u66f4\u65b0\u5916\uff0c\u5b89\u88c5\u786c\u4ef6\u66f4\u65b0\u4e5f\u5f88\u91cd\u8981\uff0c\u5176\u4e2d\u5305\u62ec\u9a71\u52a8\u7a0b\u5e8f\u548c\u56fa\u4ef6\u3002 \u6bcf\u53f0 Surface \u8bbe\u5907\u90fd\u6709\u8d44\u683c\u63a5\u6536\u65b0\u7684\u9a71\u52a8\u7a0b\u5e8f\u548c\u56fa\u4ef6\u66f4\u65b0\uff0c\u76f4\u5230 Surface \u8bbe\u5907\u9a71\u52a8\u7a0b\u5e8f\u548c\u57fa\u4e8e Windows \u7684\u8bbe\u5907\u56fa\u4ef6\u751f\u547d\u5468\u671f \u4e2d\u5217\u51fa\u7684\u670d\u52a1\u7ec8\u6b62\u65e5\u671f\u3002 \u53ef\u4ee5\u4f7f\u7528 Surface \u5e94\u7528 ...",
+      "published_at": "Th 7, 22 thg 8 2026 18:13:00 GMT",
+      "title": "\u4e0b\u8f7d Surface \u7684\u9a71\u52a8\u7a0b\u5e8f\u548c\u56fa\u4ef6 | Microsoft Support",
+      "url": "https://support.microsoft.com/zh-CN/surface/drivers-firmware/download-drivers-and-firmware-for-surface"
+    },
+    {
+      "description": "Resumen Hay diferentes formas de quitar aplicaciones y programas, por lo que, si no encuentras el que est\u00e1s buscando, puedes probar con otra ubicaci\u00f3n. Ten en cuenta que algunas aplicaciones y programas est\u00e1n integrados en Windows y no se pueden desinstalar. Puedes intentar reparar primero un programa si simplemente no funciona correctamente. Desinstalar desde el men\u00fa Inicio Selecciona ...",
+      "published_at": "CN, 23 thg 8 2026 13:12:00 GMT",
+      "title": "Desinstalar o quitar aplicaciones y programas en Windows",
+      "url": "https://support.microsoft.com/es-es/windows/desinstalar-o-quitar-aplicaciones-y-programas-en-windows-4b55f974-2cc6-2d2b-d092-5905080eaf98"
+    },
+    {
+      "description": "Here are the most likely causes for an unrecognized charge: A Microsoft subscription has recurring billing enabled. Someone you know, such as a family member, bought something with your card. You can now investigate this on the Manage your payments page. A previously declined charge was charged again. A pre-order or split order was shipped. Someone made an in-app purchase from an app, game, or ...",
+      "published_at": "CN, 23 thg 8 2026 09:15:00 GMT",
+      "title": "How to investigate a billing charge from Microsoft",
+      "url": "https://support.microsoft.com/en-us/accounts-billing/how-to-investigate-a-billing-charge-from-microsoft"
+    }
+  ],
+  "route": "LEGITIMATE_HISTORICAL_WEB_ARCHIVE",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

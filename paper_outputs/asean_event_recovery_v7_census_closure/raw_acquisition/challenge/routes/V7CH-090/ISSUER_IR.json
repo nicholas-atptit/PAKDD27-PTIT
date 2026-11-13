@@ -1,0 +1,38 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:45:30.946282+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-090",
+  "final_url": "https://www.bing.com/search?format=rss&q=%22%22+%22VHM%22+2026+investor+relations+announcement",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "\"\" \"VHM\" 2026 investor relations announcement",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-090/ISSUER_IR.xml",
+  "response_bytes": 2146,
+  "response_sha256": "291f20b6c5bc29ad8d016ca415d728bde79cb7a2e62e512b702f998da156011b",
+  "result_count": 3,
+  "results": [
+    {
+      "description": "Google \u63d0\u4f9b\u7684\u670d\u52d9\u7121\u9808\u652f\u4ed8\u8cbb\u7528\uff0c\u53ef\u8b93\u60a8\u5373\u6642\u7ffb\u8b6f\u82f1\u6587\u548c\u8d85\u904e 100 \u7a2e\u5176\u4ed6\u8a9e\u8a00\u7684\u6587\u5b57\u3001\u8a5e\u7d44\u548c\u7db2\u9801\u3002",
+      "published_at": "CN, 23 thg 8 2026 13:04:00 GMT",
+      "title": "Google \u7ffb\u8b6f",
+      "url": "https://translate.google.com.tw/"
+    },
+    {
+      "description": "Google \u7ffb\u8b6f\u63d0\u4f9b\u5373\u6642\u7ffb\u8b6f\u670d\u52d9\uff0c\u652f\u63f4\u8d85\u904e 100 \u7a2e\u8a9e\u8a00\uff0c\u8b93\u60a8\u8f15\u9b06\u7ffb\u8b6f\u6587\u5b57\u3001\u8a5e\u7d44\u548c\u7db2\u9801\u3002",
+      "published_at": "Th 2, 24 thg 8 2026 01:15:00 GMT",
+      "title": "Google \u7ffb\u8b6f",
+      "url": "https://translate.google.com.tw/m"
+    },
+    {
+      "description": "Google \u7ffb\u8b6f\u63d0\u4f9b\u5373\u6642\u6587\u5b57\u7ffb\u8b6f\u670d\u52d9\uff0c\u652f\u63f4\u591a\u7a2e\u8a9e\u8a00\uff0c\u8b93\u6e9d\u901a\u66f4\u52a0\u4fbf\u5229\u3002",
+      "published_at": "CN, 23 thg 8 2026 19:02:00 GMT",
+      "title": "Google \u7ffb\u8b6f",
+      "url": "https://translate.google.com.tw/details"
+    }
+  ],
+  "route": "ISSUER_IR",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

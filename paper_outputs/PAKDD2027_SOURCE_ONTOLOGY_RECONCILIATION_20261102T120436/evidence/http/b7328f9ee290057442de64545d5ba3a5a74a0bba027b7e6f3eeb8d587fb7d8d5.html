@@ -1,0 +1,48 @@
+// JavaScript Document
+/* First Tab1 auto LOADER */
+jQuery(document).ready(function(){	 
+	jQuery('.content-green-bg-container').hide();
+	jQuery('#content-green-bg-container').show();
+});
+
+
+/* Click LOADER */
+jQuery(document).ready(function(){
+
+        
+        $('#20240920-01').click(function(){
+                $('.content-green-bg-container').fadeIn();
+                $('#content-loader').ajaxloader('show',{   
+                        fade:true, 
+                        fadespeed: 'slow', 
+                        fadecallback: function(){
+                                $('#content-loader').load('links/bursa-announcements/2024/september/20240920-01.html');
+                        }
+                }
+                );
+        });
+	$('#20240920-02').click(function(){
+                $('.content-green-bg-container').fadeIn();
+                $('#content-loader').ajaxloader('show',{   
+                        fade:true, 
+                        fadespeed: 'slow', 
+                        fadecallback: function(){
+                                $('#content-loader').load('links/bursa-announcements/2024/september/20240920-02.html');
+                        }
+                }
+                );
+        });
+        $('#20220830-01').click(function(){
+         $('.content-green-bg-container').fadeIn();
+         $('#content-loader').ajaxloader('show',{   
+                fade:true, 
+                fadespeed: 'slow', 
+                fadecallback: function(){
+                        $('#content-loader').load('links/bursa-announcements/2022/august/20220830-01.html');
+                        }
+                }
+         );
+    });
+        
+
+});/* Click LOADER */

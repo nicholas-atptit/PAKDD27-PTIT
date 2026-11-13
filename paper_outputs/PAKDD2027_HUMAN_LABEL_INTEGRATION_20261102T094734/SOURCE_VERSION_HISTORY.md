@@ -1,0 +1,9 @@
+# HUMAN-INTEGRATION-1.0.0
+
+Additive local release dated 2 November 2026, Asia/Saigon. All existing scientific code, configuration and the 19-test suite were copied before use; the scientific engine remains unchanged. `SOURCE_VERSION_MANIFEST.csv` and `source_v1.0.0.zip` identify exact final source bytes. No historical Git or research artifact was edited.
+
+New code validates actual workbook cells before opening the key, records the independence attestation, computes categorical agreement, preserves human/AI/source/adjudication separation, audits available official metadata, reconstructs conditional event populations and paths, recomputes design-based false-exclusion sensitivity, reruns ablations and independently reconciles the outputs. Tests explicitly cover alias versus event identity and supported inactive-update canonical identities.
+
+During unreleased development, source-screen concept matching was restricted to the frozen primary-concept list (the legacy auxiliary CAPITAL_ACTION marker is not itself a qualifying concept); same-population packet aliases were prevented from proving an earlier disclosure; supported inactive updates retain canonical identity without changing executed outcome eligibility. These changes have regression tests. Initial dependency failures, a test-harness index-access failure and an overprecise comparison against rounded historical CSV strings remain in logs. The final baseline precision rule follows each actual recorded decimal unit and preserves the full numerical differences.
+
+The final release also separates historical price-gate recall assumptions from verified-flag evidence: unvalidated negative references do not become true negatives. The exact source archive, all 50 executed pytest tests, independent numerical checks and final release checks accompany this version. H4 remains unavailable and scientific finalization fails its evidence gates.

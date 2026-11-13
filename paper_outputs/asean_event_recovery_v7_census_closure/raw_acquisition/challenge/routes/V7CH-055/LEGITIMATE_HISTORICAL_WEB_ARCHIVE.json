@@ -1,0 +1,80 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:45:17.168773+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-055",
+  "final_url": "https://www.bing.com/search?format=rss&q=site%3Aweb.archive.org+%22%22+%22GULF%22+2022",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "site:web.archive.org \"\" \"GULF\" 2022",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-055/LEGITIMATE_HISTORICAL_WEB_ARCHIVE.xml",
+  "response_bytes": 5842,
+  "response_sha256": "768a0ebfbfc26695682d080787a343615bafcdc8387e0ccbbebf2ea14da99ad8",
+  "result_count": 10,
+  "results": [
+    {
+      "description": "Gulf Group is a leading Thai energy development company. We are looking for fast-moving high performers to join us in building a strong and sustainable future. Job Openings Explore More.",
+      "published_at": "CN, 23 thg 8 2026 04:08:00 GMT",
+      "title": "Gulf Development",
+      "url": "https://www.gulf.co.th/en/home"
+    },
+    {
+      "description": "87 \u0e2d\u0e32\u0e04\u0e32\u0e23 \u0e40\u0e2d\u0e47\u0e21\u0e44\u0e17\u0e22 \u0e17\u0e32\u0e27\u0e40\u0e27\u0e2d\u0e23\u0e4c \u0e2d\u0e2d\u0e25\u0e0b\u0e35\u0e0b\u0e31\u0e48\u0e19 \u0e40\u0e1e\u0e25\u0e2a \u0e0a\u0e31\u0e49\u0e19 11 \u0e16\u0e19\u0e19\u0e27\u0e34\u0e17\u0e22\u0e38 \u0e41\u0e02\u0e27\u0e07\u0e25\u0e38\u0e21\u0e1e\u0e34\u0e19\u0e35 \u0e40\u0e02\u0e15\u0e1b\u0e17\u0e38\u0e21\u0e27\u0e31\u0e19 \u0e01\u0e23\u0e38\u0e07\u0e40\u0e17\u0e1e\u0e21\u0e2b\u0e32\u0e19\u0e04\u0e23 10330 \u0e40\u0e1a\u0e2d\u0e23\u0e4c\u0e15\u0e34\u0e14\u0e15\u0e48\u0e2d: (+66) 02-080-4499 \u0e2d\u0e35\u0e40\u0e21\u0e25:",
+      "published_at": "CN, 23 thg 8 2026 04:08:00 GMT",
+      "title": "Gulf Development",
+      "url": "https://www.gulf.co.th/th/home"
+    },
+    {
+      "description": "GULF ... \u0e2a\u0e23\u0e38\u0e1b\u0e02\u0e49\u0e2d\u0e2a\u0e19\u0e40\u0e17\u0e28 \u0e1a\u0e08. (Factsheet)",
+      "published_at": "Th 2, 24 thg 8 2026 03:09:00 GMT",
+      "title": "GULF - \u0e23\u0e32\u0e04\u0e32 - \u0e15\u0e25\u0e32\u0e14\u0e2b\u0e25\u0e31\u0e01\u0e17\u0e23\u0e31\u0e1e\u0e22\u0e4c\u0e41\u0e2b\u0e48\u0e07\u0e1b\u0e23\u0e30\u0e40\u0e17\u0e28\u0e44\u0e17\u0e22",
+      "url": "https://www.set.or.th/th/market/product/stock/quote/GULF/price"
+    },
+    {
+      "description": "\u0e44\u0e15\u0e23\u0e21\u0e32\u0e2a\u0e17\u0e35\u0e48 2 (F45) (\u0e2a\u0e2d\u0e1a\u0e17\u0e32\u0e19\u0e41\u0e25\u0e49\u0e27) \u0e2a\u0e23\u0e38\u0e1b\u0e1c\u0e25\u0e01\u0e32\u0e23\u0e14\u0e33\u0e40\u0e19\u0e34\u0e19\u0e07\u0e32\u0e19\u0e02\u0e2d\u0e07 \u0e1a\u0e08. \u0e44\u0e15\u0e23\u0e21\u0e32\u0e2a\u0e17\u0e35\u0e48 2 (F45) (\u0e2a\u0e2d\u0e1a\u0e17\u0e32\u0e19\u0e41\u0e25\u0e49\u0e27)",
+      "published_at": "Th 2, 24 thg 8 2026 01:29:00 GMT",
+      "title": "GULF - \u0e02\u0e48\u0e32\u0e27 - \u0e15\u0e25\u0e32\u0e14\u0e2b\u0e25\u0e31\u0e01\u0e17\u0e23\u0e31\u0e1e\u0e22\u0e4c\u0e41\u0e2b\u0e48\u0e07\u0e1b\u0e23\u0e30\u0e40\u0e17\u0e28\u0e44\u0e17\u0e22",
+      "url": "https://www.set.or.th/th/market/product/stock/quote/gulf/news"
+    },
+    {
+      "description": "Remark: The 2025 figures comprise pro forma financial information for the three-month period ended March 31, 2025, together with the Company\u2019s operating results for the period from April 1 to December 31, 2025. Want to Know More?",
+      "published_at": "CN, 23 thg 8 2026 19:31:00 GMT",
+      "title": "Gulf Development",
+      "url": "https://investor.gulf.co.th/en/home"
+    },
+    {
+      "description": "\u0e15\u0e34\u0e14\u0e15\u0e32\u0e21\u0e02\u0e48\u0e32\u0e27\u0e2a\u0e32\u0e23\u0e41\u0e25\u0e30\u0e1b\u0e23\u0e30\u0e01\u0e32\u0e28\u0e25\u0e48\u0e32\u0e2a\u0e38\u0e14\u0e44\u0e14\u0e49\u0e17\u0e35\u0e48\u0e19\u0e35\u0e48 \u0e15\u0e34\u0e14\u0e15\u0e48\u0e2d\u0e19\u0e31\u0e01\u0e25\u0e07\u0e17\u0e38\u0e19\u0e2a\u0e31\u0e21\u0e1e\u0e31\u0e19\u0e18\u0e4c \u0e40\u0e1a\u0e2d\u0e23\u0e4c\u0e15\u0e34\u0e14\u0e15\u0e48\u0e2d: (+66) 02-080-4488 \u0e42\u0e17\u0e23\u0e2a\u0e32\u0e23: (+66) 02-080-4455 \u0e2d\u0e35\u0e40\u0e21\u0e25: ir@gulf.co.th \u0e08\u0e23\u0e23\u0e22\u0e32\u0e1a\u0e23\u0e23\u0e13\u0e19\u0e31\u0e01\u0e25\u0e07\u0e17\u0e38\u0e19\u0e2a\u0e31\u0e21\u0e1e\u0e31\u0e19\u0e18\u0e4c \u0e2a\u0e21\u0e31\u0e04\u0e23\u0e23\u0e31\u0e1a\u0e02\u0e48\u0e32\u0e27\u0e2a\u0e32\u0e23.",
+      "published_at": "CN, 23 thg 8 2026 22:44:00 GMT",
+      "title": "Gulf Development",
+      "url": "https://investor.gulf.co.th/th/home"
+    },
+    {
+      "description": "GULF is a holding company that invests in a portfolio of conventional and renewable power generation and distribution businesses, as well as natural gas supply and distribution, infrastructure development projects, and digital business.",
+      "published_at": "CN, 23 thg 8 2026 19:52:00 GMT",
+      "title": "Gulf Development Public Company Limited (Head Office)",
+      "url": "https://www.eabc-thailand.org/member/272/"
+    },
+    {
+      "description": "Explore Gulf Air flights, membership options and travel details. We fly to multiple destinations and offer best boutique holidays. Book your ticket with us today!",
+      "published_at": "Th 2, 24 thg 8 2026 01:15:00 GMT",
+      "title": "Book your flight with us",
+      "url": "https://www.gulfair.com/"
+    },
+    {
+      "description": "** ATO \u0e04\u0e37\u0e2d \u0e04\u0e33\u0e2a\u0e31\u0e48\u0e07\u0e0b\u0e37\u0e49\u0e2d\u0e2b\u0e23\u0e37\u0e2d\u0e02\u0e32\u0e22\u0e2b\u0e25\u0e31\u0e01\u0e17\u0e23\u0e31\u0e1e\u0e22\u0e4c \u0e13 \u0e23\u0e32\u0e04\u0e32\u0e40\u0e1b\u0e34\u0e14\u0e15\u0e25\u0e32\u0e14. ** ATC \u0e04\u0e37\u0e2d \u0e04\u0e33\u0e2a\u0e31\u0e48\u0e07\u0e0b\u0e37\u0e49\u0e2d\u0e2b\u0e23\u0e37\u0e2d\u0e02\u0e32\u0e22\u0e2b\u0e25\u0e31\u0e01\u0e17\u0e23\u0e31\u0e1e\u0e22\u0e4c \u0e13 \u0e23\u0e32\u0e04\u0e32\u0e1b\u0e34\u0e14\u0e15\u0e25\u0e32\u0e14. \u0e02\u0e49\u0e2d\u0e21\u0e39\u0e25\u0e40\u0e1e\u0e37\u0e48\u0e2d\u0e01\u0e32\u0e23\u0e28\u0e36\u0e01\u0e29\u0e32\u0e2b\u0e23\u0e37\u0e2d\u0e43\u0e0a\u0e49\u0e07\u0e32\u0e19\u0e2a\u0e48\u0e27\u0e19\u0e1a\u0e38\u0e04\u0e04\u0e25\u0e40\u0e17\u0e48\u0e32\u0e19\u0e31\u0e49\u0e19 \u0e44\u0e21\u0e48\u0e43\u0e0a\u0e48\u0e40\u0e1e\u0e37\u0e48\u0e2d\u0e1b\u0e23\u0e30\u0e01\u0e2d\u0e1a\u0e01\u0e32\u0e23\u0e0b\u0e37\u0e49\u0e2d\u0e02\u0e32\u0e22\u0e2b\u0e25\u0e31\u0e01\u0e17\u0e23\u0e31\u0e1e\u0e22\u0e4c.",
+      "published_at": "CN, 23 thg 8 2026 17:08:00 GMT",
+      "title": "GULF - \u0e20\u0e32\u0e1e\u0e23\u0e27\u0e21 - SETTRADE.COM",
+      "url": "https://www.settrade.com/th/equities/quote/gulf/overview"
+    },
+    {
+      "description": "Gulf Development's primary business is power generation and operates natural gas-fired and renewable energy plants in Thailand, Vietnam, the United States, and the United Kingdom.",
+      "published_at": "Th 6, 21 thg 8 2026 20:38:00 GMT",
+      "title": "Gulf Development - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Gulf_Development"
+    }
+  ],
+  "route": "LEGITIMATE_HISTORICAL_WEB_ARCHIVE",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

@@ -1,0 +1,372 @@
+{
+  "access_control_bypass_used": false,
+  "acquisition_method": "OFFICIAL_IDX_CANONICAL_MIRROR_EXACT_GAP_QUERY",
+  "archive_pages_inspected": 1,
+  "attempt_timestamp": "2026-08-24T05:29:44.359117+00:00",
+  "closure_evidence": "NONTERMINAL_EXACT_GAP_ATTEMPT;NO_COMPLETE_ENUMERATION_EVIDENCE",
+  "date_range_observed_end": "2023-08-24",
+  "date_range_observed_start": "2023-01-01",
+  "final_url": "https://block.idx.id/primary/NewsAnnouncement/GetAllAnnouncement?keywords=BUMI&pageNumber=1&pageSize=1000&dateFrom=20230101&dateTo=20230824&lang=en",
+  "http_access_result": "HTTP_200",
+  "http_status": 200,
+  "market": "Indonesia",
+  "notes": "Old-window IDX response cannot establish full archive enumeration.",
+  "ontology_filter_applied": false,
+  "primary_status_after": "PARTIAL",
+  "primary_status_before": "PARTIAL",
+  "provider_declared_total": 8,
+  "records_retrieved": 8,
+  "request_error": "",
+  "request_params": {
+    "dateFrom": "20230101",
+    "dateTo": "20230824",
+    "keywords": "BUMI",
+    "lang": "en",
+    "pageNumber": 1,
+    "pageSize": 1000
+  },
+  "request_url": "https://block.idx.id/primary/NewsAnnouncement/GetAllAnnouncement",
+  "response_bytes": 17995,
+  "response_headers": {
+    "Age": "0",
+    "CF-RAY": "a2fff6108e91dd55-HKG",
+    "Cache-Control": "public, max-age=300",
+    "Connection": "keep-alive",
+    "Content-Encoding": "gzip",
+    "Content-Type": "application/json; charset=utf-8",
+    "Date": "Mon, 24 Aug 2026 05:29:46 GMT",
+    "Expires": "-1",
+    "Permissions-Policy": "geolocation=(), camera=(), microphone=()",
+    "Referrer-Policy": "strict-origin-when-cross-origin",
+    "Server": "cloudflare",
+    "Set-Cookie": "EGRUM_BTM=57a6e0bd-002d-4421-bdc7-978bfcdac249#~#1.B.11||0; path=/; secure, __cf_bm=5rMWjm4imbchtt.ZNOp4g2fRQDOgvirpuYlt.sHZ5Vk-1787549386.3267074-1.0.1.1-fcWtrreE3J0waMGBw_FFaRvbUPEE8Postel0Rra.2mQ58ZaKJ1tG1lSjPGNUiybyU6YyDu_Bd39MO40b6MZGvT3hr6bSn6hyQHv4gFIJwXEmn87ZA4UwOjs0yiy3RRiM; HttpOnly; SameSite=None; Secure; Path=/; Domain=idx.id; Expires=Mon, 24 Aug 2026 05:59:46 GMT",
+    "Strict-Transport-Security": "max-age=63072000; includeSubDomains; preload, max-age=31536000; includeSubDomains; preload",
+    "Transfer-Encoding": "chunked",
+    "X-Cache": "MISS",
+    "X-Cache-Hits": "0",
+    "X-Content-Type-Options": "nosniff, nosniff",
+    "X-Frame-Options": "SAMEORIGIN, SAMEORIGIN",
+    "X-Permitted-Cross-Domain-Policies": "strict-origin-when-cross-origin;",
+    "X-Served-By": "app2",
+    "X-XSS-Protection": "0",
+    "cf-cache-status": "DYNAMIC"
+  },
+  "response_json": {
+    "ItemCount": 8,
+    "Items": [
+      {
+        "AnnouncementNo": "344/BR-BOD/VIII/23",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/4a6f66d066_659aabe6eb.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230822_BUMI_Laporan Informasi dan Fakta Material_31382791.pdf",
+            "PDFFilename": "4a6f66d066_659aabe6eb.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/e7dbfaf631_7efe56dba5.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230822_BUMI_Laporan Informasi dan Fakta Material_31382791_lamp1.pdf",
+            "PDFFilename": "e7dbfaf631_7efe56dba5.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/4f01ed9584_c3a086826c.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230822_BUMI_Laporan Informasi dan Fakta Material_31382791_lamp2.pdf",
+            "PDFFilename": "4f01ed9584_c3a086826c.pdf"
+          }
+        ],
+        "Code": "BUMI                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230822103921-344/BR-BOD/VIII/23_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31382791-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31382791-0\",\"PDFFilename\":\"e7dbfaf631_7efe56dba5.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/e7dbfaf631_7efe56dba5.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230822_BUMI_Laporan Informasi dan Fakta Material_31382791_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31382791-0\",\"PDFFilename\":\"4f01ed9584_c3a086826c.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/4f01ed9584_c3a086826c.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230822_BUMI_Laporan Informasi dan Fakta Material_31382791_lamp2.pdf\"},{\"JMSXGroupID\":\"f-31382791-0\",\"PDFFilename\":\"4a6f66d066_659aabe6eb.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/4a6f66d066_659aabe6eb.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230822_BUMI_Laporan Informasi dan Fakta Material_31382791.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-08-22T10:39:21",
+        "Title": "Material Information or Facts Report Company's Information"
+      },
+      {
+        "AnnouncementNo": "316/BR-BOD/VIII/23",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/0f44505b16_84f7c29d84.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230807_BUMI_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31358735.pdf",
+            "PDFFilename": "0f44505b16_84f7c29d84.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/ee816e1c42_f56f87c10d.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230807_BUMI_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31358735_lamp1.pdf",
+            "PDFFilename": "ee816e1c42_f56f87c10d.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/4c307ebe6e_8e6ee3d707.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230807_BUMI_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31358735_lamp2.pdf",
+            "PDFFilename": "4c307ebe6e_8e6ee3d707.pdf"
+          }
+        ],
+        "Code": "BUMI                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230810142553-316/BR-BOD/VIII/23_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31358735-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31358735-0\",\"PDFFilename\":\"ee816e1c42_f56f87c10d.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/ee816e1c42_f56f87c10d.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230807_BUMI_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31358735_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31358735-0\",\"PDFFilename\":\"4c307ebe6e_8e6ee3d707.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/4c307ebe6e_8e6ee3d707.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230807_BUMI_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31358735_lamp2.pdf\"},{\"JMSXGroupID\":\"f-31358735-0\",\"PDFFilename\":\"0f44505b16_84f7c29d84.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/0f44505b16_84f7c29d84.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230807_BUMI_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31358735.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-08-10T14:25:53",
+        "Title": "Monthly Report of Securities Holders Registration"
+      },
+      {
+        "AnnouncementNo": "305/BR-BOD/VIII/23",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/01e39a45ea_7fd4d6b0dc.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230802_BUMI_Laporan Informasi dan Fakta Material_31357027.pdf",
+            "PDFFilename": "01e39a45ea_7fd4d6b0dc.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/3204bb9cae_7a4e4fd0a4.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230802_BUMI_Laporan Informasi dan Fakta Material_31357027_lamp1.pdf",
+            "PDFFilename": "3204bb9cae_7a4e4fd0a4.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/2037ab9471_fdf8ef3b13.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230802_BUMI_Laporan Informasi dan Fakta Material_31357027_lamp2.pdf",
+            "PDFFilename": "2037ab9471_fdf8ef3b13.pdf"
+          }
+        ],
+        "Code": "BUMI                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230802093950-305/BR-BOD/VIII/23_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31357027-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31357027-0\",\"PDFFilename\":\"3204bb9cae_7a4e4fd0a4.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/3204bb9cae_7a4e4fd0a4.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230802_BUMI_Laporan Informasi dan Fakta Material_31357027_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31357027-0\",\"PDFFilename\":\"2037ab9471_fdf8ef3b13.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/2037ab9471_fdf8ef3b13.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230802_BUMI_Laporan Informasi dan Fakta Material_31357027_lamp2.pdf\"},{\"JMSXGroupID\":\"f-31357027-0\",\"PDFFilename\":\"01e39a45ea_7fd4d6b0dc.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/01e39a45ea_7fd4d6b0dc.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230802_BUMI_Laporan Informasi dan Fakta Material_31357027.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-08-02T09:39:50",
+        "Title": "Material Information or Facts Report Company's Information"
+      },
+      {
+        "AnnouncementNo": "300/BR-BOD/VII/23",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/b8937444e6_252721bcb7.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230730_BUMI_Laporan Informasi dan Fakta Material_31355487.pdf",
+            "PDFFilename": "b8937444e6_252721bcb7.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/b39949363e_c90922723e.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230730_BUMI_Laporan Informasi dan Fakta Material_31355487_lamp2.pdf",
+            "PDFFilename": "b39949363e_c90922723e.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/ba49a5d79b_354986e4e0.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230730_BUMI_Laporan Informasi dan Fakta Material_31355487_lamp1.pdf",
+            "PDFFilename": "ba49a5d79b_354986e4e0.pdf"
+          }
+        ],
+        "Code": "BUMI                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230730093132-300/BR-BOD/VII/23_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31355487-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31355487-0\",\"PDFFilename\":\"b39949363e_c90922723e.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/b39949363e_c90922723e.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230730_BUMI_Laporan Informasi dan Fakta Material_31355487_lamp2.pdf\"},{\"JMSXGroupID\":\"f-31355487-0\",\"PDFFilename\":\"ba49a5d79b_354986e4e0.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/ba49a5d79b_354986e4e0.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230730_BUMI_Laporan Informasi dan Fakta Material_31355487_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31355487-0\",\"PDFFilename\":\"b8937444e6_252721bcb7.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/b8937444e6_252721bcb7.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230730_BUMI_Laporan Informasi dan Fakta Material_31355487.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-07-30T09:31:32",
+        "Title": "Material Information or Facts Report Company's Information"
+      },
+      {
+        "AnnouncementNo": "229/BR-BOD/VII/23",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/2a562a0c37_1bf20a1259.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230710_BUMI_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31339825.pdf",
+            "PDFFilename": "2a562a0c37_1bf20a1259.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/2c0942e747_85a4c5235e.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230710_BUMI_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31339825_lamp2.pdf",
+            "PDFFilename": "2c0942e747_85a4c5235e.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/da6b3f92fc_16c2510afd.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230710_BUMI_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31339825_lamp1.pdf",
+            "PDFFilename": "da6b3f92fc_16c2510afd.pdf"
+          }
+        ],
+        "Code": "BUMI                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230710212324-229/BR-BOD/VII/23_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31339825-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31339825-0\",\"PDFFilename\":\"2c0942e747_85a4c5235e.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/2c0942e747_85a4c5235e.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230710_BUMI_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31339825_lamp2.pdf\"},{\"JMSXGroupID\":\"f-31339825-0\",\"PDFFilename\":\"da6b3f92fc_16c2510afd.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/da6b3f92fc_16c2510afd.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230710_BUMI_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31339825_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31339825-0\",\"PDFFilename\":\"2a562a0c37_1bf20a1259.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/2a562a0c37_1bf20a1259.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230710_BUMI_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31339825.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-07-10T21:23:24",
+        "Title": "Monthly Report of Securities Holders Registration"
+      },
+      {
+        "AnnouncementNo": "282/BR-BOD/VII/23",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/3fce553f34_b6d208e96a.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230710_BUMI_Laporan Bulanan Aktivitas Eksplorasi_31339533.pdf",
+            "PDFFilename": "3fce553f34_b6d208e96a.pdf"
+          }
+        ],
+        "Code": "BUMI                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230710104833-282/BR-BOD/VII/23_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31339533-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "{\"JMSXGroupID\":\"f-31339533-0\",\"PDFFilename\":\"3fce553f34_b6d208e96a.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/3fce553f34_b6d208e96a.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230710_BUMI_Laporan Bulanan Aktivitas Eksplorasi_31339533.pdf\"}",
+        "Perihal": null,
+        "PublishDate": "2023-07-10T10:48:33",
+        "Title": "Monthly Exploration Activities Report"
+      },
+      {
+        "AnnouncementNo": "275/BR-BOD/VII/23",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/0c6c153a01_c7642dee53.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230703_BUMI_Penyampaian Bukti Iklan_31336354.pdf",
+            "PDFFilename": "0c6c153a01_c7642dee53.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/7eefbf9807_e3e6c71d13.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230703_BUMI_Penyampaian Bukti Iklan_31336354_lamp1.pdf",
+            "PDFFilename": "7eefbf9807_e3e6c71d13.pdf"
+          }
+        ],
+        "Code": "BUMI                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230703200511-275/BR-BOD/VII/23_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31336354-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31336354-0\",\"PDFFilename\":\"7eefbf9807_e3e6c71d13.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/7eefbf9807_e3e6c71d13.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230703_BUMI_Penyampaian Bukti Iklan_31336354_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31336354-0\",\"PDFFilename\":\"0c6c153a01_c7642dee53.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/0c6c153a01_c7642dee53.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230703_BUMI_Penyampaian Bukti Iklan_31336354.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-07-03T20:05:11",
+        "Title": "Advertisement Submission"
+      },
+      {
+        "AnnouncementNo": "274/BR-BOD/VII/23",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/15c82bf10f_29c48c1fff.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230703_BUMI_Ringkasan Risalah/Risalah RUPS_31336334.pdf",
+            "PDFFilename": "15c82bf10f_29c48c1fff.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/b41fe77faa_02f957f781.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230703_BUMI_Ringkasan Risalah/Risalah RUPS_31336334_lamp2.pdf",
+            "PDFFilename": "b41fe77faa_02f957f781.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/dd6509ffbe_4728cfb6f5.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230703_BUMI_Ringkasan Risalah/Risalah RUPS_31336334_lamp3.pdf",
+            "PDFFilename": "dd6509ffbe_4728cfb6f5.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/bb6a2b174a_6a1d7e6cb4.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230703_BUMI_Ringkasan Risalah/Risalah RUPS_31336334_lamp1.pdf",
+            "PDFFilename": "bb6a2b174a_6a1d7e6cb4.pdf"
+          }
+        ],
+        "Code": "BUMI                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230703194542-274/BR-BOD/VII/23_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31336334-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31336334-0\",\"PDFFilename\":\"b41fe77faa_02f957f781.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/b41fe77faa_02f957f781.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230703_BUMI_Ringkasan Risalah/Risalah RUPS_31336334_lamp2.pdf\"},{\"JMSXGroupID\":\"f-31336334-0\",\"PDFFilename\":\"dd6509ffbe_4728cfb6f5.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/dd6509ffbe_4728cfb6f5.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230703_BUMI_Ringkasan Risalah/Risalah RUPS_31336334_lamp3.pdf\"},{\"JMSXGroupID\":\"f-31336334-0\",\"PDFFilename\":\"bb6a2b174a_6a1d7e6cb4.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/bb6a2b174a_6a1d7e6cb4.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230703_BUMI_Ringkasan Risalah/Risalah RUPS_31336334_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31336334-0\",\"PDFFilename\":\"15c82bf10f_29c48c1fff.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/15c82bf10f_29c48c1fff.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230703_BUMI_Ringkasan Risalah/Risalah RUPS_31336334.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-07-03T19:45:42",
+        "Title": "Treatise Summary/Treatise General Meeting of Shareholder's"
+      }
+    ],
+    "PageCount": 1,
+    "PageNumber": 1,
+    "PageSize": 1000
+  },
+  "response_sha256": "676404bd96325395f812cc0f2a8d1c3c3a064ddf08307e2485e3e25a128a1416",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CELL_CLOSURE_CAPTURE_1.0",
+  "secondary_diagnostic_flags": "ARCHIVE_TRUNCATION;HISTORICAL_EXPORT_REQUIRED",
+  "security_id": "SEC-64405fcbf3d9740308879407",
+  "source": "IDX",
+  "source_type": "TIER_1_EXCHANGE",
+  "structurally_unresolved": true,
+  "ticker": "BUMI",
+  "warm_http_status": null,
+  "year": 2023
+}

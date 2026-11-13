@@ -1,0 +1,108 @@
+Retrieved 2026-11-01 from https://www.pakdd2027.org/pages/calls/research
+
+Research Track Call for Papers — PAKDD 2027
+Home
+Dates
+Calls
+Research Track
+Applied Data Science Track
+Special Track on Large Language Models and Agentic AI
+Survey Track
+Author's Kit
+Organisation
+Organising Committee
+Awards
+Distinguished Research Contributions Award
+Distinguished Service Award
+Early Career Research Award
+Student Travel Award
+Visiting Wellington
+Past Conferences
+PAKDD 2026 · Hong Kong
+PAKDD 2025 · Sydney
+PAKDD 2024 · Taipei
+PAKDD 2023 · Osaka
+PAKDD 2022 · Chengdu
+Call for papers · Research Track
+Research Track
+PAKDD 2027 will be held exclusively in person. All accepted presentations must be delivered on-site.
+The 31st Pacific-Asia Conference on Knowledge Discovery and Data Mining (PAKDD) will take place in Wellington, New Zealand, on 29 June – 2 July 2027. PAKDD 2027 is soliciting contributed technical papers for presentation at the Conference and publication in the Conference Proceedings by Springer. We solicit novel, high-quality, and original research papers that provide innovative insights into all facets of knowledge discovery and data science, including but not limited to theoretical foundations of mining, inference, and learning, big data technologies, as well as security, privacy, and integrity. We also encourage visionary papers on emerging topics and application-based papers offering innovative technical advancements to interdisciplinary research and applications of data science.
+Papers must be formatted using the Springer LNCS template and will be reviewed double-blind. Full submission policy, formatting guidelines, and instructions are available in the Author's Kit. Submit your paper through PAKDD 2027 on CMT.
+Key dates
+Submission deadlineFriday, 20 November 2026
+Acceptance notificationFriday, 26 February 2027
+Camera readyFriday, 19 March 2027
+All deadlines are 23:59 Anywhere on Earth (AoE). See important dates.
+Conference topics
+Topics of interest
+Topics of relevance for the conference include, but are not limited to, the following.
+Theoretical Foundations
+Mathematical, statistical, and information-theoretic foundations
+Optimization methods for data mining and machine learning
+Causal learning and causal inference
+Representation learning
+Non-IID learning and distribution shift
+Domain adaptation and domain generalisation
+Generalisation and out-of-distribution learning
+Neuro-symbolic learning and reasoning
+Generative modelling
+Quantum machine learning
+Foundations of trustworthy and responsible machine learning
+Learning Methods and Algorithms
+Clustering, classification, pattern mining and association rules discovery
+Supervised learning, semi-supervised learning, few-shot and zero-shot learning, active learning
+Reinforcement learning and bandits
+Transfer learning, federated learning
+Anomaly detection, outlier detection
+Learning in recommendation engines
+Learning in streams and in time series
+Learning on structured data, images, texts and multi-modal data
+Online learning, model adaption
+Graph mining and Graph NNs
+Trustworthy Machine Learning
+Fairness
+Data Processing for Learning
+Dimensionality reduction, feature extraction, subspace construction
+Data cleaning and preparation, data integration and summarization
+Learning in real-time
+Big data technologies
+Information retrieval
+Data/entity/event/relationship extraction
+User interfaces and visual analytics
+Security, Privacy, Ethics, Information Integrity and Social Issues
+Modeling credibility, trustworthiness, and reliability
+Privacy-preserving data mining and privacy models
+Model transparency, interpretability, and fairness
+Misinformation detection, monitoring, and prevention
+Social issues, such as health inequities, social development, and poverty
+Interdisciplinary Research on Data Science Applications
+Social network/media analysis and dynamics, reputation, influence, trust, opinion mining, sentiment analysis, link prediction, and community detection
+Symbiotic human-AI interaction, human-agent collaboration, socially interactive robots, and affective computing
+Internet of Things, logistics management, network traffic and log analysis, and supply chain management
+Business and financial data, computational advertising, customer relationship management, intrusion and fraud detection, and intelligent assistants
+Urban computing, spatial data science and pervasive computing
+Medical and public health applications, drug discovery, healthcare management, and epidemic monitoring and prevention
+Methods for detecting and combating spamming, trolling, aggression, toxic online behaviors, bullying, hate speech, and low-quality and offensive content
+Climate, ecological, and environmental science, and resilience and sustainability
+Astronomy and astrophysics, genomics and bioinformatics, high energy physics, robotics, AI-assisted programming, and scientific data
+Other tracks
+Papers with a strong applied or industrial focus are better suited to the Applied Data Science Track. Work on large language models and agentic AI for data science is better suited to the Special Track on Large Language Models and Agentic AI, whose scope has been extended from large language models to large language models and agentic AI.
+Track organisation
+Research Track Program Chairs
+Philippe Fournier-Viger
+Shenzhen University
+China
+Yun Sing Koh
+University of Auckland
+New Zealand
+Jingrui He
+University of Illinois at Urbana-Champaign
+United States
+Questions about this track
+Email the Research Track Program Chairs at pc@pakdd2027.org.
+PAKDD 2027
+The 31st Pacific-Asia Conference on Knowledge Discovery and Data Mining.
+Wellington, New Zealand
+29 June – 2 July 2027
+© 2026–2027 PAKDD 2027 Organising Committee. All rights reserved.
+Photography courtesy of Business Events Wellington.

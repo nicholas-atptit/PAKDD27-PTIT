@@ -1,0 +1,55 @@
+{
+  "blocking_reasons": [
+    "EVENT_REGISTRY_READY is FALSE: the frozen evidence does not constitute a complete-enough authoritative census for 292 securities over 2021-2026.",
+    "Only 50 securities have V3 pilot acquisition cells; incomplete and inaccessible segments create material market/issuer selection bias.",
+    "Philippines and Vietnam fail their market price gates; ID, MY, and TH cover only documented vendor-adjusted subsets."
+  ],
+  "evaluated_at_utc": "2026-08-24T00:00:00+00:00",
+  "gates": {
+    "EVENT_REGISTRY_READY": "FALSE",
+    "PAPER_EMPIRICAL_CORE_READY": "FALSE",
+    "PRICE_LAYER_ID_READY": "PASS_WITH_WARNINGS",
+    "PRICE_LAYER_MY_READY": "PASS_WITH_WARNINGS",
+    "PRICE_LAYER_PH_READY": "FALSE",
+    "PRICE_LAYER_TH_READY": "PASS_WITH_WARNINGS",
+    "PRICE_LAYER_VN_READY": "FALSE",
+    "RECOVERY_ANALYSIS_READY": "NOT_RUN",
+    "RECOVERY_EVENT_ONTOLOGY_READY": "TRUE",
+    "RECOVERY_PRICE_LAYER_READY": "PARTIAL",
+    "RECOVERY_RESTART_ALLOWED": "FALSE"
+  },
+  "metrics": {
+    "canonical_raw_ohlc_rows": 604422,
+    "canonical_raw_ohlc_securities": 257,
+    "engineering_eligible_events_before_global_gate": 140,
+    "focused_semantics_quarantined": 15,
+    "focused_semantics_validated": 21,
+    "full_coverage_cells": 1752,
+    "fully_searched_security_years": 154,
+    "future_leakage": 0,
+    "modified_legacy_files": 0,
+    "safe_price_panel_by_market": {
+      "Indonesia": 30,
+      "Malaysia": 30,
+      "Thailand": 49
+    },
+    "safe_price_panel_rows": 252251,
+    "safe_price_panel_securities": 109,
+    "strict_pit_by_market": {
+      "Indonesia": 59,
+      "Malaysia": 43,
+      "Philippines": 44,
+      "Thailand": 84,
+      "Vietnam": 62
+    },
+    "strict_pit_security_universe": 292,
+    "unfiltered_multi_arm_union": 293,
+    "v4_primary_shock_events": 308,
+    "v4_quarantined": 15,
+    "v4_routine_exclusions": 230,
+    "v4_secondary_events": 907,
+    "v4_strict_validated_events": 1445
+  },
+  "recovery_outputs_created": false,
+  "release": "ASEAN_EVENT_RECOVERY_V4_4.0.0"
+}

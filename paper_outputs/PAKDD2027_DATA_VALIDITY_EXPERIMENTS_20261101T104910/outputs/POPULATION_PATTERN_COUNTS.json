@@ -1,0 +1,43 @@
+{
+ "population": 25657,
+ "by_market": {
+  "Indonesia": 8067,
+  "Malaysia": 5245,
+  "Thailand": 7899,
+  "Vietnam": 4446
+ },
+ "warrant_admin": {
+  "all": 31,
+  "among_frozen_primaries": 10
+ },
+ "insider": {
+  "all": 841,
+  "among_frozen_primaries": 38
+ },
+ "rights_concept": {
+  "all": 108,
+  "among_frozen_primaries": 43
+ },
+ "any_concept": {
+  "all": 1090,
+  "among_frozen_primaries": 106
+ },
+ "routine": {
+  "all": 1656,
+  "among_frozen_primaries": 49
+ },
+ "registry_adjudication": {
+  "CONFIRMED_INVALID": 49,
+  "CONFIRMED_VALID": 38,
+  "DUPLICATE_OR_UPDATE": 12,
+  "REQUIRES_HUMAN_REVIEW": 6,
+  "WRONG_EVENT_FAMILY": 2
+ },
+ "registry_review_queue": 8,
+ "registry_invalid_by_routine_type": {
+  "MINOR_SHAREHOLDING_NOTIFICATION": 38,
+  "ADMINISTRATIVE_LISTING_NOTICE": 10,
+  "ROUTINE_DEBT_DOCUMENTATION": 1
+ },
+ "rights_rows_frozen": 41
+}

@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="1" failures="0" skipped="0" tests="33" time="9.806" timestamp="2026-11-12T19:42:44.662088+07:00" hostname="homematepc"><testcase classname="PAKDD2027_AUDIT_20261112.reproduced_outputs.run1_workspace.legacy_validation.source_reconciliation.tests.test_reconciliation" name="test_missing_canonical_is_never_shared[--NOT_APPLICABLE_CANONICAL_ID_MISSING]" time="0.000" /><testcase classname="PAKDD2027_AUDIT_20261112.reproduced_outputs.run1_workspace.legacy_validation.source_reconciliation.tests.test_reconciliation" name="test_missing_canonical_is_never_shared[-x-NOT_APPLICABLE_CANONICAL_ID_MISSING]" time="0.000" /><testcase classname="PAKDD2027_AUDIT_20261112.reproduced_outputs.run1_workspace.legacy_validation.source_reconciliation.tests.test_reconciliation" name="test_missing_canonical_is_never_shared[x--NOT_APPLICABLE_CANONICAL_ID_MISSING]" time="0.000" /><testcase classname="PAKDD2027_AUDIT_20261112.reproduced_outputs.run1_workspace.legacy_validation.source_reconciliation.tests.test_reconciliation" name="test_missing_canonical_is_never_shared[x-x-SAME]" time="0.000" /><testcase classname="PAKDD2027_AUDIT_20261112.reproduced_outputs.run1_workspace.legacy_validation.source_reconciliation.tests.test_reconciliation" name="test_missing_canonical_is_never_shared[x-y-DIFFERENT]" time="0.000" /><testcase classname="PAKDD2027_AUDIT_20261112.reproduced_outputs.run1_workspace.legacy_validation.source_reconciliation.tests.test_reconciliation" name="test_transitive_graph_and_unknown_node" time="0.000" /><testcase classname="PAKDD2027_AUDIT_20261112.reproduced_outputs.run1_workspace.legacy_validation.source_reconciliation.tests.test_reconciliation" name="test_graph_reconstructs_actual_human_q5" time="0.052" /><testcase classname="PAKDD2027_AUDIT_20261112.reproduced_outputs.run1_workspace.legacy_validation.source_reconciliation.tests.test_reconciliation" name="test_pair_counts_from_rows_not_report" time="0.006" /><testcase classname="PAKDD2027_AUDIT_20261112.reproduced_outputs.run1_workspace.legacy_validation.source_reconciliation.tests.test_reconciliation" name="test_workbook_originals_and_blank_final_fields" time="0.107" /><testcase classname="PAKDD2027_AUDIT_20261112.reproduced_outputs.run1_workspace.legacy_validation.source_reconciliation.tests.test_reconciliation" name="test_priorities_follow_saved_dependencies" time="0.099" /><testcase classname="PAKDD2027_AUDIT_20261112.reproduced_outputs.run1_workspace.legacy_validation.source_reconciliation.tests.test_reconciliation" name="test_document_inventory_and_claims_are_grounded" time="0.330" /><testcase classname="PAKDD2027_AUDIT_20261112.reproduced_outputs.run1_workspace.legacy_validation.source_reconciliation.tests.test_reconciliation" name="test_api_identity_and_source_observation_bindings" time="0.011" /><testcase classname="PAKDD2027_AUDIT_20261112.reproduced_outputs.run1_workspace.legacy_validation.source_reconciliation.tests.test_reconciliation" name="test_acquisition_stopped_at_actual_access_block" time="0.004" /><testcase classname="PAKDD2027_AUDIT_20261112.reproduced_outputs.run1_workspace.legacy_validation.source_reconciliation.tests.test_reconciliation" name="test_packet_schema_fixture_passes_only_as_schema" time="0.029" /><testcase classname="PAKDD2027_AUDIT_20261112.reproduced_outputs.run1_workspace.legacy_validation.source_reconciliation.tests.test_reconciliation" name="test_packet_rejects_bad_contract_values[reviewer1_Q1_qualifies_primary_shock_YES_NO_UNSURE-NO-original human]" time="0.011" /><testcase classname="PAKDD2027_AUDIT_20261112.reproduced_outputs.run1_workspace.legacy_validation.source_reconciliation.tests.test_reconciliation" name="test_packet_rejects_bad_contract_values[adjudication_status-UNRESOLVED-no FINAL]" time="0.011" /><testcase classname="PAKDD2027_AUDIT_20261112.reproduced_outputs.run1_workspace.legacy_validation.source_reconciliation.tests.test_reconciliation" name="test_packet_rejects_bad_contract_values[underlying_event_qualifies-UNSURE-unresolved]" time="0.011" /><testcase classname="PAKDD2027_AUDIT_20261112.reproduced_outputs.run1_workspace.legacy_validation.source_reconciliation.tests.test_reconciliation" name="test_packet_rejects_bad_contract_values[disclosure_role-PLAN-unresolved disclosure role]" time="0.011" /><testcase classname="PAKDD2027_AUDIT_20261112.reproduced_outputs.run1_workspace.legacy_validation.source_reconciliation.tests.test_reconciliation" name="test_packet_rejects_bad_contract_values[final_ontology_family-UNAPPROVED_CONCEPT-outside frozen]" time="0.011" /><testcase classname="PAKDD2027_AUDIT_20261112.reproduced_outputs.run1_workspace.legacy_validation.source_reconciliation.tests.test_reconciliation" name="test_packet_rejects_bad_contract_values[evidence_sha256-other-source hash]" time="0.012" /><testcase classname="PAKDD2027_AUDIT_20261112.reproduced_outputs.run1_workspace.legacy_validation.source_reconciliation.tests.test_reconciliation" name="test_packet_rejects_bad_contract_values[policy_decision_ids-UNKNOWN-unapproved]" time="0.011" /><testcase classname="PAKDD2027_AUDIT_20261112.reproduced_outputs.run1_workspace.legacy_validation.source_reconciliation.tests.test_reconciliation" name="test_packet_rejects_bad_contract_values[ontology_clause_ids-NEW_POLICY-unknown ontology]" time="0.011" /><testcase classname="PAKDD2027_AUDIT_20261112.reproduced_outputs.run1_workspace.legacy_validation.source_reconciliation.tests.test_reconciliation" name="test_packet_rejects_bad_contract_values[adjudicated_at_utc-2026-11-02-non-UTC]" time="0.011" /><testcase classname="PAKDD2027_AUDIT_20261112.reproduced_outputs.run1_workspace.legacy_validation.source_reconciliation.tests.test_reconciliation" name="test_evidence_must_belong_to_this_event" time="0.011" /><testcase classname="PAKDD2027_AUDIT_20261112.reproduced_outputs.run1_workspace.legacy_validation.source_reconciliation.tests.test_reconciliation" name="test_registry_structure_and_illegal_links" time="0.010" /><testcase classname="PAKDD2027_AUDIT_20261112.reproduced_outputs.run1_workspace.legacy_validation.source_reconciliation.tests.test_reconciliation" name="test_alias_and_registry_contradiction_rejected" time="0.011" /><testcase classname="PAKDD2027_AUDIT_20261112.reproduced_outputs.run1_workspace.legacy_validation.source_reconciliation.tests.test_reconciliation" name="test_policy_amendment_never_enters_frozen_h4" time="0.002" /><testcase classname="PAKDD2027_AUDIT_20261112.reproduced_outputs.run1_workspace.legacy_validation.source_reconciliation.tests.test_reconciliation" name="test_zero_hit_plan_minimality_and_original_weights" time="0.008" /><testcase classname="PAKDD2027_AUDIT_20261112.reproduced_outputs.run1_workspace.legacy_validation.source_reconciliation.tests.test_reconciliation" name="test_actual_blank_h4_intake_fails_before_estimation[False]" time="3.690" /><testcase classname="PAKDD2027_AUDIT_20261112.reproduced_outputs.run1_workspace.legacy_validation.source_reconciliation.tests.test_reconciliation" name="test_actual_blank_h4_intake_fails_before_estimation[True]" time="3.675" /><testcase classname="PAKDD2027_AUDIT_20261112.reproduced_outputs.run1_workspace.legacy_validation.source_reconciliation.tests.test_reconciliation" name="test_malformed_input_also_fails_closed_with_receipt" time="0.002"><error message="failed on setup with &quot;PermissionError: [WinError 5] Access is denied: 'C:\\Users\\luong\\AppData\\Local\\Temp\\pytest-of-luong'&quot;">cls = &lt;class '_pytest.runner.CallInfo'&gt;
+func = &lt;function call_and_report.&lt;locals&gt;.&lt;lambda&gt; at 0x000001DDE74D2E80&gt;
+when = 'setup'
+reraise = (&lt;class '_pytest.outcomes.Exit'&gt;, &lt;class 'KeyboardInterrupt'&gt;)
+
+    @classmethod
+    def from_call(
+        cls,
+        func: Callable[[], TResult],
+        when: Literal["collect", "setup", "call", "teardown"],
+        reraise: type[BaseException] | tuple[type[BaseException], ...] | None = None,
+    ) -&gt; CallInfo[TResult]:
+        """Call func, wrapping the result in a CallInfo.
+    
+        :param func:
+            The function to call. Called without arguments.
+        :type func: Callable[[], _pytest.runner.TResult]
+        :param when:
+            The phase in which the function is called.
+        :param reraise:
+            Exception or exceptions that shall propagate if raised by the
+            function, instead of being wrapped in the CallInfo.
+        """
+        excinfo = None
+        instant = timing.Instant()
+        try:
+&gt;           result: TResult | None = func()
+                                     ^^^^^^
+
+PAKDD2027_AUDIT_20261112\env\pakdd2027-repro\Lib\site-packages\_pytest\runner.py:353: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+PAKDD2027_AUDIT_20261112\env\pakdd2027-repro\Lib\site-packages\_pytest\runner.py:245: in &lt;lambda&gt;
+    lambda: runtest_hook(item=item, **kwds),
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+PAKDD2027_AUDIT_20261112\env\pakdd2027-repro\Lib\site-packages\pluggy\_caller.py:197: in __call__
+    return self._hookexec(
+PAKDD2027_AUDIT_20261112\env\pakdd2027-repro\Lib\site-packages\pluggy\_manager.py:183: in _hookexec
+    return self._inner_hookexec(hook_name, methods, kwargs, firstresult)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+PAKDD2027_AUDIT_20261112\env\pakdd2027-repro\Lib\site-packages\_pytest\logging.py:843: in pytest_runtest_setup
+    yield
+PAKDD2027_AUDIT_20261112\env\pakdd2027-repro\Lib\site-packages\_pytest\capture.py:895: in pytest_runtest_setup
+    return (yield)
+            ^^^^^
+PAKDD2027_AUDIT_20261112\env\pakdd2027-repro\Lib\site-packages\_pytest\runner.py:165: in pytest_runtest_setup
+    item.session._setupstate.setup(item)
+PAKDD2027_AUDIT_20261112\env\pakdd2027-repro\Lib\site-packages\_pytest\runner.py:523: in setup
+    col.setup()
+PAKDD2027_AUDIT_20261112\env\pakdd2027-repro\Lib\site-packages\_pytest\python.py:1723: in setup
+    self._request._fillfixtures()
+PAKDD2027_AUDIT_20261112\env\pakdd2027-repro\Lib\site-packages\_pytest\fixtures.py:707: in _fillfixtures
+    item.funcargs[argname] = self.getfixturevalue(argname)
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+PAKDD2027_AUDIT_20261112\env\pakdd2027-repro\Lib\site-packages\_pytest\fixtures.py:539: in getfixturevalue
+    fixturedef = self._get_active_fixturedef(argname)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+PAKDD2027_AUDIT_20261112\env\pakdd2027-repro\Lib\site-packages\_pytest\fixtures.py:627: in _get_active_fixturedef
+    fixturedef.execute(request=subrequest)
+PAKDD2027_AUDIT_20261112\env\pakdd2027-repro\Lib\site-packages\_pytest\fixtures.py:1110: in execute
+    result: FixtureValue = ihook.pytest_fixture_setup(
+PAKDD2027_AUDIT_20261112\env\pakdd2027-repro\Lib\site-packages\pluggy\_caller.py:197: in __call__
+    return self._hookexec(
+PAKDD2027_AUDIT_20261112\env\pakdd2027-repro\Lib\site-packages\pluggy\_manager.py:183: in _hookexec
+    return self._inner_hookexec(hook_name, methods, kwargs, firstresult)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+PAKDD2027_AUDIT_20261112\env\pakdd2027-repro\Lib\site-packages\_pytest\setuponly.py:36: in pytest_fixture_setup
+    return (yield)
+            ^^^^^
+PAKDD2027_AUDIT_20261112\env\pakdd2027-repro\Lib\site-packages\_pytest\fixtures.py:1202: in pytest_fixture_setup
+    result = call_fixture_func(fixturefunc, request, kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+PAKDD2027_AUDIT_20261112\env\pakdd2027-repro\Lib\site-packages\_pytest\fixtures.py:908: in call_fixture_func
+    fixture_result = next(generator)
+                     ^^^^^^^^^^^^^^^
+PAKDD2027_AUDIT_20261112\env\pakdd2027-repro\Lib\site-packages\_pytest\tmpdir.py:267: in tmp_path
+    path = _mk_tmp(request, tmp_path_factory)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+PAKDD2027_AUDIT_20261112\env\pakdd2027-repro\Lib\site-packages\_pytest\tmpdir.py:254: in _mk_tmp
+    return factory.mktemp(name, numbered=True)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+PAKDD2027_AUDIT_20261112\env\pakdd2027-repro\Lib\site-packages\_pytest\tmpdir.py:130: in mktemp
+    basename = self._ensure_relative_to_basetemp(basename)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+PAKDD2027_AUDIT_20261112\env\pakdd2027-repro\Lib\site-packages\_pytest\tmpdir.py:111: in _ensure_relative_to_basetemp
+    if (self.getbasetemp() / basename).resolve().parent != self.getbasetemp():
+        ^^^^^^^^^^^^^^^^^^
+PAKDD2027_AUDIT_20261112\env\pakdd2027-repro\Lib\site-packages\_pytest\tmpdir.py:186: in getbasetemp
+    basetemp = make_numbered_dir_with_cleanup(
+PAKDD2027_AUDIT_20261112\env\pakdd2027-repro\Lib\site-packages\_pytest\pathlib.py:407: in make_numbered_dir_with_cleanup
+    raise e
+PAKDD2027_AUDIT_20261112\env\pakdd2027-repro\Lib\site-packages\_pytest\pathlib.py:388: in make_numbered_dir_with_cleanup
+    p = make_numbered_dir(root, prefix, mode)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+PAKDD2027_AUDIT_20261112\env\pakdd2027-repro\Lib\site-packages\_pytest\pathlib.py:229: in make_numbered_dir
+    max_existing = max(map(parse_num, find_suffixes(root, prefix)), default=-1)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+PAKDD2027_AUDIT_20261112\env\pakdd2027-repro\Lib\site-packages\_pytest\pathlib.py:188: in extract_suffixes
+    for entry in iter:
+                 ^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+root = WindowsPath('C:/Users/luong/AppData/Local/Temp/pytest-of-luong')
+prefix = 'pytest-'
+
+    def find_prefixed(root: Path, prefix: str) -&gt; Iterator[os.DirEntry[str]]:
+        """Find all elements in root that begin with the prefix, case-insensitive."""
+        l_prefix = prefix.lower()
+&gt;       for x in os.scandir(root):
+                 ^^^^^^^^^^^^^^^^
+E       PermissionError: [WinError 5] Access is denied: 'C:\\Users\\luong\\AppData\\Local\\Temp\\pytest-of-luong'
+
+PAKDD2027_AUDIT_20261112\env\pakdd2027-repro\Lib\site-packages\_pytest\pathlib.py:176: PermissionError</error></testcase><testcase classname="PAKDD2027_AUDIT_20261112.reproduced_outputs.run1_workspace.legacy_validation.source_reconciliation.tests.test_reconciliation" name="test_frozen_policy_original_inputs_and_historical_comparisons" time="0.017" /><testcase classname="PAKDD2027_AUDIT_20261112.reproduced_outputs.run1_workspace.legacy_validation.source_reconciliation.tests.test_reconciliation" name="test_local_content_hash_census_and_distinct_date_axis" time="0.010" /></testsuite></testsuites>

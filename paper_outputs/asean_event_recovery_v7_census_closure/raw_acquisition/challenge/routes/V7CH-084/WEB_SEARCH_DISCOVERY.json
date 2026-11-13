@@ -1,0 +1,80 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:45:29.697321+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-084",
+  "final_url": "https://www.bing.com/search?format=rss&q=%22%22+%22TPB%22+2025+%28default+OR+merger+OR+fire+OR+suspension+OR+acquisition+OR+sanction+OR+rights+issue%29",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "\"\" \"TPB\" 2025 (default OR merger OR fire OR suspension OR acquisition OR sanction OR rights issue)",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-084/WEB_SEARCH_DISCOVERY.xml",
+  "response_bytes": 5131,
+  "response_sha256": "4a9106ee1d98326422406719abf2ec7023d3713b563e91ab2280fdd6fdb813de",
+  "result_count": 10,
+  "results": [
+    {
+      "description": "Find exclusive offers and the best deals available for you. Embark on a journey of inspiration with IndiGo, where discovery meets the sky. Twenty Years in Twenty Frames - Two decades of IndiGo's remarkable story! Priority check-in and anytime boarding. @Copyright 2026 IndiGo All rights reserved.",
+      "published_at": "CN, 23 thg 8 2026 20:14:00 GMT",
+      "title": "Book Domestic and International Flights at Lowest Airfare",
+      "url": "https://www.goindigo.in/"
+    },
+    {
+      "description": "Find the latest indie Semiconductor, Inc. (INDI) stock quote, history, news and other vital information to help you with your stock trading and investing.",
+      "published_at": "Th 6, 21 thg 8 2026 19:55:00 GMT",
+      "title": "indie Semiconductor, Inc. (INDI) Stock Price, News, Quote & History ...",
+      "url": "https://finance.yahoo.com/quote/INDI/"
+    },
+    {
+      "description": "Book flight tickets online at the lowest airfare at IndiGo. Get cheap flight discounts and deals on domestic flights and international flights at goIndiGo.in website and app.",
+      "published_at": "Th 2, 24 thg 8 2026 04:57:00 GMT",
+      "title": "Flight Booking, Cheap Flights, Flight Ticket Booking at Lowest Airfare ...",
+      "url": "https://www.goindigo.in/flights"
+    },
+    {
+      "description": "A detailed overview of indie Semiconductor, Inc. (INDI) stock, including real-time price, chart, key statistics, news, and more.",
+      "published_at": "CN, 23 thg 8 2026 17:44:00 GMT",
+      "title": "indie Semiconductor (INDI) Stock Price & Overview",
+      "url": "https://stockanalysis.com/stocks/indi/"
+    },
+    {
+      "description": "Get the latest indie Semiconductor, Inc. (INDI) stock news and headlines to help you in your trading and investing decisions.",
+      "published_at": "Th 6, 21 thg 8 2026 19:55:00 GMT",
+      "title": "indie Semiconductor, Inc. (INDI) Latest Stock News & Headlines - Yahoo ...",
+      "url": "https://finance.yahoo.com/quote/INDI/news/"
+    },
+    {
+      "description": "indie is an automotive innovator, developing advanced technologies and solutions to deliver best-in-class automated driver and safety systems and in-cabin experiences\u2014enabling the pursuit of the uncrashable vehicle.",
+      "published_at": "Th 2, 24 thg 8 2026 00:25:00 GMT",
+      "title": "indie - ADAS Innovator",
+      "url": "https://www.indie.inc/"
+    },
+    {
+      "description": "Sri Lankan blogger talking about the end of White Empire and Capitalist AI",
+      "published_at": "CN, 23 thg 8 2026 20:28:00 GMT",
+      "title": "indi.ca",
+      "url": "https://indi.ca/"
+    },
+    {
+      "description": "The Irish Nutrition and Dietetic Institute (INDI) is the professional body for registered dietitians in the Republic of Ireland.",
+      "published_at": "CN, 23 thg 8 2026 09:01:00 GMT",
+      "title": "Welcome to Irish Nutrition & Dietetic Institute (INDI) Website - INDI",
+      "url": "https://www.indi.ie/"
+    },
+    {
+      "description": "Hindustan ([\u0266\u026and\u028a\u02c8sta\u02d0n] \u24d8) is a Middle Persian name for India that became popular by the 13th century, [69] and was used widely since the era of the Mughal Empire.",
+      "published_at": "CN, 23 thg 8 2026 08:18:00 GMT",
+      "title": "India - Wikipedia",
+      "url": "https://en.m.wikipedia.org/wiki/India"
+    },
+    {
+      "description": "Get real-time stock quotes, news, financial details, and analytics for indie Semiconductor Inc from Google Finance.",
+      "published_at": "Th 2, 24 thg 8 2026 04:21:00 GMT",
+      "title": "indie Semiconductor Inc (INDI) Stock Price & News - Google Finance",
+      "url": "https://www.google.com/finance/quote/INDI:NASDAQ"
+    }
+  ],
+  "route": "WEB_SEARCH_DISCOVERY",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

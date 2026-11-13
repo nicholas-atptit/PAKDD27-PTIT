@@ -1,0 +1,883 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:44:59.906318+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-029",
+  "http_status": "NOT_APPLICABLE_LOCAL_FROZEN_SOURCE",
+  "provider": "FROZEN_REPOSITORY_V1_3_AND_V1_6",
+  "query": "security_id=SEC-08863f411d37ca7648da2ade;year=2021",
+  "result_count": 124,
+  "results": [
+    {
+      "description": "",
+      "published_at": "2021-01-22T02:00:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "http://banksnews.gr/%CF%83%CF%80%CE%AF%CF%81%CF%84%CE%B6%CE%B7%CF%82-%CE%B5%CF%80%CE%B9%CF%83%CF%84%CF%81%CE%BF%CF%86%CE%AE-%CF%83%CF%84%CE%BF-1961-%CF%84%CE%BF-%CF%83%CF%87%CE%AD%CE%B4%CE%B9%CE%BF-%CF%87%CF%81%CF%85/"
+    },
+    {
+      "description": "",
+      "published_at": "2021-01-22T02:00:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "http://banksnews.gr/%CF%83%CF%80%CE%AF%CF%81%CF%84%CE%B6%CE%B7%CF%82-%CE%B5%CF%80%CE%B9%CF%83%CF%84%CF%81%CE%BF%CF%86%CE%AE-%CF%83%CF%84%CE%BF-1961-%CF%84%CE%BF-%CF%83%CF%87%CE%AD%CE%B4%CE%B9%CE%BF-%CF%87%CF%81%CF%85/"
+    },
+    {
+      "description": "",
+      "published_at": "2021-01-22T02:00:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "http://banksnews.gr/%CF%83%CF%80%CE%AF%CF%81%CF%84%CE%B6%CE%B7%CF%82-%CE%B5%CF%80%CE%B9%CF%83%CF%84%CF%81%CE%BF%CF%86%CE%AE-%CF%83%CF%84%CE%BF-1961-%CF%84%CE%BF-%CF%83%CF%87%CE%AD%CE%B4%CE%B9%CE%BF-%CF%87%CF%81%CF%85/"
+    },
+    {
+      "description": "",
+      "published_at": "2021-02-16T08:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.midilibre.fr/2021/02/15/insolite-une-mysterieuse-lettre-jetee-a-la-mer-en-1961-decouvertes-par-deux-jeunes-anglais-9374903.php"
+    },
+    {
+      "description": "",
+      "published_at": "2021-02-22T01:30:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.biobiochile.cl/noticias/2012/02/08/estudiante-encuentra-discurso-perdido-de-malcolm-x-de-1961.shtml"
+    },
+    {
+      "description": "",
+      "published_at": "2021-02-22T01:30:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.biobiochile.cl/noticias/2012/02/08/estudiante-encuentra-discurso-perdido-de-malcolm-x-de-1961.shtml"
+    },
+    {
+      "description": "",
+      "published_at": "2021-03-15T00:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://gmauthority.com/blog/2021/03/1961-chevrolet-corvair-rampside-heads-to-auction/"
+    },
+    {
+      "description": "",
+      "published_at": "2021-03-15T00:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://gmauthority.com/blog/2021/03/1961-chevrolet-corvair-rampside-heads-to-auction/"
+    },
+    {
+      "description": "",
+      "published_at": "2021-03-16T00:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.rogerebert.com/reviews/great-movie-west-side-story-1961"
+    },
+    {
+      "description": "",
+      "published_at": "2021-03-16T09:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.rferl.org/a/ukraine-kurenivka-1961-babyn-yar-mudslide-deaths/31151981.html"
+    },
+    {
+      "description": "",
+      "published_at": "2021-03-16T09:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.rferl.org/a/ukraine-kurenivka-1961-babyn-yar-mudslide-deaths/31151981.html"
+    },
+    {
+      "description": "",
+      "published_at": "2021-03-16T09:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.rferl.org/a/ukraine-kurenivka-1961-babyn-yar-mudslide-deaths/31151981.html"
+    },
+    {
+      "description": "",
+      "published_at": "2021-03-16T09:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.rferl.org/a/ukraine-kurenivka-1961-babyn-yar-mudslide-deaths/31151981.html"
+    },
+    {
+      "description": "",
+      "published_at": "2021-03-16T09:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.rferl.org/a/ukraine-kurenivka-1961-babyn-yar-mudslide-deaths/31151981.html"
+    },
+    {
+      "description": "",
+      "published_at": "2021-04-13T13:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.elperiodicodearagon.com/noticias/aragon/nacidos-1946-1947-1948-1959-1960-1961-ya-pueden-pedir-cita-vacunarse-aragon_1464464.html"
+    },
+    {
+      "description": "",
+      "published_at": "2021-04-13T13:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.elperiodicodearagon.com/noticias/aragon/nacidos-1946-1947-1948-1959-1960-1961-ya-pueden-pedir-cita-vacunarse-aragon_1464464.html"
+    },
+    {
+      "description": "",
+      "published_at": "2021-04-30T08:00:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.hiawathaworldonline.com/obituaries/vitt-chris-1961-2021/article_70e3a6e0-5b2d-5c0a-bf4b-eaac1ada4f7e.html"
+    },
+    {
+      "description": "",
+      "published_at": "2021-04-30T08:00:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.hiawathaworldonline.com/obituaries/vitt-chris-1961-2021/article_70e3a6e0-5b2d-5c0a-bf4b-eaac1ada4f7e.html"
+    },
+    {
+      "description": "",
+      "published_at": "2021-04-30T08:00:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.hiawathaworldonline.com/obituaries/vitt-chris-1961-2021/article_70e3a6e0-5b2d-5c0a-bf4b-eaac1ada4f7e.html"
+    },
+    {
+      "description": "",
+      "published_at": "2021-04-30T08:00:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.hiawathaworldonline.com/obituaries/vitt-chris-1961-2021/article_70e3a6e0-5b2d-5c0a-bf4b-eaac1ada4f7e.html"
+    },
+    {
+      "description": "",
+      "published_at": "2021-04-30T08:00:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.hiawathaworldonline.com/obituaries/vitt-chris-1961-2021/article_70e3a6e0-5b2d-5c0a-bf4b-eaac1ada4f7e.html"
+    },
+    {
+      "description": "",
+      "published_at": "2021-04-30T08:00:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.hiawathaworldonline.com/obituaries/vitt-chris-1961-2021/article_70e3a6e0-5b2d-5c0a-bf4b-eaac1ada4f7e.html"
+    },
+    {
+      "description": "",
+      "published_at": "2021-04-30T08:00:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.hiawathaworldonline.com/obituaries/vitt-chris-1961-2021/article_70e3a6e0-5b2d-5c0a-bf4b-eaac1ada4f7e.html"
+    },
+    {
+      "description": "",
+      "published_at": "2021-04-30T08:00:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.hiawathaworldonline.com/obituaries/vitt-chris-1961-2021/article_70e3a6e0-5b2d-5c0a-bf4b-eaac1ada4f7e.html"
+    },
+    {
+      "description": "",
+      "published_at": "2021-05-09T15:00:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.smh.com.au/national/nsw/from-the-archives-1961-letting-natural-light-into-sydney-s-canyons-20210507-p57pwo.html"
+    },
+    {
+      "description": "",
+      "published_at": "2021-05-14T18:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.annistonstar.com/opinion/editorial-a-mothers-day-memory-from-may-14-1961-in-anniston-that-sadly-lives-in/article_08529070-b4b7-11eb-a332-e3eef29b5944.html"
+    },
+    {
+      "description": "",
+      "published_at": "2021-05-14T23:00:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.annistonstar.com/news/anniston/may-14-1961-was-the-beginning-of-a-long-season-of-protest/article_5cbe3a2c-b419-11eb-ad17-333daa3f4d9f.html"
+    },
+    {
+      "description": "",
+      "published_at": "2021-05-14T23:00:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.annistonstar.com/news/anniston/may-14-1961-was-the-beginning-of-a-long-season-of-protest/article_5cbe3a2c-b419-11eb-ad17-333daa3f4d9f.html"
+    },
+    {
+      "description": "",
+      "published_at": "2021-05-14T23:00:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.annistonstar.com/news/anniston/may-14-1961-was-the-beginning-of-a-long-season-of-protest/article_5cbe3a2c-b419-11eb-ad17-333daa3f4d9f.html"
+    },
+    {
+      "description": "",
+      "published_at": "2021-05-14T23:00:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.annistonstar.com/news/anniston/may-14-1961-was-the-beginning-of-a-long-season-of-protest/article_5cbe3a2c-b419-11eb-ad17-333daa3f4d9f.html"
+    },
+    {
+      "description": "",
+      "published_at": "2021-05-14T23:00:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.annistonstar.com/news/anniston/may-14-1961-was-the-beginning-of-a-long-season-of-protest/article_5cbe3a2c-b419-11eb-ad17-333daa3f4d9f.html"
+    },
+    {
+      "description": "",
+      "published_at": "2021-05-18T03:30:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.diariopalentino.es/Noticia/ZD4D1765C-A8C2-9B12-C5B6785493D3545D/202105/6330-vacunas-para-la-poblacion-nacida-en-1959-1960-y-1961"
+    },
+    {
+      "description": "",
+      "published_at": "2021-08-02T21:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "http://archive.macleans.ca/index.php/article/1961/9/9/julie-portrait-of-a-royal-mistress"
+    },
+    {
+      "description": "",
+      "published_at": "2021-08-02T21:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "http://archive.macleans.ca/index.php/article/1961/9/9/julie-portrait-of-a-royal-mistress"
+    },
+    {
+      "description": "",
+      "published_at": "2021-08-02T21:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "http://archive.macleans.ca/index.php/article/1961/9/9/julie-portrait-of-a-royal-mistress"
+    },
+    {
+      "description": "",
+      "published_at": "2021-08-02T21:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "http://archive.macleans.ca/index.php/article/1961/9/9/julie-portrait-of-a-royal-mistress"
+    },
+    {
+      "description": "",
+      "published_at": "2021-08-02T21:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "http://archive.macleans.ca/index.php/article/1961/9/9/julie-portrait-of-a-royal-mistress"
+    },
+    {
+      "description": "",
+      "published_at": "2021-08-02T21:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "http://archive.macleans.ca/index.php/article/1961/9/9/julie-portrait-of-a-royal-mistress"
+    },
+    {
+      "description": "",
+      "published_at": "2021-08-02T21:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "http://archive.macleans.ca/index.php/article/1961/9/9/julie-portrait-of-a-royal-mistress"
+    },
+    {
+      "description": "",
+      "published_at": "2021-08-02T21:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "http://archive.macleans.ca/index.php/article/1961/9/9/julie-portrait-of-a-royal-mistress"
+    },
+    {
+      "description": "",
+      "published_at": "2021-08-02T21:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "http://archive.macleans.ca/index.php/article/1961/9/9/julie-portrait-of-a-royal-mistress"
+    },
+    {
+      "description": "",
+      "published_at": "2021-08-02T21:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "http://archive.macleans.ca/index.php/article/1961/9/9/julie-portrait-of-a-royal-mistress"
+    },
+    {
+      "description": "",
+      "published_at": "2021-08-02T21:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "http://archive.macleans.ca/index.php/article/1961/9/9/julie-portrait-of-a-royal-mistress"
+    },
+    {
+      "description": "",
+      "published_at": "2021-08-02T21:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "http://archive.macleans.ca/index.php/article/1961/9/9/julie-portrait-of-a-royal-mistress"
+    },
+    {
+      "description": "",
+      "published_at": "2021-08-02T21:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "http://archive.macleans.ca/index.php/article/1961/9/9/julie-portrait-of-a-royal-mistress"
+    },
+    {
+      "description": "",
+      "published_at": "2021-08-02T21:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "http://archive.macleans.ca/index.php/article/1961/9/9/julie-portrait-of-a-royal-mistress"
+    },
+    {
+      "description": "",
+      "published_at": "2021-08-02T21:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.hometheaterforum.com/back-street-1961-blu-ray-review/"
+    },
+    {
+      "description": "",
+      "published_at": "2021-08-02T21:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "http://archive.macleans.ca/index.php/article/1961/9/9/julie-portrait-of-a-royal-mistress"
+    },
+    {
+      "description": "",
+      "published_at": "2021-08-02T21:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "http://archive.macleans.ca/index.php/article/1961/9/9/julie-portrait-of-a-royal-mistress"
+    },
+    {
+      "description": "",
+      "published_at": "2021-08-02T21:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "http://archive.macleans.ca/index.php/article/1961/9/9/julie-portrait-of-a-royal-mistress"
+    },
+    {
+      "description": "",
+      "published_at": "2021-08-02T21:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "http://archive.macleans.ca/index.php/article/1961/9/9/julie-portrait-of-a-royal-mistress"
+    },
+    {
+      "description": "",
+      "published_at": "2021-08-02T21:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "http://archive.macleans.ca/index.php/article/1961/9/9/julie-portrait-of-a-royal-mistress"
+    },
+    {
+      "description": "",
+      "published_at": "2021-08-02T21:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "http://archive.macleans.ca/index.php/article/1961/9/9/julie-portrait-of-a-royal-mistress"
+    },
+    {
+      "description": "",
+      "published_at": "2021-08-02T21:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "http://archive.macleans.ca/index.php/article/1961/9/9/julie-portrait-of-a-royal-mistress"
+    },
+    {
+      "description": "",
+      "published_at": "2021-08-02T21:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "http://archive.macleans.ca/index.php/article/1961/9/9/julie-portrait-of-a-royal-mistress"
+    },
+    {
+      "description": "",
+      "published_at": "2021-08-02T21:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "http://archive.macleans.ca/index.php/article/1961/9/9/julie-portrait-of-a-royal-mistress"
+    },
+    {
+      "description": "",
+      "published_at": "2021-08-02T21:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "http://archive.macleans.ca/index.php/article/1961/9/9/julie-portrait-of-a-royal-mistress"
+    },
+    {
+      "description": "",
+      "published_at": "2021-08-02T21:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "http://archive.macleans.ca/index.php/article/1961/9/9/julie-portrait-of-a-royal-mistress"
+    },
+    {
+      "description": "",
+      "published_at": "2021-08-02T21:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "http://archive.macleans.ca/index.php/article/1961/9/9/julie-portrait-of-a-royal-mistress"
+    },
+    {
+      "description": "",
+      "published_at": "2021-08-02T21:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "http://archive.macleans.ca/index.php/article/1961/9/9/julie-portrait-of-a-royal-mistress"
+    },
+    {
+      "description": "",
+      "published_at": "2021-08-02T21:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "http://archive.macleans.ca/index.php/article/1961/9/9/julie-portrait-of-a-royal-mistress"
+    },
+    {
+      "description": "",
+      "published_at": "2021-08-02T21:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "http://archive.macleans.ca/index.php/article/1961/9/9/julie-portrait-of-a-royal-mistress"
+    },
+    {
+      "description": "",
+      "published_at": "2021-08-02T21:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "http://archive.macleans.ca/index.php/article/1961/9/9/julie-portrait-of-a-royal-mistress"
+    },
+    {
+      "description": "",
+      "published_at": "2021-08-02T21:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "http://archive.macleans.ca/index.php/article/1961/9/9/julie-portrait-of-a-royal-mistress"
+    },
+    {
+      "description": "",
+      "published_at": "2021-08-02T21:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "http://archive.macleans.ca/index.php/article/1961/9/9/julie-portrait-of-a-royal-mistress"
+    },
+    {
+      "description": "",
+      "published_at": "2021-08-02T21:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "http://archive.macleans.ca/index.php/article/1961/9/9/julie-portrait-of-a-royal-mistress"
+    },
+    {
+      "description": "",
+      "published_at": "2021-08-02T21:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "http://archive.macleans.ca/index.php/article/1961/9/9/julie-portrait-of-a-royal-mistress"
+    },
+    {
+      "description": "",
+      "published_at": "2021-08-02T21:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "http://archive.macleans.ca/index.php/article/1961/9/9/julie-portrait-of-a-royal-mistress"
+    },
+    {
+      "description": "",
+      "published_at": "2021-08-02T21:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "http://archive.macleans.ca/index.php/article/1961/9/9/julie-portrait-of-a-royal-mistress"
+    },
+    {
+      "description": "",
+      "published_at": "2021-08-02T21:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "http://archive.macleans.ca/index.php/article/1961/9/9/julie-portrait-of-a-royal-mistress"
+    },
+    {
+      "description": "",
+      "published_at": "2021-08-02T21:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "http://archive.macleans.ca/index.php/article/1961/9/9/julie-portrait-of-a-royal-mistress"
+    },
+    {
+      "description": "",
+      "published_at": "2021-08-02T21:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "http://archive.macleans.ca/index.php/article/1961/9/9/julie-portrait-of-a-royal-mistress"
+    },
+    {
+      "description": "",
+      "published_at": "2021-08-02T21:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "http://archive.macleans.ca/index.php/article/1961/9/9/julie-portrait-of-a-royal-mistress"
+    },
+    {
+      "description": "",
+      "published_at": "2021-08-02T21:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "http://archive.macleans.ca/index.php/article/1961/9/9/julie-portrait-of-a-royal-mistress"
+    },
+    {
+      "description": "",
+      "published_at": "2021-08-02T21:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "http://archive.macleans.ca/index.php/article/1961/9/9/julie-portrait-of-a-royal-mistress"
+    },
+    {
+      "description": "",
+      "published_at": "2021-08-02T21:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "http://archive.macleans.ca/index.php/article/1961/9/9/julie-portrait-of-a-royal-mistress"
+    },
+    {
+      "description": "",
+      "published_at": "2021-08-02T21:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "http://archive.macleans.ca/index.php/article/1961/9/9/julie-portrait-of-a-royal-mistress"
+    },
+    {
+      "description": "",
+      "published_at": "2021-08-02T21:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "http://archive.macleans.ca/index.php/article/1961/9/9/julie-portrait-of-a-royal-mistress"
+    },
+    {
+      "description": "",
+      "published_at": "2021-08-02T21:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "http://archive.macleans.ca/index.php/article/1961/9/9/julie-portrait-of-a-royal-mistress"
+    },
+    {
+      "description": "",
+      "published_at": "2021-08-02T21:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "http://archive.macleans.ca/index.php/article/1961/9/9/julie-portrait-of-a-royal-mistress"
+    },
+    {
+      "description": "",
+      "published_at": "2021-08-02T21:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "http://archive.macleans.ca/index.php/article/1961/9/9/julie-portrait-of-a-royal-mistress"
+    },
+    {
+      "description": "",
+      "published_at": "2021-08-02T21:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "http://archive.macleans.ca/index.php/article/1961/9/9/julie-portrait-of-a-royal-mistress"
+    },
+    {
+      "description": "",
+      "published_at": "2021-08-02T21:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "http://archive.macleans.ca/index.php/article/1961/9/9/julie-portrait-of-a-royal-mistress"
+    },
+    {
+      "description": "",
+      "published_at": "2021-08-02T21:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "http://archive.macleans.ca/index.php/article/1961/9/9/julie-portrait-of-a-royal-mistress"
+    },
+    {
+      "description": "",
+      "published_at": "2021-08-02T21:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "http://archive.macleans.ca/index.php/article/1961/9/9/julie-portrait-of-a-royal-mistress"
+    },
+    {
+      "description": "",
+      "published_at": "2021-08-02T21:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "http://archive.macleans.ca/index.php/article/1961/9/9/julie-portrait-of-a-royal-mistress"
+    },
+    {
+      "description": "",
+      "published_at": "2021-08-02T21:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "http://archive.macleans.ca/index.php/article/1961/9/9/julie-portrait-of-a-royal-mistress"
+    },
+    {
+      "description": "",
+      "published_at": "2021-08-02T21:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "http://archive.macleans.ca/index.php/article/1961/9/9/julie-portrait-of-a-royal-mistress"
+    },
+    {
+      "description": "",
+      "published_at": "2021-08-02T21:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "http://archive.macleans.ca/index.php/article/1961/9/9/julie-portrait-of-a-royal-mistress"
+    },
+    {
+      "description": "",
+      "published_at": "2021-08-02T21:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "http://archive.macleans.ca/index.php/article/1961/9/9/julie-portrait-of-a-royal-mistress"
+    },
+    {
+      "description": "",
+      "published_at": "2021-08-02T21:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "http://archive.macleans.ca/index.php/article/1961/9/9/julie-portrait-of-a-royal-mistress"
+    },
+    {
+      "description": "",
+      "published_at": "2021-08-02T21:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "http://archive.macleans.ca/index.php/article/1961/9/9/julie-portrait-of-a-royal-mistress"
+    },
+    {
+      "description": "",
+      "published_at": "2021-08-02T21:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "http://archive.macleans.ca/index.php/article/1961/9/9/julie-portrait-of-a-royal-mistress"
+    },
+    {
+      "description": "",
+      "published_at": "2021-08-02T21:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "http://archive.macleans.ca/index.php/article/1961/9/9/julie-portrait-of-a-royal-mistress"
+    },
+    {
+      "description": "",
+      "published_at": "2021-08-02T21:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "http://archive.macleans.ca/index.php/article/1961/9/9/julie-portrait-of-a-royal-mistress"
+    },
+    {
+      "description": "",
+      "published_at": "2021-08-02T21:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "http://archive.macleans.ca/index.php/article/1961/9/9/julie-portrait-of-a-royal-mistress"
+    },
+    {
+      "description": "",
+      "published_at": "2021-08-02T21:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "http://archive.macleans.ca/index.php/article/1961/9/9/julie-portrait-of-a-royal-mistress"
+    },
+    {
+      "description": "",
+      "published_at": "2021-08-02T21:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "http://archive.macleans.ca/index.php/article/1961/9/9/julie-portrait-of-a-royal-mistress"
+    },
+    {
+      "description": "",
+      "published_at": "2021-08-02T21:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "http://archive.macleans.ca/index.php/article/1961/9/9/julie-portrait-of-a-royal-mistress"
+    },
+    {
+      "description": "",
+      "published_at": "2021-08-02T21:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "http://archive.macleans.ca/index.php/article/1961/9/9/julie-portrait-of-a-royal-mistress"
+    },
+    {
+      "description": "",
+      "published_at": "2021-08-02T21:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "http://archive.macleans.ca/index.php/article/1961/9/9/julie-portrait-of-a-royal-mistress"
+    },
+    {
+      "description": "",
+      "published_at": "2021-08-02T21:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "http://archive.macleans.ca/index.php/article/1961/9/9/julie-portrait-of-a-royal-mistress"
+    },
+    {
+      "description": "",
+      "published_at": "2021-08-02T21:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "http://archive.macleans.ca/index.php/article/1961/9/9/julie-portrait-of-a-royal-mistress"
+    },
+    {
+      "description": "",
+      "published_at": "2021-08-02T21:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "http://archive.macleans.ca/index.php/article/1961/9/9/julie-portrait-of-a-royal-mistress"
+    },
+    {
+      "description": "",
+      "published_at": "2021-08-02T21:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "http://archive.macleans.ca/index.php/article/1961/9/9/julie-portrait-of-a-royal-mistress"
+    },
+    {
+      "description": "",
+      "published_at": "2021-08-02T21:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "http://archive.macleans.ca/index.php/article/1961/9/9/julie-portrait-of-a-royal-mistress"
+    },
+    {
+      "description": "",
+      "published_at": "2021-08-02T21:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "http://archive.macleans.ca/index.php/article/1961/9/9/julie-portrait-of-a-royal-mistress"
+    },
+    {
+      "description": "",
+      "published_at": "2021-08-02T21:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "http://archive.macleans.ca/index.php/article/1961/9/9/julie-portrait-of-a-royal-mistress"
+    },
+    {
+      "description": "",
+      "published_at": "2021-08-02T21:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "http://archive.macleans.ca/index.php/article/1961/9/9/julie-portrait-of-a-royal-mistress"
+    },
+    {
+      "description": "",
+      "published_at": "2021-08-02T21:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "http://archive.macleans.ca/index.php/article/1961/9/9/julie-portrait-of-a-royal-mistress"
+    },
+    {
+      "description": "",
+      "published_at": "2021-08-02T21:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.hometheaterforum.com/back-street-1961-blu-ray-review/"
+    },
+    {
+      "description": "",
+      "published_at": "2021-08-02T21:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "http://archive.macleans.ca/index.php/article/1961/9/9/julie-portrait-of-a-royal-mistress"
+    },
+    {
+      "description": "",
+      "published_at": "2021-08-02T21:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "http://archive.macleans.ca/index.php/article/1961/9/9/julie-portrait-of-a-royal-mistress"
+    },
+    {
+      "description": "",
+      "published_at": "2021-09-23T23:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "http://www.msn.com/en-us/news/us/they-tried-to-eat-at-a-whites-only-lunch-counter-in-1961-they-were-sentenced-to-a-chain-gang/ar-AAOG2Jm"
+    },
+    {
+      "description": "",
+      "published_at": "2021-09-23T23:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "http://www.msn.com/en-us/news/us/they-tried-to-eat-at-a-whites-only-lunch-counter-in-1961-they-were-sentenced-to-a-chain-gang/ar-AAOG2Jm"
+    },
+    {
+      "description": "",
+      "published_at": "2021-09-23T23:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "http://www.msn.com/en-us/news/us/they-tried-to-eat-at-a-whites-only-lunch-counter-in-1961-they-were-sentenced-to-a-chain-gang/ar-AAOG2Jm"
+    },
+    {
+      "description": "",
+      "published_at": "2021-09-23T23:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "http://www.msn.com/en-us/news/us/they-tried-to-eat-at-a-whites-only-lunch-counter-in-1961-they-were-sentenced-to-a-chain-gang/ar-AAOG2Jm"
+    },
+    {
+      "description": "",
+      "published_at": "2021-09-23T23:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "http://www.msn.com/en-us/news/us/they-tried-to-eat-at-a-whites-only-lunch-counter-in-1961-they-were-sentenced-to-a-chain-gang/ar-AAOG2Jm"
+    },
+    {
+      "description": "",
+      "published_at": "2021-10-12T11:30:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.rfi.fr/fr/europe/20211012-1961-2021-les-non-align%C3%A9s-se-r%C3%A9unissent-pour-leurs-60-ans-%C3%A0-belgrade"
+    },
+    {
+      "description": "",
+      "published_at": "2021-10-12T11:30:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.rfi.fr/fr/europe/20211012-1961-2021-les-non-align%C3%A9s-se-r%C3%A9unissent-pour-leurs-60-ans-%C3%A0-belgrade"
+    },
+    {
+      "description": "",
+      "published_at": "2021-10-12T11:30:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.rfi.fr/fr/europe/20211012-1961-2021-les-non-align%C3%A9s-se-r%C3%A9unissent-pour-leurs-60-ans-%C3%A0-belgrade"
+    },
+    {
+      "description": "",
+      "published_at": "2021-10-12T15:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.leprogres.fr/societe/2021/10/12/hommage-aux-victimes-du-17-octobre-1961"
+    },
+    {
+      "description": "",
+      "published_at": "2021-11-09T11:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.flickeringmyth.com/2021/11/4k-ultra-hd-review-the-guns-of-navarone-1961/"
+    },
+    {
+      "description": "",
+      "published_at": "2021-11-09T11:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.flickeringmyth.com/2021/11/4k-ultra-hd-review-the-guns-of-navarone-1961/"
+    }
+  ],
+  "route": "REPUTABLE_FINANCIAL_NEWS_ARCHIVE",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

@@ -1,0 +1,9 @@
+historical_artifact,current_a1_artifact,status,reason
+OPEN_RECALL_SEARCH_LOG_V9.csv,RECALL_A1_EXECUTION_STATUS_V9.csv,HISTORICAL_NONCURRENT_DO_NOT_USE_FOR_AI_C_D_PACKETS,Historical completion/evaluability was not frozen from the supplied AI C/D plans.
+POSITIVE_CONTROL_SEARCH_LOG_V9.csv,RECALL_A1_EXECUTION_STATUS_V9.csv,HISTORICAL_NONCURRENT_DO_NOT_USE_FOR_AI_C_D_PACKETS,Historical completion/evaluability was not frozen from the supplied AI C/D plans.
+OPEN_RECALL_RESULTS_V9.csv,OPEN_RECALL_RESULTS_A1_V9.csv,HISTORICAL_NONCURRENT_DO_NOT_USE_FOR_AI_C_D_PACKETS,Historical completion/evaluability was not frozen from the supplied AI C/D plans.
+POSITIVE_CONTROL_RESULTS_V9.csv,POSITIVE_CONTROL_RESULTS_A1_V9.csv,HISTORICAL_NONCURRENT_DO_NOT_USE_FOR_AI_C_D_PACKETS,Historical completion/evaluability was not frozen from the supplied AI C/D plans.
+RECALL_EXACT_BOUNDS_V9.csv,RECALL_A1_SENSITIVITY_V9.csv,HISTORICAL_NONCURRENT_DO_NOT_USE_FOR_AI_C_D_PACKETS,Historical completion/evaluability was not frozen from the supplied AI C/D plans.
+RECALL_SENSITIVITY_V9.csv,RECALL_A1_SENSITIVITY_V9.csv,HISTORICAL_NONCURRENT_DO_NOT_USE_FOR_AI_C_D_PACKETS,Historical completion/evaluability was not frozen from the supplied AI C/D plans.
+RECALL_VALIDATION_REPORT_V9.md,RECALL_A1_VALIDATION_REPORT_V9.md,HISTORICAL_NONCURRENT_DO_NOT_USE_FOR_AI_C_D_PACKETS,Historical completion/evaluability was not frozen from the supplied AI C/D plans.
+campaign_execution/CAMPAIGN3_SCORING_COMPLETE_V9.json,RECALL_A1_EXECUTION_STATUS_V9.csv,HISTORICAL_NONCURRENT_DO_NOT_USE_FOR_AI_C_D_PACKETS,Historical completion/evaluability was not frozen from the supplied AI C/D plans.

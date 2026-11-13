@@ -1,0 +1,10 @@
+field,legacy_present_share,new_VN_present_share,expected_type,actual_type,encoding,normalization,mapping_function,parity_pass
+title,1.0,1.0,string,string,UTF-8,TRIM;PRESERVE_UNICODE,repaired_adapter:title_to_headline_or_description,True
+document_text,0.0,0.0,optional string,not extracted in either frozen V7 or A3,NOT_APPLICABLE,NONE,NO_DOCUMENT_TEXT_HANDOFF,True
+document_type,0.0,0.9973982531128043,optional string,attachment file type retained outside frozen classifier,UTF-8 metadata,LOWERCASE_MIME_TYPE,document_index_provenance_only,True
+issuer/security identity,1.0,1.0,stable security_id string,stable security_id string,ASCII identifier,UNCHANGED,carry_through_security_id,True
+publication timestamp,1.0,1.0,UTC ISO-8601 string,UTC ISO-8601 string,ASCII timestamp,UTC_PRESERVED,carry_through_pit_timestamp_utc,True
+source authority,1.0,1.0,source authority string,HOSE official source string,UTF-8,UNCHANGED,carry_through_source,True
+attachment/full-document provenance,1.0,1.0,source/hash provenance string,attachment hash list; no extracted text lineage,ASCII SHA-256 metadata,PRESERVE_CAPTURED_HASH_LIST,carry_through_attachment_provenance,True
+event metadata,1.0,0.9988230192653162,source category string,Vietnamese HOSE feed category; 19 unavailable,UTF-8,TRIM;NO_TAXONOMY_INFERENCE,repaired_adapter:preserve_source_category,False
+semantic language support,1.0,0.0,language covered by frozen lexical rules,Vietnamese text supplied to English-only frozen V7 rules,UTF-8_VALID,NO_TRANSLATION_PER_FREEZE,none_available_without_semantic_change,False

@@ -1,0 +1,62 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:45:08.721776+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-045",
+  "final_url": "https://www.bing.com/search?format=rss&q=site%3Asc.com.my+%22%22+OR+%227106%22+2025",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "site:sc.com.my \"\" OR \"7106\" 2025",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-045/REGULATOR_ARCHIVE.xml",
+  "response_bytes": 4896,
+  "response_sha256": "981053c3ef1b249dad0e4c7d85b433a9bf942139aa54e90b20910916c3d8ff67",
+  "result_count": 7,
+  "results": [
+    {
+      "description": "Summary of Lessons Learned in Adjacent Industry: Common existing defense mechanisms (e.g., signing, fortification, and intrusion detection) and vulnerabilities are noted in the body of the report as are potential defenses for secure vehicle firmware updates.",
+      "published_at": "Th 7, 25 thg 7 2026 03:45:00 GMT",
+      "title": "Cybersecurity of Firmware Updates - NHTSA",
+      "url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/documents/cybersecurity_of_firmware_updates_oct2020.pdf"
+    },
+    {
+      "description": "Identify, define, and catalog publicly disclosed cybersecurity vulnerabilities. There are currently over 363,000 CVE Records accessible via Download or Keyword Search above.",
+      "published_at": "Th 2, 24 thg 8 2026 04:14:00 GMT",
+      "title": "CVE: Common Vulnerabilities and Exposures",
+      "url": "https://www.cve.org/"
+    },
+    {
+      "description": "Therefore, we propose FirmUpdate in this paper, an automated static firmware update vulnerability detection approach, which could recover the entire firmware update process and detect vulnerabilities in each phase of the firmware update process. FirmUpdate first constructs UG (Update Graph) to abstract the firmware update process into flow chat.",
+      "published_at": "Th 6, 21 thg 8 2026 10:29:00 GMT",
+      "title": "FirmUpdate: Automated multi-phase static analysis for ...",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0167404825004249"
+    },
+    {
+      "description": "Explore the latest news, real-world incidents, expert analysis, and trends in Firmware Security \u2014 only on The Hacker News, the leading cybersecurity and IT news platform.",
+      "published_at": "CN, 23 thg 8 2026 04:58:00 GMT",
+      "title": "Firmware Security \u2014 Latest News, Reports & Analysis | The ...",
+      "url": "https://thehackernews.com/search/label/Firmware%20Security"
+    },
+    {
+      "description": "Common Weakness Enumeration A community-developed list of SW & HW weaknesses that can become vulnerabilities",
+      "published_at": "CN, 23 thg 8 2026 22:30:00 GMT",
+      "title": "CWE - Common Weakness Enumeration",
+      "url": "https://cwe.mitre.org/"
+    },
+    {
+      "description": "Vulnerability Reports Your organization needs continuous access to devices' vulnerable information so that review and decision-making can be improved and any outside threats can be avoided. Vulnerability reports in Network Configuration Manager serve this purpose by presenting comprehensive data about the devices' firmware vulnerability status. This report provides various levels of vulnerability data within your network, helping you understand where the faults are and what needs to be ...",
+      "published_at": "Th 3, 18 thg 8 2026 18:25:00 GMT",
+      "title": "Network Vulnerability Report - ManageEngine",
+      "url": "https://www.manageengine.com/network-configuration-manager/vulnerability-reports.html"
+    },
+    {
+      "description": "Firmware security is a critical concern in the Internet of Things (IoT) ecosystem, where the unavailability of source code means that more effort has to go into vulnerability detection, as vulnerabilities in device firmware can lead to severe security breaches. This research presents an innovative pipeline which integrates advanced tools like EMBA and Ghidra with a prompt-based Large Language Model (LLM) to enhance firmware vulnerability detection especially in dealing with black-box type of ...",
+      "published_at": "Th 5, 20 thg 8 2026 07:17:00 GMT",
+      "title": "Automated IoT Firmware Vulnerability Detection Using Large ...",
+      "url": "https://www.preprints.org/manuscript/202510.0166"
+    }
+  ],
+  "route": "REGULATOR_ARCHIVE",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

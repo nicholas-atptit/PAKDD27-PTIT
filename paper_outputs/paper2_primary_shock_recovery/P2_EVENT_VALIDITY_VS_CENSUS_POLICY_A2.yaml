@@ -1,0 +1,12 @@
+schema: ASEAN_PAPER2_EVENT_VALIDITY_VS_CENSUS_POLICY_A2_1.0
+event_validity: an observed authoritative PIT disclosure event is real, correctly
+  timed, correctly referenced, and price-supported
+event_universe_completeness: whether the containing security-year cell has been completely
+  enumerated
+distinction: an incompletely enumerated cell can still contain fully valid observed
+  events; completeness governs universe selection quality, not the existence of an
+  observed event
+row_level_terminal_requirement_removed: true
+census_remains_global_gate_with_ceil_80_per_market_and_overall: true
+nonterminal_cell_never_becomes_complete_no_event_without_complete_enumeration: true
+valid_only_as_pre_outcome_amendment: true

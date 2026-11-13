@@ -1,0 +1,80 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:45:16.481386+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-057",
+  "final_url": "https://www.bing.com/search?format=rss&q=site%3Aweb.archive.org+%22%22+%22TLI%22+2023",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "site:web.archive.org \"\" \"TLI\" 2023",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-057/LEGITIMATE_HISTORICAL_WEB_ARCHIVE.xml",
+  "response_bytes": 6139,
+  "response_sha256": "a82ef792b11f1968be008b95fd46d5dc20371c2d0386f22d5e32cf2cbbe53574",
+  "result_count": 10,
+  "results": [
+    {
+      "description": "Das Hauptziel von YAFU ist, Fehler im aktuellen BOINC-Servercode zu finden. Um dabei auch Arbeit zu verrichten, werden 80- bis 110-stellige Zahlen faktorisiert. noch ...",
+      "published_at": "Th 6, 21 thg 8 2026 22:32:00 GMT",
+      "title": "YAFU \u2013 SETI.Germany Wiki",
+      "url": "https://www.seti-germany.de/wiki/YAFU"
+    },
+    {
+      "description": "Home Forum Factoring Projects YAFU If this is your first visit, be sure to check out the FAQ by clicking the link above. You may have to register before you can post: click the register link above to proceed. To start viewing messages, select the forum that you want to visit from the selection below.",
+      "published_at": "Th 7, 22 thg 8 2026 10:07:00 GMT",
+      "title": "YAFU - mersenneforum.org",
+      "url": "https://www.mersenneforum.org/node/58"
+    },
+    {
+      "description": "YAFU *ich find den alten YAFU Threat nicht mehr* Moin, ich hab YAFU weiterhin auf dem Radar und ein Quad da geparkt. Die SUSA ist relativ ruhig, aber ab und zu haut da einer gerne mal 10k mehr als wir pro Tag raus (nicht Mumps, der scheint kein Taschengeld mehr zu haben). Hat wer noch ein paar Kerne als zus\u00e4tzlichen Puffer frei?",
+      "published_at": "CN, 09 thg 8 2026 23:22:00 GMT",
+      "title": "YAFU",
+      "url": "https://www.seti-germany.de/forum/threads/6571-YAFU"
+    },
+    {
+      "description": "I am a layman in regards to the math behind RSA (and in general, relatively), and my goal is to bruteforce a large quantity of 512-bit RSA keys. Having searched around, I see that msieve, yafu, and...",
+      "published_at": "CN, 23 thg 8 2026 13:26:00 GMT",
+      "title": "Msieve & Yafu - RSA Exponents and bruteforcing",
+      "url": "https://crypto.stackexchange.com/questions/76369/msieve-yafu-rsa-exponents-and-bruteforcing"
+    },
+    {
+      "description": "I have a number that consists of 102 digits and I need to factor it. I ran it in alpertrom.com.ar, but it'll take up to 40 hours if I counted all right. Is there any way to make it by hand (stupid",
+      "published_at": "Th 6, 21 thg 8 2026 06:05:00 GMT",
+      "title": "rsa - Prime factorization (102 digits) - Cryptography Stack ...",
+      "url": "https://crypto.stackexchange.com/questions/89560/prime-factorization-102-digits"
+    },
+    {
+      "description": "vBulletin Forums If this is your first visit, be sure to check out the FAQ by clicking the link above. You may have to register before you can post: click the register link above to proceed. To start viewing messages, select the forum that you want to visit from the selection below. If you already have an account but it doesn't work, please contact us with the details using the contact link at ...",
+      "published_at": "Th 2, 24 thg 8 2026 00:39:00 GMT",
+      "title": "Forums - mersenneforum.org",
+      "url": "https://www.mersenneforum.org/"
+    },
+    {
+      "description": "From 26 October to 2 November the YAFU server to be offline. Auszeit bei Yafu vom 26. Oktober bis 02. November Sysadm@Nbg dieser Account hat den Level EOL erreicht Ex-Hoster von Booster#13 h3px Profil Beitr\u00e4ge anzeigen Private Nachricht Blog anzeigen Homepage besuchen Artikel anzeigen Titel BOINC Maniac Bewertung Registriert am 28.01.2008 Ort ...",
+      "published_at": "Th 2, 20 thg 7 2026 22:13:00 GMT",
+      "title": "Projekt YAFU - Seite 2",
+      "url": "https://www.seti-germany.de/forum/threads/5726-Projekt-YAFU/page2"
+    },
+    {
+      "description": "Wenn dies Ihr erster Besuch hier ist, lesen Sie bitte zuerst die Hilfe - H\u00e4ufig gestellte Fragen durch. Sie m\u00fcssen sich vermutlich registrieren, bevor Sie Beitr\u00e4ge verfassen k\u00f6nnen. Klicken Sie oben auf 'Registrieren', um den Registrierungsprozess zu starten. Sie k\u00f6nnen auch jetzt schon Beitr\u00e4ge lesen. Suchen Sie sich einfach das Forum aus, das Sie am meisten interessiert. Ergebnis 1 bis ...",
+      "published_at": "CN, 09 thg 8 2026 01:11:00 GMT",
+      "title": "Thema: Projekt YAFU",
+      "url": "https://www.seti-germany.de/forum/threads/5726-Projekt-YAFU"
+    },
+    {
+      "description": "Bei YAFU gibt es allerdings aufgrund der doch h\u00e4ufiger scheinbar h\u00e4ngen bleibender WUs in der Linus Version einen markanten Vorteil: In factor.log wird f\u00fcr das Sieving folgendes geschrieben:",
+      "published_at": "Th 2, 03 thg 8 2026 23:51:00 GMT",
+      "title": "Projekt YAFU - Seite 8",
+      "url": "https://www.seti-germany.de/forum/threads/5726-Projekt-YAFU/page8"
+    },
+    {
+      "description": "Mit einem Wechsel der L\u00e4nge sollte das nichts zu tun haben, es werden ja auch immer mal wieder noch k\u00fcrzere verteilt. Au\u00dferdem sind noch mehrere tausend C109 \u00fcbrig, etwa halb so viele, wie in der Datenbank standen, bevor sich das BOINC-Projekt YAFU darauf st\u00fcrzte. Gru\u00df Patrick",
+      "published_at": "Th 5, 25 thg 6 2026 21:38:00 GMT",
+      "title": "Projekt YAFU - Seite 3",
+      "url": "https://www.seti-germany.de/forum/threads/5726-Projekt-YAFU/page3"
+    }
+  ],
+  "route": "LEGITIMATE_HISTORICAL_WEB_ARCHIVE",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

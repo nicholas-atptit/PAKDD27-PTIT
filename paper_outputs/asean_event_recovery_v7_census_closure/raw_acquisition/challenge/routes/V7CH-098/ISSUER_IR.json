@@ -1,0 +1,80 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:45:34.013179+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-098",
+  "final_url": "https://www.bing.com/search?format=rss&q=%22%22+%22SSI%22+2026+investor+relations+announcement",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "\"\" \"SSI\" 2026 investor relations announcement",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-098/ISSUER_IR.xml",
+  "response_bytes": 5849,
+  "response_sha256": "20340fada2b37fbdb41dd52a9d5b66440922804f83b1ebd00d2da8f1b0c56c99",
+  "result_count": 10,
+  "results": [
+    {
+      "description": "B\u1ea3ng gi\u00e1 ch\u1ee9ng kho\u00e1n tr\u1ef1c tuy\u1ebfn SSI, c\u1eadp nh\u1eadt b\u1ea3ng gi\u00e1 HOSE, b\u1ea3ng gi\u00e1 HNX, b\u1ea3ng gi\u00e1 UPCOM. Giao d\u1ecbch tho\u1ea3 thu\u1eadn HOSE, giao d\u1ecbch tho\u1ea3 thu\u1eadn HNX, th\u00f4ng tin ch\u00ednh x\u00e1c, c\u1eadp nh\u1eadt li\u00ean t\u1ee5c",
+      "published_at": "Th 2, 24 thg 8 2026 03:16:00 GMT",
+      "title": "B\u1ea3ng gi\u00e1 - SSI iBoard",
+      "url": "https://iboard.ssi.com.vn/"
+    },
+    {
+      "description": "C\u00f4ng ty CP ch\u1ee9ng kho\u00e1n SSI ch\u1ebf t\u00e0i ch\u00ednh h\u00e0ng \u0111\u1ea7u Vi\u1ec7t Nam, ho\u1ea1t \u0111\u1ed9ng tr\u00ean c\u00e1c l\u0129nh v\u1ef1c ch\u00ednh: DVCk - KHCN, DVCK - KHTC, Qu\u1ea3n l\u00fd Qu\u1ef9, Ng\u00e2n h\u00e0ng \u0111\u1ea7u t\u01b0, Ngu\u1ed3n v\u1ed1n v\u00e0 Kinh doanh t\u00e0i ch\u00ednh.",
+      "published_at": "Th 2, 24 thg 8 2026 03:31:00 GMT",
+      "title": "C\u00f4ng ty c\u1ed5 ph\u1ea7n ch\u1ee9ng kho\u00e1n SSI",
+      "url": "https://www.ssi.com.vn/"
+    },
+    {
+      "description": "B\u1eb1ng ti\u1ec1m l\u1ef1c t\u00e0i ch\u00ednh v\u1eefng m\u1ea1nh, ho\u1ea1t \u0111\u1ed9ng qu\u1ea3n tr\u1ecb doanh nghi\u1ec7p theo ti\u00eau chu\u1ea9n qu\u1ed1c t\u1ebf, \u0111\u1ed9i ng\u0169 nh\u00e2n s\u1ef1 h\u00f9ng h\u1eadu v\u00e0 chuy\u00ean nghi\u1ec7p, SSI lu\u00f4n cung c\u1ea5p cho kh\u00e1ch h\u00e0ng nh\u1eefng s\u1ea3n ph\u1ea9m, d\u1ecbch v\u1ee5 v\u01b0\u1ee3t tr\u1ed9i v\u00e0 to\u00e0n di\u1ec7n, \u0111\u1ea3m b\u1ea3o t\u1ed1i \u0111a l\u1ee3i \u00edch c\u1ed5 \u0111\u00f4ng.",
+      "published_at": "Th 2, 24 thg 8 2026 03:38:00 GMT",
+      "title": "CTCP Ch\u1ee9ng kho\u00e1n SSI - VietstockFinance",
+      "url": "https://finance.vietstock.vn/SSI-ctcp-chung-khoan-ssi.htm"
+    },
+    {
+      "description": "B\u1ea3ng gi\u00e1 ch\u1ee9ng kho\u00e1n tr\u1ef1c tuy\u1ebfn SSI, c\u1eadp nh\u1eadt b\u1ea3ng gi\u00e1 HOSE, b\u1ea3ng gi\u00e1 HNX, b\u1ea3ng gi\u00e1 UPCOM. Giao d\u1ecbch tho\u1ea3 thu\u1eadn HOSE, giao d\u1ecbch tho\u1ea3 thu\u1eadn HNX, th\u00f4ng tin ch\u00ednh x\u00e1c, c\u1eadp nh\u1eadt li\u00ean t\u1ee5c",
+      "published_at": "Th 2, 24 thg 8 2026 03:59:00 GMT",
+      "title": "CTCP ch\u1ee9ng kho\u00e1n SSI",
+      "url": "https://iboard.ssi.com.vn/dynamic-dashboard"
+    },
+    {
+      "description": "V\u1ed1n \u0111i\u1ec1u l\u1ec7 ban \u0111\u1ea7u l\u00e0 6.000.000.000 VN\u0110. Th\u00e1ng 12/2006: C\u1ed5 phi\u1ebfu SSI \u0111\u0103ng k\u00fd giao d\u1ecbch t\u1ea1i Trung t\u00e2m Giao d\u1ecbch Ch\u1ee9ng kho\u00e1n H\u00e0 N\u1ed9i. Th\u00e1ng 10/2007: SSI ch\u00ednh th\u1ee9c ni\u00eam y\u1ebft t\u1ea1i Trung t\u00e2m Giao d\u1ecbch Ch\u1ee9ng kho\u00e1n TP.H\u1ed3 Ch\u00ed Minh (nay l\u00e0 S\u1edf Giao d\u1ecbch Ch\u1ee9ng kho\u00e1n TP. H\u1ed3 Ch\u00ed Minh)",
+      "published_at": "Th 2, 24 thg 8 2026 04:06:00 GMT",
+      "title": "SSI: C\u00f4ng ty c\u1ed5 ph\u1ea7n Ch\u1ee9ng kho\u00e1n SSI (HOSE) - CafeF",
+      "url": "https://cafef.vn/du-lieu/hose/ssi-cong-ty-co-phan-chung-khoan-ssi.chn"
+    },
+    {
+      "description": "Follow SSI WEB PORTAL \u2013 SSI SECURITIES CORPORATION License No: 6195/GP-TT\u0110T on 21/11/2025 Representative: Mr. Nguyen Duc Thong \u2013 CEO Headquarter: 72 Nguyen Hue, Sai Gon Ward, Ho Chi Minh City Tel: (84-28) 38.242.897 Fax: (84-28) 38.242.997 \u00a9 Copyright SSI 2018 top",
+      "published_at": "CN, 23 thg 8 2026 23:27:00 GMT",
+      "title": "SSI Securities Corporation",
+      "url": "https://www.ssi.com.vn/en"
+    },
+    {
+      "description": "\u0110\u0103ng k\u00fd t\u00e0i kho\u1ea3n tr\u1ea3i nghi\u1ec7m? T\u00e0i kho\u1ea3n tr\u1ea3i nghi\u1ec7m l\u00e0 t\u00e0i kho\u1ea3n Kh\u00e1ch h\u00e0ng \u0111\u0103ng k\u00fd v\u00e0 truy c\u1eadp c\u00e1c d\u1ecbch v\u1ee5/ti\u1ec7n \u00edch tr\u1ef1c tuy\u1ebfn do SSI cung c\u1ea5p theo t\u1eebng th\u1eddi \u0111i\u1ec3m m\u00e0 kh\u00f4ng c\u1ea7n m\u1edf t\u00e0i kho\u1ea3n giao d\u1ecbch t\u1ea1i SSI",
+      "published_at": "CN, 23 thg 8 2026 11:39:00 GMT",
+      "title": "CTCP Ch\u1ee9ng kho\u00e1n SSI - \u0110\u0103ng nh\u1eadp",
+      "url": "https://accounts.ssi.com.vn/login"
+    },
+    {
+      "description": "Trung t\u00e2m Ph\u00e2n t\u00edch v\u00e0 T\u01b0 v\u1ea5n \u0111\u1ea7u t\u01b0 SSI (SSI Research) l\u00e0 m\u1ed9t kh\u1ed1i kinh doanh thu\u1ed9c CTCP Ch\u1ee9ng kho\u00e1n SSI (HOSE: SSI). S\u1ee9 m\u1ec7nh c\u1ee7a ch\u00fang t\u00f4i l\u00e0 mang l\u1ea1i cho nh\u00e0 \u0111\u1ea7u t\u01b0 c\u00e1c s\u1ea3n ph\u1ea9m ph\u00e2n t\u00edch v\u00e0 t\u01b0 v\u1ea5n \u0111\u1ea7u t\u01b0 chuy\u00ean s\u00e2u, k\u1ecbp th\u1eddi v\u00e0 gi\u00fap nh\u00e0 \u0111\u1ea7u t\u01b0 n\u00e2ng cao hi\u1ec7u qu\u1ea3 \u0111\u1ea7u t\u01b0 ...",
+      "published_at": "Th 7, 22 thg 8 2026 02:07:00 GMT",
+      "title": "Trang ch\u1ee7",
+      "url": "https://research.ssi.com.vn/"
+    },
+    {
+      "description": "FIREANT MEDIA AND DIGITAL SERVICE JOINT STOCK COMPANY. Gi\u1ea5y ph\u00e9p MXH s\u1ed1 251/GP-BTTTT do B\u1ed9 TTTT c\u1ea5p ng\u00e0y 23/05/2022. Ch\u1ecbu tr\u00e1ch nhi\u1ec7m n\u1ed9i dung: Ng\u00f4 Minh Long \u00b7",
+      "published_at": "Th 2, 24 thg 8 2026 03:59:00 GMT",
+      "title": "SSI - FireAnt",
+      "url": "https://fireant.vn/ma-chung-khoan/SSI"
+    },
+    {
+      "description": "Xem th\u00f4ng tin chi ti\u1ebft v\u1ec1 c\u1ed5 phi\u1ebfu CTCP Ch\u1ee9ng kho\u00e1n SSI (Ch\u1ee9ng kho\u00e1n SSI) g\u1ed3m \u0110\u1ecbnh Gi\u00e1, Bi\u1ec3u \u0110\u1ed3, L\u1ecbch Tr\u1ea3 C\u1ed5 T\u1ee9c, B\u00e1o C\u00e1o v\u1ec1 CTCP Ch\u1ee9ng kho\u00e1n SSI v\u00e0 h\u01a1n th\u1ebf n\u1eefa.",
+      "published_at": "Th 2, 24 thg 8 2026 03:52:00 GMT",
+      "title": "Gi\u00e1 C\u1ed5 Phi\u1ebfu SSI H\u00f4m Nay + Bi\u1ec3u \u0110\u1ed3 & L\u1ecbch Tr\u1ea3 C\u1ed5 T\u1ee9c",
+      "url": "https://simplize.vn/co-phieu/SSI"
+    }
+  ],
+  "route": "ISSUER_IR",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

@@ -1,0 +1,21 @@
+{
+  "attempts": 3,
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V6CH-002",
+  "content_type": "",
+  "endpoint": "https://api.gdeltproject.org/api/v2/doc/doc",
+  "full_article_bodies_stored": false,
+  "http_status": "",
+  "market": "Indonesia",
+  "query": "\"MIKA\" \"IDX\"",
+  "query_url_sha256": "42360de4088ef104352b4d52d09137ac0829b1a710475473a30b70041fcaa302",
+  "record_count": 0,
+  "records": [],
+  "retrieved_at_utc": "2026-08-24T04:38:23.529087+00:00",
+  "schema": "ASEAN_EVENT_RECOVERY_V6_CHALLENGE_RAW_1.0",
+  "security_id": "SEC-0d15fc682996f82766797af4",
+  "status": "PROVIDER_UNAVAILABLE",
+  "status_reason": "attempt=1:JSONDecodeError:HTTP_:Expecting value: line 1 column 1 (char 0) | attempt=2:HTTPError:HTTP_429:HTTP Error 429: Too Many Requests | attempt=3:HTTPError:HTTP_429:HTTP Error 429: Too Many Requests",
+  "ticker": "MIKA",
+  "year": 2024
+}

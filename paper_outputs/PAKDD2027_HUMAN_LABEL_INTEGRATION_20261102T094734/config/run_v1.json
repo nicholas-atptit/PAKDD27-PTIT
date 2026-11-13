@@ -1,0 +1,11 @@
+{
+  "version": "HUMAN-INTEGRATION-1.0.0",
+  "historical_workspace": "K:\\VSEF NEW PAPER\\paper_outputs\\PAKDD2027_DATA_VALIDITY_EXPERIMENTS_20261101T104910",
+  "latest_closeout": "K:\\VSEF NEW PAPER\\paper_outputs\\PAKDD2027_DATA_VALIDITY_EXPERIMENTS_20261101T104910\\FINAL_CLOSEOUT_20261101T143506",
+  "original_workbook": "C:\\Users\\luong\\Downloads\\label.xlsx",
+  "reviewer_independence": "USER_ATTESTED_TWO_DIFFERENT_PEOPLE_INDEPENDENT_REVIEW",
+  "adjudication": "NONE_SUPPLIED",
+  "seed": 20261102,
+  "openscience": "openscience_research tool not available in this session; Codex executes quantitative analysis directly",
+  "stopping_condition": "Execute all local revalidation and sensitivity analyses; do not invent human adjudication or source evidence"
+}

@@ -1,0 +1,80 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:45:11.241899+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-049",
+  "final_url": "https://www.bing.com/search?format=rss&q=site%3Asc.com.my+%22%22+OR+%221015%22+2026",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "site:sc.com.my \"\" OR \"1015\" 2026",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-049/REGULATOR_ARCHIVE.xml",
+  "response_bytes": 5064,
+  "response_sha256": "40dc8e38dc2ed7dd8942c55c7924b8a04e3203c307c55efdc71da5cc25c6ed90",
+  "result_count": 10,
+  "results": [
+    {
+      "description": "There is an entire MCPVP version of Dawn packaged into every launcher install. You can queue directly from the launcher, schedule challenges, spectate others, and check MCPVP stats and leaderboards.",
+      "published_at": "Th 2, 24 thg 8 2026 04:35:00 GMT",
+      "title": "Dawn. Free Minecraft Launcher and Client for Java + Bedrock.",
+      "url": "https://dawn.gg/"
+    },
+    {
+      "description": "We are going to start migrating people over from Feather to Dawn, starting slow with only a small group of users and ramping up over the next few weeks. Migration starts June 25th.",
+      "published_at": "Th 2, 24 thg 8 2026 03:09:00 GMT",
+      "title": "Feather is now Dawn! \u00b7 Dawn News",
+      "url": "https://dawn.gg/community/news/feather-is-now-dawn"
+    },
+    {
+      "description": "Updated about 13 hours ago READ MORE TOP STORIES Dawn News English Podcasts Subscribe",
+      "published_at": "CN, 23 thg 8 2026 08:04:00 GMT",
+      "title": "Home - DAWN.COM",
+      "url": "https://www.dawn.com/"
+    },
+    {
+      "description": "\ud83d\udccc dawn: \ud575\uc2ec \uc694\uc57d dawn [d\u0254\u02d0n] \uc774\ub77c\ub294 \uc6a9\uc5b4\ub294 \ud574\uac00 \ub728\uae30 \uc804\uc5d0 \ud558\ub298\uc5d0 \ucc98\uc74c\uc73c\ub85c \ube5b\uc774 \ub098\ud0c0\ub098\ub294 \ud604\uc0c1\uc774\ub098 \ud604\uc0c1\uc774\ub098 \uae30\uac04\uc758 \uc2dc\uc791\uc744 \uc758\ubbf8\ud569\ub2c8\ub2e4. '\uc0c8 \uc2dc\ub300\uc758 \uc5ec\uba85'\ucc98\ub7fc \uc0c8\ub85c\uc6b4 \uc2dc\ub300\uc758 \uc2dc\uc791\uc774\ub098 \uae0d\uc815\uc801\uc778 \ubcc0\ud654\ub97c \ubb18\uc0ac\ud560 \ub54c \uc4f8 \uc218 \uc788\ub2e4.",
+      "published_at": "Th 6, 21 thg 8 2026 01:32:00 GMT",
+      "title": "dawn: \ub73b\uacfc \uc0ac\uc6a9\ubc95 \uc0b4\ud3b4\ubcf4\uae30 | RedKiwi Words",
+      "url": "https://redkiwiapp.com/ko/english-guide/words/dawn"
+    },
+    {
+      "description": "The dawn of the oil age was fairly recent. Although the stuff was used to waterproof boats in the Middle East 6,000 years ago, extracting it in earnest began only in 1859 after an oil strike in Pennsylvania.",
+      "published_at": "CN, 23 thg 8 2026 22:30:00 GMT",
+      "title": "dawn \ub73b - \uc601\uc5b4 \uc0ac\uc804 | dawn \uc758\ubbf8 \ud574\uc11d - wordow.com",
+      "url": "https://ko.wordow.com/english/dictionary/dawn"
+    },
+    {
+      "description": "4M Followers, 485 Following, 66 Posts - DAWN (@hyojong_1994) on Instagram: \"\ud83d\udcf7@yohikachi \ud83c\udfa5@sasorifilmasia \ud83d\udccd@kachi.service\"",
+      "published_at": "Th 2, 24 thg 8 2026 03:02:00 GMT",
+      "title": "DAWN (@hyojong_1994) \u2022 Instagram photos and videos",
+      "url": "https://www.instagram.com/hyojong_1994/"
+    },
+    {
+      "description": "In Islam, Zodiacal Light is referred to as False Dawn (Al-Fajr Al-Kadhib, Arabic \u0627\u0644\u0641\u062c\u0631 \u0627\u0644\u0643\u0627\u0630\u0628) and Astronomical dawn is called True Dawn (Al-Fajr As-Sadiq, Arabic \u0627\u0644\u0641\u062c\u0631 \u0627\u0644\u0635\u0627\u062f\u0642), and it is the time of first prayer of the day, and the beginning of the daily fast during Ramadan.",
+      "published_at": "CN, 23 thg 8 2026 06:09:00 GMT",
+      "title": "Dawn - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Dawn"
+    },
+    {
+      "description": "\ub358 (DAWN) - '\ub358\ub514\ub9ac\ub358 (Feat. Jessi)' MV MV Executive Producer : P NATION MV Director : KORILO @ August FrogsLyrics by PSY, DAWN, Jessi, D.Ark Composed by PSY, \uc720\uac74\ud615...",
+      "published_at": "Th 5, 20 thg 8 2026 08:07:00 GMT",
+      "title": "DAWN - 'DAWNDIDIDAWN (Feat. Jessi)' MV - YouTube",
+      "url": "https://www.youtube.com/watch?v=HDyKwja-htw"
+    },
+    {
+      "description": "Pakistan\u2019s most trusted outlet for the breaking, latest and top news across the country and the world.",
+      "published_at": "Th 2, 24 thg 8 2026 03:02:00 GMT",
+      "title": "Latest - DAWN.COM",
+      "url": "https://www.dawn.com/latest-news"
+    },
+    {
+      "description": "biological explanation of the human condition that brings about the dreamed of dawn of understanding - English Only forum Bliss was it in that dawn to be alive - English Only forum",
+      "published_at": "Th 7, 02 thg 5 2026 18:25:00 GMT",
+      "title": "dawn - WordReference \uc601-\ud55c \uc0ac\uc804",
+      "url": "https://www.wordreference.com/enko/dawn"
+    }
+  ],
+  "route": "REGULATOR_ARCHIVE",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

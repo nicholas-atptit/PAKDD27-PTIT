@@ -1,0 +1,80 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:45:13.230281+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-052",
+  "final_url": "https://www.bing.com/search?format=rss&q=site%3Aweb.archive.org+%22%22+%22CCET%22+2022",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "site:web.archive.org \"\" \"CCET\" 2022",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-052/LEGITIMATE_HISTORICAL_WEB_ARCHIVE.xml",
+  "response_bytes": 4902,
+  "response_sha256": "71bea839690a61559b82f2dee579a70b007aa67c390ea7cd254ce47c46170533",
+  "result_count": 10,
+  "results": [
+    {
+      "description": "e HRMS 2.0 is an end to end online Human Resource Management System launched by the Government of India to provide services such as leave, reimbursement, training, and other HR modules for government employees.",
+      "published_at": "Th 2, 24 thg 8 2026 03:09:00 GMT",
+      "title": "e-HRMS 2.0 Home",
+      "url": "https://e-hrms.gov.in/"
+    },
+    {
+      "description": "About e-HRMS e-HRMS 2.0 is an online portal to provide end to end HR services to the Government employees",
+      "published_at": "Th 2, 24 thg 8 2026 01:50:00 GMT",
+      "title": "e-HRMS 2.0",
+      "url": "https://e-hrms.gov.in/login_dpo"
+    },
+    {
+      "description": "Please enter registered Mobile No.Get OTP. Please enter the one time password to verify your account. A code has been sent to your registered mobile number . Please enter valid OTP /Resend OTP. ResendSubmit. \u00a9 Copyright DoPT. All Rights Reserved 2022 . #",
+      "published_at": "Th 7, 22 thg 8 2026 05:06:00 GMT",
+      "title": "e-HRMS 2.0",
+      "url": "https://e-hrms.gov.in/appointment/"
+    },
+    {
+      "description": "Parichay provides secure access to e-HRMS services for users.",
+      "published_at": "Th 6, 21 thg 8 2026 04:10:00 GMT",
+      "title": "Parichay",
+      "url": "https://parichay.nic.in/pnv1/assets/login?sid=e-HRMS"
+    },
+    {
+      "description": "Single login to access multiple government services from various departments. Parichay is an SSO framework designed for the Government to Government (G2G) Services which also provides an added layer of security through a strong authentication mechanism.",
+      "published_at": "Th 6, 21 thg 8 2026 16:06:00 GMT",
+      "title": "Parichay",
+      "url": "https://parichay.nic.in/pnv1/api/login?service=e-HRMS&tid=1726004234&cs=gfnJjNhXCCjPjEAdHW6fa3EcDDWU0GbWxrLsSIwjUMVEC6Q7ydUhCxHl4RaaaIMqei3ntiwEkPiKdKm3gRvttw==&string=d2367cfdc7da95bb54d9bede0f56b06a"
+    },
+    {
+      "description": "What is e-HRMS 2.0? e-HRMS 2.0 is the Government of India\u2019s integrated digital Human Resource Management System for managing the complete lifecycle of Central Government employees.",
+      "published_at": "CN, 23 thg 8 2026 19:45:00 GMT",
+      "title": "e-HRMS 2.0: Complete Guide for Central Government Employees \u2013 Features ...",
+      "url": "https://esminfoclub.com/e-hrms-2-0-complete-guide-for-central-government-employees-features-login-modules-benefits-digital-hr-transformation/"
+    },
+    {
+      "description": "Copyright \u00a9 2025 DDA, All Rights Reserved.",
+      "published_at": "CN, 23 thg 8 2026 13:04:00 GMT",
+      "title": "E-HRMS | DDA",
+      "url": "http://dda.gov.in/e-hrms-system"
+    },
+    {
+      "description": "DoPT highlights e-HRMS 2.0 mobile app for government employees. Access pay slips, leave, reimbursements, and more on Android and iOS.",
+      "published_at": "Th 4, 19 thg 8 2026 11:58:00 GMT",
+      "title": "e-HRMS 2.0 app: How to check payslips, apply for leave and claim ...",
+      "url": "https://www.cnbctv18.com/personal-finance/e-hrms-2-0-app-how-to-check-payslips-apply-leave-claim-reimbursements-19972547.htm"
+    },
+    {
+      "description": "HRMS2 Directorate, Finance Department, Government of Karnataka@ 2026, All Rights Reserved.",
+      "published_at": "Th 2, 24 thg 8 2026 02:19:00 GMT",
+      "title": "HRMS 2.0",
+      "url": "https://hrms2.karnataka.gov.in/dashboard/Home"
+    },
+    {
+      "description": "e-HRMS 2.0 is an online portal to provide end to end HR services to the Indian Government employees.",
+      "published_at": "CN, 23 thg 8 2026 13:12:00 GMT",
+      "title": "eHRMS 2.0 - Apps on Google Play",
+      "url": "https://play.google.com/store/apps/details?id=com.ehrms&hl=en-IN"
+    }
+  ],
+  "route": "LEGITIMATE_HISTORICAL_WEB_ARCHIVE",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

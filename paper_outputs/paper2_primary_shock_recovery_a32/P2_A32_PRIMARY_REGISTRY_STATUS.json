@@ -1,0 +1,13 @@
+{
+  "A32_registry_sha256": "79a7f714e9b54b18f15b8fc51ef4b7656d40da80ace265a3ff964700457a111e",
+  "A32_registry_version": "P2_A32_PRIMARY_SHOCK_REGISTRY_1.0",
+  "current_primary_n": 410,
+  "legacy_primary_n": 80,
+  "new_vietnam_primary_n": 330,
+  "parent_registry_sha256": "4fd23dad19d1812af5a76e5f917dabe8cdfbd5c088b821658a4df5d73e2f4cbd",
+  "parent_registry_version": "P2_A3_FINAL_PRIMARY_REGISTRY",
+  "pre_outcome": true,
+  "primary_registry_changed": true,
+  "reason": "NEW_CANONICAL_VIETNAM_PRIMARY_EVENTS_PROMOTED_AFTER_DUAL_PATH_CLUSTERING",
+  "schema": "P2_A32_PRIMARY_REGISTRY_STATUS_1.0"
+}

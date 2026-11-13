@@ -1,0 +1,6 @@
+market,gate,strict_pit_securities,safe_panel_securities,coverage_fraction,safe_panel_rows,date_start,date_end,adjusted_absolute_jumps_ge_40pct,price_claim,reason
+Indonesia,PASS_WITH_WARNINGS,59,30,0.5084745762711864,67927,2016-01-04,2026-05-29,0,PRICE_LEVEL_RECOVERY_ONLY_NOT_SHAREHOLDER_TOTAL_RETURN,Documented provider-adjusted subset passes jump checks; security coverage is incomplete and source is not an official action master
+Malaysia,PASS_WITH_WARNINGS,43,30,0.6976744186046512,73084,2016-01-04,2026-05-29,0,PRICE_LEVEL_RECOVERY_ONLY_NOT_SHAREHOLDER_TOTAL_RETURN,Documented provider-adjusted subset passes jump checks; security coverage is incomplete and source is not an official action master
+Philippines,FALSE,44,0,0.0,0,,,0,PRICE_LEVEL_RECOVERY_ONLY_NOT_SHAREHOLDER_TOTAL_RETURN,No repository series has both adequate coverage and documented corporate-action-safe semantics
+Thailand,PASS_WITH_WARNINGS,84,49,0.5833333333333334,111240,2016-01-04,2026-06-01,0,PRICE_LEVEL_RECOVERY_ONLY_NOT_SHAREHOLDER_TOTAL_RETURN,Documented provider-adjusted subset passes jump checks; security coverage is incomplete and source is not an official action master
+Vietnam,FALSE,62,0,0.0,0,,,0,PRICE_LEVEL_RECOVERY_ONLY_NOT_SHAREHOLDER_TOTAL_RETURN,No repository series has both adequate coverage and documented corporate-action-safe semantics

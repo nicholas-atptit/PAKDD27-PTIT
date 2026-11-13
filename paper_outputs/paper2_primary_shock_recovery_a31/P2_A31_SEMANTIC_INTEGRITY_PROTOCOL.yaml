@@ -1,0 +1,40 @@
+schema: P2_A31_SEMANTIC_INTEGRITY_PROTOCOL_1.0
+release: PAPER2_P2_A31_VIETNAM_SEMANTIC_INGESTION_INTEGRITY_AUDIT
+frozen_at_utc: '2026-08-27T04:00:00+00:00'
+pre_outcome: true
+ontology_changed: false
+semantic_rules_changed: false
+price_information_used: false
+recovery_information_used: false
+expected_population_n: 16143
+semantic_rule_version: FROZEN_V7_UNCHANGED
+technical_repair_scope:
+- preserve captured source category instead of hardcoding OTHER_MATERIAL_EVENT
+- decode captured HOSE summary HTML and hand body text to the existing headline input
+forbidden_changes:
+- PRIMARY_SHOCK ontology
+- V7 semantic rules or thresholds
+- P2 census threshold or A2 eligibility methodology
+- event or recovery definitions
+- Vietnam mandatory status
+- Paper 1 or V9/A1 scientific history
+- price/recovery use in semantic QA
+- Vietnam shock creation or census promotion
+reason_code_precedence:
+- NO_DOCUMENT_TEXT
+- NO_USABLE_TITLE
+- NO_SEMANTIC_INPUT
+- SCHEMA_MAPPING_FAILURE
+- LANGUAGE_OR_ENCODING_FAILURE
+- DOCUMENT_PARSE_FAILURE
+- UNSUPPORTED_DISCLOSURE_TYPE
+- INSUFFICIENT_EVENT_EVIDENCE
+- AMBIGUOUS_EVENT
+- INSUFFICIENT_PRIMARY_SHOCK_EVIDENCE
+- OTHER_EXPLICIT_REASON
+defect_suspected_threshold: 0.9
+a3_integrity:
+  artifacts_checked: 45
+  failures: []
+  manifest_sha256: 5ab65dd4a215eb6c821deba85a40811576fcc2ea8e17abdbf3db2ede0cf1ac1d
+  status: PASS

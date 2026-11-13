@@ -1,0 +1,80 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:45:07.547110+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-041",
+  "final_url": "https://www.bing.com/search?format=rss&q=site%3Aweb.archive.org+%22%22+%225235SS%22+2024",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "site:web.archive.org \"\" \"5235SS\" 2024",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-041/LEGITIMATE_HISTORICAL_WEB_ARCHIVE.xml",
+  "response_bytes": 4506,
+  "response_sha256": "5153698c4590f4a761f6a4ee7e8e8035b18234401c4083ed51034bb53c0a7646",
+  "result_count": 10,
+  "results": [
+    {
+      "description": "Parichay provides secure single sign-on access to government applications with multi-factor authentication for efficient employee management and e-office services.",
+      "published_at": "CN, 23 thg 8 2026 10:56:00 GMT",
+      "title": "Parichay",
+      "url": "http://www.parichay.nic.in/"
+    },
+    {
+      "description": "Always verify the domain and certificate before logging in. Parichay gives one trusted identity across services. Parichay Authenticator should be downloaded only from authentic platforms.",
+      "published_at": "Th 2, 24 thg 8 2026 05:32:00 GMT",
+      "title": "Parichay Login",
+      "url": "https://parichay.nic.in/pnv1/assets/index.html"
+    },
+    {
+      "description": "Parichay follows the two-step multi-factor authentication for user Login process. A government user can login Parichay using their credentials: Government Id/username and password generated at the time of registration.",
+      "published_at": "Th 6, 21 thg 8 2026 15:59:00 GMT",
+      "title": "Parichay",
+      "url": "https://www.parichay.nic.in/Accounts/Services?service=Accounts"
+    },
+    {
+      "description": "Parichay ... Parichay",
+      "published_at": "Th 2, 24 thg 8 2026 03:52:00 GMT",
+      "title": "Parichay",
+      "url": "https://parichay.staging.nic.in/pnv1/assets/index.html"
+    },
+    {
+      "description": "Enable multi-factor authentication (MFA) for your account. Secure authentication protects citizens and systems. Parichay Authenticator should be downloaded only from authentic platforms.",
+      "published_at": "Th 7, 22 thg 8 2026 17:02:00 GMT",
+      "title": "Parichay Login",
+      "url": "https://psu.eofficeharyana.gov.in/efile/"
+    },
+    {
+      "description": "Virtual Workspace Please wait while connecting ...",
+      "published_at": "Th 2, 24 thg 8 2026 01:15:00 GMT",
+      "title": "Virtual Workspace",
+      "url": "https://parichay.saccess.nic.in/"
+    },
+    {
+      "description": "PARICHAY OFFICIAL PAGE",
+      "published_at": "Th 7, 22 thg 8 2026 18:49:00 GMT",
+      "title": "PARICHAY OFFICIAL PAGE",
+      "url": "https://eoffice.wb.gov.in/efile-api/redirect/login"
+    },
+    {
+      "description": "* If you access your email through email.gov.in then Login With Parichay Else Login With OTP on email Designed and Developed By NIC",
+      "published_at": "Th 6, 21 thg 8 2026 22:32:00 GMT",
+      "title": "Login - pmref.nic.in",
+      "url": "https://pmref.nic.in/pmref/login"
+    },
+    {
+      "description": "Use unique, complex passwords and a password manager. A strong identity reduces fraud and improves service delivery. Parichay Authenticator should be downloaded only from authentic platforms.",
+      "published_at": "Th 7, 22 thg 8 2026 23:21:00 GMT",
+      "title": "Parichay Login",
+      "url": "https://eoffice.telangana.gov.in/?trk=public_profile_project-button"
+    },
+    {
+      "description": "Users can access internal web applications hosted in NIC Data Centers over any internet connected device using a web browser. Please contact your respective NIC coordinator for details regarding accounts and access. Unauthorized access is prohibited. All access is logged on NIC WebVPN.",
+      "published_at": "CN, 23 thg 8 2026 01:30:00 GMT",
+      "title": "NIC WEBVPN",
+      "url": "https://saccess.nic.in/parichay/"
+    }
+  ],
+  "route": "LEGITIMATE_HISTORICAL_WEB_ARCHIVE",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

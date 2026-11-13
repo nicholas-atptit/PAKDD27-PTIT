@@ -1,0 +1,133 @@
+seq,action,old_path,new_path,classification,rationale,risk_level,outside_referrers,sha256_before,sha256_after,outcome
+1,CREATE,,repository_audit/DUPLICATE_GROUPS.csv,audit artifact,new file inside repository_audit/; no pre-existing file overwritten,NONE,,,56f0071b7e4a5ccf1275c15c91f4c7081d6a6bea2451f12803f89887ff79a8d6,DONE
+2,CREATE,,repository_audit/INVENTORY.csv,audit artifact,new file inside repository_audit/; no pre-existing file overwritten,NONE,,,55bd0f1742fb3e2584e9f96ccffb2692ae805ab287e883a8b6756e56d2f29630,DONE
+3,CREATE,,repository_audit/INVENTORY_SUMMARY.json,audit artifact,new file inside repository_audit/; no pre-existing file overwritten,NONE,,,c5e51c07fd75d70f105bedff3b80c53b412d6528c046f8e4371bf0457b03c6d8,DONE
+4,CREATE,,repository_audit/REFERENCE_SCAN_DIRECTORIES.csv,audit artifact,new file inside repository_audit/; no pre-existing file overwritten,NONE,,,e403a4db9821bf73728a362b9b789285314a350034a1eeea2a197cf9269006b6,DONE
+5,CREATE,,repository_audit/REFERENCE_SCAN_ROOT_FILES.csv,audit artifact,new file inside repository_audit/; no pre-existing file overwritten,NONE,,,a83ea6e87a62e9a879c42af64ab3c04d05a8cddbeba86cdfd5f2edd8de693d00,DONE
+6,CREATE,,repository_audit/REORGANIZATION_REPORT.md,audit artifact,new file inside repository_audit/; no pre-existing file overwritten,NONE,,,6147d01c708b69fc9feb73675e77e19b3914615923bde8070d1f2856d46c4d2f,DONE
+7,CREATE,,repository_audit/REPOSITORY_MAP.md,audit artifact,new file inside repository_audit/; no pre-existing file overwritten,NONE,,,d38c504db3e542dfd2f9afc0394b6da7a82ec8ce302742619af67e7d273c15d8,DONE
+8,CREATE,,repository_audit/ROLLBACK.md,audit artifact,new file inside repository_audit/; no pre-existing file overwritten,NONE,,,e796797da2542421d66d1b08e387ce7b008aa6b3e862efbb5247fad1eef89349,DONE
+9,CREATE,,repository_audit/UNRESOLVED_ITEMS.md,audit artifact,new file inside repository_audit/; no pre-existing file overwritten,NONE,,,a4a70406c4d507ff591729f0051cc6b6fd1f3dcfecf53bd03b3c9076c14b33fd,DONE
+10,CREATE,,repository_audit/tools/build_inventory.py,audit artifact,new file inside repository_audit/; no pre-existing file overwritten,NONE,,,57780e2ccd63e90f021a6ede308a1d770e09baa9b76d2721c1f53c227ef9c24d,DONE
+11,CREATE,,repository_audit/_superseded/DUPLICATE_GROUPS_20261113T004401Z.csv,audit artifact,new file inside repository_audit/; no pre-existing file overwritten,NONE,,,7f735c86ffd915a28d7b4ae090c102a0e64f2cf172943dd3299b1884bf5b0395,DONE
+12,CREATE,,repository_audit/_superseded/DUPLICATE_GROUPS_20261113T004538Z.csv,audit artifact,new file inside repository_audit/; no pre-existing file overwritten,NONE,,,d39ece2945c393b9da7b2823ba456d399179a463ee856df573c0eb17588a5aa2,DONE
+13,CREATE,,repository_audit/_superseded/INVENTORY_20261113T004401Z.csv,audit artifact,new file inside repository_audit/; no pre-existing file overwritten,NONE,,,329fcc7f765d638df93c8d7e69996840d686583562b5541ad8db9c1d5bfe4282,DONE
+14,CREATE,,repository_audit/_superseded/INVENTORY_20261113T004538Z.csv,audit artifact,new file inside repository_audit/; no pre-existing file overwritten,NONE,,,1d9d1296b9f655a8a24f1e48c89f45e574de90df3f0ecaad75835697e844da2b,DONE
+15,CREATE,,repository_audit/_superseded/INVENTORY_SUMMARY_20261113T004401Z.json,audit artifact,new file inside repository_audit/; no pre-existing file overwritten,NONE,,,0a978ac0525eee6978b092e00dca2eca347793a3618cb1183575c975f061cec3,DONE
+16,CREATE,,repository_audit/_superseded/INVENTORY_SUMMARY_20261113T004538Z.json,audit artifact,new file inside repository_audit/; no pre-existing file overwritten,NONE,,,c65b928db578b152e2bc98fc2f4201161c3766ae6969a4933060964578a4fc70,DONE
+17,CREATE,,repository_audit/_superseded/README_pre_audit_20261113.md,audit artifact,new file inside repository_audit/; no pre-existing file overwritten,NONE,,,f007eff6a63823f76ef1157dff505c35624ad581b0fc3b037b8ab5cdb1f3b316,DONE
+18,EDIT_APPEND,README.md,README.md,CANONICAL doc,appended navigation section; original kept at repository_audit/_superseded/README_pre_audit_20261113.md,LOW,,f007eff6a63823f76ef1157dff505c35624ad581b0fc3b037b8ab5cdb1f3b316,ff2d37e5c1f5e736b57a8ed43a41b35f1178059a7751b22ad11dd5d31cdc445f,DONE
+19,RETAIN,.agents,.agents,tooling / VCS,"tool, VCS or environment state; out of scope",NONE,,,,NO_ACTION
+20,RETAIN,.codex,.codex,tooling / VCS,"tool, VCS or environment state; out of scope",NONE,,,,NO_ACTION
+21,RETAIN,.git,.git,tooling / VCS,"tool, VCS or environment state; out of scope",NONE,,,,NO_ACTION
+22,RETAIN,.gitattributes,.gitattributes,root project file,project/release file; tracked or conventional root location,NONE,,,,NO_ACTION
+23,RETAIN,.gitignore,.gitignore,root project file,project/release file; tracked or conventional root location,NONE,,,,NO_ACTION
+24,RETAIN,.pytest_cache,.pytest_cache,tooling / VCS,"tool, VCS or environment state; out of scope",NONE,,,,NO_ACTION
+25,PROPOSED_BLOCKED,.pytest_tmp_discovery_atomic_20260930,archive/_temp_review/.pytest_tmp_discovery_atomic_20260930,frozen package / temp,BLOCKED: 4 outside files name this folder; hardcoded absolute paths possible,LOW,4,,,NOT_EXECUTED
+26,PROPOSED_BLOCKED,.pytest_tmp_discovery_atomic_20260930_02,archive/_temp_review/.pytest_tmp_discovery_atomic_20260930_02,frozen package / temp,BLOCKED: 4 outside files name this folder; hardcoded absolute paths possible,LOW,4,,,NOT_EXECUTED
+27,PROPOSED_BLOCKED,.pytest_tmp_evidence_tightening,archive/_temp_review/.pytest_tmp_evidence_tightening,frozen package / temp,BLOCKED: 4 outside files name this folder; hardcoded absolute paths possible,LOW,4,,,NOT_EXECUTED
+28,PROPOSED_BLOCKED,.pytest_tmp_full_binding,archive/_temp_review/.pytest_tmp_full_binding,frozen package / temp,BLOCKED: 4 outside files name this folder; hardcoded absolute paths possible,LOW,4,,,NOT_EXECUTED
+29,PROPOSED_BLOCKED,.pytest_tmp_full_evidence_tightening,archive/_temp_review/.pytest_tmp_full_evidence_tightening,frozen package / temp,BLOCKED: 4 outside files name this folder; hardcoded absolute paths possible,LOW,4,,,NOT_EXECUTED
+30,PROPOSED_BLOCKED,.pytest_tmp_full_identity_gap,archive/_temp_review/.pytest_tmp_full_identity_gap,frozen package / temp,BLOCKED: 4 outside files name this folder; hardcoded absolute paths possible,LOW,4,,,NOT_EXECUTED
+31,PROPOSED_BLOCKED,.pytest_tmp_full_promotion2,archive/_temp_review/.pytest_tmp_full_promotion2,frozen package / temp,BLOCKED: 4 outside files name this folder; hardcoded absolute paths possible,LOW,4,,,NOT_EXECUTED
+32,PROPOSED_BLOCKED,.pytest_tmp_full_promotion3,archive/_temp_review/.pytest_tmp_full_promotion3,frozen package / temp,BLOCKED: 4 outside files name this folder; hardcoded absolute paths possible,LOW,4,,,NOT_EXECUTED
+33,PROPOSED_BLOCKED,.pytest_tmp_full_rights_binding,archive/_temp_review/.pytest_tmp_full_rights_binding,frozen package / temp,BLOCKED: 4 outside files name this folder; hardcoded absolute paths possible,LOW,4,,,NOT_EXECUTED
+34,PROPOSED_BLOCKED,.pytest_tmp_identity_gap_base,archive/_temp_review/.pytest_tmp_identity_gap_base,frozen package / temp,"BLOCKED: 0 outside referrers, but see REORGANIZATION_REPORT s3 (released package / live writer / nested repo / empty); hardcoded absolute paths possible",MEDIUM,0,,,NOT_EXECUTED
+35,PROPOSED_BLOCKED,.pytest_tmp_identity_gap_tests,archive/_temp_review/.pytest_tmp_identity_gap_tests,frozen package / temp,BLOCKED: 3 outside files name this folder; hardcoded absolute paths possible,LOW,3,,,NOT_EXECUTED
+36,PROPOSED_BLOCKED,.pytest_tmp_market_atomic_20260930_01,archive/_temp_review/.pytest_tmp_market_atomic_20260930_01,frozen package / temp,BLOCKED: 4 outside files name this folder; hardcoded absolute paths possible,LOW,4,,,NOT_EXECUTED
+37,PROPOSED_BLOCKED,.pytest_tmp_market_atomic_20260930_02,archive/_temp_review/.pytest_tmp_market_atomic_20260930_02,frozen package / temp,BLOCKED: 4 outside files name this folder; hardcoded absolute paths possible,LOW,4,,,NOT_EXECUTED
+38,PROPOSED_BLOCKED,.pytest_tmp_market_atomic_20260930_03,archive/_temp_review/.pytest_tmp_market_atomic_20260930_03,frozen package / temp,BLOCKED: 4 outside files name this folder; hardcoded absolute paths possible,LOW,4,,,NOT_EXECUTED
+39,PROPOSED_BLOCKED,.pytest_tmp_rights_binding,archive/_temp_review/.pytest_tmp_rights_binding,frozen package / temp,BLOCKED: 4 outside files name this folder; hardcoded absolute paths possible,LOW,4,,,NOT_EXECUTED
+40,PROPOSED_BLOCKED,.pytest_tmp_support_atomic_20260930_01,archive/_temp_review/.pytest_tmp_support_atomic_20260930_01,frozen package / temp,BLOCKED: 4 outside files name this folder; hardcoded absolute paths possible,LOW,4,,,NOT_EXECUTED
+41,PROPOSED_BLOCKED,.pytest_tmp_support_binding,archive/_temp_review/.pytest_tmp_support_binding,frozen package / temp,BLOCKED: 4 outside files name this folder; hardcoded absolute paths possible,LOW,4,,,NOT_EXECUTED
+42,PROPOSED_BLOCKED,.pytest_tmp_support_promotion3,archive/_temp_review/.pytest_tmp_support_promotion3,frozen package / temp,BLOCKED: 4 outside files name this folder; hardcoded absolute paths possible,LOW,4,,,NOT_EXECUTED
+43,RETAIN,.serena,.serena,tooling / VCS,"tool, VCS or environment state; out of scope",NONE,,,,NO_ACTION
+44,RETAIN,.venv,.venv,tooling / VCS,"tool, VCS or environment state; out of scope",NONE,,,,NO_ACTION
+45,RETAIN,.vscode,.vscode,tooling / VCS,"tool, VCS or environment state; out of scope",NONE,,,,NO_ACTION
+46,PROPOSED_BLOCKED,[CIECI2026_UEB]Cross-Sectional_Excess-Return_Ranking_ASEAN (1).docx,archive/root_loose/[CIECI2026_UEB]Cross-Sectional_Excess-Return_Ranking_ASEAN (1).docx,loose root file,BLOCKED: named by 38 other text files,HIGH,38,,,NOT_EXECUTED
+47,PROPOSED_BLOCKED,_DELETE_BLOCKED_BY_ACL,archive/_DELETE_BLOCKED_BY_ACL,frozen package / temp,BLOCKED: 51 outside files name this folder; hardcoded absolute paths possible,HIGH,51,,,NOT_EXECUTED
+48,PROPOSED_BLOCKED,_RECOVERY,archive/_RECOVERY,frozen package / temp,BLOCKED: 59 outside files name this folder; hardcoded absolute paths possible,HIGH,59,,,NOT_EXECUTED
+49,PROPOSED_BLOCKED,_REPO_CURATION,archive/_REPO_CURATION,frozen package / temp,BLOCKED: 13 outside files name this folder; hardcoded absolute paths possible,MEDIUM,13,,,NOT_EXECUTED
+50,RETAIN,AGENTS.md,AGENTS.md,root project file,project/release file; tracked or conventional root location,NONE,,,,NO_ACTION
+51,RETAIN,apps,apps,core tree,established paper-centric structure; tracked content and imports depend on it,NONE,,,,NO_ACTION
+52,PROPOSED_BLOCKED,audit_tmp_basetemp,archive/_temp_review/audit_tmp_basetemp,frozen package / temp,BLOCKED: 4 outside files name this folder; hardcoded absolute paths possible,LOW,4,,,NOT_EXECUTED
+53,PROPOSED_BLOCKED,CLAUDE_FOUR_PAPER_PUBLICATION_FINAL_2026,releases/p2_p3_p4_oct2026/CLAUDE_FOUR_PAPER_PUBLICATION_FINAL_2026,frozen package / temp,BLOCKED: 17 outside files name this folder; hardcoded absolute paths possible,MEDIUM,17,,,NOT_EXECUTED
+54,RETAIN,config,config,core tree,established paper-centric structure; tracked content and imports depend on it,NONE,,,,NO_ACTION
+55,RETAIN,configs,configs,core tree,established paper-centric structure; tracked content and imports depend on it,NONE,,,,NO_ACTION
+56,RETAIN,data,data,core tree,established paper-centric structure; tracked content and imports depend on it,NONE,,,,NO_ACTION
+57,RETAIN,docs,docs,core tree,established paper-centric structure; tracked content and imports depend on it,NONE,,,,NO_ACTION
+58,PROPOSED_BLOCKED,ds_build_manuscript.py,archive/root_loose/ds_build_manuscript.py,loose root file,0 references and 0 bytes; keep/delete is a user decision,LOW,0,,,NOT_EXECUTED
+59,PROPOSED_BLOCKED,ds_build_si.py,archive/root_loose/ds_build_si.py,loose root file,0 references and 0 bytes; keep/delete is a user decision,LOW,0,,,NOT_EXECUTED
+60,RETAIN,eodhd_asean_downloader,eodhd_asean_downloader,core tree,established paper-centric structure; tracked content and imports depend on it,NONE,,,,NO_ACTION
+61,RETAIN,external,external,core tree,established paper-centric structure; tracked content and imports depend on it,NONE,,,,NO_ACTION
+62,RETAIN,financial_ml_transferability,financial_ml_transferability,core tree,established paper-centric structure; tracked content and imports depend on it,NONE,,,,NO_ACTION
+63,PROPOSED_BLOCKED,Information-Safe_ML_Cross-Market_ASEAN_REVISED.docx,archive/root_loose/Information-Safe_ML_Cross-Market_ASEAN_REVISED.docx,loose root file,BLOCKED: named by 62 other text files,HIGH,62,,,NOT_EXECUTED
+64,PROPOSED_BLOCKED,JOURNAL_REVISION_2026,releases/p1_transferability/JOURNAL_REVISION_2026,frozen package / temp,BLOCKED: 34 outside files name this folder; hardcoded absolute paths possible,HIGH,34,,,NOT_EXECUTED
+65,PROPOSED_BLOCKED,JOURNAL_REVISION_2026_R2,releases/p1_transferability/JOURNAL_REVISION_2026_R2,frozen package / temp,BLOCKED: 92 outside files name this folder; hardcoded absolute paths possible,HIGH,92,,,NOT_EXECUTED
+66,PROPOSED_BLOCKED,JOURNAL_REVISION_2026_R3,releases/p1_transferability/JOURNAL_REVISION_2026_R3,frozen package / temp,BLOCKED: 108 outside files name this folder; hardcoded absolute paths possible,HIGH,108,,,NOT_EXECUTED
+67,PROPOSED_BLOCKED,JOURNAL_REVISION_2026_R4,releases/p1_transferability/JOURNAL_REVISION_2026_R4,frozen package / temp,BLOCKED: 224 outside files name this folder; hardcoded absolute paths possible,HIGH,224,,,NOT_EXECUTED
+68,PROPOSED_BLOCKED,JOURNAL_REVISION_2026_R4_REVALIDATION_2026-10-20,releases/p1_transferability/JOURNAL_REVISION_2026_R4_REVALIDATION_2026-10-20,frozen package / temp,BLOCKED: 25 outside files name this folder; hardcoded absolute paths possible,HIGH,25,,,NOT_EXECUTED
+69,PROPOSED_BLOCKED,JOURNAL_REVISION_2026_R5,releases/p1_transferability/JOURNAL_REVISION_2026_R5,frozen package / temp,BLOCKED: 68 outside files name this folder; hardcoded absolute paths possible,HIGH,68,,,NOT_EXECUTED
+70,PROPOSED_BLOCKED,JOURNAL_REVISION_2026_R6,releases/p1_transferability/JOURNAL_REVISION_2026_R6,frozen package / temp,BLOCKED: 51 outside files name this folder; hardcoded absolute paths possible,HIGH,51,,,NOT_EXECUTED
+71,PROPOSED_BLOCKED,JOURNAL_REVISION_2026_R7,releases/p1_transferability/JOURNAL_REVISION_2026_R7,frozen package / temp,BLOCKED: 68 outside files name this folder; hardcoded absolute paths possible,HIGH,68,,,NOT_EXECUTED
+72,PROPOSED_BLOCKED,label (1).xlsx,archive/root_loose/label (1).xlsx,loose root file,BLOCKED: named by 17 other text files,MEDIUM,17,,,NOT_EXECUTED
+73,PROPOSED_BLOCKED,NEW_RESEARCH_OPPORTUNITY_LAB_2026,releases/misc/NEW_RESEARCH_OPPORTUNITY_LAB_2026,frozen package / temp,BLOCKED: 1 outside files name this folder; hardcoded absolute paths possible,LOW,1,,,NOT_EXECUTED
+74,PROPOSED_BLOCKED,P1_FULL_LENGTH_JOURNAL_RECOVERY_FINAL_2026,releases/p1_transferability/P1_FULL_LENGTH_JOURNAL_RECOVERY_FINAL_2026,frozen package / temp,BLOCKED: 37 outside files name this folder; hardcoded absolute paths possible,HIGH,37,,,NOT_EXECUTED
+75,PROPOSED_BLOCKED,P1_INDEPENDENT_CODEX_FINAL_AUDIT_2026,releases/p1_transferability/P1_INDEPENDENT_CODEX_FINAL_AUDIT_2026,frozen package / temp,BLOCKED: 12 outside files name this folder; hardcoded absolute paths possible,MEDIUM,12,,,NOT_EXECUTED
+76,PROPOSED_BLOCKED,P1_JOF_SUBMISSION_CLOSEOUT,releases/p1_transferability/P1_JOF_SUBMISSION_CLOSEOUT,frozen package / temp,BLOCKED: 18 outside files name this folder; hardcoded absolute paths possible,MEDIUM,18,,,NOT_EXECUTED
+77,PROPOSED_BLOCKED,P1_SUBSTANTIVE_DESK_REJECTION_RECOVERY_2026,releases/p1_transferability/P1_SUBSTANTIVE_DESK_REJECTION_RECOVERY_2026,frozen package / temp,BLOCKED: 11 outside files name this folder; hardcoded absolute paths possible,MEDIUM,11,,,NOT_EXECUTED
+78,RETAIN,P2,P2,stub dir,tiny paper-label directory (not scanned: ambiguous short name),NONE,,,,NO_ACTION
+79,PROPOSED_BLOCKED,P2_JOURNAL_REVISION_20261109,releases/p2_predictive_uncertainty/P2_JOURNAL_REVISION_20261109,frozen package / temp,"BLOCKED: 0 outside referrers, but see REORGANIZATION_REPORT s3 (released package / live writer / nested repo / empty); hardcoded absolute paths possible",MEDIUM,0,,,NOT_EXECUTED
+80,PROPOSED_BLOCKED,P2_P3_P4_FINAL_PRE_SUBMISSION_REPAIR_2026,releases/p2_p3_p4_oct2026/P2_P3_P4_FINAL_PRE_SUBMISSION_REPAIR_2026,frozen package / temp,BLOCKED: 141 outside files name this folder; hardcoded absolute paths possible,HIGH,141,,,NOT_EXECUTED
+81,PROPOSED_BLOCKED,P2_P3_P4_FINAL_SUBMISSION_RELEASE_2026,releases/p2_p3_p4_oct2026/P2_P3_P4_FINAL_SUBMISSION_RELEASE_2026,frozen package / temp,BLOCKED: 11 outside files name this folder; hardcoded absolute paths possible,MEDIUM,11,,,NOT_EXECUTED
+82,PROPOSED_BLOCKED,P2_P3_P4_INDEPENDENT_CODEX_FINAL_AUDIT_2026,releases/p2_p3_p4_oct2026/P2_P3_P4_INDEPENDENT_CODEX_FINAL_AUDIT_2026,frozen package / temp,BLOCKED: 27 outside files name this folder; hardcoded absolute paths possible,HIGH,27,,,NOT_EXECUTED
+83,PROPOSED_BLOCKED,P2_P3_P4_INTEGRITY_REPAIR_FINAL_2026,releases/p2_p3_p4_oct2026/P2_P3_P4_INTEGRITY_REPAIR_FINAL_2026,frozen package / temp,BLOCKED: 38 outside files name this folder; hardcoded absolute paths possible,HIGH,38,,,NOT_EXECUTED
+84,PROPOSED_BLOCKED,P2_P3_P4_SCIENTIFIC_REMEDIATION_FINAL_2026,releases/p2_p3_p4_oct2026/P2_P3_P4_SCIENTIFIC_REMEDIATION_FINAL_2026,frozen package / temp,BLOCKED: 67 outside files name this folder; hardcoded absolute paths possible,HIGH,67,,,NOT_EXECUTED
+85,PROPOSED_BLOCKED,P2_P3_P4_SUBMISSION_ADMIN_CLOSEOUT_2026,releases/p2_p3_p4_oct2026/P2_P3_P4_SUBMISSION_ADMIN_CLOSEOUT_2026,frozen package / temp,BLOCKED: 7 outside files name this folder; hardcoded absolute paths possible,MEDIUM,7,,,NOT_EXECUTED
+86,RETAIN,P3,P3,stub dir,tiny paper-label directory (not scanned: ambiguous short name),NONE,,,,NO_ACTION
+87,RETAIN,P4,P4,stub dir,tiny paper-label directory (not scanned: ambiguous short name),NONE,,,,NO_ACTION
+88,PROPOSED_BLOCKED,PAKDD2027_AUDIT_20261112,releases/pakdd2027/PAKDD2027_AUDIT_20261112,frozen package / temp,BLOCKED: 138 outside files name this folder; hardcoded absolute paths possible,HIGH,138,,,NOT_EXECUTED
+89,PROPOSED_BLOCKED,PAKDD2027_FINAL_ADVERSARIAL_AUDIT_20261112,releases/pakdd2027/PAKDD2027_FINAL_ADVERSARIAL_AUDIT_20261112,frozen package / temp,"BLOCKED: 0 outside referrers, but see REORGANIZATION_REPORT s3 (released package / live writer / nested repo / empty); hardcoded absolute paths possible",MEDIUM,0,,,NOT_EXECUTED
+90,RETAIN,paper,paper,core tree,established paper-centric structure; tracked content and imports depend on it,NONE,,,,NO_ACTION
+91,PROPOSED_BLOCKED,paper 6 +7.md,archive/root_loose/paper 6 +7.md,loose root file,BLOCKED: named by 22 other text files,HIGH,22,,,NOT_EXECUTED
+92,PROPOSED_BLOCKED,paper2_minor_revision_final,releases/paper2_ieee_minor_revision/paper2_minor_revision_final,frozen package / temp,BLOCKED: 32 outside files name this folder; hardcoded absolute paths possible,HIGH,32,,,NOT_EXECUTED
+93,PROPOSED_BLOCKED,paper2_minor_revision_final_v2,releases/paper2_ieee_minor_revision/paper2_minor_revision_final_v2,frozen package / temp,BLOCKED: 23 outside files name this folder; hardcoded absolute paths possible,HIGH,23,,,NOT_EXECUTED
+94,PROPOSED_BLOCKED,paper2_minor_revision_final_v3,releases/paper2_ieee_minor_revision/paper2_minor_revision_final_v3,frozen package / temp,BLOCKED: 12 outside files name this folder; hardcoded absolute paths possible,MEDIUM,12,,,NOT_EXECUTED
+95,PROPOSED_BLOCKED,PAPER2_MINOR_REVISION_SUBMISSION.zip,archive/root_loose/PAPER2_MINOR_REVISION_SUBMISSION.zip,loose root file,BLOCKED: named by 15 other text files,MEDIUM,15,,,NOT_EXECUTED
+96,PROPOSED_BLOCKED,PAPER2_MINOR_REVISION_SUBMISSION.zip.sha256.txt,archive/root_loose/PAPER2_MINOR_REVISION_SUBMISSION.zip.sha256.txt,loose root file,BLOCKED: named by 4 other text files,LOW,4,,,NOT_EXECUTED
+97,PROPOSED_BLOCKED,PAPER2_MINOR_REVISION_SUBMISSION_V2.zip,archive/root_loose/PAPER2_MINOR_REVISION_SUBMISSION_V2.zip,loose root file,BLOCKED: named by 9 other text files,MEDIUM,9,,,NOT_EXECUTED
+98,PROPOSED_BLOCKED,PAPER2_MINOR_REVISION_SUBMISSION_V2.zip.sha256.txt,archive/root_loose/PAPER2_MINOR_REVISION_SUBMISSION_V2.zip.sha256.txt,loose root file,BLOCKED: named by 3 other text files,LOW,3,,,NOT_EXECUTED
+99,PROPOSED_BLOCKED,PAPER2_MINOR_REVISION_SUBMISSION_V3.zip,archive/root_loose/PAPER2_MINOR_REVISION_SUBMISSION_V3.zip,loose root file,BLOCKED: named by 5 other text files,MEDIUM,5,,,NOT_EXECUTED
+100,PROPOSED_BLOCKED,PAPER2_MINOR_REVISION_SUBMISSION_V3.zip.sha256.txt,archive/root_loose/PAPER2_MINOR_REVISION_SUBMISSION_V3.zip.sha256.txt,loose root file,BLOCKED: named by 2 other text files,LOW,2,,,NOT_EXECUTED
+101,RETAIN,paper_outputs,paper_outputs,core tree,established paper-centric structure; tracked content and imports depend on it,NONE,,,,NO_ACTION
+102,RETAIN,papers,papers,core tree,established paper-centric structure; tracked content and imports depend on it,NONE,,,,NO_ACTION
+103,PROPOSED_BLOCKED,pit-h5,releases/pit_benchmark/pit-h5,frozen package / temp,"BLOCKED: 0 outside referrers, but see REORGANIZATION_REPORT s3 (released package / live writer / nested repo / empty); hardcoded absolute paths possible",MEDIUM,0,,,NOT_EXECUTED
+104,PROPOSED_BLOCKED,PIT_BENCHMARK_PUBLICATION_20261026,releases/pit_benchmark/PIT_BENCHMARK_PUBLICATION_20261026,frozen package / temp,BLOCKED: 30 outside files name this folder; hardcoded absolute paths possible,HIGH,30,,,NOT_EXECUTED
+105,PROPOSED_BLOCKED,PIT_DATA_RECOVERY_20261101,releases/pit_benchmark/PIT_DATA_RECOVERY_20261101,frozen package / temp,BLOCKED: 28 outside files name this folder; hardcoded absolute paths possible,HIGH,28,,,NOT_EXECUTED
+106,PROPOSED_BLOCKED,POST_RECOVERY_CLEANUP_REPORT.md,archive/root_loose/POST_RECOVERY_CLEANUP_REPORT.md,loose root file,BLOCKED: named by 16 other text files,MEDIUM,16,,,NOT_EXECUTED
+107,PROPOSED_BLOCKED,prepare_paper2_v3.py,archive/root_loose/prepare_paper2_v3.py,loose root file,BLOCKED: named by 1 other text files,LOW,1,,,NOT_EXECUTED
+108,PROPOSED_BLOCKED,presentation_evidence,releases/misc/presentation_evidence,frozen package / temp,BLOCKED: 4 outside files name this folder; hardcoded absolute paths possible,LOW,4,,,NOT_EXECUTED
+109,RETAIN,pyproject.toml,pyproject.toml,root project file,project/release file; tracked or conventional root location,NONE,,,,NO_ACTION
+110,RETAIN,README.md,README.md,root project file,project/release file; tracked or conventional root location,NONE,,,,NO_ACTION
+111,PROPOSED_BLOCKED,RECALL_OPEN_AI_SEARCHER_C_V9.csv,archive/root_loose/RECALL_OPEN_AI_SEARCHER_C_V9.csv,loose root file,BLOCKED: named by 108 other text files,HIGH,108,,,NOT_EXECUTED
+112,PROPOSED_BLOCKED,RECALL_POSITIVE_CONTROL_AI_SEARCHER_D_V9.csv,archive/root_loose/RECALL_POSITIVE_CONTROL_AI_SEARCHER_D_V9.csv,loose root file,BLOCKED: named by 108 other text files,HIGH,108,,,NOT_EXECUTED
+113,PROPOSED_BLOCKED,refactor.md,archive/root_loose/refactor.md,loose root file,BLOCKED: named by 33 other text files,HIGH,33,,,NOT_EXECUTED
+114,RETAIN,reports,reports,core tree,established paper-centric structure; tracked content and imports depend on it,NONE,,,,NO_ACTION
+115,PROPOSED_BLOCKED,REPOSITORY_CLEANUP_REPORT.md,archive/root_loose/REPOSITORY_CLEANUP_REPORT.md,loose root file,BLOCKED: named by 19 other text files,MEDIUM,19,,,NOT_EXECUTED
+116,RETAIN,REPRODUCE_PIT_V8_1.md,REPRODUCE_PIT_V8_1.md,root project file,project/release file; tracked or conventional root location,NONE,,,,NO_ACTION
+117,RETAIN,requirements-v8.1-lock.txt,requirements-v8.1-lock.txt,root project file,project/release file; tracked or conventional root location,NONE,,,,NO_ACTION
+118,RETAIN,requirements.txt,requirements.txt,root project file,project/release file; tracked or conventional root location,NONE,,,,NO_ACTION
+119,RETAIN,research,research,core tree,established paper-centric structure; tracked content and imports depend on it,NONE,,,,NO_ACTION
+120,RETAIN,research_data,research_data,core tree,established paper-centric structure; tracked content and imports depend on it,NONE,,,,NO_ACTION
+121,PROPOSED_BLOCKED,reviewer_remediation_submission66,releases/submission66/reviewer_remediation_submission66,frozen package / temp,BLOCKED: 2 outside files name this folder; hardcoded absolute paths possible,LOW,2,,,NOT_EXECUTED
+122,RETAIN,scripts,scripts,core tree,established paper-centric structure; tracked content and imports depend on it,NONE,,,,NO_ACTION
+123,PROPOSED_BLOCKED,SEDBM2026_ID12_CODEX_INPUT_BUNDLE.zip,archive/root_loose/SEDBM2026_ID12_CODEX_INPUT_BUNDLE.zip,loose root file,BLOCKED: named by 13 other text files,MEDIUM,13,,,NOT_EXECUTED
+124,RETAIN,shared,shared,core tree,established paper-centric structure; tracked content and imports depend on it,NONE,,,,NO_ACTION
+125,PROPOSED_BLOCKED,SOURCE_CONTROL_POST_RECOVERY_AUDIT.md,archive/root_loose/SOURCE_CONTROL_POST_RECOVERY_AUDIT.md,loose root file,BLOCKED: named by 16 other text files,MEDIUM,16,,,NOT_EXECUTED
+126,RETAIN,src,src,core tree,established paper-centric structure; tracked content and imports depend on it,NONE,,,,NO_ACTION
+127,RETAIN,tests,tests,core tree,established paper-centric structure; tracked content and imports depend on it,NONE,,,,NO_ACTION
+128,PROPOSED_BLOCKED,THREE_JOURNAL_PAPERS_FINALIZATION_2026,releases/p2_p3_p4_oct2026/THREE_JOURNAL_PAPERS_FINALIZATION_2026,frozen package / temp,BLOCKED: 56 outside files name this folder; hardcoded absolute paths possible,HIGH,56,,,NOT_EXECUTED
+129,PROPOSED_BLOCKED,THREE_PAPERS_PUBLICATION_OPTIMIZATION_FINAL_2026,releases/p2_p3_p4_oct2026/THREE_PAPERS_PUBLICATION_OPTIMIZATION_FINAL_2026,frozen package / temp,BLOCKED: 73 outside files name this folder; hardcoded absolute paths possible,HIGH,73,,,NOT_EXECUTED
+130,PROPOSED_BLOCKED,THREE_PAPERS_SUBMISSION_READY_FINAL_2026,releases/p2_p3_p4_oct2026/THREE_PAPERS_SUBMISSION_READY_FINAL_2026,frozen package / temp,BLOCKED: 67 outside files name this folder; hardcoded absolute paths possible,HIGH,67,,,NOT_EXECUTED
+131,RETAIN,uv.lock,uv.lock,root project file,project/release file; tracked or conventional root location,NONE,,,,NO_ACTION
+132,RETAIN,vsef_paper_repository.egg-info,vsef_paper_repository.egg-info,tooling / VCS,"tool, VCS or environment state; out of scope",NONE,,,,NO_ACTION

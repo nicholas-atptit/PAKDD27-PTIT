@@ -1,0 +1,276 @@
+{
+  "artifacts": [
+    {
+      "bytes": 76779,
+      "path": "figures/FIG_P2_01_FRAMEWORK.png",
+      "sha256": "cf113dfc7edec0b06da6c501b5a9a6eb5d7b04d691e000f52aca122847b31efc"
+    },
+    {
+      "bytes": 56653,
+      "path": "figures/FIG_P2_02_CENSUS_COVERAGE.png",
+      "sha256": "39bec3b5a96fc448b4cf703a9704d2a874dffcbe0172ad1f668515a3daa58993"
+    },
+    {
+      "bytes": 109977,
+      "path": "figures/FIG_P2_03_VIETNAM_VALIDATION.png",
+      "sha256": "3346a12e0eba5c8173e070d56a53c6623e119731269b5564b1200349f9d18dbd"
+    },
+    {
+      "bytes": 51779,
+      "path": "figures/FIG_P2_04_COHORTS_BY_MARKET.png",
+      "sha256": "8bfcbb12c3571aa9c5cf226ce37c406de115cd73539001005882390469534ec5"
+    },
+    {
+      "bytes": 89739,
+      "path": "figures/FIG_P2_05_VIETNAM_EVENT_FAMILIES.png",
+      "sha256": "9985bfed83151fbd1151843c73305a507508ba0b3512d5508a462055652b95e8"
+    },
+    {
+      "bytes": 60557,
+      "path": "figures/FIG_P2_06_MARKET_IMBALANCE.png",
+      "sha256": "2f0ee939343380f4b1613f24928aa6440d55da53e01cab00dedb3eb9e8f6b62b"
+    },
+    {
+      "bytes": 1101,
+      "path": "PAPER2_ANALYTICAL_UNIT_AUDIT.csv",
+      "sha256": "6b671a0a93a3579e98673a9e606a13bae496bd1999c23822557f406493c0c18f"
+    },
+    {
+      "bytes": 3605,
+      "path": "PAPER2_CHANGELOG.md",
+      "sha256": "10b7932deb905c3fa7065b37db0697a573bd5ed7a5fa8860178ce940b09708e9"
+    },
+    {
+      "bytes": 6416,
+      "path": "PAPER2_CITATION_CLAIM_AUDIT.csv",
+      "sha256": "cf339003bd460f2b4df0277ed19c5ebb62f42959f78b4f09dee3d75487f45f0c"
+    },
+    {
+      "bytes": 15423,
+      "path": "PAPER2_CLAIM_STRENGTH_AUDIT.csv",
+      "sha256": "12529eea22c1d189b903b9fc3e56042d3519a39a6945b10d486bd0e5ec388ad7"
+    },
+    {
+      "bytes": 1456,
+      "path": "PAPER2_CORPORATE_ACTION_PRICE_INTEGRITY_AUDIT.md",
+      "sha256": "71d3d3aa59751d0a9a4f9d58496188c6cb6708308fe5f2387d03ab597077e59f"
+    },
+    {
+      "bytes": 8043,
+      "path": "PAPER2_CURRENT_FINAL_TERMINOLOGY_AUDIT.csv",
+      "sha256": "d2c4ab0ea96a0c90f646d7181dfba06e3b4b8e8cf5ee61728fab8f0efef0b4a2"
+    },
+    {
+      "bytes": 739,
+      "path": "PAPER2_DETERIORATION_METRIC_FORENSIC_AUDIT.md",
+      "sha256": "2ef331d6bd93e3b3e17b8d0bd730d2a4aa6ef9d4bc35d46a99ea168c8a55060f"
+    },
+    {
+      "bytes": 446,
+      "path": "PAPER2_DETERMINISTIC_BUILD_REPLAY.json",
+      "sha256": "2faec6cfb073f8ef217c5a4c7d08c5bf5b72df321d5f177cd9954275a450bdec"
+    },
+    {
+      "bytes": 1037,
+      "path": "PAPER2_EQUATION_IMPLEMENTATION_AUDIT.csv",
+      "sha256": "55e8011329f1446b7c70662d388af292181540dfdb3645b91a588d367a94524d"
+    },
+    {
+      "bytes": 3207,
+      "path": "PAPER2_EVENT_FAMILY_TAXONOMY_AUDIT.csv",
+      "sha256": "930956499d53c4dd244a7ec50f9dfa9b62b9a1b9822c8c108f43d075648c46c5"
+    },
+    {
+      "bytes": 802,
+      "path": "PAPER2_EVENT_TIMING_FORENSIC_AUDIT.md",
+      "sha256": "6b94383884e4dcf435c296858393d6d2ef2e3706fd01a7c4a9edff7c5c45fef9"
+    },
+    {
+      "bytes": 810,
+      "path": "PAPER2_FIGURE_AUDIT.csv",
+      "sha256": "343637cf3d115d2009eb3cb578060f9ef4609b71d3efb9ac124af6f0ae580c27"
+    },
+    {
+      "bytes": 1019,
+      "path": "PAPER2_FINAL_CENSUS_REBUILD_CONTRACT.md",
+      "sha256": "58b1a022ca38eae0961b8fa8e83b78ca0a15814acb6f7510098edd5559d0d136"
+    },
+    {
+      "bytes": 10499,
+      "path": "PAPER2_INDEPENDENT_NUMERICAL_ORACLE.csv",
+      "sha256": "5d480286863bf6850052b45eaf1cc1e162d51566b7e4a73f02008a29973ca198"
+    },
+    {
+      "bytes": 1016,
+      "path": "PAPER2_MAIN_STRICT_POLICY_COMPARISON.csv",
+      "sha256": "2bee05cc64452e3ce46a6bfe792c7d76c7344ba1db1ba530f18ead8601401cab"
+    },
+    {
+      "bytes": 915,
+      "path": "PAPER2_NEXT_SHOCK_CENSORING_AUDIT.md",
+      "sha256": "1576f393a62df129d83cb168884e98a2acb4feea8fe64dff79ecce32ed5cd9f6"
+    },
+    {
+      "bytes": 12664,
+      "path": "PAPER2_NUMERIC_RECONCILIATION.csv",
+      "sha256": "c14e6b085f5838e87db204a917fcc1e81d5e8b9c2c0bbd0f352a426ab75f49f8"
+    },
+    {
+      "bytes": 190,
+      "path": "PAPER2_OUTCOME_FIREWALL_AUDIT.json",
+      "sha256": "db1fdd87f576012f1902c44cc9358a934dcccbdfd178656267224a07003fa5bf"
+    },
+    {
+      "bytes": 995,
+      "path": "PAPER2_OUTCOME_INSERTION_MAP.md",
+      "sha256": "0627c8b66fe9776593d8df9abe8bc2fa09906d091ef702461f174fd3518b16e3"
+    },
+    {
+      "bytes": 724,
+      "path": "PAPER2_PAPER1_OVERLAP_AUDIT.md",
+      "sha256": "deb8bde67d9c56ca030d3e2132978fd91bc3966914df94d7456320a98f0b6b30"
+    },
+    {
+      "bytes": 1195,
+      "path": "PAPER2_POST_AUTHORIZATION_EXECUTION_PLAN.md",
+      "sha256": "d4c822a60f6736b1d22034230415dee78e161a058f38c384768337da09ab51a0"
+    },
+    {
+      "bytes": 5333,
+      "path": "PAPER2_PROVENANCE.json",
+      "sha256": "f3358789948dcb07a9b9a0e9a3909560b76c140cc60ec38f30529413c3e5cbf6"
+    },
+    {
+      "bytes": 836,
+      "path": "PAPER2_RECOVERY_ESTIMAND_FORENSIC_AUDIT.md",
+      "sha256": "0cfbe45da1f36d66e6fca54f8019472f8b8a2422123f55928c8a08d6d3f9032b"
+    },
+    {
+      "bytes": 17264,
+      "path": "PAPER2_REFERENCE_AUDIT.csv",
+      "sha256": "e7a03ac1e9d0ae4a59d934c277a7b0ff28d0e624adacfff11cb561f2d995d586"
+    },
+    {
+      "bytes": 702,
+      "path": "PAPER2_REFERENCE_GAPS.md",
+      "sha256": "74089061fb94acbd3b5f993b77786167fc13a6e8355971773986562f0daadd07"
+    },
+    {
+      "bytes": 762,
+      "path": "PAPER2_REFERENCE_PRICE_FORENSIC_AUDIT.md",
+      "sha256": "af95e0deb0220a353d2a8c6a5ca5855d6a5c251fc2db7e9184695b5105ea9073"
+    },
+    {
+      "bytes": 624,
+      "path": "PAPER2_RELAPSE_FORENSIC_AUDIT.md",
+      "sha256": "88cd120c6a944749d93b2a8ca4ee53c46c47b19657aa9d1b4560586a16cb5d70"
+    },
+    {
+      "bytes": 1219,
+      "path": "PAPER2_RELEASE_QA.json",
+      "sha256": "6f24d423cf9c88fe958493185156abd50f836d8b4aa10eef4bbff13f415214fe"
+    },
+    {
+      "bytes": 1192,
+      "path": "PAPER2_RESISTANCE_METRIC_FORENSIC_AUDIT.md",
+      "sha256": "93880eb72793aed77c8835fb320591ba3ff64487a18d1963e3f79d71afd97b5b"
+    },
+    {
+      "bytes": 475,
+      "path": "PAPER2_RMST_DEFINITION_AUDIT.md",
+      "sha256": "7a5bba3e7ab605093e4f1bcb6b5d10f75fa189eee31a5b55021aca188682333f"
+    },
+    {
+      "bytes": 3686,
+      "path": "PAPER2_SOURCE_OF_TRUTH_HIERARCHY.md",
+      "sha256": "3875dabe12048899c45c6cc9b3b11121224cefe4da2a8be1cacaef9a8ec47e78"
+    },
+    {
+      "bytes": 801,
+      "path": "PAPER2_TABLE_AUDIT.csv",
+      "sha256": "4bf885bd1354d8b1a72f02a55fe35c9eadae81fae71a4f45f66ed5ff18546070"
+    },
+    {
+      "bytes": 5991,
+      "path": "PAPER2_TECHNICAL_EXCLUSION_AUDIT.csv",
+      "sha256": "789e325cacacf9a2315b3dec3d815cae89f1735a4e35e88faee9b39e296ba314"
+    },
+    {
+      "bytes": 22628,
+      "path": "PAPER2_TEMPORAL_STATUS_LANGUAGE_AUDIT.csv",
+      "sha256": "cd061fb0f671a4b2d431eb70d9da4e2bb0943aeafb0bbdec8f75936d60abf95f"
+    },
+    {
+      "bytes": 1862,
+      "path": "PAPER2_ZERO_KNOWN_DEFECT_GATE.json",
+      "sha256": "6063acaaffe53e9ad9121f36a5eaf48e3bc35bafc4ecaf343cf1a9cbcf7f7a5c"
+    },
+    {
+      "bytes": 427841,
+      "path": "PAPER2_ZERO_KNOWN_DEFECT_PREOUTCOME.docx",
+      "sha256": "095100446897f3ffda42bfd59a44d54e545917089983d48e54e8167d4678128e"
+    },
+    {
+      "bytes": 86407,
+      "path": "PAPER2_ZERO_KNOWN_DEFECT_PREOUTCOME.md",
+      "sha256": "27fae3898fe328da46c85afdcb911b17ba329d8820fce5f302ce4a3ef1f490de"
+    },
+    {
+      "bytes": 346908,
+      "path": "PAPER2_ZERO_KNOWN_DEFECT_PREOUTCOME_REVIEW.pdf",
+      "sha256": "09e5e4d9e527123fc60f253205d6ab49830eb0007660e3e43503798348a61f79"
+    }
+  ],
+  "contains_empirical_recovery_outcomes": false,
+  "parents": [
+    {
+      "artifacts_checked": 91,
+      "manifest_sha256": "98068b768c7c0e93b9dee87a482b8d9def0c175e811a9bed1c911e6b7e1b4843",
+      "path": "paper_outputs/paper2_primary_shock_recovery",
+      "status": "PASS"
+    },
+    {
+      "artifacts_checked": 45,
+      "manifest_sha256": "5ab65dd4a215eb6c821deba85a40811576fcc2ea8e17abdbf3db2ede0cf1ac1d",
+      "path": "paper_outputs/paper2_primary_shock_recovery_a3",
+      "status": "PASS"
+    },
+    {
+      "artifacts_checked": 41,
+      "manifest_sha256": "b8bd9095cf9bf861fd4391f0489e112ead0ef99cb1e3a372de09acfa11b4f73b",
+      "path": "paper_outputs/paper2_primary_shock_recovery_a31",
+      "status": "PASS"
+    },
+    {
+      "artifacts_checked": 35,
+      "manifest_sha256": "58ca6a5257068a123a779d217acd3131cf2b3c267db514ff0f87bd4266455a8d",
+      "path": "paper_outputs/paper2_primary_shock_recovery_a32",
+      "status": "PASS"
+    },
+    {
+      "artifacts_checked": 30,
+      "manifest_sha256": "f14888346850e40b0235fe2291fa84f036bbd1bbc44c70c271121f1caf65edf1",
+      "path": "paper_outputs/paper2_primary_shock_recovery_a32b",
+      "status": "PASS"
+    },
+    {
+      "artifacts_checked": 12,
+      "manifest_sha256": "161fbe0498829d0dfe94d1f3e18cfed528e93f8295da51e4d5d1d62dbb02002e",
+      "path": "paper_outputs/paper2_primary_shock_recovery_a32c",
+      "status": "PASS"
+    }
+  ],
+  "pre_outcome": true,
+  "release": "PAPER2_ZERO_KNOWN_DEFECT_PREOUTCOME",
+  "release_time": "2026-08-27T17:00:00+07:00",
+  "schema": "PAPER2_ZERO_KNOWN_DEFECT_PREOUTCOME_MANIFEST_1.0",
+  "summary": {
+    "empirical_recovery_outcomes_generated": 0,
+    "gate": "PASS_WITH_DOCUMENTED_EXTERNAL_LIMITATION",
+    "joint_80_percent_gap": 254,
+    "main_n": 232,
+    "primary_n": 249,
+    "recovery_authorized": false,
+    "strict_n": 60
+  }
+}

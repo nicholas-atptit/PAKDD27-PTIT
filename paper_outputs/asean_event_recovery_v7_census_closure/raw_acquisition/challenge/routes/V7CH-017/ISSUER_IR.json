@@ -1,0 +1,80 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:44:54.642382+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-017",
+  "final_url": "https://www.bing.com/search?format=rss&q=%22Astra+International+Tbk.%22+%22ASII%22+2025+investor+relations+announcement",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "\"Astra International Tbk.\" \"ASII\" 2025 investor relations announcement",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-017/ISSUER_IR.xml",
+  "response_bytes": 5458,
+  "response_sha256": "250bcbe39d43034e8e1b8555e7b37f19938e5be69db829f8c8a310ed5a089119",
+  "result_count": 10,
+  "results": [
+    {
+      "description": "Stack Overflow | The World\u2019s Largest Online Community for Developers",
+      "published_at": "Th 2, 24 thg 8 2026 04:49:00 GMT",
+      "title": "Newest Questions - Stack Overflow",
+      "url": "https://stackoverflow.com/"
+    },
+    {
+      "description": "I would like to implement undo/redo in a small paint application. It seems the Command Pattern fits the use nicely, but I am unsure how to best implement it. As I understand the pattern, it is nec...",
+      "published_at": "Th 2, 24 thg 8 2026 00:25:00 GMT",
+      "title": "Command Pattern for undo/redo in paint application",
+      "url": "https://stackoverflow.com/questions/12780063/command-pattern-for-undo-redo-in-paint-application"
+    },
+    {
+      "description": "I think you need to push a revert commit. So pull from github again, including the commit you want to revert, then use git revert and push the result. If you don't care about other people's clones of your github repository being broken, you can also delete and recreate the master branch on github after your reset: git push origin :master.",
+      "published_at": "CN, 23 thg 8 2026 05:05:00 GMT",
+      "title": "github - How do I reverse a commit in git? - Stack Overflow",
+      "url": "https://stackoverflow.com/questions/5381945/how-do-i-reverse-a-commit-in-git"
+    },
+    {
+      "description": "Anyone have a quick method for de-duplicating a generic List in C#?",
+      "published_at": "CN, 23 thg 8 2026 06:38:00 GMT",
+      "title": "Remove duplicates from a List<T> in C# - Stack Overflow",
+      "url": "https://stackoverflow.com/questions/47752/remove-duplicates-from-a-listt-in-c-sharp"
+    },
+    {
+      "description": "What are all the things I will need to check while analyzing a core dump file? Please tell me from scratch.",
+      "published_at": "CN, 23 thg 8 2026 14:16:00 GMT",
+      "title": "gdb - Core dump file analysis - Stack Overflow",
+      "url": "https://stackoverflow.com/questions/5115613/core-dump-file-analysis"
+    },
+    {
+      "description": "I would like to get a random value between 1 to 50 in Java. How may I do that with the help of Math.random();? How do I bound the values that Math.random() returns?",
+      "published_at": "CN, 23 thg 8 2026 12:00:00 GMT",
+      "title": "Getting random numbers in Java - Stack Overflow",
+      "url": "https://stackoverflow.com/questions/5887709/getting-random-numbers-in-java"
+    },
+    {
+      "description": "Is it possible to change the unit for Paint.setTextSize()? As far as I know, it's pixel but I like to set the text size in DIP for multiple screen support.",
+      "published_at": "CN, 23 thg 8 2026 20:57:00 GMT",
+      "title": "java - How to set unit for Paint.setTextSize () - Stack Overflow",
+      "url": "https://stackoverflow.com/questions/3061930/how-to-set-unit-for-paint-settextsize"
+    },
+    {
+      "description": "I am new to all things Kubernetes so still have much to learn. Have created a two node Kubernetes cluster and both nodes (master and worker) are ready to do work which is good: [monkey@k8s-dp1 ng...",
+      "published_at": "CN, 23 thg 8 2026 08:54:00 GMT",
+      "title": "Kubernetes - Pod Remains in ContainerCreating Status",
+      "url": "https://stackoverflow.com/questions/48190928/kubernetes-pod-remains-in-containercreating-status"
+    },
+    {
+      "description": "To start a program and then close command prompt without waiting for program to exit:",
+      "published_at": "Th 2, 24 thg 8 2026 01:58:00 GMT",
+      "title": "Bat file to run a .exe at the command prompt - Stack Overflow",
+      "url": "https://stackoverflow.com/questions/221730/bat-file-to-run-a-exe-at-the-command-prompt"
+    },
+    {
+      "description": "My Current Data for SELECT PROD_CODE FROM `PRODUCT` is PROD_CODE 2 5 7 8 22 10 9 11 I have tried all the four queries and none work. (Ref) SELECT CAST(PROD_CODE) AS INT FROM PRODUCT; SELECT CAST(",
+      "published_at": "CN, 23 thg 8 2026 21:11:00 GMT",
+      "title": "sql - Cast from VARCHAR to INT - MySQL - Stack Overflow",
+      "url": "https://stackoverflow.com/questions/12126991/cast-from-varchar-to-int-mysql"
+    }
+  ],
+  "route": "ISSUER_IR",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

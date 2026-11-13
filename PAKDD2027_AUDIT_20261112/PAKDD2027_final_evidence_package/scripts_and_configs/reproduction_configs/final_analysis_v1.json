@@ -1,0 +1,28 @@
+{
+  "version": "EMPIRICAL_FINAL_1.0.0",
+  "frozen_at_utc": "2026-11-02T16:57:17.645354+00:00",
+  "target": "Failure mechanisms and measurement propagation, not complete registry validity",
+  "primary_paired_scope": "SOURCE_LINKED_UNDERLYING_EVENT_ONLY; same-record unsourced matches reported separately",
+  "historical_representative": "Earliest observed historical disclosure per source-linked event, before outcomes are compared",
+  "horizons": [
+    20,
+    40,
+    60,
+    100
+  ],
+  "diagnostic_horizons": [
+    1,
+    2,
+    5,
+    10
+  ],
+  "support_floor_at_horizon": 10,
+  "support_fraction_at_horizon": 0.2,
+  "support_distinct_securities_at_horizon": 5,
+  "support_rule": "Both B0 and final must meet all minimum risk-set thresholds and mathematical identification; no threshold tuned to recovery proportions",
+  "fallback": "MRL and event-level measurement propagation are primary if no prespecified common recovery horizon meets support",
+  "common_support": "Separate equal valid-clock prefix and identical calendar-date intersection windows; actual support retained, no extrapolation",
+  "cluster_bootstrap_reps": 2000,
+  "cluster_bootstrap_seed": 2026110301,
+  "source_attempt_rule": "Reuse authenticated blocked-route receipts; new public routes only, no repeated blocked endpoint requests"
+}

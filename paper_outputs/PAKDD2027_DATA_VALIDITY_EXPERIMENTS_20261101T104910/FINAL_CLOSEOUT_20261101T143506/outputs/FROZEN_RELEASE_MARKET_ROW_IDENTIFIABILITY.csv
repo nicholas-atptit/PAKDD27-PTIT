@@ -1,0 +1,5 @@
+market,n,t_max,S_at_t_max,n_risk_at_t_max,t_max_type,survival_reaches_zero,risk_set_exhausted_by,rec100_identifiable,published_rec100_carry_forward,rec100_bound_lo
+Indonesia,8,3.0,0.0,1,EVENT,True,SURVIVAL_ZERO,True,1.0,1.0
+Malaysia,1,1.0,0.0,1,EVENT,True,SURVIVAL_ZERO,True,1.0,1.0
+Thailand,33,60.0,0.06526806526806526,1,CENSORING,False,CENSORING_WITH_POSITIVE_SURVIVAL,False,0.9347319347319347,0.9347319347319347
+Vietnam,15,233.0,0.0,2,EVENT,True,SURVIVAL_ZERO,True,0.8666666666666666,0.8666666666666666

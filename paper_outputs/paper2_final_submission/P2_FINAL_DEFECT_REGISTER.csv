@@ -1,0 +1,7 @@
+defect_id,severity,location,description,fix,status
+P2F-001,INTERNAL,parent nomenclature,Parent 127/120/20/68/16/52 counts were described with final terminology before the observability amendment.,Mapped every value to CURRENT_RECENT_PREOUTCOME_* without modifying parent artifacts.,FIXED
+P2F-002,INTERNAL,Vietnam analysis scope,The immediate parent retained all 62 Vietnam securities even though 28 recent cells were nonterminal.,"Applied the pre-outcome all-three-cells-terminal observability rule, deriving 43 securities.",FIXED
+P2F-003,INTERNAL,analysis denominator,The 645-cell denominator belonged to the superseded full-62 Vietnam scope.,Recomputed the final denominator as 3*(59+10+84+43)=588 and independently verified 588/588 terminal.,FIXED
+P2F-004,INTERNAL,outcome eligibility / censor clock,Six non-rights technical MAIN rows retained zero valid observations strictly before their next primary shock.,Preserved technical MAIN membership but excluded those rows pre-outcome from the outcome cohort using date availability only.,FIXED
+P2F-005,INTERNAL,relapse denominator,A recovered row with fewer than 20 post-recovery observations could be mislabeled no-relapse rather than follow-up censored.,Required an observed breach or complete 20-observation follow-up for the relapse denominator.,FIXED
+P2F-006,INTERNAL_ENVIRONMENT,DOCX test environment,"python-docx was absent, forcing an export-test deselection in the parent release.",Installed python-docx 1.2.0 and restored the DOCX/export test path.,FIXED

@@ -1,0 +1,80 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:45:03.108746+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-028",
+  "final_url": "https://www.bing.com/search?format=rss&q=site%3Asc.com.my+%22%22+OR+%226742%22+2021",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "site:sc.com.my \"\" OR \"6742\" 2021",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-028/REGULATOR_ARCHIVE.xml",
+  "response_bytes": 5570,
+  "response_sha256": "a471338734b0474d250a6c78a42badd4374a6b3d1a4fb1a8f13e48dde3b95672",
+  "result_count": 10,
+  "results": [
+    {
+      "description": "Ever wondered how to make a robot come alive with just a few lines of code? At Robotic Coding\u2122, we\u2019ve seen beginners transform from total novices to confident coders who build robots that navigate, sense, and even \u201cthink.\u201d",
+      "published_at": "Th 2, 24 thg 8 2026 00:10:00 GMT",
+      "title": "Mastering Robotics Programming for Beginners: 12 Essential Steps (2025)",
+      "url": "https://roboticcoding.com/robotics-programming-for-beginners/"
+    },
+    {
+      "description": "Fascinated by robots? Follow this simple guide and learn how to use a robot simulator for programming a robot.",
+      "published_at": "Th 2, 17 thg 8 2026 09:08:00 GMT",
+      "title": "Robotics Programming: An Introductory Tutorial | Toptal\u00ae",
+      "url": "https://www.toptal.com/developers/robotics/programming-a-robot-an-introductory-tutorial"
+    },
+    {
+      "description": "Let's take a tour of those top 6 programming languages which can solve common problems your robot acquires and replace them with solutions most businesses and customers expect: 1. C / C++.",
+      "published_at": "Th 7, 22 thg 8 2026 07:44:00 GMT",
+      "title": "Top 6 Programming Languages to Learn for Robotics",
+      "url": "https://www.geeksforgeeks.org/blogs/top-6-programming-languages-to-learn-for-robotics/"
+    },
+    {
+      "description": "In robotics, programming languages are important components of robot design, as they allow to breathe life into the physical structure of robots. Programming languages are responsible for making robots functional and intelligent, so they can perform tasks with precision like humans.",
+      "published_at": "Th 3, 11 thg 8 2026 23:20:00 GMT",
+      "title": "Robotics - Programming Languages - Online Tutorials Library",
+      "url": "https://www.tutorialspoint.com/robotics/robotics-programming-languages.htm"
+    },
+    {
+      "description": "From the beginner-friendly block coding of Makeblock mBlock and VEXcode to the powerhouse industrial solutions like RoboDK and the open-source giant ROS, we break down each platform\u2019s strengths, weaknesses, and ideal users. Plus, we\u2019ll reveal expert tips on choosing the perfect software for your goals and hardware.",
+      "published_at": "Th 7, 22 thg 8 2026 04:30:00 GMT",
+      "title": "Top 12 Robotics Coding Software Platforms to Master in 2025",
+      "url": "https://roboticcoding.com/robotics-coding-software/"
+    },
+    {
+      "description": "Since 2019 I\u2019ve been teaching how to program robots online, to tens of thousands of people. My goal is to teach you exactly what you need to know, in a practical way, so you can directly use what you learned in your own projects.",
+      "published_at": "CN, 23 thg 8 2026 21:26:00 GMT",
+      "title": "Learn Robot Programming - The Robotics Back-End",
+      "url": "https://roboticsbackend.com/"
+    },
+    {
+      "description": "Start your robotics programming journey with practical tips, beginner-friendly languages, and project ideas to help you build real-world skills.",
+      "published_at": "Th 7, 15 thg 8 2026 10:01:00 GMT",
+      "title": "Robotics Programming 101: The Ultimate Guide",
+      "url": "https://www.trossenrobotics.com/post/robotics-programming-basics"
+    },
+    {
+      "description": "Robotics Programming Languages \u2212 This chapter will explain the basics of some popular robotic programming languages and their applications in real-world robots.",
+      "published_at": "CN, 23 thg 8 2026 22:16:00 GMT",
+      "title": "Robotics Tutorial - Online Tutorials Library",
+      "url": "https://www.tutorialspoint.com/robotics/index.htm"
+    },
+    {
+      "description": "This guide is a full robot programming explained overview\u2014how robots are programmed across every level, from dragging blocks on a screen to writing real-time C++ for industrial arms.",
+      "published_at": "CN, 23 thg 8 2026 01:30:00 GMT",
+      "title": "Robot Programming \u2014 Guide, Examples & FAQ",
+      "url": "https://bringontherobots.com/robot-programming-explained/"
+    },
+    {
+      "description": "Learn how to program a robot with simple steps, beginner tools, and clear examples to control sensors, motors, and basic movement.",
+      "published_at": "CN, 23 thg 8 2026 06:59:00 GMT",
+      "title": "How to Program a Robot: A Beginner-Friendly Guide",
+      "url": "https://www.digitalcitizen.life/how-to-program-a-robot/"
+    }
+  ],
+  "route": "REGULATOR_ARCHIVE",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

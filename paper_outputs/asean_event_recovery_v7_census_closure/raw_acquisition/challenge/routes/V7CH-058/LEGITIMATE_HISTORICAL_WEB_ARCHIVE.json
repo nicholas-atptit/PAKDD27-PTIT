@@ -1,0 +1,80 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:45:17.046085+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-058",
+  "final_url": "https://www.bing.com/search?format=rss&q=site%3Aweb.archive.org+%22%22+%22ADVANCADVANCED%22+2023",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "site:web.archive.org \"\" \"ADVANCADVANCED\" 2023",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-058/LEGITIMATE_HISTORICAL_WEB_ARCHIVE.xml",
+  "response_bytes": 7389,
+  "response_sha256": "1498455f406831b8fb5cf75fa4d796884b84e5a67e9bc7f73eed1e9e55547189",
+  "result_count": 10,
+  "results": [
+    {
+      "description": "Dear martijnk79 i has the same problem, that 2 windows opening on a few windows 8.1 clients. The problem is or was the Internet Explorer 11 engine! I installed the latest version of Internet Explorer and now its works! Also please check Updates and Update your Internet Explorer to solve this problem. I know that is a ugly problem! \ud83d\ude42 Best regards",
+      "published_at": "Th 6, 31 thg 7 2026 07:05:00 GMT",
+      "title": "Internet Explorer mode issue | Microsoft Community Hub",
+      "url": "https://techcommunity.microsoft.com/discussions/edgeinsiderdiscussions/internet-explorer-mode-issue/1647838"
+    },
+    {
+      "description": "On Windows 10, you see a whole section of options named \"Internet Explorer Compatibility\". It looks like this. These same options also appear if you install Edge on Windows Server 2019, and Server 2012. But they do not appear on Server 2016. My question is... why? Server 2012 R2 Server 2016 (1607) Server 2019",
+      "published_at": "Th 3, 18 thg 8 2026 13:10:00 GMT",
+      "title": "Internet Explorer Compatibility Settings Missing on Server 2016 ...",
+      "url": "https://techcommunity.microsoft.com/discussions/edgeinsiderenterprise/internet-explorer-compatibility-settings-missing-on-server-2016/2816825"
+    },
+    {
+      "description": "tms00 Hi, it's not working I've followed the step by step and chose the IE 11 save and restarted the Edge and when I open the application the IE compatibility is set to IE 7, why microsoft makes this too hidden and dificult to dealing with? is it not more easy to let me choose in Edge what version I desire when I click in IE compatibility button?",
+      "published_at": "Th 7, 22 thg 8 2026 04:16:00 GMT",
+      "title": "How to change IE compatibility mode from IE7 to IE11 in Microsoft Edge?",
+      "url": "https://techcommunity.microsoft.com/discussions/edgeinsiderdiscussions/how-to-change-ie-compatibility-mode-from-ie7-to-ie11-in-microsoft-edge/3278960"
+    },
+    {
+      "description": "Edge, Internet Explorer Mode 5 Hello everyone! My question is a very recent one, since I just Installed Windows 11 and realized Internet Explorer does not come any long with the OS. Apparently, you can now use the \"Internet Explorer mode\" function in Microsoft Edge, but I have encountered some inconsistencies.",
+      "published_at": "Th 6, 07 thg 8 2026 17:13:00 GMT",
+      "title": "Edge, Internet Explorer Mode 5 | Microsoft Community Hub",
+      "url": "https://techcommunity.microsoft.com/discussions/edgeinsiderenterprise/edge-internet-explorer-mode-5/2850382"
+    },
+    {
+      "description": "Clear corrupted update files This is quite good free way to delete and clear all cache & junk files on Windows 11/10. The strategic approach gives you surgical control over your system's temporary data, allowing you to balance performance, storage space, and convenience according to your specific needs at any given time.",
+      "published_at": "CN, 23 thg 8 2026 06:16:00 GMT",
+      "title": "How to clear all cache and junk files from my Windows 11/10 computer ...",
+      "url": "https://techcommunity.microsoft.com/discussions/windows11/how-to-clear-all-cache-and-junk-files-from-my-windows-1110-computer/4484945"
+    },
+    {
+      "description": "In Windows 11, Internet Explorer is still available but it's not the default browser anymore; instead, Microsoft Edge is the \"Microsoft\" recommended browser. However, Internet Options is still available in Windows 11, and some software connections can be influenced by its settings.",
+      "published_at": "Th 7, 22 thg 8 2026 00:34:00 GMT",
+      "title": "Internet Properties (AKA Internet Options) settings apply not only to ...",
+      "url": "https://techcommunity.microsoft.com/discussions/windows-security/internet-properties-aka-internet-options-settings-apply-not-only-to-internet-exp/3739462"
+    },
+    {
+      "description": "IT Security department requested to delete the folders from all workstations. I can't find any articles about this subject. Many thanks in advance if you can...",
+      "published_at": "Th 5, 20 thg 8 2026 22:12:00 GMT",
+      "title": "Can I delete Internet Folder (x86) and Internet folders from W11?",
+      "url": "https://techcommunity.microsoft.com/discussions/windows10iot/can-i-delete-internet-folder-x86-and-internet-folders-from-w11/4218295"
+    },
+    {
+      "description": "Marcello_L2355 To clarify, is the program that needs Internet Explorer used only internally within your organization? If so, have you tried following the instructions to set up IE mode for your managed computers? Or is the program being accessed by end users using consumer devices and you are trying to load it for them in IE mode automatically?",
+      "published_at": "Th 7, 22 thg 8 2026 18:35:00 GMT",
+      "title": "Command line for edge in IE Mode | Microsoft Community Hub",
+      "url": "https://techcommunity.microsoft.com/discussions/edgeinsiderenterprise/command-line-for-edge-in-ie-mode/2415465"
+    },
+    {
+      "description": "On somes computers, IE Mode open a new Internet Explorer windows with the message \"To open this page in Internet Explorer mode, reinstall Microsoft Edge with administrator privileges.\" It mess with the SSO on somes app if not openned with IE mode inside Edge. Reinstalling with the MSI with admin rights doesn't solve the problem.",
+      "published_at": "Th 7, 15 thg 8 2026 05:14:00 GMT",
+      "title": "To open this page in Internet Explorer mode, reinstall Microsoft Edge ...",
+      "url": "https://techcommunity.microsoft.com/discussions/edgeinsiderenterprise/to-open-this-page-in-internet-explorer-mode-reinstall-microsoft-edge-with-admini/2139930"
+    },
+    {
+      "description": "Hi, my file explorer lags (or freezes for few seconds) every time i rename files and happened in any folder or files in any drive. Specifically, it happens...",
+      "published_at": "Th 6, 21 thg 8 2026 02:01:00 GMT",
+      "title": "Windows 11 File Explorer freezes when renaming files",
+      "url": "https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/windows-11-file-explorer-freezes-when-renaming-files/2759407"
+    }
+  ],
+  "route": "LEGITIMATE_HISTORICAL_WEB_ARCHIVE",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

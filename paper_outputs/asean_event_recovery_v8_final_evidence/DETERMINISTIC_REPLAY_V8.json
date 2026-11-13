@@ -1,0 +1,19 @@
+{
+  "artifacts_compared": 59,
+  "builder": "scripts/event_recovery/recovery_v8/build_deterministic_v8.py",
+  "deterministic_replay_pass": true,
+  "frozen_at_utc": "2026-08-24T00:00:00+00:00",
+  "mismatch_count": 0,
+  "mismatches": [],
+  "runs": [
+    {
+      "return_code": 0,
+      "stdout": "{\n  \"authorized_sample\": 0,\n  \"gates\": {\n    \"CLUSTERING_QA_READY_V8\": \"TRUE\",\n    \"EVENT_RECALL_AUDIT_READY_V8\": \"FALSE\",\n    \"FULL_FOUR_MARKET_EVENT_CENSUS_READY_V8\": \"FALSE\",\n    \"FULL_FOUR_MARKET_PRICE_SCOPE_READY\": \"PASS_WITH_WARNINGS\",\n    \"OPEN_CHALLENGE_READY_V8\": \"FALSE\",\n    \"PAPER_EMPIRICAL_CORE_READY_V8\": \"FALSE\",\n    \"POSITIVE_CONTROL_RECALL_READY_V8\": \"FALSE\",\n    \"PRICE_LAYER_ID_READY\": \"TRUE\",\n    \"PRICE_LAYER_MY_READY\": \"TRUE\",\n    \"PRICE_LAYER_TH_READY\": \"PASS_WITH_WARNINGS\",\n    \"PRICE_LAYER_VN_READY\": \"TRUE\",\n    \"PRIMARY_RECOVERY_SAMPLE_ADEQUATE_V8\": \"FALSE\",\n    \"PRIMARY_SHOCK_SEMANTIC_VALIDATION_READY_V8\": \"FALSE\",\n    \"RECOVERY_ANALYSIS_READY_V8\": \"NOT_RUN\",\n    \"RECOVERY_EVENT_ONTOLOGY_READY\": \"TRUE\",\n    \"RECOVERY_RESTART_ALLOWED_V8\": \"FALSE\",\n    \"VIETNAM_PRIMARY_SAMPLE_PRESENT\": \"FALSE\"\n  },\n  \"primary_shocks\": 80,\n  \"status\": \"PASS_FAIL_CLOSED\",\n  \"technical_sample\": 44,\n  \"terminal_cells\": 771\n}"
+    },
+    {
+      "return_code": 0,
+      "stdout": "{\n  \"authorized_sample\": 0,\n  \"gates\": {\n    \"CLUSTERING_QA_READY_V8\": \"TRUE\",\n    \"EVENT_RECALL_AUDIT_READY_V8\": \"FALSE\",\n    \"FULL_FOUR_MARKET_EVENT_CENSUS_READY_V8\": \"FALSE\",\n    \"FULL_FOUR_MARKET_PRICE_SCOPE_READY\": \"PASS_WITH_WARNINGS\",\n    \"OPEN_CHALLENGE_READY_V8\": \"FALSE\",\n    \"PAPER_EMPIRICAL_CORE_READY_V8\": \"FALSE\",\n    \"POSITIVE_CONTROL_RECALL_READY_V8\": \"FALSE\",\n    \"PRICE_LAYER_ID_READY\": \"TRUE\",\n    \"PRICE_LAYER_MY_READY\": \"TRUE\",\n    \"PRICE_LAYER_TH_READY\": \"PASS_WITH_WARNINGS\",\n    \"PRICE_LAYER_VN_READY\": \"TRUE\",\n    \"PRIMARY_RECOVERY_SAMPLE_ADEQUATE_V8\": \"FALSE\",\n    \"PRIMARY_SHOCK_SEMANTIC_VALIDATION_READY_V8\": \"FALSE\",\n    \"RECOVERY_ANALYSIS_READY_V8\": \"NOT_RUN\",\n    \"RECOVERY_EVENT_ONTOLOGY_READY\": \"TRUE\",\n    \"RECOVERY_RESTART_ALLOWED_V8\": \"FALSE\",\n    \"VIETNAM_PRIMARY_SAMPLE_PRESENT\": \"FALSE\"\n  },\n  \"primary_shocks\": 80,\n  \"status\": \"PASS_FAIL_CLOSED\",\n  \"technical_sample\": 44,\n  \"terminal_cells\": 771\n}"
+    }
+  ],
+  "schema": "ASEAN_EVENT_RECOVERY_V8_DETERMINISTIC_REPLAY_1.0"
+}

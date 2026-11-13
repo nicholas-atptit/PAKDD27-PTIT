@@ -1,0 +1,80 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:44:48.938151+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-002",
+  "final_url": "https://www.bing.com/search?format=rss&q=%22Erajaya+Swasembada+Tbk.%22+%22ERAA%22+2024+investor+relations+announcement",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "\"Erajaya Swasembada Tbk.\" \"ERAA\" 2024 investor relations announcement",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-002/ISSUER_IR.xml",
+  "response_bytes": 4383,
+  "response_sha256": "5dbb52ae7cdfca7be7ea848828825b5e626c72e1ef79713fd4ea1fb916571f01",
+  "result_count": 10,
+  "results": [
+    {
+      "description": "Gmail is email that\u2019s intuitive, efficient, and useful. 15 GB of storage, less spam, and mobile access.",
+      "published_at": "CN, 23 thg 8 2026 13:04:00 GMT",
+      "title": "Gmail",
+      "url": "https://accounts.google.com/login?service=mail"
+    },
+    {
+      "description": "Not your computer? Use a private browsing window to sign in. Learn more about using Guest mode Next Create account",
+      "published_at": "Th 7, 22 thg 8 2026 12:59:00 GMT",
+      "title": "Sign in - Google Accounts",
+      "url": "https://accounts.google.com/"
+    },
+    {
+      "description": "Explore Google's official YouTube channel for videos on organizing and making the world's information accessible and useful.",
+      "published_at": "CN, 23 thg 8 2026 13:12:00 GMT",
+      "title": "Google - YouTube",
+      "url": "https://www.youtube.com/google"
+    },
+    {
+      "description": "Search the world's information, including webpages, images, videos and more. Google has many special features to help you find exactly what you're looking for.",
+      "published_at": "CN, 23 thg 8 2026 02:20:00 GMT",
+      "title": "Google",
+      "url": "https://google.net/"
+    },
+    {
+      "description": "The Letter G Song introduces kids to the letter G and also teaches the sound that it makes. Come join Gracie and friends as they sing, dance, and learn about the letter G.",
+      "published_at": "CN, 23 thg 8 2026 12:07:00 GMT",
+      "title": "Letter G Song | Letter Recognition and Phonics with Gracie\u2019s Corner ...",
+      "url": "https://www.youtube.com/watch?v=M0g68RSI3mE"
+    },
+    {
+      "description": "Typographic variants Typographic variants include a double-storey and a single-storey g. The modern lowercase g has two typographic variants: the single-storey (sometimes \"opentail\") g, and the double-storey (sometimes \"looptail\") g.",
+      "published_at": "Th 7, 22 thg 8 2026 19:25:00 GMT",
+      "title": "G - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/G"
+    },
+    {
+      "description": "Google \u7684\u5176\u4ed6\u8a9e\u8a00\u7248\u672c\uff1a English \u5ee3\u544a \u95dc\u65bc Google Google.com in English",
+      "published_at": "CN, 23 thg 8 2026 07:57:00 GMT",
+      "title": "Google",
+      "url": "https://www.google.com/?hl=zh-TW"
+    },
+    {
+      "description": "Google's service, offered free of charge, instantly translates words, phrases, and web pages between English and over 100 other languages.",
+      "published_at": "Th 7, 22 thg 8 2026 13:06:00 GMT",
+      "title": "Google Translate",
+      "url": "https://translate.google.com/"
+    },
+    {
+      "description": "Google Images. The most comprehensive image search on the web.",
+      "published_at": "Th 7, 22 thg 8 2026 13:06:00 GMT",
+      "title": "Google Images",
+      "url": "https://images.google.com/"
+    },
+    {
+      "description": "Not your computer? Use a private browsing window to sign in. Learn more about using Guest mode",
+      "published_at": "CN, 23 thg 8 2026 13:12:00 GMT",
+      "title": "Sign in - Google Accounts",
+      "url": "https://classroom.google.com/"
+    }
+  ],
+  "route": "ISSUER_IR",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

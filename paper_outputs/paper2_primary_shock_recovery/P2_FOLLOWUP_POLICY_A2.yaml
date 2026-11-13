@@ -1,0 +1,9 @@
+schema: ASEAN_PAPER2_FOLLOWUP_POLICY_A2_1.0
+minimum_valid_followup:
+  post_event_price_observations: 1
+  reference_valid: true
+  timing_valid: true
+series_ends_before_recovery_or_horizon: RIGHT_CENSOR_AT_LAST_VALID_OBSERVABLE_SESSION
+unobserved_horizons_may_not_be_coded_as_failures: true
+fabricated_recovery_100_forbidden: true
+audit_finding: UPSTREAM_POST_EVENT_FOLLOWUP_VALID_ALREADY_EQUALS_THE_ONE_OBSERVATION_RULE_ZERO_EVENTS_RESCUED_RULE_FROZEN_TO_PREVENT_REGRESSION

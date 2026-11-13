@@ -1,0 +1,80 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:45:06.997993+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-041",
+  "final_url": "https://www.bing.com/search?format=rss&q=%22%22+%225235SS%22+2024+%28default+OR+merger+OR+fire+OR+suspension+OR+acquisition+OR+sanction+OR+rights+issue%29",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "\"\" \"5235SS\" 2024 (default OR merger OR fire OR suspension OR acquisition OR sanction OR rights issue)",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-041/WEB_SEARCH_DISCOVERY.xml",
+  "response_bytes": 5332,
+  "response_sha256": "a6b83d488deabe7bf4029221a95805e53f79ffa19883f9596122261bd5f75982",
+  "result_count": 10,
+  "results": [
+    {
+      "description": "But there really is only one kind of fish taco that I routinely make myself at home: these easy pan-seared fish tacos with citrusy mayo and a simple cabbage slaw. They\u2019re ready in about 20 minutes and they hit the spot every time.",
+      "published_at": "CN, 23 thg 8 2026 00:19:00 GMT",
+      "title": "Easy Fish Tacos Recipe - Simply Recipes",
+      "url": "https://www.simplyrecipes.com/recipes/fish_tacos/"
+    },
+    {
+      "description": "These fish tacos are so flavorful and satisfying but you will feel good and light at the end of the meal. This recipe is party sized and can be scaled down to feed a smaller crowd.",
+      "published_at": "CN, 23 thg 8 2026 01:52:00 GMT",
+      "title": "Fish Tacos Recipe with Best Fish Taco Sauce!",
+      "url": "https://natashaskitchen.com/fish-tacos-recipe/"
+    },
+    {
+      "description": "You don\u2019t have to leave your house to enjoy delicious fish tacos! This recipe makes perfectly seasoned, beer-battered crispy fish for tacos and tops them with a homemade zesty sauce and shredded cabbage.",
+      "published_at": "Th 7, 22 thg 8 2026 02:07:00 GMT",
+      "title": "Fish Tacos Recipe",
+      "url": "https://www.allrecipes.com/recipe/53729/fish-tacos/"
+    },
+    {
+      "description": "From tilapia fish tacos to baja-style fish tacos with a creamy white sauce, explore our best and tastiest recipes!",
+      "published_at": "Th 7, 22 thg 8 2026 12:59:00 GMT",
+      "title": "Fish Tacos - Allrecipes",
+      "url": "https://www.allrecipes.com/recipes/16562/world-cuisine/latin-american/mexican/main-dishes/tacos/fish/"
+    },
+    {
+      "description": "Our easy fish tacos recipe results in the most flavorful, flaky tacos with very little work involved. Skip going out\u2014make these instead!",
+      "published_at": "Th 7, 22 thg 8 2026 17:09:00 GMT",
+      "title": "Best Fish Taco Recipe - Delish",
+      "url": "https://www.delish.com/cooking/recipe-ideas/a53296/easy-fish-taco-recipe/"
+    },
+    {
+      "description": "This fish tacos recipe is bright and flavorful, paired with a zesty seasoning, fresh slaw, and simple sauce! It\u2019s perfect for an easy weeknight meal.",
+      "published_at": "Th 6, 21 thg 8 2026 07:16:00 GMT",
+      "title": "The Most Epic Fish Tacos Recipe \u2013 A Couple Cooks",
+      "url": "https://www.acouplecooks.com/fish-tacos/"
+    },
+    {
+      "description": "These are the best fish tacos I've ever eaten! So easy to make, with seasoned white fish, crunchy cabbage, avocado and creamy fish taco sauce.",
+      "published_at": "Th 6, 21 thg 8 2026 04:24:00 GMT",
+      "title": "Easy Fish Tacos Recipe - Kristine's Kitchen",
+      "url": "https://kristineskitchenblog.com/fish-tacos/"
+    },
+    {
+      "description": "This is a really easy recipe for marinated fish tacos that tastes incredible! The red cabbage slaw is so easy to make and is a perfect side for the tacos.",
+      "published_at": "Th 6, 21 thg 8 2026 13:28:00 GMT",
+      "title": "Fish Tacos - RecipeTin Eats",
+      "url": "https://www.recipetineats.com/marinated-fish-tacos/"
+    },
+    {
+      "description": "Fish tacos may evoke memories of beaches and margaritas, but this dish comes in clutch all year long, whether you want a fun way to add more seafood into your diet or need a fast,...",
+      "published_at": "Th 7, 22 thg 8 2026 01:46:00 GMT",
+      "title": "28 Best Fish Taco Recipes & Ideas | Food Network",
+      "url": "https://www.foodnetwork.com/recipes/photos/fish-taco-recipes"
+    },
+    {
+      "description": "Enjoy these delicious fish tacos with creamy garlic lime sauce, perfect for casual dinners! Easy, gluten-free, and ready in under 30 minutes.",
+      "published_at": "Th 6, 21 thg 8 2026 17:10:00 GMT",
+      "title": "Ultimate Fish Tacos Recipe with Best Fish Taco Sauce!",
+      "url": "https://www.recipesbylucy.com/fish-tacos-recipe-with-best-fish-taco-sauce/"
+    }
+  ],
+  "route": "WEB_SEARCH_DISCOVERY",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

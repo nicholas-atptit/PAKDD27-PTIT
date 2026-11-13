@@ -1,0 +1,20 @@
+{
+  "OBSERVABILITY_SELECTION_ONLY": true,
+  "OUTCOME_N_AT_UNIVERSE_FREEZE": 0,
+  "UNIVERSE_SELECTION_OUTCOME_DRIVEN": false,
+  "common_event_entry_cutoff": "2026-06-01",
+  "event_entry_start": "2024-01-01",
+  "final_analysis_cell_n": 588,
+  "final_analysis_security_n": 196,
+  "frozen_at_utc": "2026-08-28T04:00:00+00:00",
+  "malaysia_frozen_member_source_sha256": "b1409633aa52cc9edfd5c244af1cf328654ea5024f776b315c69bc8d9bdc16e0",
+  "market_security_counts": {
+    "Indonesia": 59,
+    "Malaysia": 10,
+    "Thailand": 84,
+    "Vietnam": 43
+  },
+  "schema": "P2_FINAL_STUDY_UNIVERSE_FREEZE_1.0",
+  "source_census_sha256": "76fa5a47a720026e218ea6f7dd2e060e7fd075a26c7c8987f8a69f0893ebadd0",
+  "study_universe_sha256": "8d8c4260722592d8a54d5da2560204df4155e27703d7487f820855eea18c5589"
+}

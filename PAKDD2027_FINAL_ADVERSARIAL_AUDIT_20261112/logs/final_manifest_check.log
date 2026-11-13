@@ -1,0 +1,28 @@
+{
+  "release": "K:\\VSEF NEW PAPER\\paper_outputs\\PAKDD2027_EMPIRICAL_FINAL_20261102T165645Z",
+  "manifest_sha256": "b443586ee44d8b394a35191454520ebd521ee9e6f71daabdc5a423c9b82028de",
+  "manifest_bytes": 159115,
+  "declared_entries": 1072,
+  "manifest_line_count": 1072,
+  "duplicate_entries": [],
+  "malformed_lines": [],
+  "verified_ok": 1071,
+  "changed": [
+    {
+      "path": "README_REPRODUCE.md",
+      "declared": "e2d1f624d3d4e8ee1f931f5460435ae2a369608df878dc21971701cc805d7f48",
+      "actual": "906485d2c428558b2c876e75cb9b1dd9cfa73e94111eb4d9ddaae9d595658193",
+      "size_now": 6186,
+      "mtime_utc": "2026-11-02T18:52:57Z"
+    }
+  ],
+  "missing": [],
+  "covered_bytes_now": 316187147,
+  "files_in_tree": 1074,
+  "unexpected_files_in_tree": [
+    "SEAL_VERIFICATION.json",
+    "SHA256SUMS.txt"
+  ],
+  "declared_but_absent": [],
+  "elapsed_s": 0.67
+}

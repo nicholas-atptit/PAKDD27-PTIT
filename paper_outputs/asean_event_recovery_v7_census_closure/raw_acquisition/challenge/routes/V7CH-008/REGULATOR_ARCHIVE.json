@@ -1,0 +1,80 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:44:52.949706+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-008",
+  "final_url": "https://www.bing.com/search?format=rss&q=site%3Aojk.go.id+%22%22+OR+%22ARTO%22+2024",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "site:ojk.go.id \"\" OR \"ARTO\" 2024",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-008/REGULATOR_ARCHIVE.xml",
+  "response_bytes": 3836,
+  "response_sha256": "20c6f928f13f93ef7ac8fc8d7e08c978403b81330a3f441b41c5b56b23774b08",
+  "result_count": 10,
+  "results": [
+    {
+      "description": "Outlook",
+      "published_at": "CN, 23 thg 8 2026 07:57:00 GMT",
+      "title": "Outlook",
+      "url": "https://www.outlook.com/owa/cridf.iledefrance.fr"
+    },
+    {
+      "description": "Outlook",
+      "published_at": "CN, 23 thg 8 2026 11:17:00 GMT",
+      "title": "Outlook",
+      "url": "https://outlook.com/owa/Office365.com"
+    },
+    {
+      "description": "Sign-in options Usage Guidelines URL: Privacy Policy URL: ...",
+      "published_at": "Th 4, 19 thg 8 2026 14:14:00 GMT",
+      "title": "Outlook.com - Sign in to your account",
+      "url": "https://ipazuredeploymentdashboard.protection.outlook.com/"
+    },
+    {
+      "description": "Sh\u00ebrbimi Outlook p\u00ebr menaxhimin e email-eve dhe kalendarit tuaj.",
+      "published_at": "Th 6, 21 thg 8 2026 22:25:00 GMT",
+      "title": "ps.outlook.com",
+      "url": "https://ps.outlook.com/Powershell"
+    },
+    {
+      "description": "{ \"applinks\": { \"apps\": [], \"details\": [ { \"appIDs\": [\"9KBH5RKYEW.com.microsoft.loop-dogfood\", \"SGGM6D27TK.com.microsoft.loop\"], \"paths\": [\"*/fl-59584e83 ...",
+      "published_at": "Th 3, 11 thg 8 2026 19:38:00 GMT",
+      "title": "na01.safelinks.protection.outlook.com",
+      "url": "https://na01.safelinks.protection.outlook.com/apple-app-site-association"
+    },
+    {
+      "description": "Outlook.com",
+      "published_at": "CN, 23 thg 8 2026 21:33:00 GMT",
+      "title": "Outlook.com",
+      "url": "https://olmoauth.outlook.com/api/googleoauthredir/outlook-oauth://com.microsoft.office.outlook/android/google/oauth2redirect?state=33456429-8e5c-44a5-9cc4-6cbe85698cb0"
+    },
+    {
+      "description": "Outlook.com",
+      "published_at": "Th 3, 18 thg 8 2026 10:54:00 GMT",
+      "title": "Outlook.com",
+      "url": "https://olmoauth.outlook.com/api/googleoauthredir/com.microsoft.office.outlook:/mac/google/oauth2redirect"
+    },
+    {
+      "description": "Download free Microsoft Outlook email and calendar, plus Office Online apps like Word, Excel, and PowerPoint. Sign in to access your Outlook email account.",
+      "published_at": "CN, 23 thg 8 2026 13:33:00 GMT",
+      "title": "Microsoft Outlook Personal Email and Calendar | Microsoft 365",
+      "url": "https://www.outlook.com/bookwithme/?bO=2"
+    },
+    {
+      "description": "Outlook",
+      "published_at": "Th 2, 24 thg 8 2026 01:15:00 GMT",
+      "title": "Outlook",
+      "url": "https://www.outlook.com/owa/schools.nyc.gov"
+    },
+    {
+      "description": "Manage your newsletters and subscriptions efficiently with Outlook.",
+      "published_at": "Th 7, 22 thg 8 2026 07:22:00 GMT",
+      "title": "Outlook",
+      "url": "https://www.outlook.com/newsletters"
+    }
+  ],
+  "route": "REGULATOR_ARCHIVE",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

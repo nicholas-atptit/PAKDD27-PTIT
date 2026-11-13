@@ -1,0 +1,14 @@
+{
+  "version": "SOURCE-ONTOLOGY-1.0.0",
+  "repository": "K:\\VSEF NEW PAPER",
+  "prior_release": "K:\\VSEF NEW PAPER\\paper_outputs\\PAKDD2027_HUMAN_LABEL_INTEGRATION_20261102T094734",
+  "workspace": "K:\\VSEF NEW PAPER\\paper_outputs\\PAKDD2027_SOURCE_ONTOLOGY_RECONCILIATION_20261102T120436",
+  "objective": "Source recovery, frozen-ontology consistency, canonical-pair correction, blank third-party adjudication packet and conditional H4 execution contract",
+  "permitted_writes": "K:\\VSEF NEW PAPER\\paper_outputs\\PAKDD2027_SOURCE_ONTOLOGY_RECONCILIATION_20261102T120436",
+  "no_unchanged_experiment_reruns": true,
+  "no_AI_adjudication_labels": true,
+  "no_policy_amendments_approved": true,
+  "source_access": "Direct public official GET only; stop at access-control responses; do not bypass",
+  "stopping_condition": "Archive all available local/public official evidence and execute integrity/schema/graph/contract checks; retain unresolved human/policy/document dependencies",
+  "continue_existing_session": false
+}

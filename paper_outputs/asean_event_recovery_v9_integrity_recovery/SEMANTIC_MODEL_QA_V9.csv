@@ -1,0 +1,2 @@
+scope,value,reviewed_records,agreement,cohen_kappa,reviewer_A_primary_precision,reviewer_A_primary_recall,reviewer_B_primary_precision,reviewer_B_primary_recall,false_primary_rate,false_negative_rate,status
+OVERALL,ALL,600,0.755,0.6612812172370226,1.0,1.0,0.8723404255319149,0.5125,0.01,0.4875,MODEL_ASSISTED_COMPLETE_NOT_HUMAN_VALIDATION

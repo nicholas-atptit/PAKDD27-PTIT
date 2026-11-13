@@ -1,0 +1,43 @@
+{
+  "docx_export_tests": {
+    "errors": 0,
+    "failures": 0,
+    "junit_path": "paper_outputs/paper2_final_submission/test_results/docx.xml",
+    "junit_sha256": "c17acc6507e601294b3dee0e562660fe709be8c8b46f9162c6b2f4a5468ec932",
+    "passed": 8,
+    "skipped": 0,
+    "status": "PASS",
+    "tests": 8
+  },
+  "event_recovery_suite": {
+    "errors": 0,
+    "failures": 0,
+    "junit_path": "paper_outputs/paper2_final_submission/test_results/event_recovery.xml",
+    "junit_sha256": "dd34a3ca423a5b59d1b5fc1fc09fe073d86f19aeb9faf7ff2acd708b8c4a1b26",
+    "passed": 570,
+    "skipped": 0,
+    "status": "PASS",
+    "tests": 570
+  },
+  "focused_final_paper2": {
+    "errors": 0,
+    "failures": 0,
+    "junit_path": "paper_outputs/paper2_final_submission/test_results/focused.xml",
+    "junit_sha256": "9852da3fe9d8cc4f00340db3cd6e0aa6c8fa642a0730ec5fc3d422f878de927c",
+    "passed": 10,
+    "skipped": 0,
+    "status": "PASS",
+    "tests": 10
+  },
+  "full_repository_suite": {
+    "errors": 0,
+    "failures": 0,
+    "junit_path": "paper_outputs/paper2_final_submission/test_results/full_repository.xml",
+    "junit_sha256": "d67a3f140588404842af71058b8071dbd75d99ac4847cfaabe3af18281fc5a6d",
+    "passed": 754,
+    "skipped": 0,
+    "status": "PASS",
+    "tests": 754
+  },
+  "schema": "P2_FINAL_TEST_REPORT_2.0"
+}

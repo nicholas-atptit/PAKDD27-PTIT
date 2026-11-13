@@ -1,0 +1,21 @@
+{
+  "attempts": 3,
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V6CH-001",
+  "content_type": "",
+  "endpoint": "https://api.gdeltproject.org/api/v2/doc/doc",
+  "full_article_bodies_stored": false,
+  "http_status": "",
+  "market": "Indonesia",
+  "query": "\"TINS\" \"IDX\"",
+  "query_url_sha256": "333aa2b47b18cc007626871b7ff9879267df1ee867f54f5a64a4d915375722c9",
+  "record_count": 0,
+  "records": [],
+  "retrieved_at_utc": "2026-08-24T04:37:38.605203+00:00",
+  "schema": "ASEAN_EVENT_RECOVERY_V6_CHALLENGE_RAW_1.0",
+  "security_id": "SEC-e48412de6500528bba609cda",
+  "status": "PROVIDER_UNAVAILABLE",
+  "status_reason": "attempt=1:HTTPError:HTTP_429:HTTP Error 429: Too Many Requests | attempt=2:HTTPError:HTTP_429:HTTP Error 429: Too Many Requests | attempt=3:HTTPError:HTTP_429:HTTP Error 429: Too Many Requests",
+  "ticker": "TINS",
+  "year": 2024
+}

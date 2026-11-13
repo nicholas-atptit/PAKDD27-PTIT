@@ -1,0 +1,56 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:44:51.932662+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-012",
+  "final_url": "https://www.bing.com/search?format=rss&q=%22%22+%22AMRT%22+2025+investor+relations+announcement",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "\"\" \"AMRT\" 2025 investor relations announcement",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-012/ISSUER_IR.xml",
+  "response_bytes": 4254,
+  "response_sha256": "c09264cfba22f0e99696cfa523de36367d67c008b2b43746aecd24e87eca7753",
+  "result_count": 6,
+  "results": [
+    {
+      "description": "Louisiana State Court Records vs. Federal Court Records The key difference between a state court record and a federal court record in Louisiana is the source of the record in question.",
+      "published_at": "CN, 23 thg 8 2026 20:50:00 GMT",
+      "title": "Search Court Records in Louisiana | Civil, Criminal & More",
+      "url": "https://recordsfinder.com/court/courthouses/la/"
+    },
+    {
+      "description": "We found 3,924 Kenneth Collins's profiles > Get contact information, phone numbers, home addresses, age, background check, photos, and other public records [Updated: Aug 24, 2026].",
+      "published_at": "Th 2, 24 thg 8 2026 04:21:00 GMT",
+      "title": "Kenneth Collins - Age, Phone Number, Email, Contact, Address, Public Records - Radaris",
+      "url": "https://radaris.com/p/Kenneth/Collins/"
+    },
+    {
+      "description": "Some state appellate courts may make recordings of oral arguments and hearings available on their web sites. The Law Library's ILL Services, a library-to-library resource sharing service, does not order court materials from a court's clerk.",
+      "published_at": "Th 2, 24 thg 8 2026 01:43:00 GMT",
+      "title": "Cases & Courts - Louisiana Resources - Guides at Georgetown Law Library",
+      "url": "https://guides.ll.georgetown.edu/c.php?g=275828&p=1838990"
+    },
+    {
+      "description": "Louisiana Civil Rights Cases filed in Louisiana Disclaimer: Justia Dockets & Filings provides public litigation records from the federal appellate and district courts. These filings and docket sheets should not be considered findings of fact or liability, nor do they necessarily reflect the view of Justia.",
+      "published_at": "CN, 23 thg 8 2026 12:50:00 GMT",
+      "title": "Civil Rights Cases, Dockets and Filings in Louisiana",
+      "url": "https://dockets.justia.com/browse/state-louisiana/noscat-5"
+    },
+    {
+      "description": "Disclaimer This website contains provisions of law and annotations which are provided for informational purposes. Updating this information is an ongoing process, and no guarantee is made as to its accuracy. This information is maintained primarily for legislative drafting purposes and is not intended to replace professional legal consultation or advanced legal research tools. These provisions ...",
+      "published_at": "Th 7, 22 thg 8 2026 13:27:00 GMT",
+      "title": "Louisiana Laws Search - Louisiana State Legislature",
+      "url": "https://www.legis.la.gov/legis/LawSearch.aspx?u=true"
+    },
+    {
+      "description": "Charles Duke vivi\u00f3 el programa Apolo desde una perspectiva \u00fanica: primero ayud\u00f3 a guiar el hist\u00f3rico alunizaje del Apolo 11 y despu\u00e9s camin\u00f3 personalmente sobre la Luna durante la misi\u00f3n ...",
+      "published_at": "Th 7, 22 thg 8 2026 23:57:00 GMT",
+      "title": "Charles Duke, astronauta del Apolo, revela lo que realmente vio en la Luna - YouTube",
+      "url": "https://www.youtube.com/watch?v=CyvlMtsq4Yo"
+    }
+  ],
+  "route": "ISSUER_IR",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

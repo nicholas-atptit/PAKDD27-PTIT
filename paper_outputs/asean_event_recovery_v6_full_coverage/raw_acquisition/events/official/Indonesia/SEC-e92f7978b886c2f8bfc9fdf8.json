@@ -1,0 +1,3220 @@
+{
+  "acquisition_status": "OBSERVED",
+  "aliases_queried": [
+    "INDF"
+  ],
+  "attempts": [
+    {
+      "alias": "INDF",
+      "effective_end": "2026-06-01",
+      "effective_start": "2023-08-25",
+      "market": "Indonesia",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "reason": "IDX_PUBLIC_WINDOW_ROWS_OBSERVED",
+      "records": 70,
+      "request_reference": "https://block.idx.id/primary/NewsAnnouncement/GetAllAnnouncement",
+      "requested_end": "2026-06-01",
+      "requested_start": "2021-01-01",
+      "retrieved_at": "2026-08-24T04:27:54.638233+00:00",
+      "security_id": "SEC-e92f7978b886c2f8bfc9fdf8",
+      "status": "OBSERVED"
+    }
+  ],
+  "full_disclosure_enumeration": true,
+  "market": "Indonesia",
+  "ontology_filter_applied": false,
+  "provider": "IDX_DISCLOSURE_PROVIDER",
+  "query_end": "2026-06-01",
+  "query_start": "2021-01-01",
+  "record_count": 70,
+  "records": [
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "INDF",
+      "language": "en",
+      "matched_alias": "INDF",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2023-09-08T17:07:35+07:00",
+      "published_at_original": "2023-09-08T17:07:35",
+      "published_at_utc": "2023-09-08T10:07:35+00:00",
+      "raw": {
+        "AnnouncementNo": "044/ISM/CS/IX/23",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202309/e2031591d0_cf84471af8.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230904_INDF_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31395802.pdf",
+            "PDFFilename": "e2031591d0_cf84471af8.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202309/5e5b3c34a3_c8e9f1070f.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230904_INDF_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31395802.pdf",
+            "PDFFilename": "5e5b3c34a3_c8e9f1070f.pdf"
+          }
+        ],
+        "Code": "INDF                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230908170735-044/ISM/CS/IX/23_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31395802-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31395802-0\",\"PDFFilename\":\"e2031591d0_cf84471af8.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202309/e2031591d0_cf84471af8.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230904_INDF_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31395802.pdf\"},{\"JMSXGroupID\":\"f-31395802-0\",\"PDFFilename\":\"5e5b3c34a3_c8e9f1070f.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202309/5e5b3c34a3_c8e9f1070f.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230904_INDF_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31395802.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-09-08T17:07:35",
+        "Title": "Monthly Report of Securities Holders Registration"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Monthly Report of Securities Holders Registration",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202309/e2031591d0_cf84471af8.pdf",
+      "v6_record_day": "2023-09-08"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "INDF",
+      "language": "en",
+      "matched_alias": "INDF",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2023-10-10T17:35:13+07:00",
+      "published_at_original": "2023-10-10T17:35:13",
+      "published_at_utc": "2023-10-10T10:35:13+00:00",
+      "raw": {
+        "AnnouncementNo": "046/ISM/CS/X/23",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202310/38f728388a_11ff85a030.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20231004_INDF_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31434959.pdf",
+            "PDFFilename": "38f728388a_11ff85a030.pdf"
+          }
+        ],
+        "Code": "INDF                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20231010173513-046/ISM/CS/X/23_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31434959-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "{\"JMSXGroupID\":\"f-31434959-0\",\"PDFFilename\":\"38f728388a_11ff85a030.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202310/38f728388a_11ff85a030.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20231004_INDF_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31434959.pdf\"}",
+        "Perihal": null,
+        "PublishDate": "2023-10-10T17:35:13",
+        "Title": "Monthly Report of Securities Holders Registration"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Monthly Report of Securities Holders Registration",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202310/38f728388a_11ff85a030.pdf",
+      "v6_record_day": "2023-10-10"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "INDF",
+      "language": "en",
+      "matched_alias": "INDF",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2023-10-31T17:21:22+07:00",
+      "published_at_original": "2023-10-31T17:21:22",
+      "published_at_utc": "2023-10-31T10:21:22+00:00",
+      "raw": {
+        "AnnouncementNo": "049/ISM/CS/X/23",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202310/8ebe699cf0_125a59e308.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20231027_INDF_Laporan Informasi dan Fakta Material_31482454.pdf",
+            "PDFFilename": "8ebe699cf0_125a59e308.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202310/7fae2994ae_2a5a922270.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20231027_INDF_Laporan Informasi dan Fakta Material_31482454_lamp1.pdf",
+            "PDFFilename": "7fae2994ae_2a5a922270.pdf"
+          }
+        ],
+        "Code": "INDF                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20231031172122-049/ISM/CS/X/23_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31482454-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31482454-0\",\"PDFFilename\":\"8ebe699cf0_125a59e308.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202310/8ebe699cf0_125a59e308.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20231027_INDF_Laporan Informasi dan Fakta Material_31482454.pdf\"},{\"JMSXGroupID\":\"f-31482454-0\",\"PDFFilename\":\"7fae2994ae_2a5a922270.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202310/7fae2994ae_2a5a922270.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20231027_INDF_Laporan Informasi dan Fakta Material_31482454_lamp1.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-10-31T17:21:22",
+        "Title": "Material Information or Facts Report Submission of Financial Performance Press Release of PT Indofood Sukses Makmur Tbk for the Period Ended on 30 September 2023"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Material Information or Facts Report Submission of Financial Performance Press Release of PT Indofood Sukses Makmur Tbk for the Period Ended on 30 September 2023",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202310/8ebe699cf0_125a59e308.pdf",
+      "v6_record_day": "2023-10-31"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "INDF",
+      "language": "en",
+      "matched_alias": "INDF",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2023-11-10T16:38:56+07:00",
+      "published_at_original": "2023-11-10T16:38:56",
+      "published_at_utc": "2023-11-10T09:38:56+00:00",
+      "raw": {
+        "AnnouncementNo": "050/ISM/CS/XI/23",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202311/338c5a3e57_3daabd45a0.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20231101_INDF_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31484268.pdf",
+            "PDFFilename": "338c5a3e57_3daabd45a0.pdf"
+          }
+        ],
+        "Code": "INDF                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20231110163856-050/ISM/CS/XI/23_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31484268-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "{\"JMSXGroupID\":\"f-31484268-0\",\"PDFFilename\":\"338c5a3e57_3daabd45a0.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202311/338c5a3e57_3daabd45a0.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20231101_INDF_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31484268.pdf\"}",
+        "Perihal": null,
+        "PublishDate": "2023-11-10T16:38:56",
+        "Title": "Monthly Report of Securities Holders Registration"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Monthly Report of Securities Holders Registration",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202311/338c5a3e57_3daabd45a0.pdf",
+      "v6_record_day": "2023-11-10"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "INDF",
+      "language": "en",
+      "matched_alias": "INDF",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2023-12-08T16:06:52+07:00",
+      "published_at_original": "2023-12-08T16:06:52",
+      "published_at_utc": "2023-12-08T09:06:52+00:00",
+      "raw": {
+        "AnnouncementNo": "052/ISM/CS/XII/23",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202312/e3f5f54e58_88576c2d29.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20231204_INDF_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31545163.pdf",
+            "PDFFilename": "e3f5f54e58_88576c2d29.pdf"
+          }
+        ],
+        "Code": "INDF                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20231208160652-052/ISM/CS/XII/23_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31545163-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "{\"JMSXGroupID\":\"f-31545163-0\",\"PDFFilename\":\"e3f5f54e58_88576c2d29.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202312/e3f5f54e58_88576c2d29.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20231204_INDF_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31545163.pdf\"}",
+        "Perihal": null,
+        "PublishDate": "2023-12-08T16:06:52",
+        "Title": "Monthly Report of Securities Holders Registration"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Monthly Report of Securities Holders Registration",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202312/e3f5f54e58_88576c2d29.pdf",
+      "v6_record_day": "2023-12-08"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "INDF",
+      "language": "en",
+      "matched_alias": "INDF",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2024-01-10T17:39:46+07:00",
+      "published_at_original": "2024-01-10T17:39:46",
+      "published_at_utc": "2024-01-10T10:39:46+00:00",
+      "raw": {
+        "AnnouncementNo": "010/ISM/CS/I/24",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202401/15be9b7455_152e4c0ecd.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20240103_INDF_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31563914.pdf",
+            "PDFFilename": "15be9b7455_152e4c0ecd.pdf"
+          }
+        ],
+        "Code": "INDF                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20240110173946-010/ISM/CS/I/24_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31563914-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "{\"JMSXGroupID\":\"f-31563914-0\",\"PDFFilename\":\"15be9b7455_152e4c0ecd.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202401/15be9b7455_152e4c0ecd.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20240103_INDF_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31563914.pdf\"}",
+        "Perihal": null,
+        "PublishDate": "2024-01-10T17:39:46",
+        "Title": "Monthly Report of Securities Holders Registration"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Monthly Report of Securities Holders Registration",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202401/15be9b7455_152e4c0ecd.pdf",
+      "v6_record_day": "2024-01-10"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "INDF",
+      "language": "en",
+      "matched_alias": "INDF",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2024-02-09T08:51:55+07:00",
+      "published_at_original": "2024-02-09T08:51:55",
+      "published_at_utc": "2024-02-09T01:51:55+00:00",
+      "raw": {
+        "AnnouncementNo": "012/ISM/CS/II/24",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202402/7f48aea3e4_294cbb66fd.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20240202_INDF_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31574076.pdf",
+            "PDFFilename": "7f48aea3e4_294cbb66fd.pdf"
+          }
+        ],
+        "Code": "INDF                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20240209085155-012/ISM/CS/II/24_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31574076-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "{\"JMSXGroupID\":\"f-31574076-0\",\"PDFFilename\":\"7f48aea3e4_294cbb66fd.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202402/7f48aea3e4_294cbb66fd.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20240202_INDF_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31574076.pdf\"}",
+        "Perihal": null,
+        "PublishDate": "2024-02-09T08:51:55",
+        "Title": "Monthly Report of Securities Holders Registration"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Monthly Report of Securities Holders Registration",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202402/7f48aea3e4_294cbb66fd.pdf",
+      "v6_record_day": "2024-02-09"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "INDF",
+      "language": "en",
+      "matched_alias": "INDF",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2024-03-08T16:29:22+07:00",
+      "published_at_original": "2024-03-08T16:29:22",
+      "published_at_utc": "2024-03-08T09:29:22+00:00",
+      "raw": {
+        "AnnouncementNo": "014/ISM/CS/III/24",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202403/5d2fe68628_bf3af67e9e.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20240301_INDF_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31582412.pdf",
+            "PDFFilename": "5d2fe68628_bf3af67e9e.pdf"
+          }
+        ],
+        "Code": "INDF                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20240308162922-014/ISM/CS/III/24_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31582412-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "{\"JMSXGroupID\":\"f-31582412-0\",\"PDFFilename\":\"5d2fe68628_bf3af67e9e.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202403/5d2fe68628_bf3af67e9e.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20240301_INDF_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31582412.pdf\"}",
+        "Perihal": null,
+        "PublishDate": "2024-03-08T16:29:22",
+        "Title": "Monthly Report of Securities Holders Registration"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Monthly Report of Securities Holders Registration",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202403/5d2fe68628_bf3af67e9e.pdf",
+      "v6_record_day": "2024-03-08"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "INDF",
+      "language": "en",
+      "matched_alias": "INDF",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2024-03-25T16:35:40+07:00",
+      "published_at_original": "2024-03-25T16:35:40",
+      "published_at_utc": "2024-03-25T09:35:40+00:00",
+      "raw": {
+        "AnnouncementNo": "016/ISM/CS/III/24",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202403/5f32780646_d905d130cb.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20240319_INDF_Laporan Informasi dan Fakta Material_31607490.pdf",
+            "PDFFilename": "5f32780646_d905d130cb.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202403/1236a39a54_8783210ace.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20240319_INDF_Laporan Informasi dan Fakta Material_31607490_lamp1.pdf",
+            "PDFFilename": "1236a39a54_8783210ace.pdf"
+          }
+        ],
+        "Code": "INDF                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20240325163540-016/ISM/CS/III/24_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31607490-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31607490-0\",\"PDFFilename\":\"1236a39a54_8783210ace.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202403/1236a39a54_8783210ace.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20240319_INDF_Laporan Informasi dan Fakta Material_31607490_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31607490-0\",\"PDFFilename\":\"5f32780646_d905d130cb.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202403/5f32780646_d905d130cb.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20240319_INDF_Laporan Informasi dan Fakta Material_31607490.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2024-03-25T16:35:40",
+        "Title": "Submission of Financial Performance Press Releases of PT Indofood Sukses Makmur Tbk for The Year Ended On 31 December 2023"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Submission of Financial Performance Press Releases of PT Indofood Sukses Makmur Tbk for The Year Ended On 31 December 2023",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202403/5f32780646_d905d130cb.pdf",
+      "v6_record_day": "2024-03-25"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "INDF",
+      "language": "en",
+      "matched_alias": "INDF",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2024-03-25T19:44:47+07:00",
+      "published_at_original": "2024-03-25T19:44:47",
+      "published_at_utc": "2024-03-25T12:44:47+00:00",
+      "raw": {
+        "AnnouncementNo": "017/ISM/CS/III/24",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202403/b285d775a0_14a3f0cb74.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20240325_INDF_Public Expose_31619420.pdf",
+            "PDFFilename": "b285d775a0_14a3f0cb74.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202403/cb556e4a4b_f5c73429b3.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20240325_INDF_Public Expose_31619420_lamp1.pdf",
+            "PDFFilename": "cb556e4a4b_f5c73429b3.pdf"
+          }
+        ],
+        "Code": "INDF                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20240325194447-017/ISM/CS/III/24_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31619420-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31619420-0\",\"PDFFilename\":\"cb556e4a4b_f5c73429b3.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202403/cb556e4a4b_f5c73429b3.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20240325_INDF_Public Expose_31619420_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31619420-0\",\"PDFFilename\":\"b285d775a0_14a3f0cb74.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202403/b285d775a0_14a3f0cb74.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20240325_INDF_Public Expose_31619420.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2024-03-25T19:44:47",
+        "Title": "Submission of Information on Fulfillment of Public Expose Obligations - Annual"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Submission of Information on Fulfillment of Public Expose Obligations - Annual",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202403/b285d775a0_14a3f0cb74.pdf",
+      "v6_record_day": "2024-03-25"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "INDF",
+      "language": "en",
+      "matched_alias": "INDF",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2024-04-05T17:00:39+07:00",
+      "published_at_original": "2024-04-05T17:00:39",
+      "published_at_utc": "2024-04-05T10:00:39+00:00",
+      "raw": {
+        "AnnouncementNo": "018/ISM/CS/IV/24",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202404/df342c867b_afa7421eee.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20240402_INDF_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31622700.pdf",
+            "PDFFilename": "df342c867b_afa7421eee.pdf"
+          }
+        ],
+        "Code": "INDF                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20240405170039-018/ISM/CS/IV/24_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31622700-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "{\"JMSXGroupID\":\"f-31622700-0\",\"PDFFilename\":\"df342c867b_afa7421eee.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202404/df342c867b_afa7421eee.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20240402_INDF_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31622700.pdf\"}",
+        "Perihal": null,
+        "PublishDate": "2024-04-05T17:00:39",
+        "Title": "Monthly Report of Securities Holders Registration"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Monthly Report of Securities Holders Registration",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202404/df342c867b_afa7421eee.pdf",
+      "v6_record_day": "2024-04-05"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "INDF",
+      "language": "en",
+      "matched_alias": "INDF",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2024-04-30T18:18:11+07:00",
+      "published_at_original": "2024-04-30T18:18:11",
+      "published_at_utc": "2024-04-30T11:18:11+00:00",
+      "raw": {
+        "AnnouncementNo": "020/ISM/CS/IV/24",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202404/78d508f368_cc738a067a.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20240425_INDF_Laporan Informasi dan Fakta Material_31629762.pdf",
+            "PDFFilename": "78d508f368_cc738a067a.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202404/3b64c98291_fd19b40979.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20240425_INDF_Laporan Informasi dan Fakta Material_31629762_lamp1.pdf",
+            "PDFFilename": "3b64c98291_fd19b40979.pdf"
+          }
+        ],
+        "Code": "INDF                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20240430181811-020/ISM/CS/IV/24_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31629762-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31629762-0\",\"PDFFilename\":\"3b64c98291_fd19b40979.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202404/3b64c98291_fd19b40979.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20240425_INDF_Laporan Informasi dan Fakta Material_31629762_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31629762-0\",\"PDFFilename\":\"78d508f368_cc738a067a.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202404/78d508f368_cc738a067a.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20240425_INDF_Laporan Informasi dan Fakta Material_31629762.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2024-04-30T18:18:11",
+        "Title": "Submission of Financial Performance Press Release of PT Indofood Sukses Makmur Tbk for the Period Ended on 31 March 2024"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Submission of Financial Performance Press Release of PT Indofood Sukses Makmur Tbk for the Period Ended on 31 March 2024",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202404/78d508f368_cc738a067a.pdf",
+      "v6_record_day": "2024-04-30"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "INDF",
+      "language": "en",
+      "matched_alias": "INDF",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2024-04-30T21:13:51+07:00",
+      "published_at_original": "2024-04-30T21:13:51",
+      "published_at_utc": "2024-04-30T14:13:51+00:00",
+      "raw": {
+        "AnnouncementNo": "021/ISM/CS/IV/24",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202404/cf814698f1_34d2b9a730.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "AnnualReport2023-INDF.pdf",
+            "PDFFilename": "cf814698f1_34d2b9a730.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202404/0ba42e7719_0cd109a784.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "AnnualReport2023-INDF-att1.pdf",
+            "PDFFilename": "0ba42e7719_0cd109a784.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202404/f9fb67f189_beb6595c44.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "AnnualReport2023-INDF-att2.pdf",
+            "PDFFilename": "f9fb67f189_beb6595c44.pdf"
+          }
+        ],
+        "Code": "INDF                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20240430211351-021/ISM/CS/IV/24_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31631157-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31631157-0\",\"PDFFilename\":\"0ba42e7719_0cd109a784.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202404/0ba42e7719_0cd109a784.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"AnnualReport2023-INDF-att1.pdf\"},{\"JMSXGroupID\":\"f-31631157-0\",\"PDFFilename\":\"f9fb67f189_beb6595c44.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202404/f9fb67f189_beb6595c44.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"AnnualReport2023-INDF-att2.pdf\"},{\"JMSXGroupID\":\"f-31631157-0\",\"PDFFilename\":\"cf814698f1_34d2b9a730.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202404/cf814698f1_34d2b9a730.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"AnnualReport2023-INDF.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2024-04-30T21:13:51",
+        "Title": "Submission of Annual and Continuity Report"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Submission of Annual and Continuity Report",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202404/cf814698f1_34d2b9a730.pdf",
+      "v6_record_day": "2024-04-30"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "INDF",
+      "language": "en",
+      "matched_alias": "INDF",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2024-04-30T18:15:50+07:00",
+      "published_at_original": "2024-04-30T18:15:50",
+      "published_at_utc": "2024-04-30T11:15:50+00:00",
+      "raw": {
+        "AnnouncementNo": "SKE.004/CNTRL/IV/2024.",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202404/f6b49d0f81_50c2fe271d.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20240429_INDF_Laporan Informasi dan Fakta Material_31630894.pdf",
+            "PDFFilename": "f6b49d0f81_50c2fe271d.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202404/6ce61034c1_977a637bf6.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20240429_INDF_Laporan Informasi dan Fakta Material_31630894_lamp1.pdf",
+            "PDFFilename": "6ce61034c1_977a637bf6.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202404/1d6e9254f9_d59b5cffcc.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20240429_INDF_Laporan Informasi dan Fakta Material_31630894_lamp2.pdf",
+            "PDFFilename": "1d6e9254f9_d59b5cffcc.pdf"
+          }
+        ],
+        "Code": "INDF                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20240430181550-SKE.004/CNTRL/IV/2024._en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31630894-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31630894-0\",\"PDFFilename\":\"6ce61034c1_977a637bf6.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202404/6ce61034c1_977a637bf6.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20240429_INDF_Laporan Informasi dan Fakta Material_31630894_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31630894-0\",\"PDFFilename\":\"1d6e9254f9_d59b5cffcc.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202404/1d6e9254f9_d59b5cffcc.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20240429_INDF_Laporan Informasi dan Fakta Material_31630894_lamp2.pdf\"},{\"JMSXGroupID\":\"f-31630894-0\",\"PDFFilename\":\"f6b49d0f81_50c2fe271d.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202404/f6b49d0f81_50c2fe271d.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20240429_INDF_Laporan Informasi dan Fakta Material_31630894.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2024-04-30T18:15:50",
+        "Title": "Submission of Financial Report"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Submission of Financial Report",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202404/f6b49d0f81_50c2fe271d.pdf",
+      "v6_record_day": "2024-04-30"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "INDF",
+      "language": "en",
+      "matched_alias": "INDF",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2024-05-10T16:21:08+07:00",
+      "published_at_original": "2024-05-10T16:21:08",
+      "published_at_utc": "2024-05-10T09:21:08+00:00",
+      "raw": {
+        "AnnouncementNo": "022/ISM/CS/V/24",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202405/554a87f532_83958f1d34.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20240503_INDF_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31634245.pdf",
+            "PDFFilename": "554a87f532_83958f1d34.pdf"
+          }
+        ],
+        "Code": "INDF                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20240510162108-022/ISM/CS/V/24_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31634245-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "{\"JMSXGroupID\":\"f-31634245-0\",\"PDFFilename\":\"554a87f532_83958f1d34.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202405/554a87f532_83958f1d34.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20240503_INDF_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31634245.pdf\"}",
+        "Perihal": null,
+        "PublishDate": "2024-05-10T16:21:08",
+        "Title": "Monthly Report of Securities Holders Registration"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Monthly Report of Securities Holders Registration",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202405/554a87f532_83958f1d34.pdf",
+      "v6_record_day": "2024-05-10"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "INDF",
+      "language": "en",
+      "matched_alias": "INDF",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2024-05-22T16:31:17+07:00",
+      "published_at_original": "2024-05-22T16:31:17",
+      "published_at_utc": "2024-05-22T09:31:17+00:00",
+      "raw": {
+        "AnnouncementNo": "025/ISM/CS/V/24",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202405/ae06967508_a49b168a29.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20240520_INDF_Pengumuman RUPS_31640804.pdf",
+            "PDFFilename": "ae06967508_a49b168a29.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202405/e4a8a5bdd8_edc2eb2049.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20240520_INDF_Pengumuman RUPS_31640804_lamp1.pdf",
+            "PDFFilename": "e4a8a5bdd8_edc2eb2049.pdf"
+          }
+        ],
+        "Code": "INDF                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20240522163117-025/ISM/CS/V/24_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31640804-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31640804-0\",\"PDFFilename\":\"e4a8a5bdd8_edc2eb2049.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202405/e4a8a5bdd8_edc2eb2049.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20240520_INDF_Pengumuman RUPS_31640804_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31640804-0\",\"PDFFilename\":\"ae06967508_a49b168a29.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202405/ae06967508_a49b168a29.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20240520_INDF_Pengumuman RUPS_31640804.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2024-05-22T16:31:17",
+        "Title": "Announcement of Planning of Annual General Meeting of Shareholders"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Announcement of Planning of Annual General Meeting of Shareholders",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202405/ae06967508_a49b168a29.pdf",
+      "v6_record_day": "2024-05-22"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "INDF",
+      "language": "en",
+      "matched_alias": "INDF",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2024-06-06T17:06:23+07:00",
+      "published_at_original": "2024-06-06T17:06:23",
+      "published_at_utc": "2024-06-06T10:06:23+00:00",
+      "raw": {
+        "AnnouncementNo": "026/ISM/CS/VI/24",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202406/96ef249872_c0ba42092d.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20240603_INDF_Pemanggilan RUPS_31645584.pdf",
+            "PDFFilename": "96ef249872_c0ba42092d.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202406/42f9ac3125_f31686180e.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20240603_INDF_Pemanggilan RUPS_31645584_lamp1.pdf",
+            "PDFFilename": "42f9ac3125_f31686180e.pdf"
+          }
+        ],
+        "Code": "INDF                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20240606170623-026/ISM/CS/VI/24_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31645584-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31645584-0\",\"PDFFilename\":\"42f9ac3125_f31686180e.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202406/42f9ac3125_f31686180e.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20240603_INDF_Pemanggilan RUPS_31645584_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31645584-0\",\"PDFFilename\":\"96ef249872_c0ba42092d.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202406/96ef249872_c0ba42092d.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20240603_INDF_Pemanggilan RUPS_31645584.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2024-06-06T17:06:23",
+        "Title": "Invitation of Annual General Meeting of Shareholders"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Invitation of Annual General Meeting of Shareholders",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202406/96ef249872_c0ba42092d.pdf",
+      "v6_record_day": "2024-06-06"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "INDF",
+      "language": "en",
+      "matched_alias": "INDF",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2024-06-10T17:23:15+07:00",
+      "published_at_original": "2024-06-10T17:23:15",
+      "published_at_utc": "2024-06-10T10:23:15+00:00",
+      "raw": {
+        "AnnouncementNo": "027/ISM/CS/VI/24",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202406/15eca8f2ce_66956558a9.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20240604_INDF_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31645935.pdf",
+            "PDFFilename": "15eca8f2ce_66956558a9.pdf"
+          }
+        ],
+        "Code": "INDF                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20240610172315-027/ISM/CS/VI/24_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31645935-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "{\"JMSXGroupID\":\"f-31645935-0\",\"PDFFilename\":\"15eca8f2ce_66956558a9.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202406/15eca8f2ce_66956558a9.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20240604_INDF_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31645935.pdf\"}",
+        "Perihal": null,
+        "PublishDate": "2024-06-10T17:23:15",
+        "Title": "Monthly Report of Securities Holders Registration"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Monthly Report of Securities Holders Registration",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202406/15eca8f2ce_66956558a9.pdf",
+      "v6_record_day": "2024-06-10"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "INDF",
+      "language": "en",
+      "matched_alias": "INDF",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2024-06-28T16:36:49+07:00",
+      "published_at_original": "2024-06-28T16:36:49",
+      "published_at_utc": "2024-06-28T09:36:49+00:00",
+      "raw": {
+        "AnnouncementNo": "031/ISM/CS/VI/24",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202406/af3dc12603_e9da95bf7d.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20240624_INDF_Laporan Informasi dan Fakta Material_31674496.pdf",
+            "PDFFilename": "af3dc12603_e9da95bf7d.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202406/b9412c41ad_f78511b7c3.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20240624_INDF_Laporan Informasi dan Fakta Material_31674496_lamp1.pdf",
+            "PDFFilename": "b9412c41ad_f78511b7c3.pdf"
+          }
+        ],
+        "Code": "INDF                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20240628163649-031/ISM/CS/VI/24_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31674496-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31674496-0\",\"PDFFilename\":\"b9412c41ad_f78511b7c3.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202406/b9412c41ad_f78511b7c3.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20240624_INDF_Laporan Informasi dan Fakta Material_31674496_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31674496-0\",\"PDFFilename\":\"af3dc12603_e9da95bf7d.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202406/af3dc12603_e9da95bf7d.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20240624_INDF_Laporan Informasi dan Fakta Material_31674496.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2024-06-28T16:36:49",
+        "Title": "Submission of Press Releases for the Annual General Meeting of Shareholders of PT Indofood Sukses Makmur Tbk"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Submission of Press Releases for the Annual General Meeting of Shareholders of PT Indofood Sukses Makmur Tbk",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202406/af3dc12603_e9da95bf7d.pdf",
+      "v6_record_day": "2024-06-28"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "INDF",
+      "language": "en",
+      "matched_alias": "INDF",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2024-07-02T18:01:05+07:00",
+      "published_at_original": "2024-07-02T18:01:05",
+      "published_at_utc": "2024-07-02T11:01:05+00:00",
+      "raw": {
+        "AnnouncementNo": "032/ISM/CS/VII/24",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202407/41c8655433_4e98bbe906.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20240701_INDF_Ringkasan Risalah/Risalah RUPS_31677296.pdf",
+            "PDFFilename": "41c8655433_4e98bbe906.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202407/d9411aa6cc_7fc8783c98.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20240701_INDF_Ringkasan Risalah/Risalah RUPS_31677296_lamp1.pdf",
+            "PDFFilename": "d9411aa6cc_7fc8783c98.pdf"
+          }
+        ],
+        "Code": "INDF                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20240702180105-032/ISM/CS/VII/24_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31677296-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31677296-0\",\"PDFFilename\":\"41c8655433_4e98bbe906.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202407/41c8655433_4e98bbe906.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20240701_INDF_Ringkasan Risalah/Risalah RUPS_31677296.pdf\"},{\"JMSXGroupID\":\"f-31677296-0\",\"PDFFilename\":\"d9411aa6cc_7fc8783c98.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202407/d9411aa6cc_7fc8783c98.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20240701_INDF_Ringkasan Risalah/Risalah RUPS_31677296_lamp1.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2024-07-02T18:01:05",
+        "Title": "Treatise Summary/Treatise General Meeting of Shareholder's"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Treatise Summary/Treatise General Meeting of Shareholder's",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202407/41c8655433_4e98bbe906.pdf",
+      "v6_record_day": "2024-07-02"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "INDF",
+      "language": "en",
+      "matched_alias": "INDF",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2024-07-02T18:33:18+07:00",
+      "published_at_original": "2024-07-02T18:33:18",
+      "published_at_utc": "2024-07-02T11:33:18+00:00",
+      "raw": {
+        "AnnouncementNo": "033/ISM/CS/VII/24",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202407/b45fd0bbbd_c0244f2608.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20240702_INDF_Keterbukaan Informasi terkait Aksi Korporasi_31678596.pdf",
+            "PDFFilename": "b45fd0bbbd_c0244f2608.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202407/5abb13bf72_a857574c5e.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20240702_INDF_Keterbukaan Informasi terkait Aksi Korporasi_31678596_lamp1.pdf",
+            "PDFFilename": "5abb13bf72_a857574c5e.pdf"
+          }
+        ],
+        "Code": "INDF                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20240702183318-033/ISM/CS/VII/24_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31678596-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31678596-0\",\"PDFFilename\":\"5abb13bf72_a857574c5e.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202407/5abb13bf72_a857574c5e.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20240702_INDF_Keterbukaan Informasi terkait Aksi Korporasi_31678596_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31678596-0\",\"PDFFilename\":\"b45fd0bbbd_c0244f2608.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202407/b45fd0bbbd_c0244f2608.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20240702_INDF_Keterbukaan Informasi terkait Aksi Korporasi_31678596.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2024-07-02T18:33:18",
+        "Title": "Keterbukaan Informasi terkait Aksi Korporasi"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Keterbukaan Informasi terkait Aksi Korporasi",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202407/b45fd0bbbd_c0244f2608.pdf",
+      "v6_record_day": "2024-07-02"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "INDF",
+      "language": "en",
+      "matched_alias": "INDF",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2024-07-10T16:35:43+07:00",
+      "published_at_original": "2024-07-10T16:35:43",
+      "published_at_utc": "2024-07-10T09:35:43+00:00",
+      "raw": {
+        "AnnouncementNo": "035/ISM/CS/VII/24",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202407/ac433e7e78_528125cd5d.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20240703_INDF_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31678714.pdf",
+            "PDFFilename": "ac433e7e78_528125cd5d.pdf"
+          }
+        ],
+        "Code": "INDF                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20240710163543-035/ISM/CS/VII/24_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31678714-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "{\"JMSXGroupID\":\"f-31678714-0\",\"PDFFilename\":\"ac433e7e78_528125cd5d.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202407/ac433e7e78_528125cd5d.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20240703_INDF_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31678714.pdf\"}",
+        "Perihal": null,
+        "PublishDate": "2024-07-10T16:35:43",
+        "Title": "Monthly Report of Securities Holders Registration"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Monthly Report of Securities Holders Registration",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202407/ac433e7e78_528125cd5d.pdf",
+      "v6_record_day": "2024-07-10"
+    },
+    {
+      "category": "(Form Koreksi)",
+      "issuer_id": "INDF",
+      "language": "en",
+      "matched_alias": "INDF",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2024-07-12T17:04:34+07:00",
+      "published_at_original": "2024-07-12T17:04:34",
+      "published_at_utc": "2024-07-12T10:04:34+00:00",
+      "raw": {
+        "AnnouncementNo": "037/ISM/CS/VII/24",
+        "AnnouncementType": "(Form Koreksi)",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202407/855dc4ddab_db95c0aec1.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20240712_INDF_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31683283.pdf",
+            "PDFFilename": "855dc4ddab_db95c0aec1.pdf"
+          }
+        ],
+        "Code": "INDF                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20240712170434-037/ISM/CS/VII/24_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31683283-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "{\"JMSXGroupID\":\"f-31683283-0\",\"PDFFilename\":\"855dc4ddab_db95c0aec1.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202407/855dc4ddab_db95c0aec1.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20240712_INDF_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31683283.pdf\"}",
+        "Perihal": null,
+        "PublishDate": "2024-07-12T17:04:34",
+        "Title": "Monthly Report of Securities Holders Registration (CORRECTION)"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Monthly Report of Securities Holders Registration (CORRECTION)",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202407/855dc4ddab_db95c0aec1.pdf",
+      "v6_record_day": "2024-07-12"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "INDF",
+      "language": "en",
+      "matched_alias": "INDF",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2024-07-31T18:24:33+07:00",
+      "published_at_original": "2024-07-31T18:24:33",
+      "published_at_utc": "2024-07-31T11:24:33+00:00",
+      "raw": {
+        "AnnouncementNo": "039/ISM/CS/VII/24",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202407/a330daf488_4b10e260fd.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20240730_INDF_Laporan Informasi dan Fakta Material_31688707.pdf",
+            "PDFFilename": "a330daf488_4b10e260fd.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202407/9360e454cc_697464b011.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20240730_INDF_Laporan Informasi dan Fakta Material_31688707_lamp1.pdf",
+            "PDFFilename": "9360e454cc_697464b011.pdf"
+          }
+        ],
+        "Code": "INDF                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20240731182433-039/ISM/CS/VII/24_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31688707-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31688707-0\",\"PDFFilename\":\"9360e454cc_697464b011.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202407/9360e454cc_697464b011.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20240730_INDF_Laporan Informasi dan Fakta Material_31688707_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31688707-0\",\"PDFFilename\":\"a330daf488_4b10e260fd.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202407/a330daf488_4b10e260fd.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20240730_INDF_Laporan Informasi dan Fakta Material_31688707.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2024-07-31T18:24:33",
+        "Title": "Submission of Financial Performance Press Release of PT Indofood Sukses Makmur Tbk for the Period Ended on 30 June 2024"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Submission of Financial Performance Press Release of PT Indofood Sukses Makmur Tbk for the Period Ended on 30 June 2024",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202407/a330daf488_4b10e260fd.pdf",
+      "v6_record_day": "2024-07-31"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "INDF",
+      "language": "en",
+      "matched_alias": "INDF",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2024-08-09T17:32:49+07:00",
+      "published_at_original": "2024-08-09T17:32:49",
+      "published_at_utc": "2024-08-09T10:32:49+00:00",
+      "raw": {
+        "AnnouncementNo": "040/ISM/CS/VIII/24",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202408/4a23fb3e95_5272170987.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20240801_INDF_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31690117.pdf",
+            "PDFFilename": "4a23fb3e95_5272170987.pdf"
+          }
+        ],
+        "Code": "INDF                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20240809173249-040/ISM/CS/VIII/24_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31690117-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "{\"JMSXGroupID\":\"f-31690117-0\",\"PDFFilename\":\"4a23fb3e95_5272170987.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202408/4a23fb3e95_5272170987.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20240801_INDF_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31690117.pdf\"}",
+        "Perihal": null,
+        "PublishDate": "2024-08-09T17:32:49",
+        "Title": "Monthly Report of Securities Holders Registration"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Monthly Report of Securities Holders Registration",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202408/4a23fb3e95_5272170987.pdf",
+      "v6_record_day": "2024-08-09"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "INDF",
+      "language": "en",
+      "matched_alias": "INDF",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2024-09-10T17:19:38+07:00",
+      "published_at_original": "2024-09-10T17:19:38",
+      "published_at_utc": "2024-09-10T10:19:38+00:00",
+      "raw": {
+        "AnnouncementNo": "043/ISM/CS/IX/24",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202409/9b01791e16_432ea6cb1e.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20240903_INDF_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31721024.pdf",
+            "PDFFilename": "9b01791e16_432ea6cb1e.pdf"
+          }
+        ],
+        "Code": "INDF                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20240910171938-043/ISM/CS/IX/24_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31721024-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "{\"JMSXGroupID\":\"f-31721024-0\",\"PDFFilename\":\"9b01791e16_432ea6cb1e.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202409/9b01791e16_432ea6cb1e.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20240903_INDF_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31721024.pdf\"}",
+        "Perihal": null,
+        "PublishDate": "2024-09-10T17:19:38",
+        "Title": "Monthly Report of Securities Holders Registration"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Monthly Report of Securities Holders Registration",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202409/9b01791e16_432ea6cb1e.pdf",
+      "v6_record_day": "2024-09-10"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "INDF",
+      "language": "en",
+      "matched_alias": "INDF",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2024-10-07T18:49:58+07:00",
+      "published_at_original": "2024-10-07T18:49:58",
+      "published_at_utc": "2024-10-07T11:49:58+00:00",
+      "raw": {
+        "AnnouncementNo": "045/ISM/CS/X/24",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202410/447da5b1da_e9ef7b24e3.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20241002_INDF_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31731002.pdf",
+            "PDFFilename": "447da5b1da_e9ef7b24e3.pdf"
+          }
+        ],
+        "Code": "INDF                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20241007184958-045/ISM/CS/X/24_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31731002-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "{\"JMSXGroupID\":\"f-31731002-0\",\"PDFFilename\":\"447da5b1da_e9ef7b24e3.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202410/447da5b1da_e9ef7b24e3.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20241002_INDF_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31731002.pdf\"}",
+        "Perihal": null,
+        "PublishDate": "2024-10-07T18:49:58",
+        "Title": "Monthly Report of Securities Holders Registration"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Monthly Report of Securities Holders Registration",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202410/447da5b1da_e9ef7b24e3.pdf",
+      "v6_record_day": "2024-10-07"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "INDF",
+      "language": "en",
+      "matched_alias": "INDF",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2024-10-15T16:43:57+07:00",
+      "published_at_original": "2024-10-15T16:43:57",
+      "published_at_utc": "2024-10-15T09:43:57+00:00",
+      "raw": {
+        "AnnouncementNo": "047/ISM/CS/X/24",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202410/de0a25426d_81ab9c5a37.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20241015_INDF_Perubahan Profesi Penunjang_31746138.pdf",
+            "PDFFilename": "de0a25426d_81ab9c5a37.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202410/f376afd16f_495073e258.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20241015_INDF_Perubahan Profesi Penunjang_31746138_lamp1.pdf",
+            "PDFFilename": "f376afd16f_495073e258.pdf"
+          }
+        ],
+        "Code": "INDF                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20241015164357-047/ISM/CS/X/24_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31746138-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31746138-0\",\"PDFFilename\":\"f376afd16f_495073e258.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202410/f376afd16f_495073e258.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20241015_INDF_Perubahan Profesi Penunjang_31746138_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31746138-0\",\"PDFFilename\":\"de0a25426d_81ab9c5a37.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202410/de0a25426d_81ab9c5a37.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20241015_INDF_Perubahan Profesi Penunjang_31746138.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2024-10-15T16:43:57",
+        "Title": "Change of Supporting Professions"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Change of Supporting Professions",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202410/de0a25426d_81ab9c5a37.pdf",
+      "v6_record_day": "2024-10-15"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "INDF",
+      "language": "en",
+      "matched_alias": "INDF",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2024-10-31T17:35:27+07:00",
+      "published_at_original": "2024-10-31T17:35:27",
+      "published_at_utc": "2024-10-31T10:35:27+00:00",
+      "raw": {
+        "AnnouncementNo": "049/ISM/CS/X/24",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202410/2b6c59a38a_05b077cfef.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20241028_INDF_Laporan Informasi dan Fakta Material_31749903.pdf",
+            "PDFFilename": "2b6c59a38a_05b077cfef.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202410/5041e33962_aac41b8a6a.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20241028_INDF_Laporan Informasi dan Fakta Material_31749903_lamp1.pdf",
+            "PDFFilename": "5041e33962_aac41b8a6a.pdf"
+          }
+        ],
+        "Code": "INDF                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20241031173527-049/ISM/CS/X/24_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31749903-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31749903-0\",\"PDFFilename\":\"5041e33962_aac41b8a6a.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202410/5041e33962_aac41b8a6a.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20241028_INDF_Laporan Informasi dan Fakta Material_31749903_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31749903-0\",\"PDFFilename\":\"2b6c59a38a_05b077cfef.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202410/2b6c59a38a_05b077cfef.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20241028_INDF_Laporan Informasi dan Fakta Material_31749903.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2024-10-31T17:35:27",
+        "Title": "Submission of Financial Performance Press Release of PT Indofood Sukses Makmur Tbk for the Period Ended on 30 September 2024"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Submission of Financial Performance Press Release of PT Indofood Sukses Makmur Tbk for the Period Ended on 30 September 2024",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202410/2b6c59a38a_05b077cfef.pdf",
+      "v6_record_day": "2024-10-31"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "INDF",
+      "language": "en",
+      "matched_alias": "INDF",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2024-11-08T16:10:50+07:00",
+      "published_at_original": "2024-11-08T16:10:50",
+      "published_at_utc": "2024-11-08T09:10:50+00:00",
+      "raw": {
+        "AnnouncementNo": "051/ISM/CS/XI/24",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202411/1323e84151_408eee5197.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20241104_INDF_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31752621.pdf",
+            "PDFFilename": "1323e84151_408eee5197.pdf"
+          }
+        ],
+        "Code": "INDF                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20241108161050-051/ISM/CS/XI/24_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31752621-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "{\"JMSXGroupID\":\"f-31752621-0\",\"PDFFilename\":\"1323e84151_408eee5197.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202411/1323e84151_408eee5197.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20241104_INDF_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31752621.pdf\"}",
+        "Perihal": null,
+        "PublishDate": "2024-11-08T16:10:50",
+        "Title": "Monthly Report of Securities Holders Registration"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Monthly Report of Securities Holders Registration",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202411/1323e84151_408eee5197.pdf",
+      "v6_record_day": "2024-11-08"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "INDF",
+      "language": "en",
+      "matched_alias": "INDF",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2024-12-10T17:09:40+07:00",
+      "published_at_original": "2024-12-10T17:09:40",
+      "published_at_utc": "2024-12-10T10:09:40+00:00",
+      "raw": {
+        "AnnouncementNo": "053/ISM/CS/XII/24",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202412/ab1a0dad7b_718acb517f.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20241203_INDF_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31804128.pdf",
+            "PDFFilename": "ab1a0dad7b_718acb517f.pdf"
+          }
+        ],
+        "Code": "INDF                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20241210170940-053/ISM/CS/XII/24_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31804128-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "{\"JMSXGroupID\":\"f-31804128-0\",\"PDFFilename\":\"ab1a0dad7b_718acb517f.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202412/ab1a0dad7b_718acb517f.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20241203_INDF_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31804128.pdf\"}",
+        "Perihal": null,
+        "PublishDate": "2024-12-10T17:09:40",
+        "Title": "Monthly Report of Securities Holders Registration"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Monthly Report of Securities Holders Registration",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202412/ab1a0dad7b_718acb517f.pdf",
+      "v6_record_day": "2024-12-10"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "INDF",
+      "language": "en",
+      "matched_alias": "INDF",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2024-12-10T17:13:50+07:00",
+      "published_at_original": "2024-12-10T17:13:50",
+      "published_at_utc": "2024-12-10T10:13:50+00:00",
+      "raw": {
+        "AnnouncementNo": "055/ISM/CS/XII/24",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202412/cb6a6e028f_89803fb4fa.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20241204_INDF_Perubahan Corsec Komite Audit Alamat NPWP Internal Audit_31804683.pdf",
+            "PDFFilename": "cb6a6e028f_89803fb4fa.pdf"
+          }
+        ],
+        "Code": "INDF                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20241210171350-055/ISM/CS/XII/24_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31804683-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "{\"JMSXGroupID\":\"f-31804683-0\",\"PDFFilename\":\"cb6a6e028f_89803fb4fa.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202412/cb6a6e028f_89803fb4fa.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20241204_INDF_Perubahan Corsec Komite Audit Alamat NPWP Internal Audit_31804683.pdf\"}",
+        "Perihal": null,
+        "PublishDate": "2024-12-10T17:13:50",
+        "Title": "Change of Corporate Secretary/Audit Committee/Adress/NPWP/Internal Audit"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Change of Corporate Secretary/Audit Committee/Adress/NPWP/Internal Audit",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202412/cb6a6e028f_89803fb4fa.pdf",
+      "v6_record_day": "2024-12-10"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "INDF",
+      "language": "en",
+      "matched_alias": "INDF",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2024-12-17T17:45:36+07:00",
+      "published_at_original": "2024-12-17T17:45:36",
+      "published_at_utc": "2024-12-17T10:45:36+00:00",
+      "raw": {
+        "AnnouncementNo": "056/ISM/CS/XII/24",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202412/33b13dcd59_425eaf40df.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20241217_INDF_Perubahan Corsec Komite Audit Alamat NPWP Internal Audit_31829610.pdf",
+            "PDFFilename": "33b13dcd59_425eaf40df.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202412/29ee3b4d9f_441bfa85b9.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20241217_INDF_Perubahan Corsec Komite Audit Alamat NPWP Internal Audit_31829610_lamp1.pdf",
+            "PDFFilename": "29ee3b4d9f_441bfa85b9.pdf"
+          }
+        ],
+        "Code": "INDF                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20241217174536-056/ISM/CS/XII/24_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31829610-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31829610-0\",\"PDFFilename\":\"29ee3b4d9f_441bfa85b9.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202412/29ee3b4d9f_441bfa85b9.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20241217_INDF_Perubahan Corsec Komite Audit Alamat NPWP Internal Audit_31829610_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31829610-0\",\"PDFFilename\":\"33b13dcd59_425eaf40df.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202412/33b13dcd59_425eaf40df.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20241217_INDF_Perubahan Corsec Komite Audit Alamat NPWP Internal Audit_31829610.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2024-12-17T17:45:36",
+        "Title": "Change of Corporate Secretary/Audit Committee/Adress/NPWP/Internal Audit"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Change of Corporate Secretary/Audit Committee/Adress/NPWP/Internal Audit",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202412/33b13dcd59_425eaf40df.pdf",
+      "v6_record_day": "2024-12-17"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "INDF",
+      "language": "en",
+      "matched_alias": "INDF",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2025-01-10T16:49:20+07:00",
+      "published_at_original": "2025-01-10T16:49:20",
+      "published_at_utc": "2025-01-10T09:49:20+00:00",
+      "raw": {
+        "AnnouncementNo": "010/ISM/CS/I/25",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202501/dae29c8bf7_e031ab8036.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20250103_INDF_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31842296.pdf",
+            "PDFFilename": "dae29c8bf7_e031ab8036.pdf"
+          }
+        ],
+        "Code": "INDF                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20250110164920-010/ISM/CS/I/25_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31842296-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "{\"JMSXGroupID\":\"f-31842296-0\",\"PDFFilename\":\"dae29c8bf7_e031ab8036.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202501/dae29c8bf7_e031ab8036.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20250103_INDF_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31842296.pdf\"}",
+        "Perihal": null,
+        "PublishDate": "2025-01-10T16:49:20",
+        "Title": "Monthly Report of Securities Holders Registration"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Monthly Report of Securities Holders Registration",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202501/dae29c8bf7_e031ab8036.pdf",
+      "v6_record_day": "2025-01-10"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "INDF",
+      "language": "en",
+      "matched_alias": "INDF",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2025-02-10T16:56:56+07:00",
+      "published_at_original": "2025-02-10T16:56:56",
+      "published_at_utc": "2025-02-10T09:56:56+00:00",
+      "raw": {
+        "AnnouncementNo": "013/ISM/CS/II/25",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202502/dfc747b8bc_6c1bb07b7d.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20250205_INDF_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31849535.pdf",
+            "PDFFilename": "dfc747b8bc_6c1bb07b7d.pdf"
+          }
+        ],
+        "Code": "INDF                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20250210165656-013/ISM/CS/II/25_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31849535-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "{\"JMSXGroupID\":\"f-31849535-0\",\"PDFFilename\":\"dfc747b8bc_6c1bb07b7d.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202502/dfc747b8bc_6c1bb07b7d.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20250205_INDF_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31849535.pdf\"}",
+        "Perihal": null,
+        "PublishDate": "2025-02-10T16:56:56",
+        "Title": "Monthly Report of Securities Holders Registration"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Monthly Report of Securities Holders Registration",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202502/dfc747b8bc_6c1bb07b7d.pdf",
+      "v6_record_day": "2025-02-10"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "INDF",
+      "language": "en",
+      "matched_alias": "INDF",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2025-03-10T16:44:31+07:00",
+      "published_at_original": "2025-03-10T16:44:31",
+      "published_at_utc": "2025-03-10T09:44:31+00:00",
+      "raw": {
+        "AnnouncementNo": "017/ISM/CS/III/25",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202503/bb00570a36_4a68f78c38.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20250304_INDF_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31865865.pdf",
+            "PDFFilename": "bb00570a36_4a68f78c38.pdf"
+          }
+        ],
+        "Code": "INDF                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20250310164431-017/ISM/CS/III/25_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31865865-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "{\"JMSXGroupID\":\"f-31865865-0\",\"PDFFilename\":\"bb00570a36_4a68f78c38.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202503/bb00570a36_4a68f78c38.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20250304_INDF_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31865865.pdf\"}",
+        "Perihal": null,
+        "PublishDate": "2025-03-10T16:44:31",
+        "Title": "Monthly Report of Securities Holders Registration"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Monthly Report of Securities Holders Registration",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202503/bb00570a36_4a68f78c38.pdf",
+      "v6_record_day": "2025-03-10"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "INDF",
+      "language": "en",
+      "matched_alias": "INDF",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2025-03-18T08:36:46+07:00",
+      "published_at_original": "2025-03-18T08:36:46",
+      "published_at_utc": "2025-03-18T01:36:46+00:00",
+      "raw": {
+        "AnnouncementNo": "019/ISM/CS/III/25",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202503/5cc6eb1eda_1504107ef1.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20250317_INDF_Laporan Informasi dan Fakta Material_31869272.pdf",
+            "PDFFilename": "5cc6eb1eda_1504107ef1.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202503/92372f92ca_f0ecf7d0c1.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20250317_INDF_Laporan Informasi dan Fakta Material_31869272_lamp1.pdf",
+            "PDFFilename": "92372f92ca_f0ecf7d0c1.pdf"
+          }
+        ],
+        "Code": "INDF                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20250318083646-019/ISM/CS/III/25_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31869272-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31869272-0\",\"PDFFilename\":\"92372f92ca_f0ecf7d0c1.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202503/92372f92ca_f0ecf7d0c1.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20250317_INDF_Laporan Informasi dan Fakta Material_31869272_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31869272-0\",\"PDFFilename\":\"5cc6eb1eda_1504107ef1.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202503/5cc6eb1eda_1504107ef1.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20250317_INDF_Laporan Informasi dan Fakta Material_31869272.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2025-03-18T08:36:46",
+        "Title": "Changes in Board of Director or Commissioner"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Changes in Board of Director or Commissioner",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202503/5cc6eb1eda_1504107ef1.pdf",
+      "v6_record_day": "2025-03-18"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "INDF",
+      "language": "en",
+      "matched_alias": "INDF",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2025-03-25T16:30:25+07:00",
+      "published_at_original": "2025-03-25T16:30:25",
+      "published_at_utc": "2025-03-25T09:30:25+00:00",
+      "raw": {
+        "AnnouncementNo": "021/ISM/CS/III/25",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202503/076a7a6b3e_8e86684a9a.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20250325_INDF_Public Expose_31871065.pdf",
+            "PDFFilename": "076a7a6b3e_8e86684a9a.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202503/208466c572_246a2c0832.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20250325_INDF_Public Expose_31871065_lamp1.pdf",
+            "PDFFilename": "208466c572_246a2c0832.pdf"
+          }
+        ],
+        "Code": "INDF                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20250325163025-021/ISM/CS/III/25_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31871065-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31871065-0\",\"PDFFilename\":\"208466c572_246a2c0832.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202503/208466c572_246a2c0832.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20250325_INDF_Public Expose_31871065_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31871065-0\",\"PDFFilename\":\"076a7a6b3e_8e86684a9a.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202503/076a7a6b3e_8e86684a9a.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20250325_INDF_Public Expose_31871065.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2025-03-25T16:30:25",
+        "Title": "Submission of Information on Fulfillment of Public Expose Obligations - Annual"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Submission of Information on Fulfillment of Public Expose Obligations - Annual",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202503/076a7a6b3e_8e86684a9a.pdf",
+      "v6_record_day": "2025-03-25"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "INDF",
+      "language": "en",
+      "matched_alias": "INDF",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2025-03-25T16:25:54+07:00",
+      "published_at_original": "2025-03-25T16:25:54",
+      "published_at_utc": "2025-03-25T09:25:54+00:00",
+      "raw": {
+        "AnnouncementNo": "020/ISM/CS/III/25",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202503/2a3eb8cd67_2ba083962d.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20250321_INDF_Laporan Informasi dan Fakta Material_31870281.pdf",
+            "PDFFilename": "2a3eb8cd67_2ba083962d.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202503/dd59300299_33156f8ea0.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20250321_INDF_Laporan Informasi dan Fakta Material_31870281_lamp1.pdf",
+            "PDFFilename": "dd59300299_33156f8ea0.pdf"
+          }
+        ],
+        "Code": "INDF                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20250325162554-020/ISM/CS/III/25_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31870281-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31870281-0\",\"PDFFilename\":\"dd59300299_33156f8ea0.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202503/dd59300299_33156f8ea0.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20250321_INDF_Laporan Informasi dan Fakta Material_31870281_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31870281-0\",\"PDFFilename\":\"2a3eb8cd67_2ba083962d.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202503/2a3eb8cd67_2ba083962d.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20250321_INDF_Laporan Informasi dan Fakta Material_31870281.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2025-03-25T16:25:54",
+        "Title": "Submission of Financial Performance Press Releases of PT Indofood Sukses Makmur Tbk for The Year Ended On 31 December 2024"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Submission of Financial Performance Press Releases of PT Indofood Sukses Makmur Tbk for The Year Ended On 31 December 2024",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202503/2a3eb8cd67_2ba083962d.pdf",
+      "v6_record_day": "2025-03-25"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "INDF",
+      "language": "en",
+      "matched_alias": "INDF",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2025-04-10T16:23:31+07:00",
+      "published_at_original": "2025-04-10T16:23:31",
+      "published_at_utc": "2025-04-10T09:23:31+00:00",
+      "raw": {
+        "AnnouncementNo": "022/ISM/CS/IV/25",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202504/e496d79061_ad3aae7b3d.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20250407_INDF_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31872605.pdf",
+            "PDFFilename": "e496d79061_ad3aae7b3d.pdf"
+          }
+        ],
+        "Code": "INDF                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20250410162331-022/ISM/CS/IV/25_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31872605-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "{\"JMSXGroupID\":\"f-31872605-0\",\"PDFFilename\":\"e496d79061_ad3aae7b3d.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202504/e496d79061_ad3aae7b3d.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20250407_INDF_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31872605.pdf\"}",
+        "Perihal": null,
+        "PublishDate": "2025-04-10T16:23:31",
+        "Title": "Monthly Report of Securities Holders Registration"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Monthly Report of Securities Holders Registration",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202504/e496d79061_ad3aae7b3d.pdf",
+      "v6_record_day": "2025-04-10"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "INDF",
+      "language": "en",
+      "matched_alias": "INDF",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2025-04-30T17:11:09+07:00",
+      "published_at_original": "2025-04-30T17:11:09",
+      "published_at_utc": "2025-04-30T10:11:09+00:00",
+      "raw": {
+        "AnnouncementNo": "023/ISM/CS/IV/25",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202504/553c1a3722_5731c68866.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "ESG2024-INDF.pdf",
+            "PDFFilename": "553c1a3722_5731c68866.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202504/572f99185e_9890810795.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "AnnualReport2024-INDF-att2.pdf",
+            "PDFFilename": "572f99185e_9890810795.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202504/6d30741f38_4d918bdda7.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "AnnualReport2024-INDF-att1.pdf",
+            "PDFFilename": "6d30741f38_4d918bdda7.pdf"
+          }
+        ],
+        "Code": "INDF                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20250430171109-023/ISM/CS/IV/25_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31877767-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31877767-0\",\"PDFFilename\":\"572f99185e_9890810795.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202504/572f99185e_9890810795.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"AnnualReport2024-INDF-att2.pdf\"},{\"JMSXGroupID\":\"f-31877767-0\",\"PDFFilename\":\"6d30741f38_4d918bdda7.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202504/6d30741f38_4d918bdda7.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"AnnualReport2024-INDF-att1.pdf\"},{\"JMSXGroupID\":\"f-31877767-0\",\"PDFFilename\":\"553c1a3722_5731c68866.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202504/553c1a3722_5731c68866.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"ESG2024-INDF.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2025-04-30T17:11:09",
+        "Title": "Submission of Annual And Sustainability Report"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Submission of Annual And Sustainability Report",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202504/553c1a3722_5731c68866.pdf",
+      "v6_record_day": "2025-04-30"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "INDF",
+      "language": "en",
+      "matched_alias": "INDF",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2025-04-30T20:26:04+07:00",
+      "published_at_original": "2025-04-30T20:26:04",
+      "published_at_utc": "2025-04-30T13:26:04+00:00",
+      "raw": {
+        "AnnouncementNo": "025/ISM/CS/IV/25",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202504/efe34458da_38d700a661.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20250429_INDF_Laporan Informasi dan Fakta Material_31879447.pdf",
+            "PDFFilename": "efe34458da_38d700a661.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202504/ea30fca63f_a1ca1465b7.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20250429_INDF_Laporan Informasi dan Fakta Material_31879447_lamp1.pdf",
+            "PDFFilename": "ea30fca63f_a1ca1465b7.pdf"
+          }
+        ],
+        "Code": "INDF                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20250430202604-025/ISM/CS/IV/25_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31879447-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31879447-0\",\"PDFFilename\":\"ea30fca63f_a1ca1465b7.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202504/ea30fca63f_a1ca1465b7.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20250429_INDF_Laporan Informasi dan Fakta Material_31879447_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31879447-0\",\"PDFFilename\":\"efe34458da_38d700a661.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202504/efe34458da_38d700a661.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20250429_INDF_Laporan Informasi dan Fakta Material_31879447.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2025-04-30T20:26:04",
+        "Title": "Submission of the Financial Performance Press Release of PT Indofood Sukses Makmur Tbk for the Period Ended on 31 March 2025"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Submission of the Financial Performance Press Release of PT Indofood Sukses Makmur Tbk for the Period Ended on 31 March 2025",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202504/efe34458da_38d700a661.pdf",
+      "v6_record_day": "2025-04-30"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "INDF",
+      "language": "en",
+      "matched_alias": "INDF",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2025-05-09T16:36:33+07:00",
+      "published_at_original": "2025-05-09T16:36:33",
+      "published_at_utc": "2025-05-09T09:36:33+00:00",
+      "raw": {
+        "AnnouncementNo": "027/ISM/CS/V/25",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202505/bdac056d9d_be797d68cd.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20250505_INDF_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31881936.pdf",
+            "PDFFilename": "bdac056d9d_be797d68cd.pdf"
+          }
+        ],
+        "Code": "INDF                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20250509163633-027/ISM/CS/V/25_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31881936-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "{\"JMSXGroupID\":\"f-31881936-0\",\"PDFFilename\":\"bdac056d9d_be797d68cd.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202505/bdac056d9d_be797d68cd.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20250505_INDF_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31881936.pdf\"}",
+        "Perihal": null,
+        "PublishDate": "2025-05-09T16:36:33",
+        "Title": "Monthly Report of Securities Holders Registration"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Monthly Report of Securities Holders Registration",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202505/bdac056d9d_be797d68cd.pdf",
+      "v6_record_day": "2025-05-09"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "INDF",
+      "language": "en",
+      "matched_alias": "INDF",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2025-05-13T16:51:11+07:00",
+      "published_at_original": "2025-05-13T16:51:11",
+      "published_at_utc": "2025-05-13T09:51:11+00:00",
+      "raw": {
+        "AnnouncementNo": "028/ISM/CS/V/25",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202505/24474e5c43_55c583195b.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20250506_INDF_Pengumuman RUPS_31882704.pdf",
+            "PDFFilename": "24474e5c43_55c583195b.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202505/83e1ed3740_6f1b879d71.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20250506_INDF_Pengumuman RUPS_31882704_lamp1.pdf",
+            "PDFFilename": "83e1ed3740_6f1b879d71.pdf"
+          }
+        ],
+        "Code": "INDF                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20250513165111-028/ISM/CS/V/25_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31882704-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31882704-0\",\"PDFFilename\":\"83e1ed3740_6f1b879d71.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202505/83e1ed3740_6f1b879d71.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20250506_INDF_Pengumuman RUPS_31882704_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31882704-0\",\"PDFFilename\":\"24474e5c43_55c583195b.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202505/24474e5c43_55c583195b.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20250506_INDF_Pengumuman RUPS_31882704.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2025-05-13T16:51:11",
+        "Title": "Announcement of Planning of Annual General Meeting of Shareholders"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Announcement of Planning of Annual General Meeting of Shareholders",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202505/24474e5c43_55c583195b.pdf",
+      "v6_record_day": "2025-05-13"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "INDF",
+      "language": "en",
+      "matched_alias": "INDF",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2025-05-28T18:15:44+07:00",
+      "published_at_original": "2025-05-28T18:15:44",
+      "published_at_utc": "2025-05-28T11:15:44+00:00",
+      "raw": {
+        "AnnouncementNo": "029/ISM/CS/V/25",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202505/193cda64f2_e68c9639ac.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20250523_INDF_Pemanggilan RUPS_31888646.pdf",
+            "PDFFilename": "193cda64f2_e68c9639ac.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202505/d6478c3c55_beb967f327.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20250523_INDF_Pemanggilan RUPS_31888646_lamp1.pdf",
+            "PDFFilename": "d6478c3c55_beb967f327.pdf"
+          }
+        ],
+        "Code": "INDF                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20250528181544-029/ISM/CS/V/25_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31888646-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31888646-0\",\"PDFFilename\":\"d6478c3c55_beb967f327.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202505/d6478c3c55_beb967f327.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20250523_INDF_Pemanggilan RUPS_31888646_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31888646-0\",\"PDFFilename\":\"193cda64f2_e68c9639ac.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202505/193cda64f2_e68c9639ac.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20250523_INDF_Pemanggilan RUPS_31888646.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2025-05-28T18:15:44",
+        "Title": "Invitation of Annual General Meeting of Shareholders"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Invitation of Annual General Meeting of Shareholders",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202505/193cda64f2_e68c9639ac.pdf",
+      "v6_record_day": "2025-05-28"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "INDF",
+      "language": "en",
+      "matched_alias": "INDF",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2025-06-10T17:04:57+07:00",
+      "published_at_original": "2025-06-10T17:04:57",
+      "published_at_utc": "2025-06-10T10:04:57+00:00",
+      "raw": {
+        "AnnouncementNo": "031/ISM/CS/VI/25",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202506/1769e59b15_a4516fcdcc.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20250603_INDF_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31891202.pdf",
+            "PDFFilename": "1769e59b15_a4516fcdcc.pdf"
+          }
+        ],
+        "Code": "INDF                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20250610170457-031/ISM/CS/VI/25_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31891202-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "{\"JMSXGroupID\":\"f-31891202-0\",\"PDFFilename\":\"1769e59b15_a4516fcdcc.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202506/1769e59b15_a4516fcdcc.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20250603_INDF_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31891202.pdf\"}",
+        "Perihal": null,
+        "PublishDate": "2025-06-10T17:04:57",
+        "Title": "Monthly Report of Securities Holders Registration"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Monthly Report of Securities Holders Registration",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202506/1769e59b15_a4516fcdcc.pdf",
+      "v6_record_day": "2025-06-10"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "INDF",
+      "language": "en",
+      "matched_alias": "INDF",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2025-06-20T17:00:46+07:00",
+      "published_at_original": "2025-06-20T17:00:46",
+      "published_at_utc": "2025-06-20T10:00:46+00:00",
+      "raw": {
+        "AnnouncementNo": "033/ISM/CS/VI/25",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202506/54e41c8397_014c66a1e6.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20250620_INDF_Laporan Informasi dan Fakta Material_31897170.pdf",
+            "PDFFilename": "54e41c8397_014c66a1e6.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202506/82af4d3111_88ad8950bd.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20250620_INDF_Laporan Informasi dan Fakta Material_31897170_lamp1.pdf",
+            "PDFFilename": "82af4d3111_88ad8950bd.pdf"
+          }
+        ],
+        "Code": "INDF                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20250620170046-033/ISM/CS/VI/25_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31897170-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31897170-0\",\"PDFFilename\":\"82af4d3111_88ad8950bd.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202506/82af4d3111_88ad8950bd.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20250620_INDF_Laporan Informasi dan Fakta Material_31897170_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31897170-0\",\"PDFFilename\":\"54e41c8397_014c66a1e6.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202506/54e41c8397_014c66a1e6.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20250620_INDF_Laporan Informasi dan Fakta Material_31897170.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2025-06-20T17:00:46",
+        "Title": "Submission of Press Release for the Annual General Meeting of Shareholders of PT Indofood Sukses Makmur Tbk"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Submission of Press Release for the Annual General Meeting of Shareholders of PT Indofood Sukses Makmur Tbk",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202506/54e41c8397_014c66a1e6.pdf",
+      "v6_record_day": "2025-06-20"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "INDF",
+      "language": "en",
+      "matched_alias": "INDF",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2025-06-24T17:15:54+07:00",
+      "published_at_original": "2025-06-24T17:15:54",
+      "published_at_utc": "2025-06-24T10:15:54+00:00",
+      "raw": {
+        "AnnouncementNo": "035/ISM/CS/VI/25",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202506/0a53313669_de8e1cebf2.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20250624_INDF_Keterbukaan Informasi terkait Aksi Korporasi_31908215.pdf",
+            "PDFFilename": "0a53313669_de8e1cebf2.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202506/59186df94c_24b3d7ad62.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20250624_INDF_Keterbukaan Informasi terkait Aksi Korporasi_31908215_lamp1.pdf",
+            "PDFFilename": "59186df94c_24b3d7ad62.pdf"
+          }
+        ],
+        "Code": "INDF                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20250624171554-035/ISM/CS/VI/25_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31908215-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31908215-0\",\"PDFFilename\":\"59186df94c_24b3d7ad62.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202506/59186df94c_24b3d7ad62.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20250624_INDF_Keterbukaan Informasi terkait Aksi Korporasi_31908215_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31908215-0\",\"PDFFilename\":\"0a53313669_de8e1cebf2.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202506/0a53313669_de8e1cebf2.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20250624_INDF_Keterbukaan Informasi terkait Aksi Korporasi_31908215.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2025-06-24T17:15:54",
+        "Title": "Keterbukaan Informasi terkait Aksi Korporasi"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Keterbukaan Informasi terkait Aksi Korporasi",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202506/0a53313669_de8e1cebf2.pdf",
+      "v6_record_day": "2025-06-24"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "INDF",
+      "language": "en",
+      "matched_alias": "INDF",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2025-06-24T16:41:16+07:00",
+      "published_at_original": "2025-06-24T16:41:16",
+      "published_at_utc": "2025-06-24T09:41:16+00:00",
+      "raw": {
+        "AnnouncementNo": "034/ISM/CS/VI/25",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202506/a2c1c3a9ad_5d5529fa7c.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20250623_INDF_Ringkasan Risalah/Risalah RUPS_31907750.pdf",
+            "PDFFilename": "a2c1c3a9ad_5d5529fa7c.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202506/4ae652e649_03a370cb9f.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20250623_INDF_Ringkasan Risalah/Risalah RUPS_31907750_lamp1.pdf",
+            "PDFFilename": "4ae652e649_03a370cb9f.pdf"
+          }
+        ],
+        "Code": "INDF                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20250624164116-034/ISM/CS/VI/25_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31907750-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31907750-0\",\"PDFFilename\":\"4ae652e649_03a370cb9f.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202506/4ae652e649_03a370cb9f.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20250623_INDF_Ringkasan Risalah/Risalah RUPS_31907750_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31907750-0\",\"PDFFilename\":\"a2c1c3a9ad_5d5529fa7c.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202506/a2c1c3a9ad_5d5529fa7c.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20250623_INDF_Ringkasan Risalah/Risalah RUPS_31907750.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2025-06-24T16:41:16",
+        "Title": "Treatise Summary/Treatise General Meeting of Shareholder's"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Treatise Summary/Treatise General Meeting of Shareholder's",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202506/a2c1c3a9ad_5d5529fa7c.pdf",
+      "v6_record_day": "2025-06-24"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "INDF",
+      "language": "en",
+      "matched_alias": "INDF",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2025-07-10T17:23:25+07:00",
+      "published_at_original": "2025-07-10T17:23:25",
+      "published_at_utc": "2025-07-10T10:23:25+00:00",
+      "raw": {
+        "AnnouncementNo": "038/ISM/CS/VII/25",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202507/c6158f622f_f1a3fdfd31.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20250702_INDF_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31910613.pdf",
+            "PDFFilename": "c6158f622f_f1a3fdfd31.pdf"
+          }
+        ],
+        "Code": "INDF                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20250710172325-038/ISM/CS/VII/25_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31910613-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "{\"JMSXGroupID\":\"f-31910613-0\",\"PDFFilename\":\"c6158f622f_f1a3fdfd31.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202507/c6158f622f_f1a3fdfd31.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20250702_INDF_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31910613.pdf\"}",
+        "Perihal": null,
+        "PublishDate": "2025-07-10T17:23:25",
+        "Title": "Monthly Report of Securities Holders Registration"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Monthly Report of Securities Holders Registration",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202507/c6158f622f_f1a3fdfd31.pdf",
+      "v6_record_day": "2025-07-10"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "INDF",
+      "language": "en",
+      "matched_alias": "INDF",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2025-07-31T19:12:54+07:00",
+      "published_at_original": "2025-07-31T19:12:54",
+      "published_at_utc": "2025-07-31T12:12:54+00:00",
+      "raw": {
+        "AnnouncementNo": "040/ISM/CS/VII/25",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202507/0c9455d4d5_243a42064e.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20250730_INDF_Laporan Informasi dan Fakta Material_31928636.pdf",
+            "PDFFilename": "0c9455d4d5_243a42064e.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202507/1f7be54a3d_7e4df2d5c5.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20250730_INDF_Laporan Informasi dan Fakta Material_31928636_lamp1.pdf",
+            "PDFFilename": "1f7be54a3d_7e4df2d5c5.pdf"
+          }
+        ],
+        "Code": "INDF                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20250731191254-040/ISM/CS/VII/25_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31928636-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31928636-0\",\"PDFFilename\":\"1f7be54a3d_7e4df2d5c5.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202507/1f7be54a3d_7e4df2d5c5.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20250730_INDF_Laporan Informasi dan Fakta Material_31928636_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31928636-0\",\"PDFFilename\":\"0c9455d4d5_243a42064e.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202507/0c9455d4d5_243a42064e.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20250730_INDF_Laporan Informasi dan Fakta Material_31928636.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2025-07-31T19:12:54",
+        "Title": "Submission of Financial Performance Press Release of PT Indofood Sukses Makmur Tbk for the Period Ended on 30 June 2025"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Submission of Financial Performance Press Release of PT Indofood Sukses Makmur Tbk for the Period Ended on 30 June 2025",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202507/0c9455d4d5_243a42064e.pdf",
+      "v6_record_day": "2025-07-31"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "INDF",
+      "language": "en",
+      "matched_alias": "INDF",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2025-08-08T16:18:10+07:00",
+      "published_at_original": "2025-08-08T16:18:10",
+      "published_at_utc": "2025-08-08T09:18:10+00:00",
+      "raw": {
+        "AnnouncementNo": "041/ISM/CS/VIII/25",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202508/48c9422d1a_89d3b9554d.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20250804_INDF_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31929628.pdf",
+            "PDFFilename": "48c9422d1a_89d3b9554d.pdf"
+          }
+        ],
+        "Code": "INDF                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20250808161810-041/ISM/CS/VIII/25_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31929628-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "{\"JMSXGroupID\":\"f-31929628-0\",\"PDFFilename\":\"48c9422d1a_89d3b9554d.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202508/48c9422d1a_89d3b9554d.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20250804_INDF_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31929628.pdf\"}",
+        "Perihal": null,
+        "PublishDate": "2025-08-08T16:18:10",
+        "Title": "Monthly Report of Securities Holders Registration"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Monthly Report of Securities Holders Registration",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202508/48c9422d1a_89d3b9554d.pdf",
+      "v6_record_day": "2025-08-08"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "INDF",
+      "language": "en",
+      "matched_alias": "INDF",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2025-09-10T16:49:10+07:00",
+      "published_at_original": "2025-09-10T16:49:10",
+      "published_at_utc": "2025-09-10T09:49:10+00:00",
+      "raw": {
+        "AnnouncementNo": "043/ISM/CS/IX/25",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202509/d4455461ba_902647e434.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20250904_INDF_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31937301.pdf",
+            "PDFFilename": "d4455461ba_902647e434.pdf"
+          }
+        ],
+        "Code": "INDF                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20250910164910-043/ISM/CS/IX/25_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31937301-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "{\"JMSXGroupID\":\"f-31937301-0\",\"PDFFilename\":\"d4455461ba_902647e434.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202509/d4455461ba_902647e434.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20250904_INDF_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31937301.pdf\"}",
+        "Perihal": null,
+        "PublishDate": "2025-09-10T16:49:10",
+        "Title": "Monthly Report of Securities Holders Registration"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Monthly Report of Securities Holders Registration",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202509/d4455461ba_902647e434.pdf",
+      "v6_record_day": "2025-09-10"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "INDF",
+      "language": "en",
+      "matched_alias": "INDF",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2025-10-10T16:22:45+07:00",
+      "published_at_original": "2025-10-10T16:22:45",
+      "published_at_utc": "2025-10-10T09:22:45+00:00",
+      "raw": {
+        "AnnouncementNo": "045/ISM/CS/X/25",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202510/c65465d73c_4c63b7a1dc.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20251003_INDF_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31954222.pdf",
+            "PDFFilename": "c65465d73c_4c63b7a1dc.pdf"
+          }
+        ],
+        "Code": "INDF                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20251010162245-045/ISM/CS/X/25_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31954222-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "{\"JMSXGroupID\":\"f-31954222-0\",\"PDFFilename\":\"c65465d73c_4c63b7a1dc.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202510/c65465d73c_4c63b7a1dc.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20251003_INDF_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31954222.pdf\"}",
+        "Perihal": null,
+        "PublishDate": "2025-10-10T16:22:45",
+        "Title": "Monthly Report of Securities Holders Registration"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Monthly Report of Securities Holders Registration",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202510/c65465d73c_4c63b7a1dc.pdf",
+      "v6_record_day": "2025-10-10"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "INDF",
+      "language": "en",
+      "matched_alias": "INDF",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2025-10-31T16:48:51+07:00",
+      "published_at_original": "2025-10-31T16:48:51",
+      "published_at_utc": "2025-10-31T09:48:51+00:00",
+      "raw": {
+        "AnnouncementNo": "046/ISM/CS/X/25",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202510/4ec74ac67c_febd73e10c.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20251022_INDF_Laporan Informasi dan Fakta Material_31978930.pdf",
+            "PDFFilename": "4ec74ac67c_febd73e10c.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202510/edc1b9ac10_16b87a5e82.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20251022_INDF_Laporan Informasi dan Fakta Material_31978930_lamp1.pdf",
+            "PDFFilename": "edc1b9ac10_16b87a5e82.pdf"
+          }
+        ],
+        "Code": "INDF                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20251031164851-046/ISM/CS/X/25_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31978930-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31978930-0\",\"PDFFilename\":\"edc1b9ac10_16b87a5e82.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202510/edc1b9ac10_16b87a5e82.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20251022_INDF_Laporan Informasi dan Fakta Material_31978930_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31978930-0\",\"PDFFilename\":\"4ec74ac67c_febd73e10c.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202510/4ec74ac67c_febd73e10c.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20251022_INDF_Laporan Informasi dan Fakta Material_31978930.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2025-10-31T16:48:51",
+        "Title": "Submission of Financial Performance Press Release of PT Indofood Sukses Makmur Tbk for the Period Ended on 30 September 2025"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Submission of Financial Performance Press Release of PT Indofood Sukses Makmur Tbk for the Period Ended on 30 September 2025",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202510/4ec74ac67c_febd73e10c.pdf",
+      "v6_record_day": "2025-10-31"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "INDF",
+      "language": "en",
+      "matched_alias": "INDF",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2025-11-10T16:08:57+07:00",
+      "published_at_original": "2025-11-10T16:08:57",
+      "published_at_utc": "2025-11-10T09:08:57+00:00",
+      "raw": {
+        "AnnouncementNo": "047/ISM/CS/XI/25",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202511/11a6c35bd3_c01025fa10.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20251104_INDF_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31982206.pdf",
+            "PDFFilename": "11a6c35bd3_c01025fa10.pdf"
+          }
+        ],
+        "Code": "INDF                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20251110160857-047/ISM/CS/XI/25_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31982206-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "{\"JMSXGroupID\":\"f-31982206-0\",\"PDFFilename\":\"11a6c35bd3_c01025fa10.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202511/11a6c35bd3_c01025fa10.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20251104_INDF_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31982206.pdf\"}",
+        "Perihal": null,
+        "PublishDate": "2025-11-10T16:08:57",
+        "Title": "Monthly Report of Securities Holders Registration"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Monthly Report of Securities Holders Registration",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202511/11a6c35bd3_c01025fa10.pdf",
+      "v6_record_day": "2025-11-10"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "INDF",
+      "language": "en",
+      "matched_alias": "INDF",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2025-12-10T16:11:49+07:00",
+      "published_at_original": "2025-12-10T16:11:49",
+      "published_at_utc": "2025-12-10T09:11:49+00:00",
+      "raw": {
+        "AnnouncementNo": "048/ISM/CS/XII/25",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202512/b5daa35a67_a3ca345118.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20251202_INDF_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31998963.pdf",
+            "PDFFilename": "b5daa35a67_a3ca345118.pdf"
+          }
+        ],
+        "Code": "INDF                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20251210161149-048/ISM/CS/XII/25_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31998963-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "{\"JMSXGroupID\":\"f-31998963-0\",\"PDFFilename\":\"b5daa35a67_a3ca345118.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202512/b5daa35a67_a3ca345118.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20251202_INDF_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31998963.pdf\"}",
+        "Perihal": null,
+        "PublishDate": "2025-12-10T16:11:49",
+        "Title": "Monthly Report of Securities Holders Registration"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Monthly Report of Securities Holders Registration",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202512/b5daa35a67_a3ca345118.pdf",
+      "v6_record_day": "2025-12-10"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "INDF",
+      "language": "en",
+      "matched_alias": "INDF",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2026-01-09T16:12:59+07:00",
+      "published_at_original": "2026-01-09T16:12:59",
+      "published_at_utc": "2026-01-09T09:12:59+00:00",
+      "raw": {
+        "AnnouncementNo": "010/ISM/CS/I/26",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202601/a6d7f17889_d239754453.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20260105_INDF_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_32016502.pdf",
+            "PDFFilename": "a6d7f17889_d239754453.pdf"
+          }
+        ],
+        "Code": "INDF                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20260109161259-010/ISM/CS/I/26_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-32016502-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "{\"JMSXGroupID\":\"f-32016502-0\",\"PDFFilename\":\"a6d7f17889_d239754453.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202601/a6d7f17889_d239754453.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20260105_INDF_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_32016502.pdf\"}",
+        "Perihal": null,
+        "PublishDate": "2026-01-09T16:12:59",
+        "Title": "Monthly Report of Securities Holders Registration"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Monthly Report of Securities Holders Registration",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202601/a6d7f17889_d239754453.pdf",
+      "v6_record_day": "2026-01-09"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "INDF",
+      "language": "en",
+      "matched_alias": "INDF",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2026-02-06T17:15:29+07:00",
+      "published_at_original": "2026-02-06T17:15:29",
+      "published_at_utc": "2026-02-06T10:15:29+00:00",
+      "raw": {
+        "AnnouncementNo": "012/ISM/CS/II/26",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202602/e69db189e1_dd321d11f6.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20260203_INDF_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_32023673.pdf",
+            "PDFFilename": "e69db189e1_dd321d11f6.pdf"
+          }
+        ],
+        "Code": "INDF                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20260206171529-012/ISM/CS/II/26_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-32023673-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "{\"JMSXGroupID\":\"f-32023673-0\",\"PDFFilename\":\"e69db189e1_dd321d11f6.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202602/e69db189e1_dd321d11f6.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20260203_INDF_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_32023673.pdf\"}",
+        "Perihal": null,
+        "PublishDate": "2026-02-06T17:15:29",
+        "Title": "Monthly Report of Securities Holders Registration"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Monthly Report of Securities Holders Registration",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202602/e69db189e1_dd321d11f6.pdf",
+      "v6_record_day": "2026-02-06"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "INDF",
+      "language": "en",
+      "matched_alias": "INDF",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2026-02-06T17:12:04+07:00",
+      "published_at_original": "2026-02-06T17:12:04",
+      "published_at_utc": "2026-02-06T10:12:04+00:00",
+      "raw": {
+        "AnnouncementNo": "011/ISM/CS/II/26",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202602/f2ecec1fc1_04e68cd4f4.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20260206_INDF_Tanggapan atas Permintaan Penjelasan Bursa_32025169.pdf",
+            "PDFFilename": "f2ecec1fc1_04e68cd4f4.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202602/33c9c85797_777857313e.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20260206_INDF_Tanggapan atas Permintaan Penjelasan Bursa_32025169_lamp1.pdf",
+            "PDFFilename": "33c9c85797_777857313e.pdf"
+          }
+        ],
+        "Code": "INDF                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20260206171204-011/ISM/CS/II/26_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-32025169-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-32025169-0\",\"PDFFilename\":\"33c9c85797_777857313e.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202602/33c9c85797_777857313e.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20260206_INDF_Tanggapan atas Permintaan Penjelasan Bursa_32025169_lamp1.pdf\"},{\"JMSXGroupID\":\"f-32025169-0\",\"PDFFilename\":\"f2ecec1fc1_04e68cd4f4.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202602/f2ecec1fc1_04e68cd4f4.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20260206_INDF_Tanggapan atas Permintaan Penjelasan Bursa_32025169.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2026-02-06T17:12:04",
+        "Title": "Explanation on Request for Explanation of the Exchange"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Explanation on Request for Explanation of the Exchange",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202602/f2ecec1fc1_04e68cd4f4.pdf",
+      "v6_record_day": "2026-02-06"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "INDF",
+      "language": "en",
+      "matched_alias": "INDF",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2026-03-04T16:08:15+07:00",
+      "published_at_original": "2026-03-04T16:08:15",
+      "published_at_utc": "2026-03-04T09:08:15+00:00",
+      "raw": {
+        "AnnouncementNo": "013/ISM/CS/III/26",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202603/4f0bfccd58_8a7765f0f9.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20260304_INDF_Tanggapan atas Permintaan Penjelasan Bursa_32040806.pdf",
+            "PDFFilename": "4f0bfccd58_8a7765f0f9.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202603/c32e459ba4_73c93637cd.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20260304_INDF_Tanggapan atas Permintaan Penjelasan Bursa_32040806_lamp1.pdf",
+            "PDFFilename": "c32e459ba4_73c93637cd.pdf"
+          }
+        ],
+        "Code": "INDF                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20260304160815-013/ISM/CS/III/26_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-32040806-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-32040806-0\",\"PDFFilename\":\"c32e459ba4_73c93637cd.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202603/c32e459ba4_73c93637cd.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20260304_INDF_Tanggapan atas Permintaan Penjelasan Bursa_32040806_lamp1.pdf\"},{\"JMSXGroupID\":\"f-32040806-0\",\"PDFFilename\":\"4f0bfccd58_8a7765f0f9.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202603/4f0bfccd58_8a7765f0f9.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20260304_INDF_Tanggapan atas Permintaan Penjelasan Bursa_32040806.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2026-03-04T16:08:15",
+        "Title": "Explanation on Request for Explanation of the Exchange"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Explanation on Request for Explanation of the Exchange",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202603/4f0bfccd58_8a7765f0f9.pdf",
+      "v6_record_day": "2026-03-04"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "INDF",
+      "language": "en",
+      "matched_alias": "INDF",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2026-03-10T17:40:24+07:00",
+      "published_at_original": "2026-03-10T17:40:24",
+      "published_at_utc": "2026-03-10T10:40:24+00:00",
+      "raw": {
+        "AnnouncementNo": "014/ISM/CS/III/26",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202603/648f4aba92_6b78dc7ba7.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20260304_INDF_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_32040552.pdf",
+            "PDFFilename": "648f4aba92_6b78dc7ba7.pdf"
+          }
+        ],
+        "Code": "INDF                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20260310174024-014/ISM/CS/III/26_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-32040552-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "{\"JMSXGroupID\":\"f-32040552-0\",\"PDFFilename\":\"648f4aba92_6b78dc7ba7.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202603/648f4aba92_6b78dc7ba7.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20260304_INDF_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_32040552.pdf\"}",
+        "Perihal": null,
+        "PublishDate": "2026-03-10T17:40:24",
+        "Title": "Monthly Report of Securities Holders Registration"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Monthly Report of Securities Holders Registration",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202603/648f4aba92_6b78dc7ba7.pdf",
+      "v6_record_day": "2026-03-10"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "INDF",
+      "language": "en",
+      "matched_alias": "INDF",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2026-03-30T19:27:45+07:00",
+      "published_at_original": "2026-03-30T19:27:45",
+      "published_at_utc": "2026-03-30T12:27:45+00:00",
+      "raw": {
+        "AnnouncementNo": "015/ISM/CS/III/26",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202603/51283f6b9c_b481d4caa6.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20260327_INDF_Laporan Informasi dan Fakta Material_32055528.pdf",
+            "PDFFilename": "51283f6b9c_b481d4caa6.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202603/099aed253a_6ddb09fb2e.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20260327_INDF_Laporan Informasi dan Fakta Material_32055528_lamp1.pdf",
+            "PDFFilename": "099aed253a_6ddb09fb2e.pdf"
+          }
+        ],
+        "Code": "INDF                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20260330192745-015/ISM/CS/III/26_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-32055528-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-32055528-0\",\"PDFFilename\":\"099aed253a_6ddb09fb2e.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202603/099aed253a_6ddb09fb2e.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20260327_INDF_Laporan Informasi dan Fakta Material_32055528_lamp1.pdf\"},{\"JMSXGroupID\":\"f-32055528-0\",\"PDFFilename\":\"51283f6b9c_b481d4caa6.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202603/51283f6b9c_b481d4caa6.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20260327_INDF_Laporan Informasi dan Fakta Material_32055528.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2026-03-30T19:27:45",
+        "Title": "Submission of Financial Performance Press Releases of PT Indofood Sukses Makmur Tbk for The Year Ended On 31 December 2025"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Submission of Financial Performance Press Releases of PT Indofood Sukses Makmur Tbk for The Year Ended On 31 December 2025",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202603/51283f6b9c_b481d4caa6.pdf",
+      "v6_record_day": "2026-03-30"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "INDF",
+      "language": "en",
+      "matched_alias": "INDF",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2026-03-30T20:24:13+07:00",
+      "published_at_original": "2026-03-30T20:24:13",
+      "published_at_utc": "2026-03-30T13:24:13+00:00",
+      "raw": {
+        "AnnouncementNo": "016/ISM/CS/III/26",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202603/87a6082a0e_fbb7394bb2.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20260330_INDF_Public Expose_32056048.pdf",
+            "PDFFilename": "87a6082a0e_fbb7394bb2.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202603/d8ec7e82e5_e7efe65405.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20260330_INDF_Public Expose_32056048_lamp1.pdf",
+            "PDFFilename": "d8ec7e82e5_e7efe65405.pdf"
+          }
+        ],
+        "Code": "INDF                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20260330202413-016/ISM/CS/III/26_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-32056048-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-32056048-0\",\"PDFFilename\":\"d8ec7e82e5_e7efe65405.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202603/d8ec7e82e5_e7efe65405.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20260330_INDF_Public Expose_32056048_lamp1.pdf\"},{\"JMSXGroupID\":\"f-32056048-0\",\"PDFFilename\":\"87a6082a0e_fbb7394bb2.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202603/87a6082a0e_fbb7394bb2.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20260330_INDF_Public Expose_32056048.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2026-03-30T20:24:13",
+        "Title": "Submission of Information on Fulfillment of Public Expose Obligations - Annual"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Submission of Information on Fulfillment of Public Expose Obligations - Annual",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202603/87a6082a0e_fbb7394bb2.pdf",
+      "v6_record_day": "2026-03-30"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "INDF",
+      "language": "en",
+      "matched_alias": "INDF",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2026-04-10T16:33:47+07:00",
+      "published_at_original": "2026-04-10T16:33:47",
+      "published_at_utc": "2026-04-10T09:33:47+00:00",
+      "raw": {
+        "AnnouncementNo": "017/ISM/CS/IV/26",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202604/545612bb41_f8cfd85fdb.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20260406_INDF_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_32067871.pdf",
+            "PDFFilename": "545612bb41_f8cfd85fdb.pdf"
+          }
+        ],
+        "Code": "INDF                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20260410163347-017/ISM/CS/IV/26_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-32067871-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "{\"JMSXGroupID\":\"f-32067871-0\",\"PDFFilename\":\"545612bb41_f8cfd85fdb.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202604/545612bb41_f8cfd85fdb.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20260406_INDF_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_32067871.pdf\"}",
+        "Perihal": null,
+        "PublishDate": "2026-04-10T16:33:47",
+        "Title": "Monthly Report of Securities Holders Registration"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Monthly Report of Securities Holders Registration",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202604/545612bb41_f8cfd85fdb.pdf",
+      "v6_record_day": "2026-04-10"
+    },
+    {
+      "category": "(Form Koreksi)",
+      "issuer_id": "INDF",
+      "language": "en",
+      "matched_alias": "INDF",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2026-04-24T19:22:30+07:00",
+      "published_at_original": "2026-04-24T19:22:30",
+      "published_at_utc": "2026-04-24T12:22:30+00:00",
+      "raw": {
+        "AnnouncementNo": "017A/ISM/CS/IV/26",
+        "AnnouncementType": "(Form Koreksi)",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202604/c9638caa04_567948f2b8.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20260424_INDF_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_32073689.pdf",
+            "PDFFilename": "c9638caa04_567948f2b8.pdf"
+          }
+        ],
+        "Code": "INDF                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20260424192230-017A/ISM/CS/IV/26_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-32073689-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "{\"JMSXGroupID\":\"f-32073689-0\",\"PDFFilename\":\"c9638caa04_567948f2b8.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202604/c9638caa04_567948f2b8.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20260424_INDF_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_32073689.pdf\"}",
+        "Perihal": null,
+        "PublishDate": "2026-04-24T19:22:30",
+        "Title": "Monthly Report of Securities Holders Registration (CORRECTION)"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Monthly Report of Securities Holders Registration (CORRECTION)",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202604/c9638caa04_567948f2b8.pdf",
+      "v6_record_day": "2026-04-24"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "INDF",
+      "language": "en",
+      "matched_alias": "INDF",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2026-04-30T19:21:11+07:00",
+      "published_at_original": "2026-04-30T19:21:11",
+      "published_at_utc": "2026-04-30T12:21:11+00:00",
+      "raw": {
+        "AnnouncementNo": "019/ISM/CS/IV/26",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202604/03e0d20bd4_8efe442812.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "ESG2025-INDF.pdf",
+            "PDFFilename": "03e0d20bd4_8efe442812.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202604/22227c81f7_67ea5de4f4.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "AnnualReport2025-INDF-att1.pdf",
+            "PDFFilename": "22227c81f7_67ea5de4f4.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202604/80f9562961_711ced591a.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "AnnualReport2025-INDF-att2.pdf",
+            "PDFFilename": "80f9562961_711ced591a.pdf"
+          }
+        ],
+        "Code": "INDF                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20260430192111-019/ISM/CS/IV/26_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-32071743-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-32071743-0\",\"PDFFilename\":\"22227c81f7_67ea5de4f4.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202604/22227c81f7_67ea5de4f4.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"AnnualReport2025-INDF-att1.pdf\"},{\"JMSXGroupID\":\"f-32071743-0\",\"PDFFilename\":\"80f9562961_711ced591a.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202604/80f9562961_711ced591a.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"AnnualReport2025-INDF-att2.pdf\"},{\"JMSXGroupID\":\"f-32071743-0\",\"PDFFilename\":\"03e0d20bd4_8efe442812.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202604/03e0d20bd4_8efe442812.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"ESG2025-INDF.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2026-04-30T19:21:11",
+        "Title": "Submission of Annual And Sustainability Report"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Submission of Annual And Sustainability Report",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202604/03e0d20bd4_8efe442812.pdf",
+      "v6_record_day": "2026-04-30"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "INDF",
+      "language": "en",
+      "matched_alias": "INDF",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2026-04-30T19:16:50+07:00",
+      "published_at_original": "2026-04-30T19:16:50",
+      "published_at_utc": "2026-04-30T12:16:50+00:00",
+      "raw": {
+        "AnnouncementNo": "018/ISM/CS/IV/26",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202604/c8233fb623_c79edd4d2a.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20260423_INDF_Laporan Informasi dan Fakta Material_32072947.pdf",
+            "PDFFilename": "c8233fb623_c79edd4d2a.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202604/3799b79bf5_637ad3ab98.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20260423_INDF_Laporan Informasi dan Fakta Material_32072947_lamp1.pdf",
+            "PDFFilename": "3799b79bf5_637ad3ab98.pdf"
+          }
+        ],
+        "Code": "INDF                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20260430191650-018/ISM/CS/IV/26_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-32072947-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-32072947-0\",\"PDFFilename\":\"3799b79bf5_637ad3ab98.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202604/3799b79bf5_637ad3ab98.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20260423_INDF_Laporan Informasi dan Fakta Material_32072947_lamp1.pdf\"},{\"JMSXGroupID\":\"f-32072947-0\",\"PDFFilename\":\"c8233fb623_c79edd4d2a.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202604/c8233fb623_c79edd4d2a.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20260423_INDF_Laporan Informasi dan Fakta Material_32072947.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2026-04-30T19:16:50",
+        "Title": "Submission of the Financial Performance Press Release of PT Indofood Sukses Makmur Tbk for the Period Ended on 31 March 2026"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Submission of the Financial Performance Press Release of PT Indofood Sukses Makmur Tbk for the Period Ended on 31 March 2026",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202604/c8233fb623_c79edd4d2a.pdf",
+      "v6_record_day": "2026-04-30"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "INDF",
+      "language": "en",
+      "matched_alias": "INDF",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2026-05-11T17:41:56+07:00",
+      "published_at_original": "2026-05-11T17:41:56",
+      "published_at_utc": "2026-05-11T10:41:56+00:00",
+      "raw": {
+        "AnnouncementNo": "021/ISM/CS/V/26",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202605/a1b779d775_f9beebf676.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20260506_INDF_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_32078022.pdf",
+            "PDFFilename": "a1b779d775_f9beebf676.pdf"
+          }
+        ],
+        "Code": "INDF                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20260511174156-021/ISM/CS/V/26_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-32078022-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "{\"JMSXGroupID\":\"f-32078022-0\",\"PDFFilename\":\"a1b779d775_f9beebf676.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202605/a1b779d775_f9beebf676.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20260506_INDF_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_32078022.pdf\"}",
+        "Perihal": null,
+        "PublishDate": "2026-05-11T17:41:56",
+        "Title": "Monthly Report of Securities Holders Registration"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Monthly Report of Securities Holders Registration",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202605/a1b779d775_f9beebf676.pdf",
+      "v6_record_day": "2026-05-11"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "INDF",
+      "language": "en",
+      "matched_alias": "INDF",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2026-05-20T16:33:30+07:00",
+      "published_at_original": "2026-05-20T16:33:30",
+      "published_at_utc": "2026-05-20T09:33:30+00:00",
+      "raw": {
+        "AnnouncementNo": "023/ISM/CS/V/26",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202605/49bb0c915e_2385d09906.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20260519_INDF_Pengumuman RUPS_32092334.pdf",
+            "PDFFilename": "49bb0c915e_2385d09906.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202605/c4625e2566_8a059fd9b8.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20260519_INDF_Pengumuman RUPS_32092334_lamp1.pdf",
+            "PDFFilename": "c4625e2566_8a059fd9b8.pdf"
+          }
+        ],
+        "Code": "INDF                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20260520163330-023/ISM/CS/V/26_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-32092334-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-32092334-0\",\"PDFFilename\":\"c4625e2566_8a059fd9b8.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202605/c4625e2566_8a059fd9b8.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20260519_INDF_Pengumuman RUPS_32092334_lamp1.pdf\"},{\"JMSXGroupID\":\"f-32092334-0\",\"PDFFilename\":\"49bb0c915e_2385d09906.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202605/49bb0c915e_2385d09906.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20260519_INDF_Pengumuman RUPS_32092334.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2026-05-20T16:33:30",
+        "Title": "Announcement of Planning of Annual General Meeting of Shareholders"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Announcement of Planning of Annual General Meeting of Shareholders",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202605/49bb0c915e_2385d09906.pdf",
+      "v6_record_day": "2026-05-20"
+    }
+  ],
+  "request_count": 1,
+  "retrieved_at_utc": "2026-08-24T04:27:54.659636+00:00",
+  "retry_count": 0,
+  "schema": "ASEAN_EVENT_RECOVERY_V6_OFFICIAL_RAW_1.0",
+  "security_id": "SEC-e92f7978b886c2f8bfc9fdf8",
+  "status_reason": "IDX_PUBLIC_WINDOW_ROWS_OBSERVED",
+  "superseded_attempt": {
+    "acquisition_status": "PROVIDER_UNAVAILABLE",
+    "bytes": 1136,
+    "retrieved_at_utc": "2026-08-24T04:24:09.370606+00:00",
+    "sha256": "8666f66052e1e3949bf3a3ab366d6905ec64c1902e407c1aa46b61ae380bb761",
+    "status_reason": "HTTP_503"
+  },
+  "ticker": "INDF"
+}

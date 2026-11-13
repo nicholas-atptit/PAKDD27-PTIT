@@ -1,0 +1,80 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:44:56.598168+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-015",
+  "final_url": "https://www.bing.com/search?format=rss&q=site%3Aweb.archive.org+%22%22+%22PGEO%22+2025",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "site:web.archive.org \"\" \"PGEO\" 2025",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-015/LEGITIMATE_HISTORICAL_WEB_ARCHIVE.xml",
+  "response_bytes": 5825,
+  "response_sha256": "3e3732ba9718638ad65d984c8fc6f9acfbfbcfb92000363845aa383ce6e3abdd",
+  "result_count": 10,
+  "results": [
+    {
+      "description": "In this guide, we will cover everything about modeling in Pakistan, including how to start, top agencies, salaries, male & female modeling jobs, and frequently asked questions.",
+      "published_at": "Th 7, 22 thg 8 2026 05:49:00 GMT",
+      "title": "How to Start Modeling in Pakistan Jobs Agencies Brand Shoots",
+      "url": "https://lahorefilmschool.pk/how-to-start-modeling-in-pakistan-jobs-agencies-brand-shoots/"
+    },
+    {
+      "description": "Learn expert tips on how to start a modeling career in Pakistan with Native Modeling Agency Lahore. Discover how to get signed, build your portfolio, and become a successful model.",
+      "published_at": "Th 7, 11 thg 7 2026 22:17:00 GMT",
+      "title": "How to Become a Model in Pakistan | Native Modeling Agency Lahore",
+      "url": "https://nativemodeling.com/how-to-become-a-model-in-pakistan/"
+    },
+    {
+      "description": "From how to apply for modeling in Pakistan online to finding the top 10 modeling agencies in Pakistan, every step you take brings you closer to your dream with Spark Modeling. Focus on building your skills, networking, and staying updated on the latest trends in the industry.",
+      "published_at": "Th 7, 22 thg 8 2026 04:23:00 GMT",
+      "title": "Become Our Model | Spark - Best Modeling Agency in Pakistan",
+      "url": "https://sparkmodeling.com/become-our-model/"
+    },
+    {
+      "description": "To become a model in Pakistan, it is essential to research and identify reliable agencies that align with your goals and interests. These agencies have specific requirements for potential models such as age, height, weight, and style.",
+      "published_at": "CN, 16 thg 8 2026 02:21:00 GMT",
+      "title": "How to become a model in Pakistan? - masters.pk",
+      "url": "https://masters.pk/how-to-become-a-model-in-pakistan/"
+    },
+    {
+      "description": "This guide offers a comprehensive roadmap for launching a modeling career in Pakistan by 2025. The fashion industry in Pakistan has seen remarkable growth, creating various opportunities for aspiring models.",
+      "published_at": "CN, 05 thg 7 2026 21:55:00 GMT",
+      "title": "How To Become A Fashion Model In Pakistan?",
+      "url": "https://beautindependent.com/how-to-become-a-fashion-model-in-pakistan.html"
+    },
+    {
+      "description": "Learn how to start a modeling career in Pakistan. Explore opportunities, income, and growth with Native Modeling Agency.",
+      "published_at": "Th 5, 16 thg 7 2026 21:13:00 GMT",
+      "title": "Modeling Career in Pakistan | Complete Guide - Native Modeling Agency",
+      "url": "https://nativemodeling.com/modeling-career-in-pakistan-complete-guide-to-start-and-grow/"
+    },
+    {
+      "description": "Pakistan\u2019s fashion industry has grown significantly in recent years, offering numerous opportunities for aspiring models. If you\u2019re interested in pursuing a modeling career in Pakistan, here\u2019s a step-by-step guide to help you.",
+      "published_at": "Th 2, 24 thg 8 2026 01:07:00 GMT",
+      "title": "Become a Model in Pakistan in 2026: Step-by-Step Guide",
+      "url": "https://cinematoproduction.com/become-a-model-in-pakistan-in-2026-step-by-step-guide/"
+    },
+    {
+      "description": "You can ask how to become a model in Pakistan? to our experts because our experts are specialized in multiple areas in choosing a model like fashion modeling, commercial models, showroom, Glamour, Runway and fit models.",
+      "published_at": "Th 5, 30 thg 7 2026 21:33:00 GMT",
+      "title": "How to become a model in Pakistan - CinematoProduction",
+      "url": "https://cinematoproduction.com/how-to-become-a-model-in-pakistan/"
+    },
+    {
+      "description": "This article offers a complete roadmap for how to become a professional model in Pakistan, covering everything from preparation and portfolio building to working with agencies and staying...",
+      "published_at": "Th 7, 25 thg 7 2026 16:02:00 GMT",
+      "title": "How to Become a Professional Model in Pakistan: A Step-by-Step Guide",
+      "url": "https://groups.google.com/g/nishag/c/5WJMLBvjv8I"
+    },
+    {
+      "description": "To become a model in Pakistan, the first and foremost is to hire a good photographer or a portfolio agency. Additionally, you should also hire a stylist and wardrobe expert. You should find out all the references on the internet. Moreover, try practicing and creating your own poses.",
+      "published_at": "CN, 23 thg 8 2026 14:30:00 GMT",
+      "title": "Unleash Empowering Steps to Become a Model in Pakistan",
+      "url": "https://streamknowledge.co/how-to-become-a-model-in-pakistan/"
+    }
+  ],
+  "route": "LEGITIMATE_HISTORICAL_WEB_ARCHIVE",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

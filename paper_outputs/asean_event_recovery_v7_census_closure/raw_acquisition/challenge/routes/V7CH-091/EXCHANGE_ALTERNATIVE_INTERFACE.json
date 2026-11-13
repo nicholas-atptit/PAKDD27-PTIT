@@ -1,0 +1,80 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:45:31.539705+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-091",
+  "final_url": "https://www.bing.com/search?format=rss&q=site%3Ahsx.vn+%22EIB%22+2026+company+announcement",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "site:hsx.vn \"EIB\" 2026 company announcement",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-091/EXCHANGE_ALTERNATIVE_INTERFACE.xml",
+  "response_bytes": 5323,
+  "response_sha256": "28b46ab245eaf96c705f5a79e59e7332514b47f15deca1909c32bc052deb5064",
+  "result_count": 10,
+  "results": [
+    {
+      "description": "The list of Interchangeable-lens Cameras. Find your best from all Interchangeable-lens Cameras products.Discover Sony's Alpha interchangeable lens camera with pro capability. Grab the best of life. Learn more now!}",
+      "published_at": "CN, 23 thg 8 2026 03:25:00 GMT",
+      "title": "Gallery | Interchangeable-lens Cameras | Sony India",
+      "url": "https://www.sony.co.in/interchangeable-lens-cameras/gallery"
+    },
+    {
+      "description": "Get expert repairs with genuine Sony parts at our Authorized Service Center.Our certified technicians deliver high-quality service for your Sony products.",
+      "published_at": "CN, 23 thg 8 2026 17:15:00 GMT",
+      "title": "Location of service and repair centers in India",
+      "url": "https://www.sony.co.in/electronics/support/articles/00191873"
+    },
+    {
+      "description": "Sony India Private Limited (hereafter, \"Sony India\") agrees to provide One Year Limited Extended Warranty for select Camera Products (hereafter, \"Products\"), officially imported by Sony India, on the conditions set forth herein below:",
+      "published_at": "CN, 23 thg 8 2026 09:01:00 GMT",
+      "title": "Sony India | Welcome to Sony CPRS",
+      "url": "https://register.sony.co.in/"
+    },
+    {
+      "description": "Capture exactly what you see with Sony's range of compact mirrorless cameras. Everyday cameras that think like a smartphone and shoot like a pro.",
+      "published_at": "CN, 23 thg 8 2026 04:08:00 GMT",
+      "title": "Sony's Mirrorless Cameras | Sony India",
+      "url": "https://www.sony.co.in/electronics/compact-mirrorless-cameras"
+    },
+    {
+      "description": "An enhanced partially stacked Exmor RS CMOS image sensor features 33.0 megapixels 11 and high-speed circuitry above and below the sensing layer. Readout is approximately 4.5x 12 faster providing a maximum shutter speed of 1/16000 sec., 13 blackout-free bursts at up to 30fps with full AF/AE tracking, 14 and video recording at 4K 120p. 15 It delivers up to an unprecedented 16 stops of dynamic range 16 with smooth gradations.",
+      "published_at": "CN, 23 thg 8 2026 15:56:00 GMT",
+      "title": "Alpha 7 V full-frame camera with advanced AI autofocus | Sony India",
+      "url": "https://www.sony.co.in/electronics/interchangeable-lens-cameras/ilce-7m5"
+    },
+    {
+      "description": "The RX1R III is a camera that can go anywhere, ready to capture life's most moving, meaningful moments at exceptional image quality.",
+      "published_at": "Th 4, 19 thg 8 2026 21:45:00 GMT",
+      "title": "Compact Camera | RX1RIII | Sony India",
+      "url": "https://www.sony.co.in/electronics/cyber-shot-compact-cameras/dsc-rx1rm3"
+    },
+    {
+      "description": "Discover the RX100 VII Compact Camera, Unrivalled AF from Sony & explore all the Cameras features.",
+      "published_at": "Th 6, 21 thg 8 2026 21:21:00 GMT",
+      "title": "RX100 VII Compact Camera, Unrivalled AF - Sony India",
+      "url": "https://www.sony.co.in/electronics/cyber-shot-compact-cameras/dsc-rx100m7"
+    },
+    {
+      "description": "Discover Sony's Cybershot compact camera with 1.0-type sensor and amazing AF speed. Tiny but tough. Experience pro features in a to-go package. Find out more.",
+      "published_at": "Th 7, 22 thg 8 2026 18:28:00 GMT",
+      "title": "Compact Cameras | Sony India",
+      "url": "https://www.sony.co.in/compact-cameras"
+    },
+    {
+      "description": "Discover the Alpha 6600 premium E-mount APS-C camera from Sony and explore all the Cameras features.",
+      "published_at": "Th 6, 21 thg 8 2026 02:37:00 GMT",
+      "title": "Sony Alpha 6600 premium E-mount APS-C camera",
+      "url": "https://www.sony.co.in/electronics/interchangeable-lens-cameras/ilce-6600"
+    },
+    {
+      "description": "FX5 Full-frame Cinema Line camera empowers filmmakers to step confidently into the next stage of their professional journey",
+      "published_at": "Th 4, 19 thg 8 2026 20:40:00 GMT",
+      "title": "FX5 Cinema Line Full-frame camera - Sony India",
+      "url": "https://www.sony.co.in/electronics/interchangeable-lens-cameras/ilme-fx5"
+    }
+  ],
+  "route": "EXCHANGE_ALTERNATIVE_INTERFACE",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

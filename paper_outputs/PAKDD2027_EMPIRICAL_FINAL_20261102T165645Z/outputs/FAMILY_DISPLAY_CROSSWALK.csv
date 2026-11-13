@@ -1,0 +1,17 @@
+﻿original_family,display_family,basis
+FORMAL_MERGER_OR_TAKEOVER,M&A / CONTROL,Display harmonization only; applied to both arms; no event reclassification
+M_AND_A,M&A / CONTROL,Display harmonization only; applied to both arms; no event reclassification
+M&A_CONTROL,M&A / CONTROL,Display harmonization only; applied to both arms; no event reclassification
+CREDIT_EVENT,CREDIT / DISTRESS,Display harmonization only; applied to both arms; no event reclassification
+DEFAULT_DISTRESS,CREDIT / DISTRESS,Display harmonization only; applied to both arms; no event reclassification
+CREDIT_RATING,CREDIT / DISTRESS,Display harmonization only; applied to both arms; no event reclassification
+LEGAL_LITIGATION,LEGAL / REGULATORY,Display harmonization only; applied to both arms; no event reclassification
+REGULATORY,LEGAL / REGULATORY,Display harmonization only; applied to both arms; no event reclassification
+REGULATORY_LEGAL,LEGAL / REGULATORY,Display harmonization only; applied to both arms; no event reclassification
+REGULATORY_SANCTION_OR_PENALTY,LEGAL / REGULATORY,Display harmonization only; applied to both arms; no event reclassification
+CAPITAL_ACTION,CAPITAL ACTION,Display harmonization only; applied to both arms; no event reclassification
+CAPITAL_REDUCTION,CAPITAL ACTION,Display harmonization only; applied to both arms; no event reclassification
+RIGHTS_OFFERING,CAPITAL ACTION,Display harmonization only; applied to both arms; no event reclassification
+STOCK_DISTRIBUTION,CAPITAL ACTION,Display harmonization only; applied to both arms; no event reclassification
+SUSPENSION_LISTING,TRADING STATUS,Display harmonization only; applied to both arms; no event reclassification
+PLANT_FIRE_OR_EXPLOSION,OPERATING DISRUPTION,Display harmonization only; applied to both arms; no event reclassification

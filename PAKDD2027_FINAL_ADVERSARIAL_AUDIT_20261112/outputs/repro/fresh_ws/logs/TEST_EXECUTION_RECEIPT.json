@@ -1,0 +1,46 @@
+{
+  "at_utc": "2026-11-12T15:52:08.690193+00:00",
+  "suites": [
+    {
+      "suite": "E4",
+      "exit_code": 0,
+      "tests": 52,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "log": "logs\\pytest_E4_isolated.log",
+      "junit": "logs\\pytest_E4_isolated.xml"
+    },
+    {
+      "suite": "HISTORICAL",
+      "exit_code": 0,
+      "tests": 19,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "log": "logs\\pytest_HISTORICAL_isolated.log",
+      "junit": "logs\\pytest_HISTORICAL_isolated.xml"
+    },
+    {
+      "suite": "HUMAN_INTEGRATION",
+      "exit_code": 0,
+      "tests": 31,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "log": "logs\\pytest_HUMAN_INTEGRATION_isolated.log",
+      "junit": "logs\\pytest_HUMAN_INTEGRATION_isolated.xml"
+    },
+    {
+      "suite": "SOURCE_RECONCILIATION_COPY",
+      "exit_code": 0,
+      "tests": 33,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "log": "logs\\pytest_SOURCE_RECONCILIATION_COPY_isolated.log",
+      "junit": "logs\\pytest_SOURCE_RECONCILIATION_COPY_isolated.xml"
+    }
+  ],
+  "pass_check": true
+}

@@ -1,0 +1,50 @@
+{
+  "at_utc": "2026-11-12T12:06:23.960445+00:00",
+  "status": "COMPLETE",
+  "pass_check": true,
+  "actual": {
+    "executed_tests": 114,
+    "reproduced_artifacts": 31,
+    "protected_files": 2567,
+    "sealed_files": 2991,
+    "outcomes": 35,
+    "securities": 28,
+    "mrl_full_median": -0.17604090577063547,
+    "strict_outcomes": 2,
+    "recovery100_identified": false,
+    "rmst100_identified": false
+  },
+  "reconciliation_targets": {
+    "executed_tests": 114,
+    "reproduced_artifacts": 31,
+    "protected_files": 2567,
+    "sealed_files": 2991,
+    "outcomes": 35,
+    "securities": 28,
+    "mrl_full_median": -0.17604090577063547,
+    "strict_outcomes": 2,
+    "recovery100_identified": false,
+    "rmst100_identified": false
+  },
+  "checks": {
+    "executed_tests": true,
+    "reproduced_artifacts": true,
+    "protected_files": true,
+    "sealed_files": true,
+    "outcomes": true,
+    "securities": true,
+    "mrl_full_median": true,
+    "strict_outcomes": true,
+    "recovery100_identified": true,
+    "rmst100_identified": true
+  },
+  "manifest_sha256": "9a84b84421a07caae0679b898aa8a601b2024b2aca75852bdb5f0ccaa4104ef1",
+  "manifest_verification": {
+    "files": 2991,
+    "missing": [],
+    "changed": [],
+    "pass": true
+  },
+  "authority": "K:\\VSEF NEW PAPER\\paper_outputs\\PAKDD2027_ACTIVE_REMEDIATION_20261102T062437Z",
+  "authority_mutated": false
+}

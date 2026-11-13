@@ -1,0 +1,23 @@
+{
+  "execution_refusal_rule": "NO_RECOVERY_CODE_MAY_EXECUTE_WHILE_lineage_state_IS_NOT_FINAL_FROZEN",
+  "final_freeze_transition_rule": "FINAL_FROZEN requires ALL of: P2_FINAL_PRE_OUTCOME_CENSUS_FROZEN, P2_FINAL_PRIMARY_REGISTRY_REBUILT, P2_FINAL_EVENT_ORDER_REBUILT_AFTER_CENSUS, P2_FINAL_NEXT_SHOCK_CENSOR_PLAN_REBUILT, P2_FINAL_MAIN_COHORT_FROZEN, P2_STRICT_FINAL_COHORT_REBUILT = TRUE, plus the rebuilt final primary registry and both rebuilt final cohorts; then final_same_parent_registry must be TRUE and final_lineage_authorized becomes TRUE.",
+  "final_lineage_authorized": false,
+  "final_main_parent_registry_sha256": null,
+  "final_primary_registry_sha256": null,
+  "final_primary_registry_version": null,
+  "final_rebuild_artifacts_present": false,
+  "final_same_parent_registry": null,
+  "final_strict_parent_registry_sha256": null,
+  "frozen_at_utc": "2026-08-25T00:00:00+00:00",
+  "interim_main_parent_registry_sha256": "4fd23dad19d1812af5a76e5f917dabe8cdfbd5c088b821658a4df5d73e2f4cbd",
+  "interim_primary_registry_sha256": "4fd23dad19d1812af5a76e5f917dabe8cdfbd5c088b821658a4df5d73e2f4cbd",
+  "interim_primary_registry_version": "INTERIM_V9_CANONICAL_EVENT_REGISTRY_V9",
+  "interim_same_parent_registry": true,
+  "interim_strict_parent_registry_sha256": "4fd23dad19d1812af5a76e5f917dabe8cdfbd5c088b821658a4df5d73e2f4cbd",
+  "invalidation_rule": "ANY_CENSUS_EXPANSION_INVALIDATES_ANY_PREVIOUS_FINAL_LINEAGE_CANDIDATE_AND_RESETS_STATE_TO_INTERIM_PRE_FINAL_CENSUS",
+  "lineage_state": "INTERIM_PRE_FINAL_CENSUS",
+  "main_cohort_sha256": "bb2333d03b46e605f88f844ed94782808eb3cc16ebe2c57b8c1a539c35eddf06",
+  "rule": "NO_FINAL_OUTCOME_MAY_USE_COHORTS_DERIVED_FROM_DIFFERENT_EVENT_REGISTRIES",
+  "schema": "ASEAN_PAPER2_FINAL_COHORT_LINEAGE_1.0",
+  "strict_cohort_sha256": "7f459bff39127cb81c2ef8d2f76621d7496de228b3505d4b6b9de2ba70a02ae1"
+}

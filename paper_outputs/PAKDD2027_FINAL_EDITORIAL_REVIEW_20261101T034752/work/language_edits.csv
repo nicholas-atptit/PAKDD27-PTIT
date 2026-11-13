@@ -1,0 +1,56 @@
+section,category,original,corrected,occurrences,rationale
+Abstract; 9.5; 11 (x2); 13,Article,95% of reference,95% of the reference,5,Countable noun 'reference' requires the definite article.
+1 (para 1),Article,or remain below reference when observation ends,or remain below the reference when observation ends,1,Missing definite article.
+7.4,Article,"the price remains above reference,","the price remains above the reference,",1,Missing definite article.
+Abstract,Article,and median full-path MRL of −17.60%,and a median full-path MRL of −17.60%,1,Missing indefinite article.
+3.4,Article,but the cost is strong external-validity limitation,but the cost is a strong external-validity limitation,1,Missing indefinite article.
+4.3,Article/idiom,The final audit records outcome N equal to zero,The final audit records an outcome N of zero,1,Missing article; 'records … equal to zero' is ungrammatical.
+5.3,Article,rows labelled as rights events in final technical MAIN remain,rows labeled as rights events in the final technical MAIN cohort remain,1,Missing article and head noun; spelling harmonized (see below).
+7.2,Article,It is not conventional running-peak maximum drawdown,It is not a conventional running-peak maximum drawdown,1,Missing indefinite article.
+8,Article,"It requires an audited canonical primary, valid point-in-time event and security, deterministic effective session, permitted price series, strictly pre-event reference within","It requires an audited canonical primary, a valid point-in-time event and security, a deterministic effective session, a permitted price series, a strictly pre-event reference within",1,Parallel list items lacked articles.
+11,Article,without the market calendar and security’s actual observation pattern,without the market calendar and the security’s actual observation pattern,1,Missing definite article.
+13,Article/punctuation,"1 June 2026 depending on market,","1 June 2026, depending on the market,",1,Missing article; comma before participial phrase.
+2; 7.4 (x2),Preposition,with observed duration at least,with observed duration of at least,3,'duration at least H' lacks the preposition.
+3.3,Punctuation,For this final recent design the periods are,"For this final recent design, the periods are",1,Comma after introductory phrase.
+11,Punctuation,"For these paths ""recovery"" is a statement","For these paths, ""recovery"" is a statement",1,Comma after introductory phrase.
+10.2,Punctuation,rather than a suspension of the issuer's shares; one of these ten is a re-posted duplicate of a VGI notice published three days earlier; one Vietnamese event,rather than a suspension of the issuer's shares (one of these ten is a re-posted duplicate of a VGI notice published three days earlier); one Vietnamese event,1,"The duplicate note was punctuated as a separate item of the flag list, which made the list read as six categories; parentheses mark it as a sub-note of the warrant item."
+10.2,Idiom,"With that boundary, excluding the 18 flagged events","With that qualification, excluding the 18 flagged events",1,'With that boundary' is unidiomatic; 'qualification' preserves the meaning.
+9 (intro),Idiom,Percentages are rounded to two decimals in tables and prose.,Percentages are rounded to two decimal places in tables and prose.,1,'two decimals' → 'two decimal places'.
+6.1,Spelling,the market’s local timezone,the market’s local time zone,1,Standard English spelling; IANA identifiers left unchanged.
+4.1,Grammar,"11 Indonesia, two Malaysia, 36 Thailand, and 58 Vietnam.","11 from Indonesia, two from Malaysia, 36 from Thailand, and 58 from Vietnam.",1,Country nouns used as count modifiers.
+10.1,Grammar,"three Indonesia, one Malaysia, two Thailand, and 10 Vietnam.","three Indonesian, one Malaysian, two Thai, and 10 Vietnamese events.",1,Country nouns used as count modifiers.
+2,Number style,and twelve securities contribute recurrent events,and 12 securities contribute recurrent events,1,Mixed numeral/word for counts in one sentence.
+"1, 4.4",Spelling consistency,rows labelled as rights events,rows labeled as rights events,2,"Harmonized to American spelling used elsewhere ('labeled', 'canonicalization')."
+1,Spelling consistency,adds a clearly labelled post-hoc,adds a clearly labeled post-hoc,1,As above.
+"1, 11",Spelling consistency,mislabelled,mislabeled,2,As above.
+1 (para 2),Abbreviation,Point-in-time and survivorship concerns,Point-in-time (PIT) and survivorship concerns,1,'PIT' used in Table 1 and Section 4 heading without definition.
+1 (para 7),Abbreviation,because MRL is not truncated at recovery,because maximum reference-relative loss (MRL) is not truncated at recovery,1,First body use of MRL; abstract definitions do not carry into the body.
+2,Abbreviation,the Kaplan–Meier product-limit estimator provides,the Kaplan–Meier (KM) product-limit estimator provides,1,'KM' used in tables without definition.
+2,Abbreviation,Restricted mean survival time supplies a complementary duration summary.,Restricted mean survival time (RMST) supplies a complementary duration summary.,1,'RMST100' used without defining RMST.
+Abstract,Abbreviation,"(pointwise 95% CI, 79.28%–95.54%)","(pointwise 95% confidence interval, 79.28%–95.54%)",1,Abstract abbreviation spelled out on first use.
+9 (intro),Abbreviation,approximate pointwise 95% confidence intervals (Section 7.7),approximate pointwise 95% confidence intervals (CIs; Section 7.7),1,'CI' used from Table 5 onward without definition in the body.
+3.1,Capitalization,## 3.1 Event-entry window and market branches,## 3.1 Event-Entry Window and Market Branches,1,"Heading case harmonized (title case, as in first-level headings)."
+3.2,Capitalization,## 3.2 Disclosure evidence sources,## 3.2 Disclosure Evidence Sources,1,As above.
+3.3,Capitalization,## 3.3 Definition of a terminal security-period cell,## 3.3 Definition of a Terminal Security-Period Cell,1,As above.
+3.4,Capitalization,## 3.4 Why Malaysia uses 10 securities and Vietnam 43,## 3.4 Why Malaysia Uses 10 Securities and Vietnam 43,1,As above.
+4.1,Capitalization,## 4.1 Primary-shock definition and canonicalization,## 4.1 Primary-Shock Definition and Canonicalization,1,As above.
+4.2,Capitalization,## 4.2 Multilingual semantic bridge,## 4.2 Multilingual Semantic Bridge,1,As above.
+4.3,Capitalization,## 4.3 Outcome firewall,## 4.3 Outcome Firewall,1,As above.
+4.4,Capitalization,## 4.4 Post-freeze audit of registry classification,## 4.4 Post-Freeze Audit of Registry Classification,1,As above.
+5.1,Capitalization,## 5.1 Permitted price sources,## 5.1 Permitted Price Sources,1,As above.
+5.2,Capitalization,## 5.2 Reference-price construction,## 5.2 Reference-Price Construction,1,As above.
+5.3,Capitalization,## 5.3 Corporate-action screening,## 5.3 Corporate-Action Screening,1,As above.
+5.4,Capitalization,## 5.4 Stale prices during suspension,## 5.4 Stale Prices during Suspension,1,As above (prepositions lower case).
+6.1,Capitalization,## 6.1 Market-local session mapping,## 6.1 Market-Local Session Mapping,1,As above.
+6.2,Capitalization,## 6.2 Next-primary ordering and contamination boundary,## 6.2 Next-Primary Ordering and Contamination Boundary,1,As above.
+6.3,Capitalization,## 6.3 Administrative censoring rule,## 6.3 Administrative Censoring Rule,1,As above.
+6.4,Capitalization,## 6.4 Event entry versus outcome follow-up,## 6.4 Event Entry versus Outcome Follow-Up,1,As above.
+7.1,Capitalization,"## 7.1 One path, four distinct questions","## 7.1 One Path, Four Distinct Questions",1,As above.
+7.2,Capitalization,## 7.2 Resistance: maximum reference-relative loss,## 7.2 Resistance: Maximum Reference-Relative Loss,1,As above.
+7.3,Capitalization,## 7.3 Deterioration: time to first bottom,## 7.3 Deterioration: Time to First Bottom,1,As above.
+7.4,Capitalization/article,## 7.4 Recovery: first passage to reference,## 7.4 Recovery: First Passage to the Reference,1,As above; article added.
+7.5,Capitalization,## 7.5 Restricted mean not-yet-recovered time,## 7.5 Restricted Mean Not-Yet-Recovered Time,1,As above.
+7.6,Capitalization,## 7.6 Stability and relapse,## 7.6 Stability and Relapse,1,As above.
+9.5,Consistency,## 9.5 Stability / Relapse,## 9.5 Stability and Relapse,1,Slash replaced; heading now matches Section 7.6.
+10.1,Capitalization,## 10.1 Prespecified cohort sensitivities,## 10.1 Prespecified Cohort Sensitivities,1,As above.
+10.2,Capitalization,## 10.2 Post-hoc audit sensitivity,## 10.2 Post-Hoc Audit Sensitivity,1,As above.

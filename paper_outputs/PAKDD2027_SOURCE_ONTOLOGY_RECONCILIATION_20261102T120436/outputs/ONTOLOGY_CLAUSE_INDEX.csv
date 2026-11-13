@@ -1,0 +1,12 @@
+﻿clause_id,exact_location,meaning
+MD_MATERIAL_CHANGE,Frozen Markdown paragraph 1,Contemporaneously documented firm-specific material change; price outcomes forbidden
+YAML_EXPLICIT_CONCEPT,automatic_high_confidence.qualifying_concepts,"One of the 14 listed concepts, with its material/major qualifiers where present"
+YAML_UNAMBIGUOUS_EVIDENCE,automatic_high_confidence.evidence_required,Authoritative title or metadata must be unambiguous; body needed when title is ambiguous
+YAML_GENERIC_LABEL_INSUFFICIENT,automatic_high_confidence.generic_category_label_is_sufficient,false; category labels alone do not establish facts
+YAML_ROUTINE_EXCLUSION,routine_or_rejected,Eight routine classes explicitly excluded
+YAML_AMBIGUITY_FAIL_CLOSED,ambiguity_rule,Context review; unresolved NOT_ASSESSABLE and primary=false
+MD_PRICE_INDEPENDENCE,Frozen Markdown paragraph 1 and YAML price_outcomes_permitted,"No returns, recovery, drawdown or significance in semantic decisions"
+PROTOCOL_REALIZED_ISSUER_EVENT,Human protocol Q1,Realized issuer-level event; does not define a universal announcement-versus-completion unit
+PROTOCOL_Q3_FOCAL_ENTITY,Human protocol Q3,Issuer itself versus subsidiary/insider/third party
+PROTOCOL_Q4_INSTRUMENT,Human protocol Q4,Ordinary share question; distinct from a bond/right mentioned in an issuer announcement
+PROTOCOL_Q5_UNDERLYING_EVENT,Human protocol Q5,"Same underlying event includes notices, offers, results and clarifications"

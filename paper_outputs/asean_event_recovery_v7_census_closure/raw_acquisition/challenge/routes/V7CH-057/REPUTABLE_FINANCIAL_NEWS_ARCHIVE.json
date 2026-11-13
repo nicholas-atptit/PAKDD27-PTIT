@@ -1,0 +1,176 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:45:13.447552+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-057",
+  "http_status": "NOT_APPLICABLE_LOCAL_FROZEN_SOURCE",
+  "provider": "FROZEN_REPOSITORY_V1_3_AND_V1_6",
+  "query": "security_id=SEC-9b8a21c5e33da9541ae4abf0;year=2023",
+  "result_count": 23,
+  "results": [
+    {
+      "description": "",
+      "published_at": "2023-10-10T07:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://ura-inform.com/uk/politika/2023/10/10/chy-dopomagatyme-yes-ukrayini-na-tli-vijny-v-izrayili-rechnyk-yevrokomisiyi-zrobyv-zayavu/"
+    },
+    {
+      "description": "",
+      "published_at": "2023-10-10T07:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://ura-inform.com/uk/politika/2023/10/10/chy-dopomagatyme-yes-ukrayini-na-tli-vijny-v-izrayili-rechnyk-yevrokomisiyi-zrobyv-zayavu/"
+    },
+    {
+      "description": "",
+      "published_at": "2023-10-10T11:00:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://zn.ua/ukr/usa/ssha-vidpravili-avianosets-do-pivdennoji-koreji-dlja-vijskovikh-navchan-na-tli-zusil-zi-strimuvannja-kndr.html"
+    },
+    {
+      "description": "",
+      "published_at": "2023-10-10T11:00:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://zn.ua/ukr/usa/ssha-vidpravili-avianosets-do-pivdennoji-koreji-dlja-vijskovikh-navchan-na-tli-zusil-zi-strimuvannja-kndr.html"
+    },
+    {
+      "description": "",
+      "published_at": "2023-10-10T11:00:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://zn.ua/ukr/usa/ssha-vidpravili-avianosets-do-pivdennoji-koreji-dlja-vijskovikh-navchan-na-tli-zusil-zi-strimuvannja-kndr.html"
+    },
+    {
+      "description": "",
+      "published_at": "2023-10-10T11:00:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://zn.ua/ukr/usa/ssha-vidpravili-avianosets-do-pivdennoji-koreji-dlja-vijskovikh-navchan-na-tli-zusil-zi-strimuvannja-kndr.html"
+    },
+    {
+      "description": "",
+      "published_at": "2023-10-10T11:00:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://zn.ua/ukr/usa/ssha-vidpravili-avianosets-do-pivdennoji-koreji-dlja-vijskovikh-navchan-na-tli-zusil-zi-strimuvannja-kndr.html"
+    },
+    {
+      "description": "",
+      "published_at": "2023-10-10T11:00:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://zn.ua/ukr/usa/ssha-vidpravili-avianosets-do-pivdennoji-koreji-dlja-vijskovikh-navchan-na-tli-zusil-zi-strimuvannja-kndr.html"
+    },
+    {
+      "description": "",
+      "published_at": "2023-10-10T11:00:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://zn.ua/ukr/usa/ssha-vidpravili-avianosets-do-pivdennoji-koreji-dlja-vijskovikh-navchan-na-tli-zusil-zi-strimuvannja-kndr.html"
+    },
+    {
+      "description": "",
+      "published_at": "2023-10-10T11:00:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://zn.ua/ukr/usa/ssha-vidpravili-avianosets-do-pivdennoji-koreji-dlja-vijskovikh-navchan-na-tli-zusil-zi-strimuvannja-kndr.html"
+    },
+    {
+      "description": "",
+      "published_at": "2023-10-10T11:00:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://zn.ua/ukr/usa/ssha-vidpravili-avianosets-do-pivdennoji-koreji-dlja-vijskovikh-navchan-na-tli-zusil-zi-strimuvannja-kndr.html"
+    },
+    {
+      "description": "",
+      "published_at": "2023-10-10T11:00:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://zn.ua/ukr/usa/ssha-vidpravili-avianosets-do-pivdennoji-koreji-dlja-vijskovikh-navchan-na-tli-zusil-zi-strimuvannja-kndr.html"
+    },
+    {
+      "description": "",
+      "published_at": "2023-10-10T11:00:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://zn.ua/ukr/usa/ssha-vidpravili-avianosets-do-pivdennoji-koreji-dlja-vijskovikh-navchan-na-tli-zusil-zi-strimuvannja-kndr.html"
+    },
+    {
+      "description": "",
+      "published_at": "2023-10-10T11:00:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://zn.ua/ukr/usa/ssha-vidpravili-avianosets-do-pivdennoji-koreji-dlja-vijskovikh-navchan-na-tli-zusil-zi-strimuvannja-kndr.html"
+    },
+    {
+      "description": "",
+      "published_at": "2023-10-10T11:00:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://zn.ua/ukr/usa/ssha-vidpravili-avianosets-do-pivdennoji-koreji-dlja-vijskovikh-navchan-na-tli-zusil-zi-strimuvannja-kndr.html"
+    },
+    {
+      "description": "",
+      "published_at": "2023-10-10T11:00:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://zn.ua/ukr/usa/ssha-vidpravili-avianosets-do-pivdennoji-koreji-dlja-vijskovikh-navchan-na-tli-zusil-zi-strimuvannja-kndr.html"
+    },
+    {
+      "description": "",
+      "published_at": "2023-10-10T14:00:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://zn.ua/ukr/china/u-kitaji-provedut-zahalnonatsionalne-opituvannja-na-tli-skorochennja-naselennja.html"
+    },
+    {
+      "description": "",
+      "published_at": "2023-10-10T17:30:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://ura-inform.com/uk/vibir-na-ura/2023/10/10/u-ssha-pochaly-obgovoryuvaty-vazhlyve-pytannya-shhodo-ukrayiny-stalo-vidomo-yak-vchynyat-iz-kyyevom-na-tli-izrayilyu/"
+    },
+    {
+      "description": "",
+      "published_at": "2023-10-10T17:30:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://ura-inform.com/uk/vibir-na-ura/2023/10/10/u-ssha-pochaly-obgovoryuvaty-vazhlyve-pytannya-shhodo-ukrayiny-stalo-vidomo-yak-vchynyat-iz-kyyevom-na-tli-izrayilyu/"
+    },
+    {
+      "description": "",
+      "published_at": "2023-10-10T17:30:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://ura-inform.com/uk/vibir-na-ura/2023/10/10/u-ssha-pochaly-obgovoryuvaty-vazhlyve-pytannya-shhodo-ukrayiny-stalo-vidomo-yak-vchynyat-iz-kyyevom-na-tli-izrayilyu/"
+    },
+    {
+      "description": "",
+      "published_at": "2023-10-10T17:30:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://ura-inform.com/uk/vibir-na-ura/2023/10/10/u-ssha-pochaly-obgovoryuvaty-vazhlyve-pytannya-shhodo-ukrayiny-stalo-vidomo-yak-vchynyat-iz-kyyevom-na-tli-izrayilyu/"
+    },
+    {
+      "description": "",
+      "published_at": "2023-10-10T17:30:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://ura-inform.com/uk/vibir-na-ura/2023/10/10/u-ssha-pochaly-obgovoryuvaty-vazhlyve-pytannya-shhodo-ukrayiny-stalo-vidomo-yak-vchynyat-iz-kyyevom-na-tli-izrayilyu/"
+    },
+    {
+      "description": "",
+      "published_at": "2023-10-10T18:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://focus.ua/uk/eksklyuzivy/598213-vitisnili-z-pershih-shpalt-yaki-zmi-pripinili-pisati-pro-ukrajinu-na-tli-viyni-v-izrajili"
+    }
+  ],
+  "route": "REPUTABLE_FINANCIAL_NEWS_ARCHIVE",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

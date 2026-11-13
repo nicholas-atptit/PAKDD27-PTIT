@@ -1,0 +1,22 @@
+old_hard_gate_removed: TECHNICAL_N_GE_100
+new_arbitrary_total_n_threshold: null
+assessed_dimensions:
+- total primary events
+- technically eligible primary events
+- events per market
+- unique issuers per market
+- events per issuer
+- event-year distribution
+- primary-shock category distribution
+- available follow-up
+- censoring potential
+- overlap
+- price coverage
+descriptive_survival_allowed_when:
+- all four mandatory markets have valid event observations
+- risk sets remain non-empty
+- uncertainty is estimable
+- confidence intervals are reported
+- no market receives false precision
+cox_aft_run_only_if_supported_otherwise: NOT_RUN_SAMPLE_UNSUPPORTED
+cox_blocks_descriptive_km_rmst: false

@@ -1,0 +1,80 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:45:17.538957+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-061",
+  "final_url": "https://www.bing.com/search?format=rss&q=site%3Aset.or.th+%22SAWAD%22+2024+company+announcement",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "site:set.or.th \"SAWAD\" 2024 company announcement",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-061/EXCHANGE_ALTERNATIVE_INTERFACE.xml",
+  "response_bytes": 4330,
+  "response_sha256": "095e0d4df1468a283dfa7f69ac4d8e4c875536cf830f0672d9eef287a854de50",
+  "result_count": 10,
+  "results": [
+    {
+      "description": "Indian version of the search engine. Search the web or only webpages from India. Offered in English, Hindi, Bengali, Telugu, Marathi, Tamil, Gujarati, Kannada, ...",
+      "published_at": "",
+      "title": "Google India",
+      "url": "https://www.google.co.in/"
+    },
+    {
+      "description": "We would like to show you a description here but the site won\u2019t allow us.",
+      "published_at": "CN, 23 thg 8 2026 18:27:00 GMT",
+      "title": "Google",
+      "url": "https://www.google.com/?#!%20/="
+    },
+    {
+      "description": "Google \u0915\u093e \u0907\u0938\u094d\u0924\u0947\u092e\u093e\u0932 \u0907\u0928 \u092d\u093e\u0937\u093e\u0913\u0902 \u092e\u0947\u0902 \u0915\u093f\u092f\u093e \u091c\u093e \u0938\u0915\u0924\u093e \u0939\u0948: English",
+      "published_at": "CN, 23 thg 8 2026 11:24:00 GMT",
+      "title": "Google",
+      "url": "https://www.google.com/?hl=hi-IN"
+    },
+    {
+      "description": "Advertising Business Solutions About Google Google.com \u00a9 2026 - Privacy - Terms",
+      "published_at": "CN, 23 thg 8 2026 08:04:00 GMT",
+      "title": "Google",
+      "url": "https://www.google.com.nf/webhp?gl=nf&hl=en&gws_rd=cr&pws=0"
+    },
+    {
+      "description": "Not your computer? Use a private browsing window to sign in. Learn more about using Guest mode Next Create account",
+      "published_at": "CN, 23 thg 8 2026 13:04:00 GMT",
+      "title": "Sign in - Google Accounts",
+      "url": "https://accounts.google.com/"
+    },
+    {
+      "description": "Welcome to your front-row seat to Google I/O. Watch for the latest groundbreaking updates to Gemini models, developer platforms like Google Antigravity, and exciting new updates to Search and...",
+      "published_at": "CN, 23 thg 8 2026 13:12:00 GMT",
+      "title": "Google - YouTube",
+      "url": "https://www.youtube.com/google"
+    },
+    {
+      "description": "Google is a multinational technology company specializing in Internet-related services and products, including search engines, online advertising, and software.",
+      "published_at": "Th 2, 24 thg 8 2026 00:32:00 GMT",
+      "title": "Google - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Google"
+    },
+    {
+      "description": "Explore a new kind of help for your everyday with breakthroughs in Search intelligence from Google I/O.",
+      "published_at": "CN, 23 thg 8 2026 14:38:00 GMT",
+      "title": "Google Search - A new kind of help",
+      "url": "https://search.google/"
+    },
+    {
+      "description": "Use your voice to search hands-free. \u2022 GOOGLE LENS - Search what you see around you with your camera. \u2022 GOOGLE TRANSLATE - Explore the web in 130+ languages. Translate entire sites in one...",
+      "published_at": "CN, 23 thg 8 2026 07:14:00 GMT",
+      "title": "Google Chrome - Apps on Google Play",
+      "url": "https://play.google.com/store/apps/details?id=com.android.chrome&hl=en-US"
+    },
+    {
+      "description": "Explore Google's helpful products and services, including Android, Gemini, Pixel and Search.",
+      "published_at": "CN, 23 thg 8 2026 13:12:00 GMT",
+      "title": "Google's products and services - About Google",
+      "url": "https://about.google/products/"
+    }
+  ],
+  "route": "EXCHANGE_ALTERNATIVE_INTERFACE",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

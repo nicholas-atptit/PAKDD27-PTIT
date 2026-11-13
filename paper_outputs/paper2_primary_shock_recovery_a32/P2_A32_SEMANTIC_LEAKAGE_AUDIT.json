@@ -1,0 +1,61 @@
+{
+  "future_market_information_used": false,
+  "leakage_detected": false,
+  "price_information_used": false,
+  "recovery_information_used": false,
+  "runtime_schema_audit": {
+    "classifier_input_contains_outcome_fields": false,
+    "forbidden_columns_present": [],
+    "semantic_input_columns": [
+      "attachment_sha256",
+      "body_vi",
+      "category_vi",
+      "evidence_level",
+      "full_text_vi",
+      "publication_timestamp",
+      "record_id",
+      "security_id",
+      "semantic_input_sha256",
+      "source_metadata_sha256",
+      "ticker",
+      "title_vi"
+    ]
+  },
+  "schema": "P2_A32_SEMANTIC_LEAKAGE_AUDIT_1.0",
+  "static_forbidden_token_audit": {
+    "forbidden_schema_tokens": [
+      "abnormal_return",
+      "adjusted_close",
+      "close",
+      "drawdown",
+      "forward_return",
+      "mdd",
+      "price",
+      "recovery",
+      "relapse",
+      "return",
+      "time_to_bottom"
+    ],
+    "semantic_functions_audited": [
+      "canonical_inputs",
+      "final_class",
+      "path_a_native",
+      "path_b_english",
+      "resolve_final"
+    ],
+    "semantic_input_schema_hits": [],
+    "source_documentation_hits_allowed": true,
+    "source_documentation_token_hits": [
+      "abnormal_return",
+      "adjusted_close",
+      "close",
+      "drawdown",
+      "forward_return",
+      "mdd",
+      "price",
+      "relapse",
+      "return",
+      "time_to_bottom"
+    ]
+  }
+}

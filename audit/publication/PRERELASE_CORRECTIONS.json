@@ -1,0 +1,25 @@
+{
+  "corrections": [
+    {
+      "action": "redact_third_party_aws_key_id",
+      "count": 9,
+      "note": "expired presigned-URL key ID belonging to a scanned government portal in scraped web-search payloads; surrounding URLs left intact"
+    },
+    {
+      "action": "filter_repository_inventory_to_pakdd_rows",
+      "rows_before": 143612,
+      "rows_after": 22558,
+      "bytes_before": 56378945,
+      "bytes_after": 8352943,
+      "note": "unrelated-paper paths and hashes must not be published"
+    },
+    {
+      "action": "add_path_resolution_layer",
+      "files": [
+        "scripts/pakdd_paths.py",
+        "scripts/pakdd_paths.json"
+      ],
+      "note": "frozen originals untouched; absolute K: paths redirected via env var"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "list_sizes": {
+    "reproduce_check": 31,
+    "repeat_final": 34,
+    "figure_manifest_paths": 24
+  },
+  "union_complete_deterministic_set_n": 83,
+  "identical": 82,
+  "differing": [
+    "RECOVERED_DOCUMENT_REVIEW.csv"
+  ],
+  "absent_from_fresh": [],
+  "prior_54_n": 54,
+  "prior_54_in_complete_set": 52,
+  "prior_54_outside_complete_set": [
+    "FINAL_SCOPE_CLOSEOUT.csv",
+    "outputs/FINAL_COMPLETION_AUDIT.csv"
+  ],
+  "complete_set_members_prior_audit_omitted": [
+    "figures/FIGURE_MANIFEST.csv",
+    "figures/figure1_pipeline.pdf",
+    "figures/figure1_pipeline.png",
+    "figures/figure1_pipeline.svg",
+    "figures/figure1_pipeline_data.csv",
+    "figures/figure2_failure_taxonomy.pdf",
+    "figures/figure2_failure_taxonomy.png",
+    "figures/figure2_failure_taxonomy.svg",
+    "figures/figure2_failure_taxonomy_data.csv",
+    "figures/figure3_cohort_composition.pdf",
+    "figures/figure3_cohort_composition.png",
+    "figures/figure3_cohort_composition.svg",
+    "figures/figure3_cohort_composition_data.csv",
+    "figures/figure4_matched_impact.pdf",
+    "figures/figure4_matched_impact.png",
+    "figures/figure4_matched_impact.svg",
+    "figures/figure4_matched_impact_data.csv",
+    "figures/figure5_qc_ablations.pdf",
+    "figures/figure5_qc_ablations.png",
+    "figures/figure5_qc_ablations.svg",
+    "figures/figure5_qc_ablations_data.csv",
+    "figures/figure6_recovery_support.pdf",
+    "figures/figure6_recovery_support.png",
+    "figures/figure6_recovery_support.svg",
+    "figures/figure6_recovery_support_data.csv",
+    "outputs/ABLATION_MATCHED_PATH_DETAILS.csv",
+    "outputs/B0_RECONSTRUCTED_PATHS.parquet",
+    "outputs/CONDITIONAL_MISSING_SOURCE_BOUNDARY_EXPOSURE.csv",
+    "outputs/FAILURE_CASE_LEDGER.csv",
+    "outputs/FAMILY_DISPLAY_CROSSWALK.csv",
+    "outputs/HEADLINE_ESTIMAND_DECISION.json"
+  ],
+  "complete_set_omitted_n": 31,
+  "union_is_58": false
+}

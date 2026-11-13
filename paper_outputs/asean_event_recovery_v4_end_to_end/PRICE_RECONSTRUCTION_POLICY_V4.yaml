@@ -1,0 +1,52 @@
+policy_id: ASEAN_PRICE_RECONSTRUCTION_POLICY_V4
+version: 4.0.0
+locked_at_utc: "2026-08-24T00:00:00+00:00"
+raw_prices_immutable: true
+unique_key: [security_id, date]
+allowed_analysis_series:
+  PROVIDER_DOCUMENTED_ADJUSTED_CLOSE:
+    requirements:
+      - provider_semantics_documented
+      - adjusted_close_nonmissing
+      - ticker_identity_resolved
+      - duplicate_keys_zero
+      - cross_source_validation_pass_or_warning
+  VERIFIED_ACTION_RECONSTRUCTION:
+    requirements:
+      - authoritative_or_documented_vendor_action
+      - effective_date_verified
+      - adjustment_factor_verified
+      - deterministic_equation_recorded
+  VERIFIED_SOURCE_SPLICE_CORRECTION:
+    requirements:
+      - source_level_break_proven
+      - common_factor_family_proven
+      - correction_applied_to_derivative_only
+      - continuity_validation_pass
+forbidden:
+  - infer_action_factor_from_price_jump_alone
+  - overwrite_raw_ohlc
+  - treat_unknown_close_as_total_return
+  - impute_suspension_prices
+  - silently_drop_large_jumps
+yahoo_adjusted_close_semantics:
+  documentation_url: https://help.yahoo.com/kb/SLN28256.html
+  documented_adjustments: [SPLITS, DIVIDEND_DISTRIBUTIONS]
+  terminology: DISTRIBUTION_AND_SPLIT_ADJUSTED_PRICE_INDEX
+  total_return_claim: NOT_CLAIMED_WITHOUT_INDEPENDENT_VALIDATION
+provider_adjustment_factor:
+  equation: adjusted_close / raw_close
+  adjusted_ohlc_equation: raw_ohlc * provider_adjustment_factor
+  volume_adjustment: NEVER
+corporate_action_rules:
+  split_factor_requires_verified_ratio: true
+  reverse_split_factor_requires_verified_ratio: true
+  rights_factor_requires_ex_date_subscription_price_and_ratio: true
+  bonus_factor_requires_verified_ratio: true
+  cash_dividend_uses_provider_adjusted_close_only_when_documented: true
+suspension_policy:
+  retain_observed_sessions_only: true
+  imputation_allowed: false
+market_gate_values: [TRUE, PASS_WITH_WARNINGS, FALSE]
+global_gate_values: [TRUE, PARTIAL, FALSE]
+safe_panel_creation_rule: AT_LEAST_ONE_MARKET_WITH_DOCUMENTED_ADJUSTED_SERIES_AND_VALIDATION

@@ -1,0 +1,6 @@
+market,terminal_cells,total_cells,coverage,coverage_80_reached,coverage_85_reached,coverage_90_reached,coverage_95_reached,coverage_98_reached,coverage_100_reached,remaining_cells,remaining_publicly_actionable,remaining_external_only,remaining_structurally_unavailable,minimum_floor_cells_at_80_pct
+Indonesia,177,354,0.5,False,False,False,False,False,False,177,0,177,0,284
+Malaysia,60,258,0.232558,False,False,False,False,False,False,198,0,198,0,207
+Thailand,420,504,0.833333,True,False,False,False,False,False,84,0,0,84,404
+Vietnam,114,372,0.306452,False,False,False,False,False,False,258,0,258,0,298
+OVERALL,771,1488,0.518145,False,False,False,False,False,False,717,0,633,84,1191

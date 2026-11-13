@@ -1,0 +1,10 @@
+stage_order,stage,starting_events,retained_events,excluded_at_stage,global_restart_authorized,notes
+1,STRICT_VALIDATED_EVENTS,797,797,0,False,Deterministic ex-ante filter
+2,PRIMARY_SHOCK_ONTOLOGY,797,108,689,False,Deterministic ex-ante filter
+3,FOUR_MARKET_SAFE_SECURITIES,108,108,0,False,Deterministic ex-ante filter
+4,COMMON_SUPPORT,108,0,108,False,Blocked at common-support/event-census gate
+5,COMPLETE_AUTHORITATIVE_SEARCH_SUPPORT,0,0,0,False,Blocked at common-support/event-census gate
+6,VALID_EVENT_SESSION,0,0,0,False,Blocked at common-support/event-census gate
+7,VALID_REFERENCE_PRICE,0,0,0,False,Blocked at common-support/event-census gate
+8,POST_EVENT_RISK_SET_ENTRY,0,0,0,False,Blocked at common-support/event-census gate
+9,PRIMARY_ANALYSIS_ELIGIBLE,0,0,0,False,Blocked at common-support/event-census gate

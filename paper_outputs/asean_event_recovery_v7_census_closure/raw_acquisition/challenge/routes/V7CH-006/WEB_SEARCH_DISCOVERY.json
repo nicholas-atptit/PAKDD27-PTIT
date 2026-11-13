@@ -1,0 +1,80 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:44:50.725607+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-006",
+  "final_url": "https://www.bing.com/search?format=rss&q=%22Gudang+Garam+Tbk.%22+%22GGRM%22+2024+%28default+OR+merger+OR+fire+OR+suspension+OR+acquisition+OR+sanction+OR+rights+issue%29",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "\"Gudang Garam Tbk.\" \"GGRM\" 2024 (default OR merger OR fire OR suspension OR acquisition OR sanction OR rights issue)",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-006/WEB_SEARCH_DISCOVERY.xml",
+  "response_bytes": 4946,
+  "response_sha256": "56e3dd63c29c238496693b1cea914ffc23b28d26a749590b17f4b0b202c71759",
+  "result_count": 10,
+  "results": [
+    {
+      "description": "Bstation, Komunitas anime, komik, dan game (ACG) terkemuka di Asia Tenggara sebagai tempat membuat, menonton, dan berbagi video yang menarik.",
+      "published_at": "CN, 23 thg 8 2026 11:24:00 GMT",
+      "title": "Bstation - Bilibili",
+      "url": "https://www.bilibili.tv/id"
+    },
+    {
+      "description": "Anime - BiliBili, Southeast Asia's leading anime, comics, and games (ACG) community where people can create, watch and share engaging videos.",
+      "published_at": "CN, 23 thg 8 2026 08:18:00 GMT",
+      "title": "Anime - BiliBili",
+      "url": "https://www.bilibili.tv/en/anime"
+    },
+    {
+      "description": "BiliBili, Southeast Asia's leading anime, comics, and games (ACG) community where people can create, watch and share engaging videos.",
+      "published_at": "Th 2, 24 thg 8 2026 04:57:00 GMT",
+      "title": "BiliBili",
+      "url": "https://bstation.bilibili.tv/"
+    },
+    {
+      "description": "Anime - Bstation, Komunitas anime, komik, dan game (ACG) terkemuka di Asia Tenggara sebagai tempat membuat, menonton, dan berbagi video yang menarik.",
+      "published_at": "Th 2, 24 thg 8 2026 01:07:00 GMT",
+      "title": "Anime - Bstation",
+      "url": "https://bstation.bilibili.tv/id/anime"
+    },
+    {
+      "description": "bestation, Komunitas anime, komik, dan game (ACG) terkemuka di Asia Tenggara sebagai tempat membuat, menonton, dan berbagi video yang menarik.",
+      "published_at": "CN, 23 thg 8 2026 13:26:00 GMT",
+      "title": "bestation - Bstation - Bilibili",
+      "url": "https://www.bilibili.tv/id/video/4791476587069440"
+    },
+    {
+      "description": "bestation, Southeast Asia's leading anime, comics, and games (ACG) community where people can create, watch and share engaging videos.",
+      "published_at": "CN, 23 thg 8 2026 13:26:00 GMT",
+      "title": "bestation - BiliBili",
+      "url": "https://www.bilibili.tv/en/video/4791476587069440"
+    },
+    {
+      "description": "Kategori - Bstation, Komunitas anime, komik, dan game (ACG) terkemuka di Asia Tenggara sebagai tempat membuat, menonton, dan berbagi video yang menarik.",
+      "published_at": "Th 2, 24 thg 8 2026 04:35:00 GMT",
+      "title": "Kategori - Bstation - Bilibili",
+      "url": "https://www.bilibili.tv/id/category"
+    },
+    {
+      "description": "Halaman BST Station - Bstation, Komunitas anime, komik, dan game (ACG) terkemuka di Asia Tenggara sebagai tempat membuat, menonton, dan berbagi video yang menarik.",
+      "published_at": "Th 2, 24 thg 8 2026 00:10:00 GMT",
+      "title": "Halaman BST Station - Bstation - Bilibili",
+      "url": "https://www.bilibili.tv/id/space/1314609149"
+    },
+    {
+      "description": "Agak Laen (2024), Komunitas anime, komik, dan game (ACG) terkemuka di Asia Tenggara sebagai tempat membuat, menonton, dan berbagi video yang menarik.",
+      "published_at": "Th 2, 24 thg 8 2026 00:46:00 GMT",
+      "title": "Agak Laen (2024) - Bstation - Bilibili",
+      "url": "https://www.bilibili.tv/id/video/4791466811981824"
+    },
+    {
+      "description": "Film Indonesia terbaru full movie || ( 2024 ), Komunitas anime, komik, dan game (ACG) terkemuka di Asia Tenggara sebagai tempat membuat, menonton, dan berbagi video yang menarik.",
+      "published_at": "CN, 23 thg 8 2026 20:57:00 GMT",
+      "title": "Film Indonesia terbaru full movie || ( 2024 ) - Bstation - Bilibili",
+      "url": "https://www.bilibili.tv/id/video/4793422444630016"
+    }
+  ],
+  "route": "WEB_SEARCH_DISCOVERY",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

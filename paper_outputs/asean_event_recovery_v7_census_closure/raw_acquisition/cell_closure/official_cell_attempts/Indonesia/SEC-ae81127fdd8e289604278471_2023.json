@@ -1,0 +1,234 @@
+{
+  "access_control_bypass_used": false,
+  "acquisition_method": "OFFICIAL_IDX_CANONICAL_MIRROR_EXACT_GAP_QUERY",
+  "archive_pages_inspected": 1,
+  "attempt_timestamp": "2026-08-24T05:29:52.136811+00:00",
+  "closure_evidence": "NONTERMINAL_EXACT_GAP_ATTEMPT;NO_COMPLETE_ENUMERATION_EVIDENCE",
+  "date_range_observed_end": "2023-08-24",
+  "date_range_observed_start": "2023-01-01",
+  "final_url": "https://block.idx.id/primary/NewsAnnouncement/GetAllAnnouncement?keywords=PTBA&pageNumber=1&pageSize=1000&dateFrom=20230101&dateTo=20230824&lang=en",
+  "http_access_result": "HTTP_200",
+  "http_status": 200,
+  "market": "Indonesia",
+  "notes": "Old-window IDX response cannot establish full archive enumeration.",
+  "ontology_filter_applied": false,
+  "primary_status_after": "PARTIAL",
+  "primary_status_before": "PARTIAL",
+  "provider_declared_total": 4,
+  "records_retrieved": 4,
+  "request_error": "",
+  "request_params": {
+    "dateFrom": "20230101",
+    "dateTo": "20230824",
+    "keywords": "PTBA",
+    "lang": "en",
+    "pageNumber": 1,
+    "pageSize": 1000
+  },
+  "request_url": "https://block.idx.id/primary/NewsAnnouncement/GetAllAnnouncement",
+  "response_bytes": 10949,
+  "response_headers": {
+    "Age": "0",
+    "CF-RAY": "a2fff6408d802108-HKG",
+    "Cache-Control": "public, max-age=300",
+    "Connection": "keep-alive",
+    "Content-Encoding": "gzip",
+    "Content-Type": "application/json; charset=utf-8",
+    "Date": "Mon, 24 Aug 2026 05:29:54 GMT",
+    "Expires": "-1",
+    "Permissions-Policy": "geolocation=(), camera=(), microphone=()",
+    "Referrer-Policy": "strict-origin-when-cross-origin",
+    "Server": "cloudflare",
+    "Set-Cookie": "EGRUM_BTM=b81762bb-3623-4051-970f-b342bc62712c#~#1.B.11||0; path=/; secure, __cf_bm=74VJIwGkPq2uhnNDwrNr7mfI_.aKFXIz3LUzUL1geWA-1787549394.0020118-1.0.1.1-HDqls.rzh65SVwAOA426M2c6meKH6iknnGiSBKMTZvotrTuyoEPkwFb2dbPgFs9KQyoIyzMcr0UCgm14FrhuP5XCly44lO6yMomEoFkpkDuDAwqy094gZ2sdva0sjJ4I; HttpOnly; SameSite=None; Secure; Path=/; Domain=idx.id; Expires=Mon, 24 Aug 2026 05:59:54 GMT",
+    "Strict-Transport-Security": "max-age=63072000; includeSubDomains; preload, max-age=31536000; includeSubDomains; preload",
+    "Transfer-Encoding": "chunked",
+    "X-Cache": "MISS",
+    "X-Cache-Hits": "0",
+    "X-Content-Type-Options": "nosniff, nosniff",
+    "X-Frame-Options": "SAMEORIGIN, SAMEORIGIN",
+    "X-Permitted-Cross-Domain-Policies": "strict-origin-when-cross-origin;",
+    "X-Served-By": "app2",
+    "X-XSS-Protection": "0",
+    "cf-cache-status": "DYNAMIC"
+  },
+  "response_json": {
+    "ItemCount": 4,
+    "Items": [
+      {
+        "AnnouncementNo": "B/406/111000/KS.03/VIII/2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/707fb6311f_273d3e7418.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230824_PTBA_Laporan Informasi dan Fakta Material_31383559.pdf",
+            "PDFFilename": "707fb6311f_273d3e7418.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/7e1c594336_d78045e949.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230824_PTBA_Laporan Informasi dan Fakta Material_31383559_lamp1.pdf",
+            "PDFFilename": "7e1c594336_d78045e949.pdf"
+          }
+        ],
+        "Code": "PTBA                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230824150932-B/406/111000/KS.03/VIII/2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31383559-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31383559-0\",\"PDFFilename\":\"7e1c594336_d78045e949.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/7e1c594336_d78045e949.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230824_PTBA_Laporan Informasi dan Fakta Material_31383559_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31383559-0\",\"PDFFilename\":\"707fb6311f_273d3e7418.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/707fb6311f_273d3e7418.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230824_PTBA_Laporan Informasi dan Fakta Material_31383559.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-08-24T15:09:32",
+        "Title": "Material Information or Facts Report -"
+      },
+      {
+        "AnnouncementNo": "B/320/111000/KS.03/VIII/2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/1195e31ff7_644bf9a9f0.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230810_PTBA_Perubahan Corsec Komite Audit Alamat NPWP Internal Audit_31360345.pdf",
+            "PDFFilename": "1195e31ff7_644bf9a9f0.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/a8b0b62644_b3735931c5.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230810_PTBA_Perubahan Corsec Komite Audit Alamat NPWP Internal Audit_31360345_lamp1.pdf",
+            "PDFFilename": "a8b0b62644_b3735931c5.pdf"
+          }
+        ],
+        "Code": "PTBA                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230810125138-B/320/111000/KS.03/VIII/2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31360345-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31360345-0\",\"PDFFilename\":\"a8b0b62644_b3735931c5.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/a8b0b62644_b3735931c5.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230810_PTBA_Perubahan Corsec Komite Audit Alamat NPWP Internal Audit_31360345_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31360345-0\",\"PDFFilename\":\"1195e31ff7_644bf9a9f0.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/1195e31ff7_644bf9a9f0.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230810_PTBA_Perubahan Corsec Komite Audit Alamat NPWP Internal Audit_31360345.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-08-10T12:51:38",
+        "Title": "Change of Corporate Secretary/Audit Committee/Adress/NPWP/Internal Audit"
+      },
+      {
+        "AnnouncementNo": "B/310/111000/KS.03/VIII/2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/42fdee80c2_63ee5b637f.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230807_PTBA_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31358716.pdf",
+            "PDFFilename": "42fdee80c2_63ee5b637f.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/132c2ce2f7_39bcb2f214.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230807_PTBA_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31358716_lamp1.pdf",
+            "PDFFilename": "132c2ce2f7_39bcb2f214.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/d26ca3c749_ed8da1aac0.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230807_PTBA_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31358716_lamp2.pdf",
+            "PDFFilename": "d26ca3c749_ed8da1aac0.pdf"
+          }
+        ],
+        "Code": "PTBA                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230807151445-B/310/111000/KS.03/VIII/2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31358716-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31358716-0\",\"PDFFilename\":\"132c2ce2f7_39bcb2f214.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/132c2ce2f7_39bcb2f214.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230807_PTBA_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31358716_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31358716-0\",\"PDFFilename\":\"d26ca3c749_ed8da1aac0.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/d26ca3c749_ed8da1aac0.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230807_PTBA_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31358716_lamp2.pdf\"},{\"JMSXGroupID\":\"f-31358716-0\",\"PDFFilename\":\"42fdee80c2_63ee5b637f.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/42fdee80c2_63ee5b637f.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230807_PTBA_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31358716.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-08-07T15:14:45",
+        "Title": "Monthly Report of Securities Holders Registration"
+      },
+      {
+        "AnnouncementNo": "B/260/111000/KS.03/VII/2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/bf9fddef78_210c05d210.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230709_PTBA_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31339345.pdf",
+            "PDFFilename": "bf9fddef78_210c05d210.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/e6649f29f3_bef8d553c5.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230709_PTBA_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31339345_lamp1.pdf",
+            "PDFFilename": "e6649f29f3_bef8d553c5.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/5133f9ace9_84179956c0.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230709_PTBA_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31339345_lamp3.pdf",
+            "PDFFilename": "5133f9ace9_84179956c0.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/cce733e9d4_3aae312e82.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230709_PTBA_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31339345_lamp5.pdf",
+            "PDFFilename": "cce733e9d4_3aae312e82.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/6337f5b5a6_7c321bed49.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230709_PTBA_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31339345_lamp2.pdf",
+            "PDFFilename": "6337f5b5a6_7c321bed49.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/64018d2c2d_bc18e1812e.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230709_PTBA_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31339345_lamp4.pdf",
+            "PDFFilename": "64018d2c2d_bc18e1812e.pdf"
+          }
+        ],
+        "Code": "PTBA                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230709011901-B/260/111000/KS.03/VII/2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31339345-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31339345-0\",\"PDFFilename\":\"e6649f29f3_bef8d553c5.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/e6649f29f3_bef8d553c5.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230709_PTBA_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31339345_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31339345-0\",\"PDFFilename\":\"5133f9ace9_84179956c0.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/5133f9ace9_84179956c0.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230709_PTBA_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31339345_lamp3.pdf\"},{\"JMSXGroupID\":\"f-31339345-0\",\"PDFFilename\":\"cce733e9d4_3aae312e82.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/cce733e9d4_3aae312e82.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230709_PTBA_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31339345_lamp5.pdf\"},{\"JMSXGroupID\":\"f-31339345-0\",\"PDFFilename\":\"6337f5b5a6_7c321bed49.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/6337f5b5a6_7c321bed49.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230709_PTBA_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31339345_lamp2.pdf\"},{\"JMSXGroupID\":\"f-31339345-0\",\"PDFFilename\":\"64018d2c2d_bc18e1812e.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/64018d2c2d_bc18e1812e.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230709_PTBA_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31339345_lamp4.pdf\"},{\"JMSXGroupID\":\"f-31339345-0\",\"PDFFilename\":\"bf9fddef78_210c05d210.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/bf9fddef78_210c05d210.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230709_PTBA_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31339345.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-07-09T01:19:01",
+        "Title": "Monthly Report of Securities Holders Registration"
+      }
+    ],
+    "PageCount": 1,
+    "PageNumber": 1,
+    "PageSize": 1000
+  },
+  "response_sha256": "5606dcb7302b89b2305497ea34ec51c5ff919528e8a1700d1fa0a084745ca1ee",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CELL_CLOSURE_CAPTURE_1.0",
+  "secondary_diagnostic_flags": "ARCHIVE_TRUNCATION;HISTORICAL_EXPORT_REQUIRED",
+  "security_id": "SEC-ae81127fdd8e289604278471",
+  "source": "IDX",
+  "source_type": "TIER_1_EXCHANGE",
+  "structurally_unresolved": true,
+  "ticker": "PTBA",
+  "warm_http_status": null,
+  "year": 2023
+}

@@ -1,0 +1,32 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:45:02.006344+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-029",
+  "final_url": "https://www.bing.com/search?format=rss&q=site%3Aweb.archive.org+%22%22+%221961%22+2021",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "site:web.archive.org \"\" \"1961\" 2021",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-029/LEGITIMATE_HISTORICAL_WEB_ARCHIVE.xml",
+  "response_bytes": 1989,
+  "response_sha256": "87633f7db032210885f8e8b290d9afcbb91216f7f0bbdd4e321db4d9d39dee0f",
+  "result_count": 2,
+  "results": [
+    {
+      "description": "\u521b\u7acb\u4e8e2000\u5e74\uff0c\u4f5c\u4e3a\u5317\u4eac\u5927\u5b66\u552f\u4e00\u7684BBS\u8bba\u575b\uff0c\u662f\u5317\u5927\u5e08\u751f\u3001\u6821\u53cb\u65e5\u5e38\u4ea4\u6d41\u7684\u91cd\u8981\u4fe1\u606f\u4f20\u64ad\u8f7d\u4f53\u548c\u4fe1\u606f\u670d\u52a1\u5f62\u5f0f\u3002",
+      "published_at": "CN, 23 thg 8 2026 23:42:00 GMT",
+      "title": "\u5317\u5927\u672a\u540dBBS - \u5317\u4eac\u5927\u5b66\u6821\u56ed\u8bba\u575b\uff0c\u5317\u5927\u4eba\u7684\u7f51\u4e0a\u7cbe\u795e\u5bb6\u56ed",
+      "url": "https://bbs.pku.edu.cn/v2/post-read.php?bid=219&threadid=18964586"
+    },
+    {
+      "description": "\u7cfb\u7edf\u4f1a\u53d1\u9001\u4e00\u5c01\u91cd\u7f6e\u5bc6\u7801\u90ae\u4ef6\u5230\u60a8\u7684\u6ce8\u518c\u90ae\u7bb1\uff0c\u70b9\u51fb\u5176\u4e2d\u7684\u94fe\u63a5\u5373\u53ef\u81ea\u52a9\u91cd\u7f6e\u5bc6\u7801",
+      "published_at": "CN, 23 thg 8 2026 23:56:00 GMT",
+      "title": "\u91cd\u7f6e\u5bc6\u7801 - \u5317\u5927\u672a\u540dBBS",
+      "url": "https://bbs.pku.edu.cn/v2/reset-password-req.php"
+    }
+  ],
+  "route": "LEGITIMATE_HISTORICAL_WEB_ARCHIVE",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

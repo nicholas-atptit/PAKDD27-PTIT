@@ -1,0 +1,3 @@
+# Reference-price forensic audit
+
+The reference is the last valid permitted analysis close strictly before the effective event session. No interpolation, forward fill, post-event backfill, or future price is allowed. MAIN permits a market-calendar staleness of at most five sessions; STRICT permits at most one. The implementation now counts staleness on the market calendar rather than between adjacent security observations. In the current authoritative audit, all 232 price-eligible references have staleness one, so the correction changes no current cohort count. Provider priority is the frozen V6 panel plus the documented A3 SCB overlay. Corporate-action semantics are carried from the price source and separately limited in the price-integrity audit.

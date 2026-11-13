@@ -1,0 +1,80 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:45:00.745339+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-030",
+  "final_url": "https://www.bing.com/search?format=rss&q=site%3Abursamalaysia.com+%225235SS%22+2022+company+announcement",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "site:bursamalaysia.com \"5235SS\" 2022 company announcement",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-030/EXCHANGE_ALTERNATIVE_INTERFACE.xml",
+  "response_bytes": 6849,
+  "response_sha256": "fc215372448949246d93289d95ad2dc36a220a3827b896d2e4658e866e64e9a0",
+  "result_count": 10,
+  "results": [
+    {
+      "description": "Chat with other creators, learn about Roblox platform updates, and report issues with the platform.",
+      "published_at": "Th 7, 22 thg 8 2026 10:28:00 GMT",
+      "title": "Developer Forum | Roblox",
+      "url": "https://devforum.roblox.com/"
+    },
+    {
+      "description": "Product announcements, news, community spotlights, and other updates from Roblox Staff.",
+      "published_at": "Th 2, 24 thg 8 2026 03:31:00 GMT",
+      "title": "Latest Updates topics - Developer Forum | Roblox",
+      "url": "https://devforum.roblox.com/c/updates/45"
+    },
+    {
+      "description": "Free Roblox Plus for Existing Creators We understand that adding Roblox Plus as a publishing requirement for reaching younger audiences is a significant change for creators. To make this transition easier, we are covering the cost of Roblox Plus for about one hundred thousand of our existing creators for the next 6 months.",
+      "published_at": "Th 3, 18 thg 8 2026 18:40:00 GMT",
+      "title": "New Publishing Requirements & Evaluation Process for Games ... - Roblox",
+      "url": "https://devforum.roblox.com/t/new-publishing-requirements-evaluation-process-for-games/4573166"
+    },
+    {
+      "description": "Hi Creators, We\u2019re excited to share the beginning of our journey on Smart TVs. Starting in May, Roblox will begin rolling out to select Android TVs. Our goal with this initial release is to get a work-in-progress version of our app in your hands to gather feedback while we build our long-term roadmap. We have significant updates planned for the remainder of the year designed to enhance the ...",
+      "published_at": "Th 3, 18 thg 8 2026 19:30:00 GMT",
+      "title": "Roblox is coming to smart TVs! - DevForum | Roblox",
+      "url": "https://devforum.roblox.com/t/roblox-is-coming-to-smart-tvs/4582709"
+    },
+    {
+      "description": "I haven\u2019t found many run/walk animations on the toolbox that look nice so I decided to publicly share my animations for everyone to use! Walk\u2019s animation priority is core and the run\u2019s animation priority is idle You m\u2026",
+      "published_at": "Th 3, 18 thg 8 2026 22:36:00 GMT",
+      "title": "[R6]: Run + Walk Animations - Community Resources - Roblox",
+      "url": "https://devforum.roblox.com/t/r6-run-walk-animations/2484804"
+    },
+    {
+      "description": "SCRIPTING CLAUDE DESKTOP (MUST NEED) SuperbulletAI: Hawknet: Ropilot: ASSET OUTSOURCING Thumbnails: Artly \u2014 AI-driven game art and thumbnail generation. 3D Meshes: Nilo \u2014 Generates environments, props, weapons, and characters. Terrain: World Machine \u2014 Advanced AI terrain and 3D model generation. Rigging: Mesh2Motion \u2014 AI mesh animations (works great with Nilo exports). Animation ...",
+      "published_at": "Th 3, 18 thg 8 2026 19:44:00 GMT",
+      "title": "EVERY SINGLE A.I TOOL U NEED w ROBLOX STUDIO (2026)",
+      "url": "https://devforum.roblox.com/t/every-single-ai-tool-u-need-w-roblox-studio-2026/4621350"
+    },
+    {
+      "description": "\u2b50 v3.2.5 (Update Required) - June 22nd 2025 \u3164 This covers significant improvements and fixes - it\u2019s strongly recommended all users update. Click to view. \u3164 \ud83d\udcbe GitHub | \ud83d\udcd6 Documentation | \ud83c\udf0a v3 Playground Create topbar icons with ease. Enhance the appearance and behavior of these icons with features such as themes, dropdowns and menus. TopbarPlus is used by Roblox\u2019s top games ...",
+      "published_at": "Th 7, 22 thg 8 2026 03:04:00 GMT",
+      "title": "TopbarPlus v3.4.0 | Construct topbar icons with ease ... - Roblox",
+      "url": "https://devforum.roblox.com/t/topbarplus-v340-construct-topbar-icons-with-ease-customise-them-with-themes-dropdowns-captions-labels-and-more/1017485"
+    },
+    {
+      "description": "I\u2019ve recently discovered that roblox files load instantly as it is a roblox file and it doesn\u2019t need to download from an HTTP request (i think) so that way you can save time finding, downloading, and uploading it Also quick tip, You can replace these files (except the scripts) with anything as long as it has the same name as the old one and has the same file format. The roblox files in ...",
+      "published_at": "Th 7, 22 thg 8 2026 18:13:00 GMT",
+      "title": "How to access roblox files",
+      "url": "https://devforum.roblox.com/t/how-to-access-roblox-files/2208420"
+    },
+    {
+      "description": "Disclaimer: If you\u2019re looking to play these animations on a character check out the official Roblox docs. All the animation ids are listed there. The ids I collected are the asset ids of the catalog items (and not the animation ids). I had to copy and paste every single Animation ID for every Animation pack. And because I want to spare other people the effort, here are the IDs. I put it in a ...",
+      "published_at": "Th 3, 18 thg 8 2026 09:28:00 GMT",
+      "title": "Roblox Animation Pack IDs (Walk, Run, Jump etc.)",
+      "url": "https://devforum.roblox.com/t/roblox-animation-pack-ids-walk-run-jump-etc/417725"
+    },
+    {
+      "description": "PREVIEW Hi guys, today i\u2019m going to giveaway some walk animations I MADE, for FREE, so you guys can use in your future projects/current ones. Here is a preview: (Obviously, you can download the model to check out the more updated animations, this is an old animation! However, it is included in the pack.)",
+      "published_at": "Th 2, 17 thg 8 2026 23:13:00 GMT",
+      "title": "Movement animation pack! [free to use, no credits needed ... - Roblox",
+      "url": "https://devforum.roblox.com/t/movement-animation-pack-free-to-use-no-credits-needed/3175801"
+    }
+  ],
+  "route": "EXCHANGE_ALTERNATIVE_INTERFACE",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

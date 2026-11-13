@@ -1,0 +1,147 @@
+{
+  "final_events": 34,
+  "final_securities": 27,
+  "final_unique_event_ids": 34,
+  "registry_records": 359,
+  "registry_unique_event_ids": 359,
+  "validity_split": {
+    "UNRESOLVED": 203,
+    "NOT_ELIGIBLE": 116,
+    "VALID": 40
+  },
+  "validity_split_total": 359,
+  "b0_events": 57,
+  "b0_securities": 33,
+  "b0_recurrent_securities": 12,
+  "sensitivity_cohorts_counts": {
+    "FINAL_WITHOUT_SEMANTIC": 56,
+    "FINAL_UNRESOLVED_SENSITIVITY_INCLUDE_POSSIBLE": 46,
+    "FINAL_WITHOUT_CANONICAL": 38,
+    "FINAL_SOURCE_SUPPORTED_FAILURE_ANALYSIS": 34,
+    "FINAL_WITHOUT_PRICE_CLOCK": 34,
+    "FINAL_WITHOUT_REFERENCE": 34,
+    "FINAL_WITHOUT_CORP_ACTION": 34,
+    "FINAL_UNRESOLVED_SENSITIVITY_SEQUENTIAL_SAME_SESSION": 33,
+    "FINAL_UNRESOLVED_SENSITIVITY_COMPLETION_ONLY": 32,
+    "FINAL_WITHOUT_BOUNDARIES": 32,
+    "FINAL_UNRESOLVED_SENSITIVITY_BROAD_LITIGATION_PROCESS": 30,
+    "FINAL_UNRESOLVED_SENSITIVITY_EXCLUDE_UNRESOLVED": 13,
+    "FINAL_STRICT_SOURCE_CONFIRMED": 2
+  },
+  "active_candidates_46": 46,
+  "strict_confirmed_n": 2,
+  "strict_confirmed_securities": 2,
+  "ablation_cohort_sizes": {
+    "FINAL_WITHOUT_SEMANTIC": 56,
+    "FINAL_WITHOUT_CANONICAL": 38,
+    "FINAL_WITHOUT_PRICE_CLOCK": 34,
+    "FINAL_WITHOUT_REFERENCE": 34,
+    "FINAL_WITHOUT_CORP_ACTION": 34,
+    "FINAL_WITHOUT_BOUNDARIES": 32
+  },
+  "ablation_file_rows": 6,
+  "ablation_file_n_values": [
+    32,
+    38,
+    34,
+    34,
+    34,
+    56
+  ],
+  "matched_rows": 63,
+  "matched_membership_counts": {
+    "REMOVED": 29,
+    "MATCHED": 25,
+    "ADDED": 9
+  },
+  "matched_matched_rows": 25,
+  "matched_matched_securities": 19,
+  "match_scope_counts": {
+    "SOURCE_LINKED_UNDERLYING_EVENT": 18,
+    "SAME_RECORD_MEASUREMENT_DIAGNOSTIC_NO_SOURCE_LINK": 7
+  },
+  "source_linked_pairs": 18,
+  "source_linked_pair_securities": 14,
+  "same_record_diagnostic_rows": 7,
+  "match_scope_all": [
+    "SAME_RECORD_MEASUREMENT_DIAGNOSTIC_NO_SOURCE_LINK",
+    "SOURCE_LINKED_UNDERLYING_EVENT",
+    "nan"
+  ],
+  "smep_rows": 53,
+  "smr_rows": 66,
+  "smep_packet_ids": 53,
+  "smr_packet_ids": 66,
+  "packet_intersection": 53,
+  "packet_smep_only": 0,
+  "packet_smr_only": 13,
+  "packet_union": 66,
+  "smep_strict_subset_of_smr": true,
+  "event_intersection": 51,
+  "event_smep_only": 0,
+  "event_smr_only": 13,
+  "event_union": 64,
+  "qc_failure_mode_rows": 11,
+  "qc_denominators": {
+    "SEMANTIC": 107,
+    "SUBJECT": 359,
+    "INSTRUMENT": 107,
+    "REALIZATION": 107,
+    "CANONICAL": 107,
+    "MISSING_ID": 363,
+    "PRICE_CLOCK": 57,
+    "REFERENCE": 57,
+    "BOUNDARY": 18,
+    "SURVIVAL_TAIL": 5,
+    "CORPORATE_ACTION": 107
+  },
+  "qc_denominators_unique": [
+    5,
+    18,
+    57,
+    107,
+    359,
+    363
+  ],
+  "canonical_disclosure_probes": {
+    "registry_role_INITIAL_DISCLOSURE": 68,
+    "registry_role_counts": {
+      "UNRESOLVED": 188,
+      "INITIAL_DISCLOSURE": 68,
+      "PKPU_PROCEEDING_STAGE_UNRESOLVED": 54,
+      "FOLLOW_UP": 14,
+      "OUTCOME_NOTICE": 10,
+      "PROPOSAL": 9,
+      "IMPLEMENTATION_NOTICE": 9,
+      "AMENDMENT": 5,
+      "PETITION": 1,
+      "INITIAL_SUSPENSION_DECISION_AND_MERGER_IMPLEMENTATION": 1
+    },
+    "registry_nonnull_canonical": 215,
+    "registry_distinct_canonical": 203,
+    "registry_self_canonical": 203,
+    "registry_nonempty_source_event_key": 116,
+    "SOURCE_TO_EVENT_LINEAGE.csv_rows": 117,
+    "FINAL_EVENT_TIMELINE.csv_rows": 359
+  },
+  "cohort_composition_rows": 37,
+  "cohort_composition_conditions": [
+    "B0_ORIGINAL_FROZEN",
+    "FINAL_SOURCE_SUPPORTED_FAILURE_ANALYSIS"
+  ],
+  "cohort_parquet_condition_counts": {
+    "FINAL_SOURCE_SUPPORTED_FAILURE_ANALYSIS": 359,
+    "FINAL_STRICT_SOURCE_CONFIRMED": 359,
+    "FINAL_UNRESOLVED_SENSITIVITY_EXCLUDE_UNRESOLVED": 359,
+    "FINAL_UNRESOLVED_SENSITIVITY_INCLUDE_POSSIBLE": 359,
+    "FINAL_UNRESOLVED_SENSITIVITY_COMPLETION_ONLY": 359,
+    "FINAL_UNRESOLVED_SENSITIVITY_BROAD_LITIGATION_PROCESS": 359,
+    "FINAL_UNRESOLVED_SENSITIVITY_SEQUENTIAL_SAME_SESSION": 359,
+    "FINAL_WITHOUT_SEMANTIC": 359,
+    "FINAL_WITHOUT_CANONICAL": 359,
+    "FINAL_WITHOUT_PRICE_CLOCK": 359,
+    "FINAL_WITHOUT_REFERENCE": 359,
+    "FINAL_WITHOUT_CORP_ACTION": 359,
+    "FINAL_WITHOUT_BOUNDARIES": 359
+  }
+}

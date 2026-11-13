@@ -1,0 +1,80 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:45:05.920822+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-037",
+  "final_url": "https://www.bing.com/search?format=rss&q=site%3Asc.com.my+%22%22+OR+%225235SS%22+2023",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "site:sc.com.my \"\" OR \"5235SS\" 2023",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-037/REGULATOR_ARCHIVE.xml",
+  "response_bytes": 5482,
+  "response_sha256": "3d04b0b152bcae4f1fa3309b0d5d5006bb433acd65c695ee3077f6f91c93dca2",
+  "result_count": 10,
+  "results": [
+    {
+      "description": "Find and open File Explorer in Windows, and customize Quick access by pinning and removing files and folders.",
+      "published_at": "CN, 23 thg 8 2026 15:28:00 GMT",
+      "title": "File Explorer in Windows | Microsoft Support",
+      "url": "https://support.microsoft.com/en-US/Windows/Experience/FileExplorer/file-explorer-in-windows"
+    },
+    {
+      "description": "Do you need help with Windows File Explorer? If you're having issues using or launching the application, it's easy to get it working again! Here's how to troubleshoot the File Explorer in Windows 10 and Windows 11.",
+      "published_at": "CN, 23 thg 8 2026 07:57:00 GMT",
+      "title": "Get Help with File Explorer in Windows: Easy Solutions",
+      "url": "https://www.wikihow.com/Get-Help-with-File-Explorer-in-Windows"
+    },
+    {
+      "description": "The Windows Explorer (or File Explorer) allows you to find and browse all the files on your computer. Whether you're running Windows 11, 10, 8, 7, or earlier, you can easily open this tool in the Start menu or with a quick keyboard shortcut.",
+      "published_at": "CN, 23 thg 8 2026 18:19:00 GMT",
+      "title": "How to Open Windows File Explorer: Windows 11, 10, 8, 7 - wikiHow",
+      "url": "https://www.wikihow.com/Open-Windows-Explorer"
+    },
+    {
+      "description": "If you are new to the Windows 10 Operating System, this post will help and guide you step by step through each and every part of the File Explorer. This is how the Windows 10 File...",
+      "published_at": "Th 7, 14 thg 1 2023 16:33:00 GMT",
+      "title": "How to Use File Explorer in Windows 10 - Beginners Guide",
+      "url": "https://www.thewindowsclub.com/get-help-with-file-explorer-in-windows-10"
+    },
+    {
+      "description": "File Explorer is an essential tool in Windows. It helps you manage your files and folders. This guide provides comprehensive details on how to get help with File Explorer in Windows 11 and 10, from how to use it to solving common problems.",
+      "published_at": "CN, 23 thg 8 2026 12:00:00 GMT",
+      "title": "Get Help With File Explorer in Windows 11 & 10 (Ultimate Guide)",
+      "url": "https://geekzag.com/guides/computers/get-help-with-file-explorer-in-windows/"
+    },
+    {
+      "description": "In this post, you will get the best help with File Explorer in Windows 10 in all aspects such as the Keyboard Shortcut, the Quick Access, the Hard Drive Management, and more.",
+      "published_at": "CN, 23 thg 8 2026 04:08:00 GMT",
+      "title": "Get Help with File Explorer in Windows 10 (with Detailed Steps)",
+      "url": "https://www.partitionwizard.com/partitionmanager/get-help-with-file-explorer-win10.html"
+    },
+    {
+      "description": "In this Windows 10 guide, we will show you virtually every way you can use to open File Explorer on Windows 10.",
+      "published_at": "CN, 23 thg 8 2026 14:16:00 GMT",
+      "title": "How to open File Explorer on Windows 10",
+      "url": "https://www.windowscentral.com/how-open-file-explorer-windows-10"
+    },
+    {
+      "description": "Learn all you need to know about \u2018how to get help with File Explorer in Windows 10,\u2019 plus a bonus of fixing File Explorer if it can't start or open.",
+      "published_at": "Th 6, 21 thg 8 2026 23:08:00 GMT",
+      "title": "How To Get Help With File Explorer in Windows 10 - SoftwareKeep",
+      "url": "https://softwarekeep.com/blogs/how-to/how-to-get-help-with-file-explorer-in-windows-10"
+    },
+    {
+      "description": "If you are experiencing issues or need assistance using File Explorer, this guide will walk you through everything you need to know to get help with File Explorer in Windows.",
+      "published_at": "CN, 23 thg 8 2026 22:09:00 GMT",
+      "title": "Get Help with File Explorer in Windows | A Complete Guide",
+      "url": "https://officetutorial.net/tutorial/get-help-with-file-explorer-in-windows/1355/"
+    },
+    {
+      "description": "Get help with File Explorer in Windows 10 using Get Help, Microsoft Support, Quick Assist, and official troubleshooting pages.",
+      "published_at": "Th 6, 10 thg 7 2026 16:27:00 GMT",
+      "title": "How to Get Help With File Explorer in Windows 10 | Technobezz",
+      "url": "https://www.technobezz.com/how-to-get-help-with-file-explorer-in-windows-10"
+    }
+  ],
+  "route": "REGULATOR_ARCHIVE",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

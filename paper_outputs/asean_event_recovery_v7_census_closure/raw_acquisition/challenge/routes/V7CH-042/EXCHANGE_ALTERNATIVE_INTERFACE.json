@@ -1,0 +1,80 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:45:07.585717+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-042",
+  "final_url": "https://www.bing.com/search?format=rss&q=site%3Abursamalaysia.com+%225246%22+2025+company+announcement",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "site:bursamalaysia.com \"5246\" 2025 company announcement",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-042/EXCHANGE_ALTERNATIVE_INTERFACE.xml",
+  "response_bytes": 5937,
+  "response_sha256": "a8f8625f965bc21931bf82a265ce08c00605cfa50e01716fa24f639c3f42f598",
+  "result_count": 10,
+  "results": [
+    {
+      "description": "Welcome to Navajo Technical University! We\u2019re excited to have you here. This guide is designed for both first-year and returning students and will walk you step by step through ordering textbooks, paying for materials, and accessing digital course content so you feel prepared and confident from day one.",
+      "published_at": "Th 5, 20 thg 8 2026 15:31:00 GMT",
+      "title": "Bookstore - NTU",
+      "url": "https://www.navajotech.edu/students/bookstore/"
+    },
+    {
+      "description": "The NTU Bookstore, located on the first floor of the Sub Building in the NTU Wellness Center, is your go-to spot for textbooks, school supplies, and official NTU merchandise.",
+      "published_at": "Th 3, 11 thg 8 2026 01:59:00 GMT",
+      "title": "Bookstore - NTU",
+      "url": "https://www.navajotech.edu/faculty-staff/staff-directory/bookstore/"
+    },
+    {
+      "description": "Navajo Technical University Online Bookstore - the official textbook provider for Navajo Technical University students. Shop our marketplace for the lowest prices on new, used, eBook and rental.",
+      "published_at": "Th 2, 17 thg 8 2026 06:16:00 GMT",
+      "title": "Navajo Technical University Online Bookstore",
+      "url": "https://navajotech.textbookx.com/"
+    },
+    {
+      "description": "NTU Online Bookstore The NTU Bookstore is in Room 141 of the Student Union Building (Wellness Center). We want to invite you to stop by and explore our selection of apparel, supplies, and textbooks before making your purchase.",
+      "published_at": "Th 4, 12 thg 8 2026 01:36:00 GMT",
+      "title": "NTU Online Bookstore The... - Navajo Technical University | Facebook",
+      "url": "https://www.facebook.com/NavajoTech/posts/ntu-online-bookstorethe-ntu-bookstore-is-in-room-141-of-the-student-union-buildi/1004274561742338/"
+    },
+    {
+      "description": "Navajo Technical University Online Bookstore - the official textbook provider for Navajo Technical University students. Shop our marketplace for the lowest prices on new, used, eBook and rental.",
+      "published_at": "Th 7, 22 thg 8 2026 20:15:00 GMT",
+      "title": "Apparel & Gifts - TextbookX",
+      "url": "https://navajotech.textbookx.com/institutional/index.php?action=apparel-and-gifts"
+    },
+    {
+      "description": "The NTU Bookstore is in Room 141 of the Student Union Building (Wellness Center). We want to invite you to stop by and explore our selection of apparel, supplies, and textbooks before making your purchase.",
+      "published_at": "Th 5, 06 thg 2 2025 11:55:00 GMT",
+      "title": "Navajo Technical University - NTU Online Bookstore The NTU Bookstore is ...",
+      "url": "https://www.facebook.com/NavajoTech/photos/ntu-online-bookstorethe-ntu-bookstore-is-in-room-141-of-the-student-union-buildi/1004274518409009/"
+    },
+    {
+      "description": "The NTU Bookstore maintains a complete inventory of university textbooks and school supplies including notebooks, pens, pencils, folders, and other items. The bookstore hours are Monday \u2013 Friday, 9:00 a.m. \u2013 12:00 p.m. and 1:00 p.m. \u2013 4:00 p.m.",
+      "published_at": "CN, 02 thg 8 2026 04:04:00 GMT",
+      "title": "NAVAJO TECHNICAL UNIVERSITY",
+      "url": "https://www.navajotech.edu/about/campus-facilities/"
+    },
+    {
+      "description": "Log in with your SSO user and password to view your personalized course page. Go to https://navajotech.textbookx.com/. Once logged in, you\u2019ll see your personalized \u201cMy Courses\u201d page, which lists all of your registered courses for each semester along with all of the textbooks your professors assigned.",
+      "published_at": "Th 7, 18 thg 7 2026 03:53:00 GMT",
+      "title": "How To Order Books ONLINE BOOKSTORE - Navajo Technical University",
+      "url": "https://www.navajotech.edu/wp-content/uploads/2024/05/howToOrderOnlineBookstore.pptx"
+    },
+    {
+      "description": "Library Services: Our well-equipped library provides access to a wealth of resources, including books, journals, research databases, and computer labs to support your studies. Student Organizations: Get involved and make lasting connections by joining one of our many student organizations.",
+      "published_at": "CN, 23 thg 8 2026 20:00:00 GMT",
+      "title": "Students | NTU",
+      "url": "https://www.navajotech.edu/students/"
+    },
+    {
+      "description": "Navajo Technical University is the largest tribal college in the country, providing a unique balance between science and technology and culture and tradition.",
+      "published_at": "Th 7, 22 thg 8 2026 08:12:00 GMT",
+      "title": "NTU | Creating Leaders for Tomorrow",
+      "url": "https://www.navajotech.edu/"
+    }
+  ],
+  "route": "EXCHANGE_ALTERNATIVE_INTERFACE",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

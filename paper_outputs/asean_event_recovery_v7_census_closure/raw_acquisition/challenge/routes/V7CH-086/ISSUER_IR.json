@@ -1,0 +1,62 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:45:28.220386+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-086",
+  "final_url": "https://www.bing.com/search?format=rss&q=%22%22+%22VJC%22+2025+investor+relations+announcement",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "\"\" \"VJC\" 2025 investor relations announcement",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-086/ISSUER_IR.xml",
+  "response_bytes": 4862,
+  "response_sha256": "a3cff004725aa36cb7cfbe11694719ebe69c97b21a2600711396711ce54acdf8",
+  "result_count": 7,
+  "results": [
+    {
+      "description": "VJC: Tin t\u1ee9c v\u00e0 d\u1eef li\u1ec7u CTCP H\u00e0ng kh\u00f4ng Vietjet (VIETJET., JSC): 23/08/2026 - 124,500 \u0111\u1ed3ng, gi\u00e1 realtime, giao d\u1ecbch, t\u00e0i ch\u00ednh, tin t\u1ee9c, s\u1ef1 ki\u1ec7n, h\u1ed3 s\u01a1 doanh nghi\u1ec7p,...",
+      "published_at": "CN, 23 thg 8 2026 01:44:00 GMT",
+      "title": "VJC: CTCP H\u00e0ng kh\u00f4ng Vietjet - VIETJET., JSC | VietstockFinance",
+      "url": "https://finance.vietstock.vn/VJC-ctcp-hang-khong-vietjet.htm"
+    },
+    {
+      "description": "\u0110\u01b0\u1ee3c th\u00e0nh l\u1eadp v\u00e0o n\u0103m 2007, C\u00f4ng ty C\u1ed5 ph\u1ea7n h\u00e0ng kh\u00f4ng Vietjet (Vietjet Air) t\u1ef1 h\u00e0o l\u00e0 m\u1ed9t trong nh\u1eefng h\u00e3ng h\u00e0ng kh\u00f4ng th\u1ebf h\u1ec7 m\u1edbi l\u1edbn nh\u1ea5t Vi\u1ec7t Nam v\u00e0 Top 10 h\u00e3ng h\u00e0ng kh\u00f4ng chi ph\u00ed th\u1ea5p t\u1ed1t nh\u1ea5t th\u1ebf gi\u1edbi (theo CAPA). V\u1edbi \u0111\u1ed9i bay tr\u1ebb, n\u0103ng \u0111\u1ed9ng v\u00e0 chuy\u00ean nghi\u1ec7p, Vietjet cung c\u1ea5p c\u00e1c d\u1ecbch v\u1ee5 v\u1eadn chuy\u1ec3n h\u00e0ng kh\u00f4ng ...",
+      "published_at": "Th 5, 31 thg 7 2025 14:47:00 GMT",
+      "title": "VJC: C\u00f4ng ty c\u1ed5 ph\u1ea7n H\u00e0ng kh\u00f4ng Vietjet (HOSE) - CafeF",
+      "url": "https://cafef.vn/du-lieu/hose/vjc-cong-ty-co-phan-hang-khong-vietjet.chn"
+    },
+    {
+      "description": "CTCP H\u00e0ng kh\u00f4ng VIETJET H\u00f2a chung kh\u00f4ng kh\u00ed r\u1ed9n r\u00e0ng trong ng\u00e0y C\u1ea3ng h\u00e0ng kh\u00f4ng qu\u1ed1c t\u1ebf Li\u00ean Kh\u01b0\u01a1ng ho\u1ea1t \u0111\u1ed9ng tr\u1edf l\u1ea1i, Vietjet \u0111\u1ed3ng lo\u1ea1t khai th\u00e1c 5 \u0111\u01b0\u1eddng bay k\u1ebft n\u1ed1i \u0110\u00e0 L\u1ea1t v\u1edbi H\u00e0 N\u1ed9i, TP.HCM, H\u1ea3i Ph\u00f2ng, Vinh v\u00e0 \u0110\u00e0 N\u1eb5ng, mang \u0111\u1ebfn th\u00eam l\u1ef1a ch\u1ecdn di chuy\u1ec3n thu\u1eadn ti\u1ec7n cho ng\u01b0\u1eddi d\u00e2n, du kh\u00e1ch v\u00e0 kh\u00f4i ph\u1ee5c k\u1ebft ...",
+      "published_at": "Th 6, 21 thg 8 2026 10:08:00 GMT",
+      "title": "VJC - CTCP H\u00e0ng kh\u00f4ng VIETJET - FireAnt",
+      "url": "https://fireant.vn/ma-chung-khoan/VJC"
+    },
+    {
+      "description": "C\u1eadp nh\u1eadt th\u00f4ng tin ch\u1ee9ng kho\u00e1n c\u1ee7a CTCP H\u00e0ng kh\u00f4ng VIETJET bao g\u1ed3m t\u1ed5ng quan, c\u1ed5 \u0111\u00f4ng, c\u1ed5 t\u1ee9c, t\u00e0i ch\u00ednh v\u00e0 d\u1eef li\u1ec7u.",
+      "published_at": "CN, 23 thg 8 2026 09:01:00 GMT",
+      "title": "VJC - CTCP H\u00e0ng kh\u00f4ng VIETJET",
+      "url": "https://web.fireant.vn/ma-chung-khoan/VJC"
+    },
+    {
+      "description": "Vietjet Aviation Joint Stock Company was established under the Law on Enterprises, with enterprise registration certificate No. 0102325399 issued for the first time by the Hanoi Department of Planning and Investment on July 23, 2007. In 2017, the company was officially listed on HOSE under the ticker symbol VJC. The company aims to complete the aviation supply chain with affiliates operating ...",
+      "published_at": "CN, 23 thg 8 2026 01:30:00 GMT",
+      "title": "VJC: Vietjet Aviation Joint Stock Company - VIETJET., JSC ...",
+      "url": "https://finance.vietstock.vn/VJC-ctcp-hang-khong-vietjet.htm?languageid=2"
+    },
+    {
+      "description": "Xem th\u00f4ng tin chi ti\u1ebft v\u1ec1 c\u1ed5 phi\u1ebfu CTCP H\u00e0ng kh\u00f4ng Vietjet (Ch\u1ee9ng kho\u00e1n VJC) g\u1ed3m \u0110\u1ecbnh Gi\u00e1, Bi\u1ec3u \u0110\u1ed3, L\u1ecbch Tr\u1ea3 C\u1ed5 T\u1ee9c, B\u00e1o C\u00e1o v\u1ec1 CTCP H\u00e0ng kh\u00f4ng Vietjet v\u00e0 h\u01a1n th\u1ebf n\u1eefa.",
+      "published_at": "CN, 23 thg 8 2026 14:16:00 GMT",
+      "title": "Gi\u00e1 C\u1ed5 Phi\u1ebfu VJC H\u00f4m Nay + Bi\u1ec3u \u0110\u1ed3 & L\u1ecbch Tr\u1ea3 C\u1ed5 T\u1ee9c",
+      "url": "https://simplize.vn/co-phieu/VJC"
+    },
+    {
+      "description": "VJC: T\u1ed5ng quan d\u1eef li\u1ec7u doanh nghi\u1ec7p. C\u1eadp nh\u1eadt gi\u00e1 c\u1ed5 phi\u1ebfu. \u0110\u1ed3 th\u1ecb, ph\u00e2n t\u00edch, th\u1ed1ng k\u00ea ch\u1ec9 s\u1ed1 t\u00e0i ch\u00ednh. Tin t\u1ee9c, s\u1ef1 ki\u1ec7n. L\u1ecbch s\u1eed gi\u00e1, giao d\u1ecbch. H\u1ed3 s\u01a1 doanh nghi\u1ec7p. T\u00e0i li\u1ec7u c\u1ed5 \u0111\u00f4ng",
+      "published_at": "CN, 23 thg 8 2026 15:35:00 GMT",
+      "title": "VJC: CTCP H\u00e0ng kh\u00f4ng VIETJET | T\u1ed5ng quan | 24HMoney",
+      "url": "https://24hmoney.vn/stock/VJC"
+    }
+  ],
+  "route": "ISSUER_IR",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

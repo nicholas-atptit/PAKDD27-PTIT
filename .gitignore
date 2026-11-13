@@ -1,0 +1,18 @@
+# Environments are recreated from pins, never committed.
+.venv/
+venv/
+env/
+**/env/
+**/site-packages/
+
+__pycache__/
+*.py[cod]
+.pytest_cache/
+node_modules/
+*.egg-info/
+_t/
+.pytest_tmp_*/
+
+# Local reproduction outputs
+**/reproduced/
+**/_repro_test/

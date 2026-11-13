@@ -1,0 +1,80 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:45:30.367617+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-088",
+  "final_url": "https://www.bing.com/search?format=rss&q=%22%22+%22STB%22+2025+%28default+OR+merger+OR+fire+OR+suspension+OR+acquisition+OR+sanction+OR+rights+issue%29",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "\"\" \"STB\" 2025 (default OR merger OR fire OR suspension OR acquisition OR sanction OR rights issue)",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-088/WEB_SEARCH_DISCOVERY.xml",
+  "response_bytes": 5208,
+  "response_sha256": "49537e1b8abaa0ff2704cfd1a93d4995e005d8cb5831f5869087141f53bcec35",
+  "result_count": 10,
+  "results": [
+    {
+      "description": "Read the latest information on injuries, suspensions and availability in the Liverpool men's squad. Last updated on August 11.",
+      "published_at": "Th 2, 24 thg 8 2026 03:16:00 GMT",
+      "title": "Liverpool's injury list, suspensions and availability",
+      "url": "https://www.liverpoolfc.com/news/liverpools-current-injury-list-and-suspensions"
+    },
+    {
+      "description": "Hugo Ekitike and Giovanni Leoni respond as Liverpool injury update given Liverpool FC 3 Bookmark",
+      "published_at": "Th 6, 13 thg 11 2020 04:46:00 GMT",
+      "title": "Liverpool FC injuries - News, views, pictures, video - Liverpool Echo",
+      "url": "https://www.liverpoolecho.co.uk/all-about/liverpool-fc-injuries"
+    },
+    {
+      "description": "Liverpool injury latest and return dates including Jeremy Jacquet and Curtis Jones Liverpool injury news Bookmark",
+      "published_at": "Th 5, 05 thg 3 2026 19:33:00 GMT",
+      "title": "Liverpool injury news - latest news, interviews, pictures - Liverpool.com",
+      "url": "https://www.liverpool.com/all-about/liverpool-injury-news"
+    },
+    {
+      "description": "Latest Liverpool FC injury news and updates. Updates on the fitness and injury status of Liverpool FC players.",
+      "published_at": "Th 2, 24 thg 8 2026 03:59:00 GMT",
+      "title": "Latest Liverpool FC Injury News - This Is Anfield",
+      "url": "https://www.thisisanfield.com/liverpool-fc/injuries/"
+    },
+    {
+      "description": "Liverpool Injuries Which Liverpool players are injured? Details of all the current injuries, suspensions and absences, and latest injury news as it breaks.",
+      "published_at": "Th 2, 24 thg 8 2026 04:35:00 GMT",
+      "title": "Liverpool - Premier Injuries",
+      "url": "https://www.premierinjuries.com/teams/liverpool"
+    },
+    {
+      "description": "Get the latest Liverpool injuries update, including current player injury status, expected return dates, and a full injury list for the squad.",
+      "published_at": "Th 4, 14 thg 1 2026 12:12:00 GMT",
+      "title": "Liverpool Injuries | Full Injury List, Player return dates & Latest News",
+      "url": "https://www.sportsdunia.com/football-teams/liverpool-injuries"
+    },
+    {
+      "description": "Latest news on Liverpool injuries and suspensions, tracking fitness updates, team news, and player availability for the first team squad at Anfield and away games.",
+      "published_at": "CN, 23 thg 8 2026 23:34:00 GMT",
+      "title": "LFC Injuries and Suspensions News | Latest News - NewsNow",
+      "url": "https://www.newsnow.co.uk/h/Sport/Football/Premier+League/Liverpool/Injuries+and+Suspensions"
+    },
+    {
+      "description": "Find Liverpool injury update and team news today for key players including Hugo Ekitik\u00e9, Joe Gomez and Alexander Isak.",
+      "published_at": "Th 2, 24 thg 8 2026 04:21:00 GMT",
+      "title": "Liverpool Injury Update and Team News Today",
+      "url": "https://www.fa-cupfinals.co.uk/fixtures/teams/liverpool-injuries.html"
+    },
+    {
+      "description": "Find the latest updates on Liverpool injuries for the 2026/27 season. Including who's unavailable for the next match.",
+      "published_at": "Th 2, 24 thg 8 2026 04:06:00 GMT",
+      "title": "Liverpool Injuries & Suspensions - Sports Illustrated",
+      "url": "https://www.si.com/soccer/liverpool/injuries"
+    },
+    {
+      "description": "All the latest Liverpool FC injury and team news. See which Liverpool players are currently sidelined due to injury, and those who are doubtful for the Reds\u2019 upcoming fixtures.",
+      "published_at": "Th 2, 22 thg 3 2021 01:02:00 GMT",
+      "title": "Liverpool FC Injury List & Return Dates - LFC Globe",
+      "url": "https://lfcglobe.co.uk/liverpool-fc-injury-list/"
+    }
+  ],
+  "route": "WEB_SEARCH_DISCOVERY",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

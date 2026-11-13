@@ -1,0 +1,5 @@
+market,current_terminal_cells,denominator_cells,unresolved_cells,joint_80_floor_gap,preferred_complete_bulk_scope,blocker_distribution,external_acquisition_executed
+Indonesia,177,354,177,107,118,"{""IDX_ACCESS_CONTROL_OR_LICENSED_EXPORT_REQUIRED"": 59, ""PAID_ARCHIVE_REQUIRED"": 118}",False
+Malaysia,60,258,198,147,198,"{""BURSA_ACCESS_CONTROL_OR_MANUAL_EXPORT_REQUIRED"": 198}",False
+Thailand,420,504,84,0,84,"{""SET_HISTORICAL_ARCHIVE_WINDOW_UNAVAILABLE"": 84}",False
+Vietnam,338,372,34,0,34,"{""OFFICIAL_ATTACHMENT_RECOVERY_REQUIRED"": 14, ""SUCCESSOR_VENUE_ENUMERATION_REQUIRED_AFTER_HOSE_DELISTING"": 20}",False

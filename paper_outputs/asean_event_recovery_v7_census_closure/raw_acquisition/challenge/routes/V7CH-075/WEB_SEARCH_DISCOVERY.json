@@ -1,0 +1,80 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:45:24.467111+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-075",
+  "final_url": "https://www.bing.com/search?format=rss&q=%22%22+%22SAWAD%22+2026+%28default+OR+merger+OR+fire+OR+suspension+OR+acquisition+OR+sanction+OR+rights+issue%29",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "\"\" \"SAWAD\" 2026 (default OR merger OR fire OR suspension OR acquisition OR sanction OR rights issue)",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-075/WEB_SEARCH_DISCOVERY.xml",
+  "response_bytes": 5763,
+  "response_sha256": "549b4fc4c53b9f6653e71f052006d4b7f047bbb331c034fbd835a3f2fe5f15dd",
+  "result_count": 10,
+  "results": [
+    {
+      "description": "A laptop computer keyboard using the QWERTY layout The BlackBerry, which popularized the use of QWERTY keyboards on smartphones in the late 2000s QWERTY (/ \u02c8kw\u025c\u02d0rti / KWUR-tee) is a keyboard layout for Latin-script alphabets; the name comes from the order of the first six keys on the top letter row of the keyboard: Q W E R T Y. The design evolved for the quick typing of English on typewriters. The QWERTY design is based on a layout included on the Sholes and Glidden typewriter sold by E ...",
+      "published_at": "CN, 23 thg 8 2026 14:52:00 GMT",
+      "title": "QWERTY - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/QWERTY"
+    },
+    {
+      "description": "Discover the fascinating history and evolution of the QWERTY keyboard layout in this in-depth video! From its origins in the 19th century to its status as th...",
+      "published_at": "Th 7, 22 thg 8 2026 14:32:00 GMT",
+      "title": "History of the QWERTY Keyboard Layout - YouTube",
+      "url": "https://www.youtube.com/watch?v=Z7SkgdR7jDA"
+    },
+    {
+      "description": "Learn what a QWERTY keyboard is, how the layout works, and why it remains the standard typing design across computers and mobile devices.",
+      "published_at": "Th 2, 24 thg 8 2026 01:36:00 GMT",
+      "title": "What is QWERTY Keyboard? - Digital Citizen",
+      "url": "https://www.digitalcitizen.life/what-is-qwerty-keyboard/"
+    },
+    {
+      "description": "The QWERTY keyboard is the most common type of keyboard layout, named after the first six letters on the top row. It was designed for typewriters but is now ...",
+      "published_at": "Th 4, 19 thg 8 2026 10:32:00 GMT",
+      "title": "Learn How to Type on the QWERTY Keyboard - YouTube",
+      "url": "https://www.youtube.com/watch?v=cNa_U9yW3ec"
+    },
+    {
+      "description": "A QWERTY touch typing tutor that runs in web browser.",
+      "published_at": "Th 7, 22 thg 8 2026 11:33:00 GMT",
+      "title": "QuickQWERTY - Touch Typing Tutor",
+      "url": "https://susam.net/quickqwerty.html"
+    },
+    {
+      "description": "The complete guide to QWERTY keyboard layout: history, design logic, international variations, and efficiency tips. Learn why this 150-year-old layout still rules keyboards today.",
+      "published_at": "CN, 23 thg 8 2026 13:26:00 GMT",
+      "title": "QWERTY Keyboard Layout: Everything You Need To Know",
+      "url": "https://www.keychron.com/blogs/news/qwerty-keyboard-layout"
+    },
+    {
+      "description": "The 104-key US QWERTY layout A keyboard layout is any specific physical, visual, or functional arrangement of key switches, legends, or key mapping (respectively) of a keyboard. Layouts are used on computer keyboards, for virtual keyboards (including mobile phones or other touchscreens), or other typographic input devices. Standard layouts vary depending on their intended writing system, language, and use case. Some hobbyists and designers create alternative layouts to better suit individual ...",
+      "published_at": "CN, 23 thg 8 2026 22:16:00 GMT",
+      "title": "Keyboard layout - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Keyboard_layout"
+    },
+    {
+      "description": "History and features of the QWERTY keyboard, including its evolution over time to become the standard layout, and its unique adaptations for different regions.",
+      "published_at": "CN, 23 thg 8 2026 19:31:00 GMT",
+      "title": "What Is a QWERTY Keyboard? - Computer Hope",
+      "url": "https://www.computerhope.com/jargon/q/qwerty.htm"
+    },
+    {
+      "description": "Read about the QWERTY keyboard layout and its history. See images of QWERTY keyboards and learn why QWERTY is the most popular English keyboard layout.",
+      "published_at": "CN, 23 thg 8 2026 05:48:00 GMT",
+      "title": "QWERTY Keyboard Meaning, History & Layout - Study.com",
+      "url": "https://study.com/academy/lesson/what-is-a-qwerty-keyboard-definition-layout-quiz.html"
+    },
+    {
+      "description": "From laptops to iPhones, the first successful typewriter\u2019s keyboard layout lives on",
+      "published_at": "Th 5, 31 thg 8 2023 13:35:00 GMT",
+      "title": "Where Did the QWERTY Keyboard Come From? - Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/innovation/origins-qwerty-keyboard-typewriter-180982726/"
+    }
+  ],
+  "route": "WEB_SEARCH_DISCOVERY",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

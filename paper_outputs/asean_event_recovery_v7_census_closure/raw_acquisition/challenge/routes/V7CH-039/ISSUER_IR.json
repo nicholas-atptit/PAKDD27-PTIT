@@ -1,0 +1,80 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:45:04.892569+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-039",
+  "final_url": "https://www.bing.com/search?format=rss&q=%22%22+%225296%22+2024+investor+relations+announcement",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "\"\" \"5296\" 2024 investor relations announcement",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-039/ISSUER_IR.xml",
+  "response_bytes": 6144,
+  "response_sha256": "21d8c97181f2a62b6154c6aa3516806277d215fb5b6387e8ac081f275a96a54a",
+  "result_count": 10,
+  "results": [
+    {
+      "description": "Visual Studio Code is a free, open source AI code editor. Build with AI agents that plan, code, and debug for you. Manage multi-agent workflows across environments on Linux, macOS, and Windows.",
+      "published_at": "CN, 23 thg 8 2026 13:04:00 GMT",
+      "title": "Visual Studio Code - The open source AI code editor | Your home for multi-agent ...",
+      "url": "https://code.visualstudio.com/"
+    },
+    {
+      "description": "Download Visual Studio Code for free on Linux, macOS, and Windows. The open source AI code editor for agent-first development, with built-in multi-agent workflows and AI-powered coding.",
+      "published_at": "CN, 23 thg 8 2026 15:49:00 GMT",
+      "title": "Download Visual Studio Code - Free AI Code Editor for Mac, Linux, Windows",
+      "url": "https://code.visualstudio.com/download"
+    },
+    {
+      "description": "Visual Studio IDE \ub610\ub294 VS Code\ub97c \ubb34\ub8cc\ub85c \ub2e4\uc6b4\ub85c\ub4dc\ud558\uc138\uc694. Windows \ub610\ub294 Mac\uc5d0\uc11c Visual Studio Professional \ub610\ub294 Enterprise Edition\uc744 \uc0ac\uc6a9\ud574 \ubcf4\uc138\uc694.",
+      "published_at": "CN, 23 thg 8 2026 23:13:00 GMT",
+      "title": "Windows, Mac, Linux\uc6a9 Visual Studio \ubc0f VS Code \ub2e4\uc6b4\ub85c\ub4dc",
+      "url": "https://visualstudio.microsoft.com/ko/downloads/"
+    },
+    {
+      "description": "Visual Studio dev tools & services make app development easy for any developer, on any platform & language. Develop with our code editor or IDE anywhere for free.",
+      "published_at": "CN, 23 thg 8 2026 13:33:00 GMT",
+      "title": "Visual Studio: IDE and Code Editor for Software Development",
+      "url": "https://visualstudio.microsoft.com/"
+    },
+    {
+      "description": "\ud83c\udfaf Visual Studio Code\uac00 \ubb54\uac00\uc694? Visual Studio Code (\uc904\uc5ec\uc11c VS Code \ub610\ub294 VSCode)\ub294 \ub9c8\uc774\ud06c\ub85c\uc18c\ud504\ud2b8\uc5d0\uc11c \ub9cc\ub4e0 \ubb34\ub8cc \ucf54\ub4dc \uc5d0\ub514\ud130\uc785\ub2c8\ub2e4. \uc27d\uac8c \ub9d0\ud574, \ucf54\ub529\uc744 \uc704\ud55c \uba54\ubaa8\uc7a5\uc774\ub77c\uace0 \uc0dd\uac01!! \ud558\uc9c0\ub9cc \uc77c\ubc18 \uba54\ubaa8\uc7a5\ubcf4\ub2e4 \ud6e8\uc52c \ub611\ub611\ud558\uace0 \ud3b8\ub9ac\ud55c \uae30\ub2a5\ub4e4\uc774 \uac00\ub4dd\ud55c \ud504\ub85c\uadf8\ub798\ubc0d \uc804\uc6a9 \ub3c4\uad6c\uc785\ub2c8\ub2e4.",
+      "published_at": "Th 7, 22 thg 8 2026 00:56:00 GMT",
+      "title": "Visual Studio Code \uc644\ubcbd \uac00\uc774\ub4dc: \ucd08\ubcf4\uc790\ub3c4 10\ubd84\uc774\uba74 \ub9c8\uc2a4\ud130! (\uc124\uce58\ubd80\ud130 ...",
+      "url": "https://blog.naver.com/laptime_lab/224053238478"
+    },
+    {
+      "description": "Visual Studio Code, a streamlined code editor with support for development operations like debugging, task running, and version control. It provides comprehensive editing and debugging support, an extensibility model, and lightweight integration with existing tools.",
+      "published_at": "Th 6, 08 thg 5 2026 11:37:00 GMT",
+      "title": "Visual Studio Code - Microsoft",
+      "url": "https://www.microsoft.com/en-us/thesource-developer/Category/49/visual-studio-code"
+    },
+    {
+      "description": "\ud504\ub85c\uadf8\ub798\ubc0d\uc744 \uc2dc\uc791\ud558\ub824\uba74 \uc5b4\ub5a4 \ucf54\ub4dc \ud3b8\uc9d1\uae30 (Code Editor)\ub97c \uc0ac\uc6a9\ud560\uc9c0 \uace0\ubbfc\ud558\uac8c \ub3fc\uc694. \uadf8\uc911\uc5d0\uc11c\ub3c4 **VS Code (Visual Studio Code)**\ub294 \uac1c\ubc1c\uc790\ub4e4\uc774 \uac00\uc7a5 \ub9ce\uc774 \uc0ac\uc6a9\ud558\ub294 \ubb34\ub8cc \ucf54\ub4dc \ud3b8\uc9d1\uae30\uc608\uc694. \uc65c \uadf8\ub807\uac8c \uc778\uae30\uac00 \ub9ce\uc740\uc9c0, \uadf8\ub9ac\uace0 \uc5b4\ub5bb\uac8c \uc0ac\uc6a9\ud558\ub294\uc9c0 \ud558\ub098\uc529 \uc54c\ub824\ub4dc\ub9b4\uac8c\uc694! \ud83d\ude0a",
+      "published_at": "Th 3, 18 thg 8 2026 21:03:00 GMT",
+      "title": "Visual Studio Code (VS Code) \uc644\ubcbd \uac00\uc774\ub4dc! \ucd08\ubcf4\ubd80\ud130 \uace0\uae09 \uac1c\ubc1c\uc790\uae4c\uc9c0",
+      "url": "https://blog.naver.com/PostView.naver?blogId=dev-ai-hub&logNo=223791352508"
+    },
+    {
+      "description": "VS Code (Visual Studio Code)\ub780 \ubb34\uc5c7\uc778\uc9c0\ubd80\ud130 \uc708\ub3c4\uc6b0 \uc124\uce58 \ubc29\ubc95\uae4c\uc9c0 \ucd08\ubcf4\uc790\ub3c4 \ub530\ub77c\ud560 \uc218 \uc788\uac8c \ub2e8\uacc4\ubcc4\ub85c \uc124\uba85\ud569\ub2c8\ub2e4. \ubb34\ub8cc \ucf54\ub4dc \ud3b8\uc9d1\uae30 VS Code\ub97c \uc9c0\uae08 \ubc14\ub85c \uc2dc\uc791\ud574\ubcf4\uc8e0. VS Code\uac00 \ubb34\uc5c7\uc778\uac00? 1. VS Code\uac00 \ubb34\uc5c7\uc778\uac00? VS Code (Visual Studio Code)\ub294 \ub9c8\uc774\ud06c\ub85c\uc18c\ud504\ud2b8 (Microsoft)\uac00 \ub9cc\ub4e0 \ubb34\ub8cc \uc624\ud508\uc18c\uc2a4 \ucf54\ub4dc \ud3b8\uc9d1\uae30\uc785\ub2c8\ub2e4. 2015\ub144\uc5d0 \ucc98\uc74c \ucd9c\uc2dc\ub41c \uc774\ud6c4, \uc804 \uc138\uacc4 \uac1c\ubc1c\uc790\ub4e4\uc774 \uac00\uc7a5 \ub9ce\uc774 \uc0ac\uc6a9\ud558\ub294 \ud3b8\uc9d1\uae30 1\uc704 \uc790\ub9ac\ub97c \uc218\ub144\uc9f8 \uc9c0\ud0a4\uace0 \uc788\uc2b5\ub2c8\ub2e4.",
+      "published_at": "Th 6, 17 thg 7 2026 03:54:00 GMT",
+      "title": "VS Code \uc124\uce58 \ubc29\ubc95 \uc644\ubcbd \uac00\uc774\ub4dc | \ucd08\ubcf4\uc790\ub3c4 5\ubd84\uc774\uba74 \ub05d",
+      "url": "https://thinking-lab.tistory.com/entry/VS-Code-%EC%84%A4%EC%B9%98-%EB%B0%A9%EB%B2%95"
+    },
+    {
+      "description": "Build with Visual Studio Code, anywhere, anytime, entirely in your browser.",
+      "published_at": "CN, 23 thg 8 2026 13:12:00 GMT",
+      "title": "Visual Studio Code for the Web",
+      "url": "https://vscode.dev/"
+    },
+    {
+      "description": "Visual Studio Code is a free, lightweight, and extensible code editor for building web, desktop, and mobile applications, using any programming language and framework.",
+      "published_at": "CN, 23 thg 8 2026 17:15:00 GMT",
+      "title": "Visual Studio Code - Windows\uc5d0\uc11c \ub2e4\uc6b4\ub85c\ub4dc \ubc0f \uc124\uce58 | Microsoft Store",
+      "url": "https://apps.microsoft.com/detail/xp9khm4bk9fz7q?launch=true&hl=ko-KR&gl=KR"
+    }
+  ],
+  "route": "ISSUER_IR",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

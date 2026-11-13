@@ -1,0 +1,7 @@
+claim_id,claim,supporting_artifact,status
+P2-PRE-01,Audited registry contains 249 primaries including 169 Vietnam events,P2_A32C_SUMMARY.json,SUPPORTED
+P2-PRE-02,A3.2c MAIN contains 232 events and STRICT contains 60,P2_A32C_MAIN_TECHNICAL_COHORT.csv; P2_A32C_STRICT_EVIDENCE_SENSITIVITY_COHORT.csv,SUPPORTED
+P2-PRE-03,Vietnam MAIN contains 156 of 169 audited events,P2_A32C_VN_PRICE_ELIGIBILITY.csv,SUPPORTED
+P2-PRE-04,Census remains 995/1488 with joint gap 254,P2_A32C_SUMMARY.json,SUPPORTED
+P2-PRE-05,Recovery restart remains false and no outcomes were computed,P2_A32C_READINESS_GATES.json; manifest.json,SUPPORTED
+P2-X-01,"MDD, recovery, KM, RMST, relapse, market comparison, Cox and AFT results",ABSENT_BY_DESIGN,RESERVED_NOT_COMPUTED

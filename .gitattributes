@@ -1,0 +1,20 @@
+# Byte-exact storage.
+#
+# Every SHA-256 in this repository certifies the bytes on disk. Git line-ending
+# normalization rewrites them at clone time and invalidates every recorded hash.
+# Text conversion is therefore disabled for all content.
+* -text
+
+*.parquet  binary
+*.xlsx     binary
+*.pdf      binary
+*.png      binary
+*.jpg      binary
+*.zip      binary
+*.dll      binary
+*.pyd      binary
+
+# Git LFS: NOT used. Largest file after exclusion is 36.9 MB (P2_A32_PRIMARY_SHOCK_REGISTRY.csv)
+# and the tree is ~1.06 GB; plain Git clones without an extra fetch step. These patterns are
+# declared so a future large permitted binary is routed deliberately.
+# *.zip  filter=lfs diff=lfs merge=lfs -text

@@ -1,0 +1,26 @@
+{
+  "at_utc": "2026-11-02T14:04:26.699751+00:00",
+  "python": "3.13.5 (tags/v3.13.5:6cb20a2, Jun 11 2025, 16:15:46) [MSC v.1943 64 bit (AMD64)]",
+  "executable": "C:\\Python\\python.exe",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "packages": {
+    "pandas": "3.0.1",
+    "numpy": "2.2.6",
+    "scipy": "1.16.1",
+    "pytest": "9.0.2",
+    "pypdf": "6.14.2",
+    "Pillow": "11.3.0",
+    "requests": "2.32.4",
+    "beautifulsoup4": "4.13.5",
+    "openpyxl": "3.1.5",
+    "pypdfium2": "5.14.0",
+    "pyarrow": "23.0.1"
+  },
+  "arrow_module": "K:\\VSEF NEW PAPER\\paper_outputs\\PAKDD2027_HUMAN_LABEL_INTEGRATION_20261102T094734\\vendor313\\pyarrow\\__init__.py",
+  "vendor_paths": [
+    "K:\\VSEF NEW PAPER\\paper_outputs\\PAKDD2027_ACTIVE_REMEDIATION_20261102T062437Z\\vendor",
+    "K:\\VSEF NEW PAPER\\paper_outputs\\PAKDD2027_HUMAN_LABEL_INTEGRATION_20261102T094734\\vendor313"
+  ],
+  "network_capture_environment_receipt": "evidence/acquisition/REQUESTS.jsonl; network commands executed via reviewed host environment",
+  "import_order_fix": "Task-local vendor paths must precede pandas import so pandas sees the actual supported pyarrow version; no library safety patch was disabled."
+}

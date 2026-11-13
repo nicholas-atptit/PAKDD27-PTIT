@@ -1,0 +1,1 @@
+evidence_id,manual_event_id,market,security_id,ticker,event_date,event_timestamp,headline_or_description,event_category,source,source_url_or_identifier,human_label,cluster_role,permitted_extraction

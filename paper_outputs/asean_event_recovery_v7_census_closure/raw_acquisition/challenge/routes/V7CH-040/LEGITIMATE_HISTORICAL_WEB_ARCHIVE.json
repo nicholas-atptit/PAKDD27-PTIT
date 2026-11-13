@@ -1,0 +1,80 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:45:07.152021+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-040",
+  "final_url": "https://www.bing.com/search?format=rss&q=site%3Aweb.archive.org+%22%22+%223034%22+2024",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "site:web.archive.org \"\" \"3034\" 2024",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-040/LEGITIMATE_HISTORICAL_WEB_ARCHIVE.xml",
+  "response_bytes": 6373,
+  "response_sha256": "9384d86aef51e2d4d9ffe76975b91ab0c2a736ebd3c7d7a32c699ca8dfd01e05",
+  "result_count": 10,
+  "results": [
+    {
+      "description": "Google One es una suscripci\u00f3n que te ofrece m\u00e1s espacio de almacenamiento compartido entre Google Drive, Gmail y Google Fotos para tu cuenta (). Cuando te suscribes a Google One, tu espacio de almacenamiento total aumenta en funci\u00f3n del plan que elijas.",
+      "published_at": "Th 6, 21 thg 8 2026 11:27:00 GMT",
+      "title": "Gestionar tu almacenamiento en Drive, Gmail y Fotos - Google Help",
+      "url": "https://support.google.com/drive/answer/6374270?hl=es"
+    },
+    {
+      "description": "Share photos & videos in a conversation On your computer, open photos.google.com. Sign in to your Google Account. Place your cursor over a photo or video, and click Select . Click Share . Under \"Send in Google Photos,\" select people to share with. To share with one person, click their name. To find someone specific, click Search . Enter their name, phone number, or email address. To share with ...",
+      "published_at": "Th 6, 21 thg 8 2026 09:18:00 GMT",
+      "title": "Share photos & videos - Computer - Google Photos Help",
+      "url": "https://support.google.com/photos/answer/6131416?hl=en&co=GENIE.Platform%3DDesktop"
+    },
+    {
+      "description": "Google Drive Google Drive\u662f\u57282012\u5e744\u6708\u63a8\u51fa\u7684\u4e91\u5b58\u50a8\u670d\u52a1\uff0c\u5f53\u524d\u63d0\u4f9b15GB\u514d\u8d39\u7a7a\u95f4\uff0c\u53ef\u4e0eGmail\u548cGoogle Photos\u6574\u5408\u3002 https://drive.google.com \u67e5\u770b\u5168\u90e8\u5185\u5bb9 \u5173\u6ce8\u8bdd\u9898 \u7ba1\u7406 \u5206\u4eab",
+      "published_at": "Th 6, 21 thg 8 2026 14:33:00 GMT",
+      "title": "Google Drive - \u77e5\u4e4e",
+      "url": "https://www.zhihu.com/topic/19678761/hot"
+    },
+    {
+      "description": "Google Drive\u767b\u5f55\u65f6\u9047\u5230\u95ee\u9898\uff0c\u600e\u4e48\u89e3\u51b3\uff1f Google Drive \u5728mac\u4e0a\u65e0\u6cd5\u4f7f\u7528\uff0c\u663e\u793a\u201c\u767b\u5f55\u65f6\u9047\u5230\u95ee\u9898\uff0c\u8bf7\u7a0d\u540e\u91cd\u8bd5\u201d \u4ece\u8868\u73b0\u6765\u770b\uff0c\u4e0d\u662fQ\u7684\u95ee\u9898\uff0c\u56e0\u4e3a\u8f93\u5165\u7528\u6237\u540e\u80fd\u6458\u53d6Google\u7684\u7528\u6237\u5934\u50cf\u2026 \u663e\u793a\u5168\u90e8 \u5173\u6ce8\u8005 32 \u88ab\u6d4f\u89c8",
+      "published_at": "Th 5, 20 thg 8 2026 08:15:00 GMT",
+      "title": "Google Drive\u767b\u5f55\u65f6\u9047\u5230\u95ee\u9898\uff0c\u600e\u4e48\u89e3\u51b3\uff1f - \u77e5\u4e4e",
+      "url": "https://www.zhihu.com/question/62318694"
+    },
+    {
+      "description": "How to use Google Drive Want advanced Google Workspace features for your business? Try Google Workspace today! Google Drive helps you keep all your files together. You can upload and share your files from any device, create new files, keep them organized, edit easily, and share them with others.",
+      "published_at": "Th 6, 21 thg 8 2026 16:27:00 GMT",
+      "title": "How to use Google Drive",
+      "url": "https://support.google.com/drive/answer/2424384?hl=en&co=GENIE.Platform%3DDesktop"
+    },
+    {
+      "description": "\ub370\uc2a4\ud06c\ud1b1\uc6a9 Drive\ub97c \uc0ac\uc6a9\ud558\uc5ec \ucef4\ud4e8\ud130\uc5d0\uc11c Google Drive\uc5d0 \uc788\ub294 \ud30c\uc77c\uc744 \ucc3e\uace0 \uc5f4 \uc218 \uc788\uc2b5\ub2c8\ub2e4. \ub370\uc2a4\ud06c\ud1b1\uc6a9 Drive\ub97c \uc0ac\uc6a9\ud558\uc5ec \ud074\ub77c\uc6b0\ub4dc\uc640 \ucef4\ud4e8\ud130\uc5d0 \uc788\ub294 \ud30c\uc77c\uc744 \uacc4\uc18d \ub3d9\uae30\ud654\ud560 \uc218 \uc788\uc2b5\ub2c8\ub2e4. \ub3d9\uae30\ud654\ub294 \ud074\ub77c\uc6b0\ub4dc\uc5d0 \uc788\ub294 \ud30c\uc77c\uc744 \ub2e4\uc6b4\ub85c\ub4dc\ud558\uace0 \ucef4\ud4e8\ud130",
+      "published_at": "CN, 23 thg 8 2026 16:32:00 GMT",
+      "title": "\ub370\uc2a4\ud06c\ud1b1\uc6a9 Drive \uc124\uce58\ud558\uae30 - Google Workspace \ud559\uc2b5 \uc13c\ud130",
+      "url": "https://support.google.com/a/users/answer/13022292?hl=ko"
+    },
+    {
+      "description": "A work or school account they use for Google products like Gmail, Drive, Docs, Sheets, or Slides. If the person doesn\u2019t have a Google Account, they\u2019ll need to sign up for one before you can share the file.",
+      "published_at": "Th 6, 21 thg 8 2026 07:38:00 GMT",
+      "title": "Share files with non-Google Accounts - Google Drive Help",
+      "url": "https://support.google.com/drive/answer/6033939?hl=en"
+    },
+    {
+      "description": "Premiers pas avec Drive Installer Drive pour ordinateur Avec Drive pour ordinateur, vous pouvez rechercher vos fichiers et les ouvrir depuis Google Drive sur votre ordinateur. Vous pouvez utiliser Drive pour ordinateur afin que vos fichiers restent synchronis\u00e9s entre le cloud et votre ordinateur.",
+      "published_at": "Th 7, 22 thg 8 2026 01:17:00 GMT",
+      "title": "Installer Drive pour ordinateur - Google Help",
+      "url": "https://support.google.com/a/users/answer/13022292?hl=fr"
+    },
+    {
+      "description": "Met Drive voor desktop kunt u uw bestanden in Google Drive zoeken en openen op uw computer. U kunt Drive voor desktop gebruiken om uw bestanden in de cloud en op uw computer gesynchroniseerd te houden. Synchronisatie is het proces waarbij bestanden uit de cloud worden gedownload en bestanden van de harde schijf van je computer worden ge\u00fcpload.",
+      "published_at": "CN, 23 thg 8 2026 19:38:00 GMT",
+      "title": "Drive voor desktop installeren - Google Workspace-informatiecentrum",
+      "url": "https://support.google.com/a/users/answer/13022292?hl=nl"
+    },
+    {
+      "description": "Instalacja na komputerze aplikacji Dysk na komputer powoduje utworzenie dysku (w sekcji M\u00f3j komputer) lub lokalizacji o nazwie Dysk Google (w Finderze). Tutaj pojawi\u0105 si\u0119 wszystkie Twoje pliki z Dysku.",
+      "published_at": "Th 7, 22 thg 8 2026 01:24:00 GMT",
+      "title": "Instalowanie Dysku na komputer - Centrum edukacji Google Workspace",
+      "url": "https://support.google.com/a/users/answer/13022292?hl=pl"
+    }
+  ],
+  "route": "LEGITIMATE_HISTORICAL_WEB_ARCHIVE",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

@@ -1,0 +1,25 @@
+schema: ASEAN_EVENT_RECOVERY_V8_CENSUS_POLICY_1.0
+frozen_on: "2026-08-24"
+frozen_before_v8_acquisition: true
+markets: [Indonesia, Malaysia, Thailand, Vietnam]
+strict_security_count: 248
+years: [2021, 2022, 2023, 2024, 2025, 2026]
+expected_cells: 1488
+window_narrowing_permitted: false
+security_narrowing_permitted: false
+terminal_states: [COMPLETE_WITH_EVENTS, COMPLETE_NO_EVENT]
+true:
+  terminal_cells: 1488
+  each_market_terminal_share: 1.0
+  unresolved_candidate_primary_cells: 0
+  blocking_market_year_concentrations: 0
+warning:
+  minimum_overall_terminal_share: 0.98
+  minimum_each_market_terminal_share: 0.98
+  unresolved_candidate_primary_cells: 0
+  blocking_market_year_concentrations: 0
+  all_markets_retained: true
+  vietnam_retained: true
+temporal_selection_warning_market_year_gap_from_median: 0.10
+failed_access_can_prove_complete_no_event: false
+

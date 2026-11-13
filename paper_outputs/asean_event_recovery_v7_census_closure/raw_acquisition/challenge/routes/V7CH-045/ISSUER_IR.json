@@ -1,0 +1,80 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:45:07.583298+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-045",
+  "final_url": "https://www.bing.com/search?format=rss&q=%22%22+%227106%22+2025+investor+relations+announcement",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "\"\" \"7106\" 2025 investor relations announcement",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-045/ISSUER_IR.xml",
+  "response_bytes": 5623,
+  "response_sha256": "591bb25e828c37008e1e2ad3df7f0ee521b626fed533be7913c7ffba04f0a7aa",
+  "result_count": 10,
+  "results": [
+    {
+      "description": "This service does not require an appointment. Consider calling ahead to check service availability and wait times. Bulk billing available with conditions, fees may apply. * Details may vary. Please call the service before visiting to double check details.",
+      "published_at": "CN, 23 thg 8 2026 23:49:00 GMT",
+      "title": "Chemist Warehouse Bendigo - healthdirect",
+      "url": "https://www.healthdirect.gov.au/australian-health-services/healthcare-service/bendigo-3550-vic/chemist-warehouse-bendigo/pharmacy/46677485-bcb8-30e9-1a23-78261d3229cb"
+    },
+    {
+      "description": "Find a Chemist Warehouse near you. Use our store locator to easily discover the closest locations and start shopping today!",
+      "published_at": "Th 2, 24 thg 8 2026 00:25:00 GMT",
+      "title": "Store Locator - Chemist Warehouse",
+      "url": "https://www.chemistwarehouse.com.au/store-locator"
+    },
+    {
+      "description": "Chemist Warehouse Pharmacy location at 43 MITCHELL STREET, BENDIGO, VICTORIA with address, opening hours, phone number, directions, and more with an interactive map and up-to-date information.",
+      "published_at": "Th 4, 19 thg 8 2026 10:10:00 GMT",
+      "title": "Chemist Warehouse Pharmacy location in Bendigo | 43 Mitchell Street",
+      "url": "https://chemistwarehouse.pharmacylocationmaps.com/en/location/26714-chemist-warehouse-43-mitchell-street"
+    },
+    {
+      "description": "Australia\u2019s largest pharmacy retailer Chemist Warehouse offers low prices on fragrances, prescriptions, vitamins, beauty, baby care, and more.",
+      "published_at": "CN, 23 thg 8 2026 08:18:00 GMT",
+      "title": "Chemist Warehouse | Australia's Largest Pharmacy Retailer",
+      "url": "https://www.chemistwarehouse.com.au/"
+    },
+    {
+      "description": "Contact information, map and directions, contact form, opening hours, services, ratings, photos, videos and announcements from Chemist Warehouse, Pharmacy / Drugstore, 43 Mitchell Street, Bendigo.",
+      "published_at": "Th 3, 18 thg 8 2026 15:12:00 GMT",
+      "title": "Chemist Warehouse, 43 Mitchell Street, Bendigo (2026)",
+      "url": "https://www.findglocal.com/AU/Bendigo/191702981704565/Chemist-Warehouse"
+    },
+    {
+      "description": "Chemist Warehouse Bendigo is a pharmacy located in Bendigo, VIC, offering prescription dispensing, over-the-counter medicines and pharmacist advice. Services shown are typical for Australian pharmacies and may vary. Contact Chemist Warehouse Bendigo to confirm the services you need before visiting. Aggregate rating sourced from Google.",
+      "published_at": "CN, 23 thg 8 2026 05:26:00 GMT",
+      "title": "Chemist Warehouse Bendigo | Bendigo, VIC",
+      "url": "https://pharmacyfinder.com.au/pharmacies/vic/chemist-warehouse-bendigo-bendigo-vic"
+    },
+    {
+      "description": "Read the specifics on this page for Chemist Warehouse Bendigo, VIC, including the hours of business, directions, telephone info and more.",
+      "published_at": "Th 2, 24 thg 8 2026 00:25:00 GMT",
+      "title": "Chemist Warehouse - Bendigo, VIC - Opening Hours & Catalogue",
+      "url": "https://www.openinghoursau.com/chemist-warehouse-bendigo-vic"
+    },
+    {
+      "description": "Find opening hours, contact details, driving directions, and customer reviews for Chemist Warehouse Bendigo in Bendigo, Victoria 3550.",
+      "published_at": "Th 2, 24 thg 8 2026 02:48:00 GMT",
+      "title": "Chemist Warehouse Bendigo \u2014 43 Mitchell Street, Bendigo, Victoria 3550 ...",
+      "url": "https://bendigo-vic.aussiestoresonline.com/chemist-warehouse-bendigo/"
+    },
+    {
+      "description": "Chemist Warehouse on Bendigo, VIC is open today 8am - 8pm. Full weekly hours, address, phone number and directions.",
+      "published_at": "CN, 23 thg 8 2026 17:29:00 GMT",
+      "title": "Chemist Warehouse in Bendigo, VIC - Localmint",
+      "url": "https://www.localmint.com/au/chemist-warehouse-bendigo-hours-390439"
+    },
+    {
+      "description": "Find local Chemist Warehouse Pharmacy locations in Bendigo, Victoria with addresses, opening hours, phone numbers, directions, and more using our interactive map and up-to-date information.",
+      "published_at": "Th 6, 21 thg 8 2026 03:06:00 GMT",
+      "title": "Chemist Warehouse Pharmacy Locations in Bendigo",
+      "url": "https://chemistwarehouse.pharmacylocationmaps.com/en/aus/victoria/bendigo"
+    }
+  ],
+  "route": "ISSUER_IR",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

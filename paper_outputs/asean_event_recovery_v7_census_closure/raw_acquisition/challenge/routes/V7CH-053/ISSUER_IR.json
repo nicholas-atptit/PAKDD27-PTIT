@@ -1,0 +1,80 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:45:10.762310+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-053",
+  "final_url": "https://www.bing.com/search?format=rss&q=%22%22+%22DELTA%22+2022+investor+relations+announcement",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "\"\" \"DELTA\" 2022 investor relations announcement",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-053/ISSUER_IR.xml",
+  "response_bytes": 5062,
+  "response_sha256": "cb01ee3ebe21863ee3bdd81c664785a08df409427286be188464299b57162d6e",
+  "result_count": 10,
+  "results": [
+    {
+      "description": "Sex.com is an Internet domain name and web portal currently owned by Clover Holdings LTD. The domain name was the focus of one of the most publicized legal actions about ownership of domain names.",
+      "published_at": "CN, 23 thg 8 2026 18:27:00 GMT",
+      "title": "Sex.com - Wikipedia",
+      "url": "https://en.m.wikipedia.org/wiki/Sex.com"
+    },
+    {
+      "description": "Get the latest and most updated news, videos, and photo galleries about Sex",
+      "published_at": "Th 2, 15 thg 6 2026 23:59:00 GMT",
+      "title": "Sex News, Pictures, and Videos - E! Online",
+      "url": "https://www.eonline.com/news/sex"
+    },
+    {
+      "description": "Health & Sex Videos Latest Video Love Lessons From Reality TV Risky Sex Vs. Healthy Sex Protect both you and your partner through these habits. The Female Orgasm Is the G spot really a thing?",
+      "published_at": "Th 7, 13 thg 5 2023 05:37:00 GMT",
+      "title": "WebMD Health & Sex Video Library",
+      "url": "https://www.webmd.com/sex-relationships/video/default.htm"
+    },
+    {
+      "description": "If you're after something sexy on Netflix, here are the best sex movies on Netflix, including Netflix originals like Hit Man and Lady Chatterley's Lover.",
+      "published_at": "Th 2, 06 thg 7 2026 14:16:00 GMT",
+      "title": "Best sex movies on Netflix for a steamy and erotic watch",
+      "url": "https://www.digitalspy.com/movies/g44867955/best-sex-movies-netflix/"
+    },
+    {
+      "description": "New sex. Anal sex. Kinky sex. No matter what you\u2019re in the mood for, our ultimate sex positions guide helps men pull off the best moves.",
+      "published_at": "Th 6, 08 thg 5 2026 19:51:00 GMT",
+      "title": "Best Sex Positions \u2013 Hot And Fun Sex Positions To Try - Men's Health",
+      "url": "https://www.menshealth.com/sex-positions/"
+    },
+    {
+      "description": "Find Teen Sex Latest News, Videos & Pictures on Teen Sex and see latest updates, news, information from NDTV.COM. Explore more on Teen Sex.",
+      "published_at": "Th 3, 28 thg 12 2010 23:57:00 GMT",
+      "title": "Teen Sex: Latest News, Photos, Videos on Teen Sex - NDTV.COM",
+      "url": "https://www.ndtv.com/topic/teen-sex"
+    },
+    {
+      "description": "These sex positions for couples can bring something new and exciting to the bedroom, so be sure to add them to your repertoire.",
+      "published_at": "Th 5, 04 thg 5 2023 14:59:00 GMT",
+      "title": "14 Sex Positions for Couples You've Got To Try Tonight",
+      "url": "https://cafemom.com/lifestyle/sex-positions-all-married-couples-should-try"
+    },
+    {
+      "description": "Keep your sex life, well...sexy! SheKnows offers expert love and sex articles, plus ideas, tips and toy recommendations to improve your relationship.",
+      "published_at": "Th 5, 02 thg 5 2024 18:03:00 GMT",
+      "title": "Love & Sex Articles: Tips, Advice, Ideas, Toys & More - SheKnows",
+      "url": "https://www.sheknows.com/health-and-wellness/love-sex/"
+    },
+    {
+      "description": "From indie gems like Shortbus and Secretary to star-studded projects like Nymphomaniac, we've pulled together some excellent sex movies that are worth your time. The best erotic films of all time ...",
+      "published_at": "Th 2, 14 thg 8 2023 16:18:00 GMT",
+      "title": "Best sex movies that are actually sexy and erotic - Digital Spy",
+      "url": "https://www.digitalspy.com/movies/g44781941/sex-movies-erotic-films/"
+    },
+    {
+      "description": "From Oscar winners to comedy romps, these films explore the range of cinematic sexuality.",
+      "published_at": "Th 5, 29 thg 12 2022 04:14:00 GMT",
+      "title": "40 Best Sex Movies of All Time\u2014Movies with a Lot of Sex - Esquire",
+      "url": "https://www.esquire.com/entertainment/movies/g20875394/best-movies-about-sex/"
+    }
+  ],
+  "route": "ISSUER_IR",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

@@ -1,0 +1,7 @@
+# Corporate-action and price-integrity audit
+
+The V6 permitted panel uses documented Yahoo adjusted prices in Indonesia, Malaysia, and Thailand and vendor-normalized VCI closes in Vietnam, independently checked by stable price ratios and large-jump audits. All current panel rows carry `corporate_action_adjusted=TRUE`, and seven current MAIN events have a recorded corporate action within three calendar days. The current technical predicate therefore admits them under the frozen price policy.
+
+That flag does not prove shareholder-total-return equivalence for every event family. In particular, 95/169 audited Vietnam events and 95/156 Vietnam MAIN events are rights offerings. The VCI source is described as corporate-action-normalized price, not shareholder total return, and the repository contains no event-specific entitlement-value reconstruction for those 95 events. Mechanical ex-rights discontinuity therefore remains a documented external price-semantics limitation. MAIN is not changed after seeing outcomes (none exist); the prespecified `RIGHTS_OFFERING_EXCLUDED` and event-family-stratified sensitivities remain mandatory after authorization.
+
+Other family risks include split/reverse-split scaling, stock-dividend adjustments, merger or ticker succession, delisting terminal prices, suspension-related stale observations, and capital-reduction mechanics. Unavailable price series fail closed. No outcome is computed in this audit.

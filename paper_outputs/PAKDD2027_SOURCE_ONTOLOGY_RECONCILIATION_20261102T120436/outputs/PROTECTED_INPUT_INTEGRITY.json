@@ -1,0 +1,16 @@
+{
+  "verified_at_utc": "2026-11-02T06:11:01.583264+00:00",
+  "prior_release": {
+    "checked": 1853,
+    "missing": [],
+    "changed": [],
+    "pass": true
+  },
+  "original_source_inputs_checked": 54,
+  "original_source_input_errors": [],
+  "frozen_policy_exact_byte_matches": {
+    "md": true,
+    "yaml": true
+  },
+  "status": "PASS"
+}

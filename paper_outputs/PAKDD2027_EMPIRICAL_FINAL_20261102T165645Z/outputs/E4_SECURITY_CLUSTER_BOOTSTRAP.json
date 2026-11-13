@@ -1,0 +1,107 @@
+[
+  {
+    "condition": "E4_SOURCE_SUPPORTED_REMEDIATION",
+    "reps": 2000,
+    "seed": 2026110205,
+    "horizon": 100,
+    "rec_ci": [
+      1.0,
+      1.0
+    ],
+    "rec_draws_not_identified": 1247,
+    "mrl_median_ci": [
+      -0.21036451471234074,
+      -0.05711318795430942
+    ]
+  },
+  {
+    "condition": "E4_STRICT_SOURCE_CONFIRMED",
+    "reps": 2000,
+    "seed": 2026110205,
+    "horizon": 100,
+    "rec_ci": [
+      1.0,
+      1.0
+    ],
+    "rec_draws_not_identified": 0,
+    "mrl_median_ci": [
+      -0.5621158446196455,
+      -0.44565218761754477
+    ]
+  },
+  {
+    "condition": "E4_UNRESOLVED_SENSITIVITY_EXCLUDE_UNRESOLVED",
+    "reps": 2000,
+    "seed": 2026110205,
+    "horizon": 100,
+    "rec_ci": [
+      1.0,
+      1.0
+    ],
+    "rec_draws_not_identified": 0,
+    "mrl_median_ci": [
+      -0.44565218761754477,
+      -0.05034270498428395
+    ]
+  },
+  {
+    "condition": "E4_UNRESOLVED_SENSITIVITY_INCLUDE_POSSIBLE",
+    "reps": 2000,
+    "seed": 2026110205,
+    "horizon": 100,
+    "rec_ci": [
+      1.0,
+      1.0
+    ],
+    "rec_draws_not_identified": 1252,
+    "mrl_median_ci": [
+      -0.21036451471234074,
+      -0.07655502392344504
+    ]
+  },
+  {
+    "condition": "E4_UNRESOLVED_SENSITIVITY_COMPLETION_ONLY",
+    "reps": 2000,
+    "seed": 2026110205,
+    "horizon": 100,
+    "rec_ci": [
+      0.7857142857142857,
+      1.0
+    ],
+    "rec_draws_not_identified": 168,
+    "mrl_median_ci": [
+      -0.23666666540068648,
+      -0.08950891526626509
+    ]
+  },
+  {
+    "condition": "E4_UNRESOLVED_SENSITIVITY_BROAD_LITIGATION_PROCESS",
+    "reps": 2000,
+    "seed": 2026110205,
+    "horizon": 100,
+    "rec_ci": [
+      1.0,
+      1.0
+    ],
+    "rec_draws_not_identified": 1238,
+    "mrl_median_ci": [
+      -0.23666666540068648,
+      -0.06897966843178194
+    ]
+  },
+  {
+    "condition": "E4_UNRESOLVED_SENSITIVITY_SEQUENTIAL_SAME_SESSION",
+    "reps": 2000,
+    "seed": 2026110205,
+    "horizon": 100,
+    "rec_ci": [
+      1.0,
+      1.0
+    ],
+    "rec_draws_not_identified": 1297,
+    "mrl_median_ci": [
+      -0.2235155900565136,
+      -0.057028556917184565
+    ]
+  }
+]

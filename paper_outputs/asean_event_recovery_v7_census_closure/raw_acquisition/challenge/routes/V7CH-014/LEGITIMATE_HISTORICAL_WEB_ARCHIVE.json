@@ -1,0 +1,80 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:44:56.345987+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-014",
+  "final_url": "https://www.bing.com/search?format=rss&q=site%3Aweb.archive.org+%22%22+%22TOWR%22+2025",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "site:web.archive.org \"\" \"TOWR\" 2025",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-014/LEGITIMATE_HISTORICAL_WEB_ARCHIVE.xml",
+  "response_bytes": 5499,
+  "response_sha256": "ded808768665369209d9d200435afa1ec50f50a1e0c9e44e5c9596b3f961cac8",
+  "result_count": 10,
+  "results": [
+    {
+      "description": "Enter the ultimate ape fighting arena where gorillas, chimps, and mighty apes clash for survival. Fight, smash, and dominate your rivals in action-packed battles.",
+      "published_at": "Th 7, 22 thg 8 2026 07:08:00 GMT",
+      "title": "Rise of Apes Fighting Game - Apps on Google Play",
+      "url": "https://play.google.com/store/apps/details?id=com.playcraft.ape.evolution&hl=en-US"
+    },
+    {
+      "description": "Apes Fighting Gorilla Game is a wild fighting game where you battle rival monkeys and work your way up to King Kong status. Show off your strength by throwing opponents down and grabbing bananas to boost your power.",
+      "published_at": "Th 2, 24 thg 8 2026 04:14:00 GMT",
+      "title": "Apes Fighting Gorilla Game \ufe0f Play on CrazyGames",
+      "url": "https://www.crazygames.com/game/apes-fighting-gorilla-game"
+    },
+    {
+      "description": "Step into the wild and enter the ultimate ape fighting arena, where gorillas, chimps, and powerful apes clash for dominance. Fight, smash, and rule the jungle in epic battles of strength and...",
+      "published_at": "Th 7, 15 thg 8 2026 17:25:00 GMT",
+      "title": "Apes Fighting Game - Apps on Google Play",
+      "url": "https://play.google.com/store/apps/details?id=com.rise.ape.fighting.game&hl=en-US"
+    },
+    {
+      "description": "Step into the wild and enter the ultimate ape fighting arena, where gorillas, chimps, and powerful apes clash for dominance. Fight, smash, and rule the jungle in epic battles of strength and survival!",
+      "published_at": "Th 3, 04 thg 8 2026 03:04:00 GMT",
+      "title": "Apes Fighting Game APK for Android Download - APKPure.com",
+      "url": "https://apkpure.com/apes-fighting-game/com.rise.ape.fighting.game"
+    },
+    {
+      "description": "Apes Fighting Gorilla Game 4.7 APK download for Android. A place where only the strongest survive.",
+      "published_at": "Th 7, 22 thg 8 2026 09:17:00 GMT",
+      "title": "Apes Fighting Gorilla Game APK for Android Download",
+      "url": "https://apkpure.com/apes-fighting-gorilla-game/com.ngv.clash.of.apes"
+    },
+    {
+      "description": "Ape Chase offers challenging chimpanzee fights. 2. Compare who eats the most bananas and who has the highest level. 3. Defeat your opponent and eat his bananas, and you'll level up faster! So, how long could you stay?",
+      "published_at": "Th 7, 22 thg 8 2026 15:22:00 GMT",
+      "title": "Apes Fighting Gorilla Game - TopGames.Com",
+      "url": "https://www.topgames.com/Apes-Fighting-Gorilla-Game"
+    },
+    {
+      "description": "Apes Fighting Gorilla Game is a thrilling fighting game that throws you into the wild world of rival monkeys battling for supremacy. Dive into a gripping journey where you fight to rise through the ranks, aiming to achieve ultimate King Kong status.",
+      "published_at": "CN, 23 thg 8 2026 09:15:00 GMT",
+      "title": "Apes Fighting Gorilla Game \ufe0f Play on KizGame",
+      "url": "https://www.kizgame.com/en/game/apes-fighting-gorilla-game/"
+    },
+    {
+      "description": "Engage in thrilling battles with Apes Fighting Gorilla Game, where you face off against rival monkeys in action-packed combat. Challenge your reflexes and strength as you dominate opponents and aim for victory.",
+      "published_at": "Th 7, 22 thg 8 2026 06:53:00 GMT",
+      "title": "Apes Fighting Gorilla Game for Android - Download the APK from Uptodown",
+      "url": "https://apes-fighting-gorilla-game.en.uptodown.com/android"
+    },
+    {
+      "description": "Step into the untamed jungle with the Apes Fighting Gorilla Game \u2014 a high-energy, 3D action fighting game where raw primate power meets strategic combat.",
+      "published_at": "Th 5, 20 thg 8 2026 23:59:00 GMT",
+      "title": "Apes Fighting Gorilla Game \u2013 Play Free Online Now!",
+      "url": "https://free-aigames.com/game/apes-fighting-gorilla-game"
+    },
+    {
+      "description": "Step into the wild and enter the ultimate ape fighting arena, where gorillas, chimps, and powerful apes clash for dominance. Fight, smash, and rule the jungle in epic battles of strength and survival.",
+      "published_at": "Th 7, 06 thg 6 2026 06:59:00 GMT",
+      "title": "Apes Fighting Game - App Store",
+      "url": "https://apps.apple.com/us/app/apes-fighting-game/id6762364068"
+    }
+  ],
+  "route": "LEGITIMATE_HISTORICAL_WEB_ARCHIVE",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

@@ -1,0 +1,20 @@
+allowed_gate_values:
+- 'TRUE'
+- PASS_WITH_WARNINGS
+- 'FALSE'
+semantic_readiness_passes_when:
+- canonical classification deterministic
+- no price outcome entered classification
+- clustering QA passed
+- strict A1 individual-vote reconstruction available
+- multi-agent agreement transparently reported
+- semantic limitations disclosed
+human_reviewers_required_as_restart_condition: false
+human_reviewers_may_be_fabricated: false
+reviewers_are_ai_model_passes_not_humans: true
+approved_methods_wording: The primary shock taxonomy follows the prespecified deterministic
+  PIT classification. A separately configured four-agent blinded semantic review is
+  retained as a stricter sensitivity analysis, with aggregation reconstructed from
+  individual votes.
+current_canonical_semantic_ready: PASS_WITH_WARNINGS
+current_strict_a1_robustness_ready: 'TRUE'

@@ -1,0 +1,80 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:44:55.229134+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-013",
+  "final_url": "https://www.bing.com/search?format=rss&q=site%3Aojk.go.id+%22Perusahaan+Gas+Negara+Tbk.%22+OR+%22PGAS%22+2025",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "site:ojk.go.id \"Perusahaan Gas Negara Tbk.\" OR \"PGAS\" 2025",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-013/REGULATOR_ARCHIVE.xml",
+  "response_bytes": 6059,
+  "response_sha256": "51c61dfa3e36f95a4d87587a1127bf37aa63871ab9b9ee40e284c6344cd1bf62",
+  "result_count": 10,
+  "results": [
+    {
+      "description": "Right-click the Start button (lower-left corner) and select Apps and Features on the pop-up menu. Select the Microsoft 365 or Office product you want to repair and select Modify. This will repair the entire Office suite even if it's just one application you want to repair such as Word or Excel.",
+      "published_at": "CN, 23 thg 8 2026 08:18:00 GMT",
+      "title": "Repair an Office application | Microsoft Support",
+      "url": "https://support.microsoft.com/en-us/office/lifecycle/repair-an-office-application"
+    },
+    {
+      "description": "In cases like this, the quickest and most reliable fix is to run an Online Repair, as it performs a deeper reset than the basic \u201cRepair Now\u201d option. You can follow the full step-by-step guidance here: Repair an Office application - Microsoft Support (choose Online repair).",
+      "published_at": "Th 6, 21 thg 8 2026 04:17:00 GMT",
+      "title": "how to fix word repair now - Microsoft Q&A",
+      "url": "https://learn.microsoft.com/en-us/answers/questions/5813776/how-to-fix-word-repair-now"
+    },
+    {
+      "description": "Use the Microsoft 365 setup troubleshooter to install Microsoft 365, Office 2021, Office 2019, or Office 2016 on your Windows PC. Select the button below to start the setup troubleshooter.",
+      "published_at": "CN, 23 thg 8 2026 16:03:00 GMT",
+      "title": "Microsoft 365 troubleshooters | Microsoft Support",
+      "url": "https://support.microsoft.com/en-US/support/get-help/microsoft-365-troubleshooters"
+    },
+    {
+      "description": "To perform a full Online Repair of Microsoft 365/Office to reinstall the apps and fix issues affecting Word, use the steps for the version of Windows in use.",
+      "published_at": "CN, 23 thg 8 2026 19:10:00 GMT",
+      "title": "repair an office application - Microsoft Q&A",
+      "url": "https://learn.microsoft.com/en-us/answers/questions/5813031/repair-an-office-application"
+    },
+    {
+      "description": "If Microsoft 365 applications such as Word, Excel, or Outlook are slow, crashing, not opening, or not functioning properly, you can often resolve the issue by running a Quick Repair or Online Repair.",
+      "published_at": "CN, 23 thg 8 2026 18:55:00 GMT",
+      "title": "Run a Microsoft 365 Quick or Online Repair | Louisville Geek",
+      "url": "https://help.louisvillegeek.com/guide/how-to-run-a-microsoft-365-quick-or-online-repair/"
+    },
+    {
+      "description": "Recovery Toolbox for Word can repair Word document even if Microsoft Word unable to open (.doc) or (.docx) file. Recovery Toolbox for Word reads all versions of MS Word documents and repairs Word files corrupted by a virus or antivirus.",
+      "published_at": "CN, 23 thg 8 2026 11:03:00 GMT",
+      "title": "Microsoft Word Repair Tool - Recovery Toolbox",
+      "url": "https://word.recoverytoolbox.com/repair-word/"
+    },
+    {
+      "description": "In this video guide I will shows How to Properly Repair & Fix All Problem of Any Microsoft Office & Microsoft 365.",
+      "published_at": "CN, 23 thg 8 2026 07:57:00 GMT",
+      "title": "How to Properly Repair & Fix All Problem of Any Microsoft Office ...",
+      "url": "https://www.youtube.com/watch?v=q0tvvh3-kVw"
+    },
+    {
+      "description": "Microsoft 365's built-in repair tool fixes most Word, Excel, and Outlook problems in minutes. Learn to use Quick Repair and Online Repair on Windows 10 and 11.",
+      "published_at": "Th 7, 22 thg 8 2026 21:41:00 GMT",
+      "title": "How to Repair Microsoft 365 (Office) on Windows 10 and 11",
+      "url": "https://helpdeskgeek.com/repair-microsoft-365-office-windows-10-11/"
+    },
+    {
+      "description": "However, with the all new Windows 11 that comes with a lot of new new Settings and changes in features, it has been challenging for the users to find the way to fix the issue. In this post, we will show you how to repair Microsoft 365 on your Windows 11 PC. How to Repair Office 365 on Windows 11",
+      "published_at": "CN, 23 thg 8 2026 14:59:00 GMT",
+      "title": "How To Repair Microsoft Office 365 On Windows 11 - The Geek Page",
+      "url": "https://thegeekpage.com/repair-microsoft-office/"
+    },
+    {
+      "description": "Have you experienced a sudden glitch on your system where the screen froze while working on Excel, Word, or any other Microsoft programs? For this, you may need to repair Microsoft Office issues instantly. With our Microsoft Office repair tool, we are sure you will fetch accurate results in one go. Follow the details to repair ...",
+      "published_at": "Th 2, 24 thg 8 2026 03:23:00 GMT",
+      "title": "Microsoft Office Repair Tool: How to Repair Microsoft Word [100% Free]",
+      "url": "https://www.easeus.com/file-recovery/microsoft-repair-tool.html"
+    }
+  ],
+  "route": "REGULATOR_ARCHIVE",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

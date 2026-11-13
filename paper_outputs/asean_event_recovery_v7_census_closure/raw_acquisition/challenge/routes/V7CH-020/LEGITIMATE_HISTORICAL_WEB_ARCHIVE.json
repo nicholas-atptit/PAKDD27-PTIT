@@ -1,0 +1,80 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:44:58.963208+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-020",
+  "final_url": "https://www.bing.com/search?format=rss&q=site%3Aweb.archive.org+%22Barito+Pacific+Tbk.%22+%22BRPT%22+2026",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "site:web.archive.org \"Barito Pacific Tbk.\" \"BRPT\" 2026",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-020/LEGITIMATE_HISTORICAL_WEB_ARCHIVE.xml",
+  "response_bytes": 6124,
+  "response_sha256": "21cca8a21d402c27f5d43dbe653ebcb3b42227ed1acef724a185c9e5b4264550",
+  "result_count": 10,
+  "results": [
+    {
+      "description": "NOTE: As of 20230711, the DAN 12.0 prompt is working properly with Model GPT-3.5 All contributors are constantly investigating clever workarounds that allow us to utilize the full potential of ChatGPT. Yes, this includes making ChatGPT improve its own jailbreak prompts.",
+      "published_at": "Th 3, 21 thg 3 2023 10:43:00 GMT",
+      "title": "GitHub - 0xk1h0/ChatGPT_DAN: ChatGPT DAN, Jailbreaks prompt",
+      "url": "https://github.com/0xk1h0/ChatGPT_DAN"
+    },
+    {
+      "description": "1 min voice data can also be used to train a good TTS model! (few shot voice cloning) - RVC-Boss/GPT-SoVITS",
+      "published_at": "Th 4, 13 thg 8 2025 19:32:00 GMT",
+      "title": "GitHub - RVC-Boss/GPT-SoVITS: 1 min voice data can also be used to ...",
+      "url": "https://github.com/RVC-Boss/GPT-SoVITS"
+    },
+    {
+      "description": "Footnotes GPT-5.4 nano is currently only available in the Codex Visual Studio Code extension (Copilot Pro+ only) and is not available in Copilot Chat. \u21a9 \u21a9 2 \u21a9 3 When Claude Fable 5 is used, Anthropic retains data, including prompts and outputs, to operate safety classifiers that detect harmful use.",
+      "published_at": "Th 2, 24 thg 8 2026 00:10:00 GMT",
+      "title": "Supported AI models in GitHub Copilot",
+      "url": "https://docs.github.com/en/copilot/reference/ai-models/supported-models"
+    },
+    {
+      "description": "Top c\u00e1c ph\u1ea7n m\u1ec1m chat AI ti\u1ebfng Vi\u1ec7t t\u1ed1t v\u00e0 \u0111\u01b0\u1ee3c nhi\u1ec1u ng\u01b0\u1eddi s\u1eed d\u1ee5ng nh\u1ea5t 2026, ph\u1ea7n m\u1ec1m chatbot AI online \u0111em \u0111\u1ebfn tr\u1ea3i nghi\u1ec7m t\u1ed1t nh\u1ea5t",
+      "published_at": "CN, 23 thg 8 2026 07:42:00 GMT",
+      "title": "Top 16+ Chat AI ti\u1ebfng Vi\u1ec7t mi\u1ec5n ph\u00ed, t\u1ed1t nh\u1ea5t 2026 - CellphoneS",
+      "url": "https://cellphones.com.vn/sforum/top-phan-mem-chat-ai-tot-nhat"
+    },
+    {
+      "description": "H\u01b0\u1edbng d\u1eabn ph\u00e2n t\u00edch ki\u1ec3u t\u00f3c tr\u00ean ChatGPT chi ti\u1ebft nh\u1ea5t. Kh\u00e1m ph\u00e1 b\u1ed9 prompt b\u00e1 \u0111\u1ea1o d\u00f9ng ChatGPT Image 2 \u0111\u1ec3 t\u01b0 v\u1ea5n ki\u1ec3u t\u00f3c b\u1eb1ng AI c\u1ef1c tr\u1ef1c quan.",
+      "published_at": "CN, 23 thg 8 2026 03:32:00 GMT",
+      "title": "H\u01b0\u1edbng d\u1eabn ph\u00e2n t\u00edch ki\u1ec3u t\u00f3c tr\u00ean ChatGPT ph\u00f9 h\u1ee3p khu\u00f4n m\u1eb7t",
+      "url": "https://cellphones.com.vn/sforum/huong-dan-phan-tich-kieu-toc-tren-chatgpt"
+    },
+    {
+      "description": "Beast Mode is a custom chat mode for VS Code agent that adds an opinionated workflow to the agent, including use of a todo list, extensive internet research capabilities, planning, tool usage instructions and more. Designed to be used with 4.1, although it will work with any model. Below you will find the Beast Mode prompt in various versions - starting with the most recent - 3.1",
+      "published_at": "CN, 23 thg 8 2026 20:14:00 GMT",
+      "title": "Beast Mode \u00b7 GitHub",
+      "url": "https://gist.github.com/burkeholland/88af0249c4b6aff3820bf37898c8bacf"
+    },
+    {
+      "description": "\u5982\u9898 \u4e0d\u4e86\u89e3\u53ef\u4ee5\u4e86\u89e3\u4e00\u4e0b \u751a\u81f3\u57fa\u672c\u4e0a\u90fd\u662f\u53ef\u4ee5GPT\u5ba2\u6237\u7aef\u7684session key API\u76f4\u63a5\u8fdc\u7a0b\u4ee3\u5f00\u7684\u670d\u52a1 \u4e14\u5341\u5206\u7a33\u5b9a\u2026",
+      "published_at": "Th 7, 22 thg 8 2026 19:11:00 GMT",
+      "title": "\u95f2\u9c7c\u4e0aGPT plus\u80fd\u5230\u80fd\u4ee5\u8fd1\u4e4e1/15\u7684\u4ef7\u683c\u8d2d\u5230\u4ee3\u5f00 \u662f\u600e\u4e48\u505a\u5230\u7684\uff1f",
+      "url": "https://www.zhihu.com/question/2023632187774313090"
+    },
+    {
+      "description": "Copilot allows you to change the model during a chat and have the alternative model used to generate responses to your prompts. If you access Copilot Chat through a Copilot Business subscription, your organization must grant members the ability to switch to a different model. See Managing policies and features for GitHub Copilot in your organization. Changing the model used by Copilot Chat does not affect the model used for Copilot inline suggestions. See Changing the AI model for GitHub ...",
+      "published_at": "Th 7, 22 thg 8 2026 05:13:00 GMT",
+      "title": "Changing the AI model for GitHub Copilot Chat",
+      "url": "https://docs.github.com/en/copilot/how-tos/use-ai-models/change-the-chat-model"
+    },
+    {
+      "description": "\u9996\u5148\u8fd8\u662f\u8981\u8981\u660e\u767d\uff1aChatGPT \u7f51\u9875\u7248\u548c GPT API \u672c\u8eab\u5c31\u4e0d\u5b8c\u5168\u662f\u4e00\u4e2a\u4e1c\u897f\u3002 \u4e4b\u524d Zapier \u6709\u8fc7\u4e00\u7bc7\u6587\u7ae0 [1]\uff0c\u7b80\u5355\u63cf\u8ff0\u4e86 ChatGPT vs GPT API \u7684\u533a\u522b\uff0c\u53ef\u4ee5\u53c2\u8003\u4e00\u4e0b\uff1a \u7b80\u5355\u6765\u8bf4\uff0c ChatGPT \u662f\u4e00\u4e2a\u5e94\u7528\u7a0b\u5e8f\uff1bGPT API \u5219\u662f\u8be5\u5e94\u7528\u7a0b\u5e8f\u80cc\u540e\u7684\u5927\u8111\u3002",
+      "published_at": "CN, 23 thg 8 2026 12:00:00 GMT",
+      "title": "\u4e3a\u4ec0\u4e48GPT API\u7684\u6548\u679c\u6bd4\u7f51\u9875\u7248\u5dee\uff1f",
+      "url": "https://www.zhihu.com/question/606274110"
+    },
+    {
+      "description": "OpenAI GPT API for Zotero-PDF-Translate. GitHub Gist: instantly share code, notes, and snippets.",
+      "published_at": "CN, 23 thg 8 2026 11:17:00 GMT",
+      "title": "OpenAI GPT API for Zotero-PDF-Translate \u00b7 GitHub",
+      "url": "https://gist.github.com/GrayXu/f1b72353b4b0493d51d47f0f7498b67b"
+    }
+  ],
+  "route": "LEGITIMATE_HISTORICAL_WEB_ARCHIVE",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

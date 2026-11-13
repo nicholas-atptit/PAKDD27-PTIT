@@ -1,0 +1,14 @@
+{
+  "policy_sha256": "36891283c1229442bb6cedc1a19ea7a3e8bbbfc62e1500ed69c82c5a23e2a5b0",
+  "prespecified_horizons": [
+    20,
+    40,
+    60,
+    100
+  ],
+  "eligible_common_primary_horizons": [],
+  "largest_defensible_primary_horizon": null,
+  "primary_downstream_demonstration": "MATCHED_AND_COMMON_SUPPORT_MRL_AND_MEASUREMENT_PROPAGATION",
+  "secondary_shorter_rmst_horizon": 20,
+  "reason": "Risk-set and security-cluster support thresholds precede outcome execution; mathematical identification alone does not establish precision. No favorable recovery percentage selects the headline."
+}

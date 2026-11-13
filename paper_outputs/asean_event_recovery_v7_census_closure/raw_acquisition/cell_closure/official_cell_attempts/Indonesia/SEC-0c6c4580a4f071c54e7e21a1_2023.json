@@ -1,0 +1,1149 @@
+{
+  "access_control_bypass_used": false,
+  "acquisition_method": "OFFICIAL_IDX_CANONICAL_MIRROR_EXACT_GAP_QUERY",
+  "archive_pages_inspected": 1,
+  "attempt_timestamp": "2026-08-24T05:29:37.831277+00:00",
+  "closure_evidence": "NONTERMINAL_EXACT_GAP_ATTEMPT;NO_COMPLETE_ENUMERATION_EVIDENCE",
+  "date_range_observed_end": "2023-08-24",
+  "date_range_observed_start": "2023-01-01",
+  "final_url": "https://block.idx.id/primary/NewsAnnouncement/GetAllAnnouncement?keywords=BMRI&pageNumber=1&pageSize=1000&dateFrom=20230101&dateTo=20230824&lang=en",
+  "http_access_result": "HTTP_200",
+  "http_status": 200,
+  "market": "Indonesia",
+  "notes": "Old-window IDX response cannot establish full archive enumeration.",
+  "ontology_filter_applied": false,
+  "primary_status_after": "PARTIAL",
+  "primary_status_before": "PARTIAL",
+  "provider_declared_total": 27,
+  "records_retrieved": 27,
+  "request_error": "",
+  "request_params": {
+    "dateFrom": "20230101",
+    "dateTo": "20230824",
+    "keywords": "BMRI",
+    "lang": "en",
+    "pageNumber": 1,
+    "pageSize": 1000
+  },
+  "request_url": "https://block.idx.id/primary/NewsAnnouncement/GetAllAnnouncement",
+  "response_bytes": 72825,
+  "response_headers": {
+    "Age": "0",
+    "CF-RAY": "a2fff5e75d42dd4b-HKG",
+    "Cache-Control": "public, max-age=300",
+    "Connection": "keep-alive",
+    "Content-Encoding": "gzip",
+    "Content-Type": "application/json; charset=utf-8",
+    "Date": "Mon, 24 Aug 2026 05:29:39 GMT",
+    "Expires": "-1",
+    "Permissions-Policy": "geolocation=(), camera=(), microphone=()",
+    "Referrer-Policy": "strict-origin-when-cross-origin",
+    "Server": "cloudflare",
+    "Set-Cookie": "EGRUM_BTM=fa561988-fe56-422d-9500-7beb91dd329c#~#1.B.11||0; path=/; secure, __cf_bm=o6w78oUUrCGcKdYZH4ZPXhYd3DRUqM76ABlYbiB7BlU-1787549379.738939-1.0.1.1-MNp0juMvaEwUs_htoC3QcVouWDZeSOoowzTZRMMbiBhSmSKzxjHzsUPusGkr0lbcSnGikgRF0YJ4nBaP0wqpp4DogPZiAZMOdqtstKCpNS3vDrS7dfCa2P9t.VM0eETY; HttpOnly; SameSite=None; Secure; Path=/; Domain=idx.id; Expires=Mon, 24 Aug 2026 05:59:39 GMT",
+    "Strict-Transport-Security": "max-age=63072000; includeSubDomains; preload, max-age=31536000; includeSubDomains; preload",
+    "Transfer-Encoding": "chunked",
+    "X-Cache": "MISS",
+    "X-Cache-Hits": "0",
+    "X-Content-Type-Options": "nosniff, nosniff",
+    "X-Frame-Options": "SAMEORIGIN, SAMEORIGIN",
+    "X-Permitted-Cross-Domain-Policies": "strict-origin-when-cross-origin;",
+    "X-Served-By": "app2",
+    "X-XSS-Protection": "0",
+    "cf-cache-status": "DYNAMIC"
+  },
+  "response_json": {
+    "ItemCount": 27,
+    "Items": [
+      {
+        "AnnouncementNo": "HBK.CSC/CMA.2907/2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/6945ad8fef_3e5951b4b2.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230821_BMRI_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31382505.pdf",
+            "PDFFilename": "6945ad8fef_3e5951b4b2.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/083878b82a_acdeab4e4f.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230821_BMRI_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31382505_lamp1.pdf",
+            "PDFFilename": "083878b82a_acdeab4e4f.pdf"
+          }
+        ],
+        "Code": "BMRI                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230822185617-HBK.CSC/CMA.2907/2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31382505-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31382505-0\",\"PDFFilename\":\"083878b82a_acdeab4e4f.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/083878b82a_acdeab4e4f.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230821_BMRI_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31382505_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31382505-0\",\"PDFFilename\":\"6945ad8fef_3e5951b4b2.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/6945ad8fef_3e5951b4b2.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230821_BMRI_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31382505.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-08-22T18:56:17",
+        "Title": "Ownership Report or Any Changes in Ownership of Public Company Shares"
+      },
+      {
+        "AnnouncementNo": "HBK.CSC/CMA.2794./2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/b057d3e70a_16f77a0d4f.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230816_BMRI_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31371709.pdf",
+            "PDFFilename": "b057d3e70a_16f77a0d4f.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/1df3c980de_573471af87.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230816_BMRI_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31371709_lamp1.pdf",
+            "PDFFilename": "1df3c980de_573471af87.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/eee4b9ff89_06012a3a6b.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230816_BMRI_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31371709_lamp2.pdf",
+            "PDFFilename": "eee4b9ff89_06012a3a6b.pdf"
+          }
+        ],
+        "Code": "BMRI                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230816164023-HBK.CSC/CMA.2794./2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31371709-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31371709-0\",\"PDFFilename\":\"1df3c980de_573471af87.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/1df3c980de_573471af87.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230816_BMRI_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31371709_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31371709-0\",\"PDFFilename\":\"eee4b9ff89_06012a3a6b.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/eee4b9ff89_06012a3a6b.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230816_BMRI_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31371709_lamp2.pdf\"},{\"JMSXGroupID\":\"f-31371709-0\",\"PDFFilename\":\"b057d3e70a_16f77a0d4f.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/b057d3e70a_16f77a0d4f.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230816_BMRI_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31371709.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-08-16T16:40:23",
+        "Title": "Ownership Report or Any Changes in Ownership of Public Company Shares"
+      },
+      {
+        "AnnouncementNo": "HBK.CSC/CMA.2794/2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/459dc2e985_bc4c9e9db4.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230816_BMRI_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31371707.pdf",
+            "PDFFilename": "459dc2e985_bc4c9e9db4.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/28c154977d_dc4fb8575e.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230816_BMRI_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31371707_lamp2.pdf",
+            "PDFFilename": "28c154977d_dc4fb8575e.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/f794c94580_b8d0d94f56.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230816_BMRI_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31371707_lamp1.pdf",
+            "PDFFilename": "f794c94580_b8d0d94f56.pdf"
+          }
+        ],
+        "Code": "BMRI                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230816163456-HBK.CSC/CMA.2794/2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31371707-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31371707-0\",\"PDFFilename\":\"28c154977d_dc4fb8575e.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/28c154977d_dc4fb8575e.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230816_BMRI_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31371707_lamp2.pdf\"},{\"JMSXGroupID\":\"f-31371707-0\",\"PDFFilename\":\"f794c94580_b8d0d94f56.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/f794c94580_b8d0d94f56.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230816_BMRI_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31371707_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31371707-0\",\"PDFFilename\":\"459dc2e985_bc4c9e9db4.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/459dc2e985_bc4c9e9db4.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230816_BMRI_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31371707.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-08-16T16:34:56",
+        "Title": "Ownership Report or Any Changes in Ownership of Public Company Shares"
+      },
+      {
+        "AnnouncementNo": "HBK.CSC/CMA.2706/2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/78bfcd3afb_e03a2b1173.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230809_BMRI_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31360052.pdf",
+            "PDFFilename": "78bfcd3afb_e03a2b1173.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/85c6c2feba_70bbb22bc2.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230809_BMRI_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31360052_lamp2.pdf",
+            "PDFFilename": "85c6c2feba_70bbb22bc2.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/49dfba4c0c_9846872cdc.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230809_BMRI_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31360052_lamp1.pdf",
+            "PDFFilename": "49dfba4c0c_9846872cdc.pdf"
+          }
+        ],
+        "Code": "BMRI                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230810102546-HBK.CSC/CMA.2706/2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31360052-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31360052-0\",\"PDFFilename\":\"85c6c2feba_70bbb22bc2.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/85c6c2feba_70bbb22bc2.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230809_BMRI_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31360052_lamp2.pdf\"},{\"JMSXGroupID\":\"f-31360052-0\",\"PDFFilename\":\"49dfba4c0c_9846872cdc.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/49dfba4c0c_9846872cdc.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230809_BMRI_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31360052_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31360052-0\",\"PDFFilename\":\"78bfcd3afb_e03a2b1173.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/78bfcd3afb_e03a2b1173.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230809_BMRI_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31360052.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-08-10T10:25:46",
+        "Title": "Ownership Report or Any Changes in Ownership of Public Company Shares"
+      },
+      {
+        "AnnouncementNo": "HBK.CSC/CMA.2705/2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/de39ef8c1a_d091fb136c.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230809_BMRI_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31360049.pdf",
+            "PDFFilename": "de39ef8c1a_d091fb136c.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/3f67925639_25dd1efc85.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230809_BMRI_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31360049_lamp1.pdf",
+            "PDFFilename": "3f67925639_25dd1efc85.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/50e94824f4_fd10b35b9f.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230809_BMRI_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31360049_lamp2.pdf",
+            "PDFFilename": "50e94824f4_fd10b35b9f.pdf"
+          }
+        ],
+        "Code": "BMRI                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230809191157-HBK.CSC/CMA.2705/2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31360049-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31360049-0\",\"PDFFilename\":\"3f67925639_25dd1efc85.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/3f67925639_25dd1efc85.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230809_BMRI_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31360049_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31360049-0\",\"PDFFilename\":\"50e94824f4_fd10b35b9f.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/50e94824f4_fd10b35b9f.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230809_BMRI_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31360049_lamp2.pdf\"},{\"JMSXGroupID\":\"f-31360049-0\",\"PDFFilename\":\"de39ef8c1a_d091fb136c.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/de39ef8c1a_d091fb136c.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230809_BMRI_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31360049.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-08-09T19:11:57",
+        "Title": "Ownership Report or Any Changes in Ownership of Public Company Shares"
+      },
+      {
+        "AnnouncementNo": "HBK.CSC/CMA.2654/2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/92c4bb118c_3711e69f15.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230807_BMRI_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31358472.pdf",
+            "PDFFilename": "92c4bb118c_3711e69f15.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/20396eccba_47bd8f6823.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230807_BMRI_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31358472_lamp2.pdf",
+            "PDFFilename": "20396eccba_47bd8f6823.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/881e738e12_684105851a.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230807_BMRI_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31358472_lamp4.pdf",
+            "PDFFilename": "881e738e12_684105851a.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/29ca683744_c74ddc3689.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230807_BMRI_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31358472_lamp1.pdf",
+            "PDFFilename": "29ca683744_c74ddc3689.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/3a4f63f960_b66d66887c.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230807_BMRI_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31358472_lamp3.pdf",
+            "PDFFilename": "3a4f63f960_b66d66887c.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/b9d71f1819_8f772886ae.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230807_BMRI_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31358472_lamp5.pdf",
+            "PDFFilename": "b9d71f1819_8f772886ae.pdf"
+          }
+        ],
+        "Code": "BMRI                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230808082212-HBK.CSC/CMA.2654/2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31358472-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31358472-0\",\"PDFFilename\":\"20396eccba_47bd8f6823.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/20396eccba_47bd8f6823.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230807_BMRI_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31358472_lamp2.pdf\"},{\"JMSXGroupID\":\"f-31358472-0\",\"PDFFilename\":\"881e738e12_684105851a.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/881e738e12_684105851a.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230807_BMRI_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31358472_lamp4.pdf\"},{\"JMSXGroupID\":\"f-31358472-0\",\"PDFFilename\":\"29ca683744_c74ddc3689.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/29ca683744_c74ddc3689.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230807_BMRI_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31358472_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31358472-0\",\"PDFFilename\":\"3a4f63f960_b66d66887c.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/3a4f63f960_b66d66887c.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230807_BMRI_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31358472_lamp3.pdf\"},{\"JMSXGroupID\":\"f-31358472-0\",\"PDFFilename\":\"b9d71f1819_8f772886ae.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/b9d71f1819_8f772886ae.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230807_BMRI_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31358472_lamp5.pdf\"},{\"JMSXGroupID\":\"f-31358472-0\",\"PDFFilename\":\"92c4bb118c_3711e69f15.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/92c4bb118c_3711e69f15.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230807_BMRI_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31358472.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-08-08T08:22:12",
+        "Title": "Monthly Report of Securities Holders Registration"
+      },
+      {
+        "AnnouncementNo": "HBK.CSC/CMA.2546/2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/97155486c0_dbe8f5405b.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230731_BMRI_Laporan Informasi dan Fakta Material_31355749.pdf",
+            "PDFFilename": "97155486c0_dbe8f5405b.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/6b780cc375_61394bd4f2.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230731_BMRI_Laporan Informasi dan Fakta Material_31355749_lamp1.pdf",
+            "PDFFilename": "6b780cc375_61394bd4f2.pdf"
+          }
+        ],
+        "Code": "BMRI                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230731152538-HBK.CSC/CMA.2546/2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31355749-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31355749-0\",\"PDFFilename\":\"6b780cc375_61394bd4f2.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/6b780cc375_61394bd4f2.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230731_BMRI_Laporan Informasi dan Fakta Material_31355749_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31355749-0\",\"PDFFilename\":\"97155486c0_dbe8f5405b.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/97155486c0_dbe8f5405b.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230731_BMRI_Laporan Informasi dan Fakta Material_31355749.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-07-31T15:25:38",
+        "Title": "Material Information or Facts Report Principal Payment of Bank Mandiri Subordinate Medium Term Notes I Year 2018"
+      },
+      {
+        "AnnouncementNo": "HBK.CSC/CMA.2554/2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/fe7059fe9d_2b21cfc8b2.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230731_BMRI_Laporan Informasi dan Fakta Material_31355745.pdf",
+            "PDFFilename": "fe7059fe9d_2b21cfc8b2.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/cc13b0b003_37f0d38f26.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230731_BMRI_Laporan Informasi dan Fakta Material_31355745_lamp1.pdf",
+            "PDFFilename": "cc13b0b003_37f0d38f26.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/9bcfa605ed_f4a23e1034.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230731_BMRI_Laporan Informasi dan Fakta Material_31355745_lamp2.pdf",
+            "PDFFilename": "9bcfa605ed_f4a23e1034.pdf"
+          }
+        ],
+        "Code": "BMRI                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230731152144-HBK.CSC/CMA.2554/2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31355745-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31355745-0\",\"PDFFilename\":\"cc13b0b003_37f0d38f26.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/cc13b0b003_37f0d38f26.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230731_BMRI_Laporan Informasi dan Fakta Material_31355745_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31355745-0\",\"PDFFilename\":\"9bcfa605ed_f4a23e1034.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/9bcfa605ed_f4a23e1034.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230731_BMRI_Laporan Informasi dan Fakta Material_31355745_lamp2.pdf\"},{\"JMSXGroupID\":\"f-31355745-0\",\"PDFFilename\":\"fe7059fe9d_2b21cfc8b2.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/fe7059fe9d_2b21cfc8b2.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230731_BMRI_Laporan Informasi dan Fakta Material_31355745.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-07-31T15:21:44",
+        "Title": "Material Information or Facts Report Press Release of Company Performance Exposure Submission"
+      },
+      {
+        "AnnouncementNo": "HBK.CSC/CMA.2536/2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/44c0c3e364_508828fc7d.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230731_BMRI_Penyampaian Bukti Iklan_31355732.pdf",
+            "PDFFilename": "44c0c3e364_508828fc7d.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/e55bf88e50_05594d3b0e.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230731_BMRI_Penyampaian Bukti Iklan_31355732_lamp1.pdf",
+            "PDFFilename": "e55bf88e50_05594d3b0e.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/922a6ce263_c7045566a3.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230731_BMRI_Penyampaian Bukti Iklan_31355732_lamp3.pdf",
+            "PDFFilename": "922a6ce263_c7045566a3.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/7c0495e8d2_dac1d585a8.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230731_BMRI_Penyampaian Bukti Iklan_31355732_lamp2.pdf",
+            "PDFFilename": "7c0495e8d2_dac1d585a8.pdf"
+          }
+        ],
+        "Code": "BMRI                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230731150428-HBK.CSC/CMA.2536/2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31355732-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31355732-0\",\"PDFFilename\":\"e55bf88e50_05594d3b0e.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/e55bf88e50_05594d3b0e.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230731_BMRI_Penyampaian Bukti Iklan_31355732_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31355732-0\",\"PDFFilename\":\"922a6ce263_c7045566a3.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/922a6ce263_c7045566a3.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230731_BMRI_Penyampaian Bukti Iklan_31355732_lamp3.pdf\"},{\"JMSXGroupID\":\"f-31355732-0\",\"PDFFilename\":\"7c0495e8d2_dac1d585a8.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/7c0495e8d2_dac1d585a8.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230731_BMRI_Penyampaian Bukti Iklan_31355732_lamp2.pdf\"},{\"JMSXGroupID\":\"f-31355732-0\",\"PDFFilename\":\"44c0c3e364_508828fc7d.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/44c0c3e364_508828fc7d.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230731_BMRI_Penyampaian Bukti Iklan_31355732.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-07-31T15:04:28",
+        "Title": "Advertisement Submission"
+      },
+      {
+        "AnnouncementNo": "HBK.CSC/CMA.2501/2023P",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/7564b1cb27_edc3d26210.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230725_BMRI_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31354080.pdf",
+            "PDFFilename": "7564b1cb27_edc3d26210.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/af753bc5f8_5089ecf480.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230725_BMRI_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31354080_lamp2.pdf",
+            "PDFFilename": "af753bc5f8_5089ecf480.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/8e6c2f1336_6c865c4211.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230725_BMRI_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31354080_lamp1.pdf",
+            "PDFFilename": "8e6c2f1336_6c865c4211.pdf"
+          }
+        ],
+        "Code": "BMRI                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230727180853-HBK.CSC/CMA.2501/2023P_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31354080-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31354080-0\",\"PDFFilename\":\"af753bc5f8_5089ecf480.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/af753bc5f8_5089ecf480.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230725_BMRI_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31354080_lamp2.pdf\"},{\"JMSXGroupID\":\"f-31354080-0\",\"PDFFilename\":\"8e6c2f1336_6c865c4211.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/8e6c2f1336_6c865c4211.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230725_BMRI_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31354080_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31354080-0\",\"PDFFilename\":\"7564b1cb27_edc3d26210.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/7564b1cb27_edc3d26210.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230725_BMRI_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31354080.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-07-27T18:08:53",
+        "Title": "Ownership Report or Any Changes in Ownership of Public Company Shares"
+      },
+      {
+        "AnnouncementNo": "HBK.CSC/CMA.2501/2023O",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/0b2e3bf611_f54e48500f.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230725_BMRI_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31354079.pdf",
+            "PDFFilename": "0b2e3bf611_f54e48500f.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/cd531e08f2_03a76301c7.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230725_BMRI_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31354079_lamp1.pdf",
+            "PDFFilename": "cd531e08f2_03a76301c7.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/61c65ac97a_29e29807b9.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230725_BMRI_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31354079_lamp2.pdf",
+            "PDFFilename": "61c65ac97a_29e29807b9.pdf"
+          }
+        ],
+        "Code": "BMRI                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230727180834-HBK.CSC/CMA.2501/2023O_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31354079-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31354079-0\",\"PDFFilename\":\"cd531e08f2_03a76301c7.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/cd531e08f2_03a76301c7.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230725_BMRI_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31354079_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31354079-0\",\"PDFFilename\":\"61c65ac97a_29e29807b9.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/61c65ac97a_29e29807b9.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230725_BMRI_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31354079_lamp2.pdf\"},{\"JMSXGroupID\":\"f-31354079-0\",\"PDFFilename\":\"0b2e3bf611_f54e48500f.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/0b2e3bf611_f54e48500f.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230725_BMRI_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31354079.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-07-27T18:08:34",
+        "Title": "Ownership Report or Any Changes in Ownership of Public Company Shares"
+      },
+      {
+        "AnnouncementNo": "HBK.CSC/CMA.2501/2023N",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/4bb9bfe9b2_84dd272d7a.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230725_BMRI_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31354078.pdf",
+            "PDFFilename": "4bb9bfe9b2_84dd272d7a.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/5a8b187cd4_85316d1990.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230725_BMRI_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31354078_lamp2.pdf",
+            "PDFFilename": "5a8b187cd4_85316d1990.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/644a97bf55_84efbef53d.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230725_BMRI_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31354078_lamp1.pdf",
+            "PDFFilename": "644a97bf55_84efbef53d.pdf"
+          }
+        ],
+        "Code": "BMRI                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230727180814-HBK.CSC/CMA.2501/2023N_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31354078-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31354078-0\",\"PDFFilename\":\"5a8b187cd4_85316d1990.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/5a8b187cd4_85316d1990.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230725_BMRI_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31354078_lamp2.pdf\"},{\"JMSXGroupID\":\"f-31354078-0\",\"PDFFilename\":\"644a97bf55_84efbef53d.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/644a97bf55_84efbef53d.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230725_BMRI_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31354078_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31354078-0\",\"PDFFilename\":\"4bb9bfe9b2_84dd272d7a.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/4bb9bfe9b2_84dd272d7a.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230725_BMRI_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31354078.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-07-27T18:08:14",
+        "Title": "Ownership Report or Any Changes in Ownership of Public Company Shares"
+      },
+      {
+        "AnnouncementNo": "HBK.CSC/CMA.2501/2023M",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/8e0424eb56_20f1ce347f.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230725_BMRI_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31354076.pdf",
+            "PDFFilename": "8e0424eb56_20f1ce347f.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/91de501fac_1627dbef30.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230725_BMRI_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31354076_lamp1.pdf",
+            "PDFFilename": "91de501fac_1627dbef30.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/a24bd3a4ef_ac4e258f89.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230725_BMRI_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31354076_lamp2.pdf",
+            "PDFFilename": "a24bd3a4ef_ac4e258f89.pdf"
+          }
+        ],
+        "Code": "BMRI                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230727180733-HBK.CSC/CMA.2501/2023M_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31354076-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31354076-0\",\"PDFFilename\":\"91de501fac_1627dbef30.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/91de501fac_1627dbef30.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230725_BMRI_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31354076_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31354076-0\",\"PDFFilename\":\"a24bd3a4ef_ac4e258f89.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/a24bd3a4ef_ac4e258f89.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230725_BMRI_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31354076_lamp2.pdf\"},{\"JMSXGroupID\":\"f-31354076-0\",\"PDFFilename\":\"8e0424eb56_20f1ce347f.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/8e0424eb56_20f1ce347f.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230725_BMRI_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31354076.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-07-27T18:07:33",
+        "Title": "Ownership Report or Any Changes in Ownership of Public Company Shares"
+      },
+      {
+        "AnnouncementNo": "HBK.CSC/CMA.2501/2023L",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/eb6f52d51b_62382e68ef.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230725_BMRI_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31354072.pdf",
+            "PDFFilename": "eb6f52d51b_62382e68ef.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/abb2c7d25e_927ec57fba.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230725_BMRI_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31354072_lamp2.pdf",
+            "PDFFilename": "abb2c7d25e_927ec57fba.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/cd12f5e673_7fb3f2e9a8.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230725_BMRI_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31354072_lamp1.pdf",
+            "PDFFilename": "cd12f5e673_7fb3f2e9a8.pdf"
+          }
+        ],
+        "Code": "BMRI                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230727180710-HBK.CSC/CMA.2501/2023L_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31354072-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31354072-0\",\"PDFFilename\":\"abb2c7d25e_927ec57fba.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/abb2c7d25e_927ec57fba.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230725_BMRI_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31354072_lamp2.pdf\"},{\"JMSXGroupID\":\"f-31354072-0\",\"PDFFilename\":\"cd12f5e673_7fb3f2e9a8.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/cd12f5e673_7fb3f2e9a8.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230725_BMRI_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31354072_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31354072-0\",\"PDFFilename\":\"eb6f52d51b_62382e68ef.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/eb6f52d51b_62382e68ef.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230725_BMRI_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31354072.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-07-27T18:07:10",
+        "Title": "Ownership Report or Any Changes in Ownership of Public Company Shares"
+      },
+      {
+        "AnnouncementNo": "HBK.CSC/CMA.2501/2023K",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/6fbd5e8127_7f1d725aac.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230727_BMRI_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31354930.pdf",
+            "PDFFilename": "6fbd5e8127_7f1d725aac.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/f7943252f7_177af56eb7.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230727_BMRI_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31354930_lamp1.pdf",
+            "PDFFilename": "f7943252f7_177af56eb7.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/6bae7bb9b9_e91b6cd085.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230727_BMRI_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31354930_lamp2.pdf",
+            "PDFFilename": "6bae7bb9b9_e91b6cd085.pdf"
+          }
+        ],
+        "Code": "BMRI                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230727180645-HBK.CSC/CMA.2501/2023K_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31354930-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31354930-0\",\"PDFFilename\":\"f7943252f7_177af56eb7.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/f7943252f7_177af56eb7.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230727_BMRI_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31354930_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31354930-0\",\"PDFFilename\":\"6bae7bb9b9_e91b6cd085.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/6bae7bb9b9_e91b6cd085.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230727_BMRI_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31354930_lamp2.pdf\"},{\"JMSXGroupID\":\"f-31354930-0\",\"PDFFilename\":\"6fbd5e8127_7f1d725aac.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/6fbd5e8127_7f1d725aac.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230727_BMRI_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31354930.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-07-27T18:06:45",
+        "Title": "Ownership Report or Any Changes in Ownership of Public Company Shares"
+      },
+      {
+        "AnnouncementNo": "HBK.CSC/CMA.2501/2023J",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/90dfbc69ae_1ac8ee5736.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230727_BMRI_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31354953.pdf",
+            "PDFFilename": "90dfbc69ae_1ac8ee5736.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/832900dac4_4eb56476b1.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230727_BMRI_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31354953_lamp1.pdf",
+            "PDFFilename": "832900dac4_4eb56476b1.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/b86494b671_3e8d149bfe.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230727_BMRI_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31354953_lamp2.pdf",
+            "PDFFilename": "b86494b671_3e8d149bfe.pdf"
+          }
+        ],
+        "Code": "BMRI                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230727180628-HBK.CSC/CMA.2501/2023J_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31354953-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31354953-0\",\"PDFFilename\":\"832900dac4_4eb56476b1.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/832900dac4_4eb56476b1.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230727_BMRI_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31354953_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31354953-0\",\"PDFFilename\":\"b86494b671_3e8d149bfe.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/b86494b671_3e8d149bfe.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230727_BMRI_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31354953_lamp2.pdf\"},{\"JMSXGroupID\":\"f-31354953-0\",\"PDFFilename\":\"90dfbc69ae_1ac8ee5736.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/90dfbc69ae_1ac8ee5736.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230727_BMRI_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31354953.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-07-27T18:06:28",
+        "Title": "Ownership Report or Any Changes in Ownership of Public Company Shares"
+      },
+      {
+        "AnnouncementNo": "HBK.CSC/CMA.2501/2023.I",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/510d738e91_177272d817.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230727_BMRI_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31354911.pdf",
+            "PDFFilename": "510d738e91_177272d817.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/6b0c678438_ebfa712ffc.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230727_BMRI_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31354911_lamp2.pdf",
+            "PDFFilename": "6b0c678438_ebfa712ffc.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/369d3f3cba_d667a9668f.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230727_BMRI_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31354911_lamp1.pdf",
+            "PDFFilename": "369d3f3cba_d667a9668f.pdf"
+          }
+        ],
+        "Code": "BMRI                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230727174405-HBK.CSC/CMA.2501/2023.I_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31354911-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31354911-0\",\"PDFFilename\":\"6b0c678438_ebfa712ffc.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/6b0c678438_ebfa712ffc.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230727_BMRI_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31354911_lamp2.pdf\"},{\"JMSXGroupID\":\"f-31354911-0\",\"PDFFilename\":\"369d3f3cba_d667a9668f.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/369d3f3cba_d667a9668f.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230727_BMRI_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31354911_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31354911-0\",\"PDFFilename\":\"510d738e91_177272d817.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/510d738e91_177272d817.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230727_BMRI_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31354911.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-07-27T17:44:05",
+        "Title": "Ownership Report or Any Changes in Ownership of Public Company Shares"
+      },
+      {
+        "AnnouncementNo": "HBK.CSC/CMA.2501/2023.H",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/4294785fb8_d41b6cfc3b.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230727_BMRI_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31354892.pdf",
+            "PDFFilename": "4294785fb8_d41b6cfc3b.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/3256557c85_83bbf27202.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230727_BMRI_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31354892_lamp1.pdf",
+            "PDFFilename": "3256557c85_83bbf27202.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/d51fab8c40_de9f0e7b41.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230727_BMRI_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31354892_lamp2.pdf",
+            "PDFFilename": "d51fab8c40_de9f0e7b41.pdf"
+          }
+        ],
+        "Code": "BMRI                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230727174340-HBK.CSC/CMA.2501/2023.H_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31354892-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31354892-0\",\"PDFFilename\":\"3256557c85_83bbf27202.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/3256557c85_83bbf27202.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230727_BMRI_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31354892_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31354892-0\",\"PDFFilename\":\"d51fab8c40_de9f0e7b41.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/d51fab8c40_de9f0e7b41.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230727_BMRI_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31354892_lamp2.pdf\"},{\"JMSXGroupID\":\"f-31354892-0\",\"PDFFilename\":\"4294785fb8_d41b6cfc3b.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/4294785fb8_d41b6cfc3b.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230727_BMRI_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31354892.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-07-27T17:43:40",
+        "Title": "Ownership Report or Any Changes in Ownership of Public Company Shares"
+      },
+      {
+        "AnnouncementNo": "HBK.CSC/CMA.2501/2023.G",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/999571b1ef_2deb876c66.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230727_BMRI_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31354900.pdf",
+            "PDFFilename": "999571b1ef_2deb876c66.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/8b72e07c15_e912e095ae.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230727_BMRI_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31354900_lamp2.pdf",
+            "PDFFilename": "8b72e07c15_e912e095ae.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/e89cf82cb1_1a4ee8ee48.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230727_BMRI_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31354900_lamp1.pdf",
+            "PDFFilename": "e89cf82cb1_1a4ee8ee48.pdf"
+          }
+        ],
+        "Code": "BMRI                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230727174320-HBK.CSC/CMA.2501/2023.G_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31354900-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31354900-0\",\"PDFFilename\":\"8b72e07c15_e912e095ae.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/8b72e07c15_e912e095ae.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230727_BMRI_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31354900_lamp2.pdf\"},{\"JMSXGroupID\":\"f-31354900-0\",\"PDFFilename\":\"e89cf82cb1_1a4ee8ee48.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/e89cf82cb1_1a4ee8ee48.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230727_BMRI_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31354900_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31354900-0\",\"PDFFilename\":\"999571b1ef_2deb876c66.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/999571b1ef_2deb876c66.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230727_BMRI_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31354900.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-07-27T17:43:20",
+        "Title": "Ownership Report or Any Changes in Ownership of Public Company Shares"
+      },
+      {
+        "AnnouncementNo": "HBK.CSC/CMA.2501/2023F",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/e14d8a9d90_1843125a94.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230725_BMRI_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31354117.pdf",
+            "PDFFilename": "e14d8a9d90_1843125a94.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/9a314cf6e8_1bc65128fd.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230725_BMRI_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31354117_lamp2.pdf",
+            "PDFFilename": "9a314cf6e8_1bc65128fd.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/af8263c3f0_bf172bb58a.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230725_BMRI_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31354117_lamp1.pdf",
+            "PDFFilename": "af8263c3f0_bf172bb58a.pdf"
+          }
+        ],
+        "Code": "BMRI                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230727174254-HBK.CSC/CMA.2501/2023F_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31354117-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31354117-0\",\"PDFFilename\":\"9a314cf6e8_1bc65128fd.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/9a314cf6e8_1bc65128fd.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230725_BMRI_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31354117_lamp2.pdf\"},{\"JMSXGroupID\":\"f-31354117-0\",\"PDFFilename\":\"af8263c3f0_bf172bb58a.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/af8263c3f0_bf172bb58a.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230725_BMRI_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31354117_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31354117-0\",\"PDFFilename\":\"e14d8a9d90_1843125a94.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/e14d8a9d90_1843125a94.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230725_BMRI_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31354117.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-07-27T17:42:54",
+        "Title": "Ownership Report or Any Changes in Ownership of Public Company Shares"
+      },
+      {
+        "AnnouncementNo": "HBK.CSC/CMA.2501/2023E",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/8bd3c1cbd0_6dd4b85bb3.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230727_BMRI_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31354944.pdf",
+            "PDFFilename": "8bd3c1cbd0_6dd4b85bb3.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/181884ce9b_315d757363.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230727_BMRI_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31354944_lamp2.pdf",
+            "PDFFilename": "181884ce9b_315d757363.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/5e21b410ec_7aaa9d4f5b.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230727_BMRI_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31354944_lamp1.pdf",
+            "PDFFilename": "5e21b410ec_7aaa9d4f5b.pdf"
+          }
+        ],
+        "Code": "BMRI                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230727174240-HBK.CSC/CMA.2501/2023E_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31354944-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31354944-0\",\"PDFFilename\":\"181884ce9b_315d757363.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/181884ce9b_315d757363.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230727_BMRI_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31354944_lamp2.pdf\"},{\"JMSXGroupID\":\"f-31354944-0\",\"PDFFilename\":\"5e21b410ec_7aaa9d4f5b.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/5e21b410ec_7aaa9d4f5b.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230727_BMRI_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31354944_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31354944-0\",\"PDFFilename\":\"8bd3c1cbd0_6dd4b85bb3.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/8bd3c1cbd0_6dd4b85bb3.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230727_BMRI_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31354944.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-07-27T17:42:40",
+        "Title": "Ownership Report or Any Changes in Ownership of Public Company Shares"
+      },
+      {
+        "AnnouncementNo": "HBK.CSC/CMA.2501/2023D",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/0e835caf6b_e166394143.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230725_BMRI_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31354115.pdf",
+            "PDFFilename": "0e835caf6b_e166394143.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/e0a9396506_e0ccad5d8e.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230725_BMRI_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31354115_lamp1.pdf",
+            "PDFFilename": "e0a9396506_e0ccad5d8e.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/55a1b6b5c6_e5b204e3ec.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230725_BMRI_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31354115_lamp2.pdf",
+            "PDFFilename": "55a1b6b5c6_e5b204e3ec.pdf"
+          }
+        ],
+        "Code": "BMRI                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230727173426-HBK.CSC/CMA.2501/2023D_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31354115-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31354115-0\",\"PDFFilename\":\"e0a9396506_e0ccad5d8e.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/e0a9396506_e0ccad5d8e.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230725_BMRI_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31354115_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31354115-0\",\"PDFFilename\":\"55a1b6b5c6_e5b204e3ec.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/55a1b6b5c6_e5b204e3ec.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230725_BMRI_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31354115_lamp2.pdf\"},{\"JMSXGroupID\":\"f-31354115-0\",\"PDFFilename\":\"0e835caf6b_e166394143.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/0e835caf6b_e166394143.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230725_BMRI_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31354115.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-07-27T17:34:26",
+        "Title": "Ownership Report or Any Changes in Ownership of Public Company Shares"
+      },
+      {
+        "AnnouncementNo": "HBK.CSC/CMA.2501/2023C",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/a8ded47d7c_20a13d1139.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230725_BMRI_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31354114.pdf",
+            "PDFFilename": "a8ded47d7c_20a13d1139.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/535fe380a6_b997b39b69.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230725_BMRI_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31354114_lamp2.pdf",
+            "PDFFilename": "535fe380a6_b997b39b69.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/27ec1f8bad_3797d863dc.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230725_BMRI_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31354114_lamp1.pdf",
+            "PDFFilename": "27ec1f8bad_3797d863dc.pdf"
+          }
+        ],
+        "Code": "BMRI                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230727173411-HBK.CSC/CMA.2501/2023C_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31354114-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31354114-0\",\"PDFFilename\":\"535fe380a6_b997b39b69.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/535fe380a6_b997b39b69.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230725_BMRI_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31354114_lamp2.pdf\"},{\"JMSXGroupID\":\"f-31354114-0\",\"PDFFilename\":\"27ec1f8bad_3797d863dc.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/27ec1f8bad_3797d863dc.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230725_BMRI_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31354114_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31354114-0\",\"PDFFilename\":\"a8ded47d7c_20a13d1139.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/a8ded47d7c_20a13d1139.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230725_BMRI_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31354114.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-07-27T17:34:11",
+        "Title": "Ownership Report or Any Changes in Ownership of Public Company Shares"
+      },
+      {
+        "AnnouncementNo": "HBK.CSC/CMA.2501/2023B",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/f1116d5efc_0c31d59acf.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230725_BMRI_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31354112.pdf",
+            "PDFFilename": "f1116d5efc_0c31d59acf.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/c22eab33ad_76cda332eb.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230725_BMRI_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31354112_lamp1.pdf",
+            "PDFFilename": "c22eab33ad_76cda332eb.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/997efb35ce_77e73a264e.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230725_BMRI_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31354112_lamp2.pdf",
+            "PDFFilename": "997efb35ce_77e73a264e.pdf"
+          }
+        ],
+        "Code": "BMRI                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230727173357-HBK.CSC/CMA.2501/2023B_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31354112-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31354112-0\",\"PDFFilename\":\"c22eab33ad_76cda332eb.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/c22eab33ad_76cda332eb.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230725_BMRI_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31354112_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31354112-0\",\"PDFFilename\":\"997efb35ce_77e73a264e.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/997efb35ce_77e73a264e.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230725_BMRI_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31354112_lamp2.pdf\"},{\"JMSXGroupID\":\"f-31354112-0\",\"PDFFilename\":\"f1116d5efc_0c31d59acf.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/f1116d5efc_0c31d59acf.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230725_BMRI_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31354112.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-07-27T17:33:57",
+        "Title": "Ownership Report or Any Changes in Ownership of Public Company Shares"
+      },
+      {
+        "AnnouncementNo": "HBK.CSC/CMA.2501/2023A",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/3b01c07d3a_d0d30c99b0.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230725_BMRI_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31354110.pdf",
+            "PDFFilename": "3b01c07d3a_d0d30c99b0.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/3eb123d51f_182ed9634c.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230725_BMRI_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31354110_lamp2.pdf",
+            "PDFFilename": "3eb123d51f_182ed9634c.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/9119de8b89_d94731a2f8.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230725_BMRI_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31354110_lamp1.pdf",
+            "PDFFilename": "9119de8b89_d94731a2f8.pdf"
+          }
+        ],
+        "Code": "BMRI                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230727173342-HBK.CSC/CMA.2501/2023A_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31354110-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31354110-0\",\"PDFFilename\":\"3eb123d51f_182ed9634c.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/3eb123d51f_182ed9634c.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230725_BMRI_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31354110_lamp2.pdf\"},{\"JMSXGroupID\":\"f-31354110-0\",\"PDFFilename\":\"9119de8b89_d94731a2f8.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/9119de8b89_d94731a2f8.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230725_BMRI_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31354110_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31354110-0\",\"PDFFilename\":\"3b01c07d3a_d0d30c99b0.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/3b01c07d3a_d0d30c99b0.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230725_BMRI_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31354110.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-07-27T17:33:42",
+        "Title": "Ownership Report or Any Changes in Ownership of Public Company Shares"
+      },
+      {
+        "AnnouncementNo": "HBK.CSC/CMA.2278/2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/db9762d49c_7cdd89583c.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230705_BMRI_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31337355.pdf",
+            "PDFFilename": "db9762d49c_7cdd89583c.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/c78b6f8808_9c9df17cf0.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230705_BMRI_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31337355_lamp1.pdf",
+            "PDFFilename": "c78b6f8808_9c9df17cf0.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/7c19f61c04_eecbb73aa4.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230705_BMRI_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31337355_lamp3.pdf",
+            "PDFFilename": "7c19f61c04_eecbb73aa4.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/ef2689e55e_339b639eef.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230705_BMRI_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31337355_lamp2.pdf",
+            "PDFFilename": "ef2689e55e_339b639eef.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/7cc65852ec_a91bb2dbc2.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230705_BMRI_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31337355_lamp4.pdf",
+            "PDFFilename": "7cc65852ec_a91bb2dbc2.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/e4d197ab8d_3048c2085e.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230705_BMRI_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31337355_lamp5.pdf",
+            "PDFFilename": "e4d197ab8d_3048c2085e.pdf"
+          }
+        ],
+        "Code": "BMRI                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230706171109-HBK.CSC/CMA.2278/2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31337355-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31337355-0\",\"PDFFilename\":\"c78b6f8808_9c9df17cf0.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/c78b6f8808_9c9df17cf0.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230705_BMRI_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31337355_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31337355-0\",\"PDFFilename\":\"7c19f61c04_eecbb73aa4.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/7c19f61c04_eecbb73aa4.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230705_BMRI_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31337355_lamp3.pdf\"},{\"JMSXGroupID\":\"f-31337355-0\",\"PDFFilename\":\"ef2689e55e_339b639eef.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/ef2689e55e_339b639eef.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230705_BMRI_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31337355_lamp2.pdf\"},{\"JMSXGroupID\":\"f-31337355-0\",\"PDFFilename\":\"7cc65852ec_a91bb2dbc2.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/7cc65852ec_a91bb2dbc2.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230705_BMRI_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31337355_lamp4.pdf\"},{\"JMSXGroupID\":\"f-31337355-0\",\"PDFFilename\":\"e4d197ab8d_3048c2085e.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/e4d197ab8d_3048c2085e.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230705_BMRI_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31337355_lamp5.pdf\"},{\"JMSXGroupID\":\"f-31337355-0\",\"PDFFilename\":\"db9762d49c_7cdd89583c.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/db9762d49c_7cdd89583c.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230705_BMRI_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31337355.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-07-06T17:11:09",
+        "Title": "Monthly Report of Securities Holders Registration"
+      },
+      {
+        "AnnouncementNo": "Peng-P-00662/BEI.PP1/07-2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/aca462f843_818c8cba32.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230704_BMRI_Pengumuman Pencatatan Awal Obligasi dan Sukuk_31336646.pdf",
+            "PDFFilename": "aca462f843_818c8cba32.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/3ccbe0095d_58b58dc641.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230704_BMRI_Pengumuman Pencatatan Awal Obligasi dan Sukuk_31336646_lamp1.pdf",
+            "PDFFilename": "3ccbe0095d_58b58dc641.pdf"
+          }
+        ],
+        "Code": "BMRI                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230704142357-Peng-P-00662/BEI.PP1/07-2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31336646-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31336646-0\",\"PDFFilename\":\"3ccbe0095d_58b58dc641.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/3ccbe0095d_58b58dc641.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230704_BMRI_Pengumuman Pencatatan Awal Obligasi dan Sukuk_31336646_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31336646-0\",\"PDFFilename\":\"aca462f843_818c8cba32.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/aca462f843_818c8cba32.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230704_BMRI_Pengumuman Pencatatan Awal Obligasi dan Sukuk_31336646.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-07-04T14:23:57",
+        "Title": "Exchange Announcement Initial Listing of Corporate Bond/Sukuk"
+      }
+    ],
+    "PageCount": 1,
+    "PageNumber": 1,
+    "PageSize": 1000
+  },
+  "response_sha256": "c8822a843e30e0534b04b376a269f90c33c6e40d2c92816b8f2047eba973e798",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CELL_CLOSURE_CAPTURE_1.0",
+  "secondary_diagnostic_flags": "ARCHIVE_TRUNCATION;HISTORICAL_EXPORT_REQUIRED",
+  "security_id": "SEC-0c6c4580a4f071c54e7e21a1",
+  "source": "IDX",
+  "source_type": "TIER_1_EXCHANGE",
+  "structurally_unresolved": true,
+  "ticker": "BMRI",
+  "warm_http_status": null,
+  "year": 2023
+}

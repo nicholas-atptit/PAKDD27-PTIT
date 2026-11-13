@@ -1,0 +1,80 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:44:54.018779+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-010",
+  "final_url": "https://www.bing.com/search?format=rss&q=site%3Aweb.archive.org+%22%22+%22ARTO%22+2025",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "site:web.archive.org \"\" \"ARTO\" 2025",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-010/LEGITIMATE_HISTORICAL_WEB_ARCHIVE.xml",
+  "response_bytes": 6087,
+  "response_sha256": "0183533f287d158e00d1b96de36b398321a503b63584907943b55c21da792f77",
+  "result_count": 10,
+  "results": [
+    {
+      "description": "\u77e5\u4e4e\uff0c\u4e2d\u6587\u4e92\u8054\u7f51\u9ad8\u8d28\u91cf\u7684\u95ee\u7b54\u793e\u533a\u548c\u521b\u4f5c\u8005\u805a\u96c6\u7684\u539f\u521b\u5185\u5bb9\u5e73\u53f0\uff0c\u4e8e 2011 \u5e74 1 \u6708\u6b63\u5f0f\u4e0a\u7ebf\uff0c\u4ee5\u300c\u8ba9\u4eba\u4eec\u66f4\u597d\u7684\u5206\u4eab\u77e5\u8bc6\u3001\u7ecf\u9a8c\u548c\u89c1\u89e3\uff0c\u627e\u5230\u81ea\u5df1\u7684\u89e3\u7b54\u300d\u4e3a\u54c1\u724c\u4f7f\u547d\u3002\u77e5\u4e4e\u51ed\u501f\u8ba4\u771f\u3001\u4e13\u4e1a\u3001\u53cb\u5584\u7684\u793e\u533a\u6c1b\u56f4\u3001\u72ec\u7279\u7684\u4ea7\u54c1\u673a\u5236\u4ee5\u53ca\u7ed3\u6784\u5316\u548c\u6613\u83b7\u5f97\u7684\u4f18\u8d28\u5185\u5bb9\uff0c\u805a\u96c6\u4e86\u4e2d\u6587\u4e92\u8054\u7f51\u79d1\u6280\u3001\u5546\u4e1a\u3001\u5f71\u89c6\u3001\u65f6\u5c1a\u3001\u6587\u5316\u7b49\u9886\u57df\u6700\u5177\u521b\u9020\u529b\u7684\u4eba\u7fa4\uff0c\u5df2\u6210\u4e3a\u7efc\u5408\u6027\u3001\u5168\u54c1\u7c7b\u3001\u5728\u8bf8\u591a\u9886\u57df ...",
+      "published_at": "CN, 23 thg 8 2026 11:24:00 GMT",
+      "title": "\u77e5\u4e4e - \u6709\u95ee\u9898\uff0c\u5c31\u4f1a\u6709\u7b54\u6848",
+      "url": "https://www.zhihu.com/"
+    },
+    {
+      "description": "I think I'm going down the right path with this one... Please bear with me as my SQL isn't the greatest I'm trying to query a database to select everything from one table where certain cells don't...",
+      "published_at": "CN, 23 thg 8 2026 20:43:00 GMT",
+      "title": "mysql - SELECT * WHERE NOT EXISTS - Stack Overflow",
+      "url": "https://stackoverflow.com/questions/915643/select-where-not-exists"
+    },
+    {
+      "description": "Walkthough on what is MUL, PRI and UNI in MySQL? From the MySQL 5.7 documentation: If Key is PRI, the column is a PRIMARY KEY or is one of the columns in a multiple-column PRIMARY KEY. If Key is UNI, the column is the first column of a UNIQUE index.",
+      "published_at": "CN, 23 thg 8 2026 23:34:00 GMT",
+      "title": "mysql - SQL keys, MUL vs PRI vs UNI - Stack Overflow",
+      "url": "https://stackoverflow.com/questions/5317889/sql-keys-mul-vs-pri-vs-uni"
+    },
+    {
+      "description": "Forum to discuss quality assurance techniques, such as bug reports, test cases, code patches",
+      "published_at": "CN, 23 thg 8 2026 06:38:00 GMT",
+      "title": "MySQL Forums",
+      "url": "https://forums.mysql.com/"
+    },
+    {
+      "description": "MySQL Forums Forum List \u00bb Connector/C (libmysqlclient) ... Advanced Search New Topic Pages:",
+      "published_at": "Th 2, 24 thg 8 2026 00:32:00 GMT",
+      "title": "MySQL :: MySQL Forums :: Connector/C (libmysqlclient)",
+      "url": "https://forums.mysql.com/list.php?168"
+    },
+    {
+      "description": "MySQL\u662f\u4e00\u4e2a\u5173\u7cfb\u578b\u6570\u636e\u5e93\u7ba1\u7406\u7cfb\u7edf\uff0c\u7531\u745e\u5178MySQL AB \u516c\u53f8\u5f00\u53d1\uff0c\u76ee\u524d\u5c5e\u4e8e Oracle \u65d7\u4e0b\u4ea7\u54c1\u3002MySQL \u6700\u6d41\u884c\u7684\u5173\u7cfb\u578b\u6570\u636e\u5e93\u7ba1\u7406\u7cfb\u7edf\uff0c\u5728 WEB \u5e94\u7528\u65b9\u9762MySQL\u662f\u6700\u597d\u7684 RDBMS (Relational Database Management System\uff0c\u5173\u7cfb\u6570\u636e\u5e93\u7ba1\u7406\u7cfb\u7edf) \u5e94\u7528\u8f6f\u4ef6\u4e4b\u4e00\u3002 MySQL\u662f\u4e00\u79cd\u5173\u8054\u6570\u636e\u5e93\u7ba1\u7406\u7cfb\u7edf\uff0c\u5173\u8054\u6570\u636e\u5e93\u5c06\u6570\u636e\u4fdd\u5b58\u5728\u4e0d\u540c\u7684\u8868\u4e2d\uff0c\u800c\u4e0d\u662f\u5c06\u6240\u6709\u6570\u636e\u653e\u5728\u4e00\u4e2a\u5927\u4ed3\u5e93\u5185\uff0c\u8fd9\u6837\u5c31\u589e\u52a0\u4e86\u901f\u5ea6\u5e76\u63d0\u9ad8\u4e86\u7075\u6d3b\u6027 ...",
+      "published_at": "Th 5, 30 thg 7 2026 01:16:00 GMT",
+      "title": "MySQL - \u77e5\u4e4e",
+      "url": "https://www.zhihu.com/topic/19554128"
+    },
+    {
+      "description": "There is no command given in that page to start mysqld with --skip-grant-tables. I like my articles with 'copy paste' smoothness! :)",
+      "published_at": "CN, 23 thg 8 2026 08:40:00 GMT",
+      "title": "How to start MySQL with --skip-grant-tables? - Stack Overflow",
+      "url": "https://stackoverflow.com/questions/1708409/how-to-start-mysql-with-skip-grant-tables"
+    },
+    {
+      "description": "The UPDATE and FLUSH statements each must be written on a single line. The UPDATE statement resets the password for all existing root accounts, and the FLUSH statement tells the server to reload the grant tables into memory. Save the file. For this example, the file will be named C:\\mysql-init.txt. Open a console window to get to the command prompt: Start Menu -> Run -> cmd Start the MySQL server with the special --init-file option:",
+      "published_at": "CN, 23 thg 8 2026 21:26:00 GMT",
+      "title": "How do I retrieve my MySQL username and password?",
+      "url": "https://stackoverflow.com/questions/4371/how-do-i-retrieve-my-mysql-username-and-password"
+    },
+    {
+      "description": "In another question I posted someone told me that there is a difference between: @variable and: variable in MySQL. He also mentioned how MSSQL has batch scope and MySQL has session scope. Can som...",
+      "published_at": "CN, 23 thg 8 2026 18:48:00 GMT",
+      "title": "MySQL: @variable vs. variable. What's the difference?",
+      "url": "https://stackoverflow.com/questions/1009954/mysql-variable-vs-variable-whats-the-difference"
+    },
+    {
+      "description": "MySQL is awesome! I am currently involved in a major server migration and previously, our small database used to be hosted on the same server as the client. So we used to do this : SELECT * INTO OU...",
+      "published_at": "CN, 23 thg 8 2026 16:32:00 GMT",
+      "title": "sql - MySQL - SELECT * INTO OUTFILE LOCAL ? - Stack Overflow",
+      "url": "https://stackoverflow.com/questions/2867607/mysql-select-into-outfile-local"
+    }
+  ],
+  "route": "LEGITIMATE_HISTORICAL_WEB_ARCHIVE",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

@@ -1,0 +1,80 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:45:19.135775+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-061",
+  "final_url": "https://www.bing.com/search?format=rss&q=site%3Aweb.archive.org+%22%22+%22SAWAD%22+2024",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "site:web.archive.org \"\" \"SAWAD\" 2024",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-061/LEGITIMATE_HISTORICAL_WEB_ARCHIVE.xml",
+  "response_bytes": 6336,
+  "response_sha256": "1d59a0da96501f9a6d5eab0311fb03309a3a4fd891af738dec9509adc1de0bed",
+  "result_count": 10,
+  "results": [
+    {
+      "description": "\u8bf7\u6ce8\u610f\uff01 \u770b\u4e0a\u9762\u65b9\u6cd5\u7684\u65f6\u5019 \u4e0d\u8981\u8df3\u8dc3\uff0c\u9010\u5b57\u770b\u5e76\u8ddf\u7740\u64cd\u4f5c\u3002 \u5982\u679c\u4f9d\u7136\u4e0d\u884c\u4f60\u53ef\u4ee5\u6765\u627e\u6211\u8fdc\u7a0b\u4e86\uff0c\u6216\u8005\u6765\u6211\u5bb6\u5403\u996d\u6211\u6559\u4f60\u3002 \u5982\u679c\u6709\u9700\u8981\u4f53\u9a8cplus\u4e5f\u5c31\u662f4o\\o1\u7684\u53cb\u53cb\uff0c\u53ef\u4ee5\u770b\u4e0b\u8fd9\u4e2a gpt.fnon.cn\uff0c\u6216\u8bb8\u53ef\u4ee5\u66f4\u5feb\u901f\u7684\u89e3\u51b3\u4f60\u9047\u5230\u7684\u95ee\u9898\u3002",
+      "published_at": "CN, 23 thg 8 2026 23:13:00 GMT",
+      "title": "\u767b\u5f55Chatgpt\u65f6\u51fa\u73b0\u4e86Unable to load site\u8fd9\u6837\u7684\u63d0\u793a\u3002\u53cb\u53cb\u4eec\u6211\u8be5\u600e\u4e48\u529e\uff1f - \u77e5\u4e4e",
+      "url": "https://www.zhihu.com/question/614217718"
+    },
+    {
+      "description": "H\u01b0\u1edbng d\u1eabn ph\u00e2n t\u00edch ki\u1ec3u t\u00f3c tr\u00ean ChatGPT chi ti\u1ebft nh\u1ea5t. Kh\u00e1m ph\u00e1 b\u1ed9 prompt b\u00e1 \u0111\u1ea1o d\u00f9ng ChatGPT Image 2 \u0111\u1ec3 t\u01b0 v\u1ea5n ki\u1ec3u t\u00f3c b\u1eb1ng AI c\u1ef1c tr\u1ef1c quan.",
+      "published_at": "CN, 23 thg 8 2026 03:32:00 GMT",
+      "title": "H\u01b0\u1edbng d\u1eabn ph\u00e2n t\u00edch ki\u1ec3u t\u00f3c tr\u00ean ChatGPT ph\u00f9 h\u1ee3p khu\u00f4n m\u1eb7t",
+      "url": "https://cellphones.com.vn/sforum/huong-dan-phan-tich-kieu-toc-tren-chatgpt"
+    },
+    {
+      "description": "Top c\u00e1c ph\u1ea7n m\u1ec1m chat AI ti\u1ebfng Vi\u1ec7t t\u1ed1t v\u00e0 \u0111\u01b0\u1ee3c nhi\u1ec1u ng\u01b0\u1eddi s\u1eed d\u1ee5ng nh\u1ea5t 2026, ph\u1ea7n m\u1ec1m chatbot AI online \u0111em \u0111\u1ebfn tr\u1ea3i nghi\u1ec7m t\u1ed1t nh\u1ea5t",
+      "published_at": "CN, 23 thg 8 2026 07:42:00 GMT",
+      "title": "Top 16+ Chat AI ti\u1ebfng Vi\u1ec7t mi\u1ec5n ph\u00ed, t\u1ed1t nh\u1ea5t 2026 - CellphoneS",
+      "url": "https://cellphones.com.vn/sforum/top-phan-mem-chat-ai-tot-nhat"
+    },
+    {
+      "description": "\u77e5\u4e4e\uff0c\u4e2d\u6587\u4e92\u8054\u7f51\u9ad8\u8d28\u91cf\u7684\u95ee\u7b54\u793e\u533a\u548c\u521b\u4f5c\u8005\u805a\u96c6\u7684\u539f\u521b\u5185\u5bb9\u5e73\u53f0\uff0c\u4e8e 2011 \u5e74 1 \u6708\u6b63\u5f0f\u4e0a\u7ebf\uff0c\u4ee5\u300c\u8ba9\u4eba\u4eec\u66f4\u597d\u7684\u5206\u4eab\u77e5\u8bc6\u3001\u7ecf\u9a8c\u548c\u89c1\u89e3\uff0c\u627e\u5230\u81ea\u5df1\u7684\u89e3\u7b54\u300d\u4e3a\u54c1\u724c\u4f7f\u547d\u3002\u77e5\u4e4e\u51ed\u501f\u8ba4\u771f\u3001\u4e13\u4e1a\u3001\u53cb\u5584\u7684\u793e\u533a\u6c1b\u56f4\u3001\u72ec\u7279\u7684\u4ea7\u54c1\u673a\u5236\u4ee5\u53ca\u7ed3\u6784\u5316\u548c\u6613\u83b7\u5f97\u7684\u4f18\u8d28\u5185\u5bb9\uff0c\u805a\u96c6\u4e86\u4e2d\u6587\u4e92\u8054\u7f51\u79d1\u6280\u3001\u5546\u4e1a\u3001\u5f71\u89c6 ...",
+      "published_at": "CN, 23 thg 8 2026 21:11:00 GMT",
+      "title": "\u82f9\u679c\u624b\u673a\u600e\u4e48\u4e0b\u8f7dchatgpt\uff1f - \u77e5\u4e4e",
+      "url": "https://www.zhihu.com/question/1942488448100468447"
+    },
+    {
+      "description": "So s\u00e1nh NotebookLM vs ChatGPT t\u00ednh n\u0103ng c\u00f3 nh\u1eefng \u01b0u nh\u01b0\u1ee3c \u0111i\u1ec3m g\u00ec? S\u1ef1 kh\u00e1c nhau gi\u1eefa hai c\u00f4ng c\u1ee5 nh\u01b0 th\u1ebf n\u00e0o? N\u00ean s\u1eed d\u1ee5ng c\u00e1i n\u00e0o t\u1ed1t nh\u1ea5t?",
+      "published_at": "Th 2, 24 thg 8 2026 01:00:00 GMT",
+      "title": "NotebookLM vs ChatGPT: So s\u00e1nh t\u00ednh n\u0103ng, \u01b0u nh\u01b0\u1ee3c \u0111i\u1ec3m",
+      "url": "https://cellphones.com.vn/sforum/notebooklm-vs-chatgpt"
+    },
+    {
+      "description": "Ngo\u00e0i ChatGPT th\u00ec Poe AI c\u0169ng l\u00e0 m\u1ed9t \u1ee9ng d\u1ee5ng tuy\u1ec7t v\u1eddi \u0111\u1ec3 b\u1ea1n tr\u1ea3i nghi\u1ec7m c\u00f4ng ngh\u1ec7 AI. Tuy nhi\u00ean, kh\u00f4ng ph\u1ea3i ai c\u0169ng bi\u1ebft poe.com l\u00e0 g\u00ec v\u00e0 c\u00e1ch d\u00f9ng nh\u01b0 th\u1ebf n\u00e0o. V\u00ec th\u1ebf, h\u00e3y c\u00f9ng Sforum t\u00ecm hi\u1ec3u Poe AI chat trong b\u00e0i vi\u1ebft b\u00ean d\u01b0\u1edbi \u0111\u00e2y b\u1ea1n nh\u00e9.",
+      "published_at": "Th 7, 22 thg 8 2026 09:31:00 GMT",
+      "title": "Poe AI l\u00e0 g\u00ec? H\u01b0\u1edbng d\u1eabn s\u1eed d\u1ee5ng Poe AI chat online mi\u1ec5n ph\u00ed",
+      "url": "https://cellphones.com.vn/sforum/cach-su-dung-poe-ai"
+    },
+    {
+      "description": "H\u01b0\u1edbng d\u1eabn c\u00e1ch s\u1eed d\u1ee5ng Chat GPT Ti\u1ebfng Vi\u1ec7t hi\u1ec7u qu\u1ea3 \u0111\u1ec3 \u0111\u1eb7t c\u00e2u h\u1ecfi, vi\u1ebft n\u1ed9i dung, h\u1ecdc t\u1eadp, d\u1ecbch thu\u1eadt v\u00e0 x\u1eed l\u00fd c\u00f4ng vi\u1ec7c nhanh ch\u00f3ng, ch\u00ednh x\u00e1c h\u01a1n.",
+      "published_at": "Th 7, 22 thg 8 2026 13:20:00 GMT",
+      "title": "Chat GPT Ti\u1ebfng Vi\u1ec7t: C\u00e0i \u0111\u1eb7t v\u00e0 m\u1eb9o \u0111\u1eb7t c\u00e2u l\u1ec7nh m\u1edbi nh\u1ea5t",
+      "url": "https://cellphones.com.vn/sforum/cach-dung-chat-gpt-tieng-viet"
+    },
+    {
+      "description": "So s\u00e1nh ChatGPT vs Claude: \u01afu, nh\u01b0\u1ee3c \u0111i\u1ec3m v\u00e0 b\u1ea3ng gi\u00e1. C\u00f9ng kh\u00e1m ph\u00e1 xem c\u00f4ng c\u1ee5 AI n\u00e0o ph\u00f9 h\u1ee3p nh\u1ea5t cho b\u1ea1n ngay trong b\u00e0i vi\u1ebft n\u00e0y nh\u00e9!",
+      "published_at": "CN, 23 thg 8 2026 10:06:00 GMT",
+      "title": "So s\u00e1nh ChatGPT vs Claude: N\u00ean ch\u1ecdn c\u00f4ng c\u1ee5 n\u00e0o t\u1ed1t?",
+      "url": "https://cellphones.com.vn/sforum/chatgpt-vs-claude"
+    },
+    {
+      "description": "Sora OpenAI l\u00e0 g\u00ec? Sora OpenAI l\u00e0 m\u00f4 h\u00ecnh ti\u00ean ti\u1ebfn, \u0111\u1ed9t ph\u00e1 m\u1edbi trong l\u0129nh v\u1ef1c tr\u00ed tu\u1ec7 nh\u00e2n t\u1ea1o. N\u00f3 \u0111\u01b0\u1ee3c gi\u1edbi thi\u1ec7u v\u00e0o ng\u00e0y 16/02/2024, do c\u00f4ng ty tr\u00ed tu\u1ec7 nh\u00e2n t\u1ea1o n\u1ed5i ti\u1ebfng OpenAI ph\u00e1t tri\u1ec3n. \u0110\u00e2y c\u0169ng l\u00e0 nh\u00e0 s\u1ea3n xu\u1ea5t c\u1ee7a chatbot Chat GPT n\u1ed5i ti\u1ebfng. Sora c\u00f3 kh\u1ea3 n\u0103ng t\u1ea1o ra c\u00e1c video ng\u1eafn d\u01b0\u1edbi 1 ph\u00fat m\u1ed9t c\u00e1ch t\u1ef1 ...",
+      "published_at": "CN, 23 thg 8 2026 20:50:00 GMT",
+      "title": "Sora OpenAI l\u00e0 g\u00ec? C\u00e1ch s\u1eed d\u1ee5ng Sora OpenAi ra sao? - CellphoneS",
+      "url": "https://cellphones.com.vn/sforum/cach-su-dung-sora-openai"
+    },
+    {
+      "description": "Gi\u1edbi thi\u1ec7u v\u1ec1 Chat GPT Plus So v\u1edbi b\u1ea3n mi\u1ec5n ph\u00ed, ChatGPT Plus mang l\u1ea1i hi\u1ec7u su\u1ea5t \u1ed5n \u0111\u1ecbnh h\u01a1n trong gi\u1edd cao \u0111i\u1ec3m. \u0110i\u1ec1u n\u00e0y \u0111\u1eb7c bi\u1ec7t h\u1eefu \u00edch v\u1edbi ng\u01b0\u1eddi l\u00e0m content, l\u1eadp tr\u00ecnh vi\u00ean, marketer ho\u1eb7c sinh vi\u00ean c\u1ea7n h\u1ed7 tr\u1ee3 h\u1ecdc t\u1eadp chuy\u00ean s\u00e2u.",
+      "published_at": "Th 7, 22 thg 8 2026 17:45:00 GMT",
+      "title": "C\u00e1ch nh\u1eadn ChatGPT Plus mi\u1ec5n ph\u00ed m\u1edbi nh\u1ea5t 2026 - CellphoneS",
+      "url": "https://cellphones.com.vn/sforum/cach-nhan-chatgpt-plus-mien-phi"
+    }
+  ],
+  "route": "LEGITIMATE_HISTORICAL_WEB_ARCHIVE",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

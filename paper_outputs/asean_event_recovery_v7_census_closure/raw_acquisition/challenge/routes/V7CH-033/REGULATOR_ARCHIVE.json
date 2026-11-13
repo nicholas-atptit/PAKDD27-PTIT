@@ -1,0 +1,80 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:45:03.143801+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-033",
+  "final_url": "https://www.bing.com/search?format=rss&q=site%3Asc.com.my+%22%22+OR+%225246%22+2022",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "site:sc.com.my \"\" OR \"5246\" 2022",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-033/REGULATOR_ARCHIVE.xml",
+  "response_bytes": 5814,
+  "response_sha256": "212872e4de9445c4cf82440145eab4b737f9b00b92d518bce00393246dbc4428",
+  "result_count": 10,
+  "results": [
+    {
+      "description": "Nightbot is an essential streamer tool for automating live chat messages, moderation, and more.",
+      "published_at": "Th 2, 24 thg 8 2026 04:06:00 GMT",
+      "title": "Nightbot",
+      "url": "https://nightbot.tv/"
+    },
+    {
+      "description": "Nightbot is an essential streamer tool for automating live chat messages, moderation, and more.",
+      "published_at": "CN, 23 thg 8 2026 14:23:00 GMT",
+      "title": "Login - Nightbot",
+      "url": "https://nightbot.tv/login"
+    },
+    {
+      "description": "Nightbot makes livestream chat management easier with custom commands, spam protection, giveaways, timers and cloud-based moderation tools.",
+      "published_at": "Th 2, 24 thg 8 2026 00:17:00 GMT",
+      "title": "Nightbot \u2013 Chat Bot for Twitch, YouTube and Live Streaming",
+      "url": "https://nightbot.my/"
+    },
+    {
+      "description": "!songs\uff1a\u67e5\u8a62\u73fe\u5728\u6b63\u64a5\u653e\u7684\u6b4c\u66f2 \u5fc5\u9808\u662f\u4f7f\u7528nightbot\u7684\u64a5\u653e\u5668\u653e\u97f3\u6a02\u624d\u53ef\u4ee5\u4f7f\u7528\u6307\u4ee4\u67e5\u8a62 !tags\uff1a\u67e5\u8a62\u6216\u7de8\u8f2f\u5be6\u6cc1\u6a19\u7c64 !title\uff1a\u67e5\u8a62\u6216\u66f4\u6539\u6a19\u984c\uff08\u6240\u6709\u4eba\u53ef\u4ee5\u4f7f\u7528\u6b64\u6307\u4ee4\u67e5\u8a62\u73fe\u6b63\u4f7f\u7528\u7684\u6a19\u984c\uff09 \u4e3b\u64ad\u6216MOD\u53ef\u4ee5\u4f7f\u7528\u6b64\u6307\u4ee4+\u534a\u5f62\u7a7a\u683c+\u65b0\u7684\u6a19\u984c\u5167\u5bb9\u4f86\u66f4\u6539\u6b64\u6642\u4f7f\u7528\u7684\u6a19\u984c",
+      "published_at": "CN, 23 thg 8 2026 05:48:00 GMT",
+      "title": "\u3010\u8a8d\u771f\u6559\u5b78\u3011\u624b\u628a\u624b\u6559\u4f60\u8a2d\u5b9aNightbot\u5976\u7238 EP1 - \u6307\u4ee4\u6559\u5b78 | \u5c0f\u7bb1\u5b50\u4e0d\u5403\u7cd6 | \u7f8e\u98df\u60c5\u5831\u5206\u4eab | \u75de\u5ba2\u90a6 | PIXNET",
+      "url": "https://unaunanana.pixnet.net/blog/posts/16032899684"
+    },
+    {
+      "description": "\u589e\u52a0\u53f0\u4e3b\u8207\u89c0\u773e\u7684\u4e92\u52d5\u6027 \u9019\u7bc7\u6587\u662f\u5f9e\u982d\u4ecb\u7d39\u5982\u4f55\u5b89\u88ddNightBot\uff0c\u70ba\u4f60\u7684\u983b\u9053\u589e\u6dfb\u4e00\u9ede\u8da3\u5473 \u4e4b\u5f8c\u6703\u70ba\u5927\u5bb6\u5e36\u4f86NightBot\u4e00\u4e9b\u6307\u4ee4\u7684\u4f7f\u7528\u53ca\u8a2d\u5b9a\u65b9\u5f0f NightBot\u9023\u7d50 https://beta.nightbot.tv/ \u5f9eNightBot\u7684\u7db2\u7ad9\u958b\u59cb\u5373\u53ef\u8a2d\u5b9a",
+      "published_at": "Th 7, 22 thg 8 2026 20:37:00 GMT",
+      "title": "Twitch NightBot \u6559\u5b78 \u57fa\u672c\u8a2d\u5b9a - asdfgh419\u7684\u5275\u4f5c - \u5df4\u54c8\u59c6\u7279",
+      "url": "https://home.gamer.com.tw/creationDetail.php?sn=4207256"
+    },
+    {
+      "description": "\u53e6\u5916\uff0c\u6211\u5011\u4e5f\u53ef\u4ee5\u76f4\u63a5\u4f7f\u7528\u804a\u5929\u5ba4\u8f38\u5165\u52a0\u5165\u6307\u4ee4\uff0c\u524d\u63d0\u662f\u5728nightbot\u7684\u5f8c\u53f0\u4e2d\uff0ccommands > default > !commands \u5fc5\u9808\u555f\u52d5 (Enabled) \u52a0\u5165\u7684\u65b9\u5f0f\u5f88\u7c21\u55ae\uff0c\u53ea\u9700\u8981\u76f4\u63a5\u5728\u804a\u5929\u5ba4\u4e0a\u8f38\u5165 !commands add !\u5b89\u5b89 \u6b61\u8fce\u4f86\u5230\u7a2e\u82b1\u53f0\uff0c\u559c\u6b61\u7684\u8a71\u8a18\u5f97\u8ffd\u8e64!",
+      "published_at": "CN, 23 thg 8 2026 07:21:00 GMT",
+      "title": "nightbot \u6559\u5b78 - e951951\u7684\u5275\u4f5c - \u5df4\u54c8\u59c6\u7279",
+      "url": "https://home.gamer.com.tw/creationDetail.php?sn=4404965"
+    },
+    {
+      "description": "\u719f\u6089TWITCH\u7684\u4eba\u61c9\u8a72\u90fd\u77e5\u9053\u5e7e\u500b\u5e38\u898b\u7684\u804a\u5929\u5ba4\u6a5f\u5668\u4eba NIGHTBOT\u5c31\u662f\u5176\u4e2d\u4e4b\u4e00 \u9019\u7bc7\u6587\u7ae0\u6703\u4e00\u6b65\u4e00\u6b65\u5e36\u5927\u5bb6\u628a\u6a5f\u5668\u4eba\u52a0\u5165\u81ea\u5df1\u7684\u5be6\u6cc1\u983b\u9053 \u4e0b\u4e00\u7bc7\u518d\u6559\u5927\u5bb6NIGHTBOT\u7684\u5e38\u898b\u529f\u80fd 1\uff0e\u5148\u9ede\u5165\u5976\u7238\u5b98\u7db2\uff1ahttps://nightbot.tv/ 2\uff0e\u9ede\u9078\u53f3\u4e0a\u767b\u5165 3\uff0e\u9078\u64c7TWITCH\u767b\u5165 4\uff0e\u9ede\u9078\u6388\u6b0a 5\uff0e\u9ede\u9078\u53f3\u4e0a\u7684 ...",
+      "published_at": "CN, 23 thg 8 2026 07:14:00 GMT",
+      "title": "\u3010\u8a8d\u771f\u6559\u5b78\u3011TWITCH\u5be6\u6cc1\u6a5f\u5668\u4eba\u5976\u7238-Nightbot\uff0c\u5728\u4f60\u7684\u983b\u9053\u88e1\u52a0\u5165\u5976\u7238 | \u5c0f\u7bb1\u5b50\u4e0d\u5403\u7cd6 - PIXNET",
+      "url": "https://unaunanana.pixnet.net/blog/posts/16032541679"
+    },
+    {
+      "description": "\u3010\u6559\u5b78\u3011\u5be6\u6cc1\u65b0\u624b\u5fc5\u770b\uff01 Twitch\u804a\u5929\u5ba4\u52a0\u5165Nightbot\u6a5f\u5668\u4eba\uff0f\u9ede\u6b4c\u7cfb\u7d71\uff0f\u6307\u4ee4\u6559\u5b78\uff5c\u6a5f\u5668\u4eba\u4f7f\u7528\u57fa\u790e\u79d8\u7b08\uff5ctwitch\u6559\u5b78\uff5c\u5be6\u6cc1\u6559\u5b78 \u5c0f\u7bb1\u5b50 1.01K subscribers Subscribe",
+      "published_at": "Th 4, 19 thg 8 2026 22:20:00 GMT",
+      "title": "\u3010\u6559\u5b78\u3011\u5be6\u6cc1\u65b0\u624b\u5fc5\u770b\uff01Twitch\u804a\u5929\u5ba4\u52a0\u5165Nightbot\u6a5f\u5668\u4eba\uff0f\u9ede\u6b4c\u7cfb\u7d71\uff0f\u6307\u4ee4\u6559\u5b78\uff5c\u6a5f\u5668\u4eba\u4f7f\u7528\u57fa\u790e\u79d8\u7b08 ... - YouTube",
+      "url": "https://www.youtube.com/watch?v=jTvv7q4zo1U"
+    },
+    {
+      "description": "\u4e3b\u984c Twitch NightBot \u6559\u5b78 \u81ea\u52d5\u56de\u8a71\u3001\u9ede\u6b4c \u68af\u592a | 2018-11-26 17:04:45 | \u5df4\u5e63 2454 | \u4eba\u6c23 63209 \u9019\u7bc7\u6703\u544a\u8a34\u5927\u5bb6\u600e\u9ebc\u8a2d\u5b9a\u81ea\u5df1\u7684\u81ea\u8a02\u56de\u8a71 \u4ee5\u53ca\u4e00\u4e9b\u7c21\u55ae\u7684\u6307\u4ee4 (\u5982\u9ede\u6b4c)",
+      "published_at": "Th 7, 22 thg 8 2026 20:44:00 GMT",
+      "title": "Twitch NightBot \u6559\u5b78 \u81ea\u52d5\u56de\u8a71\u3001\u9ede\u6b4c - asdfgh419\u7684\u5275\u4f5c - \u5df4\u54c8\u59c6\u7279",
+      "url": "https://home.gamer.com.tw/creationDetail.php?sn=4207346"
+    },
+    {
+      "description": "\u4e3b\u984c Twitch NightBot \u6559\u5b78 \u9ede\u6b4c\u7cfb\u7d71\u8a73\u7d30 \u68af\u592a | 2018-12-19 10:43:29 | \u5df4\u5e63 1120 | \u4eba\u6c23 46051 \u4e0a\u4e00\u7bc7 \u5927\u5bb6\u597d\u50cf\u6bd4\u8f03\u559c\u6b61\u61f6\u4eba\u5305\u4e00\u53e5\u6307\u4ee4\uff0c\u9019\u7bc7\u8a2d\u5b9a\u5c31\u90fd\u7528\u4e00\u53e5\u6307\u4ee4\u5e36\u904e",
+      "published_at": "CN, 23 thg 8 2026 02:20:00 GMT",
+      "title": "Twitch NightBot \u6559\u5b78 \u9ede\u6b4c\u7cfb\u7d71\u8a73\u7d30 - asdfgh419\u7684\u5275\u4f5c - \u5df4\u54c8\u59c6\u7279",
+      "url": "https://home.gamer.com.tw/artwork.php?sn=4231336"
+    }
+  ],
+  "route": "REGULATOR_ARCHIVE",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

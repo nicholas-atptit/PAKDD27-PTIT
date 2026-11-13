@@ -1,0 +1,80 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:44:56.845250+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-020",
+  "final_url": "https://www.bing.com/search?format=rss&q=%22Barito+Pacific+Tbk.%22+%22BRPT%22+2026+investor+relations+announcement",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "\"Barito Pacific Tbk.\" \"BRPT\" 2026 investor relations announcement",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-020/ISSUER_IR.xml",
+  "response_bytes": 5984,
+  "response_sha256": "39a405a22c5d6c3f960c6de6d8f5b178f468f27da95d7dd416433b658d3f9d3c",
+  "result_count": 10,
+  "results": [
+    {
+      "description": "Bank will never send such communications to you asking for your personal/confidential data. Always visit Bank's site instead of clicking on the links provided in emails/third party websites. Do not respond to pop-up windows asking for your financial or confidential information.",
+      "published_at": "Th 2, 24 thg 8 2026 04:42:00 GMT",
+      "title": "Home - Union Bank of India Online Banking",
+      "url": "https://www.unionbankonline.bank.in/"
+    },
+    {
+      "description": "Union Bank of India e-banking page is loading, please wait to access your internet banking services securely.",
+      "published_at": "Th 7, 22 thg 8 2026 19:25:00 GMT",
+      "title": "Union Bank of India - Log in to Internet Banking",
+      "url": "https://www.unionbankonline.co.in/corp/BANKAWAY?Action.ModifyBlock.Init=Y&AppSignonBankId=026&blockAcid=651402010006151&flg=P&blockReasonCode=012&blockTranNumber=180624000092&blockAmt=500&servName=RLGR&BlockExpiryDate=24/06/2018&blockId=180624000092&msgId=17"
+    },
+    {
+      "description": "Bank will never send such communications to customers asking for their personal or confidential information Always visit Bank's site instead of clicking on the links provided in emails or third party websites Do not respond to pop-up windows asking for your confidential information www.bank.com",
+      "published_at": "Th 2, 13 thg 7 2026 14:50:00 GMT",
+      "title": "Union Bank of India - Internet Banking Login",
+      "url": "https://unionbankonline.co.in/corp/AuthenticationController?__START_TRAN_FLAG__=Y&FORMSGROUP_ID__=AuthenticationFG&__EVENT_ID__=LOAD&FG_BUTTONS__=LOAD&ACTION.LOAD=Y&AuthenticationFG.LOGIN_FLAG=1&BANK_ID=026&LANGUAGE_ID=001"
+    },
+    {
+      "description": "Access Union Bank of India's internet banking services online. Manage accounts, transfer funds, pay bills, and more with secure, easy-to-use features.",
+      "published_at": "CN, 23 thg 8 2026 13:04:00 GMT",
+      "title": "Union Bank of India Internet Banking - Online Banking Services",
+      "url": "https://www.unionbankofindia.bank.in/en/details/internet-banking"
+    },
+    {
+      "description": "Union Bank of India makes buying your dream home quicker and more convenient with easy finance at your fingertips. With Union Home, grab the keys to your dream home at attractive interest rates, minimum paperwork, and the trust of Union Bank of India.",
+      "published_at": "CN, 23 thg 8 2026 12:07:00 GMT",
+      "title": "Union Bank of India - Personal, Corporate & NRI Banking Online",
+      "url": "https://www.unionbankofindia.bank.in/"
+    },
+    {
+      "description": "All-India Toll Free number 1800 22 22 44 All-India Toll Free number for PMJDY Scheme 1800 22 22 43 Dedicated Number for NRI +918061817110",
+      "published_at": "Th 2, 24 thg 8 2026 03:09:00 GMT",
+      "title": "Union Bank of India - Branch/ATM Locator",
+      "url": "https://eremit.unionbankofindia.bank.in/livebranch/searchmain.aspx"
+    },
+    {
+      "description": "As part of our technology modernization initiative, Bank is carrying out system maintenance activity on 22.08.2026 from 2.00 a.m. to 5.00 a.m. During this period banking services across our channels will not be available.",
+      "published_at": "CN, 23 thg 8 2026 17:08:00 GMT",
+      "title": "Home - Union Bank of India Online Banking",
+      "url": "https://mylang.unionbankonline.bank.in/"
+    },
+    {
+      "description": "Union Bank of India offers banking services for individuals and businesses including loans, accounts, and digital banking solutions for a seamless experience.",
+      "published_at": "Th 2, 24 thg 8 2026 01:15:00 GMT",
+      "title": "Union Bank of India",
+      "url": "https://msme.unionbankofindia.bank.in/"
+    },
+    {
+      "description": "Union Bank of India is an Indian public sector bank headquartered in Mumbai. It was established in 1919 and nationalised by the Government of India in 1969. [7] After the merger with Corporation Bank and Andhra Bank, which came into effect on 1 April 2020, UBI became one of the largest public sector banks with around 9,300 branches.",
+      "published_at": "CN, 23 thg 8 2026 04:58:00 GMT",
+      "title": "Union Bank of India - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Union_Bank_of_India"
+    },
+    {
+      "description": "Union Bank of India offers various banking products and services for personal and business needs, including loans, cards, insurance, and more.",
+      "published_at": "Th 6, 21 thg 8 2026 03:34:00 GMT",
+      "title": "Union Bank of India",
+      "url": "https://msme.unionbankofindia.bank.in/pmvk/"
+    }
+  ],
+  "route": "ISSUER_IR",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

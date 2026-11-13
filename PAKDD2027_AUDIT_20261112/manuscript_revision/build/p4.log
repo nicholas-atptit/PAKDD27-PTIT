@@ -1,0 +1,139 @@
+This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex.fmt)
+ restricted \write18 enabled.
+entering extended mode
+(main.tex
+LaTeX2e <2025-11-01>
+L3 programming layer <2025-12-24>
+(C:\Users\luong\AppData\Local\Programs\MiKTeX\tex/latex/llncs\llncs.cls
+Document Class: llncs 2025/02/25 v2.26 
+ LaTeX document class for Lecture Notes in Computer Science
+(C:\Users\luong\AppData\Local\Programs\MiKTeX\tex/latex/base\article.cls
+Document Class: article 2025/01/22 v1.4n Standard LaTeX document class
+(C:\Users\luong\AppData\Local\Programs\MiKTeX\tex/latex/base\size10.clo))
+(C:\Users\luong\AppData\Local\Programs\MiKTeX\tex/latex/tools\multicol.sty)
+(C:\Users\luong\AppData\Local\Programs\MiKTeX\tex/latex/oberdiek\aliascnt.sty))
+ (C:\Users\luong\AppData\Local\Programs\MiKTeX\tex/latex/base\fontenc.sty)
+(C:\Users\luong\AppData\Local\Programs\MiKTeX\tex/latex/lm\lmodern.sty)
+(C:\Users\luong\AppData\Local\Programs\MiKTeX\tex/latex/microtype\microtype.sty
+(C:\Users\luong\AppData\Local\Programs\MiKTeX\tex/latex/graphics\keyval.sty)
+(C:\Users\luong\AppData\Local\Programs\MiKTeX\tex/latex/etoolbox\etoolbox.sty)
+(C:\Users\luong\AppData\Local\Programs\MiKTeX\tex/latex/microtype\microtype-pdf
+tex.def)
+(C:\Users\luong\AppData\Local\Programs\MiKTeX\tex/latex/microtype\microtype.cfg
+))
+(C:\Users\luong\AppData\Local\Programs\MiKTeX\tex/latex/graphics\graphicx.sty
+(C:\Users\luong\AppData\Local\Programs\MiKTeX\tex/latex/graphics\graphics.sty
+(C:\Users\luong\AppData\Local\Programs\MiKTeX\tex/latex/graphics\trig.sty)
+(C:\Users\luong\AppData\Local\Programs\MiKTeX\tex/latex/graphics-cfg\graphics.c
+fg)
+(C:\Users\luong\AppData\Local\Programs\MiKTeX\tex/latex/graphics-def\pdftex.def
+))) (C:\Users\luong\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsmath.sty
+For additional information on amsmath, use the `?' option.
+(C:\Users\luong\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amstext.sty
+(C:\Users\luong\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsgen.sty))
+(C:\Users\luong\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsbsy.sty)
+(C:\Users\luong\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsopn.sty)
+
+Package amsmath Warning: Unable to redefine math accent \vec.
+
+) (C:\Users\luong\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\amssymb.sty
+(C:\Users\luong\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\amsfonts.sty))
+ (C:\Users\luong\AppData\Local\Programs\MiKTeX\tex/latex/booktabs\booktabs.sty)
+ (C:\Users\luong\AppData\Local\Programs\MiKTeX\tex/latex/tools\array.sty)
+(C:\Users\luong\AppData\Local\Programs\MiKTeX\tex/latex/tools\tabularx.sty)
+(C:\Users\luong\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\hyperref.sty
+(C:\Users\luong\AppData\Local\Programs\MiKTeX\tex/generic/iftex\iftex.sty)
+(C:\Users\luong\AppData\Local\Programs\MiKTeX\tex/latex/kvsetkeys\kvsetkeys.sty
+)
+(C:\Users\luong\AppData\Local\Programs\MiKTeX\tex/generic/kvdefinekeys\kvdefine
+keys.sty)
+(C:\Users\luong\AppData\Local\Programs\MiKTeX\tex/generic/pdfescape\pdfescape.s
+ty
+(C:\Users\luong\AppData\Local\Programs\MiKTeX\tex/generic/ltxcmds\ltxcmds.sty)
+(C:\Users\luong\AppData\Local\Programs\MiKTeX\tex/generic/pdftexcmds\pdftexcmds
+.sty
+(C:\Users\luong\AppData\Local\Programs\MiKTeX\tex/generic/infwarerr\infwarerr.s
+ty)))
+(C:\Users\luong\AppData\Local\Programs\MiKTeX\tex/latex/hycolor\hycolor.sty)
+(C:\Users\luong\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\nameref.sty
+(C:\Users\luong\AppData\Local\Programs\MiKTeX\tex/latex/refcount\refcount.sty)
+(C:\Users\luong\AppData\Local\Programs\MiKTeX\tex/generic/gettitlestring\gettit
+lestring.sty
+(C:\Users\luong\AppData\Local\Programs\MiKTeX\tex/latex/kvoptions\kvoptions.sty
+)))
+(C:\Users\luong\AppData\Local\Programs\MiKTeX\tex/generic/stringenc\stringenc.s
+ty) (C:\Users\luong\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\pd1enc.def
+) (C:\Users\luong\AppData\Local\Programs\MiKTeX\tex/generic/intcalc\intcalc.sty
+) (C:\Users\luong\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\puenc.def)
+(C:\Users\luong\AppData\Local\Programs\MiKTeX\tex/latex/url\url.sty)
+(C:\Users\luong\AppData\Local\Programs\MiKTeX\tex/generic/bitset\bitset.sty
+(C:\Users\luong\AppData\Local\Programs\MiKTeX\tex/generic/bigintcalc\bigintcalc
+.sty)))
+(C:\Users\luong\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\hpdftex.def
+(C:\Users\luong\AppData\Local\Programs\MiKTeX\tex/latex/rerunfilecheck\rerunfil
+echeck.sty
+(C:\Users\luong\AppData\Local\Programs\MiKTeX\tex/generic/uniquecounter\uniquec
+ounter.sty)))
+(C:\Users\luong\AppData\Local\Programs\MiKTeX\tex/latex/lm\t1lmr.fd)
+(C:\Users\luong\AppData\Local\Programs\MiKTeX\tex/latex/l3backend\l3backend-pdf
+tex.def)
+(K:\VSEF NEW PAPER\PAKDD2027_AUDIT_20261112\manuscript_revision\build\main.aux)
+(C:\Users\luong\AppData\Local\Programs\MiKTeX\tex/latex/microtype\mt-cmr.cfg)
+(C:\Users\luong\AppData\Local\Programs\MiKTeX\tex/context/base/mkii\supp-pdf.mk
+ii
+[Loading MPS to PDF converter (version 2006.09.02).]
+)
+(C:\Users\luong\AppData\Local\Programs\MiKTeX\tex/latex/epstopdf-pkg\epstopdf-b
+ase.sty
+(C:\Users\luong\AppData\Local\Programs\MiKTeX\tex/latex/00miktex\epstopdf-sys.c
+fg))
+(K:\VSEF NEW PAPER\PAKDD2027_AUDIT_20261112\manuscript_revision\build\main.out)
+(K:\VSEF NEW PAPER\PAKDD2027_AUDIT_20261112\manuscript_revision\build\main.out)
+(C:\Users\luong\AppData\Local\Programs\MiKTeX\tex/latex/lm\ot1lmr.fd)
+(C:\Users\luong\AppData\Local\Programs\MiKTeX\tex/latex/lm\omllmm.fd)
+(C:\Users\luong\AppData\Local\Programs\MiKTeX\tex/latex/lm\omslmsy.fd)
+(C:\Users\luong\AppData\Local\Programs\MiKTeX\tex/latex/lm\omxlmex.fd)
+(C:\Users\luong\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\umsa.fd)
+(C:\Users\luong\AppData\Local\Programs\MiKTeX\tex/latex/microtype\mt-msa.cfg)
+(C:\Users\luong\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\umsb.fd)
+(C:\Users\luong\AppData\Local\Programs\MiKTeX\tex/latex/microtype\mt-msb.cfg)
+(C:\Users\luong\AppData\Local\Programs\MiKTeX\tex/latex/lm\ts1lmr.fd) [1{C:/Use
+rs/luong/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map}{C:/Users/luong/AppDa
+ta/Local/Programs/MiKTeX/fonts/enc/dvips/lm/lm-ec.enc}{C:/Users/luong/AppData/L
+ocal/Programs/MiKTeX/fonts/enc/dvips/lm/lm-mathsy.enc}{C:/Users/luong/AppData/L
+ocal/Programs/MiKTeX/fonts/enc/dvips/lm/lm-rm.enc}{C:/Users/luong/AppData/Local
+/Programs/MiKTeX/fonts/enc/dvips/lm/lm-mathit.enc}{C:/Users/luong/AppData/Local
+/Programs/MiKTeX/fonts/enc/dvips/lm/lm-ts1.enc}] [2] [3] [4{C:/Users/luong/AppD
+ata/Local/Programs/MiKTeX/fonts/enc/dvips/lm/lm-mathex.enc}] [5] [6]
+Underfull \hbox (badness 1960) in paragraph at lines 183--183
+\T1/lmr/m/n/9 (+20) ences (pp), 18 source-linked
+[7] [8 <./figures/fig_matched.pdf>] [9 <./figures/fig_km.pdf>] [10]
+(K:\VSEF NEW PAPER\PAKDD2027_AUDIT_20261112\manuscript_revision\build\main.bbl
+(C:\Users\luong\AppData\Local\Programs\MiKTeX\tex/latex/lm\t1lmtt.fd) [11])
+[12]
+(K:\VSEF NEW PAPER\PAKDD2027_AUDIT_20261112\manuscript_revision\build\main.aux)
+ )
+(see the transcript file for additional information)<C:/Users/luong/AppData/Loc
+al/Programs/MiKTeX/fonts/type1/public/lm/lmbx10.pfb><C:/Users/luong/AppData/Loc
+al/Programs/MiKTeX/fonts/type1/public/lm/lmbx12.pfb><C:/Users/luong/AppData/Loc
+al/Programs/MiKTeX/fonts/type1/public/lm/lmbx9.pfb><C:/Users/luong/AppData/Loca
+l/Programs/MiKTeX/fonts/type1/public/lm/lmex10.pfb><C:/Users/luong/AppData/Loca
+l/Programs/MiKTeX/fonts/type1/public/lm/lmmi10.pfb><C:/Users/luong/AppData/Loca
+l/Programs/MiKTeX/fonts/type1/public/lm/lmmi5.pfb><C:/Users/luong/AppData/Local
+/Programs/MiKTeX/fonts/type1/public/lm/lmmi7.pfb><C:/Users/luong/AppData/Local/
+Programs/MiKTeX/fonts/type1/public/lm/lmmi9.pfb><C:/Users/luong/AppData/Local/P
+rograms/MiKTeX/fonts/type1/public/lm/lmr10.pfb><C:/Users/luong/AppData/Local/Pr
+ograms/MiKTeX/fonts/type1/public/lm/lmr5.pfb><C:/Users/luong/AppData/Local/Prog
+rams/MiKTeX/fonts/type1/public/lm/lmr6.pfb><C:/Users/luong/AppData/Local/Progra
+ms/MiKTeX/fonts/type1/public/lm/lmr7.pfb><C:/Users/luong/AppData/Local/Programs
+/MiKTeX/fonts/type1/public/lm/lmr9.pfb><C:/Users/luong/AppData/Local/Programs/M
+iKTeX/fonts/type1/public/lm/lmri10.pfb><C:/Users/luong/AppData/Local/Programs/M
+iKTeX/fonts/type1/public/lm/lmsy10.pfb><C:/Users/luong/AppData/Local/Programs/M
+iKTeX/fonts/type1/public/lm/lmsy7.pfb><C:/Users/luong/AppData/Local/Programs/Mi
+KTeX/fonts/type1/public/lm/lmsy9.pfb><C:/Users/luong/AppData/Local/Programs/MiK
+TeX/fonts/type1/public/lm/lmtt9.pfb>
+Output written on "K:\VSEF NEW PAPER\PAKDD2027_AUDIT_20261112\manuscript_revisi
+on\build\main.pdf" (12 pages, 473131 bytes).
+Transcript written on "K:\VSEF NEW PAPER\PAKDD2027_AUDIT_20261112\manuscript_re
+vision\build\main.log".
+pdflatex: major issue: So far, you have not checked for MiKTeX updates.

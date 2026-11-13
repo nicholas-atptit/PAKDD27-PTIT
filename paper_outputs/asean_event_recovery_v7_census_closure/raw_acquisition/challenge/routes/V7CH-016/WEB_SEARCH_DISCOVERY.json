@@ -1,0 +1,80 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:44:56.188410+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-016",
+  "final_url": "https://www.bing.com/search?format=rss&q=%22Adaro+Energy+Tbk.%22+%22ADRO%22+2025+%28default+OR+merger+OR+fire+OR+suspension+OR+acquisition+OR+sanction+OR+rights+issue%29",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "\"Adaro Energy Tbk.\" \"ADRO\" 2025 (default OR merger OR fire OR suspension OR acquisition OR sanction OR rights issue)",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-016/WEB_SEARCH_DISCOVERY.xml",
+  "response_bytes": 6444,
+  "response_sha256": "e9b7660776a806acb624c9f5df462bd621696ed1e0c5fb474f884f1f8916ce41",
+  "result_count": 10,
+  "results": [
+    {
+      "description": "To answer the last question: String'Write uses Ada.Streams.Write (more accurately, since Ada.Streams.Write operates on an abstract type and is dispatching, it will call whatever overriding Write has been written for the actual stream type). But it's not a shorthand. Ada.Streams.Write takes an array of Stream_Element as its parameter (Stream_Element is probably a byte). But String'Write takes a ...",
+      "published_at": "CN, 23 thg 8 2026 12:07:00 GMT",
+      "title": "How to properly read and write on sockets using Ada?",
+      "url": "https://stackoverflow.com/questions/21577579/how-to-properly-read-and-write-on-sockets-using-ada"
+    },
+    {
+      "description": "In Ada you can manipulate strings in a very similar style to C++ streams using the string catenation operator & where C++ folks use the stream insertion operator (<<). In some ways, Ada's method is better because you can nest catenated expressions, which you can't do with stream-inserted expressions.",
+      "published_at": "CN, 23 thg 8 2026 10:41:00 GMT",
+      "title": "Is there a way to format text output in Ada - Stack Overflow",
+      "url": "https://stackoverflow.com/questions/6032210/is-there-a-way-to-format-text-output-in-ada"
+    },
+    {
+      "description": "Ada programming language community",
+      "published_at": "CN, 23 thg 8 2026 22:09:00 GMT",
+      "title": "Ada Forum",
+      "url": "https://forum.ada-lang.io/"
+    },
+    {
+      "description": "The time and nature of Ada\u2019s origin mean that it was basically available only with expensive compilers for the first decade or so, as the companies that went through the trouble of developing a new compiler for this then-complex language and had it certified through ACATS needed to recoup their costs.",
+      "published_at": "Th 3, 23 thg 6 2026 16:40:00 GMT",
+      "title": "Ada's current status - General - Ada Forum",
+      "url": "https://forum.ada-lang.io/t/adas-current-status/2077"
+    },
+    {
+      "description": "Without copy-pasting my code here, how can I stop my ADA program from executing anymore lines of code during run-time if it calculates a certain value to 'X'? something like: variable_name :=",
+      "published_at": "CN, 23 thg 8 2026 02:35:00 GMT",
+      "title": "ada - How to stop execution in my program - Stack Overflow",
+      "url": "https://stackoverflow.com/questions/28487175/how-to-stop-execution-in-my-program"
+    },
+    {
+      "description": "An Ada pragma is a language feature that allows adjusting or fine-tuning the behavior of an Ada program. A number of pragmas are defined by the Ada language standard, but compiler vendors can also define their own.",
+      "published_at": "CN, 23 thg 8 2026 18:12:00 GMT",
+      "title": "task - Use of Pragmas in Ada - Stack Overflow",
+      "url": "https://stackoverflow.com/questions/2333742/use-of-pragmas-in-ada"
+    },
+    {
+      "description": "I am unable to figure out keyword separate in Ada and its depth concept. Please help me to understand by giving a small example? Lets say I have a nested procedure with ada.text_io; use ada.text_...",
+      "published_at": "Th 7, 22 thg 8 2026 18:13:00 GMT",
+      "title": "ada - How do I use \u201cseparate\" keyword - Stack Overflow",
+      "url": "https://stackoverflow.com/questions/28008052/how-do-i-use-separate-keyword"
+    },
+    {
+      "description": "The procedure Put in Ada.Float_Text_IO has three optional format-controlling parameters Fore, Aft, Exp that control the output. The meaning of these parameters is as follows: Fore denotes the number of digits (including the possible negative sign and leading zeros) before the dot; Aft denotes the number of digits after the dot (including any trailing zeros); Exp denotes the number of digits of ...",
+      "published_at": "CN, 23 thg 8 2026 16:18:00 GMT",
+      "title": "printing - print floats in ada - Stack Overflow",
+      "url": "https://stackoverflow.com/questions/4538060/print-floats-in-ada"
+    },
+    {
+      "description": "Im trying to figure out how to represent a complex number in the ada programming language. Through research I figured out about the with Ada.Numerics.Complex_Types package and looking at the package I dont see how the imaginary number 'i' is represented.",
+      "published_at": "Th 7, 22 thg 8 2026 14:24:00 GMT",
+      "title": "How do I represent a complex number in ada? - Stack Overflow",
+      "url": "https://stackoverflow.com/questions/61107597/how-do-i-represent-a-complex-number-in-ada"
+    },
+    {
+      "description": "I've got a simple package in Ada with procedures and functions. I'd like to have all the functions and procedures in a protected type. e.g. for a simple .adb file package body Pack is procedure",
+      "published_at": "CN, 23 thg 8 2026 22:16:00 GMT",
+      "title": "function - Ada protected types - Stack Overflow",
+      "url": "https://stackoverflow.com/questions/9378121/ada-protected-types"
+    }
+  ],
+  "route": "WEB_SEARCH_DISCOVERY",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

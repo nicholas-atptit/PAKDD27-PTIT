@@ -1,0 +1,60 @@
+gate,set,record,ticker,date,type,rule,reference,detail
+QC3,registry,V9EVT-f3b6a0c089b315460bfdbeb4,BTS,2024-08-02,DISAGREEMENT_REVIEW,WRONG_EVENT_FAMILY,REQUIRES_HUMAN_REVIEW,Compound board resolution: voluntary tender offers for ROCTEC/RABBIT plus an issuer rights offering; which concept governs is a judgment
+QC4 v1.0,registry,V9EVT-f097980312c34e16a7a31076,6742,2024-05-28,FN,,True,"MULTIPLE PROPOSALS YTL POWER INTERNATIONAL BERHAD (""YTLPI"" OR ""COMPANY"") (I) ACQUISITION; AND (II) UNCONDITIONAL MANDATORY TAKE-OVER OFFER ("
+QC4 v1.0,registry,V9EVT-770f8f78b970ccbd1b6f6fb6,TPIPL,2025-08-21,FP,C2_SAME_EFFECTIVE_SESSION_CLUSTER,False,Notification of the Supreme Court Judgment in the Civil Case No. Sor Wor. 4/2559 (Red Case No. Sor Wor. 7/2562) and Civil Case No. Sor Wor. 
+QC4 v1.0,registry,P2A32VN-0eb254f9b2d4d1177a2ed087,SAB,2024-12-27,FN,,True,SAB: Báo cáo kết quả chào mua công khai cổ phiếu Công ty Cổ phần Tập đoàn Bia Sài Gòn Bình Tây
+QC4 v1.0,registry,V9EVT-c0e50ce55ac1cfa5c3a64c8d,MAPI,2026-05-11,FN,,True,Disclosure of Information About the Acquisition/Mandatory Tender Offer/Refloat
+QC4 v1.0,registry,P2A32VN-e7159fed78fa978745731eb3,REE,2024-10-23,FN,,True,REE: Báo cáo kết quả chào mua công khai cổ phiếu - Platinum Victory Pte Ltd
+QC4 v1.1,registry,V9EVT-f097980312c34e16a7a31076,6742,2024-05-28,FN,,True,"MULTIPLE PROPOSALS YTL POWER INTERNATIONAL BERHAD (""YTLPI"" OR ""COMPANY"") (I) ACQUISITION; AND (II) UNCONDITIONAL MANDATORY TAKE-OVER OFFER ("
+QC4 v1.1,registry,V9EVT-770f8f78b970ccbd1b6f6fb6,TPIPL,2025-08-21,FP,C2_SAME_EFFECTIVE_SESSION_CLUSTER,False,Notification of the Supreme Court Judgment in the Civil Case No. Sor Wor. 4/2559 (Red Case No. Sor Wor. 7/2562) and Civil Case No. Sor Wor. 
+QC2-insider,heldout,H001,5235SS,2025-12-01,FN,False,Y,Changes in Sub. S-hldr's Int (Section 138 of CA 2016) - EMPLOYEES PROVIDENT FUND BOARD
+QC2-insider,heldout,H004,SHB,2026-04-22,FN,False,Y,SHB: Thông báo giao dịch mua cổ phiếu ESOP của NNB Nguyễn Huy Tài
+QC2-insider,heldout,H011,BVH,2025-01-10,FP,True,N,"BVH: Nghị quyết HĐQT về việc phê duyệt chủ trương các hợp đồng, giao dịch với người có liên quan năm 2025"
+QC2-insider,heldout,H016,5246,2025-11-11,FN,False,Y,Changes in Sub. S-hldr's Int (Section 138 of CA 2016) - KUMPULAN WANG PERSARAAN (DIPERBADANKAN)
+QC2-insider,heldout,H021,5235SS,2024-01-26,FP,True,N,"TRANSACTIONS (CHAPTER 10 OF LISTING REQUIREMENTS) : NON RELATED PARTY TRANSACTIONS PROPOSED ACQUISITION BY KLCC PROPERTY HOLDINGS BERHAD (""K"
+QC2-insider,heldout,H041,7106,2024-05-09,FP,True,N,"TRANSACTIONS (CHAPTER 10 OF LISTING REQUIREMENTS) : NON RELATED PARTY TRANSACTIONS SUPERMAX CORPORATION BERHAD (""SUPERMAX"" OR ""THE COMPANY"")"
+QC2-insider,heldout,H050,3816,2026-03-31,FN,False,Y,Changes in Sub. S-hldr's Int (Section 138 of CA 2016) - EMPLOYEES PROVIDENT FUND BOARD
+QC2-insider,heldout,H059,3034,2025-02-17,FP,True,N,TRANSACTIONS (CHAPTER 10 OF LISTING REQUIREMENTS) : NON RELATED PARTY TRANSACTIONS HAP SENG CONSOLIDATED BERHAD (“HSCB”/ “the Company”) - Pr
+QC2-insider,heldout,H068,3034,2024-09-20,FP,True,N,"TRANSACTIONS (CHAPTER 10 OF LISTING REQUIREMENTS) : NON RELATED PARTY TRANSACTIONS HAP SENG CONSOLIDATED BERHAD (""HSCB""/""the Company"")- Prop"
+QC2-insider,heldout,H080,3816,2024-08-14,FN,False,Y,Notice of Person Ceasing (Section 139 of CA 2016) - KUMPULAN WANG PERSARAAN (DIPERBADANKAN) (KWAP)
+QC2-insider,heldout,H091,1015,2024-12-24,FN,False,Y,Changes in Sub. S-hldr's Int (Section 138 of CA 2016) - EMPLOYEES PROVIDENT FUND BOARD
+QC2-insider,heldout,H092,JSMR,2025-03-27,FN,False,Y,Ownership Report or Any Changes in Ownership of Public Company Shares
+QC2-insider,heldout,H095,3034,2025-02-06,FP,True,N,TRANSACTIONS (CHAPTER 10 OF LISTING REQUIREMENTS) : NON RELATED PARTY TRANSACTIONS HAP SENG CONSOLIDATED BERHAD (“HSCB”/ “the Company”) - Pr
+QC2-insider,heldout,H096,EMTK,2025-06-12,FN,False,Y,Ownership Report or Any Changes in Ownership of Public Company Shares
+QC2-insider,heldout,H099,6742,2026-03-05,FN,False,Y,Changes in Sub. S-hldr's Int (Section 138 of CA 2016) - EMPLOYEES PROVIDENT FUND BOARD
+QC2-insider,heldout,H103,3034,2025-03-20,FP,True,N,"TRANSACTIONS (CHAPTER 10 OF LISTING REQUIREMENTS) : NON RELATED PARTY TRANSACTIONS HAP SENG CONSOLIDATED BERHAD (""HSCB""/""the Company"") - Pro"
+QC2-insider,heldout,H106,3034,2024-11-22,FP,True,N,"TRANSACTIONS (CHAPTER 10 OF LISTING REQUIREMENTS) : NON RELATED PARTY TRANSACTIONS HAP SENG CONSOLIDATED BERHAD (""HSCB""/ ""the Company"") - Pr"
+QC2-insider,heldout,H110,1961,2025-09-18,FP,True,N,TRANSACTIONS (CHAPTER 10 OF LISTING REQUIREMENTS) : RECURRENT RELATED PARTY TRANSACTIONS IOI CORPORATION BERHAD Recurrent Related Party Tran
+QC2-insider,heldout,H121,3034,2026-04-28,FP,True,N,Part A - Circular to Shareholders in relation to the Proposed Renewal of and New Shareholders' Mandate for Recurrent Related Party Transacti
+QC2-insider,heldout,H138,5296,2024-07-24,FN,False,Y,Changes in Sub. S-hldr's Int (Section 138 of CA 2016) - EMPLOYEES PROVIDENT FUND BOARD
+QC2-insider,heldout,H142,3034,2026-03-19,FP,True,N,"TRANSACTIONS (CHAPTER 10 OF LISTING REQUIREMENTS) : NON RELATED PARTY TRANSACTIONS HAP SENG CONSOLIDATED BERHAD (""HSCB""/""the Company"") - Pro"
+QC2-insider,heldout,H150,3816,2025-09-11,FN,False,Y,Changes in Sub. S-hldr's Int (Section 138 of CA 2016) - EMPLOYEES PROVIDENT FUND BOARD
+QC2-insider,heldout,H151,1961,2025-10-14,FP,True,N,TRANSACTIONS (CHAPTER 10 OF LISTING REQUIREMENTS) : RECURRENT RELATED PARTY TRANSACTIONS IOI CORPORATION BERHAD Recurrent Related Party Tran
+QC2-insider,heldout,H162,3816,2024-05-10,FN,False,Y,Changes in Sub. S-hldr's Int (Section 138 of CA 2016) - EMPLOYEES PROVIDENT FUND BOARD
+QC2-insider,heldout,H167,5246,2025-09-02,FN,False,Y,Changes in Sub. S-hldr's Int (Section 138 of CA 2016) - EMPLOYEES PROVIDENT FUND BOARD
+QC2-insider,heldout,H171,5296,2025-03-28,FP,True,N,"TRANSACTIONS (CHAPTER 10 OF LISTING REQUIREMENTS) : RECURRENT RELATED PARTY TRANSACTIONS Mr D.I.Y. Group (M) Berhad (""the Company"") - Propos"
+QC2-warrant,heldout,H140,JMART,2024-03-29,FN,False,Y,Report on the results of the Exercise of JMART-W6 (F53-5) as of March 2024
+QC2-warrant,heldout,H173,VGI,2024-11-25,FN,False,Y,Right Adjustment of VGI-W3
+QC3-debt,heldout,H048,KKP,2024-02-22,FP,True,N,"Notification of the Resignation of the Independent Director and Chairperson of AC, the BOD's Resolutions on the Dividend Payment, 2024 AGM S"
+QC3-debt,heldout,H062,HCM,2025-03-28,FP,True,N,HCM: Nghị quyết HĐQT về việc đầu tư vào trái phiếu tăng vốn cấp 2 của Vietinbank
+QC3-debt,heldout,H094,TCB,2026-03-06,FN,False,Y,TCB: Nghị quyết HĐQT về phê duyệt tái cấp hạn mức tín dụng cho OMD
+QC3-debt,heldout,H105,DELTA,2025-01-14,FP,True,N,"Notification of Proposed Issuance of U.S.$ 525,000,000 Zero Coupon Exchangeable Bonds due 2030 and exchangeable into shares of the Company b"
+ORIGINAL_PIPELINE_RECALL,heldout,H014,WSKT,2024-03-22,FN_FALSE_EXCLUSION,REJECTED,Y,PKPU insolvency proceeding against issuer | Material Information or Facts Report Trial of PKPU Case Number 390 to PT Waskita Karya (Persero) Tbk.
+ORIGINAL_PIPELINE_RECALL,heldout,H024,ADVANC,2024-07-12,FN_FALSE_EXCLUSION,REJECTED,Y,administrative court order in material dispute | Supreme Administrative Court Order on the dispute between AIS and NT on the claim of additional revenue share 
+ORIGINAL_PIPELINE_RECALL,heldout,H069,EA,2024-12-25,FN_FALSE_EXCLUSION,REJECTED,Y,rights offering subscription documents | Disclosure of the Notification of Rights and the Documents to Subscribe for Newly Issued Ordinary Shares with 
+ORIGINAL_PIPELINE_RECALL,heldout,H073,WSKT,2024-04-24,FN_FALSE_EXCLUSION,REJECTED,Y,PKPU insolvency petition | Request of the Postponement of Debt Payment Obligations (PKPU) against PT WaskIta Karya (Persero) Tbk Case Num
+ORIGINAL_PIPELINE_RECALL,heldout,H075,PGAS,2024-08-12,FN_FALSE_EXCLUSION,REJECTED,Y,important contract acquired | Acquire of Important Contract
+ORIGINAL_PIPELINE_RECALL,heldout,H082,SHB,2026-03-24,FN_FALSE_EXCLUSION,REJECTED,Y,issuer rights offering record date | SHB: Thông báo ngày ĐKCC thực hiện quyền mua cổ phiếu chào bán ra công chúng cho CĐHH
+ORIGINAL_PIPELINE_RECALL,heldout,H088,SCCC,2024-10-04,FN_FALSE_EXCLUSION,REJECTED,Y,result of takeover tender offer | Notification of the Submission of the Report on the Result of the Tender Offer to Purchase Securities in Lanna
+ORIGINAL_PIPELINE_RECALL,heldout,H109,3816,2026-03-02,FN_FALSE_EXCLUSION,REJECTED,Y,"major long-term contract | OTHERS MISC BERHAD - Provision of Long-Term Liquefied Natural Gas (""LNG"") Shipping Services to PETRONAS LNG Lt"
+ORIGINAL_PIPELINE_RECALL,heldout,H112,BTS,2024-09-20,FN_FALSE_EXCLUSION,REJECTED,Y,amended takeover tender offer (update of registered event) | Submission of the First Amendment to the Tender Offer for the Securities (Form 247-4) of Rabbit Holdings Publi
+ORIGINAL_PIPELINE_RECALL,heldout,H144,HCM,2025-11-12,FN_FALSE_EXCLUSION,REJECTED,Y,securities-regulator administrative penalty | HCM: Thông báo Quyết định của UBCKNN về việc xử phạt vi phạm hành chính
+ORIGINAL_PIPELINE_RECALL,heldout,H148,NVL,2025-08-26,FN_FALSE_EXCLUSION,REJECTED,Y,court refuses to annul arbitral award | NVL: Quyết định không hủy Phán quyết trọng tài vụ tranh chấp số 55/23 HCM
+ORIGINAL_PIPELINE_RECALL,heldout,H149,WSKT,2024-01-04,FN_FALSE_EXCLUSION,REJECTED,Y,PKPU insolvency proceeding | Trial of PKPU Case Number 391 to PT Waskita Karya (Persero) Tbk
+ORIGINAL_PIPELINE_RECALL,heldout,H169,REE,2025-11-10,FN_FALSE_EXCLUSION,REJECTED,Y,customs administrative penalty | REE: Thông báo nhận được Quyết định xử phạt vi phạm hành chính của Chi cục Hải quan khu vực XIX
+ORIGINAL_PIPELINE_RECALL,heldout,H175,WSKT,2024-06-12,FN_FALSE_EXCLUSION,REJECTED,Y,PKPU insolvency proceeding | Trial of PKPU Case Number 116 to PT Waskita Karya (Persero) Tbk
+QC7,price_panel,SEC-29c9824276ecf0bf17d7f2ef,TRUE,2023-02-20..2023-03-02,UNVERIFIED_FLAG,STALE_OR_PROVIDER_CARRIED,no independent evidence,9 rows; market-wide share 0.03
+QC7,price_panel,SEC-79dd77e06128816b38e0424c,KBANK,2024-08-21..2024-08-28,UNVERIFIED_FLAG,STALE_OR_PROVIDER_CARRIED,no independent evidence,6 rows; market-wide share 0.16
+QC7,price_panel,SEC-79dd77e06128816b38e0424c,KBANK,2024-09-16..2024-09-23,UNVERIFIED_FLAG,STALE_OR_PROVIDER_CARRIED,no independent evidence,6 rows; market-wide share 0.47
+QC7,price_panel,SEC-ad6b83483b33ee68b07d86fe,THAI,2021-02-25..2021-04-12,UNVERIFIED_FLAG,STALE_OR_PROVIDER_CARRIED,no independent evidence,31 rows; market-wide share 0.01
+QC7,price_panel,SEC-e48412de6500528bba609cda,TINS,2025-10-10..2025-10-21,UNVERIFIED_FLAG,STALE_OR_PROVIDER_CARRIED,no independent evidence,8 rows; market-wide share 0.02

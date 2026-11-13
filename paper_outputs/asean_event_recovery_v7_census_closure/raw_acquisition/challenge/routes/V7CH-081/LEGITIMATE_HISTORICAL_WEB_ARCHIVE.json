@@ -1,0 +1,80 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:45:28.000374+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-081",
+  "final_url": "https://www.bing.com/search?format=rss&q=site%3Aweb.archive.org+%22%22+%22PVD%22+2025",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "site:web.archive.org \"\" \"PVD\" 2025",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-081/LEGITIMATE_HISTORICAL_WEB_ARCHIVE.xml",
+  "response_bytes": 6221,
+  "response_sha256": "3b2b1be201a4bb7c414affd3be3ee6a1cbb74480f0c75863d397b092019c33aa",
+  "result_count": 10,
+  "results": [
+    {
+      "description": "Trong \u0111\u00f3, PVD Logging \u2013 \u0111\u01a1n v\u1ecb th\u00e0nh vi\u00ean c\u1ee7a PV Drilling \u0111\u01b0a tr\u1ea1m Mud Logging th\u1ebf h\u1ec7 m\u1edbi v\u00e0o v\u1eadn h\u00e0nh ph\u1ee5c v\u1ee5 chi\u1ebfn d\u1ecbch khoan c\u1ee7a C\u00f4ng ty \u0110i\u1ec1u h\u00e0nh D\u1ea7u kh\u00ed Ph\u00fa Qu\u1ed1c (PQPOC) l\u00e0 m\u1ed9t minh ch\u1ee9ng ti\u00eau bi\u1ec3u.",
+      "published_at": "CN, 23 thg 8 2026 20:00:00 GMT",
+      "title": "Trang ch\u1ee7 - PV Drilling",
+      "url": "https://www.pvdrilling.com.vn/"
+    },
+    {
+      "description": "N\u0103m 2009, s\u00e1p nh\u1eadp C\u00f4ng ty C\u1ed5 ph\u1ea7n \u0110\u1ea7u t\u01b0 Khoan D\u1ea7u kh\u00ed Vi\u1ec7t Nam (PVD Invest) v\u00e0o T\u1ed5ng C\u00f4ng ty C\u1ed5 ph\u1ea7n Khoan v\u00e0 D\u1ecbch v\u1ee5 Khoan D\u1ea7u kh\u00ed v\u1edbi v\u1ed1n \u0111i\u1ec1u l\u1ec7 t\u0103ng l\u00ean 2,105 t\u1ef7 \u0111\u1ed3ng.",
+      "published_at": "Th 2, 24 thg 8 2026 01:15:00 GMT",
+      "title": "PVD: T\u1ed5ng C\u00f4ng ty c\u1ed5 ph\u1ea7n Khoan v\u00e0 D\u1ecbch v\u1ee5 khoan D\u1ea7u kh\u00ed - PV DRILLING ...",
+      "url": "https://finance.vietstock.vn/PVD-tong-cong-ty-co-phan-khoan-va-dich-vu-khoan-dau-khi.htm"
+    },
+    {
+      "description": "Ng\u00e0y 26/11/2001, B\u1ed9 tr\u01b0\u1edfng, ch\u1ee7 nhi\u1ec7m v\u0103n ph\u00f2ng Ch\u00ednh ph\u1ee7 ban h\u00e0nh quy\u1ebft \u0111\u1ecbnh s\u1ed1 647/Q\u0110VPCP v\u1ec1 vi\u1ec7c th\u00e0nh l\u1eadp C\u00f4ng ty Khoan v\u00e0 D\u1ecbch v\u1ee5 Khoan D\u1ea7u kh\u00ed, \u0111\u01a1n v\u1ecb th\u00e0nh vi\u00ean c\u1ee7a T\u1ed5ng C\u00f4ng ty d\u1ea7u kh\u00ed Vi\u1ec7t Nam.C\u00f4ng ty b\u1eaft \u0111\u1ea7u ni\u00eam y\u1ebft v\u1edbi m\u00e3 PVD ng\u00e0y 05/12/2006 tr\u00ean s\u00e0n giao d\u1ecbch ...",
+      "published_at": "CN, 23 thg 8 2026 06:16:00 GMT",
+      "title": "PVD: T\u1ed5ng C\u00f4ng ty C\u1ed5 ph\u1ea7n Khoan v\u00e0 D\u1ecbch v\u1ee5 Khoan D\u1ea7u kh\u00ed (HOSE)",
+      "url": "https://cafef.vn/du-lieu/hose/pvd-tong-cong-ty-co-phan-khoan-va-dich-vu-khoan-dau-khi.chn"
+    },
+    {
+      "description": "PVD Drilling Division is one of PV Drilling\u2019s subsidiary that currently manages and operates PV Drilling owned rigs and other leased rigs (if any). As the primary division in charge of PV Drilling\u2019s core business, PVD Drilling Division always prioritizes to develop the human to ensure stable quality human resources and a selected succession ...",
+      "published_at": "Th 7, 22 thg 8 2026 14:46:00 GMT",
+      "title": "PVD Drilling Division - PV Drilling",
+      "url": "https://www.pvdrilling.com.vn/en-US/pvd-drilling-division-1"
+    },
+    {
+      "description": "PVD: Ph\u00e2n t\u00edch t\u00e0i ch\u00ednh tr\u1ef1c quan, c\u00e2n \u0111\u1ed1i k\u1ebf to\u00e1n, k\u1ebft qu\u1ea3 kinh doanh, l\u01b0u chuy\u1ec3n ti\u1ec1n t\u1ec7, thuy\u1ebft minh b\u00e1o c\u00e1o t\u00e0i ch\u00ednh, ch\u1ec9 s\u1ed1 t\u00e0i ch\u00ednh, ch\u1ec9 ti\u00eau k\u1ebf ho\u1ea1ch",
+      "published_at": "CN, 23 thg 8 2026 18:05:00 GMT",
+      "title": "PVD: T\u1ed5ng C\u00f4ng ty c\u1ed5 ph\u1ea7n Khoan v\u00e0 D\u1ecbch v\u1ee5 khoan D\u1ea7u kh\u00ed - PV DRILLING ...",
+      "url": "https://finance.vietstock.vn/PVD/tai-chinh.htm"
+    },
+    {
+      "description": "C\u00f4ng ty TNHH MTV \u0110\u1ecba v\u1eadt l\u00fd Gi\u1ebfng khoan D\u1ea7u kh\u00ed (PVD Logging) - \u0111\u01a1n v\u1ecb th\u00e0nh vi\u00ean c\u1ee7a T\u1ed5ng c\u00f4ng ty CP Khoan v\u00e0 D\u1ecbch v\u1ee5 Khoan D\u1ea7u kh\u00ed (PV Drilling) v\u1eeba \u0111\u01b0a tr\u1ea1m Mud Logging th\u1ebf h\u1ec7 m\u1edbi v\u00e0o v\u1eadn h\u00e0nh ph\u1ee5c v\u1ee5 chi\u1ebfn d\u1ecbch khoan c\u1ee7a C\u00f4ng ty \u0110i\u1ec1u h\u00e0nh D\u1ea7u kh\u00ed Ph\u00fa Qu\u1ed1c (PQPOC).",
+      "published_at": "CN, 23 thg 8 2026 19:10:00 GMT",
+      "title": "PVD - T\u1ed5ng CTCP Khoan v\u00e0 D\u1ecbch v\u1ee5 Khoan D\u1ea7u kh\u00ed",
+      "url": "https://web.fireant.vn/ma-chung-khoan/PVD"
+    },
+    {
+      "description": "Xem th\u00f4ng tin chi ti\u1ebft v\u1ec1 c\u1ed5 phi\u1ebfu T\u1ed5ng C\u00f4ng ty c\u1ed5 ph\u1ea7n Khoan v\u00e0 D\u1ecbch v\u1ee5 khoan D\u1ea7u kh\u00ed (Ch\u1ee9ng kho\u00e1n PVD) g\u1ed3m \u0110\u1ecbnh Gi\u00e1, Bi\u1ec3u \u0110\u1ed3, L\u1ecbch Tr\u1ea3 C\u1ed5 T\u1ee9c, B\u00e1o C\u00e1o v\u1ec1 T\u1ed5ng C\u00f4ng ty c\u1ed5 ph\u1ea7n Khoan v\u00e0 D\u1ecbch v\u1ee5 khoan D\u1ea7u kh\u00ed v\u00e0 h\u01a1n th\u1ebf n\u1eefa.",
+      "published_at": "CN, 23 thg 8 2026 10:27:00 GMT",
+      "title": "Gi\u00e1 C\u1ed5 Phi\u1ebfu PVD H\u00f4m Nay + Bi\u1ec3u \u0110\u1ed3 & L\u1ecbch Tr\u1ea3 C\u1ed5 T\u1ee9c",
+      "url": "https://simplize.vn/co-phieu/PVD"
+    },
+    {
+      "description": "Trong \u0111\u00f3, PVD Logging \u2013 \u0111\u01a1n v\u1ecb th\u00e0nh vi\u00ean c\u1ee7a PV Drilling \u0111\u01b0a tr\u1ea1m Mud Logging th\u1ebf h\u1ec7 m\u1edbi v\u00e0o v\u1eadn h\u00e0nh ph\u1ee5c v\u1ee5 chi\u1ebfn d\u1ecbch khoan c\u1ee7a C\u00f4ng ty \u0110i\u1ec1u h\u00e0nh D\u1ea7u kh\u00ed Ph\u00fa Qu\u1ed1c (PQPOC) l\u00e0 m\u1ed9t minh ch\u1ee9ng ti\u00eau bi\u1ec3u.",
+      "published_at": "CN, 23 thg 8 2026 14:59:00 GMT",
+      "title": "http://www.pvdrilling.com.vn",
+      "url": "http://pvd.vn/"
+    },
+    {
+      "description": "C\u1ed5 phi\u1ebfu MSN, VIB v\u00e0 PVD l\u1ecdt 't\u1ea7m ng\u1eafm' khuy\u1ebfn ngh\u1ecb mua nh\u1edd \u0111\u00e2u? C\u00e1c c\u00f4ng ty ch\u1ee9ng kho\u00e1n khuy\u1ebfn ngh\u1ecb mua c\u1ed5 phi\u1ebfu MSN, VIB v\u00e0 PVD v\u1edbi k\u1ef3 v\u1ecdng t\u0103ng tr\u01b0\u1edfng t\u1eeb 16,5% \u0111\u1ebfn 19% nh\u1edd tri\u1ec3n v\u1ecdng kinh doanh t\u00edch c\u1ef1c.",
+      "published_at": "Th 2, 24 thg 8 2026 01:36:00 GMT",
+      "title": "PVD - T\u1ed5ng CTCP Khoan v\u00e0 D\u1ecbch v\u1ee5 Khoan D\u1ea7u kh\u00ed",
+      "url": "https://fireant.vn/ma-chung-khoan/PVD"
+    },
+    {
+      "description": "PVD OFFSHORE H\u01af\u1edeNG \u1ee8NG NG\u00c0Y TH\u1ebe GI\u1edaI CH\u1ed0NG SA M\u1ea0C H\u00d3A V\u00c0 H\u1ea0N H\u00c1N N\u0102M 2026 H\u1eb1ng n\u0103m, Ng\u00e0y Th\u1ebf gi\u1edbi ch\u1ed1ng sa m\u1ea1c h\u00f3a v\u00e0 h\u1ea1n h\u00e1n (17/6) \u0111\u01b0\u1ee3c Li\u00ean h\u1ee3p qu\u1ed1c ph\u00e1t \u0111\u1ed9ng nh\u1eb1m n\u00e2ng ca...",
+      "published_at": "CN, 23 thg 8 2026 04:00:00 GMT",
+      "title": "PVD Offshore",
+      "url": "https://pvdoffshore.com.vn/"
+    }
+  ],
+  "route": "LEGITIMATE_HISTORICAL_WEB_ARCHIVE",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

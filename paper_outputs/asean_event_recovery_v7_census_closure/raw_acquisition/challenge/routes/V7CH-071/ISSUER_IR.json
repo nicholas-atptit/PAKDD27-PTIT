@@ -1,0 +1,80 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:45:20.589187+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-071",
+  "final_url": "https://www.bing.com/search?format=rss&q=%22%22+%22FF%22+2026+investor+relations+announcement",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "\"\" \"FF\" 2026 investor relations announcement",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-071/ISSUER_IR.xml",
+  "response_bytes": 5674,
+  "response_sha256": "bf8b8c909278d135644e1736d92289835a536413317b99407f05d28cb83fa1a8",
+  "result_count": 10,
+  "results": [
+    {
+      "description": "Free Fire is a multiplayer battle royale mobile game, developed and published by Garena for Android and iOS. Battle in Style and be the last survivor!",
+      "published_at": "Th 2, 24 thg 8 2026 03:45:00 GMT",
+      "title": "Garena Free Fire. Best survival Battle Royale on mobile!",
+      "url": "https://ff.garena.com/"
+    },
+    {
+      "description": "CHI\u1ebeN TH\u1eacT CH\u1ea4T v\u1edbi Free Fire, m\u1ed9t game b\u1eafn s\u00fang g\u00f3c nh\u00ecn th\u1ee9 ba mi\u1ec5n ph\u00ed c\u00f3 th\u1ec3 ch\u01a1i \u0111\u01b0\u1ee3c tr\u00ean h\u1ea7u h\u1ebft c\u00e1c thi\u1ebft b\u1ecb \u0111i\u1ec7n tho\u1ea1i th\u00f4ng minh tr\u00ean to\u00e0n c\u1ea7u. M\u1ed7i tr\u1eadn \u0111\u1ea5u k\u00e9o d\u00e0i 10 ph\u00fat s\u1ebd \u0111\u01b0a b\u1ea1n v\u00e0o m\u1ed9t tr\u1eadn \u0111\u1ea5u gay c\u1ea5n v\u1edbi nh\u1ecbp \u0111\u1ed9 nhanh. Chi\u1ebfn \u0111\u1ea5u v\u1edbi k\u1ebb th\u00f9 trong ch\u1ebf \u0111\u1ed9 Sinh t\u1ed3n, T\u1eed chi\u1ebfn ...",
+      "published_at": "Th 2, 24 thg 8 2026 03:38:00 GMT",
+      "title": "Garena Free Fire. Game b\u1eafn s\u00fang sinh t\u1ed3n hot nh\u1ea5t tr\u00ean \u0111i\u1ec7n tho\u1ea1i!",
+      "url": "https://ff.garena.com/vn/"
+    },
+    {
+      "description": "10-minute Survival Shooter! 9th Anniversary celebration begins! Free Fire's 9th Anniversary is here. Nine years of battle, and now it's time to party together! [9th Anniversary Party Lobby & Event] Step into the new 9th Anniversary 3D party lobby. Explore freely, enjoy fun social interactions, and take on arena challenges as you join the celebration. Complete tasks to unlock event items and ...",
+      "published_at": "CN, 23 thg 8 2026 08:04:00 GMT",
+      "title": "Free Fire: 9th Anniversary - Apps on Google Play",
+      "url": "https://play.google.com/store/apps/details?id=com.dts.freefireth&hl=en-US"
+    },
+    {
+      "description": "MAX Battle Royale Experience 9th Anniversary celebration begins! Free Fire's 9th Anniversary is here. Nine years of battle, and now it's time to party together! [9th Anniversary Party Lobby & Event] Step into the new 9th Anniversary 3D party lobby. Explore freely, enjoy fun social interactions, and take on arena challenges as you join the celebration. Complete tasks to unlock event items and ...",
+      "published_at": "CN, 23 thg 8 2026 08:18:00 GMT",
+      "title": "Free Fire MAX - Apps on Google Play",
+      "url": "https://play.google.com/store/apps/details?id=com.dts.freefiremax&hl=en"
+    },
+    {
+      "description": "T\u1ea3i Free Fire APK 1.130.1 cho Android. Free Fire l\u00e0 m\u1ed9t tr\u00f2 ch\u01a1i Battle Royale v\u1edbi c\u00e1c v\u00f2ng ch\u01a1i k\u00e9o d\u00e0i 30 ph\u00fat.",
+      "published_at": "CN, 23 thg 8 2026 16:18:00 GMT",
+      "title": "T\u1ea3i mi\u1ec5n ph\u00ed Free Fire APK cho Android - APKPure.com",
+      "url": "https://apkpure.com/vn/free-fire-app/com.dts.freefireth"
+    },
+    {
+      "description": "Free Fire cho Android , t\u1ea3i v\u1ec1 mi\u1ec5n ph\u00ed v\u00e0 an to\u00e0n. Free Fire phi\u00ean b\u1ea3n m\u1edbi nh\u1ea5t. \u0110\u1eafm m\u00ecnh v\u00e0o th\u1ebf gi\u1edbi c\u1ee7a Garena Free Fire, n\u01a1i c\u1ea3m gi\u00e1c h\u1ed3i h\u1ed9p v\u00e0",
+      "published_at": "CN, 23 thg 8 2026 12:22:00 GMT",
+      "title": "Free Fire cho Android - T\u1ea3i v\u1ec1",
+      "url": "https://free-fire-battlegrounds.vi.softonic.com/android"
+    },
+    {
+      "description": "C\u00e0i \u0111\u1eb7t BlueStacks \u0111\u1ec3 ch\u01a1i Free Fire: Sinh Nh\u1eadt 9 Tu\u1ed5i ngay tr\u00ean laptop hay PC, Mac ho\u1eb7c laptop c\u1ee7a b\u1ea1n. T\u1eadn h\u01b0\u1edfng tr\u1ea3i nghi\u1ec7m m\u01b0\u1ee3t m\u00e0 b\u1eb1ng b\u00e0n ph\u00edm v\u00e0 chu\u1ed9t, ho\u1eb7c tay c\u1ea7m.",
+      "published_at": "CN, 23 thg 8 2026 20:00:00 GMT",
+      "title": "Free Fire: Sinh Nh\u1eadt 9 Tu\u1ed5i - BlueStacks",
+      "url": "https://www.bluestacks.com/vi/apps/action/free-fire-battlegrounds-on-pc.html"
+    },
+    {
+      "description": "T\u1ea3i Free Fire: Sinh Nh\u1eadt 9 Tu\u1ed5i 1.130.1 cho Android. Free Fire l\u00e0 m\u1ed9t tr\u00f2 ch\u01a1i Battle Royale v\u1edbi c\u00e1c v\u00f2ng ch\u01a1i k\u00e9o d\u00e0i 30 ph\u00fat. T\u1ea3i ngay!",
+      "published_at": "CN, 23 thg 8 2026 07:07:00 GMT",
+      "title": "T\u1ea3i Free Fire cho Android - APKPure.com",
+      "url": "https://apkpure.com/vn/free-fire-app/com.dts.freefireth/download"
+    },
+    {
+      "description": "[Jujutsu Kaisen Collaboration] Explore FF-style Jujutsu High, meet Yuji Itadori and other friends, and unleash iconic Jujutsu like the Malevolent Shrine, and Unlimited Void.",
+      "published_at": "Th 7, 22 thg 8 2026 23:21:00 GMT",
+      "title": "Free Fire MAX - App Store",
+      "url": "https://apps.apple.com/us/app/free-fire-max/id1480516829"
+    },
+    {
+      "description": "Free Fire Wiki",
+      "published_at": "CN, 23 thg 8 2026 18:41:00 GMT",
+      "title": "Free Fire Wiki",
+      "url": "https://wiki.ff.garena.vn/"
+    }
+  ],
+  "route": "ISSUER_IR",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

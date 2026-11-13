@@ -1,0 +1,40 @@
+{
+  "freeze_authorized": false,
+  "frozen_at_utc": "2026-08-25T00:00:00+00:00",
+  "future_leakage": 0,
+  "input_evidence_hashes": {
+    "EVENT_COVERAGE_LEDGER_V9.csv": "a7124b00040003e1f05bc78eb8ad404ef658f5cdd7bf05df1c3e8e79fb0adc8e",
+    "EVENT_PRICE_ELIGIBILITY_V9.csv": "b6f6cc5b415b338d26bbe5f5a3bc98313c90bddf96d3b585949af0516944296c",
+    "EXHAUSTED_ROUTE_REGISTRY_V9.csv": "a16122197ee83c31509a048d67fd504e5daacd9a143f142c7ff1ce9ac5d5faa0",
+    "SEMANTIC_MULTI_AGENT_REVIEW_V9.csv": "aa130629a08120de62378ee3f26ef0c633145c35ba8a096c816b76ed76e1bf36",
+    "TRUST_ROOT_V9.json": "59502339ea90d856a795ab82028d02a234fbd0ada944bb973bd141ae9a403fba"
+  },
+  "market_coverage": {
+    "Indonesia": 0.5,
+    "Malaysia": 0.232558,
+    "Thailand": 0.833333,
+    "Vietnam": 0.306452
+  },
+  "market_terminal_counts": {
+    "Indonesia": 177,
+    "Malaysia": 60,
+    "Thailand": 420,
+    "Vietnam": 114
+  },
+  "maximum_feasible_final_snapshot": false,
+  "overall_coverage": 0.518145,
+  "reason": "CENSUS_MINIMUM_FLOOR_NOT_REACHED_IN_INDONESIA_MALAYSIA_VIETNAM_AND_OVERALL; ACQUISITION_CONTINUES_WHEN_ROUTES_REOPEN; FREEZE_RESERVED_FOR_POST_EXHAUSTION_MAXIMUM_FEASIBLE_STATE",
+  "recovery_outcomes_contained_in_this_release": false,
+  "recovery_outcomes_previously_calculated": false,
+  "schema": "ASEAN_PAPER2_PRE_OUTCOME_CENSUS_SNAPSHOT_1.0",
+  "snapshot_status": "INTERIM_PRE_OUTCOME_STATE_NOT_MAXIMUM_FEASIBLE_FINAL",
+  "unresolved_cells": 717,
+  "unresolved_reason_by_category": {
+    "ACCESS_CONTROL_BOUNDARY": 257,
+    "EXCHANGE_RESPONSE_REQUIRED": 248,
+    "ISSUER_RESPONSE_REQUIRED": 10,
+    "PAID_ARCHIVE_REQUIRED": 118,
+    "STRUCTURALLY_UNAVAILABLE_ARCHIVE": 84
+  },
+  "workflow_position": "EVIDENCE_ACQUISITION_BEFORE_MINIMUM_FLOOR"
+}

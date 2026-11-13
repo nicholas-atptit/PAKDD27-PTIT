@@ -1,0 +1,80 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:44:52.388841+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-010",
+  "final_url": "https://www.bing.com/search?format=rss&q=site%3Aidx.co.id+%22ARTO%22+2025+company+announcement",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "site:idx.co.id \"ARTO\" 2025 company announcement",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-010/EXCHANGE_ALTERNATIVE_INTERFACE.xml",
+  "response_bytes": 4631,
+  "response_sha256": "55ab7f3170a53abe78e00265f1a1fbc9f42efe73efc2197b6f42166f7d38dafb",
+  "result_count": 10,
+  "results": [
+    {
+      "description": "Use ChatGPT to answer questions, write, create images, complete work, and code\u2014all in one place. Get started for free or download the app.",
+      "published_at": "CN, 23 thg 8 2026 13:04:00 GMT",
+      "title": "ChatGPT: Chat, Work, Create & Code with AI",
+      "url": "https://chatgpt.com/"
+    },
+    {
+      "description": "Use ChatGPT to answer questions, write, create images, complete work, and code\u2014all in one place. Get started for free or download the app.",
+      "published_at": "Th 2, 24 thg 8 2026 05:11:00 GMT",
+      "title": "ChatGPT",
+      "url": "https://chatgpt.com/features"
+    },
+    {
+      "description": "We\u2019ve trained a model called ChatGPT which interacts in a conversational way. The dialogue format makes it possible for ChatGPT to answer followup questions, admit its mistakes, challenge incorrect premises, and reject inappropriate requests.",
+      "published_at": "Th 2, 24 thg 8 2026 01:00:00 GMT",
+      "title": "Introducing ChatGPT - OpenAI",
+      "url": "https://openai.com/index/chatgpt/"
+    },
+    {
+      "description": "We\u2019re launching a pilot subscription plan for ChatGPT, a conversational AI that can chat with you, answer follow-up questions, and challenge incorrect assumptions.",
+      "published_at": "CN, 23 thg 8 2026 08:04:00 GMT",
+      "title": "Introducing ChatGPT Plus - OpenAI",
+      "url": "https://openai.com/index/chatgpt-plus/"
+    },
+    {
+      "description": "OpenAI operates the service on a freemium model. Users can interact with ChatGPT through text, audio, and image prompts. ChatGPT was quickly adopted, reaching 100 million monthly active users two months after its release and 900 million weekly active users in February 2026.",
+      "published_at": "CN, 23 thg 8 2026 13:04:00 GMT",
+      "title": "ChatGPT - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/ChatGPT"
+    },
+    {
+      "description": "Log in or sign up to ChatGPT",
+      "published_at": "Th 2, 24 thg 8 2026 05:11:00 GMT",
+      "title": "Get started | ChatGPT",
+      "url": "https://chatgpt.com/auth/login"
+    },
+    {
+      "description": "Download the ChatGPT app for Windows, Mac, iPhone, and Android. Access ChatGPT Work and Codex, use voice conversations, create images, and connect your files and apps.",
+      "published_at": "Th 2, 24 thg 8 2026 05:11:00 GMT",
+      "title": "Download ChatGPT",
+      "url": "https://chatgpt.com/download/"
+    },
+    {
+      "description": "ChatGPT helps you learn, create, and get things done. Ask questions, explore ideas, write content, analyze information, and more with AI.",
+      "published_at": "Th 2, 24 thg 8 2026 03:45:00 GMT",
+      "title": "Overview | ChatGPT",
+      "url": "https://chatgpt.com/overview/"
+    },
+    {
+      "description": "Try ChatGPT Free today and use AI to write, learn, plan, and get quick answers\u2014at no cost.",
+      "published_at": "Th 2, 24 thg 8 2026 02:55:00 GMT",
+      "title": "ChatGPT Plan | Free",
+      "url": "https://chatgpt.com/plans/free/"
+    },
+    {
+      "description": "We\u2019re upgrading the GPT-5 series with warmer, more capable models and new ways to customize ChatGPT\u2019s tone and style. GPT-5.1 starts rolling out today to paid users.",
+      "published_at": "CN, 23 thg 8 2026 18:27:00 GMT",
+      "title": "GPT\u20115.1: A smarter, more conversational ChatGPT - OpenAI",
+      "url": "https://openai.com/index/gpt-5-1/"
+    }
+  ],
+  "route": "EXCHANGE_ALTERNATIVE_INTERFACE",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

@@ -1,0 +1,80 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:45:03.706995+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-032",
+  "final_url": "https://www.bing.com/search?format=rss&q=%22%22+%226742%22+2022+%28default+OR+merger+OR+fire+OR+suspension+OR+acquisition+OR+sanction+OR+rights+issue%29",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "\"\" \"6742\" 2022 (default OR merger OR fire OR suspension OR acquisition OR sanction OR rights issue)",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-032/WEB_SEARCH_DISCOVERY.xml",
+  "response_bytes": 5402,
+  "response_sha256": "9d27964ed91177a4fc43a988177ba601fa4da5cf7334719407e0f9c33629a506",
+  "result_count": 10,
+  "results": [
+    {
+      "description": "DuckDuckGo lets you search and browse like you\u2019re used to, but (unlike Google) we never track you and our browser helps block trackers from companies that run online tracking networks like Google, TikTok, and Meta (Facebook).",
+      "published_at": "CN, 23 thg 8 2026 08:04:00 GMT",
+      "title": "DuckDuckGo - Protection. Privacy. Peace of mind.",
+      "url": "https://duckduckgo.com/"
+    },
+    {
+      "description": "DuckDuckGo for Windows is a free browsing app that gives you comprehensive online privacy protection by default. Protection. Privacy. Peace of mind.",
+      "published_at": "CN, 23 thg 8 2026 08:04:00 GMT",
+      "title": "Download the DuckDuckGo Browser for Windows",
+      "url": "https://duckduckgo.com/windows"
+    },
+    {
+      "description": "DuckDuckGo ... DuckDuckGo is an American software company founded by Gabriel Weinberg in 2008 that focuses on Internet privacy. Its flagship product is a search engine named DuckDuckGo. Its later products include browser extensions and a custom DuckDuckGo web browser.",
+      "published_at": "CN, 23 thg 8 2026 08:04:00 GMT",
+      "title": "DuckDuckGo - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/DuckDuckGo"
+    },
+    {
+      "description": "DuckDuckGo private search with all AI features turned off. The classic results you expect. Always private.",
+      "published_at": "CN, 23 thg 8 2026 21:47:00 GMT",
+      "title": "DuckDuckGo No-AI: Private Search Without AI",
+      "url": "http://noai.duckduckgo.com/"
+    },
+    {
+      "description": "Coupled with other browser features like automatically blocking cookie pop-ups, our default web tracking protections give you a cleaner online experience overall with DuckDuckGo.",
+      "published_at": "CN, 23 thg 8 2026 19:24:00 GMT",
+      "title": "DuckDuckGo \u2014 Privacy, simplified.",
+      "url": "https://dd53jyxmgchu8.cloudfront.net/"
+    },
+    {
+      "description": "DuckDuckGo anonymizes your chats. By clicking 'Ask' you agree to our Privacy Policy and Terms of Service.",
+      "published_at": "Th 2, 24 thg 8 2026 04:14:00 GMT",
+      "title": "Duck.ai by DuckDuckGo. Private AI chat. Free.",
+      "url": "https://duck.ai/"
+    },
+    {
+      "description": "The DuckDuckGo subscription expands the great protection you get from our free offerings, covering even more of what you do online: \ud83d\udee1\ufe0f DuckDuckGo VPN \ud83d\udce4 Personal Info Removal (US only) \ud83c\udd98 Identity Theft Restoration Premium AI Models (new!)",
+      "published_at": "Th 2, 24 thg 8 2026 04:57:00 GMT",
+      "title": "DuckDuckGo - Facebook",
+      "url": "https://www.facebook.com/duckduckgo/"
+    },
+    {
+      "description": "DuckDuckGo is a privacy-focused search engine that doesn't collect personal data and offers users anonymous search results. It's also a secure web browser for mobile and desktop platforms.",
+      "published_at": "Th 2, 24 thg 8 2026 03:59:00 GMT",
+      "title": "Download DuckDuckGo (free) for Windows, macOS, Android, APK, iOS and ...",
+      "url": "https://gizmodo.com/download/duckduckgo"
+    },
+    {
+      "description": "That's why millions of people choose DuckDuckGo over Chrome and other browsers to search and browse online. Our built-in search engine is like Google but never tracks your searches.",
+      "published_at": "Th 2, 24 thg 8 2026 02:12:00 GMT",
+      "title": "DuckDuckGo, optional Duck.ai - Free download and install on Windows ...",
+      "url": "https://apps.microsoft.com/detail/9n74nhxch1n6"
+    },
+    {
+      "description": "The DuckDuckGo app provides the most comprehensive online privacy protection with the push of a button. With one free download, you get an everyday private Internet browser that offers seamless...",
+      "published_at": "CN, 23 thg 8 2026 22:09:00 GMT",
+      "title": "DuckDuckGo Private Browser - Apps on Google Play",
+      "url": "https://play.google.com/store/apps/details?id=com.duckduckgo.mobile.android&listing=serp&hl=en-US"
+    }
+  ],
+  "route": "WEB_SEARCH_DISCOVERY",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

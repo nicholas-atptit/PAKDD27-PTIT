@@ -1,0 +1,80 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:45:22.886022+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-074",
+  "final_url": "https://www.bing.com/search?format=rss&q=%22%22+%22SCCC%22+2026+investor+relations+announcement",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "\"\" \"SCCC\" 2026 investor relations announcement",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-074/ISSUER_IR.xml",
+  "response_bytes": 6373,
+  "response_sha256": "abc62115e5960bdd17ca389948d13124e9a162b44e42b7f88461d195d43ebbb8",
+  "result_count": 10,
+  "results": [
+    {
+      "description": "A developer who seeks to monetize his own NFT Collection atop the Capsule ecosystem A developer who seeks to build public, composable NFT Collections, potentially limiting minters of his NFT Collection to certain holders (NFT holders, wBTC holders, specific addresses, etc.)",
+      "published_at": "Th 4, 13 thg 5 2026 19:45:00 GMT",
+      "title": "Comparison to ERC-998 | Capsule Docs",
+      "url": "https://docs.capsulelabs.xyz/capsulenft/comparison-to-erc-998"
+    },
+    {
+      "description": "In a monolithic system, the backend and frontend were obvious, especially in MVC frameworks. Frontend developers worked on templates, CSS, and JavaScript files only. Backend developers handled everything else, which usually meant working with the server-side programming language on which the framework was built. The emergence of Node.js and component-based UI frameworks (written in JavaScript ...",
+      "published_at": "CN, 23 thg 8 2026 15:42:00 GMT",
+      "title": "The New \"Frontend\" | Guide to Composable Architecture - Netlify",
+      "url": "https://www.netlify.com/guide-to-composable-architecture/frontend-web-frameworks/new-frontend/"
+    },
+    {
+      "description": "Metaplex is a decentralized protocol paired with an open-source web framework that helps artists, brands, and creators create NFTs and launch self-hosted storefronts. Metaplex is the dominant NFT standard for Solana, powering the vast majority of NFT activity.",
+      "published_at": "Th 7, 15 thg 8 2026 23:37:00 GMT",
+      "title": "The Composable NFT Standard - multicoin.capital",
+      "url": "https://multicoin.capital/2022/01/18/the-composable-nft-standard/"
+    },
+    {
+      "description": "With AI-driven automation, Colle AI enables creators and developers to deploy NFTs across multiple blockchains seamlessly. The new smart contract framework ensures that NFT minting, trading, and royalty distributions operate efficiently with minimal manual intervention. This reduces the risk of errors while increasing transaction ...",
+      "published_at": "CN, 23 thg 8 2026 23:42:00 GMT",
+      "title": "Colle AI (COLLE) Strengthens Multichain NFT Ecosystem with AI-Optimized ...",
+      "url": "https://www.newsfilecorp.com/release/244811/Colle-AI-COLLE-Strengthens-Multichain-NFT-Ecosystem-with-AIOptimized-Smart-Contracts"
+    },
+    {
+      "description": "\u2022 Composable NFTs enable one NFT to own other NFTs and fungible tokens. \u2022 ERC-998 enhances user experience by allowing atomic transfers of assets. \u2022 The standard introduces top-down and bottom-up composability patterns. \u2022 It compares with other standards like ERC-721, ERC-1155, and EIP-6551. \u2022 Composability is crucial for gaming, DeFi, and metaverse applications.",
+      "published_at": "Th 7, 22 thg 8 2026 14:24:00 GMT",
+      "title": "Understanding ERC-998: The idea behind composable NFTs",
+      "url": "https://onekey.so/blog/ecosystem/understanding-erc-998-the-idea-behind-composable-nfts/"
+    },
+    {
+      "description": "Getgems is an NFT marketplace built on The Open Network blockchain. To start using the website, all you need to do is connect your wallet \u2014 and that\u2019s it. You\u2019ll have all of the marketplace\u2019s functionalities at your fingertips \u2014 buying, selling, minting, and transferring single NFTs or entire collections. If you\u2019re more of an observer, there\u2019s plenty of NFT beauty on the ...",
+      "published_at": "CN, 23 thg 8 2026 22:37:00 GMT",
+      "title": "Getgems \u2014 TON NFT Marketplace",
+      "url": "https://getgems.io/"
+    },
+    {
+      "description": "Discover the power of ERC-998: the extension to the ERC-721 standard that revolutionizes NFT ownership structures on Ethereum.",
+      "published_at": "CN, 23 thg 8 2026 23:27:00 GMT",
+      "title": "Understanding ERC-998: Composable NFTs on the Ethereum Blockchain | NFT ...",
+      "url": "https://nftnewstoday.com/2024/03/29/understanding-erc-998-composable-nfts-on-the-ethereum-blockchain/"
+    },
+    {
+      "description": "Discover the ins and outs of composable architecture as a developer, including the important components, benefits, challenges, and real-world examples.",
+      "published_at": "Th 2, 10 thg 8 2026 03:26:00 GMT",
+      "title": "Mastering Composable Architecture: A Developer's Guide - caisy",
+      "url": "https://caisy.io/blog/composable-architecture-guide"
+    },
+    {
+      "description": "The live Midnight price today is $0.01971 USD with a 24-hour trading volume of $17,153,234.67 USD. We update our NIGHT to USD price in real-time.",
+      "published_at": "Th 2, 24 thg 8 2026 04:14:00 GMT",
+      "title": "Midnight price today, NIGHT to USD live price, marketcap and chart ...",
+      "url": "https://coinmarketcap.com/currencies/midnight-network/"
+    },
+    {
+      "description": "NFTScan is the world\u2019s largest NFT data infrastructure, supporting the full amount of NFT data for 20 blockchain networks, providing multi-chain NFT data API for developers.",
+      "published_at": "CN, 23 thg 8 2026 12:07:00 GMT",
+      "title": "NFTScan | The largest NFT data infrastructure",
+      "url": "https://www.nftscan.com/"
+    }
+  ],
+  "route": "ISSUER_IR",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

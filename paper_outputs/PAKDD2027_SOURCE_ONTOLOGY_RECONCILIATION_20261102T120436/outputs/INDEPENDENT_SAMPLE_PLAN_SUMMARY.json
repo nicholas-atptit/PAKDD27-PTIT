@@ -1,0 +1,15 @@
+{
+  "original_probability_sample_n": 176,
+  "original_rejected_population_N": 25550,
+  "new_remainder_document_sample_n": 3488,
+  "remaining_population_N": 25374,
+  "new_draw_executed": false,
+  "new_labels_created": false,
+  "one_sided_95_lower_recall_at_all_correct_n29": 0.9018553723227043,
+  "independent_gold_positive_clusters_for_90pct_lower_bound_if_all_correct_pooled": 29,
+  "independent_gold_positive_clusters_per_market_bonferroni_if_all_correct": 42,
+  "initial_fresh_cluster_classification_QA_target": 400,
+  "minimum_fresh_cluster_classification_QA": 300,
+  "class_specific_worst_case_95_halfwidth_0_10_approx_n": 97,
+  "stop_rule": "If new independent positive event clusters are insufficient, recall remains NOT_IDENTIFIED. Do not pad with updates or development cases."
+}

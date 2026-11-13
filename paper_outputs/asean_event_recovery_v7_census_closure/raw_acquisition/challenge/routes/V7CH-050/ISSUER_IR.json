@@ -1,0 +1,80 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:45:10.209757+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-050",
+  "final_url": "https://www.bing.com/search?format=rss&q=%22%22+%225296%22+2026+investor+relations+announcement",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "\"\" \"5296\" 2026 investor relations announcement",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-050/ISSUER_IR.xml",
+  "response_bytes": 5070,
+  "response_sha256": "3dfb29b34dc4198e55ec00cb083d3da05eb77c1e967c802fdf4143bc32ca727a",
+  "result_count": 10,
+  "results": [
+    {
+      "description": "ChatGPT DAN, Jailbreaks prompt. Contribute to 0xk1h0/ChatGPT_DAN development by creating an account on GitHub.",
+      "published_at": "Th 3, 21 thg 3 2023 10:43:00 GMT",
+      "title": "GitHub - 0xk1h0/ChatGPT_DAN: ChatGPT DAN, Jailbreaks prompt",
+      "url": "https://github.com/0xk1h0/ChatGPT_DAN"
+    },
+    {
+      "description": "Community for current and past members of the US Air Force.",
+      "published_at": "Th 7, 17 thg 8 2024 06:02:00 GMT",
+      "title": "United States Air Force Reddit",
+      "url": "https://www.reddit.com/r/AirForce/"
+    },
+    {
+      "description": "ChatGPT\u4f7f\u7528\u6307\u5357 \u6211\u4eceChatGPT\u5f00\u59cb\u9762\u4e16\u5c31\u4e00\u76f4\u5728\u7528\uff0c\u5e26\u7ed9\u6211\u6700\u5927\u7684\u611f\u53d7\u5c31\u662f\u80fd\u964d\u4f4e\u6211\u5927\u698230%\u7684\u5de5\u4f5c\u91cf\uff0c\u6211\u8fd8\u8bb0\u5f97\u524d\u51e0\u5929\u5b95\u673a\u7684\u65f6\u5019\uff0c\u5927\u6279\u7f51\u53cb\u76f4\u547c\u584c\u4e86\uff0c\u53ef\u89c1\u5f71\u54cd\u4e4b\u6df1\u8fdc\u3002",
+      "published_at": "CN, 23 thg 8 2026 23:13:00 GMT",
+      "title": "\u767b\u5f55Chatgpt\u65f6\u51fa\u73b0\u4e86Unable to load site\u8fd9\u6837\u7684\u63d0\u793a\u3002\u53cb\u53cb\u4eec\u6211\u8be5\u600e\u4e48\u529e\uff1f",
+      "url": "https://www.zhihu.com/question/614217718"
+    },
+    {
+      "description": "The best ChatGPT that $100 can buy. Contribute to karpathy/nanochat development by creating an account on GitHub.",
+      "published_at": "CN, 08 thg 3 2026 23:55:00 GMT",
+      "title": "NanoChat \u2013 The best ChatGPT that $100 can buy - GitHub",
+      "url": "https://github.com/karpathy/nanochat"
+    },
+    {
+      "description": "Everyone is talking about ChatGPT, AI.But only 14% of people have used it (according to the latest survey by Pew Research). If you're one of the 86% who haven't used ChatGPT yet, here is the only complete ChatGPT Cheatsheet you need: \ud83d\udc47 Hope everyone find it helpful!",
+      "published_at": "Th 7, 17 thg 8 2024 03:53:00 GMT",
+      "title": "The Complete ChatGPT Cheatsheet : r/ChatGPTPromptGenius - Reddit",
+      "url": "https://www.reddit.com/r/ChatGPTPromptGenius/comments/144i0tb/the_complete_chatgpt_cheatsheet/"
+    },
+    {
+      "description": "\u4e00\u89c9\u9192\u6765\uff0ccodex\u4e0echatgpt\u5408\u5e76\u6210\u4e86\u4e00\u4e2a\u7a0b\u5e8f\uff0c\u5404\u4f4d\u600e\u4e48\u770b\uff1f\u4f60\u8ba4\u4e3a\u8fd9\u4f1a\u66f4\u6709\u5229\u4e8e\u4f60\u7684\u5de5\u4f5c\u6d41\u5417\uff1fGPT-5.6\u5168\u9762\u2026",
+      "published_at": "CN, 23 thg 8 2026 16:25:00 GMT",
+      "title": "\u5982\u4f55\u770b\u5f85 Codex \u4e0eChatGPT \u5408\u5e76\uff0c\u5b9e\u9645\u4f7f\u7528\u4f53\u9a8c\u6709\u4ec0\u4e48\u53d8\u5316\uff1f",
+      "url": "https://www.zhihu.com/question/2058849029027632241"
+    },
+    {
+      "description": "My own Prompts for Custom instructions ChatGPT. Contribute to DenisSergeevitch/chatgpt-custom-instructions development by creating an account on GitHub.",
+      "published_at": "CN, 23 thg 8 2026 04:00:00 GMT",
+      "title": "GitHub - DenisSergeevitch/chatgpt-custom-instructions: My own Prompts ...",
+      "url": "https://github.com/DenisSergeevitch/chatgpt-custom-instructions"
+    },
+    {
+      "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source \u2014 self-host for your organization with complete privacy. - f/prompts.chat",
+      "published_at": "CN, 23 thg 8 2026 11:17:00 GMT",
+      "title": "GitHub - f/prompts.chat: f.k.a. Awesome ChatGPT Prompts. Share ...",
+      "url": "https://github.com/f/prompts.chat"
+    },
+    {
+      "description": "GitHub is where people build software. More than 150 million people use GitHub to discover, fork, and contribute to over 420 million projects.",
+      "published_at": "Th 3, 18 thg 6 2024 23:55:00 GMT",
+      "title": "chatgpt-free \u00b7 GitHub Topics \u00b7 GitHub",
+      "url": "https://github.com/topics/chatgpt-free"
+    },
+    {
+      "description": "ChatGPT_CN ChatGPT\u684c\u9762\u4e2d\u6587\u7248. Contribute to lichaode/ChatGPT development by creating an account on GitHub.",
+      "published_at": "Th 7, 22 thg 8 2026 04:37:00 GMT",
+      "title": "GitHub - lichaode/ChatGPT: ChatGPT_CN ChatGPT\u684c\u9762\u4e2d\u6587\u7248",
+      "url": "https://github.com/lichaode/ChatGPT"
+    }
+  ],
+  "route": "ISSUER_IR",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

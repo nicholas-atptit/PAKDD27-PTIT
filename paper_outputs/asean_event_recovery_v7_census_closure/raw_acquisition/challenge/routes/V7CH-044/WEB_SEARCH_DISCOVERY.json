@@ -1,0 +1,80 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:45:09.162905+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-044",
+  "final_url": "https://www.bing.com/search?format=rss&q=%22%22+%223816%22+2025+%28default+OR+merger+OR+fire+OR+suspension+OR+acquisition+OR+sanction+OR+rights+issue%29",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "\"\" \"3816\" 2025 (default OR merger OR fire OR suspension OR acquisition OR sanction OR rights issue)",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-044/WEB_SEARCH_DISCOVERY.xml",
+  "response_bytes": 4690,
+  "response_sha256": "4572f78e9082b1214c4034b9cdc5f93753e67df916942926b2607222cb8c8a43",
+  "result_count": 10,
+  "results": [
+    {
+      "description": "Search the world's information, including webpages, images, videos and more. Google has many special features to help you find exactly what you're looking for.",
+      "published_at": "Th 7, 22 thg 8 2026 07:15:00 GMT",
+      "title": "Google",
+      "url": "https://www.google.co.kr/index.html"
+    },
+    {
+      "description": "Google Images. The most comprehensive image search on the web.",
+      "published_at": "CN, 23 thg 8 2026 09:01:00 GMT",
+      "title": "Google Images",
+      "url": "https://www.google.co.kr/imghp"
+    },
+    {
+      "description": "\ub0b4 \ucef4\ud4e8\ud130\uac00 \uc544\ub2cc\uac00\uc694? \uc2dc\ud06c\ub9bf \ube0c\ub77c\uc6b0\uc9d5 \ucc3d\uc744 \uc0ac\uc6a9\ud558\uc5ec \ub85c\uadf8\uc778\ud558\uc138\uc694. \uac8c\uc2a4\ud2b8 \ubaa8\ub4dc \uc0ac\uc6a9 \ubc29\ubc95 \uc790\uc138\ud788 \uc54c\uc544\ubcf4\uae30 \ub2e4\uc74c \uacc4\uc815 ...",
+      "published_at": "Th 7, 22 thg 8 2026 16:26:00 GMT",
+      "title": "\ub85c\uadf8\uc778 - Google \uacc4\uc815",
+      "url": "https://accounts.google.com/login?hl=ko"
+    },
+    {
+      "description": "Google \uacc4\uc815\uc5d0\uc11c \uc815\ubcf4, \ud65c\ub3d9, \ubcf4\uc548 \uc635\uc158, \uac1c\uc778\uc815\ubcf4 \ubcf4\ud638 \ud658\uacbd\uc124\uc815\uc744 \ud655\uc778\ud558\uace0 \uad00\ub9ac\ud558\uc5ec \ub098\uc5d0\uac8c \ub354\uc6b1 \uc798 \ub9de\ub294 Google \uc11c\ube44\uc2a4\ub97c \uc774\uc6a9\ud560 \uc218 \uc788\uc2b5\ub2c8\ub2e4.",
+      "published_at": "CN, 23 thg 8 2026 20:50:00 GMT",
+      "title": "Google \uacc4\uc815",
+      "url": "https://www.google.com/intl/ko/account/about/"
+    },
+    {
+      "description": "\ub124\uc774\ubc84\ub294 \ub2e4\uc591\ud55c \uc815\ubcf4\uc640 \uc720\uc6a9\ud55c \ucee8\ud150\uce20\ub97c \uc81c\uacf5\ud558\ub294 \ub300\ud55c\ubbfc\uad6d \ub300\ud45c \ud3ec\ud138 \uc0ac\uc774\ud2b8\uc785\ub2c8\ub2e4.",
+      "published_at": "Th 7, 22 thg 8 2026 16:33:00 GMT",
+      "title": "NAVER",
+      "url": "https://www.naver.com/"
+    },
+    {
+      "description": "Chrome\uc740 \uac15\ub825\ud55c \uc131\ub2a5\uc744 \ubc1c\ud718\ud558\ub3c4\ub85d \ub9cc\ub4e4\uc5b4\uc84c\uc2b5\ub2c8\ub2e4. \uc5d0\ub108\uc9c0 \uc808\uc57d \ubaa8\ub4dc, \uba54\ubaa8\ub9ac \uc808\uc57d \ubaa8\ub4dc\uc640 \uac19\uc740 \uae30\ub2a5\uc73c\ub85c \ud658\uacbd\uc744 \ucd5c\uc801\ud654\ud574 \ubcf4\uc138\uc694.",
+      "published_at": "CN, 23 thg 8 2026 08:11:00 GMT",
+      "title": "Chrome \uc6f9\ube0c\ub77c\uc6b0\uc800 - Google",
+      "url": "https://www.google.com/intl/ko/chrome/"
+    },
+    {
+      "description": "Google \uc774\ubbf8\uc9c0 - \uac00\uc7a5 \uad11\ubc94\uc704\ud55c \uc774\ubbf8\uc9c0 \uac80\uc0c9",
+      "published_at": "Th 7, 22 thg 8 2026 11:47:00 GMT",
+      "title": "Google \uc774\ubbf8\uc9c0",
+      "url": "https://images.google.com/?hl=ko"
+    },
+    {
+      "description": "Google \uacc4\uc815 (\uac1c\uc778\uc6a9) \ub610\ub294 Google Workspace \uacc4\uc815 (\uc5c5\ubb34\uc6a9)\uc744 \uc0ac\uc6a9\ud574 Google Drive\uc5d0 \uc561\uc138\uc2a4\ud558\uc138\uc694.",
+      "published_at": "Th 7, 22 thg 8 2026 07:36:00 GMT",
+      "title": "\ub85c\uadf8\uc778 - Google Drive",
+      "url": "https://drive.google.com/drive/my-drive?hl=ko"
+    },
+    {
+      "description": "Google \uc5b4\uc2a4\ub294 \uc9c0\uad6c\uc758 \ubaa8\uc2b5\uc744 \ub514\uc9c0\ud138\ub85c \ub9c8\uce58 \uc0ac\uc9c4\uacfc \uac19\uc774 \uc790\uc138\ud788 \ubcf4\uc5ec\uc90d\ub2c8\ub2e4. Google \uc5b4\uc2a4\uc758 \uc774\ubbf8\uc9c0\ub294 \uc5b4\ub514\uc5d0\uc11c \uc624\uace0 \uc5b4\ub5bb\uac8c \ud1b5\ud569\ub418\uba70 \uc5bc\ub9c8\ub098 \uc790\uc8fc ...",
+      "published_at": "Th 7, 22 thg 8 2026 07:36:00 GMT",
+      "title": "Google \uc5b4\uc2a4",
+      "url": "https://www.google.com/intl/ko/earth/index.html"
+    },
+    {
+      "description": "\uc218\ubc31\ub9cc \uac1c\uc758 \ucd5c\uc2e0 Android \uc571, \uac8c\uc784, \uc74c\uc545, \uc601\ud654, TV \ud504\ub85c\uadf8\ub7a8, \ub3c4\uc11c, \uc7a1\uc9c0 \ub4f1\uc744 \uc990\uae30\uc138\uc694. \uae30\uae30 \uac04\uc5d0 \uacf5\uc720\ub418\uc5b4 \uc5b8\uc81c \uc5b4\ub514\uc11c\ub4e0 \uc774\uc6a9\ud560 \uc218 \uc788\uc2b5\ub2c8\ub2e4.",
+      "published_at": "Th 7, 22 thg 8 2026 15:36:00 GMT",
+      "title": "Google Play",
+      "url": "https://play.google.com/store/apps/collection/topselling_free?hl=ko"
+    }
+  ],
+  "route": "WEB_SEARCH_DISCOVERY",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

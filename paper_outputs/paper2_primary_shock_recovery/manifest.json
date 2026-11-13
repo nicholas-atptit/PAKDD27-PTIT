@@ -1,0 +1,504 @@
+{
+  "artifact_count": 91,
+  "artifacts": [
+    {
+      "bytes": 100411,
+      "path": "FIG_P2_1_CENSUS_PROGRESS_TO_MAXIMUM.png",
+      "sha256": "7c828b9e2e89d74c93854dfefb5ad16d8fc8d41ccab926ea735eba96f1f2ce85"
+    },
+    {
+      "bytes": 13662,
+      "path": "MANIFEST_CONTROL_FILE_EXCLUSION_AUDIT.csv",
+      "sha256": "b29d486e8b7d51c6273220d19bab84bd1ddee88247229e1d0a2e3937c3e6af70"
+    },
+    {
+      "bytes": 390,
+      "path": "MANIFEST_CONTROL_FILE_EXCLUSION_AUDIT_RESULT.md",
+      "sha256": "da7f4e4ce999b3c7e4ee8068710e2952921c2f67dfe5c4cf7a2bfd1e0a2f2b5c"
+    },
+    {
+      "bytes": 978,
+      "path": "MANIFEST_CONTROL_FILE_EXCLUSION_POLICY.md",
+      "sha256": "b366fdb316db2d1c9185b371552bf0be57711fe69402e1138ce2a3d67b4a34fd"
+    },
+    {
+      "bytes": 1276,
+      "path": "MANIFEST_CONTROL_FILE_EXCLUSION_POLICY.yaml",
+      "sha256": "4ce29263ba2a784590238270b89c949577242f0864433476f08132190ad40ca5"
+    },
+    {
+      "bytes": 325,
+      "path": "P2_AFT_ADEQUACY.csv",
+      "sha256": "17c5e86f9e0c41675e9d06af66b847d28330228185679eba36ebb45f293c761c"
+    },
+    {
+      "bytes": 22790,
+      "path": "P2_ALL_80_PRIMARY_ELIGIBILITY_AUDIT.csv",
+      "sha256": "4835973917e0656eac8d753c4d1954946ee2f102365ae834e27e5da5c3bb5477"
+    },
+    {
+      "bytes": 5499,
+      "path": "P2_BLOCKER_REPORT.md",
+      "sha256": "64256b47a8cff485928bf1931fa1600bed339988e138bf6b04c527e363f3744f"
+    },
+    {
+      "bytes": 2014,
+      "path": "P2_CENSUS_GAP_RECONCILIATION_REPORT.md",
+      "sha256": "c2cf9688d38439c1b80b747468cde1f583e54247f0e496dfa49900233efefb6d"
+    },
+    {
+      "bytes": 425,
+      "path": "P2_CENSUS_GAP_TO_100.csv",
+      "sha256": "6686275872f0124de5637cdd0be77a340ed7e832cf3d25981e31e5d2b3796891"
+    },
+    {
+      "bytes": 418,
+      "path": "P2_CENSUS_GAP_TO_80.csv",
+      "sha256": "580dfbb71ae74abcbf294a96da194f1efa3c6e459451ce59f85593a3e84e4622"
+    },
+    {
+      "bytes": 419,
+      "path": "P2_CENSUS_GAP_TO_85.csv",
+      "sha256": "854d3b0ffc32070a6e83dee75ac41ff397e82ed75452f4158870bf1f3a8adc3b"
+    },
+    {
+      "bytes": 420,
+      "path": "P2_CENSUS_GAP_TO_90.csv",
+      "sha256": "8a2455d135544f75a874abc51780f47ae885bb2a2f407570f577396918be5d06"
+    },
+    {
+      "bytes": 420,
+      "path": "P2_CENSUS_GAP_TO_95.csv",
+      "sha256": "0a2d3451651b7ddc21886236d5392bf18104cdc8ecf100fcabc0181e5203c3a1"
+    },
+    {
+      "bytes": 420,
+      "path": "P2_CENSUS_GAP_TO_98.csv",
+      "sha256": "c1e18022cdc9ab5e7be374e85886bfc430113375c84bfc04bd79734aed691cfd"
+    },
+    {
+      "bytes": 682,
+      "path": "P2_CENSUS_PROGRESS_TO_MAXIMUM.csv",
+      "sha256": "4f4327f00d72385a6db349301b9cdae76196ca22d09920a8f81c5002bda4aa6f"
+    },
+    {
+      "bytes": 267,
+      "path": "P2_CENSUS_SELECTION_CHECKS.csv",
+      "sha256": "090515591ea774bdd2b79af9475076b8b18ac1f3df21d3d20d14bf39ecdae55e"
+    },
+    {
+      "bytes": 771,
+      "path": "P2_CENSUS_SELECTION_DIAGNOSTIC.csv",
+      "sha256": "fdca3cfd9dc8ab959432efc0a029865e8556105905c979dbae0a83a93c97e34a"
+    },
+    {
+      "bytes": 651,
+      "path": "P2_CENSUS_SELECTION_REPORT.md",
+      "sha256": "fb6000ab44c3a5a7d94e7d157467595853dafc194268983d728ec874bd1fcb98"
+    },
+    {
+      "bytes": 4712,
+      "path": "P2_CLAIM_MAP.csv",
+      "sha256": "5c4a5ba7097ffff3d22b03882896e29fa92866302cf845bc31d1db154a7f424d"
+    },
+    {
+      "bytes": 9652,
+      "path": "P2_CORPORATE_ACTION_PRICE_AUDIT.csv",
+      "sha256": "396babfe324aa9785415b1930a5b9af661660dec829100b53d3d2723b6a6c6fa"
+    },
+    {
+      "bytes": 325,
+      "path": "P2_COX_ADEQUACY.csv",
+      "sha256": "17c5e86f9e0c41675e9d06af66b847d28330228185679eba36ebb45f293c761c"
+    },
+    {
+      "bytes": 948,
+      "path": "P2_EFFECTIVE_SESSION_POLICY_A2.md",
+      "sha256": "a14e4b57234ea8c48bd9e7088cf1037c42310affce4e760d3b69bff0eaa44a76"
+    },
+    {
+      "bytes": 11030,
+      "path": "P2_EFFECTIVE_SESSION_RESCUE.csv",
+      "sha256": "81ce99f82fd63d6b676c0e9f189f779e7abd33557b4c48e1cdae4a3aa82d84fc"
+    },
+    {
+      "bytes": 1492,
+      "path": "P2_EVENT_ATTRITION.csv",
+      "sha256": "44a5a6ebaf42052d9b6c2c6306ef74fd4111b7919e7573731f24c850f525f8a2"
+    },
+    {
+      "bytes": 19850035,
+      "path": "P2_EVENT_PRICE_ELIGIBILITY.csv",
+      "sha256": "4712b4c35892a53d6a9cc95f004781f26ee65be7632b7121de4fd5aa953bf820"
+    },
+    {
+      "bytes": 1149,
+      "path": "P2_EVENT_VALIDITY_VS_CENSUS_POLICY_A2.md",
+      "sha256": "e34654421032757d9b718e31936a1b361e7bd0296f195238b1cc37bfc95a2252"
+    },
+    {
+      "bytes": 733,
+      "path": "P2_EVENT_VALIDITY_VS_CENSUS_POLICY_A2.yaml",
+      "sha256": "a974ad6f98910f950bcb0133bb71b6e478695f41248a45143a4e4c6f7e2d4b2b"
+    },
+    {
+      "bytes": 8196,
+      "path": "P2_EXPECTED_TECHNICAL_SAMPLE_IF_BLOCKERS_RESOLVED.csv",
+      "sha256": "48d55374c4cc47c9b7a26c04e56c5719576b19115ecc9f1aba7b8672bff8ae71"
+    },
+    {
+      "bytes": 237054,
+      "path": "P2_EXTERNAL_ONLY_BLOCKERS.csv",
+      "sha256": "59573cfb526379342bc1051eae234c14a2fede0eedb3f3accfe7c6a996372c33"
+    },
+    {
+      "bytes": 608,
+      "path": "P2_FIGURE_MAP.md",
+      "sha256": "28a625af312dceaff70b639f978b5e899e57599699e9fbc8099af187ab8f418f"
+    },
+    {
+      "bytes": 1707,
+      "path": "P2_FINAL_COHORT_FREEZE_POLICY_A2.md",
+      "sha256": "fedd5b2c0af8c65ee2ffee36149dafb20a9a8d5c71b0fc55ffb9c5a22c881812"
+    },
+    {
+      "bytes": 2306,
+      "path": "P2_FINAL_COHORT_FREEZE_POLICY_A2.yaml",
+      "sha256": "8843222b2b41acef1e3ab418f3b8cc01347f9191ebcf2039a6ad89cd441f5f92"
+    },
+    {
+      "bytes": 1876,
+      "path": "P2_FINAL_COHORT_LINEAGE.json",
+      "sha256": "c593ca10808f66d11a51f02ce8c8485bf5ee79e34c0d5c67fa5c2d74db6b8236"
+    },
+    {
+      "bytes": 265788,
+      "path": "P2_FINAL_PRE_OUTCOME_CENSUS_SNAPSHOT.csv",
+      "sha256": "3fa277f718d405f5e62182feb69cddcceeea37cccc7294e992b3ef7cd9c70a43"
+    },
+    {
+      "bytes": 1779,
+      "path": "P2_FINAL_PRE_OUTCOME_CENSUS_SNAPSHOT.json",
+      "sha256": "b879e26278c90846512b27597a557b2f4fb6cd662b960fa1593729ac852e35fc"
+    },
+    {
+      "bytes": 704,
+      "path": "P2_FOLLOWUP_POLICY_A2.md",
+      "sha256": "79c9a26f505cb6a31d5693d582a5aae43ec20e9b93f683f3341dfd2b41eb0f4d"
+    },
+    {
+      "bytes": 482,
+      "path": "P2_FOLLOWUP_POLICY_A2.yaml",
+      "sha256": "0e7b025762c2444644695249150f836ef9beb10a266ca915ac085ed25035a18d"
+    },
+    {
+      "bytes": 6837,
+      "path": "P2_FOLLOWUP_RESCUE_AUDIT.csv",
+      "sha256": "455ed5e44bc6b955d7831916769b822bbc82a2dd3e1a8cc2ed94c21abbb89c5f"
+    },
+    {
+      "bytes": 2953,
+      "path": "P2_GLOBAL_VS_ROW_BLOCKERS.csv",
+      "sha256": "cd826b93ae424f858d354189da30eb99cff0519718b7e9b8b8d567435fdc8c4e"
+    },
+    {
+      "bytes": 26167,
+      "path": "P2_MAIN_COHORT_A2.csv",
+      "sha256": "bb2333d03b46e605f88f844ed94782808eb3cc16ebe2c57b8c1a539c35eddf06"
+    },
+    {
+      "bytes": 1277,
+      "path": "P2_OVERLAP_POLICY_A2.md",
+      "sha256": "588950dd398b4181caf622d807f11fe50c2ce4c376bc4c368a7db625d969347b"
+    },
+    {
+      "bytes": 451,
+      "path": "P2_OVERLAP_POLICY_A2.yaml",
+      "sha256": "6a4f0a064cc0c04bedda21bb3c2b16a2f1955bbb32dae5666c69ba064658d8f6"
+    },
+    {
+      "bytes": 11728,
+      "path": "P2_OVERLAP_RESCUE_AUDIT.csv",
+      "sha256": "86b89616311bda043e46b9c13f5b926c8483ab06a4bfa0d33b3a94929c31a717"
+    },
+    {
+      "bytes": 1707,
+      "path": "P2_PRE_OUTCOME_STRUCTURAL_ADEQUACY_A2.csv",
+      "sha256": "2060ad5c9140738931aa9f77f247e260ad81f2d7a4c6ee3d74752d60d30aa9ca"
+    },
+    {
+      "bytes": 3034,
+      "path": "P2_PRE_OUTCOME_STRUCTURAL_ADEQUACY_A2.md",
+      "sha256": "cecd4c17c86932a1d0d1ff3147d286faf42c579e4146c3d1909a3f2484c7afe9"
+    },
+    {
+      "bytes": 4399,
+      "path": "P2_PRIMARY_EVENTS_BLOCKED_BY_CENSUS.csv",
+      "sha256": "783c3a9da5547e7c43515572a5b616b1624bac04e7462a1a5b0d8ecf142a547d"
+    },
+    {
+      "bytes": 1802,
+      "path": "P2_PRIMARY_PRICE_RESCUE_A2.csv",
+      "sha256": "7afec83ae79b0d68e99511e4e315971359fa28025e63e52a1a7d51d8c6bab282"
+    },
+    {
+      "bytes": 2767,
+      "path": "P2_PRIMARY_PRICE_RESCUE_REPORT_A2.md",
+      "sha256": "e6c3d0a547fb1c6d68e0be0066e990972309cb6b142b041b1e4ee8987d5113f3"
+    },
+    {
+      "bytes": 5008,
+      "path": "P2_PROTOCOL_A1.yaml",
+      "sha256": "b346c7d61320d51688aa9374622c09d64d2687329687f848f85b17046abac129"
+    },
+    {
+      "bytes": 5127,
+      "path": "P2_PROTOCOL_A1_FROZEN.md",
+      "sha256": "324960c6ea9dba1cdd6d3c25c082a5f22522c961559e593bcbcf266ae59df0ea"
+    },
+    {
+      "bytes": 1839,
+      "path": "P2_PROTOCOL_A2.yaml",
+      "sha256": "3545365d94fb685b1e4edc4e79e14edbc7f8c2e3be348d1c10d2fe7369147099"
+    },
+    {
+      "bytes": 2246,
+      "path": "P2_PROTOCOL_A2_FROZEN.md",
+      "sha256": "e9c98b06d4a94db6e437925b404c40844948e75dd7c095f85976cc8cdd881508"
+    },
+    {
+      "bytes": 8123,
+      "path": "P2_READINESS_GATES.json",
+      "sha256": "65a39b9da75a8e89efdea19b26d9d262765b2f6e6a21451de42208cb2a99ac2a"
+    },
+    {
+      "bytes": 1914,
+      "path": "P2_READINESS_TREE.md",
+      "sha256": "00e3548c4375c3c61ba450b496bc12ced831152824b55ee52151fa763612faf6"
+    },
+    {
+      "bytes": 2445,
+      "path": "P2_RECALL_DIAGNOSTIC_REPORT.md",
+      "sha256": "9e715a44a3a76c35139382f65a418a2477852f2fdae3f67edc3286de4bbc4904"
+    },
+    {
+      "bytes": 702,
+      "path": "P2_REFERENCE_PRICE_POLICY_A2.md",
+      "sha256": "2098125c816d3efa385ef252e9188e52089d7857d6230c06c269495059c56b21"
+    },
+    {
+      "bytes": 485,
+      "path": "P2_REFERENCE_PRICE_POLICY_A2.yaml",
+      "sha256": "391c820dbcf87f88f19f33ceb99bf7e95c1295f11dad7acd9eef020c4f7c144d"
+    },
+    {
+      "bytes": 4979,
+      "path": "P2_REFERENCE_PRICE_RESCUE.csv",
+      "sha256": "e912b8015ac540eaf120f196cf036878ceae7798de00d5d6c52295fc0f95236f"
+    },
+    {
+      "bytes": 211237,
+      "path": "P2_REMAINING_ACTIONABLE_EVIDENCE.csv",
+      "sha256": "2a32f3d7700297033c2f48fd15d866eb24e32064448229ca6015b8dc679e1a97"
+    },
+    {
+      "bytes": 837,
+      "path": "P2_SAMPLE_ADEQUACY.csv",
+      "sha256": "116e062a91c9092a03156a26339cf795ed31951e40996c899c21f38555040679"
+    },
+    {
+      "bytes": 144,
+      "path": "P2_SAMPLE_ADEQUACY_POLICY_A1.md",
+      "sha256": "5058257122e894e93f8ec7354210f9a7e16c0752883d1e26852c878f2f773369"
+    },
+    {
+      "bytes": 716,
+      "path": "P2_SAMPLE_ADEQUACY_POLICY_A1.yaml",
+      "sha256": "0b5fea760fcb3904dd47394972f940cc27a04ed01f36f397da7e049164c9c53b"
+    },
+    {
+      "bytes": 2868,
+      "path": "P2_SAMPLE_ADEQUACY_REPORT.md",
+      "sha256": "d0040338d2d617e87e0b386b5b49f6b0aaf4129a76d18150fdbd0229e11b3fc2"
+    },
+    {
+      "bytes": 277,
+      "path": "P2_SAMPLE_ADEQUACY_SUMMARY.csv",
+      "sha256": "036f1cbc51593fb6171b946307f831d838afbfec83b4b45e3708de9be527b421"
+    },
+    {
+      "bytes": 3720,
+      "path": "P2_SAMPLE_RESCUE_WATERFALL.csv",
+      "sha256": "484106b2b95c7492c830a8f7dec8db9f399cbf3a252fbbe08171cfd906e2ade3"
+    },
+    {
+      "bytes": 4703,
+      "path": "P2_SAMPLE_RESCUE_WATERFALL.md",
+      "sha256": "0e6045b44b7aedbf8ca4298228498d8c687809b98151b4a61ae04894e61f420c"
+    },
+    {
+      "bytes": 248794,
+      "path": "P2_SEMANTIC_BRANCH_COMPARISON.csv",
+      "sha256": "f4ec605f1be94c9f310bf3a512a9b9d4965c98769606dcd7bbee90f572acb1c2"
+    },
+    {
+      "bytes": 21596,
+      "path": "P2_SEMANTIC_PRIMARY_CANONICAL.csv",
+      "sha256": "90f9d59231caf99d56a2ccaa37f03e938d2679371618dc2c13d0139dbcc85053"
+    },
+    {
+      "bytes": 262,
+      "path": "P2_SEMANTIC_QA_METRICS.csv",
+      "sha256": "6549394fece9fda054a1e567233bb13fdf2d14fa258b58252eb755bb93896497"
+    },
+    {
+      "bytes": 1168,
+      "path": "P2_SEMANTIC_QA_REPORT.md",
+      "sha256": "795badccaaf1195b4006973f439c4436c765908832bec14d02d65bfe36e1f499"
+    },
+    {
+      "bytes": 202934,
+      "path": "P2_SEMANTIC_STRICT_A1.csv",
+      "sha256": "9a3ad815d2643333d280f4e744b8ea82dce4859567ba41701850af6557a4601f"
+    },
+    {
+      "bytes": 152,
+      "path": "P2_SEMANTIC_VALIDATION_POLICY_A1.md",
+      "sha256": "8220e66dfa338e51408fb3f10c5631ec624c7a89fc709a248284320f07075a74"
+    },
+    {
+      "bytes": 868,
+      "path": "P2_SEMANTIC_VALIDATION_POLICY_A1.yaml",
+      "sha256": "457d0fa8c56c7469c545e6ad2efe41993d3908c3eb68ca25e607eb1df46cb54e"
+    },
+    {
+      "bytes": 3182,
+      "path": "P2_STRICT_EVIDENCE_SENSITIVITY_COHORT_A2.csv",
+      "sha256": "7f459bff39127cb81c2ef8d2f76621d7496de228b3505d4b6b9de2ba70a02ae1"
+    },
+    {
+      "bytes": 2799,
+      "path": "P2_STRICT_EVIDENCE_SENSITIVITY_POLICY_A2.md",
+      "sha256": "5cb2fd0ef59eb8035898643ab6490a1b489072cd7a2df19ae20d1b6a8d9f4161"
+    },
+    {
+      "bytes": 3795,
+      "path": "P2_STRICT_EVIDENCE_SENSITIVITY_POLICY_A2.yaml",
+      "sha256": "2e804c93845a734441e589cc583fb1fe38525b4b6d30461c80373ae75aa46987"
+    },
+    {
+      "bytes": 8893,
+      "path": "P2_STRICT_MARKET_COUNT_CONSISTENCY_AUDIT.csv",
+      "sha256": "456902b1803c5806acc58e6b10c92c91d7bbba5920723113064c31d1a3d1f9a4"
+    },
+    {
+      "bytes": 15421,
+      "path": "P2_STRICT_MARKET_COUNT_CONSISTENCY_REPORT.md",
+      "sha256": "b482ec4eee39175f17371eeb011d8808b606ddc3ab8b0436f3662a2503c68d4f"
+    },
+    {
+      "bytes": 2724,
+      "path": "P2_STRICT_PRE_OUTCOME_ALLOWED_OUTPUTS.yaml",
+      "sha256": "28526aad28224947873e4106db110d4b6588ede7647b3dd158eba2dd3b9ef520"
+    },
+    {
+      "bytes": 3182,
+      "path": "P2_STRICT_ROBUSTNESS_COHORT_A2.csv",
+      "sha256": "7f459bff39127cb81c2ef8d2f76621d7496de228b3505d4b6b9de2ba70a02ae1"
+    },
+    {
+      "bytes": 1160,
+      "path": "P2_STRICT_SAMPLE_ADEQUACY.csv",
+      "sha256": "967975b50b5e0203d91ccbbe0924aba45f453a23f6a4b1efd69f8da4e42ed0e1"
+    },
+    {
+      "bytes": 2586,
+      "path": "P2_STRICT_SAMPLE_ADEQUACY_REPORT.md",
+      "sha256": "794fc2459124d8279b2bce8ac0b9e41991ad540b52ef8f0ffa4cc872c63f1276"
+    },
+    {
+      "bytes": 2365,
+      "path": "P2_TABLE_MAP.md",
+      "sha256": "bb1238725678b075ab0c8e151a3a3db6c3fbc84b13b1a832029ac53d9f5e00ea"
+    },
+    {
+      "bytes": 317,
+      "path": "P2_TECHNICAL_SAMPLE_CEILING_AUDIT.csv",
+      "sha256": "2f7c3fef9baa51a74ddc46a6bdd5c9046a20d79c8008325f67da266d0eedaa18"
+    },
+    {
+      "bytes": 600,
+      "path": "P2_TECHNICAL_SAMPLE_CEILING_AUDIT.md",
+      "sha256": "72a0ae2463df206a25652edc687dc8f584d76016160815b7bb74f88ae6c61c56"
+    },
+    {
+      "bytes": 3490,
+      "path": "P2_VALIDATION_REPORT.md",
+      "sha256": "45d6119162c7a79ace96707956efb38cb464359c512a0dd4365fab170b9d98b8"
+    },
+    {
+      "bytes": 76272,
+      "path": "P2_VIETNAM_PRIMARY_BACKLOG.csv",
+      "sha256": "6478c223cdded27454e848b561731c53a10ecf648812391a4d2ef865ce983529"
+    },
+    {
+      "bytes": 371,
+      "path": "P2_VIETNAM_PRIMARY_DISCOVERY_A2.csv",
+      "sha256": "30bcca57d747e0cca8da68171d741143036b1ae047ca02f9dfcaddcafb8bbbef"
+    },
+    {
+      "bytes": 966,
+      "path": "P2_VIETNAM_PRIMARY_DISCOVERY_A2.md",
+      "sha256": "0e89be664da5d6bb1d3c57f510f2876bc264097dba47780fd2303dc248f5f8f7"
+    },
+    {
+      "bytes": 1133,
+      "path": "REPRODUCIBILITY_REPORT.md",
+      "sha256": "99fbecc731a2e4fea5eb98b2ac29d990253795125d08c1dab97aff13d8822cb6"
+    }
+  ],
+  "original_manifest": {
+    "bytes": 19458,
+    "reason": "original untracked test sources named by the manifest were not recovered",
+    "sha256": "98068b768c7c0e93b9dee87a482b8d9def0c175e811a9bed1c911e6b7e1b4843",
+    "status": "NOT_RECOVERED"
+  },
+  "original_test_source_status": "NOT_RECOVERED",
+  "paper": "P2",
+  "recovered_at": "2026-09-29T00:00:00+07:00",
+  "recovery_policy": "preservation-only; no surviving canonical file overwritten",
+  "regenerated_artifacts": [
+    {
+      "bytes": 13662,
+      "path": "MANIFEST_CONTROL_FILE_EXCLUSION_AUDIT.csv",
+      "sha256": "b29d486e8b7d51c6273220d19bab84bd1ddee88247229e1d0a2e3937c3e6af70",
+      "verification": "same first-pass hash across three clean sandboxes; audit reported zero invalid states; differs from original hash"
+    },
+    {
+      "bytes": 390,
+      "path": "MANIFEST_CONTROL_FILE_EXCLUSION_AUDIT_RESULT.md",
+      "sha256": "da7f4e4ce999b3c7e4ee8068710e2952921c2f67dfe5c4cf7a2bfd1e0a2f2b5c",
+      "verification": "same first-pass hash across three clean sandboxes; audit reported zero invalid states; differs from original hash"
+    },
+    {
+      "bytes": 8893,
+      "path": "P2_STRICT_MARKET_COUNT_CONSISTENCY_AUDIT.csv",
+      "sha256": "456902b1803c5806acc58e6b10c92c91d7bbba5920723113064c31d1a3d1f9a4",
+      "verification": "same first-pass hash across three clean sandboxes; audit reported zero invalid states; differs from original hash"
+    },
+    {
+      "bytes": 15421,
+      "path": "P2_STRICT_MARKET_COUNT_CONSISTENCY_REPORT.md",
+      "sha256": "b482ec4eee39175f17371eeb011d8808b606ddc3ab8b0436f3662a2503c68d4f",
+      "verification": "same first-pass hash across three clean sandboxes; audit reported zero invalid states; differs from original hash"
+    },
+    {
+      "bytes": 3490,
+      "path": "P2_VALIDATION_REPORT.md",
+      "sha256": "45d6119162c7a79ace96707956efb38cb464359c512a0dd4365fab170b9d98b8",
+      "verification": "same first-pass hash across three clean sandboxes; audit reported zero invalid states; differs from original hash"
+    }
+  ],
+  "replay_control": "byte-exact reconstruction from sealed generator logic and original artifact count",
+  "schema": "ASEAN_PAPER_BASE_RECOVERY_MANIFEST_1.0"
+}

@@ -1,0 +1,279 @@
+{
+  "access_control_bypass_used": false,
+  "acquisition_method": "OFFICIAL_IDX_CANONICAL_MIRROR_EXACT_GAP_QUERY",
+  "archive_pages_inspected": 1,
+  "attempt_timestamp": "2026-08-24T05:29:42.698895+00:00",
+  "closure_evidence": "NONTERMINAL_EXACT_GAP_ATTEMPT;NO_COMPLETE_ENUMERATION_EVIDENCE",
+  "date_range_observed_end": "2023-08-24",
+  "date_range_observed_start": "2023-01-01",
+  "final_url": "https://block.idx.id/primary/NewsAnnouncement/GetAllAnnouncement?keywords=INCO&pageNumber=1&pageSize=1000&dateFrom=20230101&dateTo=20230824&lang=en",
+  "http_access_result": "HTTP_200",
+  "http_status": 200,
+  "market": "Indonesia",
+  "notes": "Old-window IDX response cannot establish full archive enumeration.",
+  "ontology_filter_applied": false,
+  "primary_status_after": "PARTIAL",
+  "primary_status_before": "PARTIAL",
+  "provider_declared_total": 5,
+  "records_retrieved": 5,
+  "request_error": "",
+  "request_params": {
+    "dateFrom": "20230101",
+    "dateTo": "20230824",
+    "keywords": "INCO",
+    "lang": "en",
+    "pageNumber": 1,
+    "pageSize": 1000
+  },
+  "request_url": "https://block.idx.id/primary/NewsAnnouncement/GetAllAnnouncement",
+  "response_bytes": 13428,
+  "response_headers": {
+    "Age": "0",
+    "CF-RAY": "a2fff605bb25033f-HKG",
+    "Cache-Control": "public, max-age=300",
+    "Connection": "keep-alive",
+    "Content-Encoding": "gzip",
+    "Content-Type": "application/json; charset=utf-8",
+    "Date": "Mon, 24 Aug 2026 05:29:44 GMT",
+    "Expires": "-1",
+    "Permissions-Policy": "geolocation=(), camera=(), microphone=()",
+    "Referrer-Policy": "strict-origin-when-cross-origin",
+    "Server": "cloudflare",
+    "Set-Cookie": "EGRUM_BTM=8338b812-2134-4a68-8fe7-4bf1d43561b2#~#1.B.11||0; path=/; secure, __cf_bm=.Ns4SZytSicydML3MMtAShpKrrMsEcl9oqBRHA1fKuw-1787549384.59218-1.0.1.1-dFPKOJenDCCzxYu4u2JFHVYZNbORH.EPvRvIW4LC6PD73.ws57uBMFzpu.PIlaNRFgiDx8W3LZpiq4VPL7cV6B2miYD2zFFuIX6SHL86Fr7GhMT7eVpcfSGysFAIzr_D; HttpOnly; SameSite=None; Secure; Path=/; Domain=idx.id; Expires=Mon, 24 Aug 2026 05:59:44 GMT",
+    "Strict-Transport-Security": "max-age=63072000; includeSubDomains; preload, max-age=31536000; includeSubDomains; preload",
+    "Transfer-Encoding": "chunked",
+    "X-Cache": "MISS",
+    "X-Cache-Hits": "0",
+    "X-Content-Type-Options": "nosniff, nosniff",
+    "X-Frame-Options": "SAMEORIGIN, SAMEORIGIN",
+    "X-Permitted-Cross-Domain-Policies": "strict-origin-when-cross-origin;",
+    "X-Served-By": "app2",
+    "X-XSS-Protection": "0",
+    "cf-cache-status": "DYNAMIC"
+  },
+  "response_json": {
+    "ItemCount": 5,
+    "Items": [
+      {
+        "AnnouncementNo": "01412/IR-J/VIII/2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/640bfffb59_9fdaeefef8.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230808_INCO_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31359178.pdf",
+            "PDFFilename": "640bfffb59_9fdaeefef8.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/32f385fa7d_a8c3ccf22c.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230808_INCO_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31359178_lamp1.pdf",
+            "PDFFilename": "32f385fa7d_a8c3ccf22c.pdf"
+          }
+        ],
+        "Code": "INCO                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230808203622-01412/IR-J/VIII/2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31359178-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31359178-0\",\"PDFFilename\":\"32f385fa7d_a8c3ccf22c.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/32f385fa7d_a8c3ccf22c.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230808_INCO_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31359178_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31359178-0\",\"PDFFilename\":\"640bfffb59_9fdaeefef8.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/640bfffb59_9fdaeefef8.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230808_INCO_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31359178.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-08-08T20:36:22",
+        "Title": "Monthly Report of Securities Holders Registration"
+      },
+      {
+        "AnnouncementNo": "01291/IR-J/VII/2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/29d2903b0a_c500dc5bf5.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230727_INCO_Laporan Informasi dan Fakta Material_31354909.pdf",
+            "PDFFilename": "29d2903b0a_c500dc5bf5.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/bb39a275dd_b5d4b78392.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230727_INCO_Laporan Informasi dan Fakta Material_31354909_lamp1.pdf",
+            "PDFFilename": "bb39a275dd_b5d4b78392.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/1f6b7cb1ba_c73de98ed0.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230727_INCO_Laporan Informasi dan Fakta Material_31354909_lamp3.pdf",
+            "PDFFilename": "1f6b7cb1ba_c73de98ed0.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/b8b98ae84b_1974ec1f33.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230727_INCO_Laporan Informasi dan Fakta Material_31354909_lamp2.pdf",
+            "PDFFilename": "b8b98ae84b_1974ec1f33.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/2687cd750a_235f849708.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230727_INCO_Laporan Informasi dan Fakta Material_31354909_lamp5.pdf",
+            "PDFFilename": "2687cd750a_235f849708.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/04a3eec4d8_84efe06974.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230727_INCO_Laporan Informasi dan Fakta Material_31354909_lamp4.pdf",
+            "PDFFilename": "04a3eec4d8_84efe06974.pdf"
+          }
+        ],
+        "Code": "INCO                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230727230047-01291/IR-J/VII/2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31354909-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31354909-0\",\"PDFFilename\":\"bb39a275dd_b5d4b78392.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/bb39a275dd_b5d4b78392.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230727_INCO_Laporan Informasi dan Fakta Material_31354909_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31354909-0\",\"PDFFilename\":\"1f6b7cb1ba_c73de98ed0.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/1f6b7cb1ba_c73de98ed0.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230727_INCO_Laporan Informasi dan Fakta Material_31354909_lamp3.pdf\"},{\"JMSXGroupID\":\"f-31354909-0\",\"PDFFilename\":\"b8b98ae84b_1974ec1f33.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/b8b98ae84b_1974ec1f33.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230727_INCO_Laporan Informasi dan Fakta Material_31354909_lamp2.pdf\"},{\"JMSXGroupID\":\"f-31354909-0\",\"PDFFilename\":\"2687cd750a_235f849708.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/2687cd750a_235f849708.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230727_INCO_Laporan Informasi dan Fakta Material_31354909_lamp5.pdf\"},{\"JMSXGroupID\":\"f-31354909-0\",\"PDFFilename\":\"04a3eec4d8_84efe06974.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/04a3eec4d8_84efe06974.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230727_INCO_Laporan Informasi dan Fakta Material_31354909_lamp4.pdf\"},{\"JMSXGroupID\":\"f-31354909-0\",\"PDFFilename\":\"29d2903b0a_c500dc5bf5.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/29d2903b0a_c500dc5bf5.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230727_INCO_Laporan Informasi dan Fakta Material_31354909.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-07-27T23:00:47",
+        "Title": "Material Information or Facts Report null"
+      },
+      {
+        "AnnouncementNo": "01223/IR-J/VII/2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/c83e152fc4_2e8b6ca3ed.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230718_INCO_Laporan Informasi dan Fakta Material_31342637.pdf",
+            "PDFFilename": "c83e152fc4_2e8b6ca3ed.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/42bbc99f38_7fcbef9b3e.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230718_INCO_Laporan Informasi dan Fakta Material_31342637_lamp1.pdf",
+            "PDFFilename": "42bbc99f38_7fcbef9b3e.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/3e6bf9f539_67c5ed210d.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230718_INCO_Laporan Informasi dan Fakta Material_31342637_lamp2.pdf",
+            "PDFFilename": "3e6bf9f539_67c5ed210d.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/da48046d14_5191c09cbe.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230718_INCO_Laporan Informasi dan Fakta Material_31342637_lamp3.pdf",
+            "PDFFilename": "da48046d14_5191c09cbe.pdf"
+          }
+        ],
+        "Code": "INCO                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230718160420-01223/IR-J/VII/2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31342637-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31342637-0\",\"PDFFilename\":\"42bbc99f38_7fcbef9b3e.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/42bbc99f38_7fcbef9b3e.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230718_INCO_Laporan Informasi dan Fakta Material_31342637_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31342637-0\",\"PDFFilename\":\"3e6bf9f539_67c5ed210d.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/3e6bf9f539_67c5ed210d.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230718_INCO_Laporan Informasi dan Fakta Material_31342637_lamp2.pdf\"},{\"JMSXGroupID\":\"f-31342637-0\",\"PDFFilename\":\"da48046d14_5191c09cbe.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/da48046d14_5191c09cbe.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230718_INCO_Laporan Informasi dan Fakta Material_31342637_lamp3.pdf\"},{\"JMSXGroupID\":\"f-31342637-0\",\"PDFFilename\":\"c83e152fc4_2e8b6ca3ed.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/c83e152fc4_2e8b6ca3ed.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230718_INCO_Laporan Informasi dan Fakta Material_31342637.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-07-18T16:04:20",
+        "Title": "Material Information or Facts Report null"
+      },
+      {
+        "AnnouncementNo": "01219/IR-J/VII/2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/0fe948901e_828f26a3ff.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230710_INCO_Laporan Bulanan Aktivitas Eksplorasi_31339686.pdf",
+            "PDFFilename": "0fe948901e_828f26a3ff.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/98e3cd7d04_e27c9c8355.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230710_INCO_Laporan Bulanan Aktivitas Eksplorasi_31339686_lamp1.pdf",
+            "PDFFilename": "98e3cd7d04_e27c9c8355.pdf"
+          }
+        ],
+        "Code": "INCO                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230710134636-01219/IR-J/VII/2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31339686-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31339686-0\",\"PDFFilename\":\"98e3cd7d04_e27c9c8355.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/98e3cd7d04_e27c9c8355.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230710_INCO_Laporan Bulanan Aktivitas Eksplorasi_31339686_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31339686-0\",\"PDFFilename\":\"0fe948901e_828f26a3ff.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/0fe948901e_828f26a3ff.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230710_INCO_Laporan Bulanan Aktivitas Eksplorasi_31339686.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-07-10T13:46:36",
+        "Title": "Monthly Exploration Activities Report"
+      },
+      {
+        "AnnouncementNo": "01190/IR-J/VII/2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/96a74db8cc_6856529f40.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230705_INCO_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31337226.pdf",
+            "PDFFilename": "96a74db8cc_6856529f40.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/d26cc9036a_c57bde3809.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230705_INCO_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31337226_lamp1.pdf",
+            "PDFFilename": "d26cc9036a_c57bde3809.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/512d72f651_b997411d29.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230705_INCO_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31337226_lamp2.pdf",
+            "PDFFilename": "512d72f651_b997411d29.pdf"
+          }
+        ],
+        "Code": "INCO                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230710130322-01190/IR-J/VII/2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31337226-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31337226-0\",\"PDFFilename\":\"d26cc9036a_c57bde3809.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/d26cc9036a_c57bde3809.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230705_INCO_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31337226_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31337226-0\",\"PDFFilename\":\"512d72f651_b997411d29.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/512d72f651_b997411d29.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230705_INCO_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31337226_lamp2.pdf\"},{\"JMSXGroupID\":\"f-31337226-0\",\"PDFFilename\":\"96a74db8cc_6856529f40.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/96a74db8cc_6856529f40.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230705_INCO_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31337226.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-07-10T13:03:22",
+        "Title": "Monthly Report of Securities Holders Registration"
+      }
+    ],
+    "PageCount": 1,
+    "PageNumber": 1,
+    "PageSize": 1000
+  },
+  "response_sha256": "ffdefee87b7ed8a9cbd1e9e50017c14bcd6df21763868ec25136ff7ce440f510",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CELL_CLOSURE_CAPTURE_1.0",
+  "secondary_diagnostic_flags": "ARCHIVE_TRUNCATION;HISTORICAL_EXPORT_REQUIRED",
+  "security_id": "SEC-48c446c163315a1057a2e8c4",
+  "source": "IDX",
+  "source_type": "TIER_1_EXCHANGE",
+  "structurally_unresolved": true,
+  "ticker": "INCO",
+  "warm_http_status": null,
+  "year": 2023
+}

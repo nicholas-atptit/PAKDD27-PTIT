@@ -1,0 +1,3 @@
+# Follow-up policy A2
+
+KM/RMST require risk sets, not complete 100-session histories: an event needs at least ONE valid post-event observation, a valid reference, and valid timing; shorter histories are RIGHT-CENSORED at the last observable session and are never coded as nonrecoveries at unobserved horizons. Recovery@100 is computed only on the observed risk set. Audit result: the upstream FOLLOWUP_VALID flag already implements exactly the one-observation rule (verified by exact cross-tabulation of the 80 primaries), so previously-followup-blocked N = 5, rescued N = 0, still-unusable N = 5. The rule is frozen so later versions cannot silently reintroduce a mechanical 100-session requirement.

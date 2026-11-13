@@ -1,0 +1,74 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:44:59.748579+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-027",
+  "final_url": "https://www.bing.com/search?format=rss&q=%22%22+%227106%22+2021+investor+relations+announcement",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "\"\" \"7106\" 2021 investor relations announcement",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-027/ISSUER_IR.xml",
+  "response_bytes": 4674,
+  "response_sha256": "f89cdf0de1806b67057573de40e41f34c90fa49ec550d51a2686e08414827e68",
+  "result_count": 9,
+  "results": [
+    {
+      "description": "New Couple Reels || New Instagram Trending Couple Reels || Instagram Reels EBRAHIM. 7X.",
+      "published_at": "CN, 23 thg 8 2026 11:24:00 GMT",
+      "title": "#reels - YouTube",
+      "url": "https://www.youtube.com/hashtag/reels"
+    },
+    {
+      "description": "Welcome to Short Reels, the home of short-form comedy videos that are sure to make you laugh out loud! Our channel is dedicated to bringing you the funniest and most entertaining content from...",
+      "published_at": "CN, 23 thg 8 2026 13:12:00 GMT",
+      "title": "Short Reels - YouTube",
+      "url": "https://www.youtube.com/@Shortreels-com/videos"
+    },
+    {
+      "description": "Instagram launched Instagram Reels as a short-form video feature for creating 15 to 90-second vertical clips with music, AR effects, and editing tools.",
+      "published_at": "Th 2, 24 thg 8 2026 04:21:00 GMT",
+      "title": "Instagram Reels \u2022 759M reels on Instagram",
+      "url": "https://www.instagram.com/popular/instagram-reels/"
+    },
+    {
+      "description": "Behance Short Reels are high-energy, vertical video compilations tailored for Instagram, TikTok, and YouTube Shorts. They focus on fast pacing, eye-catching visuals, and grab attention within the... more",
+      "published_at": "CN, 23 thg 8 2026 23:42:00 GMT",
+      "title": "Short Reels \u2022 7.8M reels on Instagram",
+      "url": "https://www.instagram.com/popular/short-reels/"
+    },
+    {
+      "description": "What Are YouTube Shorts? Similar to TikTok and Reels, YouTube Shorts are short-form vertical videos housed on the YouTube platform. And if you're curious which platform is best to go viral, check out our video: Reels vs TikTok vs Shorts: Which one is easier to go viral?",
+      "published_at": "CN, 23 thg 8 2026 02:13:00 GMT",
+      "title": "How to Get More Views on YouTube Shorts (10 Proven Tips) - Later",
+      "url": "https://later.com/blog/youtube-shorts/"
+    },
+    {
+      "description": "Reels are short videos you can easily create and enjoy watching on Instagram. They are a fun way to connect with your community over entertaining videos that inspire anyone to join in.",
+      "published_at": "Th 2, 24 thg 8 2026 03:23:00 GMT",
+      "title": "Instagram Reels: Create & Share Short Videos | About Instagram",
+      "url": "https://about.instagram.com/features/reels"
+    },
+    {
+      "description": "Watch the latest reels, discover original shows and catch up with your favorite creators.",
+      "published_at": "CN, 23 thg 8 2026 16:03:00 GMT",
+      "title": "Facebook Video | Facebook",
+      "url": "https://www.facebook.com/watch/facebook.Reels/"
+    },
+    {
+      "description": "YouTube Shorts are short-form videos limited to 60 seconds and designed to be watched on mobile devices (but can be viewed on any device, including desktop or smart TV).",
+      "published_at": "Th 2, 24 thg 8 2026 02:12:00 GMT",
+      "title": "YouTube Shorts: The Ultimate Guide for Beginners - Pallyy",
+      "url": "https://pallyy.com/blog/youtube-shorts-ultimate-guide"
+    },
+    {
+      "description": "Discover YouTube Shorts' latest AI-powered creation tools. Easily transform pictures into videos, experiment with effects, and more.",
+      "published_at": "CN, 23 thg 8 2026 13:12:00 GMT",
+      "title": "YouTube Shorts introduces new creation tools - YouTube Blog",
+      "url": "https://blog.youtube/news-and-events/new-shorts-creation-tools-2025/"
+    }
+  ],
+  "route": "ISSUER_IR",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

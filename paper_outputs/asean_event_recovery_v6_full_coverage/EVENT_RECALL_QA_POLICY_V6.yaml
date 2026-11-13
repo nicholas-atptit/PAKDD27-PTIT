@@ -1,0 +1,81 @@
+schema: ASEAN_EVENT_RECOVERY_V6_POLICY_1.0
+frozen_at_utc: "2026-08-24T00:00:00+00:00"
+frozen_before_v6_acquisition: true
+
+mandatory_markets:
+  - Indonesia
+  - Malaysia
+  - Thailand
+  - Vietnam
+
+target_period:
+  start: "2021-01-01"
+  end: "2026-06-01"
+  shortened_from_v5: false
+
+price_coverage_classes:
+  NEAR_FULL: {minimum_overall_share: 0.90}
+  HIGH: {minimum_overall_share: 0.80}
+  MODERATE: {minimum_overall_share: 0.60}
+  LOW: {minimum_overall_share: 0.00}
+
+full_price_scope_gate:
+  TRUE:
+    allowed_classes: [NEAR_FULL]
+    minimum_each_market_share: 0.85
+    vietnam_required: true
+  PASS_WITH_WARNINGS:
+    allowed_classes: [NEAR_FULL, HIGH]
+    minimum_each_market_share: 0.70
+    vietnam_required: true
+  FALSE:
+    rule: otherwise
+
+terminal_event_cell_states:
+  - COMPLETE_WITH_EVENTS
+  - COMPLETE_NO_EVENT
+
+event_census_gate:
+  TRUE:
+    minimum_overall_terminal_share: 0.98
+    minimum_each_market_terminal_share: 0.95
+    maximum_structurally_inaccessible_share: 0.02
+    recall_gate_required: TRUE
+  PASS_WITH_WARNINGS:
+    minimum_overall_terminal_share: 0.90
+    minimum_each_market_terminal_share: 0.85
+    maximum_structurally_inaccessible_share: 0.10
+    recall_gate_allowed: [TRUE, PASS_WITH_WARNINGS]
+  FALSE:
+    rule: otherwise
+
+recall_challenge:
+  selection_seed: 20260824
+  minimum_cells: 40
+  stratify_by: [market, year]
+  registry_may_seed_search: false
+  strict:
+    maximum_critical_missed_events: 0
+    maximum_valid_missed_event_rate: 0.01
+    minimum_capture_saturation: 0.95
+    minimum_independent_channel_events: 20
+  warning:
+    maximum_critical_missed_events: 0
+    maximum_valid_missed_event_rate: 0.02
+    minimum_capture_saturation: 0.90
+    minimum_independent_channel_events: 20
+
+primary_sample_adequacy:
+  minimum_primary_events: 80
+  minimum_primary_events_each_market: 10
+  minimum_securities: 20
+  all_inference_cells_terminal: true
+  vietnam_required: true
+
+scientific_constraints:
+  future_leakage_required: 0
+  no_three_market_fallback: true
+  no_price_outcome_event_discovery: true
+  no_price_outcome_event_validation: true
+  no_event_count_completeness_definition: true
+  no_inaccessible_cell_as_zero_event: true

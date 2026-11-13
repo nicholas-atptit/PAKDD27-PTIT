@@ -1,0 +1,240 @@
+{
+  "BTS": {
+    "observed": {
+      "b0_mrl_pct": 1.913885,
+      "fin_mrl_pct": -52.153108,
+      "total_pp": -54.066993,
+      "b0_n": 2,
+      "fin_n": 381,
+      "b0_boundary": "2024-08-02",
+      "fin_boundary": "2026-03-02"
+    },
+    "counterfactuals": {
+      "CF_release_final_policy_old_boundary": {
+        "n": 2,
+        "mrl_pct": 1.913885
+      },
+      "B0_policy_boundary_on": {
+        "n": 2,
+        "mrl_pct": 1.913885
+      },
+      "B0_policy_boundary_off_to_panel_end": {
+        "n": 447,
+        "mrl_pct": -52.392342
+      },
+      "B0_policy_with_corrected_boundary": {
+        "n": 386,
+        "mrl_pct": -52.153108
+      },
+      "B0_policy_boundary_off_panel_last": "2026-06-01",
+      "B0_policy_plus_final_clock_boundary_off": {
+        "n": 442,
+        "mrl_pct": -52.392342
+      },
+      "final_policy_boundary_off": {
+        "n": 442,
+        "mrl_pct": -52.392342
+      }
+    },
+    "single_channel_effects": {
+      "boundary_only_B0_policy_pp": -54.306228,
+      "boundary_only_B0_policy_with_corrected_boundary_pp": -54.066993,
+      "clock_only_at_B0_policy_pp": 0.0,
+      "anchor_only_at_B0_support_pp": 0.0,
+      "support_extension_to_panel_end_final_policy_pp": -0.239234
+    },
+    "consistency_with_release": {
+      "B0_policy_boundary_on_reproduces_B0": true,
+      "B0_policy_boundary_off_reproduces_release_boundary_component": null,
+      "note": "if B0_policy_boundary_off mrl equals the final mrl, the release's 'boundary' number is really 'boundary + policy swap'; if it differs, the release's number conflates them",
+      "release_boundary_component_pp": -54.066993,
+      "B0_policy_boundary_only_pp": -54.306228,
+      "do_the_two_agree": false,
+      "discrepancy_pp": 0.239234
+    }
+  },
+  "SAB": {
+    "observed": {
+      "b0_mrl_pct": -2.467532,
+      "fin_mrl_pct": -21.036451,
+      "total_pp": -18.568919,
+      "b0_n": 33,
+      "fin_n": 394,
+      "b0_boundary": "2024-10-25",
+      "fin_boundary": null
+    },
+    "counterfactuals": {
+      "CF_release_final_policy_old_boundary": {
+        "n": 0,
+        "mrl_pct": null
+      },
+      "B0_policy_boundary_on": {
+        "n": 33,
+        "mrl_pct": -2.467532
+      },
+      "B0_policy_boundary_off_to_panel_end": {
+        "n": 428,
+        "mrl_pct": -22.164502
+      },
+      "B0_policy_with_corrected_boundary": {
+        "n": 428,
+        "mrl_pct": -22.164502
+      },
+      "B0_policy_boundary_off_panel_last": "2026-06-01",
+      "B0_policy_plus_final_clock_boundary_off": {
+        "n": 428,
+        "mrl_pct": -22.164502
+      },
+      "final_policy_boundary_off": {
+        "n": 394,
+        "mrl_pct": -21.036451
+      }
+    },
+    "single_channel_effects": {
+      "boundary_only_B0_policy_pp": -19.69697,
+      "boundary_only_B0_policy_with_corrected_boundary_pp": -19.69697,
+      "clock_only_at_B0_policy_pp": 0.0,
+      "anchor_only_at_B0_support_pp": 1.413514,
+      "support_extension_to_panel_end_final_policy_pp": 0.0
+    },
+    "consistency_with_release": {
+      "B0_policy_boundary_on_reproduces_B0": true,
+      "B0_policy_boundary_off_reproduces_release_boundary_component": null,
+      "note": "if B0_policy_boundary_off mrl equals the final mrl, the release's 'boundary' number is really 'boundary + policy swap'; if it differs, the release's number conflates them",
+      "release_boundary_component_pp": null,
+      "B0_policy_boundary_only_pp": -19.69697,
+      "do_the_two_agree": false,
+      "discrepancy_pp": null
+    }
+  },
+  "MAPI": {
+    "observed": {
+      "b0_mrl_pct": 1.374578,
+      "fin_mrl_pct": 13.899613,
+      "total_pp": 12.525035,
+      "b0_n": 14,
+      "fin_n": 15,
+      "b0_boundary": null,
+      "fin_boundary": null
+    },
+    "counterfactuals": {
+      "CF_release_final_policy_old_boundary": {
+        "n": 15,
+        "mrl_pct": 13.899613
+      },
+      "B0_policy_boundary_on": {
+        "n": 14,
+        "mrl_pct": 1.374578
+      },
+      "B0_policy_boundary_off_to_panel_end": {
+        "n": 14,
+        "mrl_pct": 1.374578
+      },
+      "B0_policy_with_corrected_boundary": {
+        "n": 14,
+        "mrl_pct": 1.374578
+      },
+      "B0_policy_boundary_off_panel_last": "2026-05-29",
+      "B0_policy_plus_final_clock_boundary_off": {
+        "n": 14,
+        "mrl_pct": 1.374578
+      },
+      "final_policy_boundary_off": {
+        "n": 15,
+        "mrl_pct": 13.899613
+      }
+    },
+    "single_channel_effects": {
+      "boundary_only_B0_policy_pp": 0.0,
+      "boundary_only_B0_policy_with_corrected_boundary_pp": 0.0,
+      "clock_only_at_B0_policy_pp": 0.0,
+      "anchor_only_at_B0_support_pp": 12.525035,
+      "support_extension_to_panel_end_final_policy_pp": 0.0
+    },
+    "consistency_with_release": {
+      "B0_policy_boundary_on_reproduces_B0": true,
+      "B0_policy_boundary_off_reproduces_release_boundary_component": null,
+      "note": "if B0_policy_boundary_off mrl equals the final mrl, the release's 'boundary' number is really 'boundary + policy swap'; if it differs, the release's number conflates them",
+      "release_boundary_component_pp": 0.0,
+      "B0_policy_boundary_only_pp": 0.0,
+      "do_the_two_agree": true,
+      "discrepancy_pp": 0.0
+    }
+  },
+  "INTP": {
+    "observed": {
+      "b0_mrl_pct": -10.798119,
+      "fin_mrl_pct": 1.871098,
+      "total_pp": 12.669217,
+      "b0_n": 31,
+      "fin_n": 5,
+      "b0_boundary": null,
+      "fin_boundary": null
+    },
+    "counterfactuals": {
+      "CF_release_final_policy_old_boundary": {
+        "n": 5,
+        "mrl_pct": 1.871098
+      },
+      "B0_policy_boundary_on": {
+        "n": 31,
+        "mrl_pct": -10.798119
+      },
+      "B0_policy_boundary_off_to_panel_end": {
+        "n": 31,
+        "mrl_pct": -10.798119
+      },
+      "B0_policy_with_corrected_boundary": {
+        "n": 31,
+        "mrl_pct": -10.798119
+      },
+      "B0_policy_boundary_off_panel_last": "2026-05-29",
+      "B0_policy_plus_final_clock_boundary_off": {
+        "n": 31,
+        "mrl_pct": -10.798119
+      },
+      "final_policy_boundary_off": {
+        "n": 5,
+        "mrl_pct": 1.871098
+      }
+    },
+    "single_channel_effects": {
+      "boundary_only_B0_policy_pp": 0.0,
+      "boundary_only_B0_policy_with_corrected_boundary_pp": 0.0,
+      "clock_only_at_B0_policy_pp": 0.0,
+      "anchor_only_at_B0_support_pp": 9.550721,
+      "support_extension_to_panel_end_final_policy_pp": 0.0
+    },
+    "consistency_with_release": {
+      "B0_policy_boundary_on_reproduces_B0": true,
+      "B0_policy_boundary_off_reproduces_release_boundary_component": null,
+      "note": "if B0_policy_boundary_off mrl equals the final mrl, the release's 'boundary' number is really 'boundary + policy swap'; if it differs, the release's number conflates them",
+      "release_boundary_component_pp": 0.0,
+      "B0_policy_boundary_only_pp": 0.0,
+      "do_the_two_agree": true,
+      "discrepancy_pp": 0.0
+    }
+  },
+  "summary": {
+    "BTS": {
+      "boundary_component_release_pp": -54.066993,
+      "boundary_component_clean_pp": -54.306228,
+      "agree": false
+    },
+    "SAB": {
+      "boundary_component_release_pp": null,
+      "boundary_component_clean_pp": -19.69697,
+      "agree": false
+    },
+    "MAPI": {
+      "boundary_component_release_pp": 0.0,
+      "boundary_component_clean_pp": 0.0,
+      "agree": true
+    },
+    "INTP": {
+      "boundary_component_release_pp": 0.0,
+      "boundary_component_clean_pp": 0.0,
+      "agree": true
+    }
+  }
+}

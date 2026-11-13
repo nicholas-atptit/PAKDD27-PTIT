@@ -1,0 +1,308 @@
+{
+  "H1_anchor_identity": {
+    "events_tested": 396,
+    "reference_equals_prior_session_close": 396,
+    "share": 1.0,
+    "max_abs_deviation": 0.0,
+    "reference_date_equals_prior_session": 386,
+    "share_date_match": 0.974747,
+    "by_condition": {
+      "B0": {
+        "n": 104,
+        "value_match": 104,
+        "date_match": 104
+      },
+      "FINAL": {
+        "n": 292,
+        "value_match": 292,
+        "date_match": 282
+      }
+    },
+    "date_mismatch_examples": [
+      {
+        "label": "FINAL",
+        "ticker": "THAI",
+        "effective_session": "2024-12-27",
+        "declared_reference_date": "2021-05-17",
+        "prior_session_date": "2024-12-26"
+      },
+      {
+        "label": "FINAL",
+        "ticker": "THAI",
+        "effective_session": "2024-10-04",
+        "declared_reference_date": "2021-05-17",
+        "prior_session_date": "2024-10-03"
+      },
+      {
+        "label": "FINAL",
+        "ticker": "THAI",
+        "effective_session": "2025-02-26",
+        "declared_reference_date": "2021-05-17",
+        "prior_session_date": "2025-02-25"
+      },
+      {
+        "label": "FINAL",
+        "ticker": "THAI",
+        "effective_session": "2025-06-17",
+        "declared_reference_date": "2021-05-17",
+        "prior_session_date": "2025-06-16"
+      },
+      {
+        "label": "FINAL",
+        "ticker": "THAI",
+        "effective_session": "2025-07-23",
+        "declared_reference_date": "2021-05-17",
+        "prior_session_date": "2025-07-22"
+      },
+      {
+        "label": "FINAL",
+        "ticker": "THAI",
+        "effective_session": "2025-03-06",
+        "declared_reference_date": "2021-05-17",
+        "prior_session_date": "2025-03-05"
+      },
+      {
+        "label": "FINAL",
+        "ticker": "BTS",
+        "effective_session": "2024-09-23",
+        "declared_reference_date": "2024-09-13",
+        "prior_session_date": "2024-09-20"
+      },
+      {
+        "label": "FINAL",
+        "ticker": "THAI",
+        "effective_session": "2025-04-29",
+        "declared_reference_date": "2021-05-17",
+        "prior_session_date": "2025-04-28"
+      },
+      {
+        "label": "FINAL",
+        "ticker": "THAI",
+        "effective_session": "2025-01-22",
+        "declared_reference_date": "2021-05-17",
+        "prior_session_date": "2025-01-21"
+      },
+      {
+        "label": "FINAL",
+        "ticker": "THAI",
+        "effective_session": "2025-02-26",
+        "declared_reference_date": "2021-05-17",
+        "prior_session_date": "2025-02-25"
+      }
+    ]
+  },
+  "H1_anchor_identity_four_cases": {
+    "BTS": [
+      {
+        "label": "FINAL",
+        "event_id": "V9EVT-c2aab3049732943a8cb84951",
+        "effective_session": "2024-07-30",
+        "prior_session_date": "2024-07-26",
+        "declared_reference": 4.179999828338623,
+        "prior_session_close": 4.179999828338623,
+        "reference_equals_prior_close": true
+      },
+      {
+        "label": "B0",
+        "event_id": "V9EVT-c2aab3049732943a8cb84951",
+        "effective_session": "2024-07-30",
+        "prior_session_date": "2024-07-26",
+        "declared_reference": 4.179999828338623,
+        "prior_session_close": 4.179999828338623,
+        "reference_equals_prior_close": true
+      }
+    ],
+    "SAB": [
+      {
+        "label": "FINAL",
+        "event_id": "P2A32VN-a61abfe124261467db09628b",
+        "effective_session": "2024-09-09",
+        "prior_session_date": "2024-09-06",
+        "declared_reference": 46.2,
+        "prior_session_close": 46.2,
+        "reference_equals_prior_close": true
+      },
+      {
+        "label": "FINAL",
+        "event_id": "P2A32VN-a775f9347001b3244a121e76",
+        "effective_session": "2024-10-25",
+        "prior_session_date": "2024-10-24",
+        "declared_reference": 45.54,
+        "prior_session_close": 45.54,
+        "reference_equals_prior_close": true
+      },
+      {
+        "label": "B0",
+        "event_id": "P2A32VN-a61abfe124261467db09628b",
+        "effective_session": "2024-09-09",
+        "prior_session_date": "2024-09-06",
+        "declared_reference": 46.2,
+        "prior_session_close": 46.2,
+        "reference_equals_prior_close": true
+      },
+      {
+        "label": "B0",
+        "event_id": "P2A32VN-a775f9347001b3244a121e76",
+        "effective_session": "2024-10-25",
+        "prior_session_date": "2024-10-24",
+        "declared_reference": 45.54,
+        "prior_session_close": 45.54,
+        "reference_equals_prior_close": true
+      }
+    ],
+    "MAPI": [
+      {
+        "label": "FINAL",
+        "event_id": "V9EVT-7101069da25c378455757116",
+        "effective_session": "2026-05-08",
+        "prior_session_date": "2026-05-07",
+        "declared_reference": 1286.4803466796875,
+        "prior_session_close": 1286.4803466796875,
+        "reference_equals_prior_close": true
+      },
+      {
+        "label": "FINAL",
+        "event_id": "V9EVT-c0e50ce55ac1cfa5c3a64c8d",
+        "effective_session": "2026-05-11",
+        "prior_session_date": "2026-05-08",
+        "declared_reference": 1445.4276123046875,
+        "prior_session_close": 1445.4276123046875,
+        "reference_equals_prior_close": true
+      },
+      {
+        "label": "B0",
+        "event_id": "V9EVT-7101069da25c378455757116",
+        "effective_session": "2026-05-08",
+        "prior_session_date": "2026-05-07",
+        "declared_reference": 1286.4803466796875,
+        "prior_session_close": 1286.4803466796875,
+        "reference_equals_prior_close": true
+      },
+      {
+        "label": "B0",
+        "event_id": "V9EVT-c0e50ce55ac1cfa5c3a64c8d",
+        "effective_session": "2026-05-11",
+        "prior_session_date": "2026-05-08",
+        "declared_reference": 1445.4276123046875,
+        "prior_session_close": 1445.4276123046875,
+        "reference_equals_prior_close": true
+      }
+    ],
+    "INTP": [
+      {
+        "label": "FINAL",
+        "event_id": "E4PUB-d2a30a19c17dfd9345b9",
+        "effective_session": "2026-05-22",
+        "prior_session_date": "2026-05-21",
+        "declared_reference": 4355.236328125,
+        "prior_session_close": 4355.236328125,
+        "reference_equals_prior_close": true
+      },
+      {
+        "label": "FINAL",
+        "event_id": "V9EVT-8de720d108a3cd80045ec4e0",
+        "effective_session": "2026-04-15",
+        "prior_session_date": "2026-04-14",
+        "declared_reference": 4821.54541015625,
+        "prior_session_close": 4821.54541015625,
+        "reference_equals_prior_close": true
+      },
+      {
+        "label": "B0",
+        "event_id": "V9EVT-8de720d108a3cd80045ec4e0",
+        "effective_session": "2026-04-15",
+        "prior_session_date": "2026-04-14",
+        "declared_reference": 4821.54541015625,
+        "prior_session_close": 4821.54541015625,
+        "reference_equals_prior_close": true
+      }
+    ]
+  },
+  "H2_boundary_rule_effective_session": {
+    "bts_security_boundaries": [
+      {
+        "event_id": "V9EVT-c2aab3049732943a8cb84951",
+        "event_date": "2024-07-26",
+        "boundary": "2026-03-02",
+        "next_any_effective_session": "2024-08-02",
+        "next_eligible_effective_session": "2026-03-02",
+        "boundary_equals_next_eligible": true,
+        "boundary_equals_next_any": false
+      }
+    ],
+    "verdict": "the FINAL boundary of the BTS root (2026-03-02) IS the effective session of the next outcome-eligible event (V9EVT-5f45fa1a..., the 2026-02-27 Westbridge acquisition, effective 2026-03-02). The 2024-08-02 event is skipped because outcome_eligible=False, although it remains in the registry with underlying_event_validity=VALID. B0 instead stopped at the next event of any kind. The boundary therefore moved because the eligibility rule changed, not because the truncating event was removed."
+  },
+  "H2b_boundary_skips_cohort_wide": {
+    "events_whose_boundary_skips_intermediate_registry_records": 6,
+    "examples": [
+      {
+        "security_id": "SEC-4b2f559ab8f407c2d5d0eba5",
+        "root_event_id": "V9EVT-5928ab7bdb9fd4c1aa8cfada",
+        "root_event_date": "2025-08-21",
+        "boundary": "2025-12-23",
+        "n_events_skipped": 1,
+        "skipped": [
+          "2025-08-21 V9EVT-770f8f78b970ccbd1b6f6fb6"
+        ]
+      },
+      {
+        "security_id": "SEC-ad6b83483b33ee68b07d86fe",
+        "root_event_id": "V9EVT-149e501f9d45c1f16e6105d1",
+        "root_event_date": "2025-02-26",
+        "boundary": "2025-03-06",
+        "n_events_skipped": 1,
+        "skipped": [
+          "2025-02-26 V9EVT-ce79c12a7393c9086da7a7eb"
+        ]
+      },
+      {
+        "security_id": "SEC-ad6b83483b33ee68b07d86fe",
+        "root_event_id": "V9EVT-646809f5032a24666906c4c4",
+        "root_event_date": "2025-03-06",
+        "boundary": "2025-06-17",
+        "n_events_skipped": 1,
+        "skipped": [
+          "2025-04-28 V9EVT-acf580a346b600e57f1b0259"
+        ]
+      },
+      {
+        "security_id": "SEC-ca76e72f73f961c9c2c8c02b",
+        "root_event_id": "V9EVT-c2aab3049732943a8cb84951",
+        "root_event_date": "2024-07-26",
+        "boundary": "2026-03-02",
+        "n_events_skipped": 4,
+        "skipped": [
+          "2024-08-02 V9EVT-f3b6a0c089b315460bfdbeb4",
+          "2024-09-11 V9EVT-ca9a81948ff6b90cca564afd",
+          "2024-09-20 V9EVT-731763a74aca00684b789cbf",
+          "2025-06-03 V9EVT-52cc44fdbf8ff72160146751"
+        ]
+      },
+      {
+        "security_id": "SEC-d38216905af938403e13de46",
+        "root_event_id": "P2A32VN-8a9873be455da857e3d0c062",
+        "root_event_date": "2024-09-05",
+        "boundary": "2024-09-09",
+        "n_events_skipped": 1,
+        "skipped": [
+          "2024-09-05 P2A32VN-b84f603d5b7ea40009c66b86"
+        ]
+      },
+      {
+        "security_id": "SEC-fc323287a114df109e296ce3",
+        "root_event_id": "E4PUB-8e03beb7be8d2f321a56",
+        "root_event_date": "2024-04-16",
+        "boundary": "2024-05-31",
+        "n_events_skipped": 19,
+        "skipped": [
+          "2024-04-17 V9EVT-8701774c8357b282494b97c0",
+          "2024-04-19 V9EVT-3bfc49193259556dc2ec7597",
+          "2024-04-22 V9EVT-f4c01380de6f2f7a60a96f95",
+          "2024-04-23 V9EVT-63bd0d39fc57ba9e65fe4ab7",
+          "2024-04-24 V9EVT-7f9ac4c94007607ff6ab5ae4"
+        ]
+      }
+    ],
+    "note": "a boundary that skips registry records is normal under an eligibility rule; it is not evidence of a chronology error, and it means 'boundary propagation' describes a change in the eligibility rule as often as it describes a removed spurious event"
+  }
+}

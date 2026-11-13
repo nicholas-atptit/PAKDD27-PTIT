@@ -1,0 +1,237 @@
+{
+  "access_control_bypass_used": false,
+  "acquisition_method": "OFFICIAL_IDX_CANONICAL_MIRROR_EXACT_GAP_QUERY",
+  "archive_pages_inspected": 1,
+  "attempt_timestamp": "2026-08-24T05:29:41.981991+00:00",
+  "closure_evidence": "NONTERMINAL_EXACT_GAP_ATTEMPT;NO_COMPLETE_ENUMERATION_EVIDENCE",
+  "date_range_observed_end": "2023-08-24",
+  "date_range_observed_start": "2023-01-01",
+  "final_url": "https://block.idx.id/primary/NewsAnnouncement/GetAllAnnouncement?keywords=TOWR&pageNumber=1&pageSize=1000&dateFrom=20230101&dateTo=20230824&lang=en",
+  "http_access_result": "HTTP_200",
+  "http_status": 200,
+  "market": "Indonesia",
+  "notes": "Old-window IDX response cannot establish full archive enumeration.",
+  "ontology_filter_applied": false,
+  "primary_status_after": "PARTIAL",
+  "primary_status_before": "PARTIAL",
+  "provider_declared_total": 5,
+  "records_retrieved": 5,
+  "request_error": "",
+  "request_params": {
+    "dateFrom": "20230101",
+    "dateTo": "20230824",
+    "keywords": "TOWR",
+    "lang": "en",
+    "pageNumber": 1,
+    "pageSize": 1000
+  },
+  "request_url": "https://block.idx.id/primary/NewsAnnouncement/GetAllAnnouncement",
+  "response_bytes": 9282,
+  "response_headers": {
+    "Age": "0",
+    "CF-RAY": "a2fff601096898f5-HKG",
+    "Cache-Control": "public, max-age=300",
+    "Connection": "keep-alive",
+    "Content-Encoding": "gzip",
+    "Content-Type": "application/json; charset=utf-8",
+    "Date": "Mon, 24 Aug 2026 05:29:43 GMT",
+    "Expires": "-1",
+    "Permissions-Policy": "geolocation=(), camera=(), microphone=()",
+    "Referrer-Policy": "strict-origin-when-cross-origin",
+    "Server": "cloudflare",
+    "Set-Cookie": "EGRUM_BTM=efd5cc9b-b925-4b0a-a7f7-a40c09db5a53#~#1.B.11||0; path=/; secure, __cf_bm=_SzVIyX5sHTAx9rVNZZGMOhSSEL_8TSaXVQTQYmRGwk-1787549383.8508997-1.0.1.1-ZgQR.Z.aaKoNB6PaJVShdtwmFqpWG09Wp0kdu9m2pgP0wOBSh_VWlfY4QVXtP1tNGso9bEAwcnvSkcAdBnr9SxsJtARKtK0JCv3OLvxCRFVSlXO480KpdS3nYl1Dgvl_; HttpOnly; SameSite=None; Secure; Path=/; Domain=idx.id; Expires=Mon, 24 Aug 2026 05:59:43 GMT",
+    "Strict-Transport-Security": "max-age=63072000; includeSubDomains; preload, max-age=31536000; includeSubDomains; preload",
+    "Transfer-Encoding": "chunked",
+    "X-Cache": "MISS",
+    "X-Cache-Hits": "0",
+    "X-Content-Type-Options": "nosniff, nosniff",
+    "X-Frame-Options": "SAMEORIGIN, SAMEORIGIN",
+    "X-Permitted-Cross-Domain-Policies": "strict-origin-when-cross-origin;",
+    "X-Served-By": "app2",
+    "X-XSS-Protection": "0",
+    "cf-cache-status": "DYNAMIC"
+  },
+  "response_json": {
+    "ItemCount": 5,
+    "Items": [
+      {
+        "AnnouncementNo": "080/CS-OJK/SMN/VIII/23",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/9b94fccc3e_b22ff2fd59.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230818_TOWR_Laporan Informasi dan Fakta Material_31372319.pdf",
+            "PDFFilename": "9b94fccc3e_b22ff2fd59.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/0997ff13f3_722512b34b.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230818_TOWR_Laporan Informasi dan Fakta Material_31372319_lamp1.pdf",
+            "PDFFilename": "0997ff13f3_722512b34b.pdf"
+          }
+        ],
+        "Code": "TOWR                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230818174044-080/CS-OJK/SMN/VIII/23_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31372319-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31372319-0\",\"PDFFilename\":\"0997ff13f3_722512b34b.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/0997ff13f3_722512b34b.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230818_TOWR_Laporan Informasi dan Fakta Material_31372319_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31372319-0\",\"PDFFilename\":\"9b94fccc3e_b22ff2fd59.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/9b94fccc3e_b22ff2fd59.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230818_TOWR_Laporan Informasi dan Fakta Material_31372319.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-08-18T17:40:44",
+        "Title": "Material Information or Facts Report Signing of Amendment of Credit Agreement between Protelindo, Iforte and KIN with PT Bank UOB Indonesia"
+      },
+      {
+        "AnnouncementNo": "078/CS-OJK/SMN/VIII/23",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/622c55ed16_11a1ab0dcc.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230808_TOWR_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31359120.pdf",
+            "PDFFilename": "622c55ed16_11a1ab0dcc.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/8a85d0787e_4a969f499c.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230808_TOWR_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31359120_lamp1.pdf",
+            "PDFFilename": "8a85d0787e_4a969f499c.pdf"
+          }
+        ],
+        "Code": "TOWR                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230808111128-078/CS-OJK/SMN/VIII/23_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31359120-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31359120-0\",\"PDFFilename\":\"8a85d0787e_4a969f499c.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/8a85d0787e_4a969f499c.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230808_TOWR_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31359120_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31359120-0\",\"PDFFilename\":\"622c55ed16_11a1ab0dcc.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/622c55ed16_11a1ab0dcc.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230808_TOWR_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31359120.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-08-08T11:11:28",
+        "Title": "Monthly Report of Securities Holders Registration"
+      },
+      {
+        "AnnouncementNo": "076Rev/CS-OJK/SMN/VII/23",
+        "AnnouncementType": "(Form Koreksi)",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/f6883baaeb_058d6b72d9.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230802_TOWR_Laporan Informasi dan Fakta Material_31357433.pdf",
+            "PDFFilename": "f6883baaeb_058d6b72d9.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/259f3c30b3_9a7500d59f.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230802_TOWR_Laporan Informasi dan Fakta Material_31357433_lamp1.pdf",
+            "PDFFilename": "259f3c30b3_9a7500d59f.pdf"
+          }
+        ],
+        "Code": "TOWR                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230802190500-076Rev/CS-OJK/SMN/VII/23_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31357433-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31357433-0\",\"PDFFilename\":\"259f3c30b3_9a7500d59f.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/259f3c30b3_9a7500d59f.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230802_TOWR_Laporan Informasi dan Fakta Material_31357433_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31357433-0\",\"PDFFilename\":\"f6883baaeb_058d6b72d9.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/f6883baaeb_058d6b72d9.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230802_TOWR_Laporan Informasi dan Fakta Material_31357433.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-08-02T19:05:00",
+        "Title": "Material Information or Facts Report Submission of Half Year 2023 Financial Statements  (CORRECTION)"
+      },
+      {
+        "AnnouncementNo": "076/CS-OJK/SMN/VII/23",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/76377a8730_a8ebec40f3.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230731_TOWR_Laporan Informasi dan Fakta Material_31356061.pdf",
+            "PDFFilename": "76377a8730_a8ebec40f3.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/d64cab0468_fbc68c6843.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230731_TOWR_Laporan Informasi dan Fakta Material_31356061_lamp1.pdf",
+            "PDFFilename": "d64cab0468_fbc68c6843.pdf"
+          }
+        ],
+        "Code": "TOWR                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230731180508-076/CS-OJK/SMN/VII/23_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31356061-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31356061-0\",\"PDFFilename\":\"d64cab0468_fbc68c6843.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/d64cab0468_fbc68c6843.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230731_TOWR_Laporan Informasi dan Fakta Material_31356061_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31356061-0\",\"PDFFilename\":\"76377a8730_a8ebec40f3.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/76377a8730_a8ebec40f3.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230731_TOWR_Laporan Informasi dan Fakta Material_31356061.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-07-31T18:05:08",
+        "Title": "Material Information or Facts Report Submission of Half Year 2023 Financial Statements "
+      },
+      {
+        "AnnouncementNo": "071/CS-OJK/SMN/VII/23",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/590173d3be_83419ea567.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230710_TOWR_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31339415.pdf",
+            "PDFFilename": "590173d3be_83419ea567.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/8635287221_61bb75401d.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230710_TOWR_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31339415_lamp1.pdf",
+            "PDFFilename": "8635287221_61bb75401d.pdf"
+          }
+        ],
+        "Code": "TOWR                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230710090425-071/CS-OJK/SMN/VII/23_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31339415-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31339415-0\",\"PDFFilename\":\"8635287221_61bb75401d.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/8635287221_61bb75401d.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230710_TOWR_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31339415_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31339415-0\",\"PDFFilename\":\"590173d3be_83419ea567.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/590173d3be_83419ea567.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230710_TOWR_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31339415.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-07-10T09:04:25",
+        "Title": "Monthly Report of Securities Holders Registration"
+      }
+    ],
+    "PageCount": 1,
+    "PageNumber": 1,
+    "PageSize": 1000
+  },
+  "response_sha256": "d36708be608953c1538c287437ba81b3885a3db837946d6285d7232b9a114465",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CELL_CLOSURE_CAPTURE_1.0",
+  "secondary_diagnostic_flags": "ARCHIVE_TRUNCATION;HISTORICAL_EXPORT_REQUIRED",
+  "security_id": "SEC-35b83a971158b6f0eea4609f",
+  "source": "IDX",
+  "source_type": "TIER_1_EXCHANGE",
+  "structurally_unresolved": true,
+  "ticker": "TOWR",
+  "warm_http_status": null,
+  "year": 2023
+}

@@ -1,0 +1,80 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:45:18.213429+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-060",
+  "final_url": "https://www.bing.com/search?format=rss&q=%22%22+%22MINT%22+2023+%28default+OR+merger+OR+fire+OR+suspension+OR+acquisition+OR+sanction+OR+rights+issue%29",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "\"\" \"MINT\" 2023 (default OR merger OR fire OR suspension OR acquisition OR sanction OR rights issue)",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-060/WEB_SEARCH_DISCOVERY.xml",
+  "response_bytes": 5863,
+  "response_sha256": "f14bafed8e9f9677912831940da4820c8315b87451f1cfceae746a187423db74",
+  "result_count": 10,
+  "results": [
+    {
+      "description": "YouTube Creator Awards are our way of recognizing the extraordinary effort creators put into their growing channels and to build thriving communities, responsibly. To be eligible for a Creator Award, creators need to meet the eligibility criteria and must follow our policies.",
+      "published_at": "Th 5, 20 thg 8 2026 05:51:00 GMT",
+      "title": "YouTube Creator Awards",
+      "url": "https://support.google.com/youtube/answer/7682560?hl=en"
+    },
+    {
+      "description": "Official YouTube TV Help Center where you can find tips and tutorials on using YouTube TV and other answers to frequently asked questions.",
+      "published_at": "CN, 23 thg 8 2026 18:34:00 GMT",
+      "title": "YouTube TV Help",
+      "url": "https://support.google.com/youtubetv/?hl=en"
+    },
+    {
+      "description": "Download OBS Studio for Windows, Mac or Linux",
+      "published_at": "CN, 23 thg 8 2026 13:26:00 GMT",
+      "title": "\u0130ndir | OBS",
+      "url": "https://obsproject.com/tr/downLOAD"
+    },
+    {
+      "description": "Provides closed captioning via Google Cloud Speech Recognition API as a standalone OBS plugin, no other tools required. It's fully optional to viewers and uses Twitch's built in caption support which works on livestreams and in VODs on PC...",
+      "published_at": "CN, 23 thg 8 2026 06:09:00 GMT",
+      "title": "Closed Captioning via Google Speech Recognition - OBS",
+      "url": "https://obsproject.com/forum/resources/closed-captioning-via-google-speech-recognition.833/"
+    },
+    {
+      "description": "You can view a list of your most recent subscribers on the channel dashboard in YouTube Studio.",
+      "published_at": "CN, 23 thg 8 2026 07:21:00 GMT",
+      "title": "Check your recent subscribers - YouTube Help",
+      "url": "https://support.google.com/youtube/answer/7280745?hl=en"
+    },
+    {
+      "description": "We offer several YouTube paid memberships to help amplify your experience on YouTube. Click through the links below to learn more about our paid membership offerings.",
+      "published_at": "Th 5, 20 thg 8 2026 16:57:00 GMT",
+      "title": "Join YouTube Premium",
+      "url": "https://support.google.com/youtube/answer/16475192?hl=en"
+    },
+    {
+      "description": "Saiba mais sobre o YouTube V\u00eddeos de ajuda do YouTube Navegue na nossa biblioteca de v\u00eddeos para obter sugest\u00f5es \u00fateis, descri\u00e7\u00f5es gerais de funcionalidades e tutoriais passo-a-passo. YouTube Problemas conhecidos Obtenha informa\u00e7\u00f5es acerca de problemas t\u00e9cnicos comunicados ou de servi\u00e7os de manuten\u00e7\u00e3o programados.",
+      "published_at": "Th 2, 24 thg 8 2026 03:09:00 GMT",
+      "title": "YouTube Ajuda",
+      "url": "https://support.google.com/youtube/?hl=pt"
+    },
+    {
+      "description": "Google Workspace users and administrators might occasionally have difficulty accessing their accounts due to sign-in issues. There are multiple reasons for these issues\u2014for example, forgotten passwords, or users being locked out due to login challenges. As a Google Workspace administrator, refer to the sections below for common problems related to login challenges, 2-Step Verification, and ...",
+      "published_at": "Th 7, 22 thg 8 2026 12:59:00 GMT",
+      "title": "Troubleshoot login challenges, 2-Step Verification, & sign-in issues ...",
+      "url": "https://support.google.com/a/answer/10710447?hl=en"
+    },
+    {
+      "description": "The official YouTube Kids app is designed for curious little minds. This app is delightfully simple and packed full of age-appropriate videos, channels, and playlists. YouTube Kids features popular children\u2019s programming, plus kid-friendly content from filmmakers, teachers, and creators all around the world. Learn more about YouTube Kids.",
+      "published_at": "CN, 23 thg 8 2026 18:55:00 GMT",
+      "title": "YouTube Kids - YouTube Help - Google Help",
+      "url": "https://support.google.com/youtube/answer/6173147?hl=en"
+    },
+    {
+      "description": "We encourage creators\u2019 innovative and responsible use of content editing or generation tools. At the same time, we recognize that viewers want to know if what they\u2019re watching or listening to is real.",
+      "published_at": "CN, 23 thg 8 2026 06:31:00 GMT",
+      "title": "Disclosing use of GenAI content - Computer - YouTube Help",
+      "url": "https://support.google.com/youtube/answer/14328491?hl=en&co=GENIE.Platform%3DDesktop"
+    }
+  ],
+  "route": "WEB_SEARCH_DISCOVERY",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

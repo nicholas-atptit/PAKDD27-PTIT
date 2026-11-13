@@ -1,0 +1,7 @@
+figure_id,title,unit,path,data_match,labels_legible,outcome_implication,status
+P2-F01,Four-stage research framework,Scientific stage,figures/FIG_P2_01_FRAMEWORK.png,PASS,PASS,NONE,PASS
+P2-F02,Current census coverage,Security-year cell,figures/FIG_P2_02_CENSUS_COVERAGE.png,PASS,PASS,NONE,PASS
+P2-F03,Vietnam validation diagnostics and adjudication,Disclosure candidate,figures/FIG_P2_03_VIETNAM_VALIDATION.png,PASS,PASS,NONE,PASS
+P2-F04,Current registry and cohorts by market,Canonical event,figures/FIG_P2_04_COHORTS_BY_MARKET.png,PASS,PASS,NONE,PASS
+P2-F05,Vietnam audited V7 event-family distribution,Canonical event,figures/FIG_P2_05_VIETNAM_EVENT_FAMILIES.png,PASS,PASS,NONE,PASS
+P2-F06,Market imbalance in current MAIN,Canonical technical event,figures/FIG_P2_06_MARKET_IMBALANCE.png,PASS,PASS,NONE,PASS

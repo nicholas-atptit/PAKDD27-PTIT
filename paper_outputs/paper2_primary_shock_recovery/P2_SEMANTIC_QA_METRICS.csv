@@ -1,0 +1,9 @@
+metric,value
+packet_rows,600
+strict_primary_count,25
+source_declared_primary_count,29
+no_majority_fail_closed,4
+overall_multi_rater_agreement,0.8377777777777777
+fleiss_kappa_strict_recomputation_basis,
+aggregation_defect_disclosed,True
+reviewers_are_human,False

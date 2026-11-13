@@ -1,0 +1,1082 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="2" failures="5" skipped="0" tests="52" time="3.326" timestamp="2026-11-13T09:55:52.605087+07:00" hostname="homematepc"><testcase classname="test_e4" name="test_source_document_bytes_and_mapping" time="0.023"><failure message="FileNotFoundError: [Errno 2] No such file or directory: 'K:\\PAKDD27_GITHUB_PUBLICATION\\paper_outputs\\PAKDD2027_EMPIRICAL_FINAL_20261102T165645Z\\evidence\\documents\\0044533634b2c86be069cb52b57641796ad0cb88e7863a46a865df6070d6438a.pdf'">registry =                       security_id  ...               boundary_event_id
+0    SEC-8673a7803f86cd8b1aa0a698  ...         ...                       
+358  SEC-a9d78885a90c143c0e1a573f  ...                                
+
+[359 rows x 77 columns]
+
+    def test_source_document_bytes_and_mapping(registry):
+        docs=read(ROOT/'RECOVERED_DOCUMENT_REVIEW.csv');assert len(docs)&gt;=92 and docs.sha256.is_unique
+        for d in docs.itertuples():
+&gt;           assert sha(ROOT/d.path)==d.sha256
+                   ^^^^^^^^^^^^^^^^
+
+K:\PAKDD27_GITHUB_PUBLICATION\paper_outputs\PAKDD2027_EMPIRICAL_FINAL_20261102T165645Z\tests\test_e4.py:20: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+p = WindowsPath('K:/PAKDD27_GITHUB_PUBLICATION/paper_outputs/PAKDD2027_EMPIRICAL_FINAL_20261102T165645Z/evidence/documents/0044533634b2c86be069cb52b57641796ad0cb88e7863a46a865df6070d6438a.pdf')
+
+    def sha(p):
+        h=hashlib.sha256()
+&gt;       with open(p,'rb') as f:
+             ^^^^^^^^^^^^
+E       FileNotFoundError: [Errno 2] No such file or directory: 'K:\\PAKDD27_GITHUB_PUBLICATION\\paper_outputs\\PAKDD2027_EMPIRICAL_FINAL_20261102T165645Z\\evidence\\documents\\0044533634b2c86be069cb52b57641796ad0cb88e7863a46a865df6070d6438a.pdf'
+
+K:\PAKDD27_GITHUB_PUBLICATION\paper_outputs\PAKDD2027_EMPIRICAL_FINAL_20261102T165645Z\scripts\common.py:19: FileNotFoundError</failure></testcase><testcase classname="test_e4" name="test_all_original_recovered_documents_reviewed" time="0.006"><failure message="AssertionError: assert 0 == 19&#10; +  where 0 = len([])&#10; +    where [] = list(&lt;map object at 0x00000157D7886FE0&gt;)&#10; +      where &lt;map object at 0x00000157D7886FE0&gt; = glob('CONTACT_SCANNED_*.jpg')&#10; +        where glob = (WindowsPath('K:/PAKDD27_GITHUB_PUBLICATION/paper_outputs/PAKDD2027_EMPIRICAL_FINAL_20261102T165645Z') / 'evidence/pages').glob">def test_all_original_recovered_documents_reviewed():
+        prior=read(ROOT/'evidence/DOCUMENT_MANIFEST.csv');d=read(ROOT/'RECOVERED_DOCUMENT_REVIEW.csv')
+        assert len(prior)==86 and set(prior.sha256)&lt;=set(d.sha256)
+&gt;       assert len(list((ROOT/'evidence/pages').glob('CONTACT_SCANNED_*.jpg')))==19
+E       AssertionError: assert 0 == 19
+E        +  where 0 = len([])
+E        +    where [] = list(&lt;map object at 0x00000157D7886FE0&gt;)
+E        +      where &lt;map object at 0x00000157D7886FE0&gt; = glob('CONTACT_SCANNED_*.jpg')
+E        +        where glob = (WindowsPath('K:/PAKDD27_GITHUB_PUBLICATION/paper_outputs/PAKDD2027_EMPIRICAL_FINAL_20261102T165645Z') / 'evidence/pages').glob
+
+K:\PAKDD27_GITHUB_PUBLICATION\paper_outputs\PAKDD2027_EMPIRICAL_FINAL_20261102T165645Z\tests\test_e4.py:28: AssertionError</failure></testcase><testcase classname="test_e4" name="test_no_human_label_fabrication" time="0.328" /><testcase classname="test_e4" name="test_missing_pair_not_matching[-]" time="0.000" /><testcase classname="test_e4" name="test_missing_pair_not_matching[-X]" time="0.000" /><testcase classname="test_e4" name="test_missing_pair_not_matching[X-]" time="0.000" /><testcase classname="test_e4" name="test_missing_pair_not_matching[None-None]" time="0.000" /><testcase classname="test_e4" name="test_missing_pair_not_matching[nan-X]" time="0.000" /><testcase classname="test_e4" name="test_missing_pair_not_matching[nan-]" time="0.000" /><testcase classname="test_e4" name="test_reciprocal_q5_and_transitivity" time="0.026" /><testcase classname="test_e4" name="test_proposals_and_petitions_never_qualify_as_realized" time="0.000" /><testcase classname="test_e4" name="test_followup_validity_separate_from_role" time="0.000" /><testcase classname="test_e4" name="test_materiality_not_invented_from_amount" time="0.000" /><testcase classname="test_e4" name="test_completion_only_never_retains_uncompleted_signed_commitment" time="0.008" /><testcase classname="test_e4" name="test_instruments_and_missing_prices_independent" time="0.003" /><testcase classname="test_e4" name="test_unresolved_baseline_is_visible" time="0.003" /><testcase classname="test_e4" name="test_primary_creator_intake_identity_timing_and_sample_boundary" time="0.005" /><testcase classname="test_e4" name="test_source_family_follows_actual_subject_not_generic_title" time="0.000" /><testcase classname="test_e4" name="test_primary_false_exclusion_targets_do_not_count_preexisting_or_followup_events" time="0.003" /><testcase classname="test_e4" name="test_later_authorization_does_not_retroactively_realize_proposal" time="0.004" /><testcase classname="test_e4" name="test_source_case_identity_not_same_session" time="0.005" /><testcase classname="test_e4" name="test_boundaries_strictly_later_and_rebuilt" time="0.090" /><testcase classname="test_e4" name="test_effective_session_close_and_date_only" time="0.001" /><testcase classname="test_e4" name="test_valid_reference_and_observation_clock" time="0.000"><error message="failed on setup with &quot;FileNotFoundError: [Errno 2] No such file or directory: 'K:\\PAKDD27_GITHUB_PUBLICATION\\paper_outputs\\PAKDD2027_EMPIRICAL_FINAL_20261102T165645Z\\outputs\\E4_PRICE_PATH_OBSERVATIONS.parquet'&quot;">@pytest.fixture(scope='module')
+&gt;   def paths():return pd.read_parquet(ROOT/'outputs/E4_PRICE_PATH_OBSERVATIONS.parquet')
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+K:\PAKDD27_GITHUB_PUBLICATION\paper_outputs\PAKDD2027_EMPIRICAL_FINAL_20261102T165645Z\tests\test_e4.py:15: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+PAKDD2027_AUDIT_20261112\env\pakdd2027-repro\Lib\site-packages\pandas\io\parquet.py:671: in read_parquet
+    return impl.read(
+PAKDD2027_AUDIT_20261112\env\pakdd2027-repro\Lib\site-packages\pandas\io\parquet.py:253: in read
+    path_or_handle, handles, filesystem = _get_path_or_handle(
+PAKDD2027_AUDIT_20261112\env\pakdd2027-repro\Lib\site-packages\pandas\io\parquet.py:141: in _get_path_or_handle
+    handles = get_handle(
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+path_or_buf = 'K:\\PAKDD27_GITHUB_PUBLICATION\\paper_outputs\\PAKDD2027_EMPIRICAL_FINAL_20261102T165645Z\\outputs\\E4_PRICE_PATH_OBSERVATIONS.parquet'
+mode = 'rb'
+
+    def get_handle(
+        path_or_buf: FilePath | BaseBuffer,
+        mode: str,
+        *,
+        encoding: str | None = None,
+        compression: CompressionOptions | None = None,
+        memory_map: bool = False,
+        is_text: bool = True,
+        errors: str | None = None,
+        storage_options: StorageOptions | None = None,
+    ) -&gt; IOHandles[str] | IOHandles[bytes]:
+        """
+        Get file handle for given path/buffer and mode.
+    
+        Parameters
+        ----------
+        path_or_buf : str or file handle
+            File path or object.
+        mode : str
+            Mode to open path_or_buf with.
+        encoding : str or None
+            Encoding to use.
+        compression : str or dict, default 'infer'
+            For on-the-fly compression of the output data. If 'infer' and 'path_or_buf'
+            is path-like, then detect compression from the following extensions: '.gz',
+            '.bz2', '.zip', '.xz', '.zst', '.tar', '.tar.gz', '.tar.xz' or '.tar.bz2'
+            (otherwise no compression).
+            Set to ``None`` for no compression.
+            Can also be a dict with key ``'method'`` set
+            to one of {``'zip'``, ``'gzip'``, ``'bz2'``, ``'zstd'``, ``'xz'``, ``'tar'``}
+            and other key-value pairs are forwarded to
+            ``zipfile.ZipFile``, ``gzip.GzipFile``,
+            ``bz2.BZ2File``, ``zstandard.ZstdCompressor``, ``lzma.LZMAFile`` or
+            ``tarfile.TarFile``, respectively.
+            As an example, the following could be passed for faster compression and to
+            create a reproducible gzip archive:
+            ``compression={'method': 'gzip', 'compresslevel': 1, 'mtime': 1}``.
+    
+               May be a dict with key 'method' as compression mode
+               and other keys as compression options if compression
+               mode is 'zip'.
+    
+               Passing compression options as keys in dict is
+               supported for compression modes 'gzip', 'bz2', 'zstd' and 'zip'.
+    
+        memory_map : bool, default False
+            See parsers._parser_params for more information. Only used by read_csv.
+        is_text : bool, default True
+            Whether the type of the content passed to the file/buffer is string or
+            bytes. This is not the same as `"b" not in mode`. If a string content is
+            passed to a binary file/buffer, a wrapper is inserted.
+        errors : str, default 'strict'
+            Specifies how encoding and decoding errors are to be handled.
+            See the errors argument for :func:`open` for a full list
+            of options.
+        storage_options: StorageOptions = None
+            Passed to _get_filepath_or_buffer
+    
+        Returns the dataclass IOHandles
+        """
+        # Windows does not default to utf-8. Set to utf-8 for a consistent behavior
+        encoding = encoding or "utf-8"
+    
+        errors = errors or "strict"
+    
+        # read_csv does not know whether the buffer is opened in binary/text mode
+        if _is_binary_mode(path_or_buf, mode) and "b" not in mode:
+            mode += "b"
+    
+        # validate encoding and errors
+        codecs.lookup(encoding)
+        if isinstance(errors, str):
+            codecs.lookup_error(errors)
+    
+        # open URLs
+        ioargs = _get_filepath_or_buffer(
+            path_or_buf,
+            encoding=encoding,
+            compression=compression,
+            mode=mode,
+            storage_options=storage_options,
+        )
+    
+        handle = ioargs.filepath_or_buffer
+        handles: list[BaseBuffer]
+    
+        # memory mapping needs to be the first step
+        # only used for read_csv
+        handle, memory_map, handles = _maybe_memory_map(handle, memory_map)
+    
+        is_path = isinstance(handle, str)
+        compression_args = dict(ioargs.compression)
+        compression = compression_args.pop("method")
+    
+        # Only for write methods
+        if "r" not in mode and is_path:
+            check_parent_directory(str(handle))
+    
+        if compression:
+            if compression != "zstd":
+                # compression libraries do not like an explicit text-mode
+                ioargs.mode = ioargs.mode.replace("t", "")
+            elif compression == "zstd" and "b" not in ioargs.mode:
+                # python-zstandard defaults to text mode, but we always expect
+                # compression libraries to use binary mode.
+                ioargs.mode += "b"
+    
+            # GZ Compression
+            if compression == "gzip":
+                if isinstance(handle, str):
+                    # error: Incompatible types in assignment (expression has type
+                    # "GzipFile", variable has type "Union[str, BaseBuffer]")
+                    handle = gzip.GzipFile(  # type: ignore[assignment]
+                        filename=handle,
+                        mode=ioargs.mode,
+                        **compression_args,
+                    )
+                else:
+                    handle = gzip.GzipFile(
+                        # No overload variant of "GzipFile" matches argument types
+                        # "Union[str, BaseBuffer]", "str", "Dict[str, Any]"
+                        fileobj=handle,  # type: ignore[call-overload]
+                        mode=ioargs.mode,
+                        **compression_args,
+                    )
+    
+            # BZ Compression
+            elif compression == "bz2":
+                import bz2
+    
+                # Overload of "BZ2File" to handle pickle protocol 5
+                # "Union[str, BaseBuffer]", "str", "Dict[str, Any]"
+                handle = bz2.BZ2File(  # type: ignore[call-overload]
+                    handle,
+                    mode=ioargs.mode,
+                    **compression_args,
+                )
+    
+            # ZIP Compression
+            elif compression == "zip":
+                # error: Argument 1 to "_BytesZipFile" has incompatible type
+                # "Union[str, BaseBuffer]"; expected "Union[Union[str, PathLike[str]],
+                # ReadBuffer[bytes], WriteBuffer[bytes]]"
+                handle = _BytesZipFile(
+                    handle,  # type: ignore[arg-type]
+                    ioargs.mode,
+                    **compression_args,
+                )
+                if handle.buffer.mode == "r":
+                    handles.append(handle)
+                    zip_names = handle.buffer.namelist()
+                    if len(zip_names) == 1:
+                        handle = handle.buffer.open(zip_names.pop())
+                    elif not zip_names:
+                        raise ValueError(f"Zero files found in ZIP file {path_or_buf}")
+                    else:
+                        raise ValueError(
+                            "Multiple files found in ZIP file. "
+                            f"Only one file per ZIP: {zip_names}"
+                        )
+    
+            # TAR Encoding
+            elif compression == "tar":
+                compression_args.setdefault("mode", ioargs.mode)
+                if isinstance(handle, str):
+                    handle = _BytesTarFile(name=handle, **compression_args)
+                else:
+                    # error: Argument "fileobj" to "_BytesTarFile" has incompatible
+                    # type "BaseBuffer"; expected "Union[ReadBuffer[bytes],
+                    # WriteBuffer[bytes], None]"
+                    handle = _BytesTarFile(
+                        fileobj=handle,  # type: ignore[arg-type]
+                        **compression_args,
+                    )
+                assert isinstance(handle, _BytesTarFile)
+                if "r" in handle.buffer.mode:
+                    handles.append(handle)
+                    files = handle.buffer.getnames()
+                    if len(files) == 1:
+                        file = handle.buffer.extractfile(files[0])
+                        assert file is not None
+                        handle = file
+                    elif not files:
+                        raise ValueError(f"Zero files found in TAR archive {path_or_buf}")
+                    else:
+                        raise ValueError(
+                            "Multiple files found in TAR archive. "
+                            f"Only one file per TAR archive: {files}"
+                        )
+    
+            # XZ Compression
+            elif compression == "xz":
+                # error: Argument 1 to "LZMAFile" has incompatible type "Union[str,
+                # BaseBuffer]"; expected "Optional[Union[Union[str, bytes, PathLike[str],
+                # PathLike[bytes]], IO[bytes]], None]"
+                import lzma
+    
+                handle = lzma.LZMAFile(
+                    handle,  # type: ignore[arg-type]
+                    ioargs.mode,
+                    **compression_args,
+                )
+    
+            # Zstd Compression
+            elif compression == "zstd":
+                zstd = import_optional_dependency("zstandard")
+                if "r" in ioargs.mode:
+                    open_args = {"dctx": zstd.ZstdDecompressor(**compression_args)}
+                else:
+                    open_args = {"cctx": zstd.ZstdCompressor(**compression_args)}
+                handle = zstd.open(
+                    handle,
+                    mode=ioargs.mode,
+                    **open_args,
+                )
+    
+            # Unrecognized Compression
+            else:
+                msg = f"Unrecognized compression type: {compression}"
+                raise ValueError(msg)
+    
+            assert not isinstance(handle, str)
+            handles.append(handle)
+    
+        elif isinstance(handle, str):
+            # Check whether the filename is to be opened in binary mode.
+            # Binary mode does not support 'encoding' and 'newline'.
+            if ioargs.encoding and "b" not in ioargs.mode:
+                # Encoding
+                handle = open(
+                    handle,
+                    ioargs.mode,
+                    encoding=ioargs.encoding,
+                    errors=errors,
+                    newline="",
+                )
+            else:
+                # Binary mode
+&gt;               handle = open(handle, ioargs.mode)
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^
+E               FileNotFoundError: [Errno 2] No such file or directory: 'K:\\PAKDD27_GITHUB_PUBLICATION\\paper_outputs\\PAKDD2027_EMPIRICAL_FINAL_20261102T165645Z\\outputs\\E4_PRICE_PATH_OBSERVATIONS.parquet'
+
+PAKDD2027_AUDIT_20261112\env\pakdd2027-repro\Lib\site-packages\pandas\io\common.py:935: FileNotFoundError</error></testcase><testcase classname="test_e4" name="test_independent_event_outcome_reproduction" time="0.000"><error message="failed on setup with &quot;FileNotFoundError: [Errno 2] No such file or directory: 'K:\\PAKDD27_GITHUB_PUBLICATION\\paper_outputs\\PAKDD2027_EMPIRICAL_FINAL_20261102T165645Z\\outputs\\E4_PRICE_PATH_OBSERVATIONS.parquet'&quot;">@pytest.fixture(scope='module')
+&gt;   def paths():return pd.read_parquet(ROOT/'outputs/E4_PRICE_PATH_OBSERVATIONS.parquet')
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+K:\PAKDD27_GITHUB_PUBLICATION\paper_outputs\PAKDD2027_EMPIRICAL_FINAL_20261102T165645Z\tests\test_e4.py:15: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+PAKDD2027_AUDIT_20261112\env\pakdd2027-repro\Lib\site-packages\pandas\io\parquet.py:671: in read_parquet
+    return impl.read(
+PAKDD2027_AUDIT_20261112\env\pakdd2027-repro\Lib\site-packages\pandas\io\parquet.py:253: in read
+    path_or_handle, handles, filesystem = _get_path_or_handle(
+PAKDD2027_AUDIT_20261112\env\pakdd2027-repro\Lib\site-packages\pandas\io\parquet.py:141: in _get_path_or_handle
+    handles = get_handle(
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+path_or_buf = 'K:\\PAKDD27_GITHUB_PUBLICATION\\paper_outputs\\PAKDD2027_EMPIRICAL_FINAL_20261102T165645Z\\outputs\\E4_PRICE_PATH_OBSERVATIONS.parquet'
+mode = 'rb'
+
+    def get_handle(
+        path_or_buf: FilePath | BaseBuffer,
+        mode: str,
+        *,
+        encoding: str | None = None,
+        compression: CompressionOptions | None = None,
+        memory_map: bool = False,
+        is_text: bool = True,
+        errors: str | None = None,
+        storage_options: StorageOptions | None = None,
+    ) -&gt; IOHandles[str] | IOHandles[bytes]:
+        """
+        Get file handle for given path/buffer and mode.
+    
+        Parameters
+        ----------
+        path_or_buf : str or file handle
+            File path or object.
+        mode : str
+            Mode to open path_or_buf with.
+        encoding : str or None
+            Encoding to use.
+        compression : str or dict, default 'infer'
+            For on-the-fly compression of the output data. If 'infer' and 'path_or_buf'
+            is path-like, then detect compression from the following extensions: '.gz',
+            '.bz2', '.zip', '.xz', '.zst', '.tar', '.tar.gz', '.tar.xz' or '.tar.bz2'
+            (otherwise no compression).
+            Set to ``None`` for no compression.
+            Can also be a dict with key ``'method'`` set
+            to one of {``'zip'``, ``'gzip'``, ``'bz2'``, ``'zstd'``, ``'xz'``, ``'tar'``}
+            and other key-value pairs are forwarded to
+            ``zipfile.ZipFile``, ``gzip.GzipFile``,
+            ``bz2.BZ2File``, ``zstandard.ZstdCompressor``, ``lzma.LZMAFile`` or
+            ``tarfile.TarFile``, respectively.
+            As an example, the following could be passed for faster compression and to
+            create a reproducible gzip archive:
+            ``compression={'method': 'gzip', 'compresslevel': 1, 'mtime': 1}``.
+    
+               May be a dict with key 'method' as compression mode
+               and other keys as compression options if compression
+               mode is 'zip'.
+    
+               Passing compression options as keys in dict is
+               supported for compression modes 'gzip', 'bz2', 'zstd' and 'zip'.
+    
+        memory_map : bool, default False
+            See parsers._parser_params for more information. Only used by read_csv.
+        is_text : bool, default True
+            Whether the type of the content passed to the file/buffer is string or
+            bytes. This is not the same as `"b" not in mode`. If a string content is
+            passed to a binary file/buffer, a wrapper is inserted.
+        errors : str, default 'strict'
+            Specifies how encoding and decoding errors are to be handled.
+            See the errors argument for :func:`open` for a full list
+            of options.
+        storage_options: StorageOptions = None
+            Passed to _get_filepath_or_buffer
+    
+        Returns the dataclass IOHandles
+        """
+        # Windows does not default to utf-8. Set to utf-8 for a consistent behavior
+        encoding = encoding or "utf-8"
+    
+        errors = errors or "strict"
+    
+        # read_csv does not know whether the buffer is opened in binary/text mode
+        if _is_binary_mode(path_or_buf, mode) and "b" not in mode:
+            mode += "b"
+    
+        # validate encoding and errors
+        codecs.lookup(encoding)
+        if isinstance(errors, str):
+            codecs.lookup_error(errors)
+    
+        # open URLs
+        ioargs = _get_filepath_or_buffer(
+            path_or_buf,
+            encoding=encoding,
+            compression=compression,
+            mode=mode,
+            storage_options=storage_options,
+        )
+    
+        handle = ioargs.filepath_or_buffer
+        handles: list[BaseBuffer]
+    
+        # memory mapping needs to be the first step
+        # only used for read_csv
+        handle, memory_map, handles = _maybe_memory_map(handle, memory_map)
+    
+        is_path = isinstance(handle, str)
+        compression_args = dict(ioargs.compression)
+        compression = compression_args.pop("method")
+    
+        # Only for write methods
+        if "r" not in mode and is_path:
+            check_parent_directory(str(handle))
+    
+        if compression:
+            if compression != "zstd":
+                # compression libraries do not like an explicit text-mode
+                ioargs.mode = ioargs.mode.replace("t", "")
+            elif compression == "zstd" and "b" not in ioargs.mode:
+                # python-zstandard defaults to text mode, but we always expect
+                # compression libraries to use binary mode.
+                ioargs.mode += "b"
+    
+            # GZ Compression
+            if compression == "gzip":
+                if isinstance(handle, str):
+                    # error: Incompatible types in assignment (expression has type
+                    # "GzipFile", variable has type "Union[str, BaseBuffer]")
+                    handle = gzip.GzipFile(  # type: ignore[assignment]
+                        filename=handle,
+                        mode=ioargs.mode,
+                        **compression_args,
+                    )
+                else:
+                    handle = gzip.GzipFile(
+                        # No overload variant of "GzipFile" matches argument types
+                        # "Union[str, BaseBuffer]", "str", "Dict[str, Any]"
+                        fileobj=handle,  # type: ignore[call-overload]
+                        mode=ioargs.mode,
+                        **compression_args,
+                    )
+    
+            # BZ Compression
+            elif compression == "bz2":
+                import bz2
+    
+                # Overload of "BZ2File" to handle pickle protocol 5
+                # "Union[str, BaseBuffer]", "str", "Dict[str, Any]"
+                handle = bz2.BZ2File(  # type: ignore[call-overload]
+                    handle,
+                    mode=ioargs.mode,
+                    **compression_args,
+                )
+    
+            # ZIP Compression
+            elif compression == "zip":
+                # error: Argument 1 to "_BytesZipFile" has incompatible type
+                # "Union[str, BaseBuffer]"; expected "Union[Union[str, PathLike[str]],
+                # ReadBuffer[bytes], WriteBuffer[bytes]]"
+                handle = _BytesZipFile(
+                    handle,  # type: ignore[arg-type]
+                    ioargs.mode,
+                    **compression_args,
+                )
+                if handle.buffer.mode == "r":
+                    handles.append(handle)
+                    zip_names = handle.buffer.namelist()
+                    if len(zip_names) == 1:
+                        handle = handle.buffer.open(zip_names.pop())
+                    elif not zip_names:
+                        raise ValueError(f"Zero files found in ZIP file {path_or_buf}")
+                    else:
+                        raise ValueError(
+                            "Multiple files found in ZIP file. "
+                            f"Only one file per ZIP: {zip_names}"
+                        )
+    
+            # TAR Encoding
+            elif compression == "tar":
+                compression_args.setdefault("mode", ioargs.mode)
+                if isinstance(handle, str):
+                    handle = _BytesTarFile(name=handle, **compression_args)
+                else:
+                    # error: Argument "fileobj" to "_BytesTarFile" has incompatible
+                    # type "BaseBuffer"; expected "Union[ReadBuffer[bytes],
+                    # WriteBuffer[bytes], None]"
+                    handle = _BytesTarFile(
+                        fileobj=handle,  # type: ignore[arg-type]
+                        **compression_args,
+                    )
+                assert isinstance(handle, _BytesTarFile)
+                if "r" in handle.buffer.mode:
+                    handles.append(handle)
+                    files = handle.buffer.getnames()
+                    if len(files) == 1:
+                        file = handle.buffer.extractfile(files[0])
+                        assert file is not None
+                        handle = file
+                    elif not files:
+                        raise ValueError(f"Zero files found in TAR archive {path_or_buf}")
+                    else:
+                        raise ValueError(
+                            "Multiple files found in TAR archive. "
+                            f"Only one file per TAR archive: {files}"
+                        )
+    
+            # XZ Compression
+            elif compression == "xz":
+                # error: Argument 1 to "LZMAFile" has incompatible type "Union[str,
+                # BaseBuffer]"; expected "Optional[Union[Union[str, bytes, PathLike[str],
+                # PathLike[bytes]], IO[bytes]], None]"
+                import lzma
+    
+                handle = lzma.LZMAFile(
+                    handle,  # type: ignore[arg-type]
+                    ioargs.mode,
+                    **compression_args,
+                )
+    
+            # Zstd Compression
+            elif compression == "zstd":
+                zstd = import_optional_dependency("zstandard")
+                if "r" in ioargs.mode:
+                    open_args = {"dctx": zstd.ZstdDecompressor(**compression_args)}
+                else:
+                    open_args = {"cctx": zstd.ZstdCompressor(**compression_args)}
+                handle = zstd.open(
+                    handle,
+                    mode=ioargs.mode,
+                    **open_args,
+                )
+    
+            # Unrecognized Compression
+            else:
+                msg = f"Unrecognized compression type: {compression}"
+                raise ValueError(msg)
+    
+            assert not isinstance(handle, str)
+            handles.append(handle)
+    
+        elif isinstance(handle, str):
+            # Check whether the filename is to be opened in binary mode.
+            # Binary mode does not support 'encoding' and 'newline'.
+            if ioargs.encoding and "b" not in ioargs.mode:
+                # Encoding
+                handle = open(
+                    handle,
+                    ioargs.mode,
+                    encoding=ioargs.encoding,
+                    errors=errors,
+                    newline="",
+                )
+            else:
+                # Binary mode
+&gt;               handle = open(handle, ioargs.mode)
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^
+E               FileNotFoundError: [Errno 2] No such file or directory: 'K:\\PAKDD27_GITHUB_PUBLICATION\\paper_outputs\\PAKDD2027_EMPIRICAL_FINAL_20261102T165645Z\\outputs\\E4_PRICE_PATH_OBSERVATIONS.parquet'
+
+PAKDD2027_AUDIT_20261112\env\pakdd2027-repro\Lib\site-packages\pandas\io\common.py:935: FileNotFoundError</error></testcase><testcase classname="test_e4" name="test_km_ties_risk_sets_and_no_tail_extrapolation" time="0.003" /><testcase classname="test_e4" name="test_probability_weights_and_nonprobability_separation" time="0.012" /><testcase classname="test_e4" name="test_historical_baseline_consistency" time="0.001" /><testcase classname="test_e4" name="test_no_event_id_blacklist_in_executable_rule_logic" time="0.001" /><testcase classname="test_e4" name="test_preservation_receipt" time="0.000" /><testcase classname="test_e4" name="test_report_regeneration_handles_existing_numeric_enrichment_columns" time="1.893" /><testcase classname="test_finalization" name="test_explicit_rights_deadline_role_is_separate_from_unknown_offering_validity" time="0.001" /><testcase classname="test_finalization" name="test_semantic_ablation_holds_new_source_intake_universe_fixed" time="0.010" /><testcase classname="test_finalization" name="test_new_root_boundary_counterfactual_uses_original_timeline" time="0.003" /><testcase classname="test_finalization" name="test_later_context_does_not_masquerade_as_exact_initial_source" time="0.029" /><testcase classname="test_finalization" name="test_ylt_source_supports_commitment_not_unapproved_proposal_or_exact_bytes" time="0.019" /><testcase classname="test_finalization" name="test_all_b0_paths_are_reconstructed_without_editing_saved_outcomes" time="0.003"><failure message="FileNotFoundError: [Errno 2] No such file or directory: 'K:\\PAKDD27_GITHUB_PUBLICATION\\paper_outputs\\PAKDD2027_EMPIRICAL_FINAL_20261102T165645Z\\outputs\\B0_RECONSTRUCTED_PATHS.parquet'">def test_all_b0_paths_are_reconstructed_without_editing_saved_outcomes():
+        c=read(ROOT/'outputs/HISTORICAL_PATH_RECONSTRUCTION_CHECK.csv');assert c.event_id.nunique()==57 and c.pass_check.map(truth).all()
+&gt;       p=pd.read_parquet(ROOT/'outputs/B0_RECONSTRUCTED_PATHS.parquet');old=read(ROOT/'inputs/HUMAN_INFORMED_EVENT_LEVEL_OUTCOMES.csv');old=old[old.condition==B0].set_index('event_id')
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+K:\PAKDD27_GITHUB_PUBLICATION\paper_outputs\PAKDD2027_EMPIRICAL_FINAL_20261102T165645Z\tests\test_finalization.py:45: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+PAKDD2027_AUDIT_20261112\env\pakdd2027-repro\Lib\site-packages\pandas\io\parquet.py:671: in read_parquet
+    return impl.read(
+PAKDD2027_AUDIT_20261112\env\pakdd2027-repro\Lib\site-packages\pandas\io\parquet.py:253: in read
+    path_or_handle, handles, filesystem = _get_path_or_handle(
+PAKDD2027_AUDIT_20261112\env\pakdd2027-repro\Lib\site-packages\pandas\io\parquet.py:141: in _get_path_or_handle
+    handles = get_handle(
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+path_or_buf = 'K:\\PAKDD27_GITHUB_PUBLICATION\\paper_outputs\\PAKDD2027_EMPIRICAL_FINAL_20261102T165645Z\\outputs\\B0_RECONSTRUCTED_PATHS.parquet'
+mode = 'rb'
+
+    def get_handle(
+        path_or_buf: FilePath | BaseBuffer,
+        mode: str,
+        *,
+        encoding: str | None = None,
+        compression: CompressionOptions | None = None,
+        memory_map: bool = False,
+        is_text: bool = True,
+        errors: str | None = None,
+        storage_options: StorageOptions | None = None,
+    ) -&gt; IOHandles[str] | IOHandles[bytes]:
+        """
+        Get file handle for given path/buffer and mode.
+    
+        Parameters
+        ----------
+        path_or_buf : str or file handle
+            File path or object.
+        mode : str
+            Mode to open path_or_buf with.
+        encoding : str or None
+            Encoding to use.
+        compression : str or dict, default 'infer'
+            For on-the-fly compression of the output data. If 'infer' and 'path_or_buf'
+            is path-like, then detect compression from the following extensions: '.gz',
+            '.bz2', '.zip', '.xz', '.zst', '.tar', '.tar.gz', '.tar.xz' or '.tar.bz2'
+            (otherwise no compression).
+            Set to ``None`` for no compression.
+            Can also be a dict with key ``'method'`` set
+            to one of {``'zip'``, ``'gzip'``, ``'bz2'``, ``'zstd'``, ``'xz'``, ``'tar'``}
+            and other key-value pairs are forwarded to
+            ``zipfile.ZipFile``, ``gzip.GzipFile``,
+            ``bz2.BZ2File``, ``zstandard.ZstdCompressor``, ``lzma.LZMAFile`` or
+            ``tarfile.TarFile``, respectively.
+            As an example, the following could be passed for faster compression and to
+            create a reproducible gzip archive:
+            ``compression={'method': 'gzip', 'compresslevel': 1, 'mtime': 1}``.
+    
+               May be a dict with key 'method' as compression mode
+               and other keys as compression options if compression
+               mode is 'zip'.
+    
+               Passing compression options as keys in dict is
+               supported for compression modes 'gzip', 'bz2', 'zstd' and 'zip'.
+    
+        memory_map : bool, default False
+            See parsers._parser_params for more information. Only used by read_csv.
+        is_text : bool, default True
+            Whether the type of the content passed to the file/buffer is string or
+            bytes. This is not the same as `"b" not in mode`. If a string content is
+            passed to a binary file/buffer, a wrapper is inserted.
+        errors : str, default 'strict'
+            Specifies how encoding and decoding errors are to be handled.
+            See the errors argument for :func:`open` for a full list
+            of options.
+        storage_options: StorageOptions = None
+            Passed to _get_filepath_or_buffer
+    
+        Returns the dataclass IOHandles
+        """
+        # Windows does not default to utf-8. Set to utf-8 for a consistent behavior
+        encoding = encoding or "utf-8"
+    
+        errors = errors or "strict"
+    
+        # read_csv does not know whether the buffer is opened in binary/text mode
+        if _is_binary_mode(path_or_buf, mode) and "b" not in mode:
+            mode += "b"
+    
+        # validate encoding and errors
+        codecs.lookup(encoding)
+        if isinstance(errors, str):
+            codecs.lookup_error(errors)
+    
+        # open URLs
+        ioargs = _get_filepath_or_buffer(
+            path_or_buf,
+            encoding=encoding,
+            compression=compression,
+            mode=mode,
+            storage_options=storage_options,
+        )
+    
+        handle = ioargs.filepath_or_buffer
+        handles: list[BaseBuffer]
+    
+        # memory mapping needs to be the first step
+        # only used for read_csv
+        handle, memory_map, handles = _maybe_memory_map(handle, memory_map)
+    
+        is_path = isinstance(handle, str)
+        compression_args = dict(ioargs.compression)
+        compression = compression_args.pop("method")
+    
+        # Only for write methods
+        if "r" not in mode and is_path:
+            check_parent_directory(str(handle))
+    
+        if compression:
+            if compression != "zstd":
+                # compression libraries do not like an explicit text-mode
+                ioargs.mode = ioargs.mode.replace("t", "")
+            elif compression == "zstd" and "b" not in ioargs.mode:
+                # python-zstandard defaults to text mode, but we always expect
+                # compression libraries to use binary mode.
+                ioargs.mode += "b"
+    
+            # GZ Compression
+            if compression == "gzip":
+                if isinstance(handle, str):
+                    # error: Incompatible types in assignment (expression has type
+                    # "GzipFile", variable has type "Union[str, BaseBuffer]")
+                    handle = gzip.GzipFile(  # type: ignore[assignment]
+                        filename=handle,
+                        mode=ioargs.mode,
+                        **compression_args,
+                    )
+                else:
+                    handle = gzip.GzipFile(
+                        # No overload variant of "GzipFile" matches argument types
+                        # "Union[str, BaseBuffer]", "str", "Dict[str, Any]"
+                        fileobj=handle,  # type: ignore[call-overload]
+                        mode=ioargs.mode,
+                        **compression_args,
+                    )
+    
+            # BZ Compression
+            elif compression == "bz2":
+                import bz2
+    
+                # Overload of "BZ2File" to handle pickle protocol 5
+                # "Union[str, BaseBuffer]", "str", "Dict[str, Any]"
+                handle = bz2.BZ2File(  # type: ignore[call-overload]
+                    handle,
+                    mode=ioargs.mode,
+                    **compression_args,
+                )
+    
+            # ZIP Compression
+            elif compression == "zip":
+                # error: Argument 1 to "_BytesZipFile" has incompatible type
+                # "Union[str, BaseBuffer]"; expected "Union[Union[str, PathLike[str]],
+                # ReadBuffer[bytes], WriteBuffer[bytes]]"
+                handle = _BytesZipFile(
+                    handle,  # type: ignore[arg-type]
+                    ioargs.mode,
+                    **compression_args,
+                )
+                if handle.buffer.mode == "r":
+                    handles.append(handle)
+                    zip_names = handle.buffer.namelist()
+                    if len(zip_names) == 1:
+                        handle = handle.buffer.open(zip_names.pop())
+                    elif not zip_names:
+                        raise ValueError(f"Zero files found in ZIP file {path_or_buf}")
+                    else:
+                        raise ValueError(
+                            "Multiple files found in ZIP file. "
+                            f"Only one file per ZIP: {zip_names}"
+                        )
+    
+            # TAR Encoding
+            elif compression == "tar":
+                compression_args.setdefault("mode", ioargs.mode)
+                if isinstance(handle, str):
+                    handle = _BytesTarFile(name=handle, **compression_args)
+                else:
+                    # error: Argument "fileobj" to "_BytesTarFile" has incompatible
+                    # type "BaseBuffer"; expected "Union[ReadBuffer[bytes],
+                    # WriteBuffer[bytes], None]"
+                    handle = _BytesTarFile(
+                        fileobj=handle,  # type: ignore[arg-type]
+                        **compression_args,
+                    )
+                assert isinstance(handle, _BytesTarFile)
+                if "r" in handle.buffer.mode:
+                    handles.append(handle)
+                    files = handle.buffer.getnames()
+                    if len(files) == 1:
+                        file = handle.buffer.extractfile(files[0])
+                        assert file is not None
+                        handle = file
+                    elif not files:
+                        raise ValueError(f"Zero files found in TAR archive {path_or_buf}")
+                    else:
+                        raise ValueError(
+                            "Multiple files found in TAR archive. "
+                            f"Only one file per TAR archive: {files}"
+                        )
+    
+            # XZ Compression
+            elif compression == "xz":
+                # error: Argument 1 to "LZMAFile" has incompatible type "Union[str,
+                # BaseBuffer]"; expected "Optional[Union[Union[str, bytes, PathLike[str],
+                # PathLike[bytes]], IO[bytes]], None]"
+                import lzma
+    
+                handle = lzma.LZMAFile(
+                    handle,  # type: ignore[arg-type]
+                    ioargs.mode,
+                    **compression_args,
+                )
+    
+            # Zstd Compression
+            elif compression == "zstd":
+                zstd = import_optional_dependency("zstandard")
+                if "r" in ioargs.mode:
+                    open_args = {"dctx": zstd.ZstdDecompressor(**compression_args)}
+                else:
+                    open_args = {"cctx": zstd.ZstdCompressor(**compression_args)}
+                handle = zstd.open(
+                    handle,
+                    mode=ioargs.mode,
+                    **open_args,
+                )
+    
+            # Unrecognized Compression
+            else:
+                msg = f"Unrecognized compression type: {compression}"
+                raise ValueError(msg)
+    
+            assert not isinstance(handle, str)
+            handles.append(handle)
+    
+        elif isinstance(handle, str):
+            # Check whether the filename is to be opened in binary mode.
+            # Binary mode does not support 'encoding' and 'newline'.
+            if ioargs.encoding and "b" not in ioargs.mode:
+                # Encoding
+                handle = open(
+                    handle,
+                    ioargs.mode,
+                    encoding=ioargs.encoding,
+                    errors=errors,
+                    newline="",
+                )
+            else:
+                # Binary mode
+&gt;               handle = open(handle, ioargs.mode)
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^
+E               FileNotFoundError: [Errno 2] No such file or directory: 'K:\\PAKDD27_GITHUB_PUBLICATION\\paper_outputs\\PAKDD2027_EMPIRICAL_FINAL_20261102T165645Z\\outputs\\B0_RECONSTRUCTED_PATHS.parquet'
+
+PAKDD2027_AUDIT_20261112\env\pakdd2027-repro\Lib\site-packages\pandas\io\common.py:935: FileNotFoundError</failure></testcase><testcase classname="test_finalization" name="test_primary_pairs_have_source_links_and_unmatched_rows_are_not_pairs" time="0.012" /><testcase classname="test_finalization" name="test_boolean_path_counts_partition_pairs_without_bitwise_object_error" time="0.003" /><testcase classname="test_finalization" name="test_censored_duration_is_not_reported_as_observed_recovery_time" time="0.017" /><testcase classname="test_finalization" name="test_pair_specific_boundary_decomposition_has_actual_support" time="0.011" /><testcase classname="test_finalization" name="test_common_window_values_recomputed_from_observed_prices" time="0.004"><failure message="FileNotFoundError: [Errno 2] No such file or directory: 'K:\\PAKDD27_GITHUB_PUBLICATION\\paper_outputs\\PAKDD2027_EMPIRICAL_FINAL_20261102T165645Z\\outputs\\B0_RECONSTRUCTED_PATHS.parquet'">def test_common_window_values_recomputed_from_observed_prices():
+&gt;       c=read(ROOT/'COMMON_SUPPORT_ANALYSIS.csv');old=pd.read_parquet(ROOT/'outputs/B0_RECONSTRUCTED_PATHS.parquet');new=pd.read_parquet(ROOT/'outputs/E4_PRICE_PATH_OBSERVATIONS.parquet');new=new[new.condition==MAIN]
+                                                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+K:\PAKDD27_GITHUB_PUBLICATION\paper_outputs\PAKDD2027_EMPIRICAL_FINAL_20261102T165645Z\tests\test_finalization.py:75: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+PAKDD2027_AUDIT_20261112\env\pakdd2027-repro\Lib\site-packages\pandas\io\parquet.py:671: in read_parquet
+    return impl.read(
+PAKDD2027_AUDIT_20261112\env\pakdd2027-repro\Lib\site-packages\pandas\io\parquet.py:253: in read
+    path_or_handle, handles, filesystem = _get_path_or_handle(
+PAKDD2027_AUDIT_20261112\env\pakdd2027-repro\Lib\site-packages\pandas\io\parquet.py:141: in _get_path_or_handle
+    handles = get_handle(
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+path_or_buf = 'K:\\PAKDD27_GITHUB_PUBLICATION\\paper_outputs\\PAKDD2027_EMPIRICAL_FINAL_20261102T165645Z\\outputs\\B0_RECONSTRUCTED_PATHS.parquet'
+mode = 'rb'
+
+    def get_handle(
+        path_or_buf: FilePath | BaseBuffer,
+        mode: str,
+        *,
+        encoding: str | None = None,
+        compression: CompressionOptions | None = None,
+        memory_map: bool = False,
+        is_text: bool = True,
+        errors: str | None = None,
+        storage_options: StorageOptions | None = None,
+    ) -&gt; IOHandles[str] | IOHandles[bytes]:
+        """
+        Get file handle for given path/buffer and mode.
+    
+        Parameters
+        ----------
+        path_or_buf : str or file handle
+            File path or object.
+        mode : str
+            Mode to open path_or_buf with.
+        encoding : str or None
+            Encoding to use.
+        compression : str or dict, default 'infer'
+            For on-the-fly compression of the output data. If 'infer' and 'path_or_buf'
+            is path-like, then detect compression from the following extensions: '.gz',
+            '.bz2', '.zip', '.xz', '.zst', '.tar', '.tar.gz', '.tar.xz' or '.tar.bz2'
+            (otherwise no compression).
+            Set to ``None`` for no compression.
+            Can also be a dict with key ``'method'`` set
+            to one of {``'zip'``, ``'gzip'``, ``'bz2'``, ``'zstd'``, ``'xz'``, ``'tar'``}
+            and other key-value pairs are forwarded to
+            ``zipfile.ZipFile``, ``gzip.GzipFile``,
+            ``bz2.BZ2File``, ``zstandard.ZstdCompressor``, ``lzma.LZMAFile`` or
+            ``tarfile.TarFile``, respectively.
+            As an example, the following could be passed for faster compression and to
+            create a reproducible gzip archive:
+            ``compression={'method': 'gzip', 'compresslevel': 1, 'mtime': 1}``.
+    
+               May be a dict with key 'method' as compression mode
+               and other keys as compression options if compression
+               mode is 'zip'.
+    
+               Passing compression options as keys in dict is
+               supported for compression modes 'gzip', 'bz2', 'zstd' and 'zip'.
+    
+        memory_map : bool, default False
+            See parsers._parser_params for more information. Only used by read_csv.
+        is_text : bool, default True
+            Whether the type of the content passed to the file/buffer is string or
+            bytes. This is not the same as `"b" not in mode`. If a string content is
+            passed to a binary file/buffer, a wrapper is inserted.
+        errors : str, default 'strict'
+            Specifies how encoding and decoding errors are to be handled.
+            See the errors argument for :func:`open` for a full list
+            of options.
+        storage_options: StorageOptions = None
+            Passed to _get_filepath_or_buffer
+    
+        Returns the dataclass IOHandles
+        """
+        # Windows does not default to utf-8. Set to utf-8 for a consistent behavior
+        encoding = encoding or "utf-8"
+    
+        errors = errors or "strict"
+    
+        # read_csv does not know whether the buffer is opened in binary/text mode
+        if _is_binary_mode(path_or_buf, mode) and "b" not in mode:
+            mode += "b"
+    
+        # validate encoding and errors
+        codecs.lookup(encoding)
+        if isinstance(errors, str):
+            codecs.lookup_error(errors)
+    
+        # open URLs
+        ioargs = _get_filepath_or_buffer(
+            path_or_buf,
+            encoding=encoding,
+            compression=compression,
+            mode=mode,
+            storage_options=storage_options,
+        )
+    
+        handle = ioargs.filepath_or_buffer
+        handles: list[BaseBuffer]
+    
+        # memory mapping needs to be the first step
+        # only used for read_csv
+        handle, memory_map, handles = _maybe_memory_map(handle, memory_map)
+    
+        is_path = isinstance(handle, str)
+        compression_args = dict(ioargs.compression)
+        compression = compression_args.pop("method")
+    
+        # Only for write methods
+        if "r" not in mode and is_path:
+            check_parent_directory(str(handle))
+    
+        if compression:
+            if compression != "zstd":
+                # compression libraries do not like an explicit text-mode
+                ioargs.mode = ioargs.mode.replace("t", "")
+            elif compression == "zstd" and "b" not in ioargs.mode:
+                # python-zstandard defaults to text mode, but we always expect
+                # compression libraries to use binary mode.
+                ioargs.mode += "b"
+    
+            # GZ Compression
+            if compression == "gzip":
+                if isinstance(handle, str):
+                    # error: Incompatible types in assignment (expression has type
+                    # "GzipFile", variable has type "Union[str, BaseBuffer]")
+                    handle = gzip.GzipFile(  # type: ignore[assignment]
+                        filename=handle,
+                        mode=ioargs.mode,
+                        **compression_args,
+                    )
+                else:
+                    handle = gzip.GzipFile(
+                        # No overload variant of "GzipFile" matches argument types
+                        # "Union[str, BaseBuffer]", "str", "Dict[str, Any]"
+                        fileobj=handle,  # type: ignore[call-overload]
+                        mode=ioargs.mode,
+                        **compression_args,
+                    )
+    
+            # BZ Compression
+            elif compression == "bz2":
+                import bz2
+    
+                # Overload of "BZ2File" to handle pickle protocol 5
+                # "Union[str, BaseBuffer]", "str", "Dict[str, Any]"
+                handle = bz2.BZ2File(  # type: ignore[call-overload]
+                    handle,
+                    mode=ioargs.mode,
+                    **compression_args,
+                )
+    
+            # ZIP Compression
+            elif compression == "zip":
+                # error: Argument 1 to "_BytesZipFile" has incompatible type
+                # "Union[str, BaseBuffer]"; expected "Union[Union[str, PathLike[str]],
+                # ReadBuffer[bytes], WriteBuffer[bytes]]"
+                handle = _BytesZipFile(
+                    handle,  # type: ignore[arg-type]
+                    ioargs.mode,
+                    **compression_args,
+                )
+                if handle.buffer.mode == "r":
+                    handles.append(handle)
+                    zip_names = handle.buffer.namelist()
+                    if len(zip_names) == 1:
+                        handle = handle.buffer.open(zip_names.pop())
+                    elif not zip_names:
+                        raise ValueError(f"Zero files found in ZIP file {path_or_buf}")
+                    else:
+                        raise ValueError(
+                            "Multiple files found in ZIP file. "
+                            f"Only one file per ZIP: {zip_names}"
+                        )
+    
+            # TAR Encoding
+            elif compression == "tar":
+                compression_args.setdefault("mode", ioargs.mode)
+                if isinstance(handle, str):
+                    handle = _BytesTarFile(name=handle, **compression_args)
+                else:
+                    # error: Argument "fileobj" to "_BytesTarFile" has incompatible
+                    # type "BaseBuffer"; expected "Union[ReadBuffer[bytes],
+                    # WriteBuffer[bytes], None]"
+                    handle = _BytesTarFile(
+                        fileobj=handle,  # type: ignore[arg-type]
+                        **compression_args,
+                    )
+                assert isinstance(handle, _BytesTarFile)
+                if "r" in handle.buffer.mode:
+                    handles.append(handle)
+                    files = handle.buffer.getnames()
+                    if len(files) == 1:
+                        file = handle.buffer.extractfile(files[0])
+                        assert file is not None
+                        handle = file
+                    elif not files:
+                        raise ValueError(f"Zero files found in TAR archive {path_or_buf}")
+                    else:
+                        raise ValueError(
+                            "Multiple files found in TAR archive. "
+                            f"Only one file per TAR archive: {files}"
+                        )
+    
+            # XZ Compression
+            elif compression == "xz":
+                # error: Argument 1 to "LZMAFile" has incompatible type "Union[str,
+                # BaseBuffer]"; expected "Optional[Union[Union[str, bytes, PathLike[str],
+                # PathLike[bytes]], IO[bytes]], None]"
+                import lzma
+    
+                handle = lzma.LZMAFile(
+                    handle,  # type: ignore[arg-type]
+                    ioargs.mode,
+                    **compression_args,
+                )
+    
+            # Zstd Compression
+            elif compression == "zstd":
+                zstd = import_optional_dependency("zstandard")
+                if "r" in ioargs.mode:
+                    open_args = {"dctx": zstd.ZstdDecompressor(**compression_args)}
+                else:
+                    open_args = {"cctx": zstd.ZstdCompressor(**compression_args)}
+                handle = zstd.open(
+                    handle,
+                    mode=ioargs.mode,
+                    **open_args,
+                )
+    
+            # Unrecognized Compression
+            else:
+                msg = f"Unrecognized compression type: {compression}"
+                raise ValueError(msg)
+    
+            assert not isinstance(handle, str)
+            handles.append(handle)
+    
+        elif isinstance(handle, str):
+            # Check whether the filename is to be opened in binary mode.
+            # Binary mode does not support 'encoding' and 'newline'.
+            if ioargs.encoding and "b" not in ioargs.mode:
+                # Encoding
+                handle = open(
+                    handle,
+                    ioargs.mode,
+                    encoding=ioargs.encoding,
+                    errors=errors,
+                    newline="",
+                )
+            else:
+                # Binary mode
+&gt;               handle = open(handle, ioargs.mode)
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^
+E               FileNotFoundError: [Errno 2] No such file or directory: 'K:\\PAKDD27_GITHUB_PUBLICATION\\paper_outputs\\PAKDD2027_EMPIRICAL_FINAL_20261102T165645Z\\outputs\\B0_RECONSTRUCTED_PATHS.parquet'
+
+PAKDD2027_AUDIT_20261112\env\pakdd2027-repro\Lib\site-packages\pandas\io\common.py:935: FileNotFoundError</failure></testcase><testcase classname="test_finalization" name="test_complete_horizon_support_never_uses_available_prefix_as_full_horizon" time="0.020" /><testcase classname="test_finalization" name="test_survival_risk_sets_and_censoring_partition_every_horizon" time="0.006" /><testcase classname="test_finalization" name="test_presentation_rule_is_support_based_and_independent_of_recovery_values" time="0.013" /><testcase classname="test_finalization" name="test_ablation_universe_and_matched_denominators_are_explicit" time="0.045" /><testcase classname="test_finalization" name="test_missing_id_count_units_do_not_confuse_invalid_pairs_with_false_economic_matches" time="0.010" /><testcase classname="test_finalization" name="test_source_missing_exposure_is_finite_and_does_not_block_unaffected_work" time="0.006" /><testcase classname="test_finalization" name="test_independent_human_reference_fields_stay_blank" time="0.018" /><testcase classname="test_finalization" name="test_six_scientific_figures_have_valid_standalone_exports_and_data" time="0.051" /><testcase classname="test_finalization" name="test_claim_categories_and_all_referenced_artifacts_exist" time="0.004"><failure message="AssertionError: outputs/B0_RECONSTRUCTED_PATHS.parquet&#10;assert False&#10; +  where False = exists()&#10; +    where exists = (WindowsPath('K:/PAKDD27_GITHUB_PUBLICATION/paper_outputs/PAKDD2027_EMPIRICAL_FINAL_20261102T165645Z') / 'outputs/B0_RECONSTRUCTED_PATHS.parquet').exists">def test_claim_categories_and_all_referenced_artifacts_exist():
+        d=read(ROOT/'outputs/CLAIM_EVIDENCE_MATRIX.csv');assert d.claim_id.is_unique and len(d)&gt;=15
+        assert set(d.evidence_category)=={'A_DIRECTLY_ESTABLISHED','B_ASSUMPTION_QUALIFIED','C_NOT_ESTABLISHED'}
+        for r in d.itertuples():
+&gt;           for path in r.supporting_artifact.split('; '):assert (ROOT/path).exists(),path
+                                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E           AssertionError: outputs/B0_RECONSTRUCTED_PATHS.parquet
+E           assert False
+E            +  where False = exists()
+E            +    where exists = (WindowsPath('K:/PAKDD27_GITHUB_PUBLICATION/paper_outputs/PAKDD2027_EMPIRICAL_FINAL_20261102T165645Z') / 'outputs/B0_RECONSTRUCTED_PATHS.parquet').exists
+
+K:\PAKDD27_GITHUB_PUBLICATION\paper_outputs\PAKDD2027_EMPIRICAL_FINAL_20261102T165645Z\tests\test_finalization.py:142: AssertionError</failure></testcase><testcase classname="test_finalization" name="test_harmonized_family_display_preserves_counts_and_does_not_change_registry" time="0.005" /></testsuite></testsuites>

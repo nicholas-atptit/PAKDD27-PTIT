@@ -1,0 +1,648 @@
+{
+  "access_control_bypass_used": false,
+  "acquisition_method": "OFFICIAL_IDX_CANONICAL_MIRROR_EXACT_GAP_QUERY",
+  "archive_pages_inspected": 1,
+  "attempt_timestamp": "2026-08-24T05:29:48.697171+00:00",
+  "closure_evidence": "NONTERMINAL_EXACT_GAP_ATTEMPT;NO_COMPLETE_ENUMERATION_EVIDENCE",
+  "date_range_observed_end": "2023-08-24",
+  "date_range_observed_start": "2023-01-01",
+  "final_url": "https://block.idx.id/primary/NewsAnnouncement/GetAllAnnouncement?keywords=ERAA&pageNumber=1&pageSize=1000&dateFrom=20230101&dateTo=20230824&lang=en",
+  "http_access_result": "HTTP_200",
+  "http_status": 200,
+  "market": "Indonesia",
+  "notes": "Old-window IDX response cannot establish full archive enumeration.",
+  "ontology_filter_applied": false,
+  "primary_status_after": "PARTIAL",
+  "primary_status_before": "PARTIAL",
+  "provider_declared_total": 16,
+  "records_retrieved": 16,
+  "request_error": "",
+  "request_params": {
+    "dateFrom": "20230101",
+    "dateTo": "20230824",
+    "keywords": "ERAA",
+    "lang": "en",
+    "pageNumber": 1,
+    "pageSize": 1000
+  },
+  "request_url": "https://block.idx.id/primary/NewsAnnouncement/GetAllAnnouncement",
+  "response_bytes": 32955,
+  "response_headers": {
+    "Age": "0",
+    "CF-RAY": "a2fff62b59dedd8c-HKG",
+    "Cache-Control": "public, max-age=300",
+    "Connection": "keep-alive",
+    "Content-Encoding": "gzip",
+    "Content-Type": "application/json; charset=utf-8",
+    "Date": "Mon, 24 Aug 2026 05:29:50 GMT",
+    "Expires": "-1",
+    "Permissions-Policy": "geolocation=(), camera=(), microphone=()",
+    "Referrer-Policy": "strict-origin-when-cross-origin",
+    "Server": "cloudflare",
+    "Set-Cookie": "EGRUM_BTM=3e0c68fe-4e09-47d2-8b40-b0b226cd3e5b#~#1.B.11||0; path=/; secure, __cf_bm=8IQuXmjGVX59tBFuPj0IHiBe0BS26Bf0hE.U9JK_Xow-1787549390.6172853-1.0.1.1-4ZN.PDg7akpUxEmFonFTOpbk0ee2.KjQcaJUaSy.vBjIyt9c3ilTAMKcHMkmXN8xSEAV5wXOHTJW6L5zrS_NvcMgPkP2Fe7sEl1OG1cx8ejIA8RxhZqMRE83yNxApEVC; HttpOnly; SameSite=None; Secure; Path=/; Domain=idx.id; Expires=Mon, 24 Aug 2026 05:59:50 GMT",
+    "Strict-Transport-Security": "max-age=63072000; includeSubDomains; preload, max-age=31536000; includeSubDomains; preload",
+    "Transfer-Encoding": "chunked",
+    "X-Cache": "MISS",
+    "X-Cache-Hits": "0",
+    "X-Content-Type-Options": "nosniff, nosniff",
+    "X-Frame-Options": "SAMEORIGIN, SAMEORIGIN",
+    "X-Permitted-Cross-Domain-Policies": "strict-origin-when-cross-origin;",
+    "X-Served-By": "app2",
+    "X-XSS-Protection": "0",
+    "cf-cache-status": "DYNAMIC"
+  },
+  "response_json": {
+    "ItemCount": 16,
+    "Items": [
+      {
+        "AnnouncementNo": "047.A/ERAA/CS/VIII/2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/30ccb034b7_bf7a538fd6.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230815_ERAA_Penyampaian Bukti Iklan_31371648.pdf",
+            "PDFFilename": "30ccb034b7_bf7a538fd6.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/67b5a19def_16bb61869c.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230815_ERAA_Penyampaian Bukti Iklan_31371648_lamp1.pdf",
+            "PDFFilename": "67b5a19def_16bb61869c.pdf"
+          }
+        ],
+        "Code": "ERAA                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230815234656-047.A/ERAA/CS/VIII/2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31371648-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31371648-0\",\"PDFFilename\":\"67b5a19def_16bb61869c.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/67b5a19def_16bb61869c.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230815_ERAA_Penyampaian Bukti Iklan_31371648_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31371648-0\",\"PDFFilename\":\"30ccb034b7_bf7a538fd6.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/30ccb034b7_bf7a538fd6.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230815_ERAA_Penyampaian Bukti Iklan_31371648.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-08-15T23:46:56",
+        "Title": "Advertisement Submission"
+      },
+      {
+        "AnnouncementNo": "048/ERAA/CS/VIII/2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/7847ee8caf_24a6a7d934.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230815_ERAA_Laporan Informasi dan Fakta Material_31371411.pdf",
+            "PDFFilename": "7847ee8caf_24a6a7d934.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/f26ead2b55_e1933541a5.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230815_ERAA_Laporan Informasi dan Fakta Material_31371411_lamp1.pdf",
+            "PDFFilename": "f26ead2b55_e1933541a5.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/eb0f305fae_bbe550c803.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230815_ERAA_Laporan Informasi dan Fakta Material_31371411_lamp2.pdf",
+            "PDFFilename": "eb0f305fae_bbe550c803.pdf"
+          }
+        ],
+        "Code": "ERAA                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230815121511-048/ERAA/CS/VIII/2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31371411-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31371411-0\",\"PDFFilename\":\"f26ead2b55_e1933541a5.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/f26ead2b55_e1933541a5.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230815_ERAA_Laporan Informasi dan Fakta Material_31371411_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31371411-0\",\"PDFFilename\":\"eb0f305fae_bbe550c803.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/eb0f305fae_bbe550c803.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230815_ERAA_Laporan Informasi dan Fakta Material_31371411_lamp2.pdf\"},{\"JMSXGroupID\":\"f-31371411-0\",\"PDFFilename\":\"7847ee8caf_24a6a7d934.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/7847ee8caf_24a6a7d934.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230815_ERAA_Laporan Informasi dan Fakta Material_31371411.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-08-15T12:15:11",
+        "Title": "Material Information or Facts Report In connection with the Extraordinary GMS Agendum (The Company Plan to Implement MESOP)"
+      },
+      {
+        "AnnouncementNo": "047/ERAA/CS/VIII/2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/481445131c_bdfa6b6bfe.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230815_ERAA_Pemanggilan RUPS_31371409.pdf",
+            "PDFFilename": "481445131c_bdfa6b6bfe.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/8c035fc653_acba49f460.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230815_ERAA_Pemanggilan RUPS_31371409_lamp1.pdf",
+            "PDFFilename": "8c035fc653_acba49f460.pdf"
+          }
+        ],
+        "Code": "ERAA                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230815120737-047/ERAA/CS/VIII/2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31371409-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31371409-0\",\"PDFFilename\":\"8c035fc653_acba49f460.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/8c035fc653_acba49f460.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230815_ERAA_Pemanggilan RUPS_31371409_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31371409-0\",\"PDFFilename\":\"481445131c_bdfa6b6bfe.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/481445131c_bdfa6b6bfe.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230815_ERAA_Pemanggilan RUPS_31371409.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-08-15T12:07:37",
+        "Title": "Invitation of Extraordinary General Meeting of Shareholders"
+      },
+      {
+        "AnnouncementNo": "044/ERAA/CS/VIII/2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/b301b26123_85f6eb00ce.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230810_ERAA_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31360644.pdf",
+            "PDFFilename": "b301b26123_85f6eb00ce.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/dd20083cdf_b23a4838e5.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230810_ERAA_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31360644_lamp1.pdf",
+            "PDFFilename": "dd20083cdf_b23a4838e5.pdf"
+          }
+        ],
+        "Code": "ERAA                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230810173634-044/ERAA/CS/VIII/2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31360644-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31360644-0\",\"PDFFilename\":\"dd20083cdf_b23a4838e5.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/dd20083cdf_b23a4838e5.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230810_ERAA_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31360644_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31360644-0\",\"PDFFilename\":\"b301b26123_85f6eb00ce.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/b301b26123_85f6eb00ce.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230810_ERAA_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31360644.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-08-10T17:36:34",
+        "Title": "Monthly Report of Securities Holders Registration"
+      },
+      {
+        "AnnouncementNo": "042.A/ERAA/CS/VIII/2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/5d09c302f0_bb1a2fc4f7.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230801_ERAA_Penyampaian Bukti Iklan_31356984.pdf",
+            "PDFFilename": "5d09c302f0_bb1a2fc4f7.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/d9165f9a10_82fad4103f.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230801_ERAA_Penyampaian Bukti Iklan_31356984_lamp1.pdf",
+            "PDFFilename": "d9165f9a10_82fad4103f.pdf"
+          }
+        ],
+        "Code": "ERAA                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230801224901-042.A/ERAA/CS/VIII/2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31356984-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31356984-0\",\"PDFFilename\":\"5d09c302f0_bb1a2fc4f7.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/5d09c302f0_bb1a2fc4f7.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230801_ERAA_Penyampaian Bukti Iklan_31356984.pdf\"},{\"JMSXGroupID\":\"f-31356984-0\",\"PDFFilename\":\"d9165f9a10_82fad4103f.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/d9165f9a10_82fad4103f.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230801_ERAA_Penyampaian Bukti Iklan_31356984_lamp1.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-08-01T22:49:01",
+        "Title": "Advertisement Submission"
+      },
+      {
+        "AnnouncementNo": "041/ERAA/CS/VII/2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/f14169b42e_26b3ac0225.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230731_ERAA_Penyampaian Bukti Iklan_31355982.pdf",
+            "PDFFilename": "f14169b42e_26b3ac0225.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/34826ca293_52b744eb44.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230731_ERAA_Penyampaian Bukti Iklan_31355982_lamp1.pdf",
+            "PDFFilename": "34826ca293_52b744eb44.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/b428ebdb89_0bb4e6793a.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230731_ERAA_Penyampaian Bukti Iklan_31355982_lamp2.pdf",
+            "PDFFilename": "b428ebdb89_0bb4e6793a.pdf"
+          }
+        ],
+        "Code": "ERAA                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230731165959-041/ERAA/CS/VII/2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31355982-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31355982-0\",\"PDFFilename\":\"f14169b42e_26b3ac0225.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/f14169b42e_26b3ac0225.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230731_ERAA_Penyampaian Bukti Iklan_31355982.pdf\"},{\"JMSXGroupID\":\"f-31355982-0\",\"PDFFilename\":\"34826ca293_52b744eb44.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/34826ca293_52b744eb44.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230731_ERAA_Penyampaian Bukti Iklan_31355982_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31355982-0\",\"PDFFilename\":\"b428ebdb89_0bb4e6793a.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/b428ebdb89_0bb4e6793a.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230731_ERAA_Penyampaian Bukti Iklan_31355982_lamp2.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-07-31T16:59:59",
+        "Title": "Advertisement Submission"
+      },
+      {
+        "AnnouncementNo": "042/ERAA/CS/VII/2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/399aefde8d_d4adb198b9.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230731_ERAA_Pengumuman RUPS_31355846.pdf",
+            "PDFFilename": "399aefde8d_d4adb198b9.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/57e87806a0_f5751a495b.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230731_ERAA_Pengumuman RUPS_31355846_lamp1.pdf",
+            "PDFFilename": "57e87806a0_f5751a495b.pdf"
+          }
+        ],
+        "Code": "ERAA                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230731163435-042/ERAA/CS/VII/2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31355846-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31355846-0\",\"PDFFilename\":\"399aefde8d_d4adb198b9.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/399aefde8d_d4adb198b9.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230731_ERAA_Pengumuman RUPS_31355846.pdf\"},{\"JMSXGroupID\":\"f-31355846-0\",\"PDFFilename\":\"57e87806a0_f5751a495b.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/57e87806a0_f5751a495b.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230731_ERAA_Pengumuman RUPS_31355846_lamp1.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-07-31T16:34:35",
+        "Title": "Announcement of Planning of Extraordinary General Meeting of Shareholders"
+      },
+      {
+        "AnnouncementNo": "040.A/ERAA/CS/VII/2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/7cf48cf078_5466d3cd74.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230731_ERAA_Laporan Informasi dan Fakta Material_31355822.pdf",
+            "PDFFilename": "7cf48cf078_5466d3cd74.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/28384128ba_20a0780378.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230731_ERAA_Laporan Informasi dan Fakta Material_31355822_lamp1.pdf",
+            "PDFFilename": "28384128ba_20a0780378.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/1f60cefd7f_576f331fb8.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230731_ERAA_Laporan Informasi dan Fakta Material_31355822_lamp3.pdf",
+            "PDFFilename": "1f60cefd7f_576f331fb8.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/56b5beccb8_61db9579f8.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230731_ERAA_Laporan Informasi dan Fakta Material_31355822_lamp5.pdf",
+            "PDFFilename": "56b5beccb8_61db9579f8.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/4072ba2e3a_5ce927c18e.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230731_ERAA_Laporan Informasi dan Fakta Material_31355822_lamp4.pdf",
+            "PDFFilename": "4072ba2e3a_5ce927c18e.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/be76a445ba_fb99e1728d.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230731_ERAA_Laporan Informasi dan Fakta Material_31355822_lamp2.pdf",
+            "PDFFilename": "be76a445ba_fb99e1728d.pdf"
+          }
+        ],
+        "Code": "ERAA                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230731162712-040.A/ERAA/CS/VII/2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31355822-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31355822-0\",\"PDFFilename\":\"7cf48cf078_5466d3cd74.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/7cf48cf078_5466d3cd74.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230731_ERAA_Laporan Informasi dan Fakta Material_31355822.pdf\"},{\"JMSXGroupID\":\"f-31355822-0\",\"PDFFilename\":\"28384128ba_20a0780378.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/28384128ba_20a0780378.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230731_ERAA_Laporan Informasi dan Fakta Material_31355822_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31355822-0\",\"PDFFilename\":\"1f60cefd7f_576f331fb8.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/1f60cefd7f_576f331fb8.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230731_ERAA_Laporan Informasi dan Fakta Material_31355822_lamp3.pdf\"},{\"JMSXGroupID\":\"f-31355822-0\",\"PDFFilename\":\"56b5beccb8_61db9579f8.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/56b5beccb8_61db9579f8.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230731_ERAA_Laporan Informasi dan Fakta Material_31355822_lamp5.pdf\"},{\"JMSXGroupID\":\"f-31355822-0\",\"PDFFilename\":\"4072ba2e3a_5ce927c18e.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/4072ba2e3a_5ce927c18e.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230731_ERAA_Laporan Informasi dan Fakta Material_31355822_lamp4.pdf\"},{\"JMSXGroupID\":\"f-31355822-0\",\"PDFFilename\":\"be76a445ba_fb99e1728d.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/be76a445ba_fb99e1728d.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230731_ERAA_Laporan Informasi dan Fakta Material_31355822_lamp2.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-07-31T16:27:12",
+        "Title": "Material Information or Facts Report Interim Consolidated Financial Statement Q2 2023"
+      },
+      {
+        "AnnouncementNo": "034.B/ERAA/CS/VII/2023",
+        "AnnouncementType": "(Form Koreksi)",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/de5078f92c_d304729639.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230714_ERAA_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31341808.pdf",
+            "PDFFilename": "de5078f92c_d304729639.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/67a25a2b20_94f61dc43d.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230714_ERAA_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31341808_lamp1.pdf",
+            "PDFFilename": "67a25a2b20_94f61dc43d.pdf"
+          }
+        ],
+        "Code": "ERAA                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230714161506-034.B/ERAA/CS/VII/2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31341808-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31341808-0\",\"PDFFilename\":\"de5078f92c_d304729639.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/de5078f92c_d304729639.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230714_ERAA_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31341808.pdf\"},{\"JMSXGroupID\":\"f-31341808-0\",\"PDFFilename\":\"67a25a2b20_94f61dc43d.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/67a25a2b20_94f61dc43d.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230714_ERAA_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31341808_lamp1.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-07-14T16:15:06",
+        "Title": "Monthly Report of Securities Holders Registration (CORRECTION)"
+      },
+      {
+        "AnnouncementNo": "034.A/ERAA/CS/VII/2023",
+        "AnnouncementType": "(Form Koreksi)",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/c837621ab2_46ffea0518.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230710_ERAA_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31340208.pdf",
+            "PDFFilename": "c837621ab2_46ffea0518.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/ea252cd8de_b7f51735e3.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230710_ERAA_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31340208_lamp1.pdf",
+            "PDFFilename": "ea252cd8de_b7f51735e3.pdf"
+          }
+        ],
+        "Code": "ERAA                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230710195518-034.A/ERAA/CS/VII/2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31340208-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31340208-0\",\"PDFFilename\":\"c837621ab2_46ffea0518.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/c837621ab2_46ffea0518.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230710_ERAA_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31340208.pdf\"},{\"JMSXGroupID\":\"f-31340208-0\",\"PDFFilename\":\"ea252cd8de_b7f51735e3.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/ea252cd8de_b7f51735e3.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230710_ERAA_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31340208_lamp1.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-07-10T19:55:18",
+        "Title": "Monthly Report of Securities Holders Registration (CORRECTION)"
+      },
+      {
+        "AnnouncementNo": "034/ERAA/CS/VII/2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/056f524dc3_215870c7b3.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230710_ERAA_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31340196.pdf",
+            "PDFFilename": "056f524dc3_215870c7b3.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/00b1d9a58c_eaa127a60b.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230710_ERAA_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31340196_lamp1.pdf",
+            "PDFFilename": "00b1d9a58c_eaa127a60b.pdf"
+          }
+        ],
+        "Code": "ERAA                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230710191227-034/ERAA/CS/VII/2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31340196-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31340196-0\",\"PDFFilename\":\"056f524dc3_215870c7b3.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/056f524dc3_215870c7b3.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230710_ERAA_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31340196.pdf\"},{\"JMSXGroupID\":\"f-31340196-0\",\"PDFFilename\":\"00b1d9a58c_eaa127a60b.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/00b1d9a58c_eaa127a60b.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230710_ERAA_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31340196_lamp1.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-07-10T19:12:27",
+        "Title": "Monthly Report of Securities Holders Registration"
+      },
+      {
+        "AnnouncementNo": "030/ERAA/CS/VII/2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/a6a89c8038_6c4032976f.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230704_ERAA_Perubahan Pengurus_31337075.pdf",
+            "PDFFilename": "a6a89c8038_6c4032976f.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/6b5ff2c81a_003384ac0d.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230704_ERAA_Perubahan Pengurus_31337075_lamp1.pdf",
+            "PDFFilename": "6b5ff2c81a_003384ac0d.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/0e325647eb_244b9b1b3f.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230704_ERAA_Perubahan Pengurus_31337075_lamp2.pdf",
+            "PDFFilename": "0e325647eb_244b9b1b3f.pdf"
+          }
+        ],
+        "Code": "ERAA                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230704222320-030/ERAA/CS/VII/2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31337075-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31337075-0\",\"PDFFilename\":\"6b5ff2c81a_003384ac0d.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/6b5ff2c81a_003384ac0d.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230704_ERAA_Perubahan Pengurus_31337075_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31337075-0\",\"PDFFilename\":\"0e325647eb_244b9b1b3f.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/0e325647eb_244b9b1b3f.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230704_ERAA_Perubahan Pengurus_31337075_lamp2.pdf\"},{\"JMSXGroupID\":\"f-31337075-0\",\"PDFFilename\":\"a6a89c8038_6c4032976f.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/a6a89c8038_6c4032976f.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230704_ERAA_Perubahan Pengurus_31337075.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-07-04T22:23:20",
+        "Title": "Infomation of Changes in Company's Board"
+      },
+      {
+        "AnnouncementNo": "029/ERAA/CS/VII/2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/9855d43e61_1944c86fe0.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230704_ERAA_Public Expose_31337043.pdf",
+            "PDFFilename": "9855d43e61_1944c86fe0.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/708e52da63_e3b4bca3ca.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230704_ERAA_Public Expose_31337043_lamp1.pdf",
+            "PDFFilename": "708e52da63_e3b4bca3ca.pdf"
+          }
+        ],
+        "Code": "ERAA                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230704201158-029/ERAA/CS/VII/2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31337043-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31337043-0\",\"PDFFilename\":\"708e52da63_e3b4bca3ca.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/708e52da63_e3b4bca3ca.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230704_ERAA_Public Expose_31337043_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31337043-0\",\"PDFFilename\":\"9855d43e61_1944c86fe0.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/9855d43e61_1944c86fe0.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230704_ERAA_Public Expose_31337043.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-07-04T20:11:58",
+        "Title": "Public Expose Report Disclosure - Annual"
+      },
+      {
+        "AnnouncementNo": "028/ERAA/CS/VII/2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/9c54100c46_8a1fe2aabd.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230704_ERAA_Keterbukaan Informasi terkait Aksi Korporasi_31336970.pdf",
+            "PDFFilename": "9c54100c46_8a1fe2aabd.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/5c944950b1_ef6c40262a.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230704_ERAA_Keterbukaan Informasi terkait Aksi Korporasi_31336970_lamp1.pdf",
+            "PDFFilename": "5c944950b1_ef6c40262a.pdf"
+          }
+        ],
+        "Code": "ERAA                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230704193809-028/ERAA/CS/VII/2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31336970-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31336970-0\",\"PDFFilename\":\"5c944950b1_ef6c40262a.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/5c944950b1_ef6c40262a.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230704_ERAA_Keterbukaan Informasi terkait Aksi Korporasi_31336970_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31336970-0\",\"PDFFilename\":\"9c54100c46_8a1fe2aabd.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/9c54100c46_8a1fe2aabd.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230704_ERAA_Keterbukaan Informasi terkait Aksi Korporasi_31336970.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-07-04T19:38:09",
+        "Title": "Keterbukaan Informasi terkait Aksi Korporasi"
+      },
+      {
+        "AnnouncementNo": "027.A/ERAA/CS/VII/2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/07a98877f3_e842550def.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230704_ERAA_Penyampaian Bukti Iklan_31336958.pdf",
+            "PDFFilename": "07a98877f3_e842550def.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/d779222ffd_4a2b74e5b6.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230704_ERAA_Penyampaian Bukti Iklan_31336958_lamp1.pdf",
+            "PDFFilename": "d779222ffd_4a2b74e5b6.pdf"
+          }
+        ],
+        "Code": "ERAA                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230704174511-027.A/ERAA/CS/VII/2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31336958-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31336958-0\",\"PDFFilename\":\"d779222ffd_4a2b74e5b6.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/d779222ffd_4a2b74e5b6.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230704_ERAA_Penyampaian Bukti Iklan_31336958_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31336958-0\",\"PDFFilename\":\"07a98877f3_e842550def.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/07a98877f3_e842550def.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230704_ERAA_Penyampaian Bukti Iklan_31336958.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-07-04T17:45:11",
+        "Title": "Advertisement Submission"
+      },
+      {
+        "AnnouncementNo": "027/ERAA/CS/VII/2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/ff0bfebae8_f31d82f599.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230704_ERAA_Ringkasan Risalah/Risalah RUPS_31336919.pdf",
+            "PDFFilename": "ff0bfebae8_f31d82f599.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/f94b37d7f4_e8aab9aa8a.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230704_ERAA_Ringkasan Risalah/Risalah RUPS_31336919_lamp1.pdf",
+            "PDFFilename": "f94b37d7f4_e8aab9aa8a.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/8db1ac47ff_583d9b1f08.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230704_ERAA_Ringkasan Risalah/Risalah RUPS_31336919_lamp2.pdf",
+            "PDFFilename": "8db1ac47ff_583d9b1f08.pdf"
+          }
+        ],
+        "Code": "ERAA                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230704172019-027/ERAA/CS/VII/2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31336919-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31336919-0\",\"PDFFilename\":\"f94b37d7f4_e8aab9aa8a.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/f94b37d7f4_e8aab9aa8a.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230704_ERAA_Ringkasan Risalah/Risalah RUPS_31336919_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31336919-0\",\"PDFFilename\":\"8db1ac47ff_583d9b1f08.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/8db1ac47ff_583d9b1f08.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230704_ERAA_Ringkasan Risalah/Risalah RUPS_31336919_lamp2.pdf\"},{\"JMSXGroupID\":\"f-31336919-0\",\"PDFFilename\":\"ff0bfebae8_f31d82f599.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/ff0bfebae8_f31d82f599.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230704_ERAA_Ringkasan Risalah/Risalah RUPS_31336919.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-07-04T17:20:19",
+        "Title": "Treatise Summary/Treatise General Meeting of Shareholder's"
+      }
+    ],
+    "PageCount": 1,
+    "PageNumber": 1,
+    "PageSize": 1000
+  },
+  "response_sha256": "ff75d576f3c664e92d7fad6e73f3c80924f2693a71efdfb0809a02fa18cdd10e",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CELL_CLOSURE_CAPTURE_1.0",
+  "secondary_diagnostic_flags": "ARCHIVE_TRUNCATION;HISTORICAL_EXPORT_REQUIRED",
+  "security_id": "SEC-91da5324c402e38fcec8d3d0",
+  "source": "IDX",
+  "source_type": "TIER_1_EXCHANGE",
+  "structurally_unresolved": true,
+  "ticker": "ERAA",
+  "warm_http_status": null,
+  "year": 2023
+}

@@ -1,0 +1,2759 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:45:22.835899+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-073",
+  "http_status": "NOT_APPLICABLE_LOCAL_FROZEN_SOURCE",
+  "provider": "FROZEN_REPOSITORY_V1_3_AND_V1_6",
+  "query": "security_id=SEC-08f53841309d82a39cbcd2f6;year=2026",
+  "result_count": 392,
+  "results": [
+    {
+      "description": "",
+      "published_at": "2026-01-13T01:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724208/nebenzja-rusija-ce-resavati-probleme-vojnim-putem-dok-se-zelenski-ne-opameti"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T01:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724206/u-njujorku-odrzana-tesla-spirit-konferencija"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T01:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724212/vadeful-nato-saveznici-moraju-saradivati-kako-bi-osigurali-bezbednost"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T01:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724212/vadeful-nato-saveznici-moraju-saradivati-kako-bi-osigurali-bezbednost"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T01:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724213/sad-partneri-da-povecaju-otpornost-lanca-snabdevanja-kriticnim-mineralima"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T01:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724212/vadeful-nato-saveznici-moraju-saradivati-kako-bi-osigurali-bezbednost"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T01:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724206/u-njujorku-odrzana-tesla-spirit-konferencija"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T01:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724212/vadeful-nato-saveznici-moraju-saradivati-kako-bi-osigurali-bezbednost"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T03:30:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724216/pariz-ce-nastaviti-dugorocno-da-podrzava-ukrajinu"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T03:30:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724216/pariz-ce-nastaviti-dugorocno-da-podrzava-ukrajinu"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T08:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724230/pritisci-na-zelenskog-dostizu-vrhunac"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T08:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724234/sastanak-u-izraelu-zbog-moguce-eskalacije-sukoba-sa-iranom"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T08:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724230/pritisci-na-zelenskog-dostizu-vrhunac"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T08:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724234/sastanak-u-izraelu-zbog-moguce-eskalacije-sukoba-sa-iranom"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T08:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724217/finska-oslobodila-brod-koji-je-isplovio-iz-sankt-peterburga"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T08:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724234/sastanak-u-izraelu-zbog-moguce-eskalacije-sukoba-sa-iranom"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T08:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724217/finska-oslobodila-brod-koji-je-isplovio-iz-sankt-peterburga"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T08:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724238/japan-i-juzna-koreja-jacaju-bezbednosnu-i-ekonomsku-saradnju"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T08:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724217/finska-oslobodila-brod-koji-je-isplovio-iz-sankt-peterburga"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T08:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724230/pritisci-na-zelenskog-dostizu-vrhunac"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T08:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724230/pritisci-na-zelenskog-dostizu-vrhunac"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T08:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724258/poziv-iz-londona-kraj-rata-nova-vlast-u-kijevu-i-odgovornost-za-korupciju"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T08:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724231/zbog-nemira-francuska-evakuisala-deo-diplomata-iz-irana"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T08:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724234/sastanak-u-izraelu-zbog-moguce-eskalacije-sukoba-sa-iranom"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T08:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724234/sastanak-u-izraelu-zbog-moguce-eskalacije-sukoba-sa-iranom"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T08:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724230/pritisci-na-zelenskog-dostizu-vrhunac"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T08:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724247/pentagon-koristio-avion-prefarban-u-civilni-za-napad-na-venecuelanski-brod"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T08:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724238/japan-i-juzna-koreja-jacaju-bezbednosnu-i-ekonomsku-saradnju"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T08:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724227/naslednik-iranskog-saha-poziva-trampa-da-intervenise-kako-bi-srusio-rezim-u-teheranu"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T11:00:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724296/islamska-republika-iran-nece-preziveti-u-sadasnjem-obliku"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T11:00:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724237/led-na-stubovima-topili-su-i-uz-pomoc-brenera"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T11:00:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724296/islamska-republika-iran-nece-preziveti-u-sadasnjem-obliku"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T11:00:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724286/pomoc-ugrozenom-stanovnistvu"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T11:00:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724237/led-na-stubovima-topili-su-i-uz-pomoc-brenera"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T11:00:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724281/moskva-ulozila-protest-poljskoj-zbog-hapsenja-ruskog-arheologa"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T11:00:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724237/led-na-stubovima-topili-su-i-uz-pomoc-brenera"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T11:00:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724296/islamska-republika-iran-nece-preziveti-u-sadasnjem-obliku"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T11:00:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724275/brnabiceva-o-delegaciji-ep-nisu-konsultovali-beograd"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T11:00:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724303/babis-ceska-vlada-tajno-slala-oruzje-ukrajini-vredno-700-miliona-evra"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T11:00:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724300/sns-protiv-prijema-delegacije-evropskog-parlamenta-u-srbiji"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T11:00:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724281/moskva-ulozila-protest-poljskoj-zbog-hapsenja-ruskog-arheologa"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T11:00:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724284/merc-izaziva-trampa"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T11:00:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724273/vucic-delegacija-ep-dolazi-nepozvana-u-beograd-sami-odlucili-kad-da-posete-srbiju"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T11:00:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724284/merc-izaziva-trampa"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T11:00:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724273/vucic-delegacija-ep-dolazi-nepozvana-u-beograd-sami-odlucili-kad-da-posete-srbiju"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T11:00:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724275/brnabiceva-o-delegaciji-ep-nisu-konsultovali-beograd"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T11:00:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724301/politiko-otkriva-najgore-cuvanu-tajnu-brisela"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T11:00:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724275/brnabiceva-o-delegaciji-ep-nisu-konsultovali-beograd"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T11:00:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724295/istraga-pozara-u-kran-montani-mogla-bi-da-obuhvati-i-lokalne-vlasti"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T11:00:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724275/brnabiceva-o-delegaciji-ep-nisu-konsultovali-beograd"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T11:00:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724237/led-na-stubovima-topili-su-i-uz-pomoc-brenera"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T11:00:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724281/moskva-ulozila-protest-poljskoj-zbog-hapsenja-ruskog-arheologa"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T11:00:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724281/moskva-ulozila-protest-poljskoj-zbog-hapsenja-ruskog-arheologa"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T11:00:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724275/brnabiceva-o-delegaciji-ep-nisu-konsultovali-beograd"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T11:00:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724300/sns-protiv-prijema-delegacije-evropskog-parlamenta-u-srbiji"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T11:00:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724275/brnabiceva-o-delegaciji-ep-nisu-konsultovali-beograd"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T11:00:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724273/vucic-delegacija-ep-dolazi-nepozvana-u-beograd-sami-odlucili-kad-da-posete-srbiju"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T11:00:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724290/pahlavi-iranci-zele-slobodnu-zemlju-u-miru-sa-sad-i-izraelom"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T11:00:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724262/vucic-za-dva-tri-dana-verujem-da-cemo-znati-ko-je-kupac-ruskog-udela-u-nis-u"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T11:00:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724237/led-na-stubovima-topili-su-i-uz-pomoc-brenera"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T11:00:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724263/toplicki-ustanak-u-spomen-srpskim-junacima"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T11:00:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724275/brnabiceva-o-delegaciji-ep-nisu-konsultovali-beograd"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T11:00:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724263/toplicki-ustanak-u-spomen-srpskim-junacima"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T11:00:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724288/skupstina-razmatra-izmene-pravosudnih-zakona-i-novu-sudsku-mrezu"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T11:00:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724281/moskva-ulozila-protest-poljskoj-zbog-hapsenja-ruskog-arheologa"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T11:00:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724273/vucic-delegacija-ep-dolazi-nepozvana-u-beograd-sami-odlucili-kad-da-posete-srbiju"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T11:00:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724281/moskva-ulozila-protest-poljskoj-zbog-hapsenja-ruskog-arheologa"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T11:00:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724286/pomoc-ugrozenom-stanovnistvu"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T11:00:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724270/ukrajina-napala-fabriku-dronova-u-rostovskoj-oblasti"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T11:00:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724301/politiko-otkriva-najgore-cuvanu-tajnu-brisela"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T11:00:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724295/istraga-pozara-u-kran-montani-mogla-bi-da-obuhvati-i-lokalne-vlasti"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T11:00:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724296/islamska-republika-iran-nece-preziveti-u-sadasnjem-obliku"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T11:00:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724275/brnabiceva-o-delegaciji-ep-nisu-konsultovali-beograd"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T11:00:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724288/skupstina-razmatra-izmene-pravosudnih-zakona-i-novu-sudsku-mrezu"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T11:00:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724275/brnabiceva-o-delegaciji-ep-nisu-konsultovali-beograd"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T11:00:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724286/pomoc-ugrozenom-stanovnistvu"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T11:00:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724275/brnabiceva-o-delegaciji-ep-nisu-konsultovali-beograd"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T12:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724302/prijava-penzionera-za-besplatne-banje-do-28-januara"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T12:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724326/masovni-vazdusni-udari-paralisali-kijev-i-odesu"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T12:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724319/nove-tenzije-u-siriji-oblast-istocno-od-alepa-proglasena-vojnom-zonom"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T12:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724322/danska-i-grenland-na-razgovorima-u-vasingtonu-zbog-trampovih-izjava"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T12:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724319/nove-tenzije-u-siriji-oblast-istocno-od-alepa-proglasena-vojnom-zonom"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T12:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724322/danska-i-grenland-na-razgovorima-u-vasingtonu-zbog-trampovih-izjava"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T12:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724316/strah-od-eskalacije-danska-ne-zeli-da-evropa-otvori-pitanje-grenlanda"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T12:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724319/nove-tenzije-u-siriji-oblast-istocno-od-alepa-proglasena-vojnom-zonom"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T12:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724322/danska-i-grenland-na-razgovorima-u-vasingtonu-zbog-trampovih-izjava"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T12:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724325/dacic-usvojicemo-prvi-zakon-o-sprecavanju-trgovine-ljudima-i-zastiti-zrtava-u-evropi"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T12:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724317/jos-dva-naftna-tankera-pogodena-dronovima-u-crnom-moru"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T12:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724316/strah-od-eskalacije-danska-ne-zeli-da-evropa-otvori-pitanje-grenlanda"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T12:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724322/danska-i-grenland-na-razgovorima-u-vasingtonu-zbog-trampovih-izjava"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T12:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724319/nove-tenzije-u-siriji-oblast-istocno-od-alepa-proglasena-vojnom-zonom"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T12:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724310/bivsi-oficir-cia-rusija-ce-pobediti-na-bojnom-polju-i-ako-pregovori-propadnu"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T14:00:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724338/dodik-najostrije-osudio-plakate-poternice-za-netanjahuom-u-sarajevu"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T14:00:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724338/dodik-najostrije-osudio-plakate-poternice-za-netanjahuom-u-sarajevu"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T14:00:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724335/fon-der-lajen-eu-priprema-nove-sankcije-protiv-iranskog-rezima"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T14:00:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724335/fon-der-lajen-eu-priprema-nove-sankcije-protiv-iranskog-rezima"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T14:00:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724346/lideri-centralnih-banaka-javno-brane-pauela-od-trampa"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T14:00:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724347/brnabic-o-opoziciji-tonina-piculu-cekaju-kao-deda-mraza"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T14:00:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724347/brnabic-o-opoziciji-tonina-piculu-cekaju-kao-deda-mraza"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T14:00:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724336/aragci-iran-spreman-ako-sad-pokrenu-vojnu-akciju"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T14:00:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724337/sofronijevic-saobracaj-na-brzoj-pruzi-beograd-budimpesta-krece-krajem-februara-ili-u-martu"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T15:30:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724364/trampova-administracija-ukida-privremeni-zastitni-status-za-hiljade-somalijaca-u-sad"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T15:30:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724364/trampova-administracija-ukida-privremeni-zastitni-status-za-hiljade-somalijaca-u-sad"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T15:30:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724364/trampova-administracija-ukida-privremeni-zastitni-status-za-hiljade-somalijaca-u-sad"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T15:30:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724364/trampova-administracija-ukida-privremeni-zastitni-status-za-hiljade-somalijaca-u-sad"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T15:30:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724365/ruzno-lice-sahovog-rezima"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T16:30:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724385/ukrajinci-gadali-tanker-iznajmljen-od-americke-kompanije"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T16:30:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724400/rusija-oborila-istorijski-rekord-devizne-rezerve-dostigle-gotovo-764-milijarde-dolara"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T16:30:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724395/nemacka-pozvala-na-razgovor-iranskog-ambasadora-zbog-ubistava-demonstranata-u-iranu"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T16:30:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724400/rusija-oborila-istorijski-rekord-devizne-rezerve-dostigle-gotovo-764-milijarde-dolara"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T16:30:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724400/rusija-oborila-istorijski-rekord-devizne-rezerve-dostigle-gotovo-764-milijarde-dolara"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T16:30:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724402/grenland-bi-radije-da-ostane-deo-danske"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T16:30:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724400/rusija-oborila-istorijski-rekord-devizne-rezerve-dostigle-gotovo-764-milijarde-dolara"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T16:30:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724395/nemacka-pozvala-na-razgovor-iranskog-ambasadora-zbog-ubistava-demonstranata-u-iranu"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T16:30:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724387/bivsi-pripadnik-mornarice-sad-osuden-na-vise-od-16-godina-zatvora-zbog-spijunaze"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T16:30:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724395/nemacka-pozvala-na-razgovor-iranskog-ambasadora-zbog-ubistava-demonstranata-u-iranu"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T16:30:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724395/nemacka-pozvala-na-razgovor-iranskog-ambasadora-zbog-ubistava-demonstranata-u-iranu"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T16:30:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724395/nemacka-pozvala-na-razgovor-iranskog-ambasadora-zbog-ubistava-demonstranata-u-iranu"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T16:30:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724395/nemacka-pozvala-na-razgovor-iranskog-ambasadora-zbog-ubistava-demonstranata-u-iranu"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T16:30:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724395/nemacka-pozvala-na-razgovor-iranskog-ambasadora-zbog-ubistava-demonstranata-u-iranu"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T16:30:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724400/rusija-oborila-istorijski-rekord-devizne-rezerve-dostigle-gotovo-764-milijarde-dolara"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T16:30:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724395/nemacka-pozvala-na-razgovor-iranskog-ambasadora-zbog-ubistava-demonstranata-u-iranu"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T17:00:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724408/vucic-i-kosta-o-evropskom-putu-srbije"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T17:00:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724405/nato-trazio-turske-avione-za-baltik"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T17:00:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724298/u-toku-izgradnja-znacajnih-hotelskih-projekata"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T17:00:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724298/u-toku-izgradnja-znacajnih-hotelskih-projekata"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T17:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724413/klintonovi-odbili-svedocenje-u-istrazi-o-epstinu"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T17:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724416/srbijavoz-nismo-odgovorni-za-propust-sa-grejanjem-u-spavacim-kolima-na-liniji-beograd-bar"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T17:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724413/klintonovi-odbili-svedocenje-u-istrazi-o-epstinu"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T17:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724411/odbor-za-pravosude-podrzao-set-pravosudnih-zakona-koje-je-predlozio-mrdic"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T18:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724439/francuska-i-italija-pozvale-ambasadore-irana-na-razgovor-zbog-obracuna-sa-demonstrantima"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T18:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724435/ukrajinci-su-poceli-da-beze-u-belorusiju"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T18:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724441/mucki-napad-na-srbe-u-decanima-posledica-antisrpske-politike-pristine"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T18:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724427/predsednik-vucic-sa-seikom-abdulom-bin-zajedom-al-nahjanom"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T18:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724439/francuska-i-italija-pozvale-ambasadore-irana-na-razgovor-zbog-obracuna-sa-demonstrantima"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T18:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724441/mucki-napad-na-srbe-u-decanima-posledica-antisrpske-politike-pristine"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T18:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724439/francuska-i-italija-pozvale-ambasadore-irana-na-razgovor-zbog-obracuna-sa-demonstrantima"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T18:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724441/mucki-napad-na-srbe-u-decanima-posledica-antisrpske-politike-pristine"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T18:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724443/snazna-podrska-amerike-protestima-u-iranu"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T18:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724439/francuska-i-italija-pozvale-ambasadore-irana-na-razgovor-zbog-obracuna-sa-demonstrantima"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T18:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724439/francuska-i-italija-pozvale-ambasadore-irana-na-razgovor-zbog-obracuna-sa-demonstrantima"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T18:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724441/mucki-napad-na-srbe-u-decanima-posledica-antisrpske-politike-pristine"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T18:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724439/francuska-i-italija-pozvale-ambasadore-irana-na-razgovor-zbog-obracuna-sa-demonstrantima"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T18:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724439/francuska-i-italija-pozvale-ambasadore-irana-na-razgovor-zbog-obracuna-sa-demonstrantima"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T18:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724435/ukrajinci-su-poceli-da-beze-u-belorusiju"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T18:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724443/snazna-podrska-amerike-protestima-u-iranu"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T18:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724443/snazna-podrska-amerike-protestima-u-iranu"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T18:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724435/ukrajinci-su-poceli-da-beze-u-belorusiju"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T18:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724426/kaja-kalas-svake-nedelje-ruske-bombe-uranjaju-ukrajinske-gradove-u-tamu"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T18:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724427/predsednik-vucic-sa-seikom-abdulom-bin-zajedom-al-nahjanom"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T18:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724439/francuska-i-italija-pozvale-ambasadore-irana-na-razgovor-zbog-obracuna-sa-demonstrantima"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T18:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724440/albanac-upucao-dejana-i-radovana-u-decanima-jer-su-srbi"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T18:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724443/snazna-podrska-amerike-protestima-u-iranu"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T18:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724432/eu-pojacava-pritisak-na-iran"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T18:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724432/eu-pojacava-pritisak-na-iran"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T18:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724432/eu-pojacava-pritisak-na-iran"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T18:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724432/eu-pojacava-pritisak-na-iran"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T18:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724440/albanac-upucao-dejana-i-radovana-u-decanima-jer-su-srbi"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T18:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724432/eu-pojacava-pritisak-na-iran"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T18:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724441/mucki-napad-na-srbe-u-decanima-posledica-antisrpske-politike-pristine"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T18:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724443/snazna-podrska-amerike-protestima-u-iranu"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T20:00:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724454/velika-britanija-i-poljska-dogovor-o-obaranju-vazdusnih-i-raketnih-pretnji"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T20:00:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724447/intenzivna-obuka-na-modernizovanim-borbenim-vozilima-pesadije"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T20:00:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724453/dilas-prakticno-poklonio-nis-a-sada-dize-paniku-i-obmanjuje-javnost"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T20:00:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724453/dilas-prakticno-poklonio-nis-a-sada-dize-paniku-i-obmanjuje-javnost"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T20:00:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724458/micotakis-vlada-pokazala-toleranciju-za-poljoprivrednike"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T20:00:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724450/srbija-ostaje-na-evropskom-putu-to-ne-iskljucuje-prijateljstva-sa-ostalim-zemljama-sveta"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T20:00:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724447/intenzivna-obuka-na-modernizovanim-borbenim-vozilima-pesadije"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T20:00:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724453/dilas-prakticno-poklonio-nis-a-sada-dize-paniku-i-obmanjuje-javnost"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T20:00:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724453/dilas-prakticno-poklonio-nis-a-sada-dize-paniku-i-obmanjuje-javnost"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T20:00:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724451/vitkof-se-tokom-vikenda-sastao-sa-rezom-pahlavijem"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T20:00:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724447/intenzivna-obuka-na-modernizovanim-borbenim-vozilima-pesadije"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T20:00:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724447/intenzivna-obuka-na-modernizovanim-borbenim-vozilima-pesadije"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T20:00:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724452/kurdi-u-siriji-protestovali-zbog-proterivanja-kurdskih-boraca-iz-grada-alepa"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T20:00:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724454/velika-britanija-i-poljska-dogovor-o-obaranju-vazdusnih-i-raketnih-pretnji"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T20:00:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724452/kurdi-u-siriji-protestovali-zbog-proterivanja-kurdskih-boraca-iz-grada-alepa"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T20:00:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724447/intenzivna-obuka-na-modernizovanim-borbenim-vozilima-pesadije"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T20:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "http://readme.readmedia.com/SCC-releases-honor-roll-for-Fall-quarter-2025/merit-197397"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T21:30:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724469/kalasova-nove-sankcije-rusiji-i-kredit-od-90-milijardi-evra-za-ukrajinu"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T21:30:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724469/kalasova-nove-sankcije-rusiji-i-kredit-od-90-milijardi-evra-za-ukrajinu"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T21:30:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724468/kijev-pred-evakuacijom"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T21:30:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724469/kalasova-nove-sankcije-rusiji-i-kredit-od-90-milijardi-evra-za-ukrajinu"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T21:30:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724474/durdevic-stamenkovski-uoci-srpske-nove-godine-obisla-dezurne-radnike-beograd-puta-i-gsp-a"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T21:30:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724468/kijev-pred-evakuacijom"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T21:30:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724462/francuska-kipar-i-grcka-protiv-ostatka-evrope"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T21:30:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724479/roberta-mecola-pozvala-eu-da-irgc-proglasi-teroristickom-organizacijom-i-poostri-sankcije"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T21:30:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724462/francuska-kipar-i-grcka-protiv-ostatka-evrope"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T21:30:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724462/francuska-kipar-i-grcka-protiv-ostatka-evrope"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T21:30:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724462/francuska-kipar-i-grcka-protiv-ostatka-evrope"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T21:30:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724480/bivsa-iranska-kraljica-farah-pahlavi-pozvala-snage-da-se-pridruze-protestima"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T21:30:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724469/kalasova-nove-sankcije-rusiji-i-kredit-od-90-milijardi-evra-za-ukrajinu"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T21:30:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724462/francuska-kipar-i-grcka-protiv-ostatka-evrope"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T21:30:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724480/bivsa-iranska-kraljica-farah-pahlavi-pozvala-snage-da-se-pridruze-protestima"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T21:30:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724474/durdevic-stamenkovski-uoci-srpske-nove-godine-obisla-dezurne-radnike-beograd-puta-i-gsp-a"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T21:30:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724473/cene-nafte-skocile-zbog-geopolitickih-rizika-i-mogucih-poremecaja-u-snabdevanju"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T23:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724499/gojkoviceva-prisustvovala-novogodisnjem-koncertu-u-karlovackoj-bogosloviji"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T23:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724486/venecuela-prosle-sedmice-vise-od-400-zatvorenika-pusteno-na-slobodu"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T23:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724497/tramp-ako-iran-obesi-demonstrante-preduzecemo-snazne-mere"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T23:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724486/venecuela-prosle-sedmice-vise-od-400-zatvorenika-pusteno-na-slobodu"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T23:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724493/u-etiopiji-ubijeni-turski-turisti"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T23:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724486/venecuela-prosle-sedmice-vise-od-400-zatvorenika-pusteno-na-slobodu"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T23:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724495/spejseks-obezbedio-besplatan-starlink-internet-u-iranu-tokom-protesta"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T23:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724476/izrael-i-arapske-zemlje-savetovali-trampa-da-odlozi-udare-na-iran"
+    },
+    {
+      "description": "",
+      "published_at": "2026-01-13T23:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/724497/tramp-ako-iran-obesi-demonstrante-preduzecemo-snazne-mere"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T00:00:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747225/merc-pozvao-netanjahua-da-obustavi-napade-u-libanu"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T00:00:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747223/kasem-odbacuje-razgovore-izmedu-izraela-i-libana"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T00:00:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747223/kasem-odbacuje-razgovore-izmedu-izraela-i-libana"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T02:30:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747230/rusija-spremna-da-pomogne-u-resavanju-krize-u-iranu"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T02:30:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747230/rusija-spremna-da-pomogne-u-resavanju-krize-u-iranu"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T06:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747202/vucic-verujem-u-nastavak-dobre-saradnje-madarske-i-srbije"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T06:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747202/vucic-verujem-u-nastavak-dobre-saradnje-madarske-i-srbije"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T08:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747205/stankovic-insistiracemo-na-odvajanju-politike-od-akademskog-zivota"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T08:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747288/ruski-borbeni-helikopteri-mi-28-lete-iznad-teherana"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T08:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747266/vucic-nastavlja-konsultacije-danas-sa-ruskom-strankom-js-i-strankom-zeleni-srbije"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T08:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747205/stankovic-insistiracemo-na-odvajanju-politike-od-akademskog-zivota"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T08:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747293/sukob-oko-budzeta-u-holandiji-sindikati-odbacili-plan-vlade-o-zamrzavanju-plata-do-2027-godine"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T08:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747294/vens-sad-ostvarile-ciljeve-na-bliskom-istoku-spremni-da-smanjimo-operacije-protiv-irana"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T08:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747284/salame-razgovori-sa-izraelom-su-preliminarni"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T08:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747293/sukob-oko-budzeta-u-holandiji-sindikati-odbacili-plan-vlade-o-zamrzavanju-plata-do-2027-godine"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T08:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747266/vucic-nastavlja-konsultacije-danas-sa-ruskom-strankom-js-i-strankom-zeleni-srbije"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T08:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747259/hapsenja-u-njujorku-finansirajte-ljude-a-ne-bombe"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T08:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747288/ruski-borbeni-helikopteri-mi-28-lete-iznad-teherana"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T08:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747205/stankovic-insistiracemo-na-odvajanju-politike-od-akademskog-zivota"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T08:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747293/sukob-oko-budzeta-u-holandiji-sindikati-odbacili-plan-vlade-o-zamrzavanju-plata-do-2027-godine"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T08:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747282/smotric-osudio-mercove-kritike-o-aneksiji-zapadne-obale"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T08:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747286/tajna-operacija-bez-ispaljenog-metka-rusi-zaplenili-vazna-dokumenta"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T08:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747205/stankovic-insistiracemo-na-odvajanju-politike-od-akademskog-zivota"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T08:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747282/smotric-osudio-mercove-kritike-o-aneksiji-zapadne-obale"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T08:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747205/stankovic-insistiracemo-na-odvajanju-politike-od-akademskog-zivota"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T08:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747285/razgovori-u-berlinu-izmedu-merca-i-zelenskog"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T08:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747288/ruski-borbeni-helikopteri-mi-28-lete-iznad-teherana"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T08:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747205/stankovic-insistiracemo-na-odvajanju-politike-od-akademskog-zivota"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T08:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747282/smotric-osudio-mercove-kritike-o-aneksiji-zapadne-obale"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T08:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747267/orbanov-poraz-sramota-za-sad-i-udarac-desnicarskom-pokretu"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T08:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747294/vens-sad-ostvarile-ciljeve-na-bliskom-istoku-spremni-da-smanjimo-operacije-protiv-irana"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T08:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747205/stankovic-insistiracemo-na-odvajanju-politike-od-akademskog-zivota"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T08:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747291/rat-sa-iranom-za-pola-veka-ekonomske-stabilnosti-amerike"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T08:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747288/ruski-borbeni-helikopteri-mi-28-lete-iznad-teherana"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T08:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747294/vens-sad-ostvarile-ciljeve-na-bliskom-istoku-spremni-da-smanjimo-operacije-protiv-irana"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T08:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747257/posle-izbora-u-madarskoj-slovacka-blokira-90-milijardi-za-kijev"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T08:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747259/hapsenja-u-njujorku-finansirajte-ljude-a-ne-bombe"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T08:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747288/ruski-borbeni-helikopteri-mi-28-lete-iznad-teherana"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T08:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747205/stankovic-insistiracemo-na-odvajanju-politike-od-akademskog-zivota"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T10:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747305/erdogan-preti-vojnom-operacijom-protiv-izraela"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T10:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747327/lavrov-sa-kolegama-o-resavanju-krize-na-bliskom-istoku"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T10:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747305/erdogan-preti-vojnom-operacijom-protiv-izraela"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T10:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747305/erdogan-preti-vojnom-operacijom-protiv-izraela"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T10:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747333/meloni-neophodan-nastavak-pregovora-sad-i-irana"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T10:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747311/uznemirujuci-snimak-bivsi-ucenik-otvorio-vatru-u-skoli-najmanje-16-ranjenih"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T10:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747292/predsednik-vucic-sastao-se-sa-predstavnicima-ruske-stranke-jedinstvene-srbije-i-stranke-zeleni-srbije"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T10:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747327/lavrov-sa-kolegama-o-resavanju-krize-na-bliskom-istoku"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T10:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747305/erdogan-preti-vojnom-operacijom-protiv-izraela"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T10:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747333/meloni-neophodan-nastavak-pregovora-sad-i-irana"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T10:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747321/slovenci-bi-mogli-na-referendum-o-izlasku-iz-nato"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T10:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747307/policijski-sindikat-u-sloveniji-odlaze-eskalaciju-strajka-do-formiranja-nove-vlade"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T10:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747325/saudijska-arabija-poziva-sad-da-odustanu-od-blokade-ormuskog-moreuza"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T10:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747308/eskelund-pitanje-je-da-li-bi-evropa-mogla-da-proizvede-i-pastu-za-zube-bez-kine"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T10:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747333/meloni-neophodan-nastavak-pregovora-sad-i-irana"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T10:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747292/predsednik-vucic-sastao-se-sa-predstavnicima-ruske-stranke-jedinstvene-srbije-i-stranke-zeleni-srbije"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T10:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747305/erdogan-preti-vojnom-operacijom-protiv-izraela"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T10:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747325/saudijska-arabija-poziva-sad-da-odustanu-od-blokade-ormuskog-moreuza"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T10:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747324/opozicioni-novinar-udario-na-dilasa-i-priznao-vucicevu-dominaciju"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T10:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747327/lavrov-sa-kolegama-o-resavanju-krize-na-bliskom-istoku"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T10:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747325/saudijska-arabija-poziva-sad-da-odustanu-od-blokade-ormuskog-moreuza"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T10:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747332/moskva-i-budimpesta-verovatno-nece-postati-prijatelji"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T10:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747310/hezbolah-nece-postovati-sporazume-izmedu-libana-i-izraela"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T10:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747327/lavrov-sa-kolegama-o-resavanju-krize-na-bliskom-istoku"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T10:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747310/hezbolah-nece-postovati-sporazume-izmedu-libana-i-izraela"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T10:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747305/erdogan-preti-vojnom-operacijom-protiv-izraela"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T10:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747310/hezbolah-nece-postovati-sporazume-izmedu-libana-i-izraela"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T10:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747318/pezeskijan-posveceni-smo-diplomatiji-regionalnoj-stabilnosti-i-nacionalnim-pravima"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T10:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747325/saudijska-arabija-poziva-sad-da-odustanu-od-blokade-ormuskog-moreuza"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T10:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747332/moskva-i-budimpesta-verovatno-nece-postati-prijatelji"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T10:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747327/lavrov-sa-kolegama-o-resavanju-krize-na-bliskom-istoku"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T10:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747332/moskva-i-budimpesta-verovatno-nece-postati-prijatelji"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T10:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747333/meloni-neophodan-nastavak-pregovora-sad-i-irana"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T10:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747305/erdogan-preti-vojnom-operacijom-protiv-izraela"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T10:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747305/erdogan-preti-vojnom-operacijom-protiv-izraela"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T10:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747310/hezbolah-nece-postovati-sporazume-izmedu-libana-i-izraela"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T10:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747292/predsednik-vucic-sastao-se-sa-predstavnicima-ruske-stranke-jedinstvene-srbije-i-stranke-zeleni-srbije"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T10:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747292/predsednik-vucic-sastao-se-sa-predstavnicima-ruske-stranke-jedinstvene-srbije-i-stranke-zeleni-srbije"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T11:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747338/blokaderi-i-milovci-likuju-poraz-orbana-vide-kao-sansu-za-rusenje-vucica"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T11:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747338/blokaderi-i-milovci-likuju-poraz-orbana-vide-kao-sansu-za-rusenje-vucica"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T12:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747347/sancez-spanija-ne-dozvoljava-koriscenje-svojih-baza-za-napade-na-iran"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T12:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747364/vucevic-hvala-kobrama-za-pozrtvovanost-koju-pokazuju-prema-otadzbini"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T12:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747285/merc-i-zelenski-najavili-stratesko-partnerstvo-dve-zemlje"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T12:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747347/sancez-spanija-ne-dozvoljava-koriscenje-svojih-baza-za-napade-na-iran"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T12:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747285/merc-i-zelenski-najavili-stratesko-partnerstvo-dve-zemlje"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T12:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747285/merc-i-zelenski-najavili-stratesko-partnerstvo-dve-zemlje"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T12:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747285/merc-i-zelenski-najavili-stratesko-partnerstvo-dve-zemlje"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T12:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747358/rat-protiv-prevara-kao-sredstvo-politicke-borbe-u-americi"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T12:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747364/vucevic-hvala-kobrama-za-pozrtvovanost-koju-pokazuju-prema-otadzbini"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T12:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747347/sancez-spanija-ne-dozvoljava-koriscenje-svojih-baza-za-napade-na-iran"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T12:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747347/sancez-spanija-ne-dozvoljava-koriscenje-svojih-baza-za-napade-na-iran"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T12:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747373/italija-obustavlja-vojnu-saradnju-sa-izraelom"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T12:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747353/nema-razgovora-o-prijemu-ukrajine"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T12:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747285/merc-i-zelenski-najavili-stratesko-partnerstvo-dve-zemlje"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T12:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747347/sancez-spanija-ne-dozvoljava-koriscenje-svojih-baza-za-napade-na-iran"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T12:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747373/italija-obustavlja-vojnu-saradnju-sa-izraelom"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T12:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747347/sancez-spanija-ne-dozvoljava-koriscenje-svojih-baza-za-napade-na-iran"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T14:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747403/kina-se-sprema-da-doceka-putina-i-trampa"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T14:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747404/barnea-mosad-uslesno-delovao-u-srcu-teherana-tokom-kampanje-protiv-irana"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T14:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747379/tatjana-macura-pokrenuto-niz-inicijativa-za-unapredenje-polozaja-zena"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T14:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747403/kina-se-sprema-da-doceka-putina-i-trampa"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T14:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747408/izraelski-ministar-merc-da-nam-se-izvini-pognute-glave-umesto-sto-deli-lekcije"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T14:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747408/izraelski-ministar-merc-da-nam-se-izvini-pognute-glave-umesto-sto-deli-lekcije"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T14:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747385/ursula-fon-der-lajen-madarska-se-vratila-u-srce-evrope"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T14:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747219/leposavina-nulta-grupa-za-100-spasenih-zivota"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T14:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747379/tatjana-macura-pokrenuto-niz-inicijativa-za-unapredenje-polozaja-zena"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T14:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747403/kina-se-sprema-da-doceka-putina-i-trampa"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T14:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747408/izraelski-ministar-merc-da-nam-se-izvini-pognute-glave-umesto-sto-deli-lekcije"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T14:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747219/leposavina-nulta-grupa-za-100-spasenih-zivota"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T14:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747379/tatjana-macura-pokrenuto-niz-inicijativa-za-unapredenje-polozaja-zena"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T14:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747404/barnea-mosad-uslesno-delovao-u-srcu-teherana-tokom-kampanje-protiv-irana"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T14:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747219/leposavina-nulta-grupa-za-100-spasenih-zivota"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T14:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747408/izraelski-ministar-merc-da-nam-se-izvini-pognute-glave-umesto-sto-deli-lekcije"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T14:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747379/tatjana-macura-pokrenuto-niz-inicijativa-za-unapredenje-polozaja-zena"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T14:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747388/budanov-porucio-da-je-spreman-za-politicku-raspravu-sa-zelenskim"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T14:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747385/ursula-fon-der-lajen-madarska-se-vratila-u-srce-evrope"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T15:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747193/sad-pretresaju-i-neutralne-brodove-u-ormuzu"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T15:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747409/mesaroviceva-odrzala-sastanke-sa-predstavnicima-ambasada"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T15:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747409/mesaroviceva-odrzala-sastanke-sa-predstavnicima-ambasada"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T15:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747409/mesaroviceva-odrzala-sastanke-sa-predstavnicima-ambasada"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T15:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747431/francuska-razmatra-zabranu-koncerta-kanjea-vesta"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T15:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747409/mesaroviceva-odrzala-sastanke-sa-predstavnicima-ambasada"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T15:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747193/sad-pretresaju-i-neutralne-brodove-u-ormuzu"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T15:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747193/sad-pretresaju-i-neutralne-brodove-u-ormuzu"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T15:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747193/sad-pretresaju-i-neutralne-brodove-u-ormuzu"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T15:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747411/tramp-o-melonijevoj-ona-vise-nije-ista-osoba"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T15:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747431/francuska-razmatra-zabranu-koncerta-kanjea-vesta"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T15:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747414/humanitarna-pomoc-prvi-put-kopnenim-putem-stigla-u-iran"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T15:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747193/sad-pretresaju-i-neutralne-brodove-u-ormuzu"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T15:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747208/da-li-melatonin-pomaze-kod-nesanice"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T15:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747193/sad-pretresaju-i-neutralne-brodove-u-ormuzu"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T15:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747421/uvedeno-ukidanje-akcize-od-10-feninga-na-gorivo"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T15:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747431/francuska-razmatra-zabranu-koncerta-kanjea-vesta"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T15:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747193/sad-pretresaju-i-neutralne-brodove-u-ormuzu"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T15:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747193/sad-pretresaju-i-neutralne-brodove-u-ormuzu"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T15:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747193/sad-pretresaju-i-neutralne-brodove-u-ormuzu"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T15:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747193/sad-pretresaju-i-neutralne-brodove-u-ormuzu"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T15:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747415/cetvoro-mrtvih-u-izraelskom-napadu-na-policijsko-vozilo-u-gazi"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T15:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747193/sad-pretresaju-i-neutralne-brodove-u-ormuzu"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T15:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747433/cetiri-miliona-dinara-za-programe-podrske-migrantima-u-srbiji"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T15:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747441/kakvi-ce-biti-odnosi-turske-sa-madarskom-nakon-dolaska-nove-vlasti"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T15:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747441/kakvi-ce-biti-odnosi-turske-sa-madarskom-nakon-dolaska-nove-vlasti"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T15:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747439/dragas-budimpestanski-scenario-nije-primenljiv-u-beogradu"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T15:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747441/kakvi-ce-biti-odnosi-turske-sa-madarskom-nakon-dolaska-nove-vlasti"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T15:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747441/kakvi-ce-biti-odnosi-turske-sa-madarskom-nakon-dolaska-nove-vlasti"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T15:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747441/kakvi-ce-biti-odnosi-turske-sa-madarskom-nakon-dolaska-nove-vlasti"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T15:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747441/kakvi-ce-biti-odnosi-turske-sa-madarskom-nakon-dolaska-nove-vlasti"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T15:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747441/kakvi-ce-biti-odnosi-turske-sa-madarskom-nakon-dolaska-nove-vlasti"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T15:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747442/u-kinu-zajedno-sa-trampom-ide-njegov-sin-erik"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T15:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747441/kakvi-ce-biti-odnosi-turske-sa-madarskom-nakon-dolaska-nove-vlasti"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T15:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747441/kakvi-ce-biti-odnosi-turske-sa-madarskom-nakon-dolaska-nove-vlasti"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T17:30:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747465/tramp-druga-runda-pregovora-moguca-uskoro-u-islamabadu"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T17:30:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747464/evropska-banka-za-obnovu-i-razvoj-podrzala-napore-srbije"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T17:30:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747461/brnabic-odgovorila-medaku-opozicija-ne-zna-sta-hoce"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T17:30:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747465/tramp-druga-runda-pregovora-moguca-uskoro-u-islamabadu"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T18:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747483/strucnjak-madar-nece-menjati-odnos-prema-beogradu"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T18:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747481/rubio-izraelsko-libanski-sastanak-prilika-da-se-definise-okvir-za-mirovni-sporazum"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T18:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747477/mickoski-gruevski-ide-pravo-u-zatvor-ako-se-pojavi-u-makedoniji"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T18:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747485/napredak-ka-normalizaciji-bilateralnih-odnosa-meksika-i-spanije"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T18:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747478/macura-u-prijepolju-nastavljamo-podrsku-zenskom-preduzetnistvu"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T18:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747463/francuska-trazi-porez-od-coveka-koji-je-bio-u-iranskom-zatocenistvu"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T18:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747477/mickoski-gruevski-ide-pravo-u-zatvor-ako-se-pojavi-u-makedoniji"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T18:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747463/francuska-trazi-porez-od-coveka-koji-je-bio-u-iranskom-zatocenistvu"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T18:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747475/britanska-vojska-integrise-dronove-u-tenkovske-operacije"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T18:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747463/francuska-trazi-porez-od-coveka-koji-je-bio-u-iranskom-zatocenistvu"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T18:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747484/drzavljanin-srbije-ranjen-u-barseloni"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T18:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747463/francuska-trazi-porez-od-coveka-koji-je-bio-u-iranskom-zatocenistvu"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T18:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747463/francuska-trazi-porez-od-coveka-koji-je-bio-u-iranskom-zatocenistvu"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T18:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747485/napredak-ka-normalizaciji-bilateralnih-odnosa-meksika-i-spanije"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T18:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747478/macura-u-prijepolju-nastavljamo-podrsku-zenskom-preduzetnistvu"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T19:30:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747494/studenti-u-francuskoj-protestuju-protiv-izraela"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T19:30:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747497/klingbajl-sok-cena-energenata-zbog-rata-u-iranu-ce-potrajati"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T20:30:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747504/veliki-pozar-u-tirani"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T20:30:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747506/irska-je-najvise-izvezla-lekova-iz-eu-prosle-godine"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T20:30:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747501/tramp-zakon-fisa-702-kljucan-za-vojsku-i-bezbednost-sad"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T20:30:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747508/da-li-ce-eu-da-dozvoli-deblokadu-sredstava-za-madarsku"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T20:30:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747460/delegacija-srbije-predstavila-izvestaj-o-ukidanju-rasne-diskriminacije"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T20:30:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747505/sukobi-na-jugu-libana-eskalirali-tokom-pregovora-u-vasingtonu"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T21:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747523/zelenski-i-stere-potpisali-sporazum-u-oblasti-odbrane"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T21:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747525/produktivni-razgovori-u-cilju-mirovnih-pregovora-libana-i-izraela"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T21:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747525/produktivni-razgovori-u-cilju-mirovnih-pregovora-libana-i-izraela"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T21:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747525/produktivni-razgovori-u-cilju-mirovnih-pregovora-libana-i-izraela"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T21:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747519/politiko-hegset-nece-ucestvovati-na-sastanku-saveznika-o-ukrajini"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T23:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747530/u-americi-kralj-carls-i-tramp-ce-uz-caj-razgovarati-o-odnosima-saveznika"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T23:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747530/u-americi-kralj-carls-i-tramp-ce-uz-caj-razgovarati-o-odnosima-saveznika"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T23:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747530/u-americi-kralj-carls-i-tramp-ce-uz-caj-razgovarati-o-odnosima-saveznika"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T23:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747530/u-americi-kralj-carls-i-tramp-ce-uz-caj-razgovarati-o-odnosima-saveznika"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T23:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747530/u-americi-kralj-carls-i-tramp-ce-uz-caj-razgovarati-o-odnosima-saveznika"
+    },
+    {
+      "description": "",
+      "published_at": "2026-04-14T23:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.politika.rs/scc/clanak/747530/u-americi-kralj-carls-i-tramp-ce-uz-caj-razgovarati-o-odnosima-saveznika"
+    }
+  ],
+  "route": "REPUTABLE_FINANCIAL_NEWS_ARCHIVE",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

@@ -1,0 +1,68 @@
+Retrieved 2026-11-01 from https://www.pakdd2027.org/pages/calls/authors-kit
+
+Author's Kit — PAKDD 2027
+Home
+Dates
+Calls
+Research Track
+Applied Data Science Track
+Special Track on Large Language Models and Agentic AI
+Survey Track
+Author's Kit
+Organisation
+Organising Committee
+Awards
+Distinguished Research Contributions Award
+Distinguished Service Award
+Early Career Research Award
+Student Travel Award
+Visiting Wellington
+Past Conferences
+PAKDD 2026 · Hong Kong
+PAKDD 2025 · Sydney
+PAKDD 2024 · Taipei
+PAKDD 2023 · Osaka
+PAKDD 2022 · Chengdu
+Call for papers · All tracks
+Author's Kit
+PAKDD 2027 will be held exclusively in person. All accepted presentations must be delivered on-site.
+This page collects the formatting rules and submission policy that apply to every PAKDD 2027 paper track. Read it alongside the call for the track you are submitting to. All submissions are in English, reviewed double-blind, and must be prepared with the Springer LNCS/LNAI template and submitted as PDF. Papers that do not comply with the policy below are rejected without review.
+Springer will publish the proceedings of the conference as a volume of the Lecture Notes in Artificial Intelligence (LNAI) series. Submitting a paper to the conference means that if the paper is accepted, at least one author will complete the regular registration and attend the conference to present the paper. Papers of no-show authors will not be included in the proceedings.
+Submission overview
+Submission sitePAKDD 2027 on CMT
+Submission deadlineSee important dates
+TemplateSpringer LNCS/LNAI
+Submission policy
+Rules for all tracks
+The following policy applies to every paper track. Papers that do not comply are rejected without review.
+Eligibility
+Paper submission must be in English. All papers will be double-blind reviewed by the Program Committee based on technical quality, relevance to PAKDD, originality, significance, and presentation quality.
+Each submitted paper must include an abstract up to 200 words.
+The author list and order cannot be changed after the paper is submitted.
+Each listed author must have made a substantial contribution to the research and/or paper writing and must take full responsibility for the paper's entire content.
+Papers that do not comply with the Submission Policy will be rejected without review.
+Concurrent submission
+PAKDD 2027 will not accept any paper that, at the time of submission, is under review for, has already been published in, or has already been accepted for publication in a journal or another venue with formally published proceedings.
+Authors are also required not to submit their papers to other venues with formal publication during the PAKDD 2027 review period.
+Papers on arXiv do not violate this rule as long as the submitted paper does not cite them.
+Format and length
+Authors must use the Springer LNCS/LNAI manuscript submission guidelines and formatting template. Usage of other formats may lead to disqualification of the paper. See the Springer guidelines.
+Research Track: no longer than 12 pages, including references, appendices, etc.
+Special Track on Large Language Models and Agentic AI: no longer than 12 pages, including references, appendices, etc.
+Survey Track: no longer than 18 pages, of which at most 15 pages may be the body of the paper and 3 pages the references. Supplementary material is not accepted.
+All papers must be submitted electronically in PDF format only.
+Double-blind review
+Submissions must remove all details identifying the author(s) from the original manuscript.
+Authors should refer to their prior work in the third person and include all relevant citations.
+Use of generative AI
+The use of generative AI models must be explicitly disclosed and explained in the submission form.
+Such tools do not qualify as authors and may only be employed for grammatical error correction.
+If generative AI is used at any stage of the paper-writing process, the authors assume full responsibility for all content, including checking for plagiarism and correctness of the entire submission.
+Acknowledgment
+The Microsoft CMT service was used for managing the peer-reviewing process for this conference. This service was provided for free by Microsoft and they bore all expenses, including costs for Azure cloud services as well as for software development and support.
+PAKDD 2027
+The 31st Pacific-Asia Conference on Knowledge Discovery and Data Mining.
+Wellington, New Zealand
+29 June – 2 July 2027
+© 2026–2027 PAKDD 2027 Organising Committee. All rights reserved.
+Photography courtesy of Business Events Wellington.

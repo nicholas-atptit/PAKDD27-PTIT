@@ -1,0 +1,48 @@
+{
+  "abstract_word_count": 240,
+  "ambiguous_current_final_n": 0,
+  "analytical_unit_fail_n": 0,
+  "appendix_count": 20,
+  "citation_claim_unresolved_n": 0,
+  "claim_strength_unresolved_n": 0,
+  "docx": {
+    "a4": true,
+    "comments_present": false,
+    "embedded_media_count": 6,
+    "native_equation_count": 56,
+    "native_table_count": 10,
+    "page_field_present": true,
+    "page_height_cm": 29.7,
+    "page_width_cm": 21.0,
+    "paragraph_count": 287,
+    "pass": true,
+    "total_pages_field_present": true,
+    "tracked_changes_present": false
+  },
+  "equation_mismatch_n": 0,
+  "figure_count": 6,
+  "figure_fail_n": 0,
+  "main_text_word_count": 10034,
+  "numeric_mismatch_n": 0,
+  "outcome_firewall": "PASS",
+  "pdf": {
+    "a4_all_pages": true,
+    "nonblank_text_all_pages": true,
+    "pass": true,
+    "unique_page_sizes_points": [
+      [
+        595.44,
+        841.68
+      ]
+    ]
+  },
+  "pdf_page_count": 37,
+  "reference_count": 47,
+  "reference_unresolved_n": 0,
+  "schema": "PAPER2_ZERO_KNOWN_DEFECT_QA_1.0",
+  "table_count": 10,
+  "table_fail_n": 0,
+  "taxonomy_rows": 17,
+  "temporal_review_required_n": 0,
+  "total_markdown_word_count": 11911
+}

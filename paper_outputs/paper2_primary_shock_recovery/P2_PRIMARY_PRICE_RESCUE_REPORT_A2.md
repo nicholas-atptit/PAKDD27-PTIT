@@ -1,0 +1,13 @@
+# P2-A2 targeted price rescue report
+
+Initial price-blocked canonical primaries: **5**. Rescued from existing permitted local sources: **0**. Still blocked: **5**.
+
+Each blocked security was audited against every legitimate local route: the licensed V6 recovery panel (zero rows present for each), alternate permitted-provider raw captures (none exist locally), ticker-history mapping (no second identity available), corporate-action-safe reconstruction (impossible without vendor segments), and delisting/suspension-aware handling (upstream readiness unresolved). No interpolation was performed, no series was fabricated, and quality bars were not lowered. These events remain excluded until a licensed authoritative history is acquired.
+
+| event_id | security_id | market | route_authoritative_exchange_history | route_licensed_repository_panel | route_alternate_permitted_provider_raw_files | route_ticker_history_mapping | route_corporate_action_safe_reconstruction | route_delisting_suspension_handling | rescued | still_block_reason |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| V9EVT-05868a4841881084bb6a8a72 | SEC-2bf7bc87a0439c9f7555c7f8 | Thailand | EXHAUSTED_UPSTREAM_DOCUMENTED_NO_LOCAL_SERIES | PANEL_ROWS=0 | SEC-2bf7bc87a0439c9f7555c7f8.csv | NO_SECOND_IDENTITY_AVAILABLE_LOCALLY | NOT_FEASIBLE_WITHOUT_VENDOR_SEGMENTS | UNRESOLVED | False | NO_AUTHORITATIVE_LOCAL_PRICE_SERIES_INTERPOLATION_FORBIDDEN |
+| V9EVT-8e4415719b051155efc4d027 | SEC-fc323287a114df109e296ce3 | Indonesia | EXHAUSTED_UPSTREAM_DOCUMENTED_NO_LOCAL_SERIES | PANEL_ROWS=0 | NONE_PRESENT_LOCALLY | NO_SECOND_IDENTITY_AVAILABLE_LOCALLY | NOT_FEASIBLE_WITHOUT_VENDOR_SEGMENTS | UNRESOLVED | False | NO_AUTHORITATIVE_LOCAL_PRICE_SERIES_INTERPOLATION_FORBIDDEN |
+| V9EVT-9d0ac3c86583ef2b8c45cfdd | SEC-398ab5d8000338c0347ce774 | Thailand | EXHAUSTED_UPSTREAM_DOCUMENTED_NO_LOCAL_SERIES | PANEL_ROWS=0 | NONE_PRESENT_LOCALLY | NO_SECOND_IDENTITY_AVAILABLE_LOCALLY | NOT_FEASIBLE_WITHOUT_VENDOR_SEGMENTS | UNRESOLVED | False | NO_AUTHORITATIVE_LOCAL_PRICE_SERIES_INTERPOLATION_FORBIDDEN |
+| V9EVT-bf73096d877a6a2cd1e4b86e | SEC-a6e2fb0f72c7ab6ba0a455e9 | Thailand | EXHAUSTED_UPSTREAM_DOCUMENTED_NO_LOCAL_SERIES | PANEL_ROWS=0 | SEC-a6e2fb0f72c7ab6ba0a455e9.csv | NO_SECOND_IDENTITY_AVAILABLE_LOCALLY | NOT_FEASIBLE_WITHOUT_VENDOR_SEGMENTS | UNRESOLVED | False | NO_AUTHORITATIVE_LOCAL_PRICE_SERIES_INTERPOLATION_FORBIDDEN |
+| V9EVT-f5ad5c7256ec1d5959158f0f | SEC-398ab5d8000338c0347ce774 | Thailand | EXHAUSTED_UPSTREAM_DOCUMENTED_NO_LOCAL_SERIES | PANEL_ROWS=0 | NONE_PRESENT_LOCALLY | NO_SECOND_IDENTITY_AVAILABLE_LOCALLY | NOT_FEASIBLE_WITHOUT_VENDOR_SEGMENTS | UNRESOLVED | False | NO_AUTHORITATIVE_LOCAL_PRICE_SERIES_INTERPOLATION_FORBIDDEN |

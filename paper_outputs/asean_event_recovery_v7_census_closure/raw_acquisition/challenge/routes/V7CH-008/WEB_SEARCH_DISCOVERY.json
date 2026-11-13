@@ -1,0 +1,80 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:44:53.552496+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-008",
+  "final_url": "https://www.bing.com/search?format=rss&q=%22%22+%22ARTO%22+2024+%28default+OR+merger+OR+fire+OR+suspension+OR+acquisition+OR+sanction+OR+rights+issue%29",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "\"\" \"ARTO\" 2024 (default OR merger OR fire OR suspension OR acquisition OR sanction OR rights issue)",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-008/WEB_SEARCH_DISCOVERY.xml",
+  "response_bytes": 6913,
+  "response_sha256": "62613d4beca9a65ddba354bc193d14fa2308f01ea52fffdddaa8dcea219265e9",
+  "result_count": 10,
+  "results": [
+    {
+      "description": "YouTube Creator Awards are our way of recognizing the extraordinary effort creators put into their growing channels and to build thriving communities, responsibly. To be eligible for a Creator Award, creators need to meet the eligibility criteria and must follow our policies.",
+      "published_at": "Th 5, 20 thg 8 2026 05:51:00 GMT",
+      "title": "YouTube Creator Awards",
+      "url": "https://support.google.com/youtube/answer/7682560?hl=en"
+    },
+    {
+      "description": "Official YouTube TV Help Center where you can find tips and tutorials on using YouTube TV and other answers to frequently asked questions.",
+      "published_at": "CN, 23 thg 8 2026 18:34:00 GMT",
+      "title": "YouTube TV Help",
+      "url": "https://support.google.com/youtubetv/?hl=en"
+    },
+    {
+      "description": "3\u3001\u56fd\u5185\u6ce8\u518c\u7684\u8d26\u53f7\u80fd\u5426\u4f7f\u7528 YouTube \u548c Google Play\uff1f \u5b8c\u5168\u53ef\u4ee5\u3002 Google \u8d26\u53f7\u662f\u5168\u7403\u901a\u7528\u7684\uff0c\u6ce8\u518c\u6210\u529f\u540e\u5373\u53ef\u65e0\u7f1d\u767b\u5f55\u8c37\u6b4c\u5168\u5bb6\u6876\u3002 \u53ea\u9700\u786e\u4fdd\u767b\u5f55\u65f6\u7684\u7f51\u7edc\u73af\u5883\u7b26\u5408\u76f8\u5173\u670d\u52a1\u7684\u8981\u6c42\u3002 \u56db\u3001 \u4e3a\u4ec0\u4e48\u6211\u4eec\u975e\u8981\u4e00\u4e2a Google \u8d26\u53f7\u4e0d\u53ef\uff1f \u5728 2026 \u5e74\uff0cGoogle \u8d26\u53f7\u65e9\u5df2\u4e0d\u53ea\u662f\u4e00\u4e2a\u90ae\u7bb1\uff1a",
+      "published_at": "CN, 23 thg 8 2026 11:24:00 GMT",
+      "title": "\u8c37\u6b4c\u8d26\u53f7\u6ce8\u518c\u9a8c\u8bc1\u65e0\u6cd5\u53d1\u51fa\u4fe1\u606f\u600e\u4e48\u529e? - \u77e5\u4e4e",
+      "url": "https://www.zhihu.com/question/1945629068243481180"
+    },
+    {
+      "description": "YouTube \u4e0a\u6709\u8bb8\u591a\u5b9e\u7528\u7684\u6d4f\u89c8\u5668\u63d2\u4ef6\uff0c\u7b2c\u4e00\u4e2a\u662f YouTube Summary with ChatGPT & Cloud\uff0c\u5373 Glasp\u3002 \u5171\u540c\u5f00\u53d1\u7684\uff0c\u5b89\u88c5\u6b64\u63d2\u4ef6\u3002 \u901a\u8fc7\u8fd9\u4e00\u529f\u80fd\uff0c\u60a8\u53ef\u4ee5\u5728 \u53f3\u4fa7\u770b\u5230\u65b0\u589e\u7684\u4e00\u6392\u6309\u94ae\u3002 \u70b9\u51fb \u4e0b\u62c9\u6309\u94ae\uff0c\u5373\u53ef\u83b7\u53d6\u5f53\u524d \u7684\u9010\u5b57\u7a3f\u3002",
+      "published_at": "CN, 23 thg 8 2026 09:58:00 GMT",
+      "title": "\u5982\u4f55\u5728\u4e2d\u56fd\u5927\u9646\u7528\u300c\u5408\u6cd5\u300d\u7684\u65b9\u5f0f\u89c2\u770b\u5230youtube\u4e0a\u9762\u7684\u300c\u6709 ...",
+      "url": "https://www.zhihu.com/question/1903231775980913051"
+    },
+    {
+      "description": "You can view a list of your most recent subscribers on the channel dashboard. You can also check your subscriber count over time in YouTube Studio. View your recent subscribers Sign in to YouTube Studio. On the Dashboard, find the \u201cRecent subscribers\u201d card. Click See all to expand the card. Tip: From the top, you can choose a timeframe and sort the list by subscriber count. Which ...",
+      "published_at": "CN, 23 thg 8 2026 07:21:00 GMT",
+      "title": "Check your recent subscribers - YouTube Help",
+      "url": "https://support.google.com/youtube/answer/7280745?hl=en"
+    },
+    {
+      "description": "Saiba mais sobre o YouTube V\u00eddeos de ajuda do YouTube Navegue na nossa biblioteca de v\u00eddeos para obter sugest\u00f5es \u00fateis, descri\u00e7\u00f5es gerais de funcionalidades e tutoriais passo-a-passo. YouTube Problemas conhecidos Obtenha informa\u00e7\u00f5es acerca de problemas t\u00e9cnicos comunicados ou de servi\u00e7os de manuten\u00e7\u00e3o programados.",
+      "published_at": "Th 2, 24 thg 8 2026 03:09:00 GMT",
+      "title": "YouTube Ajuda",
+      "url": "https://support.google.com/youtube/?hl=pt"
+    },
+    {
+      "description": "\ub3d9\uc601\uc0c1 \uc5c5\ub85c\ub4dc Android\uc6a9 YouTube \uc571\uc744 \uc0ac\uc6a9\ud558\uc5ec \uc0c8 \ub3d9\uc601\uc0c1\uc744 \ub179\ud654\ud558\uac70\ub098 \uae30\uc874 \ub3d9\uc601\uc0c1\uc744 \uc120\ud0dd\ud574 \ub3d9\uc601\uc0c1\uc744 \uc5c5\ub85c\ub4dc\ud560 \uc218 \uc788\uc2b5\ub2c8\ub2e4. YouTube \uc571 \uc0ac\uc6a9 YouTube \uc571 \uc744 \uc5fd\ub2c8\ub2e4. \ub9cc\ub4e4\uae30 \ub3d9\uc601\uc0c1 \uc744 \ud0ed\ud569\ub2c8\ub2e4. \uc5c5\ub85c\ub4dc\ud560 \ud30c\uc77c\uc744 \uc120\ud0dd\ud558\uace0 \ub2e4\uc74c \uc744 \ud0ed\ud569\ub2c8\ub2e4. \ub3d9\uc601\uc0c1\uc774 3\ubd84 \uc774\ud558\uc774\uace0 \uac00\ub85c\uc138\ub85c \ube44\uc728 \uc774 \uc815\uc0ac\uac01\ud615 \ub610\ub294 \uc138\ub85c ...",
+      "published_at": "CN, 23 thg 8 2026 04:29:00 GMT",
+      "title": "YouTube \ub3d9\uc601\uc0c1 \uc5c5\ub85c\ub4dc - Android - YouTube \uace0\uac1d\uc13c\ud130 ...",
+      "url": "https://support.google.com/youtube/answer/57407?hl=ko&co=GENIE.Platform%3DAndroid"
+    },
+    {
+      "description": "\u60a8\u597d\uff0c\u6211\u4e5f\u6709\u8fc7\u76f8\u540c\u7684\u7ecf\u5386\uff0c\u5176\u4e3a\u901a\u8fc7\u8c37\u6b4c\u6d4f\u89c8\u5668\u67d0\u4e9b\u811a\u672c\u5e76\u5229\u7528IDM\u4e0b\u8f7d\u67d0\u4e91\u76d8\u6587\u4ef6\u65f6\u51fa\u73b0\u7684\uff0c\u4e0d\u77e5\u60a8\u6240\u8ff0\u95ee\u9898\u662f\u5426\u8ddf\u4ee5\u4e0a\u63cf\u8ff0\u76f8\u543b\u5408\u3002\u5982\u76f8\u540c\u5f88\u9057\u61be\u76ee\u524d\u8fd9\u79cd\u65b9\u6cd5\u5e94\u8be5\u662f\u88ab\u9650\u5236\u4e86\uff0c\u901a\u8fc7\u5927\u91cf\u641c\u7d22\u53ef\u77e5\u4e0b\u8f7d\u53d7cookie\u7684\u5f71\u54cd\uff0c\u67d0\u5ea6\u4e3a\u4e86\u9632\u6b62\u7528\u5916\u90e8\u4e0b\u8f7d\u5de5\u5177\u7a81\u7834\u9650\u901f\u52a0\u5165\u4e86cookie\u9a8c\u8bc1\uff0c\u56e0\u4e3a\u4e00\u822c\u7684\u4e0b\u8f7d\u5de5\u5177 ...",
+      "published_at": "CN, 23 thg 8 2026 01:37:00 GMT",
+      "title": "idm\u670d\u52a1\u5668\u54cd\u5e94\u663e\u793a\u4f60\u6ca1\u6709\u6743\u9650\u4e0b\u8f7d\u6b64\u6587\u4ef6\u8fd9\u4e2a\u600e\u4e48\u529e\uff1f - \u77e5\u4e4e",
+      "url": "https://www.zhihu.com/question/373322044"
+    },
+    {
+      "description": "1 1972\u5e742\u6708\uff0c\u6881\u5b8f\u8fbe\u51fa\u751f\u5728\u9ed1\u9f99\u6c5f\u7701\u7ee5\u5316\u5e02\u7684\u4e00\u4e2a\u5c0f\u53bf\u57ce\u91cc\u3002 \u7237\u7237\u662f\u79c1\u587e\u5148\u751f\uff0c\u8001\u6881\u5c0f\u65f6\u5019\u5728\u4e66\u9999\u95e8\u7b2c\u957f\u5927\u3002 \u5f88\u5c0f\u7684\u65f6\u5019\uff0c\u7237\u7237\u5c31\u5e26\u7740\u4ed6\u4e00\u8d77\u80cc\u8bd7\u8bcd\uff0c\u5ff5\u56db\u4e66\u4e94\u7ecf\u3002 \u53ef\u90a3\u65f6\u5019\u7684\u4ed6\u8fd8\u4e0d\u660e\u767d\u7237\u7237\u7684\u826f\u82e6\u7528\u5fc3\uff0c\u548c\u8bb8\u591a\u5c0f\u670b\u53cb\u4e00\u6837\uff0c\u8001\u6881\u4e5f\u5f88\u8c03\u76ae\u3001\u8d2a\u73a9\u3002 \u7237\u7237\u8d8a\u662f\u8ba9\u4ed6\u5e72\u5565\uff0c\u4ed6\u8d8a\u662f\u53cd\u7740\u6765\u3002",
+      "published_at": "CN, 23 thg 8 2026 17:15:00 GMT",
+      "title": "\u56e0\u300a\u8001\u6881\u6545\u4e8b\u6c47\u300b\u8d70\u7ea2\uff0c\u6240\u6709\u8282\u76ee\u88ab\u505c\u540e\u8001\u6881\u53bb\u54ea\u4e86\uff1f - \u77e5\u4e4e",
+      "url": "https://www.zhihu.com/question/382486986"
+    },
+    {
+      "description": "Keep in mind that even with YouTube Premium, you may still get disclosures for sponsored content directly added by creators. If you're a creator, learn how to add paid product placements, sponsorships & endorsements to your content.",
+      "published_at": "Th 2, 24 thg 8 2026 03:38:00 GMT",
+      "title": "Watching videos with paid product placements, sponsorships ...",
+      "url": "https://support.google.com/youtube/answer/10588440?hl=en"
+    }
+  ],
+  "route": "WEB_SEARCH_DISCOVERY",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

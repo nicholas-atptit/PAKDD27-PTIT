@@ -1,0 +1,375 @@
+{
+  "status": "PASS",
+  "checks": 92,
+  "failed": [],
+  "details": [
+    {
+      "check": "Required deliverable: ONTOLOGY_CONSISTENCY_AUDIT.md",
+      "pass": true
+    },
+    {
+      "check": "Required deliverable: DOCUMENT_EVIDENCE_INVENTORY.csv",
+      "pass": true
+    },
+    {
+      "check": "Required deliverable: MANUAL_SOURCE_ACQUISITION_QUEUE.csv",
+      "pass": true
+    },
+    {
+      "check": "Required deliverable: PRIORITIZED_FINAL_ADJUDICATION.xlsx",
+      "pass": true
+    },
+    {
+      "check": "Required deliverable: DUPLICATE_GRAPH_VALIDATION.md",
+      "pass": true
+    },
+    {
+      "check": "Required deliverable: REVISED_EVALUATION_PROTOCOL.md",
+      "pass": true
+    },
+    {
+      "check": "Required deliverable: H4_RERUN_READINESS.md",
+      "pass": true
+    },
+    {
+      "check": "Required deliverable: FINAL_DEPENDENCY_AND_ACCEPTANCE_REPORT.md",
+      "pass": true
+    },
+    {
+      "check": "Workbook and packet CSV have same IDs/order",
+      "pass": true
+    },
+    {
+      "check": "Every final packet field blank in workbook and CSV",
+      "pass": true
+    },
+    {
+      "check": "No completed empirical H4 output directory",
+      "pass": true
+    },
+    {
+      "check": "HA-0075: unique verified issuer HTML binding",
+      "pass": true
+    },
+    {
+      "check": "HA-0075: exact issuer, date and named transaction/person",
+      "pass": true
+    },
+    {
+      "check": "HA-0225: unique verified issuer HTML binding",
+      "pass": true
+    },
+    {
+      "check": "HA-0225: exact issuer, date and named transaction/person",
+      "pass": true
+    },
+    {
+      "check": "HA-0278: unique verified issuer HTML binding",
+      "pass": true
+    },
+    {
+      "check": "HA-0278: exact issuer, date and named transaction/person",
+      "pass": true
+    },
+    {
+      "check": "HA-0093: unique verified issuer HTML binding",
+      "pass": true
+    },
+    {
+      "check": "HA-0093: exact issuer, date and named transaction/person",
+      "pass": true
+    },
+    {
+      "check": "HA-0131: unique verified issuer HTML binding",
+      "pass": true
+    },
+    {
+      "check": "HA-0131: exact issuer, date and named transaction/person",
+      "pass": true
+    },
+    {
+      "check": "HA-0273: unique verified issuer HTML binding",
+      "pass": true
+    },
+    {
+      "check": "HA-0273: exact issuer, date and named transaction/person",
+      "pass": true
+    },
+    {
+      "check": "HA-0013: unique verified issuer HTML binding",
+      "pass": true
+    },
+    {
+      "check": "HA-0013: exact issuer, date and named transaction/person",
+      "pass": true
+    },
+    {
+      "check": "HA-0067: unique verified issuer HTML binding",
+      "pass": true
+    },
+    {
+      "check": "HA-0067: exact issuer, date and named transaction/person",
+      "pass": true
+    },
+    {
+      "check": "Frozen H4 input frozen_primary_registry",
+      "pass": true
+    },
+    {
+      "check": "Frozen H4 input frozen_technical_main",
+      "pass": true
+    },
+    {
+      "check": "Frozen H4 input frozen_price_integrity",
+      "pass": true
+    },
+    {
+      "check": "Frozen H4 input frozen_outcome_eligible_main",
+      "pass": true
+    },
+    {
+      "check": "Frozen H4 input frozen_outcome_eligible_strict",
+      "pass": true
+    },
+    {
+      "check": "Frozen H4 input frozen_event_outcomes",
+      "pass": true
+    },
+    {
+      "check": "Frozen H4 input frozen_main_results",
+      "pass": true
+    },
+    {
+      "check": "Frozen H4 input frozen_study_universe",
+      "pass": true
+    },
+    {
+      "check": "Frozen H4 input frozen_scope_census",
+      "pass": true
+    },
+    {
+      "check": "Frozen H4 input disclosure_population",
+      "pass": true
+    },
+    {
+      "check": "Frozen H4 input vn_provenance",
+      "pass": true
+    },
+    {
+      "check": "Frozen H4 input price_panel",
+      "pass": true
+    },
+    {
+      "check": "Frozen H4 input scb_overlay",
+      "pass": true
+    },
+    {
+      "check": "Frozen H4 input rights_terms_audit",
+      "pass": true
+    },
+    {
+      "check": "DUPLICATE_GRAPH_VALIDATION.md relative link outputs/QC4_NONMISSING_PAIR_DISCREPANCIES.csv",
+      "pass": true
+    },
+    {
+      "check": "DUPLICATE_GRAPH_VALIDATION.md relative link outputs/QC4_ALL_SAME_SECURITY_PAIRS.csv",
+      "pass": true
+    },
+    {
+      "check": "DUPLICATE_GRAPH_VALIDATION.md relative link outputs/Q5_DIRECTED_LINK_RECONSTRUCTION.csv",
+      "pass": true
+    },
+    {
+      "check": "DUPLICATE_GRAPH_VALIDATION.md relative link outputs/Q5_GRAPH_COMPONENTS.csv",
+      "pass": true
+    },
+    {
+      "check": "DUPLICATE_GRAPH_VALIDATION.md relative link outputs/DUPLICATE_GRAPH_SUMMARY.json",
+      "pass": true
+    },
+    {
+      "check": "FINAL_DEPENDENCY_AND_ACCEPTANCE_REPORT.md relative link DOCUMENT_EVIDENCE_INVENTORY.csv",
+      "pass": true
+    },
+    {
+      "check": "FINAL_DEPENDENCY_AND_ACCEPTANCE_REPORT.md relative link evidence/DOCUMENT_TEXT_EXTRACTION.csv",
+      "pass": true
+    },
+    {
+      "check": "FINAL_DEPENDENCY_AND_ACCEPTANCE_REPORT.md relative link evidence/LOCAL_DOCUMENT_HASH_CENSUS.csv",
+      "pass": true
+    },
+    {
+      "check": "FINAL_DEPENDENCY_AND_ACCEPTANCE_REPORT.md relative link evidence/LOCAL_HASH_CENSUS_SUMMARY.json",
+      "pass": true
+    },
+    {
+      "check": "FINAL_DEPENDENCY_AND_ACCEPTANCE_REPORT.md relative link MANUAL_SOURCE_ACQUISITION_QUEUE.csv",
+      "pass": true
+    },
+    {
+      "check": "FINAL_DEPENDENCY_AND_ACCEPTANCE_REPORT.md relative link MANUAL_EVENT_CHAIN_DEPENDENCIES.csv",
+      "pass": true
+    },
+    {
+      "check": "FINAL_DEPENDENCY_AND_ACCEPTANCE_REPORT.md relative link outputs/HISTORICAL_B0_B5C_RETAINED.csv",
+      "pass": true
+    },
+    {
+      "check": "FINAL_DEPENDENCY_AND_ACCEPTANCE_REPORT.md relative link H4_RERUN_READINESS.md",
+      "pass": true
+    },
+    {
+      "check": "FINAL_DEPENDENCY_AND_ACCEPTANCE_REPORT.md relative link REVISED_EVALUATION_PROTOCOL.md",
+      "pass": true
+    },
+    {
+      "check": "FINAL_DEPENDENCY_AND_ACCEPTANCE_REPORT.md relative link ONTOLOGY_CONSISTENCY_AUDIT.md",
+      "pass": true
+    },
+    {
+      "check": "FINAL_DEPENDENCY_AND_ACCEPTANCE_REPORT.md relative link DOCUMENT_EVIDENCE_INVENTORY.csv",
+      "pass": true
+    },
+    {
+      "check": "FINAL_DEPENDENCY_AND_ACCEPTANCE_REPORT.md relative link MANUAL_SOURCE_ACQUISITION_QUEUE.csv",
+      "pass": true
+    },
+    {
+      "check": "FINAL_DEPENDENCY_AND_ACCEPTANCE_REPORT.md relative link PRIORITIZED_FINAL_ADJUDICATION.xlsx",
+      "pass": true
+    },
+    {
+      "check": "FINAL_DEPENDENCY_AND_ACCEPTANCE_REPORT.md relative link DUPLICATE_GRAPH_VALIDATION.md",
+      "pass": true
+    },
+    {
+      "check": "FINAL_DEPENDENCY_AND_ACCEPTANCE_REPORT.md relative link REVISED_EVALUATION_PROTOCOL.md",
+      "pass": true
+    },
+    {
+      "check": "FINAL_DEPENDENCY_AND_ACCEPTANCE_REPORT.md relative link H4_RERUN_READINESS.md",
+      "pass": true
+    },
+    {
+      "check": "FINAL_DEPENDENCY_AND_ACCEPTANCE_REPORT.md relative link outputs/FINAL_ACCEPTANCE_MATRIX.csv",
+      "pass": true
+    },
+    {
+      "check": "FINAL_DEPENDENCY_AND_ACCEPTANCE_REPORT.md relative link logs/reconciliation_tests.log",
+      "pass": true
+    },
+    {
+      "check": "FINAL_DEPENDENCY_AND_ACCEPTANCE_REPORT.md relative link logs/reconciliation_tests.xml",
+      "pass": true
+    },
+    {
+      "check": "FINAL_DEPENDENCY_AND_ACCEPTANCE_REPORT.md relative link outputs/PROTECTED_INPUT_INTEGRITY.json",
+      "pass": true
+    },
+    {
+      "check": "FINAL_DEPENDENCY_AND_ACCEPTANCE_REPORT.md relative link outputs/H4_CONTRACT_VALIDATION.json",
+      "pass": true
+    },
+    {
+      "check": "FINAL_DEPENDENCY_AND_ACCEPTANCE_REPORT.md relative link evidence/ACQUISITION_RESULTS.csv",
+      "pass": true
+    },
+    {
+      "check": "FINAL_DEPENDENCY_AND_ACCEPTANCE_REPORT.md relative link README_REPRODUCE.md",
+      "pass": true
+    },
+    {
+      "check": "H4_RERUN_READINESS.md relative link outputs/ONTOLOGY_CLAUSE_INDEX.csv",
+      "pass": true
+    },
+    {
+      "check": "H4_RERUN_READINESS.md relative link ENVIRONMENT_MANIFEST.json",
+      "pass": true
+    },
+    {
+      "check": "ONTOLOGY_CONSISTENCY_AUDIT.md relative link inputs/PRIMARY_SHOCK_SEMANTIC_POLICY_V7.md",
+      "pass": true
+    },
+    {
+      "check": "ONTOLOGY_CONSISTENCY_AUDIT.md relative link inputs/PRIMARY_SHOCK_SEMANTIC_POLICY_V7.yaml",
+      "pass": true
+    },
+    {
+      "check": "ONTOLOGY_CONSISTENCY_AUDIT.md relative link inputs/HUMAN_ADJUDICATION_PROTOCOL.md",
+      "pass": true
+    },
+    {
+      "check": "ONTOLOGY_CONSISTENCY_AUDIT.md relative link evidence/SOURCE_TIMESTAMP_AXIS_AUDIT.csv",
+      "pass": true
+    },
+    {
+      "check": "ONTOLOGY_CONSISTENCY_AUDIT.md relative link evidence/documents/5e7f3427643294791efaec9e712b7171b06ecb7cdb71d30d610c1744d8f4d25e.pdf",
+      "pass": true
+    },
+    {
+      "check": "ONTOLOGY_CONSISTENCY_AUDIT.md relative link evidence/documents/bfeccb2acab5a024dc6cf8bfc48c21de20f0f7f10ce07e8dd57bb9a82385e0ae.pdf",
+      "pass": true
+    },
+    {
+      "check": "ONTOLOGY_CONSISTENCY_AUDIT.md relative link evidence/documents/a2ee7b1813bed6f6a8e3406d79be54ad9b01fcf4a2b631ea5d22a477805c2f94.pdf",
+      "pass": true
+    },
+    {
+      "check": "ONTOLOGY_CONSISTENCY_AUDIT.md relative link evidence/documents/2d277f8aea9c6939610638c37e2f01d9276351e2243f487e5d1b77a6e86b6e14.pdf",
+      "pass": true
+    },
+    {
+      "check": "ONTOLOGY_CONSISTENCY_AUDIT.md relative link evidence/documents/a545ad86571f790ce0b00619abea3fdc32236c21283c40a5aee50f09bba9957e.pdf",
+      "pass": true
+    },
+    {
+      "check": "ONTOLOGY_CONSISTENCY_AUDIT.md relative link evidence/documents/3582d18b24cb114723de3181ca1b2fe8ebef607d76b029561f717f97ba36f767.pdf",
+      "pass": true
+    },
+    {
+      "check": "ONTOLOGY_CONSISTENCY_AUDIT.md relative link evidence/documents/78ccb725ac1cfac71111120e4c75487d3813eac0aeaeba5ee81252943b83d8a3.pdf",
+      "pass": true
+    },
+    {
+      "check": "ONTOLOGY_CONSISTENCY_AUDIT.md relative link evidence/documents/d324c52776689fd401ecb5267cf1fe07072f4bcb6d2e81274932f853d40b785d.pdf",
+      "pass": true
+    },
+    {
+      "check": "ONTOLOGY_CONSISTENCY_AUDIT.md relative link evidence/documents/fe5e4ff2d9c2ae55641436b89295735c4006684e4686990f40d61c1b42c86109.pdf",
+      "pass": true
+    },
+    {
+      "check": "ONTOLOGY_CONSISTENCY_AUDIT.md relative link evidence/documents/5b3e2d393da0aee90cb8a812328278d337d8263e2f1f4a1419dd725b206239d2.pdf",
+      "pass": true
+    },
+    {
+      "check": "ONTOLOGY_CONSISTENCY_AUDIT.md relative link evidence/documents/cde2bbc0dcb358122aeef793148f96d2ad42f679419db39a42214819e7ef585a.pdf",
+      "pass": true
+    },
+    {
+      "check": "ONTOLOGY_CONSISTENCY_AUDIT.md relative link evidence/documents/1e3c50d1927e100a805bfb4df66a7d94898c279310ed07483f51752c433ddfaa.pdf",
+      "pass": true
+    },
+    {
+      "check": "ONTOLOGY_CONSISTENCY_AUDIT.md relative link config/verified_html_documents.csv",
+      "pass": true
+    },
+    {
+      "check": "ONTOLOGY_CONSISTENCY_AUDIT.md relative link DOCUMENT_EVIDENCE_INVENTORY.csv",
+      "pass": true
+    },
+    {
+      "check": "REVISED_EVALUATION_PROTOCOL.md relative link inputs/ORIGINAL_HELDOUT_SAMPLE_KEY.csv",
+      "pass": true
+    },
+    {
+      "check": "REVISED_EVALUATION_PROTOCOL.md relative link outputs/INDEPENDENT_REJECTED_SAMPLE_PLAN.csv",
+      "pass": true
+    },
+    {
+      "check": "REVISED_EVALUATION_PROTOCOL.md relative link outputs/INDEPENDENT_SAMPLE_PLAN_SUMMARY.json",
+      "pass": true
+    }
+  ]
+}

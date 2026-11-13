@@ -1,0 +1,80 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:44:56.707140+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-016",
+  "final_url": "https://www.bing.com/search?format=rss&q=site%3Aweb.archive.org+%22Adaro+Energy+Tbk.%22+%22ADRO%22+2025",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "site:web.archive.org \"Adaro Energy Tbk.\" \"ADRO\" 2025",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-016/LEGITIMATE_HISTORICAL_WEB_ARCHIVE.xml",
+  "response_bytes": 5279,
+  "response_sha256": "056285ab3eae4fd4f837a046ea38c94905404e3fba1a234720eaf8f9d97bc533",
+  "result_count": 10,
+  "results": [
+    {
+      "description": "Te ofrecemos una tarifa pensada para aquellos que, como t\u00fa, s\u00f3lo se tengan que preocupar en hablar. En Telecartagena, somos claros con nuestros clientes. Por eso, no encontrar\u00e1s cuotas de ning\u00fan tipo en tu factura del fijo. Un \u00fanico contrato basta para que hables con quien quieras y cuanto quieras.",
+      "published_at": "CN, 23 thg 8 2026 19:24:00 GMT",
+      "title": "Telecartagena",
+      "url": "https://www.telecartagena.es/"
+    },
+    {
+      "description": "El sitio web utiliza t\u00e9cnicas de seguridad de la informaci\u00f3n generalmente aceptada en la industria, tales como firewalls, procedimientos de control de acceso y mecanismos criptogr\u00e1ficos, todo ello con el objeto de evitar el acceso no autorizado de datos. Para lograr estos fines, el ususario/cliente acepta que el prestador obtenga datos para efecto de la correspondiente autenticaci\u00f3n de los ...",
+      "published_at": "CN, 23 thg 8 2026 19:10:00 GMT",
+      "title": "Telecartagena - \u00c1rea de Clientes - Usuarios",
+      "url": "http://clientes.telecartagena.es/"
+    },
+    {
+      "description": "\u00bfNecesitas informaci\u00f3n sobre Fibra o m\u00f3vil? Nos puedes contactar por tel\u00e9fono o whatsapp en el 968 312 300, y en nuestras oficinas comeciales",
+      "published_at": "Th 7, 22 thg 8 2026 17:31:00 GMT",
+      "title": "Telecartagena: Ll\u00e1manos y descubre c\u00f3mo podemos ayudarte",
+      "url": "https://www.telecartagena.es/contacto/"
+    },
+    {
+      "description": "Casa > Espa\u00f1a > Cartagena > Servicios De Computaci\u00f3n Y Electr\u00f3nica > Telecartagena",
+      "published_at": "CN, 23 thg 8 2026 18:55:00 GMT",
+      "title": "Telecartagena, 4 Calle Carmen Conde, Cartagena (2026)",
+      "url": "https://www.findglocal.com/ES/Cartagena/224181750928163/Telecartagena"
+    },
+    {
+      "description": "Telecartagena, Cartagena. 33,936 likes \u00b7 459 talking about this \u00b7 25 were here. Somos el \u00fanico operador 100% de Cartagena - Internet, m\u00f3vil, fijo y TV",
+      "published_at": "CN, 23 thg 8 2026 22:44:00 GMT",
+      "title": "Telecartagena | Cartagena - Facebook",
+      "url": "https://www.facebook.com/telecartagena/"
+    },
+    {
+      "description": "Accede al \u00c1rea de Clientes de Onlycable para consultar facturas, gestionar servicios contratados y contactar con atenci\u00f3n al cliente.",
+      "published_at": "Th 6, 21 thg 8 2026 18:58:00 GMT",
+      "title": "Onlycable - Area de Clientes - Telecartagena",
+      "url": "http://clientes.telecartagena.es/acceso/"
+    },
+    {
+      "description": "Adem\u00e1s de los contenidos televisivos, la empresa responsable del canal, TeleCartagena ofrece contratos de telefon\u00eda fija, m\u00f3vil, televisi\u00f3n por cable e Internet.",
+      "published_at": "CN, 23 thg 8 2026 18:48:00 GMT",
+      "title": "Tele Cartagena - Wikipedia, la enciclopedia libre",
+      "url": "https://es.wikipedia.org/wiki/Tele_Cartagena"
+    },
+    {
+      "description": "Cartagena Televisi\u00f3n, conocida popularmente como TeleCartagena, es una cadena de televisi\u00f3n privada de Espa\u00f1a que centra sus emisiones en la ciudad de Cartagena, en Murcia.",
+      "published_at": "CN, 23 thg 8 2026 22:09:00 GMT",
+      "title": "Cartagena TV en DIRECTO, Online 2026 \u00bb Teleame Directos TV",
+      "url": "https://directostv.teleame.com/cartagena-tv-en-directo/"
+    },
+    {
+      "description": "9,918 Followers, 324 Following, 1,765 Posts - Telecartagena Comunicaciones (@telecartagena.oficial) on Instagram: \"Somos el \u00fanico operador 100% de Cartagena - Internet, m\u00f3vil, fijo y TV\"",
+      "published_at": "Th 2, 24 thg 8 2026 02:19:00 GMT",
+      "title": "Telecartagena Comunicaciones (@telecartagena.oficial) - Instagram",
+      "url": "https://www.instagram.com/telecartagena.oficial/"
+    },
+    {
+      "description": "\u00bfTe apuntas?. ...more ...more telecartagena.es and 2 more links PLAN AMIGO TELECARTAGENA 26,268 views 11 years ago",
+      "published_at": "Th 4, 19 thg 8 2026 21:16:00 GMT",
+      "title": "Cartagena TV - YouTube",
+      "url": "https://www.youtube.com/TeleCartagena"
+    }
+  ],
+  "route": "LEGITIMATE_HISTORICAL_WEB_ARCHIVE",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

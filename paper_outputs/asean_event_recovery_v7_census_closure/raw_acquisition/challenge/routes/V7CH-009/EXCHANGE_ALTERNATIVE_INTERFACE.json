@@ -1,0 +1,80 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:44:52.374445+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-009",
+  "final_url": "https://www.bing.com/search?format=rss&q=site%3Aidx.co.id+%22ANTM%22+2024+company+announcement",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "site:idx.co.id \"ANTM\" 2024 company announcement",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-009/EXCHANGE_ALTERNATIVE_INTERFACE.xml",
+  "response_bytes": 4454,
+  "response_sha256": "00b73805b02c9463ec555966e31b1bd156684006fc63db0e4d0aee6f81069f64",
+  "result_count": 10,
+  "results": [
+    {
+      "description": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
+      "published_at": "CN, 23 thg 8 2026 13:12:00 GMT",
+      "title": "YouTube",
+      "url": "https://www.youtube.com/"
+    },
+    {
+      "description": "\u00c9 canal oficial do YouTube Brasil que voc\u00eas querem? :D Se inscreve para descobrir as novidades e tend\u00eancias da plataforma, conhecer novos criadores incr\u00edveis e claro, ficar mais perto daqueles ...",
+      "published_at": "CN, 23 thg 8 2026 07:57:00 GMT",
+      "title": "YouTube Brasil",
+      "url": "https://www.youtube.com/channel/UCUN9lhwfMJRxMVuet7Shg0w"
+    },
+    {
+      "description": "Watch live TV from 70+ networks including live sports and news from your local channels. Record your programs with no storage space limits. No cable box required. Cancel anytime. TRY IT FREE!",
+      "published_at": "CN, 23 thg 8 2026 11:24:00 GMT",
+      "title": "YouTube TV",
+      "url": "https://tv.youtube.com/streaming"
+    },
+    {
+      "description": "With the YouTube Music app, enjoy over 100 million songs at your fingertips, plus albums, playlists, remixes, music videos, live performances, covers, and hard-to-find music you can\u2019t get anywhere else.",
+      "published_at": "CN, 23 thg 8 2026 18:05:00 GMT",
+      "title": "YouTube Music",
+      "url": "https://music.youtube.com/?source=pwa"
+    },
+    {
+      "description": "Playlist \u2022 YouTube Music R&B defined American mainstream music throughout the '90s. Here are key tracks from R&B's most vital decade.",
+      "published_at": "CN, 23 thg 8 2026 08:04:00 GMT",
+      "title": "Essential '90s R&B - YouTube Music",
+      "url": "https://music.youtube.com/playlist?list=RDCLAK5uy_ne3DJMol0EVIfwcuZnx2hQak0q6EbeBlY"
+    },
+    {
+      "description": "Find the latest and greatest movies and shows all available on YouTube.com/movies. From award-winning hits to independent releases, watch on any device and from the ...",
+      "published_at": "CN, 23 thg 8 2026 08:04:00 GMT",
+      "title": "Movies & TV - YouTube",
+      "url": "https://movies.youtube.com/"
+    },
+    {
+      "description": "YouTube TV",
+      "published_at": "CN, 23 thg 8 2026 13:04:00 GMT",
+      "title": "YouTube TV",
+      "url": "https://tv.youtube.com/welcome\uff0c"
+    },
+    {
+      "description": "Discover trending music videos, charts, and top tracks on YouTube Music Charts. Stay updated with the latest in music from around the world.",
+      "published_at": "CN, 23 thg 8 2026 18:12:00 GMT",
+      "title": "YouTube Music Charts",
+      "url": "https://charts.youtube.com/?hl=ja"
+    },
+    {
+      "description": "Manage your YouTube payments and subscriptions conveniently in one place.",
+      "published_at": "CN, 23 thg 8 2026 16:39:00 GMT",
+      "title": "YouTube",
+      "url": "https://payments.youtube.com/gp/w/u/0/liftoff"
+    },
+    {
+      "description": "Manage your YouTube channel, upload videos, and track performance metrics with YouTube Studio.",
+      "published_at": "CN, 23 thg 8 2026 11:24:00 GMT",
+      "title": "YouTube Studio",
+      "url": "https://studio.youtube.com/reauth?approve_browser_access=1&approve_browser_access=1"
+    }
+  ],
+  "route": "EXCHANGE_ALTERNATIVE_INTERFACE",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

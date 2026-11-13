@@ -1,0 +1,80 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:45:02.967853+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-031",
+  "final_url": "https://www.bing.com/search?format=rss&q=site%3Asc.com.my+%22%22+OR+%221015%22+2022",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "site:sc.com.my \"\" OR \"1015\" 2022",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-031/REGULATOR_ARCHIVE.xml",
+  "response_bytes": 5489,
+  "response_sha256": "62966978826c82cba8c42b7f12e578f0b57ad665414bb794119e9b2a8373fb7d",
+  "result_count": 10,
+  "results": [
+    {
+      "description": "Microsoft Community",
+      "published_at": "Th 4, 19 thg 8 2026 08:37:00 GMT",
+      "title": "Microsoft Community",
+      "url": "https://answers.microsoft.com/en-us/windows/forum/all/startup-repair-stop-at-blue-wallpaper-with-cursor/580a08a5-f37c-4700-aaaa-7385053624ec"
+    },
+    {
+      "description": "^ Picture is a link to the item ^ RaginPagin may be compensated",
+      "published_at": "CN, 23 thg 8 2026 23:34:00 GMT",
+      "title": "RaginPagin Cajuns Fans Rage on the Page",
+      "url": "https://www.raginpagin.com/"
+    },
+    {
+      "description": "Ram creates new range-topper Yup, 2018 Ram brings a new extra-lux version, at least in materials and trim.",
+      "published_at": "Th 5, 28 thg 8 2025 20:04:00 GMT",
+      "title": "Tungsten: tougher than platinum | Page 4 | Allpar Forums",
+      "url": "https://www.allpar.com/threads/tungsten-tougher-than-platinum.168152/page-4"
+    },
+    {
+      "description": "START_DATE,START_TIME,START_TIME_ET,SUBJECT,DESCRIPTION,END_DATE,END_TIME,END_TIME_ET,REMINDER_ON_OFF,REMINDER_DATE,REMINDER_TIME,REMINDER_TIME_ET 9/4/2004,7:00 PM,6: ...",
+      "published_at": "Th 4, 19 thg 8 2026 12:48:00 GMT",
+      "title": "www.raginpagin.com",
+      "url": "https://www.raginpagin.com/promotions/raggio-glen/2004-louisiana-football-schedule.csv"
+    },
+    {
+      "description": "The tire is a real whitewall. Do you know how few side-on whitewall tire photos I was able to find? And the rallye rims were apparently all photographed with black sidewall tires. Except those where they did angle shots.",
+      "published_at": "Th 6, 19 thg 9 2025 01:09:00 GMT",
+      "title": "Feedback wanted: new home page banner | Page 5 | Allpar Forums",
+      "url": "https://www.allpar.com/threads/feedback-wanted-new-home-page-banner.159137/page-5"
+    },
+    {
+      "description": "Microsoft Community",
+      "published_at": "Th 7, 15 thg 8 2026 14:04:00 GMT",
+      "title": "Microsoft Community",
+      "url": "https://answers.microsoft.com/en-us/windows/forum/all/cumulative-updates-february-27-2020-kb4535996/612f510a-0b26-4281-9f94-34b53ae98275"
+    },
+    {
+      "description": "Chrysler is echoing Henry Ford\u2019s famous quote: \u201cAny customer can have a car painted any color that he wants so long as it is black.\u201d The only difference is that Chrysler is adding white, gray and silver to the choices.\u2026 Continue reading...",
+      "published_at": "Th 7, 30 thg 5 2026 05:56:00 GMT",
+      "title": "AN: Chrysler limits colors for Durango and Grand Cherokee",
+      "url": "https://www.allpar.com/threads/an-chrysler-limits-colors-for-durango-and-grand-cherokee.158130/page-3"
+    },
+    {
+      "description": "As everyone is aware, the Jeep Cherokee exterior styling was quite controversial when it was originally unveiled. I don't recall what the % of like vs dislike was on any polls back then, but there seemed to be a lot more people that disliked it than liked it. At the time, I was in the \"dislike\"...",
+      "published_at": "CN, 07 thg 12 2025 14:01:00 GMT",
+      "title": "Jeep Cherokee refresh: styling direction? - Allpar Forums",
+      "url": "https://www.allpar.com/threads/jeep-cherokee-refresh-styling-direction.164889/page-18"
+    },
+    {
+      "description": "It was an amazing first season for Mopar and Ram in the Traxxas TORC (The Off-Road Championship) Series that ended Sunday, October 16, at Cycle Ranch MX in Floresville, Texas. Ricky Johnson (PRO 4), Bryce Menzies (PRO 2) and RJ Anderson (PRO Light) each picked up victories, while Johnson...",
+      "published_at": "Th 2, 06 thg 4 2026 17:08:00 GMT",
+      "title": "Ram triumphant in inaugural TORC season | Allpar Forums",
+      "url": "https://www.allpar.com/threads/ram-triumphant-in-inaugural-torc-season.231335/"
+    },
+    {
+      "description": "Steve Kasher caught this 2015 Chrysler 300C SRT with manufacturer\u2019s plates coming down the highway, capturing the front and rear (but not the middle) of the car. The car is clearly an SRT, given the unique styling and SRT logos... more (full story/sharing links) Continue reading...",
+      "published_at": "Th 6, 27 thg 2 2026 14:40:00 GMT",
+      "title": "AN: Photo: LHD 2015 300C SRT8 | Page 2 | Allpar Forums",
+      "url": "https://www.allpar.com/threads/an-photo-lhd-2015-300c-srt8.159179/page-2"
+    }
+  ],
+  "route": "REGULATOR_ARCHIVE",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

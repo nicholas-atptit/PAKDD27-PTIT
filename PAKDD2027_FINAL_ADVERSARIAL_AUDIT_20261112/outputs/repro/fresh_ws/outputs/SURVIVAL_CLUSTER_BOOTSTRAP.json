@@ -1,0 +1,70 @@
+[
+  {
+    "condition": "B0_ORIGINAL_FROZEN",
+    "horizon": 20,
+    "reps": 2000,
+    "identified_draws": 2000,
+    "nonidentified_draws": 0,
+    "security_clusters": 33,
+    "recovery_conditional_ci": [
+      0.8095238095238095,
+      0.9666935483870966
+    ],
+    "rmst_conditional_ci": [
+      3.190401785714286,
+      7.044775641025639
+    ],
+    "interpretation": "EXPLORATORY_SECURITY_CLUSTER_BOOTSTRAP; IDENTIFIED_DRAWS_ONLY_INTERVALS_NOT_UNCONDITIONAL_COVERAGE; NO_SEMANTIC_ACCURACY_OR_INDEPENDENT_CENSORING_GUARANTEE"
+  },
+  {
+    "condition": "B0_ORIGINAL_FROZEN",
+    "horizon": 100,
+    "reps": 2000,
+    "identified_draws": 1812,
+    "nonidentified_draws": 188,
+    "security_clusters": 33,
+    "recovery_conditional_ci": [
+      0.8283185529279279,
+      1.0
+    ],
+    "rmst_conditional_ci": [
+      5.238316082295726,
+      20.84114512471655
+    ],
+    "interpretation": "EXPLORATORY_SECURITY_CLUSTER_BOOTSTRAP; IDENTIFIED_DRAWS_ONLY_INTERVALS_NOT_UNCONDITIONAL_COVERAGE; NO_SEMANTIC_ACCURACY_OR_INDEPENDENT_CENSORING_GUARANTEE"
+  },
+  {
+    "condition": "FINAL_SOURCE_SUPPORTED_FAILURE_ANALYSIS",
+    "horizon": 20,
+    "reps": 2000,
+    "identified_draws": 2000,
+    "nonidentified_draws": 0,
+    "security_clusters": 27,
+    "recovery_conditional_ci": [
+      0.8571428571428571,
+      1.0
+    ],
+    "rmst_conditional_ci": [
+      2.5549999999999997,
+      6.034902740937223
+    ],
+    "interpretation": "EXPLORATORY_SECURITY_CLUSTER_BOOTSTRAP; IDENTIFIED_DRAWS_ONLY_INTERVALS_NOT_UNCONDITIONAL_COVERAGE; NO_SEMANTIC_ACCURACY_OR_INDEPENDENT_CENSORING_GUARANTEE"
+  },
+  {
+    "condition": "FINAL_SOURCE_SUPPORTED_FAILURE_ANALYSIS",
+    "horizon": 100,
+    "reps": 2000,
+    "identified_draws": 695,
+    "nonidentified_draws": 1305,
+    "security_clusters": 27,
+    "recovery_conditional_ci": [
+      1.0,
+      1.0
+    ],
+    "rmst_conditional_ci": [
+      2.3074999999999997,
+      6.028576437587658
+    ],
+    "interpretation": "EXPLORATORY_SECURITY_CLUSTER_BOOTSTRAP; IDENTIFIED_DRAWS_ONLY_INTERVALS_NOT_UNCONDITIONAL_COVERAGE; NO_SEMANTIC_ACCURACY_OR_INDEPENDENT_CENSORING_GUARANTEE"
+  }
+]

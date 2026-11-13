@@ -1,0 +1,309 @@
+{
+  "access_control_bypass_used": false,
+  "acquisition_method": "OFFICIAL_IDX_CANONICAL_MIRROR_EXACT_GAP_QUERY",
+  "archive_pages_inspected": 1,
+  "attempt_timestamp": "2026-08-24T05:30:01.128788+00:00",
+  "closure_evidence": "NONTERMINAL_EXACT_GAP_ATTEMPT;NO_COMPLETE_ENUMERATION_EVIDENCE",
+  "date_range_observed_end": "2023-08-24",
+  "date_range_observed_start": "2023-01-01",
+  "final_url": "https://block.idx.id/primary/NewsAnnouncement/GetAllAnnouncement?keywords=BBCA&pageNumber=1&pageSize=1000&dateFrom=20230101&dateTo=20230824&lang=en",
+  "http_access_result": "HTTP_200",
+  "http_status": 200,
+  "market": "Indonesia",
+  "notes": "Old-window IDX response cannot establish full archive enumeration.",
+  "ontology_filter_applied": false,
+  "primary_status_after": "PARTIAL",
+  "primary_status_before": "PARTIAL",
+  "provider_declared_total": 7,
+  "records_retrieved": 7,
+  "request_error": "",
+  "request_params": {
+    "dateFrom": "20230101",
+    "dateTo": "20230824",
+    "keywords": "BBCA",
+    "lang": "en",
+    "pageNumber": 1,
+    "pageSize": 1000
+  },
+  "request_url": "https://block.idx.id/primary/NewsAnnouncement/GetAllAnnouncement",
+  "response_bytes": 13319,
+  "response_headers": {
+    "Age": "0",
+    "CF-RAY": "a2fff678da7c2b25-HKG",
+    "Cache-Control": "public, max-age=300",
+    "Connection": "keep-alive",
+    "Content-Encoding": "gzip",
+    "Content-Type": "application/json; charset=utf-8",
+    "Date": "Mon, 24 Aug 2026 05:30:04 GMT",
+    "Expires": "-1",
+    "Permissions-Policy": "geolocation=(), camera=(), microphone=()",
+    "Referrer-Policy": "strict-origin-when-cross-origin",
+    "Server": "cloudflare",
+    "Set-Cookie": "EGRUM_BTM=d1c9c6fd-10d0-4485-aa6c-d4009b5573ea#~#1.B.11||0; path=/; secure, __cf_bm=FIUetmktpKcVaht0pgw6LlWZNQLUJ3aW3uCNSMMKdmg-1787549403.014583-1.0.1.1-dquGDZLBGFGhcl.hViNIlI6O61jTlR6.nJcqbHq1Eyqjz36mUX2BpJjDR.aDnRmCMIlKPsIA0R57aczcq_GSYGOsTleOchUGAtetufGYKLmIYX2aMe3RwqON3GLz4RMF; HttpOnly; SameSite=None; Secure; Path=/; Domain=idx.id; Expires=Mon, 24 Aug 2026 06:00:04 GMT",
+    "Strict-Transport-Security": "max-age=63072000; includeSubDomains; preload, max-age=31536000; includeSubDomains; preload",
+    "Transfer-Encoding": "chunked",
+    "X-Cache": "MISS",
+    "X-Cache-Hits": "0",
+    "X-Content-Type-Options": "nosniff, nosniff",
+    "X-Frame-Options": "SAMEORIGIN, SAMEORIGIN",
+    "X-Permitted-Cross-Domain-Policies": "strict-origin-when-cross-origin;",
+    "X-Served-By": "app2",
+    "X-XSS-Protection": "0",
+    "cf-cache-status": "DYNAMIC"
+  },
+  "response_json": {
+    "ItemCount": 7,
+    "Items": [
+      {
+        "AnnouncementNo": "0140/ESG/2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/c7f92919aa_eabc794b61.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230818_BBCA_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31372353.pdf",
+            "PDFFilename": "c7f92919aa_eabc794b61.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/288dd4079a_fd793add50.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230818_BBCA_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31372353_lamp1.pdf",
+            "PDFFilename": "288dd4079a_fd793add50.pdf"
+          }
+        ],
+        "Code": "BBCA                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230818193644-0140/ESG/2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31372353-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31372353-0\",\"PDFFilename\":\"288dd4079a_fd793add50.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/288dd4079a_fd793add50.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230818_BBCA_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31372353_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31372353-0\",\"PDFFilename\":\"c7f92919aa_eabc794b61.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/c7f92919aa_eabc794b61.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230818_BBCA_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31372353.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-08-18T19:36:44",
+        "Title": "Ownership Report or Any Changes in Ownership of Public Company Shares"
+      },
+      {
+        "AnnouncementNo": "0139/ESG/2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/117875bf72_fc4aa24be0.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230818_BBCA_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31372350.pdf",
+            "PDFFilename": "117875bf72_fc4aa24be0.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/56534023b7_dc177ec079.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230818_BBCA_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31372350_lamp1.pdf",
+            "PDFFilename": "56534023b7_dc177ec079.pdf"
+          }
+        ],
+        "Code": "BBCA                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230818193527-0139/ESG/2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31372350-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31372350-0\",\"PDFFilename\":\"56534023b7_dc177ec079.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/56534023b7_dc177ec079.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230818_BBCA_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31372350_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31372350-0\",\"PDFFilename\":\"117875bf72_fc4aa24be0.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/117875bf72_fc4aa24be0.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230818_BBCA_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31372350.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-08-18T19:35:27",
+        "Title": "Ownership Report or Any Changes in Ownership of Public Company Shares"
+      },
+      {
+        "AnnouncementNo": "0135/ESG/2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/b5c116e650_cf05f563fa.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230803_BBCA_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31357514.pdf",
+            "PDFFilename": "b5c116e650_cf05f563fa.pdf"
+          }
+        ],
+        "Code": "BBCA                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230803174326-0135/ESG/2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31357514-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "{\"JMSXGroupID\":\"f-31357514-0\",\"PDFFilename\":\"b5c116e650_cf05f563fa.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/b5c116e650_cf05f563fa.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230803_BBCA_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31357514.pdf\"}",
+        "Perihal": null,
+        "PublishDate": "2023-08-03T17:43:26",
+        "Title": "Monthly Report of Securities Holders Registration"
+      },
+      {
+        "AnnouncementNo": "0134/ESG/2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/448ea4e4d2_d36bdffcf0.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230726_BBCA_Tanggapan atas Permintaan Penjelasan Bursa_31354626.pdf",
+            "PDFFilename": "448ea4e4d2_d36bdffcf0.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/06f188f4bb_0ad052ed94.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230726_BBCA_Tanggapan atas Permintaan Penjelasan Bursa_31354626_lamp1.pdf",
+            "PDFFilename": "06f188f4bb_0ad052ed94.pdf"
+          }
+        ],
+        "Code": "BBCA                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230726193034-0134/ESG/2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31354626-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31354626-0\",\"PDFFilename\":\"06f188f4bb_0ad052ed94.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/06f188f4bb_0ad052ed94.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230726_BBCA_Tanggapan atas Permintaan Penjelasan Bursa_31354626_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31354626-0\",\"PDFFilename\":\"448ea4e4d2_d36bdffcf0.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/448ea4e4d2_d36bdffcf0.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230726_BBCA_Tanggapan atas Permintaan Penjelasan Bursa_31354626.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-07-26T19:30:34",
+        "Title": "Explanation on Request for Explanation of the Exchange"
+      },
+      {
+        "AnnouncementNo": "0130/ESG/2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/11ff01d87f_e954bea38d.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230725_BBCA_Penyampaian Bukti Iklan_31353995.pdf",
+            "PDFFilename": "11ff01d87f_e954bea38d.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/5a5b39058c_f94556c9c7.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230725_BBCA_Penyampaian Bukti Iklan_31353995_lamp1.pdf",
+            "PDFFilename": "5a5b39058c_f94556c9c7.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/328c749d05_c4e5c07af3.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230725_BBCA_Penyampaian Bukti Iklan_31353995_lamp2.pdf",
+            "PDFFilename": "328c749d05_c4e5c07af3.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/86f664f9d3_1a2ce4f29c.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230725_BBCA_Penyampaian Bukti Iklan_31353995_lamp3.pdf",
+            "PDFFilename": "86f664f9d3_1a2ce4f29c.pdf"
+          }
+        ],
+        "Code": "BBCA                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230725135010-0130/ESG/2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31353995-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31353995-0\",\"PDFFilename\":\"5a5b39058c_f94556c9c7.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/5a5b39058c_f94556c9c7.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230725_BBCA_Penyampaian Bukti Iklan_31353995_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31353995-0\",\"PDFFilename\":\"328c749d05_c4e5c07af3.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/328c749d05_c4e5c07af3.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230725_BBCA_Penyampaian Bukti Iklan_31353995_lamp2.pdf\"},{\"JMSXGroupID\":\"f-31353995-0\",\"PDFFilename\":\"86f664f9d3_1a2ce4f29c.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/86f664f9d3_1a2ce4f29c.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230725_BBCA_Penyampaian Bukti Iklan_31353995_lamp3.pdf\"},{\"JMSXGroupID\":\"f-31353995-0\",\"PDFFilename\":\"11ff01d87f_e954bea38d.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/11ff01d87f_e954bea38d.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230725_BBCA_Penyampaian Bukti Iklan_31353995.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-07-25T13:50:10",
+        "Title": "Advertisement Submission"
+      },
+      {
+        "AnnouncementNo": "0129/ESG/2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/f32e904483_32488c228e.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230724_BBCA_Laporan Informasi dan Fakta Material_31353886.pdf",
+            "PDFFilename": "f32e904483_32488c228e.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/af6e84a5ae_8f913e3398.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230724_BBCA_Laporan Informasi dan Fakta Material_31353886_lamp1.pdf",
+            "PDFFilename": "af6e84a5ae_8f913e3398.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/e530a89f6a_23a14cc95c.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230724_BBCA_Laporan Informasi dan Fakta Material_31353886_lamp2.pdf",
+            "PDFFilename": "e530a89f6a_23a14cc95c.pdf"
+          }
+        ],
+        "Code": "BBCA                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230724181946-0129/ESG/2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31353886-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31353886-0\",\"PDFFilename\":\"af6e84a5ae_8f913e3398.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/af6e84a5ae_8f913e3398.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230724_BBCA_Laporan Informasi dan Fakta Material_31353886_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31353886-0\",\"PDFFilename\":\"e530a89f6a_23a14cc95c.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/e530a89f6a_23a14cc95c.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230724_BBCA_Laporan Informasi dan Fakta Material_31353886_lamp2.pdf\"},{\"JMSXGroupID\":\"f-31353886-0\",\"PDFFilename\":\"f32e904483_32488c228e.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/f32e904483_32488c228e.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230724_BBCA_Laporan Informasi dan Fakta Material_31353886.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-07-24T18:19:46",
+        "Title": "Material Information or Facts Report Submission of Press Release related to the Summary of Financial Performance for the 1st Semester of 2023 (unaudited) PT BCA Tbk (the \"Company\")"
+      },
+      {
+        "AnnouncementNo": "0117/ESG/2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/c403e35756_ee1f338973.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230705_BBCA_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31337399.pdf",
+            "PDFFilename": "c403e35756_ee1f338973.pdf"
+          }
+        ],
+        "Code": "BBCA                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230705175837-0117/ESG/2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31337399-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "{\"JMSXGroupID\":\"f-31337399-0\",\"PDFFilename\":\"c403e35756_ee1f338973.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/c403e35756_ee1f338973.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230705_BBCA_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31337399.pdf\"}",
+        "Perihal": null,
+        "PublishDate": "2023-07-05T17:58:37",
+        "Title": "Monthly Report of Securities Holders Registration"
+      }
+    ],
+    "PageCount": 1,
+    "PageNumber": 1,
+    "PageSize": 1000
+  },
+  "response_sha256": "53b5c83184df6f216d657d71d4523a104f532e99976869309ce44673e18a7c8a",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CELL_CLOSURE_CAPTURE_1.0",
+  "secondary_diagnostic_flags": "ARCHIVE_TRUNCATION;HISTORICAL_EXPORT_REQUIRED",
+  "security_id": "SEC-f1fe9d27ebc08c6709bce8ab",
+  "source": "IDX",
+  "source_type": "TIER_1_EXCHANGE",
+  "structurally_unresolved": true,
+  "ticker": "BBCA",
+  "warm_http_status": null,
+  "year": 2023
+}

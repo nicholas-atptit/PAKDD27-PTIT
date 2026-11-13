@@ -1,0 +1,47 @@
+schema: ASEAN_PAPER2_PROTOCOL_A2_1.0
+protocol_frozen_before_recovery_outcomes: true
+recovery_outcomes_previously_computed: false
+future_recovery_information_used: false
+primary_shock_ontology_unchanged: true
+census_minimum_floor_unchanged: 0.8
+floor_is_not_acquisition_stopping_rule: true
+row_level_rule:
+  P2_EVENT_VALID_FOR_RECOVERY:
+  - canonical_primary_shock
+  - authoritative_or_policy_valid_event_evidence
+  - PIT_timing_valid
+  - usable_reference_price_within_frozen_bound
+  - usable_post_event_price_data_at_least_one_observation
+  requires_cell_terminal_row_level: false
+global_gates_unchanged:
+- P2_FOUR_MARKET_CENSUS_MINIMUM_READY
+cohorts:
+  main: P2_MAIN_EVENT_COHORT
+  strict_robustness_requirements:
+  - CELL_TERMINAL
+  - ISOLATED_NO_OVERLAP_100
+  - PRICE_QUALITY_READY
+  - REFERENCE_STALENESS_LE_1
+  - STRICT_A1_LABEL_PRIMARY
+  mixing_forbidden: true
+  outcome_based_selection_forbidden: true
+overlap_policy:
+  treatment: RIGHT_CENSOR_AT_NEXT_PRIMARY_SESSION
+  isolated_only_retained_as: STRICT_ROBUSTNESS_COHORT
+followup_policy:
+  minimum_post_event_observations: 1
+  right_censored_at_last_valid_session: true
+  never_code_unobserved_horizons_as_failures: true
+session_mapping_convention:
+  source: scripts/event_recovery/event_registry_v3/core.py MARKET_RULES
+  same_session_rule: AT_OR_BEFORE_MARKET_CLOSE_ON_A_SESSION_DATE
+  after_close_or_non_session_or_date_only: NEXT_VALID_TRADING_SESSION
+reference_price_policy:
+  definition: last uncontaminated analysis close strictly before effective session
+  max_staleness_sessions_primary: 5
+  max_staleness_sessions_strict: 1
+  interpolation_forbidden: true
+  future_data_forbidden: true
+adequacy_policy:
+  mechanical_total_n_threshold_removed: true
+  replacement: PRE_OUTCOME_STRUCTURAL_PLUS_POST_OUTCOME_RISK_SET_ASSESSMENT

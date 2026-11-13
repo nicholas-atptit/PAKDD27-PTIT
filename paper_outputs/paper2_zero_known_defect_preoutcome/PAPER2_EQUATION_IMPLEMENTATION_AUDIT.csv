@@ -1,0 +1,8 @@
+equation_id,manuscript_section,implemented_quantity,implementation_source,match,notation_defined,units,censoring_interaction
+E1,Reference price,Last valid close strictly before effective session,a2.SecuritySeries.reference,True,"P0,t0",price/session,Pre-censor construction
+E2,Resistance,min_h[P(h)/P0-1],recovery_math.drawdown_path; max_drawdown,True,"L_i(h),P0",return,Path pre-truncated
+E3,Deterioration,first one-based argmin of reference-relative path,recovery_math.deterioration,True,Tmin,valid observed sessions,Earliest censor boundary
+E4,Recovery,inf{h>=1:P(h)>=P0},recovery_math.first_recovery_session,True,"TR,delta,Y",valid observed sessions,Right censoring
+E5,Kaplan-Meier,product over recovery-event times,recovery_math.kaplan_meier,True,"SR,n,d",probability,Censor-aware risk sets
+E6,RMST,integral_0^tau SR(t)dt,recovery_math.rmst,True,"RMST,tau",session-time,tau=100 if supported
+E7,Relapse,first post-recovery h with P(h)<0.95P0,recovery_math.relapse_indicator,True,TL,valid observed sessions,Recovered denominator only

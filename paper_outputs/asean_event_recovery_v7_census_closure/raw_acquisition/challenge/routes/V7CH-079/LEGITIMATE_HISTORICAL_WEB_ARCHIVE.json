@@ -1,0 +1,80 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:45:27.547153+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-079",
+  "final_url": "https://www.bing.com/search?format=rss&q=site%3Aweb.archive.org+%22%22+%22BCM%22+2025",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "site:web.archive.org \"\" \"BCM\" 2025",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-079/LEGITIMATE_HISTORICAL_WEB_ARCHIVE.xml",
+  "response_bytes": 5072,
+  "response_sha256": "109378ebdfe91a78fdf19df654b571cba7f8873ebb9c76ead94923e968a4114a",
+  "result_count": 10,
+  "results": [
+    {
+      "description": "Webjet is by your side for every flight, stay, experience, and ride. Plan and book flights, hotels, holiday packages and more, all in one place.",
+      "published_at": "CN, 23 thg 8 2026 18:55:00 GMT",
+      "title": "Webjet | Your go-to for going places.",
+      "url": "https://www.webjet.com.au/"
+    },
+    {
+      "description": "Compare & book cheap flights from every major airline in one search. Qantas, Virgin, Jetstar and more - side by side. Stop checking five sites. Start here.",
+      "published_at": "CN, 23 thg 8 2026 10:13:00 GMT",
+      "title": "Cheap Flights | Compare & Book Airfare Deals | Webjet AU",
+      "url": "https://www.webjet.com.au/flights/"
+    },
+    {
+      "description": "Enter the email address from your booking to generate one-time code to login.",
+      "published_at": "CN, 23 thg 8 2026 18:12:00 GMT",
+      "title": "Webjet",
+      "url": "https://cars.webjet.com.au/auth"
+    },
+    {
+      "description": "To make changes to your booking, login to your account and enter the requested details. Then select \u2018manage booking\u2019 and your required option from the drop-down menu. You can make changes like, adding extras, baby seats or additional drivers; changing your travel dates; changing your vehicle (click 'Change booking' and then 'Search'); editing your details; adding car rental protection ...",
+      "published_at": "Th 7, 22 thg 8 2026 18:28:00 GMT",
+      "title": "Support - Webjet",
+      "url": "https://cars.webjet.com.au/support"
+    },
+    {
+      "description": "We recommend you carry an International Driver's Licence (also known as an International Driving Permit). It will make things run more smoothly at the rental counter and if the police pull you over, they can read your license. It is written in 10 languages and serves as an officially recognized translation of your local driving license in over 150 participating members of the United Nations ...",
+      "published_at": "CN, 23 thg 8 2026 16:11:00 GMT",
+      "title": "Webjet Motorhomes",
+      "url": "https://motorhomes.webjet.com.au/"
+    },
+    {
+      "description": "Find cheap flights, hotels, car hire, travel insurance and holiday packages with Webjet.",
+      "published_at": "Th 4, 19 thg 8 2026 11:36:00 GMT",
+      "title": "- Landing Page - go.webjet.com.au",
+      "url": "https://go.webjet.com.au/m/Webjet"
+    },
+    {
+      "description": "Find and compare cheap international flights with Webjet. Search 140+ airlines, browse great deals and book affordable flights to top destinations around the world online.",
+      "published_at": "Th 2, 24 thg 8 2026 04:14:00 GMT",
+      "title": "Book Cheap International Flights | Deals & Fares | Webjet AU",
+      "url": "https://www.webjet.com.au/flights/international/"
+    },
+    {
+      "description": "Book cheap domestic flights on sale around Australia with Webjet. Search for deals, compare our range of domestic flight specials and even combine airlines!",
+      "published_at": "Th 2, 24 thg 8 2026 04:35:00 GMT",
+      "title": "Domestic Sale | Domestic Flight Specials | Webjet AU",
+      "url": "https://www.webjet.com.au/specials/domestic/"
+    },
+    {
+      "description": "Fly to Bali in just 3.5 hours from Perth, 6 hours from Sydney. Compare Jetstar, Qantas & Garuda fares to Denpasar. Direct flights from 5 Australian cities.",
+      "published_at": "Th 2, 24 thg 8 2026 04:06:00 GMT",
+      "title": "Cheap Flights to Bali (DPS) | Webjet AU",
+      "url": "https://www.webjet.com.au/flights/bali/"
+    },
+    {
+      "description": "Compare holiday packages to Bali, Fiji, Japan, Thailand and 100+ destinations. See your package savings before you book. Domestic and international deals.",
+      "published_at": "Th 2, 24 thg 8 2026 03:31:00 GMT",
+      "title": "Holiday Package Deals | Webjet AU",
+      "url": "https://www.webjet.com.au/packages/"
+    }
+  ],
+  "route": "LEGITIMATE_HISTORICAL_WEB_ARCHIVE",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

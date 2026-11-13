@@ -1,0 +1,38 @@
+{
+  "command": "python scripts/run_validation.py (inside paper_outputs/PAKDD2027_EMPIRICAL_FINAL_20261102T165645Z)",
+  "date": "2026-11-13",
+  "suites": [
+    {
+      "suite": "E4",
+      "tests": 52,
+      "failures": 5,
+      "errors": 2,
+      "exit_code": 1
+    },
+    {
+      "suite": "HISTORICAL",
+      "tests": 19,
+      "failures": 0,
+      "errors": 0,
+      "exit_code": 0
+    },
+    {
+      "suite": "HUMAN_INTEGRATION",
+      "tests": 31,
+      "failures": 0,
+      "errors": 0,
+      "exit_code": 0
+    },
+    {
+      "suite": "SOURCE_RECONCILIATION_COPY",
+      "tests": 33,
+      "failures": 0,
+      "errors": 0,
+      "exit_code": 0
+    }
+  ],
+  "total_tests": 135,
+  "total_passed": 128,
+  "total_not_passed": 7,
+  "note": "the 7 E4 non-passes all raise FileNotFoundError on licensed parquets or a third-party PDF; zero are assertion failures over present data"
+}

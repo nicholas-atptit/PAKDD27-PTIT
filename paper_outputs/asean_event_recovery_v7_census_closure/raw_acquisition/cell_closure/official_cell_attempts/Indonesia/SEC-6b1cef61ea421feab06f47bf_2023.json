@@ -1,0 +1,432 @@
+{
+  "access_control_bypass_used": false,
+  "acquisition_method": "OFFICIAL_IDX_CANONICAL_MIRROR_EXACT_GAP_QUERY",
+  "archive_pages_inspected": 1,
+  "attempt_timestamp": "2026-08-24T05:29:45.851311+00:00",
+  "closure_evidence": "NONTERMINAL_EXACT_GAP_ATTEMPT;NO_COMPLETE_ENUMERATION_EVIDENCE",
+  "date_range_observed_end": "2023-08-24",
+  "date_range_observed_start": "2023-01-01",
+  "final_url": "https://block.idx.id/primary/NewsAnnouncement/GetAllAnnouncement?keywords=ASII&pageNumber=1&pageSize=1000&dateFrom=20230101&dateTo=20230824&lang=en",
+  "http_access_result": "HTTP_200",
+  "http_status": 200,
+  "market": "Indonesia",
+  "notes": "Old-window IDX response cannot establish full archive enumeration.",
+  "ontology_filter_applied": false,
+  "primary_status_after": "PARTIAL",
+  "primary_status_before": "PARTIAL",
+  "provider_declared_total": 10,
+  "records_retrieved": 10,
+  "request_error": "",
+  "request_params": {
+    "dateFrom": "20230101",
+    "dateTo": "20230824",
+    "keywords": "ASII",
+    "lang": "en",
+    "pageNumber": 1,
+    "pageSize": 1000
+  },
+  "request_url": "https://block.idx.id/primary/NewsAnnouncement/GetAllAnnouncement",
+  "response_bytes": 20659,
+  "response_headers": {
+    "Age": "0",
+    "CF-RAY": "a2fff6194e5fdd49-HKG",
+    "Cache-Control": "public, max-age=300",
+    "Connection": "keep-alive",
+    "Content-Encoding": "gzip",
+    "Content-Type": "application/json; charset=utf-8",
+    "Date": "Mon, 24 Aug 2026 05:29:47 GMT",
+    "Expires": "-1",
+    "Permissions-Policy": "geolocation=(), camera=(), microphone=()",
+    "Referrer-Policy": "strict-origin-when-cross-origin",
+    "Server": "cloudflare",
+    "Set-Cookie": "EGRUM_BTM=92cabd78-7cdc-4f23-981e-024668e80a5e#~#1.B.11||0; path=/; secure, __cf_bm=59ApP2.aqTOepomkgGdI1oQCWhdn91s52DHsJ_kT3XQ-1787549387.727282-1.0.1.1-K8YFUppF2_hzQRVIaDqqLAfa0bVV5dxk4nY6Ldiy15wIoR00iM551llzrvCSEEn2lEaaADD1R25MGoOwv8CoVfsqa7zMnCPYFqL1Mk_EyQ7.cp8FYwLXZSiCK6XN6Zks; HttpOnly; SameSite=None; Secure; Path=/; Domain=idx.id; Expires=Mon, 24 Aug 2026 05:59:47 GMT",
+    "Strict-Transport-Security": "max-age=63072000; includeSubDomains; preload, max-age=31536000; includeSubDomains; preload",
+    "Transfer-Encoding": "chunked",
+    "X-Cache": "MISS",
+    "X-Cache-Hits": "0",
+    "X-Content-Type-Options": "nosniff, nosniff",
+    "X-Frame-Options": "SAMEORIGIN, SAMEORIGIN",
+    "X-Permitted-Cross-Domain-Policies": "strict-origin-when-cross-origin;",
+    "X-Served-By": "app2",
+    "X-XSS-Protection": "0",
+    "cf-cache-status": "DYNAMIC"
+  },
+  "response_json": {
+    "ItemCount": 10,
+    "Items": [
+      {
+        "AnnouncementNo": "Leg/SRT-546/AI/2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/d43be69ca8_907d1830d7.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230814_ASII_Ringkasan Risalah/Risalah RUPS_31371339.pdf",
+            "PDFFilename": "d43be69ca8_907d1830d7.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/63864f43d8_632cb22a61.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230814_ASII_Ringkasan Risalah/Risalah RUPS_31371339_lamp1.pdf",
+            "PDFFilename": "63864f43d8_632cb22a61.pdf"
+          }
+        ],
+        "Code": "ASII                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230814215230-Leg/SRT-546/AI/2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31371339-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31371339-0\",\"PDFFilename\":\"63864f43d8_632cb22a61.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/63864f43d8_632cb22a61.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230814_ASII_Ringkasan Risalah/Risalah RUPS_31371339_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31371339-0\",\"PDFFilename\":\"d43be69ca8_907d1830d7.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/d43be69ca8_907d1830d7.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230814_ASII_Ringkasan Risalah/Risalah RUPS_31371339.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-08-14T21:52:30",
+        "Title": "Treatise Summary/Treatise General Meeting of Shareholder's"
+      },
+      {
+        "AnnouncementNo": "Leg/SRT-541/AI/2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/cc8f2e6e66_8e1e2fbda2.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230808_ASII_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31359027.pdf",
+            "PDFFilename": "cc8f2e6e66_8e1e2fbda2.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/52f001e16f_8694397d3d.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230808_ASII_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31359027_lamp1.pdf",
+            "PDFFilename": "52f001e16f_8694397d3d.pdf"
+          }
+        ],
+        "Code": "ASII                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230809100947-Leg/SRT-541/AI/2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31359027-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31359027-0\",\"PDFFilename\":\"52f001e16f_8694397d3d.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/52f001e16f_8694397d3d.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230808_ASII_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31359027_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31359027-0\",\"PDFFilename\":\"cc8f2e6e66_8e1e2fbda2.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/cc8f2e6e66_8e1e2fbda2.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230808_ASII_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31359027.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-08-09T10:09:47",
+        "Title": "Monthly Report of Securities Holders Registration"
+      },
+      {
+        "AnnouncementNo": "LACC/174/VII/2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/01106b892b_a149686d84.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230728_ASII_Laporan Informasi dan Fakta Material_31355342.pdf",
+            "PDFFilename": "01106b892b_a149686d84.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/ceb6217940_da66528a28.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230728_ASII_Laporan Informasi dan Fakta Material_31355342_lamp1.pdf",
+            "PDFFilename": "ceb6217940_da66528a28.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/c5c9094ca8_06e83b90c2.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230728_ASII_Laporan Informasi dan Fakta Material_31355342_lamp2.pdf",
+            "PDFFilename": "c5c9094ca8_06e83b90c2.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/1dcc19dfc3_92b6c080e0.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230728_ASII_Laporan Informasi dan Fakta Material_31355342_lamp3.pdf",
+            "PDFFilename": "1dcc19dfc3_92b6c080e0.pdf"
+          }
+        ],
+        "Code": "ASII                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230728184304-LACC/174/VII/2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31355342-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31355342-0\",\"PDFFilename\":\"ceb6217940_da66528a28.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/ceb6217940_da66528a28.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230728_ASII_Laporan Informasi dan Fakta Material_31355342_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31355342-0\",\"PDFFilename\":\"c5c9094ca8_06e83b90c2.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/c5c9094ca8_06e83b90c2.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230728_ASII_Laporan Informasi dan Fakta Material_31355342_lamp2.pdf\"},{\"JMSXGroupID\":\"f-31355342-0\",\"PDFFilename\":\"1dcc19dfc3_92b6c080e0.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/1dcc19dfc3_92b6c080e0.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230728_ASII_Laporan Informasi dan Fakta Material_31355342_lamp3.pdf\"},{\"JMSXGroupID\":\"f-31355342-0\",\"PDFFilename\":\"01106b892b_a149686d84.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/01106b892b_a149686d84.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230728_ASII_Laporan Informasi dan Fakta Material_31355342.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-07-28T18:43:04",
+        "Title": "Material Information or Facts Report Financial Statements for the period 30 June 2023"
+      },
+      {
+        "AnnouncementNo": "Leg/SRT-464/AI/2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/1b4acdefc4_c37f25fe54.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230726_ASII_Tanggapan atas Permintaan Penjelasan Bursa_31354650.pdf",
+            "PDFFilename": "1b4acdefc4_c37f25fe54.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/b7d88f5717_9910f8da52.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230726_ASII_Tanggapan atas Permintaan Penjelasan Bursa_31354650_lamp1.pdf",
+            "PDFFilename": "b7d88f5717_9910f8da52.pdf"
+          }
+        ],
+        "Code": "ASII                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230726225338-Leg/SRT-464/AI/2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31354650-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31354650-0\",\"PDFFilename\":\"b7d88f5717_9910f8da52.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/b7d88f5717_9910f8da52.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230726_ASII_Tanggapan atas Permintaan Penjelasan Bursa_31354650_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31354650-0\",\"PDFFilename\":\"1b4acdefc4_c37f25fe54.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/1b4acdefc4_c37f25fe54.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230726_ASII_Tanggapan atas Permintaan Penjelasan Bursa_31354650.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-07-26T22:53:38",
+        "Title": "Explanation on Request for Explanation of the Exchange"
+      },
+      {
+        "AnnouncementNo": "Leg/SRT-349/AI/2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/1a22999869_58aca8978d.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230721_ASII_Pemanggilan RUPS_31343515.pdf",
+            "PDFFilename": "1a22999869_58aca8978d.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/58a251578d_7ed03e5211.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230721_ASII_Pemanggilan RUPS_31343515_lamp1.pdf",
+            "PDFFilename": "58a251578d_7ed03e5211.pdf"
+          }
+        ],
+        "Code": "ASII                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230721180533-Leg/SRT-349/AI/2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31343515-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31343515-0\",\"PDFFilename\":\"58a251578d_7ed03e5211.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/58a251578d_7ed03e5211.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230721_ASII_Pemanggilan RUPS_31343515_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31343515-0\",\"PDFFilename\":\"1a22999869_58aca8978d.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/1a22999869_58aca8978d.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230721_ASII_Pemanggilan RUPS_31343515.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-07-21T18:05:33",
+        "Title": "Invitation of Extraordinary General Meeting of Shareholders"
+      },
+      {
+        "AnnouncementNo": "Leg/SRT-341/AI/2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/879c156ace_64a771430d.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230706_ASII_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31337772.pdf",
+            "PDFFilename": "879c156ace_64a771430d.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/d4234001d3_2a2f4a993a.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230706_ASII_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31337772_lamp1.pdf",
+            "PDFFilename": "d4234001d3_2a2f4a993a.pdf"
+          }
+        ],
+        "Code": "ASII                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230710171901-Leg/SRT-341/AI/2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31337772-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31337772-0\",\"PDFFilename\":\"d4234001d3_2a2f4a993a.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/d4234001d3_2a2f4a993a.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230706_ASII_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31337772_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31337772-0\",\"PDFFilename\":\"879c156ace_64a771430d.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/879c156ace_64a771430d.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230706_ASII_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31337772.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-07-10T17:19:01",
+        "Title": "Monthly Report of Securities Holders Registration"
+      },
+      {
+        "AnnouncementNo": "Leg/SRT-333/AI/2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/3a397c459b_7c78a53b18.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230706_ASII_Pengumuman RUPS_31337784.pdf",
+            "PDFFilename": "3a397c459b_7c78a53b18.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/e1ce50dfed_74b72065c1.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230706_ASII_Pengumuman RUPS_31337784_lamp1.pdf",
+            "PDFFilename": "e1ce50dfed_74b72065c1.pdf"
+          }
+        ],
+        "Code": "ASII                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230706093428-Leg/SRT-333/AI/2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31337784-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31337784-0\",\"PDFFilename\":\"e1ce50dfed_74b72065c1.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/e1ce50dfed_74b72065c1.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230706_ASII_Pengumuman RUPS_31337784_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31337784-0\",\"PDFFilename\":\"3a397c459b_7c78a53b18.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/3a397c459b_7c78a53b18.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230706_ASII_Pengumuman RUPS_31337784.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-07-06T09:34:28",
+        "Title": "Announcement of Planning of Extraordinary General Meeting of Shareholders"
+      },
+      {
+        "AnnouncementNo": "Leg/SRT-340/AI/2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/b75be2a4c8_ed00f1a3a1.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230704_ASII_Informasi Transaksi Afiliasi_31337082.pdf",
+            "PDFFilename": "b75be2a4c8_ed00f1a3a1.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/92eebad7b4_31f83839bc.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230704_ASII_Informasi Transaksi Afiliasi_31337082_lamp2.pdf",
+            "PDFFilename": "92eebad7b4_31f83839bc.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/7381800593_dd7b5511ab.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230704_ASII_Informasi Transaksi Afiliasi_31337082_lamp1.pdf",
+            "PDFFilename": "7381800593_dd7b5511ab.pdf"
+          }
+        ],
+        "Code": "ASII                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230704231939-Leg/SRT-340/AI/2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31337082-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31337082-0\",\"PDFFilename\":\"92eebad7b4_31f83839bc.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/92eebad7b4_31f83839bc.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230704_ASII_Informasi Transaksi Afiliasi_31337082_lamp2.pdf\"},{\"JMSXGroupID\":\"f-31337082-0\",\"PDFFilename\":\"7381800593_dd7b5511ab.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/7381800593_dd7b5511ab.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230704_ASII_Informasi Transaksi Afiliasi_31337082_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31337082-0\",\"PDFFilename\":\"b75be2a4c8_ed00f1a3a1.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/b75be2a4c8_ed00f1a3a1.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230704_ASII_Informasi Transaksi Afiliasi_31337082.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-07-04T23:19:39",
+        "Title": "Submission of Affiliate/Conflict of Interest Transaction Information"
+      },
+      {
+        "AnnouncementNo": "Leg/SRT-317/AI/2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/c5591aef5c_dff4ad6e24.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230704_ASII_Informasi Transaksi Afiliasi_31337058.pdf",
+            "PDFFilename": "c5591aef5c_dff4ad6e24.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/4f32f00f54_96c32219cd.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230704_ASII_Informasi Transaksi Afiliasi_31337058_lamp1.pdf",
+            "PDFFilename": "4f32f00f54_96c32219cd.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/045fa6aadd_5fb1230d1e.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230704_ASII_Informasi Transaksi Afiliasi_31337058_lamp2.pdf",
+            "PDFFilename": "045fa6aadd_5fb1230d1e.pdf"
+          }
+        ],
+        "Code": "ASII                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230704213316-Leg/SRT-317/AI/2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31337058-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31337058-0\",\"PDFFilename\":\"4f32f00f54_96c32219cd.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/4f32f00f54_96c32219cd.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230704_ASII_Informasi Transaksi Afiliasi_31337058_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31337058-0\",\"PDFFilename\":\"045fa6aadd_5fb1230d1e.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/045fa6aadd_5fb1230d1e.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230704_ASII_Informasi Transaksi Afiliasi_31337058_lamp2.pdf\"},{\"JMSXGroupID\":\"f-31337058-0\",\"PDFFilename\":\"c5591aef5c_dff4ad6e24.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/c5591aef5c_dff4ad6e24.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230704_ASII_Informasi Transaksi Afiliasi_31337058.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-07-04T21:33:16",
+        "Title": "Submission of Affiliate/Conflict of Interest Transaction Information"
+      },
+      {
+        "AnnouncementNo": "Leg/SRT-338/AI/2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/c2cac30c00_0e5b3118a7.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230703_ASII_Informasi Transaksi Afiliasi_31336376.pdf",
+            "PDFFilename": "c2cac30c00_0e5b3118a7.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/3e43a24d61_a9d54f82ab.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230703_ASII_Informasi Transaksi Afiliasi_31336376_lamp1.pdf",
+            "PDFFilename": "3e43a24d61_a9d54f82ab.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/baaec54633_82ef1a97a3.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230703_ASII_Informasi Transaksi Afiliasi_31336376_lamp2.pdf",
+            "PDFFilename": "baaec54633_82ef1a97a3.pdf"
+          }
+        ],
+        "Code": "ASII                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230703221123-Leg/SRT-338/AI/2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31336376-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31336376-0\",\"PDFFilename\":\"3e43a24d61_a9d54f82ab.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/3e43a24d61_a9d54f82ab.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230703_ASII_Informasi Transaksi Afiliasi_31336376_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31336376-0\",\"PDFFilename\":\"baaec54633_82ef1a97a3.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/baaec54633_82ef1a97a3.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230703_ASII_Informasi Transaksi Afiliasi_31336376_lamp2.pdf\"},{\"JMSXGroupID\":\"f-31336376-0\",\"PDFFilename\":\"c2cac30c00_0e5b3118a7.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/c2cac30c00_0e5b3118a7.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230703_ASII_Informasi Transaksi Afiliasi_31336376.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-07-03T22:11:23",
+        "Title": "Submission of Affiliate/Conflict of Interest Transaction Information"
+      }
+    ],
+    "PageCount": 1,
+    "PageNumber": 1,
+    "PageSize": 1000
+  },
+  "response_sha256": "718bdde1abc347b8eeca19b1c5f634c2d449227d98553ab8306880561c69a1d1",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CELL_CLOSURE_CAPTURE_1.0",
+  "secondary_diagnostic_flags": "ARCHIVE_TRUNCATION;HISTORICAL_EXPORT_REQUIRED",
+  "security_id": "SEC-6b1cef61ea421feab06f47bf",
+  "source": "IDX",
+  "source_type": "TIER_1_EXCHANGE",
+  "structurally_unresolved": true,
+  "ticker": "ASII",
+  "warm_http_status": null,
+  "year": 2023
+}

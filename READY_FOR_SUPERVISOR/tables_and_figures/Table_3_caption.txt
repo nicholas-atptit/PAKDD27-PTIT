@@ -1,0 +1,1 @@
+Paired MRL differences (pp), 18 source-linked pairs, by common-support estimand; each has its own supported subset.

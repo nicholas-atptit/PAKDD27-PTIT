@@ -1,0 +1,7 @@
+{
+  "scope": "Additional read-only filename discovery after reopening all matched local official metadata records",
+  "roots": ["C:\\Users\\luong\\Downloads", "K:\\VSEF NEW PAPER", "C:\\Users\\luong\\.codex\\attachments"],
+  "searches": ["PDF/ZIP/HTML filenames in Downloads", "PDF filenames containing NVL, HCM, REE, 397, 308, 454, PKPU, Lanna or MISC in workspace and attachments"],
+  "matching_underlying_case_documents_identified": 0,
+  "limitations": "Filename discovery is not an exhaustive content search of unrelated academic or personal PDF files. No matching source attachment was identified. Reviewer statements about documents read remain preserved assertions. No unavailable PDF is represented as opened or verified."
+}

@@ -1,0 +1,153 @@
+schema: ASEAN_PAPER2_PROTOCOL_A1_1.0
+protocol_frozen_before_recovery_outcomes: true
+recovery_outcomes_previously_computed: false
+future_outcome_information_used_in_protocol_revision: false
+frozen_at_utc: '2026-08-25T00:00:00+00:00'
+parent_trust_root_v9_sha256: 59502339ea90d856a795ab82028d02a234fbd0ada944bb973bd141ae9a403fba
+markets_mandatory:
+- Indonesia
+- Malaysia
+- Thailand
+- Vietnam
+three_market_fallback: false
+event_ontology:
+  primary_analysis: PRIMARY_SHOCK
+  promotion_of_lower_classes_for_power: false
+  price_based_promotion: false
+framework:
+  resistance:
+    definition: max drawdown vs pre-event reference close
+    horizons_sessions:
+    - 20
+    - 40
+    - 60
+    - 100
+    - full
+  deterioration:
+    definition: trading-session time from effective event session to post-event trough
+    outputs:
+    - time_to_bottom
+    - bottom_session
+    - bottom_price
+    - bottom_drawdown
+    - bottom_to_recovery
+  recovery:
+    definition: first session with P_t >= P_ref
+    censoring: right-censored if never recovered
+    horizons_sessions:
+    - 20
+    - 40
+    - 60
+    - 100
+    threshold_robustness:
+    - 0.95
+    - 0.975
+    - 1.0
+  stability:
+    relapse_definition: below 95% of P_ref within 20 sessions after recovery
+    windows_robustness:
+    - 10
+    - 20
+    - 40
+    thresholds_robustness:
+    - 0.9
+    - 0.95
+    - 0.975
+reference_price: last valid analysis close immediately before effective event session;
+  exchange sessions only
+census_policy:
+  minimum_readiness_floor_share: 0.8
+  floor_scope:
+  - Indonesia
+  - Malaysia
+  - Thailand
+  - Vietnam
+  - OVERALL
+  threshold_rounding: CEILING_INTEGER
+  floor_is_acquisition_target: false
+  floor_is_stopping_rule: false
+  acquisition_target: MAXIMUM_LEGITIMATELY_ACHIEVABLE_TERMINAL_COVERAGE_PREFERABLY_100_PERCENT
+  permitted_final_unresolved_categories:
+  - PAID_ARCHIVE_REQUIRED
+  - EXCHANGE_RESPONSE_REQUIRED
+  - ISSUER_RESPONSE_REQUIRED
+  - ACCESS_CONTROL_BOUNDARY
+  - STRUCTURALLY_UNAVAILABLE_ARCHIVE
+  - NO_LEGITIMATE_REMAINING_SOURCE
+  - LICENSED_DATA_UNAVAILABLE
+  unresolved_means_no_event: false
+distinct_census_states:
+  P2_FOUR_MARKET_CENSUS_MINIMUM_READY: 'FALSE'
+  P2_CENSUS_ACQUISITION_EXHAUSTED: 'TRUE'
+  conflation_forbidden: true
+semantic_branches:
+  primary: CANONICAL_V9_PRIMARY_SHOCK
+  robustness:
+  - STRICT_A1_INDIVIDUAL_VOTE_RECONSTRUCTION
+  - HIGH_CONSENSUS_A1_SUBSET
+  - OFFICIAL_FULL_DOCUMENT_SUBSET_WHERE_FEASIBLE
+  aggregation_fail_closed:
+    consensus: 4_OF_4
+    majority: 3_OF_4
+    otherwise: NOT_ASSESSABLE
+    tie_rule: NONE_FROZEN_THEREFORE_NONE_APPLIED
+  reviewers_are_human: false
+sample_adequacy:
+  hard_total_n_threshold_removed: true
+  replacement: ANALYSIS_SPECIFIC_ADEQUACY
+  descriptive_requirements:
+  - all four markets have valid observations
+  - risk sets non-empty
+  - uncertainty estimable with CIs
+  - no false precision
+  cox_aft_optional_and_separately_assessed: true
+recall_policy:
+  diagnostic_only: true
+  automatic_hard_restart_blocker: false
+  registry_validity_vs_retriever_performance_distinguished: true
+  confirmed_new_primary_in_terminal_cell: CRITICAL_REGISTRY_FAILURE_INVALIDATE_REPAIR_RERUN_QA
+models:
+  cox_ex_ante_covariates_allowed:
+  - market
+  - category
+  - sign_if_pit_safe
+  - materiality_if_pit_safe
+  - pre_event_volatility
+  - pit_safe_liquidity
+  - pit_safe_market_state
+  - pit_safe_size
+  cox_post_event_covariates_forbidden:
+  - maximum_drawdown
+  - time_to_bottom
+  - recovery_information
+  post_event_associational_separate_and_noncausal: true
+  aft_preferred:
+  - Weibull
+  - log-normal
+restart_conjunction:
+  P2_EVENT_ONTOLOGY_READY: 'TRUE'
+  P2_PRICE_LAYER_READY: PASS_WITH_WARNINGS
+  P2_FOUR_MARKET_CENSUS_MINIMUM_READY: 'FALSE'
+  P2_CENSUS_ACQUISITION_EXHAUSTED: 'TRUE'
+  P2_FINAL_PRE_OUTCOME_CENSUS_FROZEN: 'FALSE'
+  P2_CANONICAL_SEMANTIC_READY: PASS_WITH_WARNINGS
+  P2_CLUSTERING_READY: 'TRUE'
+  P2_VIETNAM_PRIMARY_SAMPLE_PRESENT: 'FALSE'
+  P2_DESCRIPTIVE_SAMPLE_ADEQUATE: 'FALSE'
+  P2_FUTURE_LEAKAGE_ZERO: 'TRUE'
+  P2_CENSUS_OVERALL_80_READY: 'FALSE'
+  P2_CENSUS_ID_80_READY: 'FALSE'
+  P2_CENSUS_MY_80_READY: 'FALSE'
+  P2_CENSUS_TH_80_READY: 'TRUE'
+  P2_CENSUS_VN_80_READY: 'FALSE'
+  P2_STRICT_A1_ROBUSTNESS_READY: 'TRUE'
+  P2_COX_SAMPLE_ADEQUATE: 'FALSE'
+  P2_AFT_SAMPLE_ADEQUATE: 'FALSE'
+  P2_RECOVERY_RESTART_ALLOWED: 'FALSE'
+  positive_control_recall_is_automatic_hard_gate: false
+manuscript_wording_on_census: An 80% market-level terminal-cell threshold was prespecified
+  as the minimum readiness criterion. Evidence acquisition nevertheless continued
+  beyond that threshold until all accessible legitimate routes were exhausted. The
+  recovery analysis therefore uses the maximum feasible pre-outcome census snapshot
+  rather than the first snapshot that happened to cross the minimum threshold. Unresolved
+  archive cells are never interpreted as no-event observations.

@@ -1,0 +1,11 @@
+{
+  "scope_packet_rows": 158,
+  "pending_packet_rows": 145,
+  "unique_original_PDFs": 78,
+  "verified_official_issuer_HTML_documents": 8,
+  "pending_packet_rows_with_official_document": 79,
+  "pending_packet_rows_without_official_document": 66,
+  "reviewer_read_claims": 19,
+  "claims_with_original_bytes_now": 19,
+  "all_api_identity_matches": true
+}

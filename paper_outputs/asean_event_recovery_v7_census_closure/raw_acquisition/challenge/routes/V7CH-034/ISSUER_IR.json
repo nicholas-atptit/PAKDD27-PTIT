@@ -1,0 +1,80 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:45:02.511037+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-034",
+  "final_url": "https://www.bing.com/search?format=rss&q=%22%22+%223816%22+2023+investor+relations+announcement",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "\"\" \"3816\" 2023 investor relations announcement",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-034/ISSUER_IR.xml",
+  "response_bytes": 5708,
+  "response_sha256": "a227d96aefae9698634ece2568edc6de9c3dbb883692aba1865dc2898d9e90d4",
+  "result_count": 10,
+  "results": [
+    {
+      "description": "Get live cricket scores, schedules, latest news, ICC rankings, and videos of IPL 2025, international and domestic matches on Cricbuzz.",
+      "published_at": "Th 2, 24 thg 8 2026 04:57:00 GMT",
+      "title": "Cricbuzz | Live Cricket Streaming, Live Scores, Ball-by-Ball Commentary ...",
+      "url": "https://m.cricbuzz.com/"
+    },
+    {
+      "description": "Full Tri Nation A Series in Sri Lanka 2026 Schedule, Points Table, Final Teams List, News, Venue Details, Series & Player Stats, Videos for every Indian Premier League 2026 match on Cricbuzz",
+      "published_at": "Th 2, 24 thg 8 2026 04:57:00 GMT",
+      "title": "Tri Nation A Series in Sri Lanka 2026 schedule, live scores ... - Cricbuzz",
+      "url": "https://m.cricbuzz.com/cricket-series/12257/tri-nation-a-series-in-sri-lanka-2026"
+    },
+    {
+      "description": "Full The Hundred Women's Competition 2026 Schedule, Points Table, Final Teams List, News, Venue Details, Series & Player Stats, Videos for every Indian Premier League 2026 match on Cricbuzz",
+      "published_at": "Th 2, 24 thg 8 2026 02:05:00 GMT",
+      "title": "The Hundred Women's Competition 2026 schedule, live scores ... - Cricbuzz",
+      "url": "https://m.cricbuzz.com/cricket-series/11504/the-hundred-womens-competition-2026"
+    },
+    {
+      "description": "Full ICC Under 19 World Cup 2026 Schedule, Points Table, Final Teams List, News, Venue Details, Series & Player Stats, Videos for every Indian Premier League 2026 match on Cricbuzz",
+      "published_at": "Th 2, 24 thg 8 2026 04:35:00 GMT",
+      "title": "ICC Under 19 World Cup 2026 schedule, live scores ... - Cricbuzz",
+      "url": "https://m.cricbuzz.com/cricket-series/11209/icc-under-19-world-cup-2026"
+    },
+    {
+      "description": "Full IPL | Indian Premier League 2026 Schedule, Points Table, Final Teams List, News, Venue Details, Series & Player Stats, Videos for every Indian Premier League 2026 match on Cricbuzz",
+      "published_at": "Th 2, 24 thg 8 2026 04:57:00 GMT",
+      "title": "IPL | Indian Premier League 2026 schedule, live scores ... - Cricbuzz",
+      "url": "https://m.cricbuzz.com/cricket-series/9241/ipl-2026"
+    },
+    {
+      "description": "Cricbuzz Home - To return to Cricbuzz Homepage. Live Cricket Score - For the scores of the current matches. Cricket Schedule - For upcoming International, domestic and T20 Series. Cricket Match Archives - For past scorecards, commentary, and results. Latest Cricket News - News from the world of cricket.",
+      "published_at": "CN, 23 thg 8 2026 22:16:00 GMT",
+      "title": "schedule, live scores, scorecards, points table, videos and ... - Cricbuzz",
+      "url": "https://m.cricbuzz.com/cricket-series/232/matches"
+    },
+    {
+      "description": "Full Vijay Hazare Trophy Plate 2025-26 Schedule, Points Table, Final Teams List, News, Venue Details, Series & Player Stats, Videos for every Indian Premier League 2026 match on Cricbuzz",
+      "published_at": "Th 2, 24 thg 8 2026 04:28:00 GMT",
+      "title": "Vijay Hazare Trophy Plate 2025-26 schedule, live scores ... - Cricbuzz",
+      "url": "https://m.cricbuzz.com/cricket-series/10377/vijay-hazare-trophy-plate"
+    },
+    {
+      "description": "Full South Africa tour of India, 2025 Schedule, Points Table, Final Teams List, News, Venue Details, Series & Player Stats, Videos for every Indian Premier League 2026 match on Cricbuzz",
+      "published_at": "Th 2, 24 thg 8 2026 03:59:00 GMT",
+      "title": "South Africa tour of India, 2025 schedule, live scores ... - Cricbuzz",
+      "url": "https://m.cricbuzz.com/cricket-series/9638/india-v-south-africa"
+    },
+    {
+      "description": "ICC Cricket World Cup 2019 Schedule, Match Timings, Venue Details, Upcoming Cricket Matches and Recent Results on Cricbuzz.com",
+      "published_at": "Th 4, 19 thg 8 2026 17:27:00 GMT",
+      "title": "ICC Cricket World Cup 2019 schedule, live scores and results",
+      "url": "https://m.cricbuzz.com/cricket-series/2697/icc-cricket-world-cup-2019/matches"
+    },
+    {
+      "description": "Full Big Bash League 2024-25 Schedule, Points Table, Final Teams List, News, Venue Details, Series & Player Stats, Videos for every Indian Premier League 2026 match on Cricbuzz",
+      "published_at": "Th 2, 24 thg 8 2026 04:35:00 GMT",
+      "title": "Big Bash League 2024-25 schedule, live scores, scorecards ... - Cricbuzz",
+      "url": "https://m.cricbuzz.com/cricket-series/8535/bbl-2024-25"
+    }
+  ],
+  "route": "ISSUER_IR",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

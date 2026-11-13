@@ -1,0 +1,5 @@
+gate,value,mechanical_evidence
+EVENT_REGISTRY_PILOT_READY,PASS_WITH_WARNINGS,strict_events=1424; markets_with_events=5/5; full_archives=1/5
+EVENT_REGISTRY_READY,FALSE,full_universe_securities_searched=50/292; coverage_complete=False
+RECOVERY_PRICE_LAYER_READY,FALSE,unresolved_large_jumps=65; semantics_resolved=False; action_registry_complete=False
+RECOVERY_RESTART_ALLOWED,FALSE,Logical AND of EVENT_REGISTRY_READY and RECOVERY_PRICE_LAYER_READY

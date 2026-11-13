@@ -1,0 +1,11 @@
+unit,definition,current_use,nonconflation_rule
+Disclosure,One source publication record,Raw acquisition and semantic-input population,Never equated with a canonical event
+Provisional disclosure candidate,One disclosure flagged by the bilingual bridge,330 Vietnam candidates,Diagnostic flags may overlap
+Cluster,Records linked to one underlying occurrence,Canonicalization,Six candidates merged
+Canonical event,One adjudicated corporate-shock occurrence,249 audited primaries,Primary registry unit
+Technical event,Canonical event satisfying current price/timing/reference/follow-up rules,232 MAIN,Not the final analysis sample
+Security,PIT security identity,248-security universe,Distinct from issuer when succession exists
+Issuer,Company identity used for concentration,Issuer HHI,Repeated events retained
+Security-year cell,One security in one census year,"1,488 census cells",995 terminal cells
+Survival record,One authorized event path with duration and event indicator,Future only,Zero generated in this release
+Market,National exchange scope,Four mandatory markets,Not an event-level denominator

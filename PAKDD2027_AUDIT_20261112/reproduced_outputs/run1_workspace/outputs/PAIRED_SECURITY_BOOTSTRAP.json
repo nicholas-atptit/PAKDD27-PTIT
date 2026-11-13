@@ -1,0 +1,15 @@
+{
+  "seed": 2026110301,
+  "reps": 2000,
+  "pairs": 18,
+  "security_clusters": 14,
+  "scope": "EXPLORATORY_DESCRIPTIVE_CLUSTER_INTERVALS_CONDITIONAL_ON_SOURCE_LINKED_WORKING_COHORT; NO_SIGNIFICANCE_CLAIM",
+  "mean_delta_ci": [
+    -0.09151858491062033,
+    0.027157993144886657
+  ],
+  "median_delta_ci": [
+    0.0,
+    0.0
+  ]
+}

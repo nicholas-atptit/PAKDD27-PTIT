@@ -1,0 +1,80 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:45:28.784985+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-088",
+  "final_url": "https://www.bing.com/search?format=rss&q=%22%22+%22STB%22+2025+investor+relations+announcement",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "\"\" \"STB\" 2025 investor relations announcement",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-088/ISSUER_IR.xml",
+  "response_bytes": 4385,
+  "response_sha256": "f7525d472779b8799e6a650c3a690563585ae66569631e3b443b31b6adfb1c3d",
+  "result_count": 10,
+  "results": [
+    {
+      "description": "Instantly reach the people in your life\u2014for free. Messenger is just like texting, but you don't have to pay for every message (it works with your data plan).",
+      "published_at": "",
+      "title": "Messenger",
+      "url": "https://www.messenger.com/?_rdr"
+    },
+    {
+      "description": "Messenger helps you connect with your Facebook friends and family, build your community, and deepen your interests.",
+      "published_at": "CN, 23 thg 8 2026 04:36:00 GMT",
+      "title": "Messenger",
+      "url": "https://www.messenger.com/"
+    },
+    {
+      "description": "Messenger from Facebook helps you stay close with those who matter most, and on any device.",
+      "published_at": "CN, 23 thg 8 2026 05:19:00 GMT",
+      "title": "Messenger - Facebook",
+      "url": "https://www.facebook.com/messenger/"
+    },
+    {
+      "description": "Messenger is a free messaging app that helps you connect with anyone, anywhere. Stay in touch with your friends and family, explore your interests with people like you, build your community, and...",
+      "published_at": "CN, 23 thg 8 2026 05:19:00 GMT",
+      "title": "Messenger - Apps on Google Play",
+      "url": "https://play.google.com/store/apps/details?id=com.facebook.orca&hl=en-US"
+    },
+    {
+      "description": "Messenger helps you connect with the people you care about most. It is your shared space to customize and express what\u2019s on your mind and share content and experiences in the moment together on any device, anytime, anywhere.",
+      "published_at": "CN, 23 thg 8 2026 05:12:00 GMT",
+      "title": "Messenger from Meta",
+      "url": "https://www.meta.com/messenger/"
+    },
+    {
+      "description": "Forgot password? More languages\u2026",
+      "published_at": "Th 7, 22 thg 8 2026 21:20:00 GMT",
+      "title": "Facebook",
+      "url": "https://www.facebook.com/"
+    },
+    {
+      "description": "Log into Facebook to start sharing and connecting with your friends, family, and people you know.",
+      "published_at": "CN, 23 thg 8 2026 15:56:00 GMT",
+      "title": "Log Into Facebook",
+      "url": "https://secure.facebook.com/login/"
+    },
+    {
+      "description": "Messenger is a free messaging app that helps you connect with anyone, anywhere.",
+      "published_at": "CN, 23 thg 8 2026 13:04:00 GMT",
+      "title": "\u200eMessenger App - App Store",
+      "url": "https://apps.apple.com/us/app/messenger/id454638411"
+    },
+    {
+      "description": "Messenger is a communication app that lets you chat, call, and share across Facebook and Messenger. Messenger helps when you need one place to keep conversations with friends, family, and groups organized.",
+      "published_at": "CN, 23 thg 8 2026 12:43:00 GMT",
+      "title": "Messenger APK for Android Download - APKPure.com",
+      "url": "https://apkpure.com/facebook-messenger/com.facebook.orca/"
+    },
+    {
+      "description": "When this happens, it's usually because the owner only shared it with a small group of people, changed who can see it or it's been deleted.",
+      "published_at": "CN, 23 thg 8 2026 15:35:00 GMT",
+      "title": "Facebook",
+      "url": "https://www.facebook.com/Messenger_-&"
+    }
+  ],
+  "route": "ISSUER_IR",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

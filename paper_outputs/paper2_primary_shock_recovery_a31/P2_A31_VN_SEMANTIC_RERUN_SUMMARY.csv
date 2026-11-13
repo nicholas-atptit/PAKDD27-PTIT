@@ -1,0 +1,5 @@
+semantic_label,before_n,after_n,delta_n,population_n,technical_repair_required,rows_changed,semantic_rule_version
+PRIMARY_SHOCK,0,0,0,16143,True,0,FROZEN_V7_UNCHANGED
+SECONDARY_EVENT,0,0,0,16143,True,0,FROZEN_V7_UNCHANGED
+ROUTINE_EVENT,0,0,0,16143,True,0,FROZEN_V7_UNCHANGED
+NOT_ASSESSABLE,16143,16143,0,16143,True,0,FROZEN_V7_UNCHANGED

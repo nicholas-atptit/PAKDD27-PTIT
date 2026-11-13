@@ -1,0 +1,80 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:45:03.398703+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-031",
+  "final_url": "https://www.bing.com/search?format=rss&q=%22%22+%221015%22+2022+%28default+OR+merger+OR+fire+OR+suspension+OR+acquisition+OR+sanction+OR+rights+issue%29",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "\"\" \"1015\" 2022 (default OR merger OR fire OR suspension OR acquisition OR sanction OR rights issue)",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-031/WEB_SEARCH_DISCOVERY.xml",
+  "response_bytes": 6600,
+  "response_sha256": "adefe6d24dc13a0e7b7dc85437b63900a8f1124ae143d7baaa5e9af3a54f4f63",
+  "result_count": 10,
+  "results": [
+    {
+      "description": "Microsoft h\u00e4lt immer ein Auge auf ungew\u00f6hnliche Anmeldeaktivit\u00e4ten, nur f\u00fcr den Fall, dass jemand anderes versucht, auf Ihr Konto zuzugreifen. Wenn Sie an einen neuen Ort reisen oder ein neues Ger\u00e4t verwenden, bitten wir Sie m\u00f6glicherweise, zu best\u00e4tigen, dass Sie es wirklich sind.",
+      "published_at": "CN, 23 thg 8 2026 08:18:00 GMT",
+      "title": "Anmelden bei Hotmail | Microsoft Support",
+      "url": "https://support.microsoft.com/de-de/accounts-billing/manage/how-to-sign-in-to-hotmail"
+    },
+    {
+      "description": "Explore the next feature update for Windows 11, with familiar servicing, testing, and rollout paths. &nbsp;",
+      "published_at": "CN, 23 thg 8 2026 04:22:00 GMT",
+      "title": "Get ready for Windows 11, version 26H2 - Windows IT Pro Blog",
+      "url": "https://techcommunity.microsoft.com/blog/Windows-ITPro-blog/get-ready-for-windows-11-version-26h2/4529367"
+    },
+    {
+      "description": "The capability applies to Microsoft 365 Copilot and agents built in Copilot Studio that are published to Microsoft 365 Copilot, using only Microsoft 365 data. This feature rolled out to public preview in June and will be generally available in July.",
+      "published_at": "CN, 23 thg 8 2026 23:27:00 GMT",
+      "title": "What\u2019s New in Microsoft 365 Copilot | June 2026",
+      "url": "https://techcommunity.microsoft.com/blog/Microsoft365CopilotBlog/what%E2%80%99s-new-in-microsoft-365-copilot--june-2026/4529572"
+    },
+    {
+      "description": "Outlook can alert you to a variety of actions with sound effects. You can control some of these sounds through the Outlook options pane, while other settings are controlled by Windows. New message notifications When you receive a new message in Outlook, you can receive alerts with sounds, a message pop-up notification, or simply a change in the Outlook icon in the status bar. To change these ...",
+      "published_at": "Th 2, 24 thg 8 2026 03:59:00 GMT",
+      "title": "Turn sound effects on or off in Outlook | Microsoft Support",
+      "url": "https://support.microsoft.com/en-us/outlook/turn-sound-effects-on-or-off-in-outlook"
+    },
+    {
+      "description": "We have released Security Updates for Exchange Server SE. Exchange Server 2019 and 2016 ESU updates only. &nbsp;",
+      "published_at": "Th 2, 24 thg 8 2026 00:03:00 GMT",
+      "title": "Released: June 2026 Exchange Server Security Updates | Microsoft ...",
+      "url": "https://techcommunity.microsoft.com/blog/exchange/released-june-2026-exchange-server-security-updates/4524491"
+    },
+    {
+      "description": "Important When you close your Microsoft account, your email and contacts are deleted from our servers and can't be recovered. If you use your Microsoft account with Xbox, Skype, OneDrive, or other Microsoft services, you'll no longer be able to access those services. You will also lose access to any saved BitLocker recovery keys.",
+      "published_at": "CN, 23 thg 8 2026 11:03:00 GMT",
+      "title": "Close your Outlook.com account | Microsoft Support",
+      "url": "https://support.microsoft.com/en-us/accounts-billing/manage/close-your-outlook-com-account"
+    },
+    {
+      "description": "BitLocker is a Windows security feature that protects your data by encrypting your drives. This encryption ensures that if someone tries to access a disk offline, they won\u2019t be able to read any of its content. BitLocker is particularly valuable if your device is lost or stolen, as it keeps your sensitive information secure. It\u2019s designed to be user-friendly and integrates seamlessly with ...",
+      "published_at": "CN, 23 thg 8 2026 13:04:00 GMT",
+      "title": "BitLocker overview | Microsoft Support",
+      "url": "https://support.microsoft.com/en-US/Windows/Security/Encryption/bitlocker-overview"
+    },
+    {
+      "description": "Training: In Microsoft Outlook, you can share your calendar with other people and open a shared calendar. Learn how in this online video.",
+      "published_at": "CN, 23 thg 8 2026 12:00:00 GMT",
+      "title": "Share your calendar in Outlook | Microsoft Support",
+      "url": "https://support.microsoft.com/en-us/outlook/training/share-your-calendar-in-outlook"
+    },
+    {
+      "description": "We wanted to provide an update on Exchange Online EWS deprecation. &nbsp;",
+      "published_at": "CN, 23 thg 8 2026 18:34:00 GMT",
+      "title": "Exchange Online EWS, Your Time is Almost Up | Microsoft Community Hub",
+      "url": "https://techcommunity.microsoft.com/blog/exchange/exchange-online-ews-your-time-is-almost-up/4492361"
+    },
+    {
+      "description": "How to request a refund for Microsoft Store apps on a Windows PC Digital goods like apps, games, add-on content, subscriptions, movies, TV shows, and books aren't refundable unless the offer or applicable law states that you're eligible for a refund.",
+      "published_at": "CN, 23 thg 8 2026 08:11:00 GMT",
+      "title": "Get a refund for apps and games purchased from Microsoft Store",
+      "url": "https://support.microsoft.com/en-us/accounts-billing/subscriptions/get-a-refund-for-apps-and-games-purchased-from-microsoft-store"
+    }
+  ],
+  "route": "WEB_SEARCH_DISCOVERY",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

@@ -1,0 +1,18 @@
+{
+ "matched_events": 30,
+ "paths_changed": 4,
+ "B0_matched": {
+  "km_rec_100": 0.8999999999999999,
+  "mrl_full_median": -0.18129739958629604,
+  "rmst100": NaN,
+  "relapse_n": 6,
+  "relapse_den": 25
+ },
+ "B5_matched": {
+  "km_rec_100": 0.9333333333333333,
+  "mrl_full_median": -0.21120346727402578,
+  "rmst100": NaN,
+  "relapse_n": 7,
+  "relapse_den": 26
+ }
+}

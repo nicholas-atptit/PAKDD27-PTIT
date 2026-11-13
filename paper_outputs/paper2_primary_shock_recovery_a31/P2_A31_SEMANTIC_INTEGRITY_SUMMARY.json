@@ -1,0 +1,77 @@
+{
+  "a2_integrity": {
+    "files_checked": 92,
+    "manifest_sha256": "98068b768c7c0e93b9dee87a482b8d9def0c175e811a9bed1c911e6b7e1b4843",
+    "protocol_sha256": "3545365d94fb685b1e4edc4e79e14edbc7f8c2e3be348d1c10d2fe7369147099",
+    "sha256s_path": "paper_outputs/paper2_primary_shock_recovery/SHA256SUMS.txt",
+    "status": "PASS"
+  },
+  "a31_full_document_evidentially_usable_n": 0,
+  "a3_document_retrieval_complete_n": 16124,
+  "a3_integrity": {
+    "artifacts_checked": 45,
+    "failures": [],
+    "manifest_sha256": "5ab65dd4a215eb6c821deba85a40811576fcc2ea8e17abdbf3db2ede0cf1ac1d",
+    "status": "PASS"
+  },
+  "contains_recovery_outcomes": false,
+  "document_text_available_n": 0,
+  "final_new_vietnam_primary_shock_n": 0,
+  "final_semantic_distribution": {
+    "NOT_ASSESSABLE": 16143
+  },
+  "joint_80_gap": 254,
+  "language_distribution": {
+    "vi": 16143
+  },
+  "multiclass_control_n": 75,
+  "multiclass_output_classes": [
+    "NOT_ASSESSABLE",
+    "ROUTINE_EVENT",
+    "SECONDARY_EVENT"
+  ],
+  "multiclass_technical_path_pass": true,
+  "not_assessable_reason": {
+    "SEMANTIC_INGESTION_DEFECT_SUSPECTED": true,
+    "dominant_reason": "LANGUAGE_OR_ENCODING_FAILURE",
+    "dominant_reason_n": 16143,
+    "dominant_reason_share": 1.0,
+    "mutually_exclusive": true,
+    "nearly_all_threshold": 0.9,
+    "population_n": 16143,
+    "reason_count_sum": 16143,
+    "schema": "P2_A31_NOT_ASSESSABLE_REASON_SUMMARY_1.0",
+    "technical_reason_n": 16143,
+    "technical_reason_share": 1.0
+  },
+  "overall_only_80_gap": 196,
+  "population_n": 16143,
+  "population_unique_record_ids": 16143,
+  "primary_positive_control": {
+    "classifier_invoked_n": 80,
+    "control_evidence_surface": "FROZEN_V7_TITLE_AND_CATEGORY_METADATA_ONLY",
+    "failure_reason": "",
+    "known_primary_n": 80,
+    "legacy_full_document_available_n": 0,
+    "primary_rediscovered_n": 80,
+    "rediscovery_rate": 1.0,
+    "requirement_discrepancy": "NO_LEGACY_FULL_DOCUMENT_CONTROLS_AVAILABLE",
+    "sample_rule": "ALL_FROZEN_V7_ID_MY_TH_CANONICAL_PRIMARY",
+    "semantic_input_constructed_n": 80,
+    "semantic_rule_version": "FROZEN_V7_UNCHANGED"
+  },
+  "schema": "P2_A31_SEMANTIC_INTEGRITY_SUMMARY_1.0",
+  "schema_parity_failed_fields": [
+    "event metadata",
+    "semantic language support"
+  ],
+  "schema_parity_pass": false,
+  "semantic_adapter_integrity": "FAIL",
+  "semantic_adapter_integrity_reason": "ORIGINAL_SCHEMA_HANDOFF_DEFECT_REPAIRED_BUT_VIETNAMESE_LANGUAGE_AND_FULL_DOCUMENT_TEXT_REMAIN_UNSUPPORTED_BY_FROZEN_V7",
+  "technical_repair_required": true,
+  "technical_repair_rows_changed": 0,
+  "vietnam_census": "338/372",
+  "vietnam_remaining_unresolved_n": 34,
+  "vn_zero_interpretation": "NOT_INTERPRETABLE_AS_GENUINE_VIETNAM_SEMANTIC_ABSENCE;ONLY_AN_ENGLISH_LEXICAL_FROZEN_RULE_OUTPUT_ON_VIETNAMESE_METADATA",
+  "vn_zero_technically_interpretable": false
+}

@@ -1,0 +1,10 @@
+{
+  "frozen_at_utc": "2026-08-25T00:00:00+00:00",
+  "input": "SEMANTIC_HUMAN_REVIEW_BLINDED_V9.csv",
+  "other_reviewer_output_read": false,
+  "output_sha256": "bc3a4db5f4dd2d640d91172e61dfe3334c44c216b5f7db16e93dbbf85640c8a1",
+  "price_or_return_inputs": 0,
+  "records": 600,
+  "reviewer": "MODEL_REVIEW_A",
+  "reviewer_type": "MODEL_ASSISTED"
+}

@@ -1,0 +1,30 @@
+{
+ "B0_ORIGINAL_FROZEN": {
+  "reps": 2000,
+  "seed": 20261101,
+  "horizon": 100,
+  "rec_ci": [
+   0.8339192036463707,
+   1.0
+  ],
+  "rec_draws_not_identified": 209,
+  "mrl_median_ci": [
+   -0.22291450328833506,
+   -0.036179482704289424
+  ]
+ },
+ "B5_INTEGRATED_CORRECTED": {
+  "reps": 2000,
+  "seed": 20261101,
+  "horizon": 60,
+  "rec_ci": [
+   0.8333333333333333,
+   1.0
+  ],
+  "rec_draws_not_identified": 0,
+  "mrl_median_ci": [
+   -0.24525491061575816,
+   -0.13592338822430422
+  ]
+ }
+}

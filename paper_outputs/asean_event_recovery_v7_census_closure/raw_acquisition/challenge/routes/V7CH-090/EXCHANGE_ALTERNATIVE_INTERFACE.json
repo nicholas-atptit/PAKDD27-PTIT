@@ -1,0 +1,80 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:45:31.508707+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-090",
+  "final_url": "https://www.bing.com/search?format=rss&q=site%3Ahsx.vn+%22VHM%22+2026+company+announcement",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "site:hsx.vn \"VHM\" 2026 company announcement",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-090/EXCHANGE_ALTERNATIVE_INTERFACE.xml",
+  "response_bytes": 6094,
+  "response_sha256": "5b7ab62c13d1ef134d4df7a82755408af8b1d217121ca4ef647691d698856051",
+  "result_count": 10,
+  "results": [
+    {
+      "description": "When you want to share files with a different team of people, or even give other teams ownership, you can move (or copy) files between OneDrive for work or school and a Microsoft SharePoint site.",
+      "published_at": "Th 7, 22 thg 8 2026 09:09:00 GMT",
+      "title": "Move files and folders between OneDrive and SharePoint",
+      "url": "https://support.microsoft.com/en-US/onedrive/move-files-and-folders-between-onedrive-and-sharepoint"
+    },
+    {
+      "description": "Learn how to copy files from OneDrive to Business to a SharePoint site, some of the limitations of the feature, and how an admin can make sure users see the feature.",
+      "published_at": "CN, 23 thg 8 2026 15:35:00 GMT",
+      "title": "Copy files and folders between OneDrive and SharePoint sites",
+      "url": "https://support.microsoft.com/en-US/onedrive/copy-files-and-folders-between-onedrive-and-sharepoint-sites"
+    },
+    {
+      "description": "There is an option for moving files from OneDrive while maintaining the existing shared link, and notifying the sharing recipient of the new location. More information on this article :",
+      "published_at": "Th 6, 21 thg 8 2026 23:30:00 GMT",
+      "title": "Moving files from onedrive to sharepoint without breaking links ...",
+      "url": "https://techcommunity.microsoft.com/discussions/sharepoint_general/moving-files-from-onedrive-to-sharepoint-without-breaking-links/3567789"
+    },
+    {
+      "description": "Since the shared link was pointing to your OneDrive site, but after the move, its sharing link is pointing to a SharePoint site. Therefore, the original shared link will be broken and won't work.",
+      "published_at": "Th 6, 21 thg 8 2026 08:56:00 GMT",
+      "title": "Moving files from personal OneDrive folder to a SharePoint library ...",
+      "url": "https://learn.microsoft.com/en-us/answers/questions/5334952/moving-files-from-personal-onedrive-folder-to-a-sh"
+    },
+    {
+      "description": "Three methods to move files from OneDrive to SharePoint, including the built-in Move to feature, SharePoint Migration Tool, and CloudsLinker cloud transfer.",
+      "published_at": "Th 5, 20 thg 8 2026 10:23:00 GMT",
+      "title": "Transfer Files from OneDrive to SharePoint for Centralized Team ...",
+      "url": "https://www.cloudslinker.com/guides/transfer-files-from-onedrive-to-sharepoint/"
+    },
+    {
+      "description": "This article covers the different options when moving or copying files between SharePoint and OneDrive. Relocating data between sites (OneDrive or SharePoint) can be accomplished using either the Move or the Copy command within the Microsoft Tools or Sync using the OneDrive Client.",
+      "published_at": "Th 6, 21 thg 8 2026 07:09:00 GMT",
+      "title": "Best Practices: Moving Documents and Folders from OneDrive to SharePoint",
+      "url": "https://services.northwestern.edu/TDClient/30/Portal/KB/PrintArticle?ID=2053"
+    },
+    {
+      "description": "Learn how to move files between SharePoint sites and site collections in SharePoint Online \u2014 built-in methods and bulk options. Step-by-step with screenshots.",
+      "published_at": "Th 7, 22 thg 8 2026 01:38:00 GMT",
+      "title": "How to Move Files Between SharePoint Sites (2026 Guide)",
+      "url": "https://www.virtosoftware.com/pm/move-files-between-sharepoint-sites/"
+    },
+    {
+      "description": "Reorganizing content between different SharePoint sites. Important: Always use the SharePoint/OneDrive web interface \"Move to\" and \"Copy to\" functions described in this article.",
+      "published_at": "Th 2, 10 thg 8 2026 02:36:00 GMT",
+      "title": "M365: Moving or Copying Files in SharePoint and OneDrive",
+      "url": "https://td.usnh.edu/TDClient/60/Portal/KB/Article/5225/M365-Moving-or-Copying-Files-in-SharePoint-and-OneDrive"
+    },
+    {
+      "description": "Relocating data between sites (OneDrive or SharePoint) can be accomplished using either the Move or the Copy command within the Microsoft Tools or Sync using the OneDrive Client.",
+      "published_at": "Th 7, 01 thg 8 2026 13:45:00 GMT",
+      "title": "Article - Best Practices: Moving Docu... - Northwestern University",
+      "url": "https://services.northwestern.edu/TDClient/30/Portal/KB/Article/2053/Best-Practices-Moving-Documents-and-Folders-from-OneDrive-to-SharePoint"
+    },
+    {
+      "description": "I am planning to migrate all team documents from OneDrive for Business to SharePoint Online. Some users in my company hold work-related files that they shared with others and that's the way entire teams are collaborating on them.",
+      "published_at": "Th 3, 28 thg 7 2026 02:15:00 GMT",
+      "title": "Files migration from OneDrive to SharePoint | Microsoft Community Hub",
+      "url": "https://techcommunity.microsoft.com/discussions/sharepoint_general/files-migration-from-onedrive-to-sharepoint/3301415"
+    }
+  ],
+  "route": "EXCHANGE_ALTERNATIVE_INTERFACE",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

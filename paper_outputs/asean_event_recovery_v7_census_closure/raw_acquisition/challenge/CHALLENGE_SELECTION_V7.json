@@ -1,0 +1,29 @@
+{
+  "canonical_registry_used_as_search_seed": false,
+  "density_counts": {
+    "HIGH": 61,
+    "LOW": 39
+  },
+  "frozen_before_challenge_acquisition": true,
+  "market_counts": {
+    "Indonesia": 25,
+    "Malaysia": 25,
+    "Thailand": 25,
+    "Vietnam": 25
+  },
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_SELECTION_1.0",
+  "selected_cells": 100,
+  "selection_seed": 20260824,
+  "status_counts": {
+    "COMPLETE_NO_EVENT": 6,
+    "COMPLETE_WITH_EVENTS": 94
+  },
+  "year_counts": {
+    "2021": 4,
+    "2022": 9,
+    "2023": 9,
+    "2024": 18,
+    "2025": 31,
+    "2026": 29
+  }
+}

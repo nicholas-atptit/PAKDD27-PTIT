@@ -1,0 +1,3 @@
+# Paper 2 census selection diagnostic report
+
+Because the minimum census gate is 80% rather than 100%, terminal versus unresolved cells are compared on PRE-OUTCOME characteristics only: market/year composition, disclosure-density proxies (with explicit missingness caveats: zeros reflect failed access, not empty windows), source-route availability, price-data availability, and issuer/security representation. See P2_CENSUS_SELECTION_DIAGNOSTIC.csv. Post-event returns are absent by construction and by test assertion. Selection into terminal status is non-random; unresolved cells are therefore never used as controls, zeros, or placebo windows.

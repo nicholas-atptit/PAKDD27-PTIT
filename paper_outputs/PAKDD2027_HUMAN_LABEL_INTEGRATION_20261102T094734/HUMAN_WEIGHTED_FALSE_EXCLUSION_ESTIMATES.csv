@@ -1,0 +1,4 @@
+﻿estimand,HT_scenario_total,variance_fpc_observed,SE_observed,normal95_lo,normal95_hi,simultaneous_hypergeom95_lo,simultaneous_hypergeom95_hi,sample_n,population_N,sample_hits,status,variance_warning
+REVIEWER_LITERAL_YES,16.616666666666667,151.73027777777776,12.317884468437661,0.0,40.759276590529126,2,10161,176,25550,2,SCENARIO_NOT_FINAL_TRUTH_POINT_ESTIMATE,Zero-hit plug-in variance is zero; use simultaneous finite-population interval for uncertainty
+SUPPORTED_YES_LOWER_COMPLETION,0.0,0.0,0.0,0.0,0.0,0,10134,176,25550,0,SCENARIO_NOT_FINAL_TRUTH_POINT_ESTIMATE,Zero-hit plug-in variance is zero; use simultaneous finite-population interval for uncertainty
+POSSIBLE_YES_UPPER_COMPLETION,6380.966666666667,389200.2883918129,623.8591895546725,5158.225123715196,7603.708209618138,3421,14661,176,25550,85,SCENARIO_NOT_FINAL_TRUTH_POINT_ESTIMATE,Zero-hit plug-in variance is zero; use simultaneous finite-population interval for uncertainty

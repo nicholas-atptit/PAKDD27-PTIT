@@ -1,0 +1,62 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:45:11.788113+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-052",
+  "final_url": "https://www.bing.com/search?format=rss&q=site%3Asec.or.th+%22%22+OR+%22CCET%22+2022",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "site:sec.or.th \"\" OR \"CCET\" 2022",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-052/REGULATOR_ARCHIVE.xml",
+  "response_bytes": 4418,
+  "response_sha256": "73483348ca9831dd043e6060c2be777bb84df8cc88cd5b27ef6ad62edc741b3c",
+  "result_count": 7,
+  "results": [
+    {
+      "description": "1.2. Short title and extent. This Code shall be called the Haryana Building Code, 2017. This shall be applicable to entire State of Haryana with effect from 06 January 2017.",
+      "published_at": "Th 7, 22 thg 8 2026 22:10:00 GMT",
+      "title": "THE HARYANA BUILDING CODE, 2017- Alongwith amendments upto 25.05",
+      "url": "https://tcpharyana.gov.in/Haryana%20Building%20Code/Haryana%20Building%20Code-2017%20with%20amendments%20upto%2025.05.2023%20(1).pdf"
+    },
+    {
+      "description": "Haryana Building Code, 2016 was made applicable to entire State of Haryana from 30.06.2016. Thereafter, considering and examining several representations/ suggestions received on the Code the Code has been revised as the Haryana Building",
+      "published_at": "CN, 23 thg 8 2026 03:39:00 GMT",
+      "title": "2. Haryana Building Code-2017 with amendments upto 05",
+      "url": "https://tcpharyana.gov.in/Haryana%20Building%20Code/Haryana%20Building%20Code-2017%20with%20amendments%20upto%2005.06.2026.pdf"
+    },
+    {
+      "description": "Amendment in Haryana Building Code-2017 (Chapter-2 & form BR-I) and Chapter-8.1.",
+      "published_at": "CN, 23 thg 8 2026 21:26:00 GMT",
+      "title": "Haryana Building Code 2017 - HSIIDC",
+      "url": "https://www.hsiidc.org.in/acts-rules-and-policies/rules-building-codes-haryana-building-code-2017"
+    },
+    {
+      "description": "were then repealed by the Government and the Haryana Building Code, 2016 was made applicable to entire State of Haryana from 30.06.2016. Thereafter, considering and examining several representations/ suggestions received on the Code the Code has been revised as the Haryana Building Code, 2017.",
+      "published_at": "Th 7, 15 thg 8 2026 19:55:00 GMT",
+      "title": "The Haryana Building Code, 2017 - staging.investharyana.in",
+      "url": "https://staging.investharyana.in/content/pdfs/The-Haryana-Building-Code-2017.pdf"
+    },
+    {
+      "description": "THE HARYANA BUILDING CODE, 2017 HARYANA GOVERNMENT Preface Whereas the Government of Haryana observed that the different Development Agencies, Authorities/ Departments were implementing Building Rules as per their present Statute/ Rules",
+      "published_at": "Th 7, 22 thg 8 2026 03:12:00 GMT",
+      "title": "Microsoft Word - The Haryana Building Code, 2017",
+      "url": "https://investharyana.in/content/pdfs/The-Haryana-Building-Code-2017.pdf"
+    },
+    {
+      "description": "Search \u0939\u0930\u093f\u092f\u093e\u0923\u093e Government of Haryana \u0917\u0941\u0923\u0935\u0924\u094d\u0924\u093e \u0906\u0936\u094d\u0935\u093e\u0938\u0928 \u092a\u094d\u0930\u093e\u0927\u093f\u0915\u0930\u0923, \u0939\u0930\u093f\u092f\u093e\u0923\u093e Quality Assurance Authority, Government of Haryana Home About Us Directory Activities Act/Rules Tenders/Notices Resources",
+      "published_at": "CN, 23 thg 8 2026 05:05:00 GMT",
+      "title": "Haryana Building Code | Quality Assurance Authority, Haryana ...",
+      "url": "https://qaa.finhry.gov.in/haryana-building-code/"
+    },
+    {
+      "description": "Haryana Building Code Official Building Code 2017 and latest departmental amendments. Read Code policy",
+      "published_at": "CN, 23 thg 8 2026 22:16:00 GMT",
+      "title": "Home - OBPAS Haryana",
+      "url": "https://obpas.ulbharyana.gov.in/"
+    }
+  ],
+  "route": "REGULATOR_ARCHIVE",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

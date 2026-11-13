@@ -1,0 +1,162 @@
+policy_id: ASEAN_EVENT_EVIDENCE_POLICY_V3
+version: 3.0.0
+locked_at_utc: "2026-08-24T00:00:00+00:00"
+scope_start: "2021-01-01"
+scope_end: "2026-07-01"
+core_invariant: "292 is the strict POINT_IN_TIME security count; event counts must be evidence-discovered"
+
+evidence_classes:
+  AUTHORITATIVE_PRIMARY:
+    description: Contemporaneous disclosure issued through an exchange, regulator, issuer, court, or other directly authoritative channel.
+    strict_validation_sufficient_alone: true
+    independence_required: false
+  INDEPENDENT_CORROBORATED:
+    description: At least two reputable contemporaneous secondary records with genuinely different publication origins.
+    strict_validation_sufficient_alone: false
+    minimum_independent_origin_groups: 2
+  SINGLE_SECONDARY:
+    description: One reputable independently timestamped secondary record.
+    strict_validation_sufficient_alone: false
+  DISCOVERY_ONLY:
+    description: Weak, ambiguous, inaccessible, same-origin-only, snippet-only, or otherwise unverified discovery evidence.
+    strict_validation_sufficient_alone: false
+
+v3_validation_statuses:
+  - VALIDATED_AUTHORITATIVE_PRIMARY
+  - VALIDATED_INDEPENDENT_CORROBORATION
+  - SUPPORTED_SINGLE_SECONDARY
+  - DISCOVERY_ONLY
+  - QUARANTINED
+  - REJECTED
+strict_validated_statuses:
+  - VALIDATED_AUTHORITATIVE_PRIMARY
+  - VALIDATED_INDEPENDENT_CORROBORATION
+
+authoritative_primary_requirements:
+  official_source_registry_match: true
+  source_identifier_required: true
+  deterministic_security_mapping: true
+  minimum_entity_confidence: 0.95
+  admissible_timestamp_precisions: [SECOND, MINUTE, DATE_ONLY]
+  date_only_effective_session_rule: NEXT_VALID_SESSION_STRICTLY_AFTER_STATED_DATE
+  unknown_timestamp_allowed: false
+  admissible_event_category_required: true
+  event_semantics_required: true
+  cluster_assignment_required: true
+  price_information_prohibited: true
+
+independent_corroboration_requirements:
+  minimum_reputable_records: 2
+  minimum_independence_groups: 2
+  same_wire_origin_counts_once: true
+  issuer_release_republication_counts_once: true
+  timestamp_required: true
+  entity_resolution_required: true
+  cluster_assignment_required: true
+
+v12_preservation:
+  original_validation_status_immutable: true
+  original_event_ids_immutable: true
+  original_article_ids_immutable: true
+  inherited_default_quarantine_reason: V1_0_DEFAULT_NO_RECORD_LEVEL_EVENT_ADJUDICATION
+  v12_phase_gate_failure: HISTORICAL_COVERAGE_NOT_READY
+  v12_market_observability: "1/5"
+  v3_adjudication_is_additive: true
+
+quarantine_reason_taxonomy:
+  - ENTITY_AMBIGUITY
+  - TIMESTAMP_INSUFFICIENT
+  - TIMESTAMP_UNVERIFIED
+  - SOURCE_INDEPENDENCE_FAILURE
+  - SAME_ORIGIN
+  - INSUFFICIENT_MATERIALITY_EVIDENCE
+  - EVENT_SEMANTICS_AMBIGUOUS
+  - DUPLICATE_ARTICLE
+  - EVENT_UPDATE_NOT_NEW_EVENT
+  - EVENT_CLUSTER_AMBIGUITY
+  - NO_AUTHORITATIVE_SOURCE
+  - SOURCE_UNAVAILABLE
+  - OUTSIDE_PIT_SCOPE
+  - NON_EVENT_CONTENT
+  - OTHER
+
+event_semantics:
+  minimum_normalized_headline_characters: 12
+  generic_headline_patterns:
+    - "^material information/?transactions?([ -]+[a-z0-9-]+)?$"
+    - "^company announcement$"
+    - "^other(s)?$"
+    - "^press release$"
+    - "^announcement$"
+    - "^disclosure$"
+  update_markers:
+    - update
+    - progress
+    - correction
+    - corrected
+    - revised
+    - amendment
+    - additional information
+    - clarification
+  duplicate_rule: SAME_CONTENT_HASH_WITHIN_CLUSTER
+
+event_sign:
+  default: NOT_ASSESSABLE
+  price_derived_sign_prohibited: true
+
+materiality:
+  price_derived_materiality_prohibited: true
+  states: [MATERIAL, POTENTIALLY_MATERIAL, ROUTINE, NOT_ASSESSABLE]
+  explicit_material_terms: [material information, material fact, material transaction, material litigation, default, insolvency]
+  routine_terms:
+    - annual general meeting
+    - annual ordinary meeting
+    - notice of meeting
+    - audit committee
+    - shareholding of directors
+    - analyst briefing
+    - investor briefing
+    - monthly report
+
+recovery_admissibility:
+  separate_from_event_validation: true
+  exclude_materiality: [ROUTINE, NOT_ASSESSABLE]
+  exclude_categories: [DIVIDEND_DISTRIBUTION]
+  exclude_generic_semantics: true
+  no_recovery_execution_in_v3: true
+
+pilot:
+  universe: FROZEN_V1_2_50_SECURITY_PILOT
+  expected_markets: 5
+  expected_securities_per_market: 10
+  target_strict_validated_events_min: 100
+  target_strict_validated_events_high: 150
+  minimum_entity_valid_rate: 0.95
+  minimum_timestamp_valid_rate: 0.95
+  minimum_cluster_precision_if_reviewed: 0.95
+  full_2021_plus_archive_coverage_required_for_true: true
+  pass_with_warnings_allowed_for_incomplete_archives: true
+
+registry_gate:
+  strict_pit_security_count: 292
+  full_universe_search_required: true
+  five_market_coverage_required: true
+  zero_future_leakage_required: true
+  deterministic_ids_required: true
+  no_one_security_one_event_constraint: true
+
+price_gate:
+  duplicate_keys_required: 0
+  adjustment_semantics_must_be_known: true
+  all_large_jumps_resolved_or_excluded: true
+  official_or_documented_action_ledger_required: true
+  raw_prices_never_overwritten: true
+  safe_panel_optional_when_gate_false: true
+
+restart_gate:
+  rule: EVENT_REGISTRY_READY_TRUE_AND_RECOVERY_PRICE_LAYER_READY_TRUE
+
+copyright:
+  store_article_bodies: false
+  retained_fields: [headline, timestamp, url_or_identifier, publisher, metadata_hash]
+

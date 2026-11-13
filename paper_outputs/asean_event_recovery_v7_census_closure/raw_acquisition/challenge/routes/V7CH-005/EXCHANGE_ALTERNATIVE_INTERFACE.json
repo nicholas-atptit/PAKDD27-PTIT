@@ -1,0 +1,38 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:44:49.560581+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-005",
+  "final_url": "https://www.bing.com/search?format=rss&q=site%3Aidx.co.id+%22TKIM%22+2024+company+announcement",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "site:idx.co.id \"TKIM\" 2024 company announcement",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-005/EXCHANGE_ALTERNATIVE_INTERFACE.xml",
+  "response_bytes": 2143,
+  "response_sha256": "20f924dd60a8ba6a2374349869a1af3e2acf05c79d9f3febcc59315c19904e48",
+  "result_count": 3,
+  "results": [
+    {
+      "description": "A practical guide to thriving as an independent professional in the modern market. Learn how to position your services, win better clients, and protect your time and income.",
+      "published_at": "Th 2, 20 thg 7 2026 01:56:00 GMT",
+      "title": "Freelancing Success in the Gig Economy | .Consulting - lodgic.org",
+      "url": "https://www.lodgic.org/about-us"
+    },
+    {
+      "description": "lodgic.org",
+      "published_at": "Th 4, 12 thg 8 2026 13:39:00 GMT",
+      "title": "lodgic.org",
+      "url": "https://lodgic.org/lander"
+    },
+    {
+      "description": "www.lodgic.org",
+      "published_at": "Th 6, 01 thg 5 2026 12:49:00 GMT",
+      "title": "www.lodgic.org",
+      "url": "https://www.lodgic.org/our-purpose?hsCtaTracking=5fd3d9a4-ed20-45ad-9555-54d8e8eec060%7Cc6974517-eb93-4c5f-8650-8630fcb688a7"
+    }
+  ],
+  "route": "EXCHANGE_ALTERNATIVE_INTERFACE",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

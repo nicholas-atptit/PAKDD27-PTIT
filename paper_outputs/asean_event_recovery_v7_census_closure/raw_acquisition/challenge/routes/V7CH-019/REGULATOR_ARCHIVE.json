@@ -1,0 +1,80 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:44:57.883575+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-019",
+  "final_url": "https://www.bing.com/search?format=rss&q=site%3Aojk.go.id+%22Waskita+Karya+%28Persero%29+Tbk.%22+OR+%22WSKT%22+2026",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "site:ojk.go.id \"Waskita Karya (Persero) Tbk.\" OR \"WSKT\" 2026",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-019/REGULATOR_ARCHIVE.xml",
+  "response_bytes": 6290,
+  "response_sha256": "48edd407409e2cab6972f323e4252a769b7aa8dd9a1353322951416e4c32f669",
+  "result_count": 10,
+  "results": [
+    {
+      "description": "The Oracle NetSuite Certified Associate certification is designed for individuals looking to establish a strong foundation in NetSuite. Best of all, all NetSuite Pass holders now get free access to Associate-level certification exams - the perfect way to start your certification journey.",
+      "published_at": "CN, 23 thg 8 2026 01:23:00 GMT",
+      "title": "NetSuite Certification Resource Center",
+      "url": "https://www.netsuite.com/portal/services/training/suite-training/netsuite-certification/resource-center.shtml"
+    },
+    {
+      "description": "Associate-level certification exams are free to all NetSuite Pass holders, making it easier than ever to build foundational NetSuite skills and validate your expertise. The Oracle NetSuite Certification Program is designed to grow people and strengthen businesses.",
+      "published_at": "CN, 23 thg 8 2026 14:59:00 GMT",
+      "title": "NetSuite Certification",
+      "url": "https://www.netsuite.com/portal/services/training/suite-training/netsuite-certification.shtml"
+    },
+    {
+      "description": "Educators and students can work with NetSuite anytime, anywhere, across several devices using just a web browser, making it easy to incorporate advanced tools into any business program. Review the Oracle Academy NetSuite Program eligibility requirements here.",
+      "published_at": "Th 6, 21 thg 8 2026 17:03:00 GMT",
+      "title": "Oracle NetSuite - Oracle Academy",
+      "url": "https://academy.oracle.com/en/solutions-cloud-netsuite.html"
+    },
+    {
+      "description": "From expert-led training to user adoption solutions to certification opportunities, NetSuite Education Services provides all of the resources you need. NetSuite training courses for every user at every level Your NetSuite user base is diverse. What one team or individual requires education for can differ widely across other areas of your ...",
+      "published_at": "Th 6, 21 thg 8 2026 05:00:00 GMT",
+      "title": "NetSuite Applications Suite - Training Resources - Oracle Help Center",
+      "url": "https://docs.oracle.com/en/cloud/saas/netsuite/ns-online-help/preface_3710623483.html"
+    },
+    {
+      "description": "Oracle has rolled out the NetSuite \ud835\uddd6\ud835\uddf2\ud835\uddff\ud835\ude01\ud835\uddf6\ud835\uddf3\ud835\uddf6\ud835\uddf0\ud835\uddee\ud835\ude01\ud835\uddf6\ud835\uddfc\ud835\uddfb \ud835\udddf\ud835\uddee\ud835\ude02\ud835\uddfb\ud835\uddf0\ud835\uddf5 \ud835\udde3\ud835\uddff\ud835\uddfc\ud835\uddfa\ud835\uddfc\ud835\ude01\ud835\uddf6\ud835\uddfc\ud835\uddfb 2025, and it\u2019s a golden chance to elevate your expertise. Through December 31, 2025,...",
+      "published_at": "Th 7, 08 thg 11 2025 16:30:00 GMT",
+      "title": "Free NetSuite Certifications from Oracle: Earn Specialist and ...",
+      "url": "https://www.linkedin.com/posts/suite-solutions-group_netsuite-certification-suitesolutiongroup-activity-7391243320305397760-oz6n"
+    },
+    {
+      "description": "Oracle MyLearn \u2014 your personalized learning experience. Build new skills with Oracle Cloud training courses and advance your career with an Oracle Certification.",
+      "published_at": "CN, 23 thg 8 2026 21:04:00 GMT",
+      "title": "Oracle MyLearn",
+      "url": "https://mylearn.oracle.com/netsuite/home"
+    },
+    {
+      "description": "In an unexpected yet game-changing move, Oracle NetSuite has launched a global promotion offering FREE certifications to learners around the world. No fees, no promo codes, no hidden conditions.",
+      "published_at": "Th 2, 01 thg 12 2025 04:00:00 GMT",
+      "title": "FREE Global Oracle NetSuite Certifications \u2014 One of the ... - LinkedIn",
+      "url": "https://www.linkedin.com/pulse/free-global-oracle-netsuite-certifications-one-biggest-gourav-yadav-uunac"
+    },
+    {
+      "description": "Get started for free with the NetSuite Administrator [TEST] learning path. The NetSuite Administrator Learning Path enables participants to perform the day-to-day tasks of managing the application to meet the company's needs.",
+      "published_at": "Th 4, 19 thg 8 2026 04:34:00 GMT",
+      "title": "NetSuite Administrator [TEST] | Learn Oracle for Free | NetSuite LCS ...",
+      "url": "https://learn.oracle.com/ols/learning-path/netsuite-administrator-test/58125/58127"
+    },
+    {
+      "description": "Build essential Oracle and AI skills with free training and certifications across Oracle Cloud Infrastructure, Oracle Fusion Cloud Applications, and AI. Provide your teams with unlimited access to role-based training, hands-on labs, and professional certifications across the Oracle ecosystem.",
+      "published_at": "CN, 23 thg 8 2026 08:18:00 GMT",
+      "title": "Oracle Certification",
+      "url": "https://www.oracle.com/education/certification/"
+    },
+    {
+      "description": "Oracle NetSuite is the world\u2019s leading cloud-based business management software as a service (SaaS) solution, and is free to qualified Oracle Academy Institutional members.",
+      "published_at": "Th 7, 08 thg 8 2026 01:48:00 GMT",
+      "title": "Oracle Academy NetSuite Eligibility Requirements",
+      "url": "https://academy.oracle.com/pages/Oracle_Academy_NetSuite_Eligibility_Requirements.pdf"
+    }
+  ],
+  "route": "REGULATOR_ARCHIVE",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

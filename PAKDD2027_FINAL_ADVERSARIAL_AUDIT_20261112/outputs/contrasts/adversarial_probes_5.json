@@ -1,0 +1,165 @@
+{
+  "H4_mapi_timing_knife_edge": {
+    "root_event_timestamp": "2026-05-08T15:45:22+07:00",
+    "timing_precision": "SECOND",
+    "market_cutoff_local": "16:00 Asia/Jakarta",
+    "margin_before_cutoff": "14 minutes 38 seconds",
+    "effective_session": "2026-05-08",
+    "if_timestamp_were_after_16_00_effective_session": "2026-05-11",
+    "if_timestamp_were_after_16_00_reference": "close of 2026-05-08 = 1445.427612 (the B0 anchor)",
+    "outcome_if_after_cutoff": "the MAPI contrast would be exactly 0.000000 pp, not +12.525035 pp",
+    "closes": {
+      "d_2026_05_07": 1286.4803466796875,
+      "d_2026_05_08": 1445.4276123046875,
+      "d_2026_05_11": 1495.0987548828125
+    },
+    "session_return_2026_05_08": 0.12355203562590855,
+    "entire_delta_is_this_one_session": true,
+    "fragility": "a 14-minute-38-second margin in a third-party metadata timestamp decides a +12.53 pp reported effect. Nothing in the release quantifies or stress-tests that margin; the manuscript states the result as 'a pure reference effect' without noting that its sign and size are set by which side of 16:00 the timestamp falls."
+  },
+  "H4b_mapi_alternative_anchor": {
+    "final_arm_dates_n": 15,
+    "final_mrl_at_new_anchor_pct": 13.899613,
+    "final_mrl_at_old_anchor_pct": 1.374578,
+    "naive_delta_pp": 0.0,
+    "note": "scoring the final arm at the old anchor gives a delta of exactly 0.0 pp against the B0 arm, because B0's 14 dates are a subset of the final arm's 15 and the joint minimum is 2026-05-13 in both. So the entire MAPI delta is the anchor swap and nothing else - which does make it a clean isolated contrast, but only because of nesting, not because 'identical calendars' is in general a re-anchoring design."
+  },
+  "H5_intp_timing_precision": {
+    "final_root_timestamp": "2026-05-21T00:00:00+07:00",
+    "final_root_precision": "DATE_ONLY",
+    "b0_root_timestamp": "2026-04-14T22:40:32+07:00",
+    "b0_root_precision": "SECOND",
+    "b0_effective_session": "2026-04-15",
+    "final_effective_session": "2026-05-22",
+    "rule": "effective_session(d) = d if precision is exact AND d is a session AND time <= cutoff, else the first session strictly after d",
+    "consequence": "the +3-day root shift in the manuscript ('3 days earlier' for MAPI) and the +1-session shift here are both products of the timestamp-precision rule rather than of evidence that the disclosure reached the market on a different day",
+    "intp_shift_is_forced_by_DATE_ONLY": true
+  },
+  "H6_manuscript_arithmetic": {
+    "n_pairs": 18,
+    "n_unchanged": 14,
+    "n_changed": 4,
+    "mean_paired_delta_pp": -2.635648,
+    "median_paired_delta_pp": 0.0,
+    "manuscript_states": "mean -2.6356 pp, median 0, bootstrap [-9.15, 2.72], 14 clusters",
+    "mean_matches_manuscript": true,
+    "n_security_clusters": 14,
+    "boundary_pairs_defined": 17,
+    "manuscript_states_boundary": "averages -3.18 pp over the 17 pairs where it is defined, all from BTS",
+    "boundary_mean_pp": -3.180411,
+    "boundary_zero_share": 0.941176,
+    "common_support_EQUAL_VALID_CLOCK_PREFIX": {
+      "supported_pairs": 18,
+      "mean_delta_pp": 0.795651,
+      "median_delta_pp": 0.0,
+      "median_n": 120.5,
+      "manuscript_value_pp": 0.8,
+      "matches": "True",
+      "nonzero_pairs": [
+        {
+          "ticker": "SAB",
+          "delta_pp": 0.864546,
+          "n": 33
+        },
+        {
+          "ticker": "MAPI",
+          "delta_pp": 12.525035,
+          "n": 14
+        },
+        {
+          "ticker": "INTP",
+          "delta_pp": 0.932136,
+          "n": 5
+        }
+      ]
+    },
+    "common_support_IDENTICAL_CALENDAR_INTERSECTION": {
+      "supported_pairs": 17,
+      "mean_delta_pp": 1.316315,
+      "median_delta_pp": 0.0,
+      "median_n": 135.0,
+      "manuscript_value_pp": 1.32,
+      "matches": "True",
+      "nonzero_pairs": [
+        {
+          "ticker": "MAPI",
+          "delta_pp": 12.525035,
+          "n": 14
+        },
+        {
+          "ticker": "INTP",
+          "delta_pp": 9.852322,
+          "n": 5
+        }
+      ]
+    },
+    "common_support_COMPLETE_COMMON_HORIZON_20": {
+      "supported_pairs": 15,
+      "mean_delta_pp": 0.057636,
+      "median_delta_pp": 0.0,
+      "median_n": 20.0,
+      "manuscript_value_pp": null,
+      "matches": null,
+      "nonzero_pairs": [
+        {
+          "ticker": "SAB",
+          "delta_pp": 0.864546,
+          "n": 20
+        }
+      ]
+    },
+    "common_support_COMPLETE_COMMON_HORIZON_40": {
+      "supported_pairs": 12,
+      "mean_delta_pp": 0.0,
+      "median_delta_pp": 0.0,
+      "median_n": 40.0,
+      "manuscript_value_pp": 0.0,
+      "matches": "True",
+      "nonzero_pairs": []
+    },
+    "common_support_COMPLETE_COMMON_HORIZON_60": {
+      "supported_pairs": 12,
+      "mean_delta_pp": 0.0,
+      "median_delta_pp": 0.0,
+      "median_n": 60.0,
+      "manuscript_value_pp": 0.0,
+      "matches": "True",
+      "nonzero_pairs": []
+    },
+    "common_support_COMPLETE_COMMON_HORIZON_100": {
+      "supported_pairs": 10,
+      "mean_delta_pp": 0.0,
+      "median_delta_pp": 0.0,
+      "median_n": 100.0,
+      "manuscript_value_pp": 0.0,
+      "matches": "True",
+      "nonzero_pairs": []
+    }
+  },
+  "H6b_common_support_coverage": {
+    "EQUAL_VALID_CLOCK_PREFIX": {
+      "supported_pairs": 18,
+      "total_pairs": 18
+    },
+    "IDENTICAL_CALENDAR_INTERSECTION": {
+      "supported_pairs": 17,
+      "total_pairs": 18
+    },
+    "COMPLETE_COMMON_HORIZON_20": {
+      "supported_pairs": 15,
+      "total_pairs": 18
+    },
+    "COMPLETE_COMMON_HORIZON_40": {
+      "supported_pairs": 12,
+      "total_pairs": 18
+    },
+    "COMPLETE_COMMON_HORIZON_60": {
+      "supported_pairs": 12,
+      "total_pairs": 18
+    },
+    "COMPLETE_COMMON_HORIZON_100": {
+      "supported_pairs": 10,
+      "total_pairs": 18
+    }
+  }
+}

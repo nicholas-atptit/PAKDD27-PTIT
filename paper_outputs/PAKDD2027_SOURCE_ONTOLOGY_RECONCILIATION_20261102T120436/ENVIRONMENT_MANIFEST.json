@@ -1,0 +1,18 @@
+{
+  "python": "3.13.5 (tags/v3.13.5:6cb20a2, Jun 11 2025, 16:15:46) [MSC v.1943 64 bit (AMD64)]",
+  "executable": "C:\\Python\\python.exe",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "packages": {
+    "pandas": "3.0.1",
+    "numpy": "2.2.6",
+    "scipy": "1.16.1",
+    "openpyxl": "3.1.5",
+    "pypdf": "6.14.2",
+    "requests": "2.32.4",
+    "beautifulsoup4": "4.13.5",
+    "pytest": "9.0.2"
+  },
+  "openscience": "Not invoked: openscience_research unavailable; bounded direct Codex analysis and planning only",
+  "no_unchanged_experiment_reruns": true,
+  "no_new_AI_adjudication_labels": true
+}

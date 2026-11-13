@@ -1,0 +1,196 @@
+{
+  "acquisition_stopping_rule": "NONE_CONTINUE_TO_MAXIMUM_LEGITIMATELY_ACHIEVABLE",
+  "block_reasons": [
+    "P2_DESCRIPTIVE_SAMPLE_ADEQUATE",
+    "P2_FINAL_PRE_OUTCOME_CENSUS_FROZEN",
+    "P2_FOUR_MARKET_CENSUS_MINIMUM_READY",
+    "P2_VIETNAM_PRIMARY_SAMPLE_PRESENT"
+  ],
+  "census_gap_oracle": {
+    "rejected_pre_fix_overall_only_joint_per_market_pairs": [
+      [
+        351,
+        497
+      ],
+      [
+        569,
+        631
+      ],
+      [
+        643,
+        683
+      ],
+      [
+        688,
+        713
+      ]
+    ],
+    "source": "INDEPENDENT_INTEGER_CEILING_ARITHMETIC_FROM_LEDGER_DENOMINATORS_AND_CURRENT_TERMINAL_COUNTS; GENERATED_GAP_ARTIFACTS_ARE_NEVER_THEIR_OWN_TEST_ORACLE; BUILD_FAILS_CLOSED_ON_ANY_MISMATCH",
+    "verified_pairs_overall_only_joint_per_market": {
+      "100": [
+        717,
+        717
+      ],
+      "80": [
+        420,
+        438
+      ],
+      "85": [
+        494,
+        496
+      ],
+      "90": [
+        569,
+        570
+      ],
+      "95": [
+        643,
+        645
+      ],
+      "98": [
+        688,
+        688
+      ]
+    }
+  },
+  "census_minimum_floor_share": 0.8,
+  "frozen_at_utc": "2026-08-25T00:00:00+00:00",
+  "future_leakage": 0,
+  "gates": {
+    "P2_A2_PROTOCOL_FROZEN_PRE_OUTCOME": "TRUE",
+    "P2_AFT_READINESS": "PRE_OUTCOME_NOT_ASSESSABLE",
+    "P2_AFT_SAMPLE_ADEQUATE": "FALSE",
+    "P2_AUTONOMOUS_PUBLIC_ACQUISITION_EXHAUSTED": "TRUE",
+    "P2_CANONICAL_SEMANTIC_READY": "PASS_WITH_WARNINGS",
+    "P2_CENSUS_ACQUISITION_EXHAUSTED": "TRUE",
+    "P2_CENSUS_ID_80_READY": "FALSE",
+    "P2_CENSUS_MY_80_READY": "FALSE",
+    "P2_CENSUS_OVERALL_80_READY": "FALSE",
+    "P2_CENSUS_TH_80_READY": "TRUE",
+    "P2_CENSUS_VN_80_READY": "FALSE",
+    "P2_CLUSTERING_READY": "TRUE",
+    "P2_COX_EPV_BAND": "PRE_OUTCOME_NOT_ASSESSABLE",
+    "P2_COX_SAMPLE_ADEQUATE": "FALSE",
+    "P2_DESCRIPTIVE_RECOVERY_READY": "FALSE",
+    "P2_DESCRIPTIVE_SAMPLE_ADEQUATE": "FALSE",
+    "P2_EMPIRICAL_CORE_READY": "FALSE",
+    "P2_EVENT_ONTOLOGY_READY": "TRUE",
+    "P2_EVENT_VALIDITY_SEPARATED_FROM_CENSUS_A2": "TRUE",
+    "P2_EXTERNAL_ACQUISITION_COMPLETE": "FALSE",
+    "P2_FINAL_ANALYSIS_COHORT_FROZEN": "FALSE",
+    "P2_FINAL_EVENT_ORDER_REBUILT_AFTER_CENSUS": "FALSE",
+    "P2_FINAL_MAIN_COHORT_FROZEN": "FALSE",
+    "P2_FINAL_NEXT_SHOCK_CENSOR_PLAN_REBUILT": "FALSE",
+    "P2_FINAL_PRE_OUTCOME_CENSUS_FROZEN": "FALSE",
+    "P2_FINAL_PRIMARY_REGISTRY_REBUILT": "FALSE",
+    "P2_FOUR_MARKET_CENSUS_MINIMUM_READY": "FALSE",
+    "P2_FOUR_MARKET_INFERENCE_READY": "NOT_ASSESSABLE_PRE_OUTCOME",
+    "P2_FUTURE_LEAKAGE_ZERO": "TRUE",
+    "P2_ISOLATED_SHOCK_ROBUSTNESS_RETAINED": "TRUE",
+    "P2_KNOWN_PRIMARY_USABLE_N_A2": "75",
+    "P2_MAIN_ANALYSIS_INDEPENDENT_OF_STRICT_INFERENCE": "TRUE",
+    "P2_MAIN_COHORT_PRICE_VALID": "TRUE",
+    "P2_MAIN_EVENT_COHORT_DEFINED": "TRUE",
+    "P2_PRICE_LAYER_READY": "PASS_WITH_WARNINGS",
+    "P2_RECOVERY_ANALYSIS_READY": "NOT_RUN",
+    "P2_RECOVERY_RESTART_ALLOWED": "FALSE",
+    "P2_RELAPSE_READINESS": "CONDITIONAL_ON_FIRST_RECOVERY_PRE_OUTCOME",
+    "P2_STRICT_A1_ROBUSTNESS_READY": "TRUE",
+    "P2_STRICT_EVIDENCE_SENSITIVITY_READY": "TRUE",
+    "P2_STRICT_FINAL_COHORT_REBUILT": "FALSE",
+    "P2_STRICT_INFERENCE_BLOCKS_MAIN_ANALYSIS": "FALSE",
+    "P2_STRICT_INFERENTIAL_ROBUSTNESS_READY": "FALSE",
+    "P2_STRICT_INFERENTIAL_ROBUSTNESS_STATUS": "NOT_RUN_SAMPLE_UNSUPPORTED",
+    "P2_STRICT_OUTCOME_SENSITIVITY_AUTHORIZED": "FALSE",
+    "P2_STRICT_STRUCTURAL_SENSITIVITY_READY": "TRUE",
+    "P2_TERMINAL_CELL_STRICT_COHORT_RETAINED": "TRUE",
+    "P2_VIETNAM_PRIMARY_SAMPLE_PRESENT": "FALSE"
+  },
+  "legacy_gate_aliases": {
+    "P2_CENSUS_ACQUISITION_EXHAUSTED": "DEPRECATED_LEGACY_ALIAS_OF_AUTONOMOUS_PUBLIC_ACQUISITION_EXHAUSTED"
+  },
+  "paper2_a2": {
+    "final_primary_n": "UNKNOWN_PRE_CENSUS_COMPLETION",
+    "final_technical_n": "UNKNOWN_PRE_CENSUS_COMPLETION",
+    "frozen_at_utc": "2026-08-25T00:00:00+00:00",
+    "main_cohort_market_counts": {
+      "Indonesia": 13,
+      "Malaysia": 2,
+      "Thailand": 60
+    },
+    "protocol_flags": {
+      "census_minimum_floor_unchanged": 0.8,
+      "future_recovery_information_used": false,
+      "primary_shock_ontology_unchanged": true,
+      "protocol_frozen_before_recovery_outcomes": true,
+      "recovery_outcomes_previously_computed": false
+    },
+    "strict_subset": {
+      "P2_STRICT_EVIDENCE_SENSITIVITY_READY": "TRUE",
+      "P2_STRICT_INFERENTIAL_ROBUSTNESS_READY": "FALSE",
+      "P2_STRICT_INFERENTIAL_ROBUSTNESS_STATUS": "NOT_RUN_SAMPLE_UNSUPPORTED",
+      "current_artifact": "P2_STRICT_EVIDENCE_SENSITIVITY_COHORT_A2.csv",
+      "inferential_unsupported_reasons": "FOUR_MARKET_PRESENCE_FAILS;VIETNAM_HAS_ZERO_STRICT_OBSERVATIONS;MALAYSIA_HAS_ONLY_ONE_STRICT_OBSERVATION",
+      "legacy_artifact_preserved": "P2_STRICT_ROBUSTNESS_COHORT_A2.csv",
+      "main_analysis_dependency": "NONE_STRICT_SUBSET_IS_A_SENSITIVITY_LAYER_NOT_A_GLOBAL_RESTART_CONDITION",
+      "post_outcome_upgrade_fields_pending": [
+        "strict_risk_set_20",
+        "strict_risk_set_40",
+        "strict_risk_set_60",
+        "strict_risk_set_100",
+        "strict_recovered_n",
+        "strict_censored_n",
+        "strict_KM_CI_width",
+        "strict_RMST_uncertainty"
+      ],
+      "strict_event_year_distribution": {
+        "2022": 1,
+        "2023": 1,
+        "2024": 3,
+        "2025": 2,
+        "2026": 1
+      },
+      "strict_n_by_market": {
+        "Indonesia": 3,
+        "Malaysia": 1,
+        "Thailand": 4,
+        "Vietnam": 0
+      },
+      "strict_total_n": 8,
+      "strict_unique_issuers": 7,
+      "terminology": "STRICT_EVIDENCE_SENSITIVITY_COHORT",
+      "upgrade_rule": "AUTOMATIC_RULE_BASED_AFTER_FINAL_COHORT_FREEZE_AND_FIRST_OUTCOME_COMPUTATION_NEVER_OUTCOME_DRIVEN_SELECTION"
+    },
+    "waterfall_summary": {
+      "census_only_technical_n": 51,
+      "final_known_primary_scientifically_usable_n": 75,
+      "multi_blocked_including_census_n": 3,
+      "n0_current_restrictive_technical": 44,
+      "pure_census_blocked_n": 7,
+      "remaining_unusable_ids": "V9EVT-05868a4841881084bb6a8a72;V9EVT-8e4415719b051155efc4d027;V9EVT-9d0ac3c86583ef2b8c45cfdd;V9EVT-bf73096d877a6a2cd1e4b86e;V9EVT-f5ad5c7256ec1d5959158f0f",
+      "remaining_unusable_reasons": "PRICE_NOT_READY|SESSION_INVALID|REFERENCE_INVALID|FOLLOWUP_INSUFFICIENT",
+      "staleness_exclusions_over_bound": 0
+    }
+  },
+  "parent_trust_root_v9_sha256": "59502339ea90d856a795ab82028d02a234fbd0ada944bb973bd141ae9a403fba",
+  "positive_predicate_semantics": {
+    "canonical_positive_gate": "P2_VIETNAM_PRIMARY_SAMPLE_PRESENT",
+    "derivation": "BLOCK_VIETNAM_PRIMARY = NOT P2_VIETNAM_PRIMARY_SAMPLE_PRESENT",
+    "derived_blockers": {
+      "BLOCK_VIETNAM_PRIMARY": true
+    },
+    "double_negative_gates_forbidden": "ANY_DOUBLE_NEGATIVE_VIETNAM_ABSENCE_OR_MISSING_FORMULATION_IS_FORBIDDEN_IN_GATES_REPORTS_AND_MANUSCRIPT_LOGIC"
+  },
+  "recovery_outcomes_previously_computed": false,
+  "recovery_restart_allowed": false,
+  "restart_conjunction_satisfied": false,
+  "schema": "ASEAN_PAPER2_PRIMARY_SHOCK_RECOVERY_READINESS_GATES_A1_1.0",
+  "strict_three_state_model": {
+    "P2_STRICT_INFERENTIAL_ROBUSTNESS_READY": "second-stage decision after first authorized outcomes; currently FALSE (0 VN strict observations, 1 MY strict observations, TH N=4 small-sample precision limits, total 8, no final risk sets exist)",
+    "P2_STRICT_OUTCOME_SENSITIVITY_AUTHORIZED": "requires ALL eight authorization-conjunction gates TRUE; currently FALSE because P2_RECOVERY_RESTART_ALLOWED=FALSE",
+    "P2_STRICT_STRUCTURAL_SENSITIVITY_READY": "valid subset defined PRE-OUTCOME; structural/sample reporting only; no recovery-derived statistics",
+    "conflation_forbidden": true,
+    "thailand_interpretation": "THAILAND_SMALL_SAMPLE_LIMITS_PRECISION when appropriate; NO arbitrary Thailand minimum N",
+    "thailand_single_observation_claim": "ABSENT_AND_FORBIDDEN_THAILAND_HAS_FOUR_STRICT_OBSERVATIONS"
+  }
+}

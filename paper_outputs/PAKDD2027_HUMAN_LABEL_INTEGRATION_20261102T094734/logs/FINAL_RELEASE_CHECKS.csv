@@ -1,0 +1,51 @@
+﻿check,passed
+required:HUMAN_LABEL_VALIDATION_REPORT.md,True
+required:REVIEWER_AGREEMENT_RESULTS.csv,True
+required:REVIEWER_DISAGREEMENT_LEDGER.csv,True
+required:HUMAN_AI_LABEL_COMPARISON.csv,True
+required:HUMAN_CONSENSUS_LABELS.csv,True
+required:HUMAN_ADJUDICATION_REQUIRED.csv,True
+required:HUMAN_SOURCE_CONFLICTS.md,True
+required:HUMAN_REFERENCED_QC_METRICS.csv,True
+required:QC_CONFUSION_MATRICES.csv,True
+required:QC_UNSURE_COVERAGE_REPORT.md,True
+required:QC_GATE_EFFECTIVENESS_HUMAN.csv,True
+required:QC_ABLATION_HUMAN.csv,True
+required:HUMAN_FALSE_NEGATIVE_LEDGER.csv,True
+required:HUMAN_WEIGHTED_FALSE_EXCLUSION_ESTIMATES.csv,True
+required:HUMAN_CANONICAL_EVENT_RECONCILIATION.csv,True
+required:FALSE_EXCLUSION_UNCERTAINTY_REPORT.md,True
+required:HUMAN_INFORMED_EVENT_REGISTRY.csv,True
+required:HUMAN_INFORMED_EVENT_TIMELINE.csv,True
+required:HUMAN_INFORMED_EVENT_LEVEL_OUTCOMES.csv,True
+required:HUMAN_INFORMED_OUTCOME_COHORT.parquet,True
+required:EVENT_LEVEL_CHANGE_ATTRIBUTION.csv,True
+required:FINAL_HUMAN_REFERENCED_RESULTS.csv,True
+required:SURVIVAL_IDENTIFIABILITY_HUMAN.csv,True
+required:BASELINE_VS_HUMAN_CORRECTED.csv,True
+required:HUMAN_CORRECTED_COHORT_FLOW.csv,True
+required:HUMAN_CORRECTED_KM_CURVES.csv,True
+required:DOWNSTREAM_IMPACT_HUMAN.md,True
+required:ENVIRONMENT_MANIFEST.json,True
+required:README_REPRODUCE.md,True
+required:DATASET_SCHEMA.csv,True
+required:DATASET_SCHEMAS.md,True
+required:FINAL_EVIDENCE_LEDGER.csv,True
+required:FINAL_HUMAN_VALIDATION_REPORT.md,True
+required:FINAL_SCIENTIFIC_ACCEPTANCE_AFTER_HUMAN_LABELS.md,True
+required:PAKDD2027_APPLIED_DATA_SCIENCE_EVIDENCE_READINESS.md,True
+required:logs/pytest_junit.xml,True
+required:logs/INDEPENDENT_RECONCILIATION_CHECKS.csv,True
+required:evidence/BASELINE_SERIALIZATION_RECONCILIATION.csv,True
+all independent reconciliation checks passed,True
+actual tests no failures/errors/skips,True
+price flag reference accounting,True
+no unsupported price recall from unverified negatives,True
+weighted confusion numerator/denominator consistency,True
+frozen baseline every cell within recorded precision,True
+repeat generation leaves all reported data identical,True
+market-stratum source coverage covers probability sample exactly,True
+all original bytes unchanged:HISTORICAL_CURRENT_STATE_LOCK.csv,True
+all original bytes unchanged:INPUT_SOURCE_HASHES.csv,True
+original 19-test source retained byte for byte,True
+original completed workbook unchanged,True

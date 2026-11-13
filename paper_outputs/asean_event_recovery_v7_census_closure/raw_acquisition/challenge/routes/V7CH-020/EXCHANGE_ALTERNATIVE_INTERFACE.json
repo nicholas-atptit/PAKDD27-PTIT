@@ -1,0 +1,80 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:44:57.390098+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-020",
+  "final_url": "https://www.bing.com/search?format=rss&q=site%3Aidx.co.id+%22BRPT%22+2026+company+announcement",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "site:idx.co.id \"BRPT\" 2026 company announcement",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-020/EXCHANGE_ALTERNATIVE_INTERFACE.xml",
+  "response_bytes": 5396,
+  "response_sha256": "58e5db8a7a3034a8b57cd73a6f4ca5747b4326af161cdd6c33e48e4c54d139cf",
+  "result_count": 10,
+  "results": [
+    {
+      "description": "Play today\u2019s interactive Bing Homepage Quiz, answer 10 entertaining questions, discover fascinating facts, and test your knowledge before the 150-second timer runs out. Explore a fresh mix of entertaining questions and useful facts. Think carefully, choose quickly and finish before time expires.",
+      "published_at": "Th 2, 24 thg 8 2026 04:14:00 GMT",
+      "title": "Bing Homepage Quiz \u2013 Today\u2019s Bing Daily 10 Questions | Bing Quizzes",
+      "url": "https://bing.weeklyquiz.net/bing-homepage-quiz/"
+    },
+    {
+      "description": "Play today\u2019s Bing Homepage Quiz with 10 multiple-choice questions, a 150-second timer, answer explanations, and a new quiz topic every day. Answer at least 5 questions correctly to achieve the 50% passing score.",
+      "published_at": "Th 2, 24 thg 8 2026 04:42:00 GMT",
+      "title": "Bing Homepage Quiz - Play Today's 10 Trivia Questions | Bing Quizzes",
+      "url": "https://bingquizzes.com/bing-homepage-quiz-today/"
+    },
+    {
+      "description": "Play the Bing Homepage Quiz today and enjoy a fun Bing Quiz with 10 daily trivia questions on geography, science, history, nature, and current events.",
+      "published_at": "Th 2, 24 thg 8 2026 04:28:00 GMT",
+      "title": "Bing Homepage Quiz - Play Today\u2019s 10 Daily Trivia Questions | Bing Quiz",
+      "url": "https://weeklyquiz.net/bing-homepage-quiz/"
+    },
+    {
+      "description": "Play today\u2019s Bing Quiz and answer 10 fresh daily Bing trivia questions. Enjoy Bing quizzes covering news, history, science, geography, entertainment, and more.",
+      "published_at": "Th 2, 24 thg 8 2026 04:42:00 GMT",
+      "title": "Today's Bing Quiz - Daily 10 Bing Trivia Questions | Bing Quizzes",
+      "url": "https://bingquizzes.com/"
+    },
+    {
+      "description": "Play best Bing Homepage Quiz! U.S and U.K versions today with 10 fun trivia questions. Test your knowledge with daily Bing quiz on education, news, entertainment, for kids trivia game, science, geography, history, and more.",
+      "published_at": "Th 2, 24 thg 8 2026 04:49:00 GMT",
+      "title": "Bing Homepage Quiz: Play Now Today's Daily Bing Quizzes 10+ Questions",
+      "url": "https://bingquiz.popularnowonbing.com/"
+    },
+    {
+      "description": "Play today\u2019s Bing Quiz with 10 fun trivia questions and a daily challenge. Test your knowledge, learn quick facts, and enjoy a fresh bing quiz every day.",
+      "published_at": "Th 2, 24 thg 8 2026 04:06:00 GMT",
+      "title": "Play Today's Bing Quiz - 10 Trivia Questions Daily Challenge",
+      "url": "https://bingquiz.weeklyquiz.net/"
+    },
+    {
+      "description": "Learn how to play the Bing Homepage Quiz step by step, test your knowledge, earn Microsoft Rewards, and enjoy daily fun with trivia.",
+      "published_at": "Th 2, 24 thg 8 2026 04:28:00 GMT",
+      "title": "Bing Homepage Quiz \u2013 Today\u2019s Fun Game to Play With Tips",
+      "url": "https://gadgetsnurture.com/bing-homepage-quiz/"
+    },
+    {
+      "description": "Back in May, Microsoft Bing team changed homepage hotspots into homepage trivia. When you visit Bing.com, you\u2019ll see a graduation cap icon and when you hover over ...",
+      "published_at": "CN, 23 thg 8 2026 11:24:00 GMT",
+      "title": "Bing homepage quiz - Bing",
+      "url": "https://studiode.azurewebsites.net/web/trivia/v2/"
+    },
+    {
+      "description": "Explore the Bing Homepage Quiz, learn how it works, find today\u2019s quiz, discover common topics, answers, tips, Microsoft Rewards info, and more.",
+      "published_at": "Th 2, 24 thg 8 2026 03:59:00 GMT",
+      "title": "Bing Homepage Quiz - Play Today's 10 Knowledge Quiz",
+      "url": "https://bingquiz.weeklyquiz.net/bing-homepage-quiz-today/"
+    },
+    {
+      "description": "Today's Bing Quiz mixes unusual U.S. history, British entertainment, movies, music, animals, food, science, travel, TV, and everyday inventions. These Bing Trivia questions are designed to test what you know beyond the obvious facts.",
+      "published_at": "Th 2, 24 thg 8 2026 04:49:00 GMT",
+      "title": "Today's Bing Quiz \u2013 Play 10 Trivia Questions - Daily Quiz Bing",
+      "url": "https://bingquiz.com/"
+    }
+  ],
+  "route": "EXCHANGE_ALTERNATIVE_INTERFACE",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

@@ -1,0 +1,22 @@
+{
+  "deterministic_replay_pass": true,
+  "results": [
+    {
+      "content_mismatch": [],
+      "extra": [],
+      "missing": [],
+      "run": 1,
+      "zero_mismatch": true
+    },
+    {
+      "content_mismatch": [],
+      "extra": [],
+      "missing": [],
+      "run": 2,
+      "zero_mismatch": true
+    }
+  ],
+  "runs_completed": 2,
+  "runs_requested": 2,
+  "schema": "PAPER2_ZERO_KNOWN_DEFECT_DETERMINISTIC_REPLAY_1.0"
+}

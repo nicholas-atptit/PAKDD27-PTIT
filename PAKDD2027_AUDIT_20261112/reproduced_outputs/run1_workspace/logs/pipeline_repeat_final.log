@@ -1,0 +1,8 @@
+2026-11-12T12:07:00.273313+00:00 Fresh repeat: assemble_evidence.py
+2026-11-12T12:07:04.709182+00:00 Fresh repeat: run_e4.py
+2026-11-12T12:07:57.370939+00:00 Fresh repeat: evaluate_e4.py
+2026-11-12T12:07:59.779749+00:00 Fresh repeat: build_chronology.py
+2026-11-12T12:08:01.465290+00:00 Fresh repeat: final_analysis.py
+2026-11-12T12:08:16.401399+00:00 Fresh repeat: build_failure_evidence.py
+2026-11-12T12:08:17.182261+00:00 Fresh repeat: make_final_figures.py
+2026-11-12T12:08:21.336358+00:00 Final fresh repeat pass=True

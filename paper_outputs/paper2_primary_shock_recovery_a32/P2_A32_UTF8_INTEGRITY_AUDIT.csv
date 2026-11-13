@@ -1,0 +1,9 @@
+test_id,raw_text,stored_hex,loaded_text,exact_round_trip,nfc_preserved,status
+UTF8-01,ă â ê ô ơ ư đ,c48320c3a220c3aa20c3b420c6a120c6b020c491,ă â ê ô ơ ư đ,True,True,PASS
+UTF8-02,á à ả ã ạ,c3a120c3a020e1baa320c3a320e1baa1,á à ả ã ạ,True,True,PASS
+UTF8-03,ắ ằ ẳ ẵ ặ,e1baaf20e1bab120e1bab320e1bab520e1bab7,ắ ằ ẳ ẵ ặ,True,True,PASS
+UTF8-04,ấ ầ ẩ ẫ ậ,e1baa520e1baa720e1baa920e1baab20e1baad,ấ ầ ẩ ẫ ậ,True,True,PASS
+UTF8-05,ế ề ể ễ ệ,e1babf20e1bb8120e1bb8320e1bb8520e1bb87,ế ề ể ễ ệ,True,True,PASS
+UTF8-06,ố ồ ổ ỗ ộ,e1bb9120e1bb9320e1bb9520e1bb9720e1bb99,ố ồ ổ ỗ ộ,True,True,PASS
+UTF8-07,ớ ờ ở ỡ ợ,e1bb9b20e1bb9d20e1bb9f20e1bba120e1bba3,ớ ờ ở ỡ ợ,True,True,PASS
+UTF8-08,ứ ừ ử ữ ự,e1bba920e1bbab20e1bbad20e1bbaf20e1bbb1,ứ ừ ử ữ ự,True,True,PASS

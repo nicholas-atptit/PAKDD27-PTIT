@@ -1,0 +1,12 @@
+{
+  "probability_sample_n": 176,
+  "source_documents_in_sample": 56,
+  "unresolved_sample_n": 100,
+  "observed_source_valid_distinct_underlying_n": 13,
+  "source_supported_inwindow_omitted_events_n": 8,
+  "historical_nonprobability_candidates_n": 66,
+  "fresh_sample_n": 48,
+  "fresh_seed": 2026110204,
+  "registry_completeness": "NOT_IDENTIFIABLE_AS_EVENT_POPULATION_TOTAL",
+  "genuine_H4_available": false
+}

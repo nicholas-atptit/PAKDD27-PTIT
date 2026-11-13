@@ -1,0 +1,80 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:45:17.736150+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-064",
+  "final_url": "https://www.bing.com/search?format=rss&q=%22%22+%22ROBINS%22+2024+investor+relations+announcement",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "\"\" \"ROBINS\" 2024 investor relations announcement",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-064/ISSUER_IR.xml",
+  "response_bytes": 4685,
+  "response_sha256": "0bb2c3ef8d53f2fb7231d70bdb7c99b337114bda317b3e9c6d062c2aa9bff7a2",
+  "result_count": 10,
+  "results": [
+    {
+      "description": "A page of links to external sites that are often searched for on health.tas.gov.au",
+      "published_at": "CN, 23 thg 8 2026 18:27:00 GMT",
+      "title": "Useful Links for Staff | Tasmanian Department of Health",
+      "url": "https://www.health.tas.gov.au/useful-links-staff"
+    },
+    {
+      "description": "Intranet Intranet Login User ID: Password:",
+      "published_at": "CN, 23 thg 8 2026 20:07:00 GMT",
+      "title": "Intranet",
+      "url": "http://www.intranetonline.com.au/"
+    },
+    {
+      "description": "Sign in with your NRE account.",
+      "published_at": "CN, 23 thg 8 2026 23:42:00 GMT",
+      "title": "intranet.nre.tas.gov.au - Sign In",
+      "url": "https://intranet.nre.tas.gov.au/"
+    },
+    {
+      "description": "Your account is hosted on a subdomain of this site. You can find it in the original welcome email you got when you signed up.",
+      "published_at": "CN, 23 thg 8 2026 20:07:00 GMT",
+      "title": "Login - Intranet",
+      "url": "https://www.intranet.io/login/"
+    },
+    {
+      "description": "No account? Create one! Can\u2019t access your account? Terms of use Privacy & cookies ...",
+      "published_at": "CN, 23 thg 8 2026 08:04:00 GMT",
+      "title": "Sign in to your account",
+      "url": "https://myapps.microsoft.com/sharepoint"
+    },
+    {
+      "description": "The Home Page of your intranet is where users land - hopefully on a regular basis! It should provide quick access to company news and tools, and show some company culture and personality.",
+      "published_at": "CN, 23 thg 8 2026 15:28:00 GMT",
+      "title": "Home Page \u2013 Intranet Connections",
+      "url": "https://support.intranetconnections.com/hc/en-us/articles/360006631674-Home-Page"
+    },
+    {
+      "description": "Below you'll find 15+ company intranet examples and employee intranet designs \u2014 real templates from the ShortPoint library, organized by use case, each with an explanation of what makes it work and why employees return to it. If your intranet is a ghost town or a document dump, the fix starts here.",
+      "published_at": "Th 7, 22 thg 8 2026 05:06:00 GMT",
+      "title": "15+ Company Intranet Examples Employees Actually Use (2026)",
+      "url": "https://www.shortpoint.com/blog/company-intranet-examples"
+    },
+    {
+      "description": "See 8 of the best intranet homepage ideas and examples to inspire you to create a modern homepage design that engages employees, connects teams & improves productivity.",
+      "published_at": "CN, 23 thg 8 2026 22:23:00 GMT",
+      "title": "8 Intranet Homepage Ideas & Examples",
+      "url": "https://www.socialedgeconsulting.com/post/intranet-homepage-ideas-and-examples"
+    },
+    {
+      "description": "We would like to show you a description here but the site won\u2019t allow us.",
+      "published_at": "Th 2, 24 thg 8 2026 03:31:00 GMT",
+      "title": "The Royal Children's Hospital : The Royal Children's Hospital",
+      "url": "https://www.rch.org.au/intranet/"
+    },
+    {
+      "description": "No personal information will be collected, and classes, assessments and examinations will not be interrupted. Further information is available on the campus updates intranet page with a summary of activity available on the Semester Readiness page.",
+      "published_at": "CN, 23 thg 8 2026 08:11:00 GMT",
+      "title": "Home - Intranet - The University of Sydney",
+      "url": "https://intranet.sydney.edu.au/"
+    }
+  ],
+  "route": "ISSUER_IR",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

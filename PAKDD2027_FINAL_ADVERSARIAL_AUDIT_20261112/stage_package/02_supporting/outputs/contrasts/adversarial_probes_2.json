@@ -1,0 +1,141 @@
+{
+  "Q7_truncating_event_status": {
+    "events": {
+      "V9EVT-f3b6a0c089b315460bfdbeb4": {
+        "in_B0_registry": true,
+        "in_FINAL_registry": true,
+        "FINAL_outcome_eligible": "False",
+        "FINAL_underlying_event_validity": "VALID",
+        "FINAL_evidence_tier": "UNRESOLVED",
+        "FINAL_realization_status": "CONDITIONAL_COMPOUND_RESTRUCTURING_PROPOSAL",
+        "FINAL_materiality_status": "POTENTIALLY_MATERIAL_UNREALIZED_PLAN",
+        "FINAL_active": null
+      },
+      "V9EVT-5f45fa1a661f2469d4dee7c3": {
+        "in_B0_registry": true,
+        "in_FINAL_registry": true,
+        "FINAL_outcome_eligible": "True",
+        "FINAL_underlying_event_validity": "UNRESOLVED",
+        "FINAL_evidence_tier": "UNRESOLVED",
+        "FINAL_realization_status": "COMPLETED_SUBSIDIARY_ACQUISITION",
+        "FINAL_materiality_status": "UNDETERMINED_PARENT_ECONOMIC_CHANGE",
+        "FINAL_active": null
+      },
+      "V9EVT-c2aab3049732943a8cb84951": {
+        "in_B0_registry": true,
+        "in_FINAL_registry": true,
+        "FINAL_outcome_eligible": "True",
+        "FINAL_underlying_event_validity": "VALID",
+        "FINAL_evidence_tier": "SOURCE_SUPPORTED_INTERPRETATION",
+        "FINAL_realization_status": "FINAL_BINDING_LITIGATION_RESOLUTION",
+        "FINAL_materiality_status": "DOCUMENTED_LEGAL_CASH_FLOW_RESOLUTION",
+        "FINAL_active": null
+      }
+    },
+    "present_in_final_registry": true,
+    "removed_from_registry": false,
+    "mechanism_is_removal": false,
+    "mechanism_is_reclassification_of_outcome_eligibility": true,
+    "why": "the truncating event V9EVT-f3b6a0... is still in FINAL_EVENT_REGISTRY with underlying_event_validity=VALID; it is excluded from the boundary calculation only because outcome_eligible=False. The chronology did not lose the event; the pipeline changed which events may terminate a path."
+  },
+  "Q9_b0_boundary_rule": {
+    "b0_events_with_a_boundary": 67,
+    "b0_total_events": 107,
+    "truncating_event_was_a_boundary_in_B0": true,
+    "boundary_date_equals_truncating_event_date": true,
+    "boundary_is_exclusive_upper_limit": true,
+    "note": "B0's boundary for the BTS root is the truncating event's own session, and the path rule is date < boundary, so the truncating event's own return is never in the path. The MRL therefore never sees 2024-08-02, a session on which BTS fell 0.93%."
+  },
+  "Q8_bts_clock_channel": {
+    "sessions_in_window": 386,
+    "sessions_after_corporate_action_filter": 386,
+    "sessions_after_clock_filter": 381,
+    "n_dropped_by_clock_filter": 5,
+    "dropped_classes": {
+      "STALE_OR_PROVIDER_CARRIED": 5
+    },
+    "dropped_dates": [
+      "2024-09-16",
+      "2024-09-17",
+      "2024-09-18",
+      "2024-09-19",
+      "2024-09-20"
+    ],
+    "mrl_over_all_386_sessions_pct": -52.153108,
+    "mrl_over_clock_filtered_381_pct": -52.153108,
+    "mrl_matches_reported_final_pct": true,
+    "clock_channel_contribution_pp": 0.0,
+    "is_clock_contribution_zero": true,
+    "note": "B0's path construction applies NO clock or corporate-action filter (clock=False, corporate=False in the release's own observed_path call), while the final path does. So a clock-policy channel IS operative in this case; it is invisible in the reported decomposition because the release's boundary counterfactual applies the FINAL policy to the B0 boundary. On a 2-observation window neither policy binds, so 'other = 0' is a property of the 2-observation overlap, not evidence that the other channels are inoperative."
+  },
+  "Q10_bts_like_for_like": {
+    "arm_durations_in_observations": {
+      "B0": 2,
+      "final": 381
+    },
+    "arm_durations_in_days": {
+      "B0": 1,
+      "final": 576
+    },
+    "ratio_of_path_lengths": 190.5,
+    "mrl_delta_at_shared_horizon_h2_pp": 0.0,
+    "mrl_delta_at_h20_pp": -11.961729,
+    "mrl_delta_at_h100_pp": -11.961729,
+    "mrl_delta_full_pp": -54.066993,
+    "fraction_of_full_delta_from_observations_beyond_the_200th": 0.778761,
+    "estimand_is_a_running_minimum": true,
+    "running_minimum_is_monotone_nondecreasing_in_window_length": true,
+    "consequence": "a longer path can only lower MRL. The 190x difference in window length is therefore guaranteed to contribute negatively to the contrast regardless of whether any 'boundary mechanism' exists. The reported '100% boundary-induced' label cannot separate the chronology defect from this arithmetic floor."
+  },
+  "Q11_intp_membership": {
+    "final_event_id": "E4PUB-d2a30a19c17dfd9345b9",
+    "id_namespace": "E4PUB",
+    "final_underlying_event_validity": "UNRESOLVED",
+    "final_evidence_tier": "UNRESOLVED",
+    "final_realization_status": "FORMAL_CAPITAL_REDUCTION_DECISION",
+    "final_materiality_status": "UNDETERMINED_TREASURY_CANCELLATION_ECONOMIC_EFFECT",
+    "final_outcome_eligible": "True",
+    "b0_underlying_event_validity": "UNRESOLVED",
+    "b0_realization_status": "CONDITIONAL_CAPITAL_REDUCTION_PROPOSAL",
+    "both_roots_carry_UNRESOLVED": true,
+    "consequence": "neither root is source-confirmed as realised; the 'root replacement' in INTP replaces one unresolved record with another unresolved record. The measured delta therefore cannot be attributed to a better event definition, only to a different one."
+  },
+  "Q12_horizon_sensitivity_all_cases": {
+    "BTS": {
+      "n_b0": 2,
+      "n_fin": 381,
+      "common_horizon_n": 2,
+      "full_delta_pp": -54.066993,
+      "delta_at_common_horizon_pp": 0.0,
+      "share_of_delta_surviving_common_horizon": -0.0,
+      "length_ratio": 190.5
+    },
+    "SAB": {
+      "n_b0": 33,
+      "n_fin": 394,
+      "common_horizon_n": 33,
+      "full_delta_pp": -18.568919,
+      "delta_at_common_horizon_pp": 0.864546,
+      "share_of_delta_surviving_common_horizon": -0.046559,
+      "length_ratio": 11.939394
+    },
+    "MAPI": {
+      "n_b0": 14,
+      "n_fin": 15,
+      "common_horizon_n": 14,
+      "full_delta_pp": 12.525035,
+      "delta_at_common_horizon_pp": 12.525035,
+      "share_of_delta_surviving_common_horizon": 1.0,
+      "length_ratio": 1.071429
+    },
+    "INTP": {
+      "n_b0": 31,
+      "n_fin": 5,
+      "common_horizon_n": 5,
+      "full_delta_pp": 12.669217,
+      "delta_at_common_horizon_pp": 0.932136,
+      "share_of_delta_surviving_common_horizon": 0.073575,
+      "length_ratio": 6.2
+    }
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:45:09.042900+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-043",
+  "final_url": "https://www.bing.com/search?format=rss&q=%22%22+%223034%22+2025+%28default+OR+merger+OR+fire+OR+suspension+OR+acquisition+OR+sanction+OR+rights+issue%29",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "\"\" \"3034\" 2025 (default OR merger OR fire OR suspension OR acquisition OR sanction OR rights issue)",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-043/WEB_SEARCH_DISCOVERY.xml",
+  "response_bytes": 6311,
+  "response_sha256": "ba042862366d84ebdfc21a832befae4eeeae096562e95a2ec619eba0dcc489bd",
+  "result_count": 10,
+  "results": [
+    {
+      "description": "Setting healthy boundaries is crucial for building strong, healthy relationships. Boundaries help us convey our preferences. This helps others understand our needs and prevents conflicts and unhealthy relationship patterns from arising. Teaching kids to establish and maintain physical and emotional boundaries in real-time at an early age is important. It equips them with the necessary \u2026",
+      "published_at": "Th 7, 22 thg 8 2026 04:02:00 GMT",
+      "title": "26 Brilliant Group Activity Ideas For Establishing Boundaries",
+      "url": "https://www.teachingexpertise.com/sel/boundaries-group-activity/"
+    },
+    {
+      "description": "Healthy personal boundaries are essential for healthy relationships, and parents should begin teaching their children about them from a young age. Help them build confidence in their own emotional health by having conversations about the different types of boundaries and why they help us.",
+      "published_at": "Th 7, 22 thg 8 2026 01:53:00 GMT",
+      "title": "Teaching Kids About Healthy Boundaries - OurFamilyWizard",
+      "url": "https://www.ourfamilywizard.co.uk/blog/teaching-kids-about-healthy-boundaries"
+    },
+    {
+      "description": "Teaching children about boundaries builds confidence and keeps them safer. Simple, age-appropriate ways to teach body autonomy, consent, and saying no.",
+      "published_at": "Th 5, 20 thg 8 2026 18:44:00 GMT",
+      "title": "Teaching Children About Boundaries - CPGN",
+      "url": "https://cpgn.org/blogposts/teaching-children-about-boundaries/"
+    },
+    {
+      "description": "Teach children how to set boundaries and respect the boundaries of others, so they can have healthy relationships and feel safe and secure.",
+      "published_at": "CN, 23 thg 8 2026 22:51:00 GMT",
+      "title": "How to Teach Children to Set Boundaries - Twinkl",
+      "url": "https://www.twinkl.co.uk/blog/how-to-teach-children-to-set-boundaries"
+    },
+    {
+      "description": "It's never too early to talk with your child about personal body space, privacy and healthy boundaries. Read these tips on how to start the conversation.",
+      "published_at": "Th 7, 22 thg 8 2026 10:00:00 GMT",
+      "title": "Health Boundaries for Children | Childhood Development",
+      "url": "https://www.cincinnatichildrens.org/health/h/healthy-boundaries"
+    },
+    {
+      "description": "Teach children how to set boundaries and respect the boundaries of others, so they can have healthy relationships and feel safe and secure.",
+      "published_at": "CN, 23 thg 8 2026 22:37:00 GMT",
+      "title": "How to Teach Children to Set Boundaries - Twinkl",
+      "url": "https://www.twinkl.com/blog/how-to-teach-children-to-set-boundaries"
+    },
+    {
+      "description": "In many ways, setting boundaries is a skill that we have as young children and lose as our relationships become more complicated. Coach Michelle Elman explores how parents can help their children understand the benefits of boundaries",
+      "published_at": "CN, 23 thg 8 2026 14:30:00 GMT",
+      "title": "How Can We Teach Children Healthy Boundaries? - Welldoing",
+      "url": "https://welldoing.org/article/how-can-we-teach-children-healthy-boundaries"
+    },
+    {
+      "description": "Teaching kids healthy boundaries is one of the most powerful ways to nurture their confidence, resilience, and emotional intelligence from an early age. Setting and maintaining boundaries is a crucial life skill that many adults struggle with.",
+      "published_at": "Th 6, 21 thg 8 2026 09:11:00 GMT",
+      "title": "Teaching Kids Healthy Boundaries: How to Raise Confident and ...",
+      "url": "https://curiousneuron.com/2024/09/21/the-importance-of-teaching-kids-boundaries/"
+    },
+    {
+      "description": "Practice setting boundaries Learning how to be more empathetic can be a big help for kids when it comes to social interactions, but it\u2019s equally important to help your child learn to advocate for themselves and their boundaries when other kids are being pushy, aggressive or just thoughtless.",
+      "published_at": "Th 6, 21 thg 8 2026 11:34:00 GMT",
+      "title": "Teaching Kids About Boundaries - Penn State PRO Wellness",
+      "url": "https://prowellness.childrens.pennstatehealth.org/teaching-kids-about-boundaries/"
+    },
+    {
+      "description": "By teaching children about the importance and value of setting boundaries for healthy friendships, this book provides children with the tools they need to foster their social confidence and emotional well-being. Christina Furnival, MA, LPCC, is a wife, mother of two, writer, author, and licensed mental health therapist.",
+      "published_at": "Th 2, 13 thg 5 2024 23:55:00 GMT",
+      "title": "Teaching kids about healthy friendships and boundaries",
+      "url": "https://therapist.com/families/healthy-friendships-and-boundaries/"
+    }
+  ],
+  "route": "WEB_SEARCH_DISCOVERY",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

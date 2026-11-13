@@ -1,0 +1,80 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:45:18.618811+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-061",
+  "final_url": "https://www.bing.com/search?format=rss&q=%22%22+%22SAWAD%22+2024+%28default+OR+merger+OR+fire+OR+suspension+OR+acquisition+OR+sanction+OR+rights+issue%29",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "\"\" \"SAWAD\" 2024 (default OR merger OR fire OR suspension OR acquisition OR sanction OR rights issue)",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-061/WEB_SEARCH_DISCOVERY.xml",
+  "response_bytes": 6120,
+  "response_sha256": "fad7601f945f2bf6dd097675b5dd6457faec3feafe0889ca80831f4709057b95",
+  "result_count": 10,
+  "results": [
+    {
+      "description": "Official YouTube Help Center where you can find tips and tutorials on using YouTube and other answers to frequently asked questions.",
+      "published_at": "Th 7, 22 thg 8 2026 18:35:00 GMT",
+      "title": "YouTube Help",
+      "url": "https://support.google.com/youtube/?hl=en"
+    },
+    {
+      "description": "YouTube Creator Awards are our way of recognizing the extraordinary effort creators put into their growing channels and to build thriving communities, responsibly. To be eligible for a Creator Award, creators need to meet the eligibility criteria and must follow our policies.",
+      "published_at": "Th 5, 20 thg 8 2026 05:51:00 GMT",
+      "title": "YouTube Creator Awards",
+      "url": "https://support.google.com/youtube/answer/7682560?hl=en"
+    },
+    {
+      "description": "Official YouTube TV Help Center where you can find tips and tutorials on using YouTube TV and other answers to frequently asked questions.",
+      "published_at": "CN, 23 thg 8 2026 18:34:00 GMT",
+      "title": "YouTube TV Help",
+      "url": "https://support.google.com/youtubetv/?hl=en"
+    },
+    {
+      "description": "Create a YouTube channel You can watch, like videos, and subscribe to channels with a Google Account. To upload videos, comment, or make playlists, you need a YouTube channel. Without a channel, you won't have a public presence on YouTube.",
+      "published_at": "Th 7, 22 thg 8 2026 06:46:00 GMT",
+      "title": "Create a YouTube channel - Google Help",
+      "url": "https://support.google.com/youtube/answer/1646861?hl=en"
+    },
+    {
+      "description": "To make sure you\u2019re getting the directions for your account, select from the options below.",
+      "published_at": "Th 6, 21 thg 8 2026 02:30:00 GMT",
+      "title": "Get help signing in to YouTube - Google Help",
+      "url": "https://support.google.com/youtube/troubleshooter/3219097?hl=en"
+    },
+    {
+      "description": "YouTube watch history makes it easy to find videos you recently watched, and, when it\u2019s turned on, allows us to give relevant video recommendations. You can control your watch history by deleting or turning off your history.",
+      "published_at": "Th 6, 21 thg 8 2026 18:07:00 GMT",
+      "title": "View, delete, or turn on or off watch history - Computer - YouTube Help",
+      "url": "https://support.google.com/youtube/answer/95725?hl=en&co=GENIE.Platform%3DDesktop"
+    },
+    {
+      "description": "Circumvention of channel termination If your YouTube channel is terminated, you are prohibited from using, possessing, or creating any other YouTube channels. You are also prohibited from letting others whose YouTube channels have been terminated use your YouTube channel to bypass their termination.",
+      "published_at": "Th 2, 24 thg 8 2026 01:07:00 GMT",
+      "title": "Channel or account terminations - YouTube Help",
+      "url": "https://support.google.com/youtube/answer/2802168?hl=en"
+    },
+    {
+      "description": "\u041e\u0444\u0438\u0446\u0438\u0430\u043b\u044c\u043d\u044b\u0439 \u0441\u043f\u0440\u0430\u0432\u043e\u0447\u043d\u044b\u0439 \u0446\u0435\u043d\u0442\u0440 YouTube, \u0433\u0434\u0435 \u043c\u043e\u0436\u043d\u043e \u043d\u0430\u0439\u0442\u0438 \u0441\u043e\u0432\u0435\u0442\u044b \u0438 \u0440\u0443\u043a\u043e\u0432\u043e\u0434\u0441\u0442\u0432\u0430 \u043f\u043e \u0438\u0441\u043f\u043e\u043b\u044c\u0437\u043e\u0432\u0430\u043d\u0438\u044e \u043f\u0440\u043e\u0434\u0443\u043a\u0442\u0430, \u0430 \u0442\u0430\u043a\u0436\u0435 \u043e\u0442\u0432\u0435\u0442\u044b \u043d\u0430 \u0447\u0430\u0441\u0442\u043e \u0437\u0430\u0434\u0430\u0432\u0430\u0435\u043c\u044b\u0435 \u0432\u043e\u043f\u0440\u043e\u0441\u044b.",
+      "published_at": "Th 7, 22 thg 8 2026 13:06:00 GMT",
+      "title": "C\u043f\u0440\u0430\u0432\u043a\u0430 - YouTube",
+      "url": "https://support.google.com/youtube/?hl=ru"
+    },
+    {
+      "description": "Get a Premium Lite membership on YouTube Premium Lite is a new, lower-priced YouTube Premium membership that offers fewer interruptions so you can watch most YouTube and YouTube Kids videos ad-free, offline, and in the background. Premium Lite memberships available locations You can find a list of available locations for Premium Lite ...",
+      "published_at": "Th 7, 22 thg 8 2026 18:06:00 GMT",
+      "title": "Get a Premium Lite membership on YouTube",
+      "url": "https://support.google.com/youtube/answer/15968883?hl=en"
+    },
+    {
+      "description": "You can view a list of your most recent subscribers on the channel dashboard. You can also check your subscriber count over time in YouTube Studio. View your recent subscribers Sign in to YouTube Studio. On the Dashboard, find the \u201cRecent subscribers\u201d card. Click See all to expand the card. Tip: From the top, you can choose a timeframe and sort the list by subscriber count. Which subscribers are shown Subscribers show on your recent subscribers list if: They chose to make their ...",
+      "published_at": "CN, 23 thg 8 2026 07:21:00 GMT",
+      "title": "Check your recent subscribers - YouTube Help",
+      "url": "https://support.google.com/youtube/answer/7280745?hl=en"
+    }
+  ],
+  "route": "WEB_SEARCH_DISCOVERY",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

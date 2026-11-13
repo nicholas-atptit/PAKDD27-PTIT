@@ -1,0 +1,80 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:45:07.023998+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-037",
+  "final_url": "https://www.bing.com/search?format=rss&q=site%3Aweb.archive.org+%22%22+%225235SS%22+2023",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "site:web.archive.org \"\" \"5235SS\" 2023",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-037/LEGITIMATE_HISTORICAL_WEB_ARCHIVE.xml",
+  "response_bytes": 5594,
+  "response_sha256": "5bba499481bf55cafb90ebd13e6614cb07c20b9845dd03191718efc659ac1524",
+  "result_count": 10,
+  "results": [
+    {
+      "description": "\u673a\u573a\u5730\u666f\u4e0b\u8f7d \u9690\u85cf\u7f6e\u9876\u5e16 [\u6b27\u6d32\u5730\u533a] BOUNDLESS - EGBB \u4f2f\u660e\u7ff0\u673a\u573a v2.0 [X-PLANE11] davidcheung777 2021-07-01 14:55 19239 \u9690\u85cf\u7f6e\u9876\u5e16 [\u6b27\u6d32\u5730\u533a] Boundless Simulations - EINN \u7231\u5c14\u5170 \u9999\u519c\u673a\u573a [X-PLANE11] misakiyi 2022-04-05 14:22 21050 \u9690\u85cf\u7f6e\u9876\u5e16 [\u6b27\u6d32\u5730\u533a] Boundless Simulations - EGSS \u4f26\u6566 \u65af\u5766\u65af\u7279\u5fb7\u673a\u573a [X-PLANE11] \u51e4\u9633\u9f99\u541f 2021-03-12 06:09 14029 \u9690\u85cf\u7f6e\u9876\u5e16 [\u5357\u7f8e\u5730\u533a] AWDesigns - TNCM \u52a0\u52d2\u6bd4 \u5723\u9a6c\u4e01\u5c9b\u7b2c1\u90e8\u5206 v1.91 [X ...",
+      "published_at": "Th 2, 24 thg 8 2026 02:41:00 GMT",
+      "title": "\u673a\u573a\u5730\u666f\u4e0b\u8f7d-X-Plane-\u98de\u884c\u5b9d",
+      "url": "https://www.fsx.org.cn/forum-46-28.html"
+    },
+    {
+      "description": "zhangzheng\u7684\u4e2a\u4eba\u8d44\u6599 ,\u98de\u884c\u5b9d zhangzheng (UID: 62791) \u90ae\u7bb1\u72b6\u6001 \u672a\u9a8c\u8bc1 \u7edf\u8ba1\u4fe1\u606f \u597d\u53cb\u6570 0 | \u56de\u5e16\u6570 11 | \u4e3b\u9898\u6570 2 Gender \u4fdd\u5bc6 Day of birth -",
+      "published_at": "Th 4, 29 thg 7 2026 06:25:00 GMT",
+      "title": "zhangzheng\u7684\u4e2a\u4eba\u8d44\u6599 \u98de\u884c\u5b9d",
+      "url": "https://www.fsx.org.cn/?62791"
+    },
+    {
+      "description": "\u673a\u573a\u5730\u666f\u4e0b\u8f7d \u9690\u85cf\u7f6e\u9876\u5e16 [\u4e9a\u6d32\u5730\u533a] [\u6700\u65b0XP12] UNEE \u4fc4\u7f57\u65af \u514b\u9ea6\u7f57\u6c83\u673a\u573a [X-Plane11/12] 131 2026-06-25 04:33 722 \u9690\u85cf\u7f6e\u9876\u5e16 [\u4e9a\u6d32\u5730\u533a] [2\u4e2a\u66f4\u65b0] Taimodels - OJAI \u7ea6\u65e6 \u963f\u5229\u4e9a\u5973\u738b\u56fd\u9645\u673a\u573a v1.1.0 [XP] \u51e4\u9633\u9f99\u541f 2026-06-23 05:12 693 \u9690\u85cf\u7f6e\u9876\u5e16 [\u4e9a\u6d32\u5730\u533a] [\u6700\u65b0XP12] TaiModels - ZUUU \u4e2d\u56fd \u6210\u90fd \u53cc\u6d41\u56fd\u9645\u673a\u573a [X-PLANE12] jialong5 2026-06-22 14:01 8621 \u9690\u85cf\u7f6e\u9876\u5e16 [\u4e9a\u6d32\u5730\u533a] [\u6700\u65b0XP12] RCTP \u4e2d\u56fd\u53f0\u6e7e \u53f0\u6e7e\u6843\u56ed\u56fd\u9645 ...",
+      "published_at": "Th 2, 24 thg 8 2026 03:59:00 GMT",
+      "title": "\u4e9a\u6d32\u5730\u533a - \u673a\u573a\u5730\u666f\u4e0b\u8f7d-X-Plane-\u98de\u884c\u5b9d",
+      "url": "https://www.fsx.org.cn/forum.php?mod=forumdisplay&fid=46&typeid=16&orderby=lastpost&typeid=16&orderby=lastpost&filter=typeid&page=3"
+    },
+    {
+      "description": "\u673a\u573a\u5730\u666f\u4e0b\u8f7d-X-Plane- [X-Plane11]AMJ\u5730\u666f\u7ec4\u5317\u4eac\u57ce\u5e02\u5730\u666f\u53d1\u5e03! [Sxxx,VATPRC,CFR]",
+      "published_at": "CN, 23 thg 8 2026 13:26:00 GMT",
+      "title": "[X-Plane11]AMJ\u5730\u666f\u7ec4\u5317\u4eac\u57ce\u5e02\u5730\u666f\u53d1\u5e03! [Sxxx,VATPRC,CFR]-X-Plane-\u98de\u884c\u5b9d",
+      "url": "https://www.fsx.org.cn/thread-3011-1-1.html"
+    },
+    {
+      "description": "2AA\u7684\u4e2a\u4eba\u8d44\u6599 ,\u98de\u884c\u5b9d 2AA (UID: 110367) \u90ae\u7bb1\u72b6\u6001 \u5df2\u9a8c\u8bc1 \u7edf\u8ba1\u4fe1\u606f \u597d\u53cb\u6570 0 | \u56de\u5e16\u6570 0 | \u4e3b\u9898\u6570 0 Gender \u4fdd\u5bc6 Day of birth -",
+      "published_at": "Th 5, 20 thg 8 2026 23:09:00 GMT",
+      "title": "2AA\u7684\u4e2a\u4eba\u8d44\u6599 \u98de\u884c\u5b9d",
+      "url": "https://www.fsx.org.cn/?110367"
+    },
+    {
+      "description": "\u9738\u6c14OL\u7684\u4e2a\u4eba\u8d44\u6599 ,\u98de\u884c\u5b9d \u9738\u6c14OL (UID: 116700) \u90ae\u7bb1\u72b6\u6001 \u672a\u9a8c\u8bc1 \u7edf\u8ba1\u4fe1\u606f \u597d\u53cb\u6570 0 | \u56de\u5e16\u6570 3 | \u4e3b\u9898\u6570 0 Gender \u4fdd\u5bc6 Day of birth -",
+      "published_at": "Th 2, 24 thg 8 2026 02:41:00 GMT",
+      "title": "\u9738\u6c14OL\u7684\u4e2a\u4eba\u8d44\u6599 \u98de\u884c\u5b9d",
+      "url": "https://www.fsx.org.cn/space-uid-116700.html"
+    },
+    {
+      "description": "\u98de\u673a\u63d2\u4ef6\u4e0b\u8f7d-\u5fae\u8f6f\u6a21\u62df\u98de\u884c2020/2024- [MSFS2024] TFDi Designs - \u9ea6\u9053 MD11 \u5ba2\u673a+\u8d27\u673a\u7248 v1.07 [MSFS2024]",
+      "published_at": "CN, 23 thg 8 2026 09:37:00 GMT",
+      "title": "[MSFS2024] TFDi Designs - \u9ea6\u9053 MD11 \u5ba2\u673a+\u8d27\u673a\u7248 v1.07 [MSFS2024]-\u5fae\u8f6f\u6a21\u62df\u98de\u884c2020/ ...",
+      "url": "https://www.fsx.org.cn/thread-34506-1-1.html"
+    },
+    {
+      "description": "945698011\u7684\u4e2a\u4eba\u8d44\u6599 ,\u98de\u884c\u5b9d 945698011 (UID: 187887) \u90ae\u7bb1\u72b6\u6001 \u5df2\u9a8c\u8bc1 \u7edf\u8ba1\u4fe1\u606f \u597d\u53cb\u6570 0 | \u56de\u5e16\u6570 0 | \u4e3b\u9898\u6570 0 Gender \u4fdd\u5bc6 Day of birth -",
+      "published_at": "Th 3, 18 thg 8 2026 22:57:00 GMT",
+      "title": "945698011\u7684\u4e2a\u4eba\u8d44\u6599 \u98de\u884c\u5b9d",
+      "url": "https://www.fsx.org.cn/?187887"
+    },
+    {
+      "description": "\u6c42\u63d2\u4ef6\u6e90\u7801\u533a-\u8bba\u575b\u7ba1\u7406-\u6c42aerosoft a340 [msfs2024]\u6b63\u7248\u5206\u6d41",
+      "published_at": "Th 7, 22 thg 8 2026 07:01:00 GMT",
+      "title": "\u6c42aerosoft a340 [msfs2024]\u6b63\u7248\u5206\u6d41-\u8bba\u575b\u7ba1\u7406-\u98de\u884c\u5b9d",
+      "url": "https://www.fsx.org.cn/thread-37357-1-1.html"
+    },
+    {
+      "description": "\u673a\u573a\u5730\u666f\u4e0b\u8f7d-\u5fae\u8f6f\u6a21\u62df\u98de\u884c2020/2024-SamScene3D \u2013 ZSQD \u4e2d\u56fd \u9752\u5c9b \u80f6\u4e1c\u56fd\u9645\u673a\u573a v1.1.2 [MSFS2020/24]",
+      "published_at": "CN, 23 thg 8 2026 14:45:00 GMT",
+      "title": "SamScene3D \u2013 ZSQD \u4e2d\u56fd \u9752\u5c9b \u80f6\u4e1c\u56fd\u9645\u673a\u573a v1.1.2 [MSFS2020/24]-\u5fae\u8f6f\u6a21\u62df\u98de\u884c2020/2024-\u98de\u884c\u5b9d",
+      "url": "https://www.fsx.org.cn/thread-34549-1-1.html"
+    }
+  ],
+  "route": "LEGITIMATE_HISTORICAL_WEB_ARCHIVE",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

@@ -1,0 +1,56 @@
+{
+ "ids_equal": true,
+ "n": 57,
+ "mismatch_mrl_full": 0,
+ "mismatch_duration": 0,
+ "mismatch_t_bottom": 0,
+ "mismatch_c_full": 0,
+ "mismatch_reference_price": 0,
+ "mismatch_recovered": 0,
+ "mismatch_relapse": 0,
+ "mismatch_censor": 0,
+ "qc5_effective_session_mismatch": 0,
+ "exclusion_flow": {
+  "": 57,
+  "RIGHTS_TERMS_UNAVAILABLE": 41,
+  "ZERO_RETAINED_CLOCK": 6,
+  "FROZEN_TECHNICAL_FAIL_NO_PERMITTED_SERIES": 3
+ },
+ "summary_vs_targets": {
+  "n": [
+   57,
+   57,
+   true
+  ],
+  "securities": [
+   33,
+   33,
+   true
+  ],
+  "km_rec_100": [
+   0.9178947368,
+   0.9178947368421053,
+   true
+  ],
+  "mrl_full_median": [
+   -0.1474358962,
+   -0.14743589622990283,
+   true
+  ],
+  "rmst100": [
+   12.6954386,
+   12.695438596491227,
+   true
+  ],
+  "relapse_n": [
+   11,
+   11,
+   true
+  ],
+  "relapse_den": [
+   48,
+   48,
+   true
+  ]
+ }
+}

@@ -1,0 +1,13 @@
+schema: ASEAN_EVENT_RECOVERY_V7_OVERLAP_POLICY_1.0
+frozen_at_utc: "2026-08-24T00:00:00+00:00"
+frozen_before_recovery_outcomes: true
+primary_specification:
+  name: ISOLATED_PRIMARY_SHOCK
+  definition: no_new_semantically_validated_primary_shock_before_min_first_recovery_or_100_sessions
+alternative_specifications:
+  - CENSOR_AT_NEXT_PRIMARY_SHOCK
+  - ALL_EVENTS_SECURITY_CLUSTERED
+  - EXCLUDE_OVERLAP_LE_20_SESSIONS
+  - EXCLUDE_OVERLAP_LE_40_SESSIONS
+overlap_flags_sessions: [5, 10, 20, 40, 60, 100]
+price_outcomes_may_define_event_identity: false

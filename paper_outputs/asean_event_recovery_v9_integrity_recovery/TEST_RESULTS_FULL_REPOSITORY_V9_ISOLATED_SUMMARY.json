@@ -1,0 +1,11 @@
+{
+  "all_passed": true,
+  "errors": 0,
+  "failed_files": [],
+  "failures": 0,
+  "run_root": "pytest_v9_a1_full_08fo2kyk",
+  "schema": "ASEAN_EVENT_RECOVERY_V9_A1_ISOLATED_FULL_TESTS_1.0",
+  "skipped": 0,
+  "test_files": 32,
+  "tests": 504
+}

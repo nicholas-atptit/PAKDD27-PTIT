@@ -1,0 +1,80 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:44:53.052806+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-007",
+  "final_url": "https://www.bing.com/search?format=rss&q=%22Charoen+Pokphand+Indonesia+Tbk%22+%22CPIN%22+2024+%28default+OR+merger+OR+fire+OR+suspension+OR+acquisition+OR+sanction+OR+rights+issue%29",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "\"Charoen Pokphand Indonesia Tbk\" \"CPIN\" 2024 (default OR merger OR fire OR suspension OR acquisition OR sanction OR rights issue)",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-007/WEB_SEARCH_DISCOVERY.xml",
+  "response_bytes": 5578,
+  "response_sha256": "7f6e67728f847ae7eb38bfc3c0b83675742a6d4bda321c48e48c86aa3ee5e4a9",
+  "result_count": 10,
+  "results": [
+    {
+      "description": "\u73fe\u5728JavaScript\u304c\u7121\u52b9\u3067\u3059\u3002 \u30b9\u30dd\u30fc\u30c4\u30ca\u30d3\u306e\u3059\u3079\u3066\u306e\u6a5f\u80fd\u3092\u5229\u7528\u3059\u308b\u305f\u3081\u306b\u306f\u3001JavaScript\u306e\u8a2d\u5b9a\u3092\u6709\u52b9\u306b\u3057\u3066\u304f\u3060\u3055\u3044\u3002 JavaScript\u3092\u6709\u52b9\u306b\u3059\u308b\u65b9\u6cd5\u306b ...",
+      "published_at": "Th 2, 24 thg 8 2026 05:04:00 GMT",
+      "title": "\u30b9\u30dd\u30fc\u30c4\u30ca\u30d3",
+      "url": "https://sports.yahoo.co.jp/"
+    },
+    {
+      "description": "\u6620\u753b\u300c\u8e0a\u308b\u5927\u635c\u67fb\u7dda2\u300d\u653e\u9001\u2192END\u307e\u3055\u304b\u540d\u524d\u306b\u3001\u3048\u3048\u3048\u3063\uff01\u300c\u3042\u306e\u5973\u306e\u5b50\u3060\u3063\u305f\u306e\u304b\u300d \u3059\u307f\u308c\u3055\u3093\u304c\u5e87\u3063\u3066\u6483\u305f\u308c\u305f\u5a18\u304c\u2192\u73fe\u30c8\u30c3\u30d7\u30a2\u30a4\u30c9\u30eb\u3067\u9a12\u7136\u300c\u51fa\u3066\u305f\u306e\u304b\u300d\u300c\u77e5\u3089\u306a\u304b\u3063\u305f\u300d",
+      "published_at": "CN, 23 thg 8 2026 13:04:00 GMT",
+      "title": "Yahoo! JAPAN",
+      "url": "https://www.yahoo.co.jp/"
+    },
+    {
+      "description": "Yahoo!\u8def\u7dda\u60c5\u5831\uff1a\u5168\u56fd\u306e\u8def\u7dda\u3084\u9ad8\u901f\u30d0\u30b9\u3001\u8def\u7dda\u30d0\u30b9\u3001\u98db\u884c\u6a5f\u306e\u4e57\u308a\u63db\u3048\u6848\u5185\u30b5\u30fc\u30d3\u30b9\u3067\u3059\u3002\u59cb\u767a\u30fb\u7d42\u96fb\u691c\u7d22\u3001JR\u30fb\u5730\u4e0b\u9244\u30fb\u79c1\u9244\u306e\u5b9a\u671f\u4ee3\u691c\u7d22\u3001\u65b0\u5e79\u7dda\u30fb\u96fb\u8eca\u306e\u904b\u884c\u60c5\u5831\u3001\u6642\u523b\u8868\u3001\u4e3b\u8981\u7a7a\u6e2f\u306e\u30d5\u30e9\u30a4\u30c8\u60c5\u5831\u3082\u63d0\u4f9b\u4e2d\u3002",
+      "published_at": "CN, 23 thg 8 2026 13:12:00 GMT",
+      "title": "\u4e57\u63db\u6848\u5185\u3001\u6642\u523b\u8868\u3001\u904b\u884c\u60c5\u5831 - Yahoo!\u8def\u7dda\u60c5\u5831",
+      "url": "https://transit.yahoo.co.jp/"
+    },
+    {
+      "description": "Yahoo!\u30cb\u30e5\u30fc\u30b9\u306f\u3001\u65b0\u805e\u30fb\u901a\u4fe1\u793e\u304c\u914d\u4fe1\u3059\u308b\u30cb\u30e5\u30fc\u30b9\u306e\u307b\u304b\u3001\u6620\u50cf\u3001\u96d1\u8a8c\u3084\u500b\u4eba\u306e\u66f8\u304d\u624b\u304c\u57f7\u7b46\u3059\u308b\u8a18\u4e8b\u306a\u3069\u591a\u7a2e\u591a\u69d8\u306a\u30cb\u30e5\u30fc\u30b9\u3092\u63b2\u8f09\u3057\u3066\u3044\u307e\u3059\u3002",
+      "published_at": "Th 6, 03 thg 7 2026 14:26:00 GMT",
+      "title": "Yahoo!\u30cb\u30e5\u30fc\u30b9",
+      "url": "https://news.yahoo.co.jp/"
+    },
+    {
+      "description": "\u56fd\u5185\u306b\u95a2\u3059\u308b\u30cb\u30e5\u30fc\u30b9\u3092\u65b0\u7740\u9806\u306b\u304a\u5c4a\u3051\u3002Yahoo!\u30cb\u30e5\u30fc\u30b9\u3067\u306f\u3001\u65b0\u805e\u30fb\u901a\u4fe1\u793e\u304c\u914d\u4fe1\u3059\u308b\u30cb\u30e5\u30fc\u30b9\u306e\u307b\u304b\u3001\u6620\u50cf\u3001\u5199\u771f\u3084\u500b\u4eba\u306e\u66f8\u304d\u624b\u304c\u57f7\u7b46\u3059\u308b ...",
+      "published_at": "Th 3, 18 thg 8 2026 09:00:00 GMT",
+      "title": "\u56fd\u5185\u30cb\u30e5\u30fc\u30b9 - Yahoo!\u30cb\u30e5\u30fc\u30b9",
+      "url": "https://news.yahoo.co.jp/categories/domestic"
+    },
+    {
+      "description": "\u7d42\u4e86\u5f8c\u3001\u30b9\u30dd\u30fc\u30c4\u30ca\u30d3\u306e\u4e00\u90e8\u306e\u30da\u30fc\u30b8\u306f\u3001Internet Explorer\u304b\u3089Microsoft Edge\u306b\u30ea\u30c0\u30a4\u30ec\u30af\u30c8\u3055\u308c\u307e\u3059\u3002",
+      "published_at": "Th 2, 24 thg 8 2026 05:04:00 GMT",
+      "title": "\u30d7\u30ed\u91ce\u7403 - \u30b9\u30dd\u30fc\u30c4\u30ca\u30d3",
+      "url": "https://baseball.yahoo.co.jp/npb/"
+    },
+    {
+      "description": "\u5409\u7530\u9234\u304c\u5927\u4f1a\u30ec\u30b3\u30fc\u30c9\u30bf\u30a4\u3067\u4eca\u5b632\u52dd\u76ee \u8352\u6728\u512a\u59482\u4f4d\u3001\u6851\u6728\u5fd7\u5e06\u30893\u4f4d \u30b4\u30eb\u30d5\u7dcf\u5408\u30b5\u30a4\u30c8 ALBA Net \u3010\u5973\u5b50\u30b4\u30eb\u30d5\u3011\u5409\u7530\u9234\u304c2\u52dd\u76ee\u300c\u4eca\u65e5\u306f\u5bdd\u3089\u308c\u306a\u3044 ...",
+      "published_at": "CN, 23 thg 8 2026 07:07:00 GMT",
+      "title": "\u30b4\u30eb\u30d5 - \u30b9\u30dd\u30fc\u30c4\u30ca\u30d3",
+      "url": "https://sports.yahoo.co.jp/golf/"
+    },
+    {
+      "description": "\u53f0\u98a8\u306e\u9032\u8def\u4e88\u60f3\u56f3\u3084\u6982\u6cc1\u3092\u78ba\u8a8d\u3067\u304d\u307e\u3059\u3002\u53f0\u98a8\u306b\u3088\u308b\u707d\u5bb3\u306e\u9632\u6b62\u30fb\u8efd\u6e1b\u306b\u53f0\u98a8\u60c5\u5831\u3092\u3054\u6d3b\u7528\u304f\u3060\u3055\u3044\u3002 \u3059\u3079\u3066\u306e\u6a5f\u80fd\u3092\u5229\u7528\u3059\u308b\u306b\u306fJavaScript\u306e\u8a2d\u5b9a\u3092\u6709\u52b9\u306b\u3057\u3066\u304f\u3060\u3055\u3044\u3002JavaScript\u306e\u8a2d\u5b9a\u3092\u5909\u66f4\u3059\u308b\u65b9\u6cd5\u306f\u3002",
+      "published_at": "Th 2, 24 thg 8 2026 05:04:00 GMT",
+      "title": "\u53f0\u98a8\u60c5\u5831 - Yahoo!\u5929\u6c17\u30fb\u707d\u5bb3",
+      "url": "https://typhoon.yahoo.co.jp/weather/typhoon/"
+    },
+    {
+      "description": "Yahoo!\u30de\u30c3\u30d7\u306f\u65e5\u672c\u6700\u5927\u7d1a\u306e\u30dd\u30fc\u30bf\u30eb\u30b5\u30a4\u30c8\u300cYahoo! JAPAN\u300d\u304c\u63d0\u4f9b\u3059\u308b\u5730\u56f3\u30b5\u30fc\u30d3\u30b9\u3002\u30eb\u30fc\u30c8\u691c\u7d22\u30fb\u90f5\u4fbf\u756a\u53f7\u691c\u7d22\u30fb\u8def\u7dda\u306e\u4e57\u308a\u63db\u3048\u3082\u3002\u96e8\u96f2\u30ec\u30fc\u30c0\u30fc\u306a\u3069\u3082\u63b2\u8f09\u3002\u30b9\u30de\u30fc\u30c8\u30d5\u30a9\u30f3\u7248\u3084\u30a2\u30d7\u30ea\u7248\u3082\u30b5\u30af\u30b5\u30af\u3067\u4fbf\u5229\u3002\u65e5\u672c\u5730\u56f3\u306a\u3089Yahoo!\u30de\u30c3\u30d7\u3067\u3002",
+      "published_at": "CN, 23 thg 8 2026 13:12:00 GMT",
+      "title": "\u6771\u4eac\u90fd - Yahoo!\u30de\u30c3\u30d7",
+      "url": "https://map.yahoo.co.jp/address?ac=13"
+    },
+    {
+      "description": "\u30d7\u30ed\u91ce\u7403\u306e\u500b\u4eba\u6210\u7e3e\u3092\u304a\u5c4a\u3051\u3057\u307e\u3059\u3002",
+      "published_at": "Th 2, 24 thg 8 2026 04:57:00 GMT",
+      "title": "\u500b\u4eba\u6210\u7e3e - \u30d7\u30ed\u91ce\u7403 - \u30b9\u30dd\u30fc\u30c4\u30ca\u30d3",
+      "url": "https://baseball.yahoo.co.jp/npb/stats/"
+    }
+  ],
+  "route": "WEB_SEARCH_DISCOVERY",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

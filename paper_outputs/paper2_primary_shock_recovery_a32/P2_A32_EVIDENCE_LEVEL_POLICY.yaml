@@ -1,0 +1,13 @@
+schema: P2_A32_EVIDENCE_LEVEL_POLICY_1.0
+levels:
+  LEVEL_0_METADATA_ONLY: identity/timestamp/source only
+  LEVEL_1_TITLE_CATEGORY: usable official title and/or official category/type
+  LEVEL_2_OFFICIAL_BODY: usable official index/announcement/descriptive body
+  LEVEL_3_FULL_DOCUMENT_TEXT: attachment retrieved, parsed, and TEXT_USABLE
+precedence:
+- LEVEL_3_FULL_DOCUMENT_TEXT
+- LEVEL_2_OFFICIAL_BODY
+- LEVEL_1_TITLE_CATEGORY
+- LEVEL_0_METADATA_ONLY
+attachment_present_is_not_text_extracted: true
+metadata_only_is_not_full_document_text: true

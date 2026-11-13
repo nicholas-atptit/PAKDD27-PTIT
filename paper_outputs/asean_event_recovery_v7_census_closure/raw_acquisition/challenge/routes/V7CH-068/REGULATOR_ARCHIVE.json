@@ -1,0 +1,80 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:45:20.950939+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-068",
+  "final_url": "https://www.bing.com/search?format=rss&q=site%3Asec.or.th+%22%22+OR+%22TPIPP%22+2025",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "site:sec.or.th \"\" OR \"TPIPP\" 2025",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-068/REGULATOR_ARCHIVE.xml",
+  "response_bytes": 5143,
+  "response_sha256": "6b3e17d6e4c5623d27e3c92f101fa903d13e92b8de3746d4cb9b83d2e33346ee",
+  "result_count": 10,
+  "results": [
+    {
+      "description": "Enter your location to find a nearby store. Use the Walmart store locator to find your nearest Walmart locations, check store hours, and find services like Grocery Pickup, Pharmacy, Vision Centre, Photo Centre, and more.",
+      "published_at": "Th 7, 22 thg 8 2026 18:35:00 GMT",
+      "title": "Walmart Stores Near Me - Locations, Hours & Services",
+      "url": "https://www.walmart.com/store-finder"
+    },
+    {
+      "description": "Shop Walmart.com today for Every Day Low Prices. Join Walmart+ for unlimited free delivery from your store & free shipping with no order minimum. Start your free 30-day trial now!",
+      "published_at": "CN, 23 thg 8 2026 13:04:00 GMT",
+      "title": "Walmart | Save Money. Live better.",
+      "url": "https://www.walmart.com/"
+    },
+    {
+      "description": "Find nearby Walmart locations using Google Maps.",
+      "published_at": "CN, 23 thg 8 2026 21:04:00 GMT",
+      "title": "Google Maps",
+      "url": "https://www.google.com/maps/search/walmart%20near%20me"
+    },
+    {
+      "description": "Browse through all Walmart store locations in Store-finder, null to find the most convenient one for you.",
+      "published_at": "CN, 23 thg 8 2026 13:19:00 GMT",
+      "title": "Store-finder Store Directory | Walmart Stores",
+      "url": "https://www.walmart.com/store-directory/[state]/store-finder"
+    },
+    {
+      "description": "Map data \u00a92026 Google Terms 20 km Directions",
+      "published_at": "Th 7, 22 thg 8 2026 18:21:00 GMT",
+      "title": "Google Maps",
+      "url": "https://www.google.com/maps/search/walmart+near+me/"
+    },
+    {
+      "description": "The quickest and easiest way to find a store near you is to use our store finder. Simply enter your zip code or city and state, and we\u2019ll show you the stores in your area, plus details like the store hours, address and phone number. Happy shopping! Stock pricing delayed by 20 minutes. \u00a9 2026 Walmart Inc. All Rights Reserved.",
+      "published_at": "CN, 23 thg 8 2026 19:24:00 GMT",
+      "title": "How do I find information about my local stores? - Walmart Corporate",
+      "url": "https://corporate.walmart.com/askwalmart/how-do-i-find-information-about-my-local-stores"
+    },
+    {
+      "description": "Use our interactive map to discover the closest Walmart stores in your area with accurate location data and navigation assistance. Walmart hours vary by store location, city, department, pharmacy schedule, pickup availability, delivery windows, and holiday hours. The hours below are general estimates for many Walmart stores in the United States.",
+      "published_at": "Th 2, 24 thg 8 2026 03:38:00 GMT",
+      "title": "WALMART Locations - Store Locator Tool",
+      "url": "https://storelocatortool.com/v3/walmart-locations/"
+    },
+    {
+      "description": "Find Walmart near you, compare addresses and distance, and check hours, contact details and directions when available.",
+      "published_at": "CN, 23 thg 8 2026 19:24:00 GMT",
+      "title": "Walmart Near Me: Locations & Directions | isitnearme.com",
+      "url": "https://isitnearme.com/walmart-near-me/"
+    },
+    {
+      "description": "Stay with us and don't miss any of them! Walmart operates different types of stores, such as supercenters, discount stores or neighbourhood markets, as well as different divisions, e.g. Walmart U.S., Walmart International, Sam's Club and Global eCommerce.",
+      "published_at": "Th 7, 22 thg 8 2026 22:03:00 GMT",
+      "title": "Walmart - Store Locator & Hours",
+      "url": "https://www.storeopeninghours.com/retailers/walmart"
+    },
+    {
+      "description": "Find your nearest Walmart, check availability, plan your visit, and shop smarter with this simple Walmart store locator guide.",
+      "published_at": "Th 2, 17 thg 8 2026 08:18:00 GMT",
+      "title": "How to Locate Walmart Stores Near Me | Easy Store Finder 2026",
+      "url": "https://www.youtube.com/watch?v=Xr8cvlph33I"
+    }
+  ],
+  "route": "REGULATOR_ARCHIVE",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

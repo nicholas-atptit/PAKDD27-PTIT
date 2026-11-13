@@ -1,0 +1,15 @@
+{
+  "EVENT_RECALL_AUDIT_READY_V9": "FALSE",
+  "OPEN_RECALL_READY_V9": "TRUE",
+  "POSITIVE_CONTROL_RECALL_READY_V9": "FALSE",
+  "critical_primary_misses": 0,
+  "known_event_rediscovery_sensitivity": 0.0,
+  "known_primary_rediscovery_sensitivity": 0.0,
+  "open_cells_assigned": 400,
+  "open_cells_evaluable": 377,
+  "positive_controls_assigned": 200,
+  "positive_controls_evaluable": 200,
+  "primary_controls_assigned": 80,
+  "primary_miss_upper_95": 0.0,
+  "searcher_type": "MODEL_ASSISTED_INDEPENDENT_PUBLIC_SEARCH_NOT_HUMAN"
+}

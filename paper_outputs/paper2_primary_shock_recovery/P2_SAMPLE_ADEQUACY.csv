@@ -1,0 +1,9 @@
+dimension,market,value,assessment_rule,passes_descriptive_requirement
+TECHNICAL_PRIMARY_EVENTS,Indonesia,7,descriptive survival requires >=1 valid observation per market,True
+TECHNICAL_PRIMARY_EVENTS,Malaysia,1,descriptive survival requires >=1 valid observation per market,True
+TECHNICAL_PRIMARY_EVENTS,Thailand,36,descriptive survival requires >=1 valid observation per market,True
+TECHNICAL_PRIMARY_EVENTS,Vietnam,0,descriptive survival requires >=1 valid observation per market,False
+UNIQUE_ISSUERS,Indonesia,6,reported; concentration handled by weighting robustness,True
+UNIQUE_ISSUERS,Malaysia,1,reported; concentration handled by weighting robustness,True
+UNIQUE_ISSUERS,Thailand,19,reported; concentration handled by weighting robustness,True
+UNIQUE_ISSUERS,Vietnam,0,reported; concentration handled by weighting robustness,True

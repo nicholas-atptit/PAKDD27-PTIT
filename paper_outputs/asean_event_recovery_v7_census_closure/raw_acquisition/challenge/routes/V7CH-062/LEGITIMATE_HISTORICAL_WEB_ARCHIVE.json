@@ -1,0 +1,80 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:45:19.302314+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-062",
+  "final_url": "https://www.bing.com/search?format=rss&q=site%3Aweb.archive.org+%22%22+%22TPIPL%22+2024",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "site:web.archive.org \"\" \"TPIPL\" 2024",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-062/LEGITIMATE_HISTORICAL_WEB_ARCHIVE.xml",
+  "response_bytes": 7408,
+  "response_sha256": "8d6e4aa6930e3318dc0cd2a73b9b88bc7b5d2ff388fc35755c17ee7cfdba6f81",
+  "result_count": 10,
+  "results": [
+    {
+      "description": "The Windows Get Help app is a centralized hub for accessing a wide range of resources, including tutorials, FAQs, community forums, and direct assistance from Microsoft support personnel.",
+      "published_at": "CN, 23 thg 8 2026 08:04:00 GMT",
+      "title": "About Get Help | Microsoft Support",
+      "url": "https://support.microsoft.com/en-US/support/get-help/about-get-help"
+    },
+    {
+      "description": "\u30d8\u30eb\u30d7\u306b\u3064\u3044\u3066 Windows Get Help \u30a2\u30d7\u30ea\u306f\u3001\u30c1\u30e5\u30fc\u30c8\u30ea\u30a2\u30eb\u3001FAQ\u3001\u30b3\u30df\u30e5\u30cb\u30c6\u30a3 \u30d5\u30a9\u30fc\u30e9\u30e0\u3001Microsoft \u30b5\u30dd\u30fc\u30c8\u62c5\u5f53\u8005\u304b\u3089\u306e\u76f4\u63a5\u30b5\u30dd\u30fc\u30c8\u306a\u3069\u3001\u3055\u307e\u3056\u307e\u306a\u30ea\u30bd\u30fc\u30b9\u306b\u30a2\u30af\u30bb\u30b9\u3059\u308b\u305f\u3081\u306e\u4e00\u5143\u5316\u3055\u308c\u305f\u30cf\u30d6\u3067\u3059\u3002",
+      "published_at": "CN, 23 thg 8 2026 11:53:00 GMT",
+      "title": "\u30d8\u30eb\u30d7\u306b\u3064\u3044\u3066 | Microsoft Support",
+      "url": "https://support.microsoft.com/ja-JP/support/get-help/about-get-help"
+    },
+    {
+      "description": "Run the troubleshooter in Get Help If the troubleshooter in Get Help app is unable to resolve your issue or If you are using an older version of Windows or a mobile device, please skip to General troubleshooting steps. General troubleshooting Select Start > Settings > System > Troubleshoot > Other troubleshooters.",
+      "published_at": "CN, 23 thg 8 2026 11:31:00 GMT",
+      "title": "Windows Update Troubleshooter - Microsoft Support",
+      "url": "https://support.microsoft.com/en-us/windows/windows-update-troubleshooter-19bc41ca-ad72-ae67-af3c-89ce169755dd"
+    },
+    {
+      "description": "\u4ee5\u4e0b\u662f\u67e5\u627e Windows \u5e2e\u52a9\u7684\u591a\u79cd\u4e0d\u540c\u65b9\u6cd5: \u641c\u7d22\u5e2e\u52a9 - \u5728\u4efb\u52a1\u680f\u4e0a\u7684\u641c\u7d22\u6846\u4e2d\u8f93\u5165\u95ee\u9898\u6216\u5173\u952e\u5b57\uff0c\u4ee5\u67e5\u627e\u5e94\u7528\u3001\u6587\u4ef6\u548c\u8bbe\u7f6e\u5e76\u4ece Web \u83b7\u53d6\u5e2e\u52a9\u3002 support.microsoft.com - \u524d\u5f80 support.microsoft.com/windows \u4ee5\u67e5\u627e\u66f4\u52a0\u590d\u6742\u7684\u95ee\u9898\u7684\u7b54\u6848\u3001\u6d4f\u89c8\u4e0d\u540c\u7c7b\u522b\u7684\u652f\u6301\u5185\u5bb9\u3001\u8054\u7cfb\u652f\u6301\u4eba\u5458\u3002",
+      "published_at": "CN, 23 thg 8 2026 13:12:00 GMT",
+      "title": "\u5728 Windows \u4e2d\u5982\u4f55\u83b7\u53d6\u5e2e\u52a9 - Microsoft \u652f\u6301",
+      "url": "https://support.microsoft.com/zh-cn/windows/%E5%9C%A8-windows-%E4%B8%AD%E5%A6%82%E4%BD%95%E8%8E%B7%E5%8F%96%E5%B8%AE%E5%8A%A9-711b6492-0435-0038-8706-7c6b0feb200a"
+    },
+    {
+      "description": "\u5982\u679c\u4f60\u7684\u7535\u8111\u5b58\u50a8\u7a7a\u95f4\u4e0d\u8db3\uff0c\u4f60\u53ef\u80fd\u4f1a\u6ce8\u610f\u5230\u6027\u80fd\u8f83\u6162\u6216\u5b89\u88c5 Windows \u66f4\u65b0\u65f6\u9047\u5230\u95ee\u9898\u3002 \u91ca\u653e\u7a7a\u95f4\u53ef\u5e2e\u52a9\u8bbe\u5907\u66f4\u597d\u5730\u8fd0\u884c\u5e76\u4fdd\u6301\u5b89\u5168\u3002 \u4e0b\u9762\u662f\u5728 Windows \u4e2d\u91ca\u653e\u7a7a\u95f4\u7684\u51e0\u79cd\u7b80\u5355\u65b9\u6cd5\u3002 \u6309\u987a\u5e8f\u5c1d\u8bd5\u5b83\u4eec - \u5728\u6bcf\u4e00\u4e2a\u6b65\u9aa4\u4e4b\u540e\uff0c\u68c0\u67e5\u67e5\u770b\u662f\u5426\u91ca\u653e\u4e86\u8db3\u591f\u7684\u7a7a\u95f4\uff0c\u7136\u540e\u518d\u7ee7\u7eed\u4e0b\u4e00\u6b65\u3002",
+      "published_at": "CN, 23 thg 8 2026 08:04:00 GMT",
+      "title": "\u91ca\u653e Windows \u4e2d\u7684\u9a71\u52a8\u5668\u7a7a\u95f4 | Microsoft Support",
+      "url": "https://support.microsoft.com/zh-CN/Windows/experience/storage-filemanagement/free-up-drive-space-in-windows"
+    },
+    {
+      "description": "Run the Windows audio troubleshooter If you are using a Windows 11 device, start by running the automated audio troubleshooter in the Get Help app. It will automatically run diagnostics and attempt to fix most audio problems. If you are using an older version of Windows or a mobile device, please skip to General troubleshooting steps.",
+      "published_at": "CN, 23 thg 8 2026 20:07:00 GMT",
+      "title": "Fix sound or audio problems in Windows | Microsoft Support",
+      "url": "https://support.microsoft.com/en-US/Windows/Hardware/Audio/fix-sound-or-audio-problems-in-windows"
+    },
+    {
+      "description": "Apprenez \u00e0 activer Windows \u00e0 l'aide d'une cl\u00e9 de produit ou d'une licence num\u00e9rique, \u00e0 v\u00e9rifier l'\u00e9tat de votre activation et \u00e0 lier votre compte Microsoft.",
+      "published_at": "CN, 23 thg 8 2026 16:32:00 GMT",
+      "title": "Activer Windows | Microsoft Support",
+      "url": "https://support.microsoft.com/fr-FR/Windows/activation/activate-windows"
+    },
+    {
+      "description": "Windows 11 Windows 10 Activation helps verify that your copy of Windows is genuine and hasn\u2019t been used on more devices than the Microsoft Software License Terms allow. This article will help you troubleshoot and fix common activation errors in Windows. For help finding your product key, see Find your Windows product key. For troubleshooting and other info about updating Windows 11, see Windows Update: FAQ or Troubleshoot problems updating Windows. For info on upgrading to Windows 11, see ...",
+      "published_at": "CN, 23 thg 8 2026 21:11:00 GMT",
+      "title": "Get help with Windows activation errors | Microsoft Support",
+      "url": "https://support.microsoft.com/en-US/Windows/activation/get-help-with-windows-activation-errors"
+    },
+    {
+      "description": "An existing Windows 10 device can be upgraded to Windows 11 if it meets the following criteria: The device is running a currently supported version of Windows 10. If the device isn't currently running a supported version of Windows 10, upgrade to a supported version of Windows 10. The device meets the minimum hardware specifications to run Windows 11. Specific timing for Windows 11 upgrade rollouts varies by device. Additionally, certain features have specific hardware requirements. For more ...",
+      "published_at": "CN, 23 thg 8 2026 11:03:00 GMT",
+      "title": "Can I upgrade to Windows 11? | Microsoft Support",
+      "url": "https://support.microsoft.com/en-US/Windows/Deployment/Install-Upgrade/can-i-upgrade-to-windows-11"
+    },
+    {
+      "description": "The Windows taskbar is a central part of the Windows operating system that helps you launch apps, switch between open windows, and access system features like notifications, search, and the Start menu. In Windows 11 and Windows 10, the taskbar can be customized to better match how you work\u2014whether that means centering taskbar icons, pinning your most-used apps, or controlling which system tray icons are visible. Customizing the taskbar lets you streamline multitasking and keep essential ...",
+      "published_at": "CN, 23 thg 8 2026 12:57:00 GMT",
+      "title": "Customize the Taskbar in Windows | Microsoft Support",
+      "url": "https://support.microsoft.com/en-US/Windows/Experience/Personalization/customize-the-taskbar-in-windows"
+    }
+  ],
+  "route": "LEGITIMATE_HISTORICAL_WEB_ARCHIVE",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

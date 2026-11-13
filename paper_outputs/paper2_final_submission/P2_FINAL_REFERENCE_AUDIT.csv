@@ -1,0 +1,9 @@
+reference_id,citation,used_for,official_url,metadata_verification,included
+1,"Campbell, J.Y., Lo, A.W., and MacKinlay, A.C. (1997). The Econometrics of Financial Markets. Princeton University Press.",Event-study tradition and financial-event measurement context,https://assets.press.princeton.edu/catalogs/econ16.pdf,VERIFIED_PUBLISHER_CATALOG_2026-08-28,True
+2,"Kaplan, E.L., and Meier, P. (1958). Nonparametric Estimation from Incomplete Observations. JASA 53, 457–481.",Product-limit estimation with right censoring,https://doi.org/10.1080/01621459.1958.10501452,VERIFIED_OFFICIAL_PUBLISHER_2026-08-28,True
+3,"Royston, P., and Parmar, M.K.B. (2013). Restricted mean survival time: an alternative to the hazard ratio. BMC Medical Research Methodology 13, 152.",RMST as area under the survival curve through a supported horizon,https://doi.org/10.1186/1471-2288-13-152,VERIFIED_OFFICIAL_PUBLISHER_2026-08-28,True
+4,"Cox, D.R. (1972). Regression Models and Life-Tables. JRSS B 34, 187–202.",Conditional proportional-hazards model definition and diagnostics requirement,https://doi.org/10.1111/j.2517-6161.1972.tb00899.x,VERIFIED_OFFICIAL_PUBLISHER_2026-08-28,True
+REMOVED-DM,Diebold-Mariano forecasting reference,NONE,,REMOVED_UNUSED_NOT_RELEVANT_TO_EMPIRICAL_RECOVERY_MANUSCRIPT,False
+REMOVED-GW,Giacomini-White forecasting reference,NONE,,REMOVED_UNUSED_NOT_RELEVANT_TO_EMPIRICAL_RECOVERY_MANUSCRIPT,False
+REMOVED-T,Tashman forecasting reference,NONE,,REMOVED_UNUSED_NOT_RELEVANT_TO_EMPIRICAL_RECOVERY_MANUSCRIPT,False
+REMOVED-W,West forecasting reference,NONE,,REMOVED_UNUSED_NOT_RELEVANT_TO_EMPIRICAL_RECOVERY_MANUSCRIPT,False

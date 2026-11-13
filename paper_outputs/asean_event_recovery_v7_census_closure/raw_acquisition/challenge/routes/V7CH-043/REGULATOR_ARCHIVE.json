@@ -1,0 +1,80 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:45:08.528603+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-043",
+  "final_url": "https://www.bing.com/search?format=rss&q=site%3Asc.com.my+%22%22+OR+%223034%22+2025",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "site:sc.com.my \"\" OR \"3034\" 2025",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-043/REGULATOR_ARCHIVE.xml",
+  "response_bytes": 4141,
+  "response_sha256": "f13a4bb4fbd19b5eb7bb6fa23f7501218e600ca2f89ff4d35d12ac9bf687a05c",
+  "result_count": 10,
+  "results": [
+    {
+      "description": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
+      "published_at": "CN, 23 thg 8 2026 13:12:00 GMT",
+      "title": "YouTube",
+      "url": "https://www.youtube.com/"
+    },
+    {
+      "description": "Olivia Rodrigo reacts to her Watch History (you seem pretty sad for a girl so in love) YouTube 1.5M views \u2022 2 months ago CC 5:02",
+      "published_at": "CN, 23 thg 8 2026 13:12:00 GMT",
+      "title": "YouTube - YouTube",
+      "url": "https://www.youtube.com/youtube"
+    },
+    {
+      "description": "With the YouTube Music app, enjoy over 100 million songs at your fingertips, plus albums, playlists, remixes, music videos, live performances, covers, and hard-to-find music you can\u2019t get...",
+      "published_at": "CN, 23 thg 8 2026 13:12:00 GMT",
+      "title": "YouTube Music",
+      "url": "https://music.youtube.com/"
+    },
+    {
+      "description": "Get the official YouTube app on Android phones and tablets. See what the world is watching -- from the hottest music videos to what\u2019s popular in gaming, fashion, beauty, news, learning and more....",
+      "published_at": "CN, 23 thg 8 2026 18:27:00 GMT",
+      "title": "YouTube - Apps on Google Play",
+      "url": "https://play.google.com/store/apps/details?id=com.google.android.youtube&hl=en-US"
+    },
+    {
+      "description": "Share your videos with friends, family, and the world.",
+      "published_at": "CN, 23 thg 8 2026 19:02:00 GMT",
+      "title": "YouTube - Google Accounts",
+      "url": "https://accounts.google.com/InteractiveLogin?service=youtube"
+    },
+    {
+      "description": "AboutPressCopyrightContact usCreatorsAdvertiseDevelopersTermsPrivacyPolicy & SafetyHow YouTube worksTest new featuresNFL Sunday Ticket \u00a9 2026 Google LLC",
+      "published_at": "CN, 23 thg 8 2026 13:12:00 GMT",
+      "title": "YouTube",
+      "url": "https://www.youtube.com/feed/homepage"
+    },
+    {
+      "description": "YouTube",
+      "published_at": "Th 7, 22 thg 8 2026 15:50:00 GMT",
+      "title": "YouTube",
+      "url": "https://www.youtube.com/%3C/"
+    },
+    {
+      "description": "Share your videos and discover content from friends, family, and creators worldwide on YouTube.",
+      "published_at": "CN, 23 thg 8 2026 08:04:00 GMT",
+      "title": "YouTube",
+      "url": "https://www.youtube.com/@en.---"
+    },
+    {
+      "description": "Explore and enjoy a wide range of videos, music, and more on YouTube.",
+      "published_at": "CN, 23 thg 8 2026 07:57:00 GMT",
+      "title": "YouTube",
+      "url": "https://www.youtube.com/@________________."
+    },
+    {
+      "description": "YouTube Kids provides a more contained environment for kids to explore YouTube and makes it easier for parents and caregivers to guide their journey.",
+      "published_at": "CN, 23 thg 8 2026 13:04:00 GMT",
+      "title": "YouTube Kids",
+      "url": "https://www.youtubekids.com/"
+    }
+  ],
+  "route": "REGULATOR_ARCHIVE",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

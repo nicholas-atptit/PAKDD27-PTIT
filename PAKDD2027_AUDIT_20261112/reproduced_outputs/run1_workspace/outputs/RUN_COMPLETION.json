@@ -1,0 +1,9 @@
+{
+  "at_utc": "2026-11-12T12:07:57.305599+00:00",
+  "registry_records": 359,
+  "conditions": 13,
+  "outcome_rows": 418,
+  "path_observations": 111586,
+  "reviewed_source_artifacts": 115,
+  "policy_sha256": "8718bc794bb4ca0a6ba1191218b39e3b0ae385975b2e5f48e14f0bdf18d34d68"
+}

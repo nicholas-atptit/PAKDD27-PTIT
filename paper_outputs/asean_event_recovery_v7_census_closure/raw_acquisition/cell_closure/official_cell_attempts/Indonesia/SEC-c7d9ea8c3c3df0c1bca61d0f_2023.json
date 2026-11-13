@@ -1,0 +1,228 @@
+{
+  "access_control_bypass_used": false,
+  "acquisition_method": "OFFICIAL_IDX_CANONICAL_MIRROR_EXACT_GAP_QUERY",
+  "archive_pages_inspected": 1,
+  "attempt_timestamp": "2026-08-24T05:29:54.774509+00:00",
+  "closure_evidence": "NONTERMINAL_EXACT_GAP_ATTEMPT;NO_COMPLETE_ENUMERATION_EVIDENCE",
+  "date_range_observed_end": "2023-08-24",
+  "date_range_observed_start": "2023-01-01",
+  "final_url": "https://block.idx.id/primary/NewsAnnouncement/GetAllAnnouncement?keywords=MAPI&pageNumber=1&pageSize=1000&dateFrom=20230101&dateTo=20230824&lang=en",
+  "http_access_result": "HTTP_200",
+  "http_status": 200,
+  "market": "Indonesia",
+  "notes": "Old-window IDX response cannot establish full archive enumeration.",
+  "ontology_filter_applied": false,
+  "primary_status_after": "PARTIAL",
+  "primary_status_before": "PARTIAL",
+  "provider_declared_total": 4,
+  "records_retrieved": 4,
+  "request_error": "",
+  "request_params": {
+    "dateFrom": "20230101",
+    "dateTo": "20230824",
+    "keywords": "MAPI",
+    "lang": "en",
+    "pageNumber": 1,
+    "pageSize": 1000
+  },
+  "request_url": "https://block.idx.id/primary/NewsAnnouncement/GetAllAnnouncement",
+  "response_bytes": 10249,
+  "response_headers": {
+    "Age": "0",
+    "CF-RAY": "a2fff6518b18e5d4-HKG",
+    "Cache-Control": "public, max-age=300",
+    "Connection": "keep-alive",
+    "Content-Encoding": "gzip",
+    "Content-Type": "application/json; charset=utf-8",
+    "Date": "Mon, 24 Aug 2026 05:29:56 GMT",
+    "Expires": "-1",
+    "Permissions-Policy": "geolocation=(), camera=(), microphone=()",
+    "Referrer-Policy": "strict-origin-when-cross-origin",
+    "Server": "cloudflare",
+    "Set-Cookie": "EGRUM_BTM=e386a2f1-66d5-4d0c-bff2-eb4eae9d8f1d#~#1.B.11||0; path=/; secure, __cf_bm=YNUBrqGkapizoqdBe8vVX7t85cXJvwDuIT3zTWQ23Ew-1787549396.7261856-1.0.1.1-vV0GqdTCvzPLnIKTXptz5Teio.rFy1W2gJliCy7Z4rTGBaAAivC_DYKB3In5Ox8XyVQKLgZYmw0T4XZcjnYWzkBS6_rTlOpaSBaJT62Vm.2zkUMZLGkGF9P2VKbQA3tF; HttpOnly; SameSite=None; Secure; Path=/; Domain=idx.id; Expires=Mon, 24 Aug 2026 05:59:56 GMT",
+    "Strict-Transport-Security": "max-age=63072000; includeSubDomains; preload, max-age=31536000; includeSubDomains; preload",
+    "Transfer-Encoding": "chunked",
+    "X-Cache": "MISS",
+    "X-Cache-Hits": "0",
+    "X-Content-Type-Options": "nosniff, nosniff",
+    "X-Frame-Options": "SAMEORIGIN, SAMEORIGIN",
+    "X-Permitted-Cross-Domain-Policies": "strict-origin-when-cross-origin;",
+    "X-Served-By": "app1",
+    "X-XSS-Protection": "0",
+    "cf-cache-status": "DYNAMIC"
+  },
+  "response_json": {
+    "ItemCount": 4,
+    "Items": [
+      {
+        "AnnouncementNo": "L-085/CS/EA/MAPI/0823",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/f8a6717af4_dabc608f49.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230804_MAPI_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31358090.pdf",
+            "PDFFilename": "f8a6717af4_dabc608f49.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/f00a3a5be0_f7f106df0b.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230804_MAPI_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31358090_lamp2.pdf",
+            "PDFFilename": "f00a3a5be0_f7f106df0b.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/d6ae4a81b8_6df73e6032.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230804_MAPI_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31358090_lamp1.pdf",
+            "PDFFilename": "d6ae4a81b8_6df73e6032.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/c254aba49f_0afee0352f.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230804_MAPI_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31358090_lamp3.pdf",
+            "PDFFilename": "c254aba49f_0afee0352f.pdf"
+          }
+        ],
+        "Code": "MAPI                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230810112740-L-085/CS/EA/MAPI/0823_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31358090-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31358090-0\",\"PDFFilename\":\"f00a3a5be0_f7f106df0b.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/f00a3a5be0_f7f106df0b.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230804_MAPI_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31358090_lamp2.pdf\"},{\"JMSXGroupID\":\"f-31358090-0\",\"PDFFilename\":\"d6ae4a81b8_6df73e6032.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/d6ae4a81b8_6df73e6032.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230804_MAPI_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31358090_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31358090-0\",\"PDFFilename\":\"c254aba49f_0afee0352f.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/c254aba49f_0afee0352f.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230804_MAPI_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31358090_lamp3.pdf\"},{\"JMSXGroupID\":\"f-31358090-0\",\"PDFFilename\":\"f8a6717af4_dabc608f49.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/f8a6717af4_dabc608f49.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230804_MAPI_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31358090.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-08-10T11:27:40",
+        "Title": "Monthly Report of Securities Holders Registration"
+      },
+      {
+        "AnnouncementNo": "L-084/CS/EA/MAPI/0723",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/db782ca9b9_e8fc4a062e.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230726_MAPI_Laporan Informasi dan Fakta Material_31354597.pdf",
+            "PDFFilename": "db782ca9b9_e8fc4a062e.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/a4c6ddb720_edc96bafe3.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230726_MAPI_Laporan Informasi dan Fakta Material_31354597_lamp2.pdf",
+            "PDFFilename": "a4c6ddb720_edc96bafe3.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/56f703ec8f_7d541679c5.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230726_MAPI_Laporan Informasi dan Fakta Material_31354597_lamp1.pdf",
+            "PDFFilename": "56f703ec8f_7d541679c5.pdf"
+          }
+        ],
+        "Code": "MAPI                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230726183424-L-084/CS/EA/MAPI/0723_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31354597-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31354597-0\",\"PDFFilename\":\"db782ca9b9_e8fc4a062e.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/db782ca9b9_e8fc4a062e.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230726_MAPI_Laporan Informasi dan Fakta Material_31354597.pdf\"},{\"JMSXGroupID\":\"f-31354597-0\",\"PDFFilename\":\"a4c6ddb720_edc96bafe3.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/a4c6ddb720_edc96bafe3.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230726_MAPI_Laporan Informasi dan Fakta Material_31354597_lamp2.pdf\"},{\"JMSXGroupID\":\"f-31354597-0\",\"PDFFilename\":\"56f703ec8f_7d541679c5.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/56f703ec8f_7d541679c5.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230726_MAPI_Laporan Informasi dan Fakta Material_31354597_lamp1.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-07-26T18:34:24",
+        "Title": "Material Information or Facts Report Press Release of Financial Report of First Half 2023 (Un Audited) PT Mitra Adiperkasa Tbk "
+      },
+      {
+        "AnnouncementNo": "L-078/CS/EA/MAPI/0723",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/edbb4f6c17_34523923c1.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230713_MAPI_Perubahan Corsec Komite Audit Alamat NPWP Internal Audit_31341274.pdf",
+            "PDFFilename": "edbb4f6c17_34523923c1.pdf"
+          }
+        ],
+        "Code": "MAPI                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230713095950-L-078/CS/EA/MAPI/0723_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31341274-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "{\"JMSXGroupID\":\"f-31341274-0\",\"PDFFilename\":\"edbb4f6c17_34523923c1.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/edbb4f6c17_34523923c1.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230713_MAPI_Perubahan Corsec Komite Audit Alamat NPWP Internal Audit_31341274.pdf\"}",
+        "Perihal": null,
+        "PublishDate": "2023-07-13T09:59:50",
+        "Title": "Change of Corporate Secretary/Audit Committee/Adress/NPWP/Internal Audit"
+      },
+      {
+        "AnnouncementNo": "L-075/CS/EA/MAPI/0723",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/3548615729_4d8802e687.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230706_MAPI_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31337774.pdf",
+            "PDFFilename": "3548615729_4d8802e687.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/02ade6c5ce_c45fb96f0c.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230706_MAPI_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31337774_lamp1.pdf",
+            "PDFFilename": "02ade6c5ce_c45fb96f0c.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/c9048e69f1_67c254d320.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230706_MAPI_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31337774_lamp3.pdf",
+            "PDFFilename": "c9048e69f1_67c254d320.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/62a5e99a8e_6ded95224e.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230706_MAPI_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31337774_lamp2.pdf",
+            "PDFFilename": "62a5e99a8e_6ded95224e.pdf"
+          }
+        ],
+        "Code": "MAPI                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230710123222-L-075/CS/EA/MAPI/0723_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31337774-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31337774-0\",\"PDFFilename\":\"02ade6c5ce_c45fb96f0c.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/02ade6c5ce_c45fb96f0c.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230706_MAPI_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31337774_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31337774-0\",\"PDFFilename\":\"c9048e69f1_67c254d320.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/c9048e69f1_67c254d320.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230706_MAPI_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31337774_lamp3.pdf\"},{\"JMSXGroupID\":\"f-31337774-0\",\"PDFFilename\":\"62a5e99a8e_6ded95224e.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/62a5e99a8e_6ded95224e.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230706_MAPI_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31337774_lamp2.pdf\"},{\"JMSXGroupID\":\"f-31337774-0\",\"PDFFilename\":\"3548615729_4d8802e687.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/3548615729_4d8802e687.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230706_MAPI_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31337774.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-07-10T12:32:22",
+        "Title": "Monthly Report of Securities Holders Registration"
+      }
+    ],
+    "PageCount": 1,
+    "PageNumber": 1,
+    "PageSize": 1000
+  },
+  "response_sha256": "3730fb1875592eb8f451dc5755a6dd5244245f0ac158f38cea47440a70161337",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CELL_CLOSURE_CAPTURE_1.0",
+  "secondary_diagnostic_flags": "ARCHIVE_TRUNCATION;HISTORICAL_EXPORT_REQUIRED",
+  "security_id": "SEC-c7d9ea8c3c3df0c1bca61d0f",
+  "source": "IDX",
+  "source_type": "TIER_1_EXCHANGE",
+  "structurally_unresolved": true,
+  "ticker": "MAPI",
+  "warm_http_status": null,
+  "year": 2023
+}

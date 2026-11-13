@@ -1,0 +1,36 @@
+{
+  "clarification": "A3 has no separate union of legacy and new disclosure rows. Its complete acquired disclosure registry is the Vietnam A3 addition, so those two registry types intentionally share bytes. The unchanged primary registry is a different artifact and hash domain.",
+  "registry_types": {
+    "FINAL_OR_INTERIM_PRIMARY_SHOCK_REGISTRY": {
+      "bytes": 36600316,
+      "path": "paper_outputs/paper2_primary_shock_recovery_a3/P2_A3_FINAL_PRIMARY_REGISTRY.csv",
+      "rows": 39496,
+      "sha256": "4fd23dad19d1812af5a76e5f917dabe8cdfbd5c088b821658a4df5d73e2f4cbd"
+    },
+    "FULL_DISCLOSURE_REGISTRY": {
+      "bytes": 17793398,
+      "path": "paper_outputs/paper2_primary_shock_recovery_a3/P2_A3_VN_NEW_DISCLOSURES.csv",
+      "rows": 16143,
+      "sha256": "c593de6bc2e45f40c82780510803e5264c299394ffe579095cf532bb67d0a877"
+    },
+    "MAIN_COHORT": {
+      "bytes": 28180,
+      "path": "paper_outputs/paper2_primary_shock_recovery_a3/P2_A3_FINAL_MAIN_COHORT.csv",
+      "rows": 76,
+      "sha256": "4ab12c3fc603bb64cd80d468a5a563814ec495a8f6ee83154f99b8ca34ad6890"
+    },
+    "STRICT_COHORT": {
+      "bytes": 3358,
+      "path": "paper_outputs/paper2_primary_shock_recovery_a3/P2_A3_FINAL_STRICT_EVIDENCE_SENSITIVITY_COHORT.csv",
+      "rows": 8,
+      "sha256": "5a24cab51293fd95bd99c9ffd227ba0250755c07349c149a9fa122f94dbd433a"
+    },
+    "VN_A3_DISCLOSURE_ADDITION": {
+      "bytes": 17793398,
+      "path": "paper_outputs/paper2_primary_shock_recovery_a3/P2_A3_VN_NEW_DISCLOSURES.csv",
+      "rows": 16143,
+      "sha256": "c593de6bc2e45f40c82780510803e5264c299394ffe579095cf532bb67d0a877"
+    }
+  },
+  "schema": "P2_A31_REGISTRY_HASH_MAP_1.0"
+}

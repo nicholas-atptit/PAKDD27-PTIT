@@ -1,0 +1,80 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:44:59.100929+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-021",
+  "final_url": "https://www.bing.com/search?format=rss&q=site%3Aweb.archive.org+%22Indocement+Tunggal+Prakarsa+Tbk.%22+%22INTP%22+2026",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "site:web.archive.org \"Indocement Tunggal Prakarsa Tbk.\" \"INTP\" 2026",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-021/LEGITIMATE_HISTORICAL_WEB_ARCHIVE.xml",
+  "response_bytes": 6199,
+  "response_sha256": "e101cae7899529b1d4bd3c05ac95608f4f2cc186ffc257ad492fa2356b6cce07",
+  "result_count": 10,
+  "results": [
+    {
+      "description": "SaveFrom YouTube Downloader bietet die schnellste M\u00f6glichkeit, Videos herunterzuladen, und speichert YouTube-Videos in der h\u00f6chstm\u00f6glichen Qualit\u00e4t.",
+      "published_at": "",
+      "title": "YouTube Downloader - SaveFrom.net",
+      "url": "https://de.savefrom.net/1-youtube-downloader-564Bu/"
+    },
+    {
+      "description": "I'd like to download some music from YT but I don't really trust any sites i've found, i'd rather use websites than to have to download some app but if anyone can suggest something that won't download any viruses to my pc that would be awesome. Thanks",
+      "published_at": "Th 7, 17 thg 8 2024 06:02:00 GMT",
+      "title": "Any good and safe Youtube To MP3 apps/websites? - Reddit",
+      "url": "https://www.reddit.com/r/software/comments/17734vo/any_good_and_safe_youtube_to_mp3_appswebsites/"
+    },
+    {
+      "description": "\u0627\u0628\u062d\u062b \u0639\u0646 \"YouTube\". \u0627\u062e\u062a\u064e\u0631 \u062a\u0637\u0628\u064a\u0642 YouTube \u0627\u0644\u0631\u0633\u0645\u064a. \u0627\u0646\u0642\u0631 \u0639\u0644\u0649 \u062a\u062b\u0628\u064a\u062a. \u0645\u0644\u0627\u062d\u0638\u0629: \u0625\u0630\u0627 \u0643\u0646\u062a \u0628\u062d\u0627\u062c\u0629 \u0625\u0644\u0649 \u0645\u0633\u0627\u0639\u062f\u0629 \u0628\u0634\u0623\u0646 \u0627\u0633\u062a\u062e\u062f\u0627\u0645 \"\u0645\u062a\u062c\u0631 Play\"\u060c \u064a\u0645\u0643\u0646\u0643 \u0627\u0644\u0627\u0646\u062a\u0642\u0627\u0644 \u0625\u0644\u0649 \u0645\u0631\u0643\u0632 \u0645\u0633\u0627\u0639\u062f\u0629 Google Play \u0644\u0645\u0632\u064a\u062f \u0645\u0646 \u0627\u0644\u0645\u0639\u0644\u0648\u0645\u0627\u062a \u062d\u0648\u0644 \u062a\u0646\u0632\u064a\u0644 \u062a\u0637\u0628\u064a\u0642\u0627\u062a Android.",
+      "published_at": "CN, 23 thg 8 2026 21:04:00 GMT",
+      "title": "\u062a\u0646\u0632\u064a\u0644 YouTube \u0644\u0644\u0623\u062c\u0647\u0632\u0629 \u0627\u0644\u062c\u0648\u0651\u0627\u0644\u0629 - Android - \u0645\u0633\u0627\u0639\u062f\u0629 YouTube",
+      "url": "https://support.google.com/youtube/answer/3227660?hl=ar&co=GENIE.Platform%3DAndroid"
+    },
+    {
+      "description": "\u2693 Dedicated to the discussion of digital piracy, including ethical problems and legal advancements.",
+      "published_at": "Th 7, 17 thg 8 2024 04:21:00 GMT",
+      "title": "What's the best youtube downloader? : r/Piracy - Reddit",
+      "url": "https://www.reddit.com/r/Piracy/comments/1bwoyva/whats_the_best_youtube_downloader/"
+    },
+    {
+      "description": "Descarga la app de YouTube para disfrutar de una mejor experiencia de visualizaci\u00f3n en tu dispositivo m\u00f3vil. C\u00f3mo descargar la app Nota:",
+      "published_at": "CN, 23 thg 8 2026 13:47:00 GMT",
+      "title": "C\u00f3mo descargar la app de YouTube para dispositivos m\u00f3viles",
+      "url": "https://support.google.com/youtube/answer/3227660?hl=es-419&co=GENIE.Platform%3DAndroid"
+    },
+    {
+      "description": "You're a YouTube Video Creator or Twitch Streamer? NewTubers is the Premiere \"Small Content Creator\" Community, created to allow up-and-coming channels to improve with resources, critiques, and cooperation among tens of thousands of peers! We teach you how to Start, Build, and Sustain your Content Career! MembersOnline \u2022 Felix-Hopscotch ADMIN MOD",
+      "published_at": "Th 7, 17 thg 8 2024 21:18:00 GMT",
+      "title": "How do you safely download videos from Youtube (to use in your own ...",
+      "url": "https://www.reddit.com/r/NewTubers/comments/13g0thj/how_do_you_safely_download_videos_from_youtube_to/"
+    },
+    {
+      "description": "Problem: Your YouTube Premium membership might have expired. Solution: Make sure your YouTube Premium membership has not expired. In the YouTube app, tap your profile photo Settings Purchases and memberships. If you recently lost access to YouTube Premium and resubscribed, it will take a few hours for saved videos to show once you've resubscribed.",
+      "published_at": "CN, 23 thg 8 2026 13:04:00 GMT",
+      "title": "I can't download videos - YouTube Help - Google Help",
+      "url": "https://support.google.com/youtube/answer/7437518?hl=en"
+    },
+    {
+      "description": "In select areas, you can download certain videos from the YouTube mobile app to play offline. Learn more about how to download videos to watch offline.",
+      "published_at": "Th 6, 21 thg 8 2026 11:27:00 GMT",
+      "title": "YouTube videos offline FAQs",
+      "url": "https://support.google.com/youtube/answer/7381437?hl=en"
+    },
+    {
+      "description": "Does anyone know of any software that converts whole youTube playlists into separate mp3 files for each video? (free and safe)",
+      "published_at": "Th 4, 26 thg 6 2024 14:27:00 GMT",
+      "title": "Does anyone know of any software that converts whole youTube ... - Reddit",
+      "url": "https://www.reddit.com/r/software/comments/tkjczu/does_anyone_know_of_any_software_that_converts/"
+    },
+    {
+      "description": "If you have issues when you download Chrome on your Windows computer, use the alternative link to download Chrome on a different computer. On your computer, download a Chrome installer for a different computer. At the bottom of the page, under 'Chrome family', select Other platforms. Select the OS of the device that you wish to install Chrome on.",
+      "published_at": "Th 2, 24 thg 8 2026 01:43:00 GMT",
+      "title": "Download and install Google Chrome",
+      "url": "https://support.google.com/chrome/answer/95346?hl=en-IN&co=GENIE.Platform%3DDesktop"
+    }
+  ],
+  "route": "LEGITIMATE_HISTORICAL_WEB_ARCHIVE",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

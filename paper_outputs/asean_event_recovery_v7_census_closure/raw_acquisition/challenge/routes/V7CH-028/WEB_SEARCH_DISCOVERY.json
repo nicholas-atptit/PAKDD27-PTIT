@@ -1,0 +1,80 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:45:03.708167+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-028",
+  "final_url": "https://www.bing.com/search?format=rss&q=%22%22+%226742%22+2021+%28default+OR+merger+OR+fire+OR+suspension+OR+acquisition+OR+sanction+OR+rights+issue%29",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "\"\" \"6742\" 2021 (default OR merger OR fire OR suspension OR acquisition OR sanction OR rights issue)",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-028/WEB_SEARCH_DISCOVERY.xml",
+  "response_bytes": 6705,
+  "response_sha256": "1d295c6468730ecab6e46d8dca7d597bfea79d764acff5a8b672073cb8d912e4",
+  "result_count": 10,
+  "results": [
+    {
+      "description": "\u77e5\u4e4e\uff0c\u4e2d\u6587\u4e92\u8054\u7f51\u9ad8\u8d28\u91cf\u7684\u95ee\u7b54\u793e\u533a\u548c\u521b\u4f5c\u8005\u805a\u96c6\u7684\u539f\u521b\u5185\u5bb9\u5e73\u53f0\uff0c\u4e8e 2011 \u5e74 1 \u6708\u6b63\u5f0f\u4e0a\u7ebf\uff0c\u4ee5\u300c\u8ba9\u4eba\u4eec\u66f4\u597d\u7684\u5206\u4eab\u77e5\u8bc6\u3001\u7ecf\u9a8c\u548c\u89c1\u89e3\uff0c\u627e\u5230\u81ea\u5df1\u7684\u89e3\u7b54\u300d\u4e3a\u54c1\u724c\u4f7f\u547d\u3002\u77e5\u4e4e\u51ed\u501f\u8ba4\u771f\u3001\u4e13\u4e1a\u3001\u53cb\u5584\u7684\u793e\u533a\u6c1b\u56f4\u3001\u72ec\u7279\u7684\u4ea7\u54c1\u673a\u5236\u4ee5\u53ca\u7ed3\u6784\u5316\u548c\u6613\u83b7\u5f97\u7684\u4f18\u8d28\u5185\u5bb9\uff0c\u805a\u96c6\u4e86\u4e2d\u6587\u4e92\u8054\u7f51\u79d1\u6280\u3001\u5546\u4e1a\u3001\u5f71\u89c6\u3001\u65f6\u5c1a\u3001\u6587\u5316\u7b49\u9886\u57df\u6700\u5177\u521b\u9020\u529b\u7684\u4eba\u7fa4\uff0c\u5df2\u6210\u4e3a\u7efc\u5408\u6027\u3001\u5168\u54c1\u7c7b\u3001\u5728\u8bf8\u591a\u9886\u57df ...",
+      "published_at": "CN, 23 thg 8 2026 11:24:00 GMT",
+      "title": "\u77e5\u4e4e - \u6709\u95ee\u9898\uff0c\u5c31\u4f1a\u6709\u7b54\u6848",
+      "url": "https://www.zhihu.com/"
+    },
+    {
+      "description": "Nasza strona internetowa u\u017cywa plik\u00f3w cookies (tzw. ciasteczka) w celach statystycznych, reklamowych oraz funkcjonalnych. Dzi\u0119ki nim mo\u017cemy indywidualnie dostosowa\u0107 stron\u0119 do twoich potrzeb. Ka\u017cdy mo\u017ce zaakceptowa\u0107 pliki cookies albo ma mo\u017cliwo\u015b\u0107 wy\u0142\u0105czenia ich w przegl\u0105darce, dzi\u0119ki czemu nie b\u0119d\u0105 zbierane \u017cadne informacje.",
+      "published_at": "CN, 23 thg 8 2026 20:14:00 GMT",
+      "title": "Q4.pl - Strona g\u0142\u00f3wna",
+      "url": "https://q4.pl/"
+    },
+    {
+      "description": "\u6709\u7684\u65f6\u5019\u9700\u8981\u5c06\u624b\u673a\u7684\u5185\u5bb9\u6295\u5f71\u5230\u7535\u8111\u4e0a\uff0c\u90a3\u4e48\u8981\u5982\u4f55\u64cd\u4f5c\u5462\uff1f\u4e00\u822c\u6765\u8bf4\u9700\u8981\u53bb\u4e0b\u8f7d\u6295\u5c4f\u8f6f\u4ef6\uff0c\u4f46\u662f\u5f88\u591a\u6295\u5c4f\u8f6f\u4ef6\u90fd\u5f88\u5751\uff0c\u9700\u8981\u6536\u8d39\u624d\u80fd\u6b63\u5e38\u4f7f\u7528\u3002\u5176\u5b9eWin10\u548cWin11\u672c\u8eab\u5c31\u81ea\u5e26\u6709\u4e0d\u9519\u7684\u6295\u5c4f\u529f\u80fd\u3002 \u4e0b\u9762\u5c31\u4ee5Win11\u4e3a\u4f8b\u8bb2\u89e3\u4e0b\u5982\u4f55\u4f7f\u7528\u7cfb\u7edf\u81ea\u5e26\u7684\u6295\u5c4f\u529f\u80fd\u3002 \u4e00\u3001\u7535\u8111\u7aef\u8bbe\u7f6e 1\u3001\u6253\u5f00\u201c\u8bbe\u7f6e\u201d\u2192\u201c\u7cfb\u7edf\u201d\u2192\u201c\u6295\u5f71\u5230\u6b64\u7535\u8111\u201d\uff08\u9879\u76ee\u6bd4\u8f83\u591a\uff0c\u9700\u8981\u62c9\u5230\u5c4f\u5e55\u6700\u4e0b\u9762\u624d\u80fd\u770b\u5230\uff09",
+      "published_at": "CN, 23 thg 8 2026 03:10:00 GMT",
+      "title": "\u600e\u4e48\u5c06\u624b\u673a\u4e0a\u7684\u753b\u9762\u6295\u5230\u7535\u8111\u5c4f\u5e55\u4e0a\uff1f - \u77e5\u4e4e",
+      "url": "https://www.zhihu.com/question/324589333"
+    },
+    {
+      "description": "W\u0142oc\u0142awski Portal Internetowy \"www.q4.pl\" - 87-800 W\u0142oc\u0142awek ul. Przedmiejska 5 tel/fax (54) 231-28-82 Copyright 1993-2026 W\u0142oc\u0142awski Portal Internetowy",
+      "published_at": "Th 6, 14 thg 8 2026 22:12:00 GMT",
+      "title": "Q4.pl - ARTY\u015aCI DO KOSZA - Wyj\u0105tkowy mecz w Hali Mistrz\u00f3w",
+      "url": "https://q4.pl/galeria/2026/03/11//artysci-do-kosza-wyjatkowy-mecz-w-hali-mistrzow"
+    },
+    {
+      "description": "Strona g\u0142\u00f3wna Szko\u0142a z tradycjami \u2013 Rok za\u0142o\u017cenia 1979Mistrz \u0110\u1ed9c L\u1eadp Long Ryszard Gibczy\u0144skiW\u0142oc\u0142awek Oficjalny przedstawiciel : Viet Vo Dao DL\u0110, International Viet Vo Dao, Kem Vo Combat i Viet Tai Chi 6 Dang Viet Vo Dao DL\u0110 4 Dang Viet Vo Dao Vo Viet 2 Dang Vovinam Viet Vo Dao 9 Dan Kempo Tai \u2026",
+      "published_at": "Th 2, 17 thg 8 2026 20:50:00 GMT",
+      "title": "Q4.pl - Strona g\u0142\u00f3wna - Uczniowski Klub Sportowy - Viet Vo Dao",
+      "url": "http://vietvodao.q4.pl/"
+    },
+    {
+      "description": "Witamy Pa\u0144stwa ! Pensjonat Arkadia jest jedynym w Polsce kontynuatorem dobrych tradycji skutecznego leczenia z zastosowaniem \u017cywienia optymalnego. Niepowtarzalne po\u0142o\u017cenie obiektu w sercu pi\u0119knego Uzdrowiska Ciechocinek, najwi\u0119kszego kurortu w Polsce centralnej, s\u0142yn\u0105cego z \u017cyciodajnych \u017ar\u00f3de\u0142 solankowych i najwi\u0119kszych na \u015bwiecie T\u0119\u017cni solankowych sprzyja komfortowemu wypoczynkowi. Korzystne rozwi\u0105zania komunikacyjne i blisko\u015b\u0107 autostrady pozwalaj\u0105 na dogodny dojazd i ...",
+      "published_at": "Th 3, 11 thg 8 2026 07:42:00 GMT",
+      "title": "Q4.pl - Hanna i Tadeusz Suchowieccy",
+      "url": "http://www.ciechocinek-arkadia.q4.pl/"
+    },
+    {
+      "description": "Jan Szyling otrzyma Srebrny Krzy\u017c Zas\u0142ugi. q4.pl 25-05-2004 Mistrzowski Cech R\u00f3\u017cnych we W\u0142oc\u0142awku. - Jutro obchody \"Dnia rzemios\u0142a\". Jak radzi sobie w tych trudnych ekonomicznie czasach w\u0142oc\u0142awski Cech? - W tej chwili zrzeszamy 122 zak\u0142ady. Wprawdzie przed 1989 by\u0142o ich oko\u0142o 3 tysi\u0119cy, ale zmieni\u0142y si\u0119 przepisy.",
+      "published_at": "Th 4, 01 thg 7 2026 22:14:00 GMT",
+      "title": "Cech Rzemios\u0142 R\u00f3\u017cnych - rzemioslo.q4.pl",
+      "url": "http://www.rzemioslo.q4.pl/?id=2"
+    },
+    {
+      "description": "Regulamin Ramowy 2025 - W\u0141OC\u0141AWSKI MISTRZ KIEROWNICY Regulamin uzupe\u0142niaj\u0105cy - III Runda Mistrzostw Okr\u0119gu PZM w Bydgoszczy w Sprincie Samochodowym I Runda W\u0142oc\u0142awskiego Mistrza Kierownicy ZG\u0141OSZENIE INDYWIDUALNE",
+      "published_at": "Th 5, 20 thg 8 2026 17:19:00 GMT",
+      "title": "Q4.pl - Moja Strona",
+      "url": "http://www.automobilklub.q4.pl/"
+    },
+    {
+      "description": "Brak zajawki, poniewa\u017c wpis jest zabezpieczony has\u0142em.",
+      "published_at": "Th 5, 30 thg 7 2026 13:47:00 GMT",
+      "title": "Filmy szkoleniowe - Q4.pl",
+      "url": "http://viettaichi.q4.pl/filmy-szkoleniowe/"
+    },
+    {
+      "description": "Strona internetowa: www.bursa.q4.pl tel. 54/236-24-10 telefony wewn\u0119trzne: 10 - SEKRETARIAT ( op\u0142aty za wy\u017cywienie i zakwaterowanie) 11 - KADRY, KIEROWNIK GOSPODARCZY 13 - DZIA\u0141 \u017bYWIENIA 15 - PORTIERNIA /RECEPCJA (rezerwacje) 25 - WICEDYREKTOR 20 - WYCHOWAWCY I p. 19 - WYCHOWAWCY II p. 12 - WYCHOWAWCY III p. 24 - WYCHOWAWCY IV p.",
+      "published_at": "Th 6, 31 thg 7 2026 18:32:00 GMT",
+      "title": "Kontakt \u2013 Zesp\u00f3\u0142 Plac\u00f3wek Nr 1 - Q4.pl",
+      "url": "http://bursa.q4.pl/kontakt/"
+    }
+  ],
+  "route": "WEB_SEARCH_DISCOVERY",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

@@ -1,0 +1,408 @@
+{
+  "access_control_bypass_used": false,
+  "acquisition_method": "OFFICIAL_IDX_CANONICAL_MIRROR_EXACT_GAP_QUERY",
+  "archive_pages_inspected": 1,
+  "attempt_timestamp": "2026-08-24T05:29:55.905321+00:00",
+  "closure_evidence": "NONTERMINAL_EXACT_GAP_ATTEMPT;NO_COMPLETE_ENUMERATION_EVIDENCE",
+  "date_range_observed_end": "2023-08-24",
+  "date_range_observed_start": "2023-01-01",
+  "final_url": "https://block.idx.id/primary/NewsAnnouncement/GetAllAnnouncement?keywords=MNCN&pageNumber=1&pageSize=1000&dateFrom=20230101&dateTo=20230824&lang=en",
+  "http_access_result": "HTTP_200",
+  "http_status": 200,
+  "market": "Indonesia",
+  "notes": "Old-window IDX response cannot establish full archive enumeration.",
+  "ontology_filter_applied": false,
+  "primary_status_after": "PARTIAL",
+  "primary_status_before": "PARTIAL",
+  "provider_declared_total": 10,
+  "records_retrieved": 10,
+  "request_error": "",
+  "request_params": {
+    "dateFrom": "20230101",
+    "dateTo": "20230824",
+    "keywords": "MNCN",
+    "lang": "en",
+    "pageNumber": 1,
+    "pageSize": 1000
+  },
+  "request_url": "https://block.idx.id/primary/NewsAnnouncement/GetAllAnnouncement",
+  "response_bytes": 18571,
+  "response_headers": {
+    "Age": "0",
+    "CF-RAY": "a2fff6587ad304fa-HKG",
+    "Cache-Control": "public, max-age=300",
+    "Connection": "keep-alive",
+    "Content-Encoding": "gzip",
+    "Content-Type": "application/json; charset=utf-8",
+    "Date": "Mon, 24 Aug 2026 05:29:57 GMT",
+    "Expires": "-1",
+    "Permissions-Policy": "geolocation=(), camera=(), microphone=()",
+    "Referrer-Policy": "strict-origin-when-cross-origin",
+    "Server": "cloudflare",
+    "Set-Cookie": "EGRUM_BTM=704cca9c-b8b1-4745-974d-34990e2e5294#~#1.B.11||0; path=/; secure, __cf_bm=6tUHCHvz1.FolPmyxSUphXkDLxDkO11hYl2Xcd8U_Gw-1787549397.840711-1.0.1.1-i8ShZrF45SjNGdO7djwdEx_cjIFsOAUJbjwT.a86OsigER4G.X2Dl76gW7A6018KhYTYsizZ20RZj_LHZsmGBLEo.bMLumFdPZ4EPxINQ05QiGl_2oNkKDegiCage4Sg; HttpOnly; SameSite=None; Secure; Path=/; Domain=idx.id; Expires=Mon, 24 Aug 2026 05:59:57 GMT",
+    "Strict-Transport-Security": "max-age=63072000; includeSubDomains; preload, max-age=31536000; includeSubDomains; preload",
+    "Transfer-Encoding": "chunked",
+    "X-Cache": "MISS",
+    "X-Cache-Hits": "0",
+    "X-Content-Type-Options": "nosniff, nosniff",
+    "X-Frame-Options": "SAMEORIGIN, SAMEORIGIN",
+    "X-Permitted-Cross-Domain-Policies": "strict-origin-when-cross-origin;",
+    "X-Served-By": "app2",
+    "X-XSS-Protection": "0",
+    "cf-cache-status": "DYNAMIC"
+  },
+  "response_json": {
+    "ItemCount": 10,
+    "Items": [
+      {
+        "AnnouncementNo": "061-BEI/MNC-CS/INT/VIII/2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/087b154cad_96e507a2e3.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230810_MNCN_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31360539.pdf",
+            "PDFFilename": "087b154cad_96e507a2e3.pdf"
+          }
+        ],
+        "Code": "MNCN                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230810182531-061-BEI/MNC-CS/INT/VIII/2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31360539-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "{\"JMSXGroupID\":\"f-31360539-0\",\"PDFFilename\":\"087b154cad_96e507a2e3.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/087b154cad_96e507a2e3.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230810_MNCN_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31360539.pdf\"}",
+        "Perihal": null,
+        "PublishDate": "2023-08-10T18:25:31",
+        "Title": "Monthly Report of Securities Holders Registration"
+      },
+      {
+        "AnnouncementNo": "059-BEI/MNC-CS/INT/VIII/2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/fea962f32a_6e6fffb90b.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230801_MNCN_Laporan Informasi dan Fakta Material_31356759.pdf",
+            "PDFFilename": "fea962f32a_6e6fffb90b.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/7dcc0e5ea8_759295dc25.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230801_MNCN_Laporan Informasi dan Fakta Material_31356759_lamp1.pdf",
+            "PDFFilename": "7dcc0e5ea8_759295dc25.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/713934aff1_942273a8d1.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230801_MNCN_Laporan Informasi dan Fakta Material_31356759_lamp2.pdf",
+            "PDFFilename": "713934aff1_942273a8d1.pdf"
+          }
+        ],
+        "Code": "MNCN                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230801173622-059-BEI/MNC-CS/INT/VIII/2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31356759-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31356759-0\",\"PDFFilename\":\"7dcc0e5ea8_759295dc25.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/7dcc0e5ea8_759295dc25.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230801_MNCN_Laporan Informasi dan Fakta Material_31356759_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31356759-0\",\"PDFFilename\":\"713934aff1_942273a8d1.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/713934aff1_942273a8d1.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230801_MNCN_Laporan Informasi dan Fakta Material_31356759_lamp2.pdf\"},{\"JMSXGroupID\":\"f-31356759-0\",\"PDFFilename\":\"fea962f32a_6e6fffb90b.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/fea962f32a_6e6fffb90b.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230801_MNCN_Laporan Informasi dan Fakta Material_31356759.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-08-01T17:36:22",
+        "Title": "Material Information or Facts Report Investor Release: Summary of H1-2023 Results of PT Media Nusantara Citra Tbk "
+      },
+      {
+        "AnnouncementNo": "187/CFO-MNC/VII/2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/67222d59af_e46b478206.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230731_MNCN_Laporan Informasi dan Fakta Material_31356449.pdf",
+            "PDFFilename": "67222d59af_e46b478206.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/c44c6ead7f_5547723d0c.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230731_MNCN_Laporan Informasi dan Fakta Material_31356449_lamp1.pdf",
+            "PDFFilename": "c44c6ead7f_5547723d0c.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/dffa2b5979_93aa1dfcf5.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230731_MNCN_Laporan Informasi dan Fakta Material_31356449_lamp3.pdf",
+            "PDFFilename": "dffa2b5979_93aa1dfcf5.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/62717eac2c_5d0f231707.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230731_MNCN_Laporan Informasi dan Fakta Material_31356449_lamp2.pdf",
+            "PDFFilename": "62717eac2c_5d0f231707.pdf"
+          }
+        ],
+        "Code": "MNCN                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230731223455-187/CFO-MNC/VII/2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31356449-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31356449-0\",\"PDFFilename\":\"67222d59af_e46b478206.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/67222d59af_e46b478206.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230731_MNCN_Laporan Informasi dan Fakta Material_31356449.pdf\"},{\"JMSXGroupID\":\"f-31356449-0\",\"PDFFilename\":\"c44c6ead7f_5547723d0c.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/c44c6ead7f_5547723d0c.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230731_MNCN_Laporan Informasi dan Fakta Material_31356449_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31356449-0\",\"PDFFilename\":\"dffa2b5979_93aa1dfcf5.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/dffa2b5979_93aa1dfcf5.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230731_MNCN_Laporan Informasi dan Fakta Material_31356449_lamp3.pdf\"},{\"JMSXGroupID\":\"f-31356449-0\",\"PDFFilename\":\"62717eac2c_5d0f231707.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/62717eac2c_5d0f231707.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230731_MNCN_Laporan Informasi dan Fakta Material_31356449_lamp2.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-07-31T22:34:55",
+        "Title": "Material Information or Facts Report Submission of Half-Year Financial Reports 2023"
+      },
+      {
+        "AnnouncementNo": "053-BEI/MNC-CS/INT/VII/2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/079ffd6154_a86b6c1dbf.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230712_MNCN_Laporan Informasi dan Fakta Material_31340860.pdf",
+            "PDFFilename": "079ffd6154_a86b6c1dbf.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/52922cdbd5_18de90691c.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230712_MNCN_Laporan Informasi dan Fakta Material_31340860_lamp1.pdf",
+            "PDFFilename": "52922cdbd5_18de90691c.pdf"
+          }
+        ],
+        "Code": "MNCN                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230712151935-053-BEI/MNC-CS/INT/VII/2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31340860-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31340860-0\",\"PDFFilename\":\"52922cdbd5_18de90691c.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/52922cdbd5_18de90691c.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230712_MNCN_Laporan Informasi dan Fakta Material_31340860_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31340860-0\",\"PDFFilename\":\"079ffd6154_a86b6c1dbf.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/079ffd6154_a86b6c1dbf.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230712_MNCN_Laporan Informasi dan Fakta Material_31340860.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-07-12T15:19:35",
+        "Title": "Material Information or Facts Report The Summary of the Amendment to the Articles of Association of the PT Media Nusantara Citra Tbk "
+      },
+      {
+        "AnnouncementNo": "052-BEI/MNC-CS/INT/VII/2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/c15f45dac5_718c782bef.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230710_MNCN_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31339884.pdf",
+            "PDFFilename": "c15f45dac5_718c782bef.pdf"
+          }
+        ],
+        "Code": "MNCN                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230710185302-052-BEI/MNC-CS/INT/VII/2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31339884-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "{\"JMSXGroupID\":\"f-31339884-0\",\"PDFFilename\":\"c15f45dac5_718c782bef.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/c15f45dac5_718c782bef.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230710_MNCN_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31339884.pdf\"}",
+        "Perihal": null,
+        "PublishDate": "2023-07-10T18:53:02",
+        "Title": "Monthly Report of Securities Holders Registration"
+      },
+      {
+        "AnnouncementNo": "048A-OJK/MNC-CS/INT/VII/2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/d423534a89_59fd71ef63.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230710_MNCN_Keterbukaan Informasi terkait Aksi Korporasi_31339546.pdf",
+            "PDFFilename": "d423534a89_59fd71ef63.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/3a81642cf9_9791c569cb.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230710_MNCN_Keterbukaan Informasi terkait Aksi Korporasi_31339546_lamp1.pdf",
+            "PDFFilename": "3a81642cf9_9791c569cb.pdf"
+          }
+        ],
+        "Code": "MNCN                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230710112111-048A-OJK/MNC-CS/INT/VII/2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31339546-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31339546-0\",\"PDFFilename\":\"3a81642cf9_9791c569cb.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/3a81642cf9_9791c569cb.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230710_MNCN_Keterbukaan Informasi terkait Aksi Korporasi_31339546_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31339546-0\",\"PDFFilename\":\"d423534a89_59fd71ef63.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/d423534a89_59fd71ef63.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230710_MNCN_Keterbukaan Informasi terkait Aksi Korporasi_31339546.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-07-10T11:21:11",
+        "Title": "Keterbukaan Informasi terkait Aksi Korporasi"
+      },
+      {
+        "AnnouncementNo": "050-BEI/MNC-CS/INT/VII/2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/590f4bc252_a3e952a0c2.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230704_MNCN_Penyampaian Bukti Iklan_31336943.pdf",
+            "PDFFilename": "590f4bc252_a3e952a0c2.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/90ee97a68f_c64b15d301.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230704_MNCN_Penyampaian Bukti Iklan_31336943_lamp1.pdf",
+            "PDFFilename": "90ee97a68f_c64b15d301.pdf"
+          }
+        ],
+        "Code": "MNCN                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230704174039-050-BEI/MNC-CS/INT/VII/2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31336943-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31336943-0\",\"PDFFilename\":\"590f4bc252_a3e952a0c2.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/590f4bc252_a3e952a0c2.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230704_MNCN_Penyampaian Bukti Iklan_31336943.pdf\"},{\"JMSXGroupID\":\"f-31336943-0\",\"PDFFilename\":\"90ee97a68f_c64b15d301.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/90ee97a68f_c64b15d301.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230704_MNCN_Penyampaian Bukti Iklan_31336943_lamp1.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-07-04T17:40:39",
+        "Title": "Advertisement Submission"
+      },
+      {
+        "AnnouncementNo": "049-BEI/MNC-CS/INT/VII/2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/f1e243c6eb_deb1718f8f.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230704_MNCN_Penyampaian Bukti Iklan_31336908.pdf",
+            "PDFFilename": "f1e243c6eb_deb1718f8f.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/8d9827248b_a538ee2df6.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230704_MNCN_Penyampaian Bukti Iklan_31336908_lamp1.pdf",
+            "PDFFilename": "8d9827248b_a538ee2df6.pdf"
+          }
+        ],
+        "Code": "MNCN                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230704174021-049-BEI/MNC-CS/INT/VII/2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31336908-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31336908-0\",\"PDFFilename\":\"f1e243c6eb_deb1718f8f.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/f1e243c6eb_deb1718f8f.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230704_MNCN_Penyampaian Bukti Iklan_31336908.pdf\"},{\"JMSXGroupID\":\"f-31336908-0\",\"PDFFilename\":\"8d9827248b_a538ee2df6.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/8d9827248b_a538ee2df6.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230704_MNCN_Penyampaian Bukti Iklan_31336908_lamp1.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-07-04T17:40:21",
+        "Title": "Advertisement Submission"
+      },
+      {
+        "AnnouncementNo": "048-OJK/MNC-CS/INT/VII/2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/bb912d7627_ca92c74c6f.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230627_MNCN_Perubahan dan/atau Tambahan Keterbukaan Informasi terkait Aksi Korporasi_31335242.pdf",
+            "PDFFilename": "bb912d7627_ca92c74c6f.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/e385172f59_6bf000acc1.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230627_MNCN_Perubahan dan/atau Tambahan Keterbukaan Informasi terkait Aksi Korporasi_31335242_lamp1.pdf",
+            "PDFFilename": "e385172f59_6bf000acc1.pdf"
+          }
+        ],
+        "Code": "MNCN                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230704162250-048-OJK/MNC-CS/INT/VII/2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31335242-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31335242-0\",\"PDFFilename\":\"bb912d7627_ca92c74c6f.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/bb912d7627_ca92c74c6f.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230627_MNCN_Perubahan dan/atau Tambahan Keterbukaan Informasi terkait Aksi Korporasi_31335242.pdf\"},{\"JMSXGroupID\":\"f-31335242-0\",\"PDFFilename\":\"e385172f59_6bf000acc1.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/e385172f59_6bf000acc1.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230627_MNCN_Perubahan dan/atau Tambahan Keterbukaan Informasi terkait Aksi Korporasi_31335242_lamp1.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-07-04T16:22:50",
+        "Title": "Change and/or Additional Information Disclosure Concerning Corporate Action"
+      },
+      {
+        "AnnouncementNo": "047-OJK/MCOM-CS/INT/VII/2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/76263bdf39_42f2d12dc9.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230704_MNCN_Ringkasan Risalah/Risalah RUPS_31336592.pdf",
+            "PDFFilename": "76263bdf39_42f2d12dc9.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/ea97782600_d2ba13b98c.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230704_MNCN_Ringkasan Risalah/Risalah RUPS_31336592_lamp1.pdf",
+            "PDFFilename": "ea97782600_d2ba13b98c.pdf"
+          }
+        ],
+        "Code": "MNCN                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230704162220-047-OJK/MCOM-CS/INT/VII/2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31336592-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31336592-0\",\"PDFFilename\":\"76263bdf39_42f2d12dc9.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/76263bdf39_42f2d12dc9.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230704_MNCN_Ringkasan Risalah/Risalah RUPS_31336592.pdf\"},{\"JMSXGroupID\":\"f-31336592-0\",\"PDFFilename\":\"ea97782600_d2ba13b98c.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/ea97782600_d2ba13b98c.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230704_MNCN_Ringkasan Risalah/Risalah RUPS_31336592_lamp1.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-07-04T16:22:20",
+        "Title": "Treatise Summary/Treatise General Meeting of Shareholder's"
+      }
+    ],
+    "PageCount": 1,
+    "PageNumber": 1,
+    "PageSize": 1000
+  },
+  "response_sha256": "7ee49c4b7fd6b8a751903c61ec61a6a8939cf7369cb26391395197ec25e561d4",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CELL_CLOSURE_CAPTURE_1.0",
+  "secondary_diagnostic_flags": "ARCHIVE_TRUNCATION;HISTORICAL_EXPORT_REQUIRED",
+  "security_id": "SEC-cf4f4ecd23cb9a5eeb22ee4f",
+  "source": "IDX",
+  "source_type": "TIER_1_EXCHANGE",
+  "structurally_unresolved": true,
+  "ticker": "MNCN",
+  "warm_http_status": null,
+  "year": 2023
+}

@@ -1,0 +1,80 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:45:07.013587+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-039",
+  "final_url": "https://www.bing.com/search?format=rss&q=site%3Aweb.archive.org+%22%22+%225296%22+2024",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "site:web.archive.org \"\" \"5296\" 2024",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-039/LEGITIMATE_HISTORICAL_WEB_ARCHIVE.xml",
+  "response_bytes": 5584,
+  "response_sha256": "2e3d67c22463adbb173be9cfcd566285667e7c2c1b53a61567b6f72f4da87e49",
+  "result_count": 10,
+  "results": [
+    {
+      "description": "Use the Settings app in Windows to either manually set a default printer or allow Windows to manage the default printer.",
+      "published_at": "CN, 23 thg 8 2026 12:36:00 GMT",
+      "title": "Set a default printer in Windows | Microsoft Support",
+      "url": "https://support.microsoft.com/en-US/Windows/Hardware/Printer/set-a-default-printer-in-windows"
+    },
+    {
+      "description": "In this article, we\u2019ll explain how to manually set your default printer and prevent Windows from changing it back. We\u2019ll also cover common troubleshooting issues.",
+      "published_at": "CN, 23 thg 8 2026 09:01:00 GMT",
+      "title": "How to Set or Change Your Default Printer in Windows",
+      "url": "https://www.wikihow.com/Set-Your-Preferred-Default-Printer-Windows"
+    },
+    {
+      "description": "If you\u2019re using Windows, there\u2019s a high chance that your operating system is set to automatically select your default printer. However, you can disable this option and manually set your default printer using the instructions shared in this guide.",
+      "published_at": "CN, 23 thg 8 2026 08:04:00 GMT",
+      "title": "5 ways to set the default printer in Windows (all versions)",
+      "url": "https://www.digitalcitizen.life/set-the-default-printer-windows/"
+    },
+    {
+      "description": "Like with Windows 10, on Windows 11, use the Settings app to make a printer the default. Start by opening the Settings app using the Windows+i keyboard shortcut.",
+      "published_at": "CN, 23 thg 8 2026 07:07:00 GMT",
+      "title": "How to Set the Default Printer on Windows 10 or 11",
+      "url": "https://www.howtogeek.com/767117/how-to-set-the-default-printer-on-windows-10-11/"
+    },
+    {
+      "description": "Learn how to set your preferred default printer Windows 11/10 easily. 7 proven methods + tips. Simple steps that work every time for home and office.",
+      "published_at": "Th 7, 22 thg 8 2026 17:16:00 GMT",
+      "title": "How to Set Your Preferred Default Printer On Windows 11/10",
+      "url": "https://www.techcommuters.com/how-to-set-your-preferred-default-printer-on-windows/"
+    },
+    {
+      "description": "To set your preferred default printer in Windows 11 or Windows 10, open Settings and go to Bluetooth & devices > Printers & scanners. Select your printer, then click Set as default.",
+      "published_at": "Th 6, 21 thg 8 2026 21:21:00 GMT",
+      "title": "Set Your Preferred Default Printer in Windows 11/10 (2026 Guide)",
+      "url": "https://gadgetsnurture.com/set-preferred-default-printer-in-windows-11-or-10/"
+    },
+    {
+      "description": "If you have multiple printers then Windows allows you to choose a default one. Follow these steps to set a default printer in Windows.",
+      "published_at": "CN, 23 thg 8 2026 13:04:00 GMT",
+      "title": "How to Set Default Printer on Windows 11 & 10",
+      "url": "https://windowsloop.com/set-default-printer-windows/"
+    },
+    {
+      "description": "Let\u2019s look at how to set the default printer using the Windows GUI, command prompt, or Group Policies. The default printer can be set in Windows via the Settings pane. Disable the \u201c Let Windows manage my default printer \u201d option to prevent Windows from automatically changing your default printer.",
+      "published_at": "Th 7, 22 thg 8 2026 09:09:00 GMT",
+      "title": "How to Set (Change) the Default Printer in Windows 10 and 11",
+      "url": "https://woshub.com/change-default-printer-windows/"
+    },
+    {
+      "description": "Learn how to set the default printer from a Windows computer. When you set up a printer to be the default, it's used for every print job unless you specify otherwise. 1. Open the Printers Folder for your operating system as follows:",
+      "published_at": "Th 7, 22 thg 8 2026 16:26:00 GMT",
+      "title": "Set a Printer as Default on a Windows Computer - Canon Global",
+      "url": "https://support.usa.canon.com/kb/s/article/ART153451"
+    },
+    {
+      "description": "Learn how to set your default printer in Windows 11 and Windows 10 with this complete step-by-step guide. Fix Windows changing printers automatically and troubleshoot common printer issues easily.",
+      "published_at": "Th 7, 22 thg 8 2026 19:25:00 GMT",
+      "title": "How to Set Your Default Printer in Windows 11/10",
+      "url": "https://techbaked.com/set-default-printer-windows/"
+    }
+  ],
+  "route": "LEGITIMATE_HISTORICAL_WEB_ARCHIVE",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

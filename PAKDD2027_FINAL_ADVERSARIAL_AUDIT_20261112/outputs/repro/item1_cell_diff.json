@@ -1,0 +1,298 @@
+[
+  {
+    "kind": "csv",
+    "artifact": "RECOVERED_DOCUMENT_REVIEW.csv",
+    "rel_shape": [
+      115,
+      40
+    ],
+    "rep_shape": [
+      115,
+      43
+    ],
+    "cols_only_in_release": [],
+    "cols_only_in_repro": [
+      "implemented_underlying_validities",
+      "implemented_disclosure_roles",
+      "implemented_reason_codes"
+    ],
+    "col_order_same": false,
+    "row_count_differs": false,
+    "differing_cells_raw": 144,
+    "differing_cells_normalised": 115,
+    "differing_cols_normalised": {
+      "classification_change_assessment": 115
+    },
+    "total_cells_compared": 4600
+  },
+  {
+    "kind": "csv",
+    "artifact": "BASELINE_VS_E4_RESULTS.csv",
+    "rel_shape": [
+      17,
+      96
+    ],
+    "rep_shape": [
+      17,
+      99
+    ],
+    "cols_only_in_release": [],
+    "cols_only_in_repro": [
+      "valid_reference_n",
+      "reference_checked_n",
+      "unresolved_outcome_members"
+    ],
+    "col_order_same": false,
+    "row_count_differs": false,
+    "differing_cells_raw": 0,
+    "differing_cells_normalised": 0,
+    "differing_cols_normalised": {},
+    "total_cells_compared": 1632
+  },
+  {
+    "kind": "csv",
+    "artifact": "E4_EVENT_LEVEL_IMPACT_ATTRIBUTION.csv",
+    "rel_shape": [
+      234,
+      15
+    ],
+    "rep_shape": [
+      234,
+      17
+    ],
+    "cols_only_in_release": [],
+    "cols_only_in_repro": [
+      "underlying_event_id",
+      "underlying_membership_relation"
+    ],
+    "col_order_same": false,
+    "row_count_differs": false,
+    "differing_cells_raw": 0,
+    "differing_cells_normalised": 0,
+    "differing_cols_normalised": {},
+    "total_cells_compared": 3510
+  },
+  {
+    "kind": "text",
+    "artifact": "ENVIRONMENT_MANIFEST.json",
+    "rel_len": 1215,
+    "rep_len": 1283,
+    "identical_after_path_normalisation": false,
+    "diff_lines_after_normalisation": 8,
+    "diff_sample": [
+      "-  \"at_utc\": \"2026-11-02T18:26:10.880547+00:00\",",
+      "+  \"at_utc\": \"2026-11-12T12:08:24.444008+00:00\",",
+      "-  \"executable\": \"C:\\\\Python\\\\python.exe\",",
+      "-  \"platform\": \"Windows-11-10.0.26200-SP0\",",
+      "+  \"executable\": \"K:\\\\VSEF NEW PAPER\\\\PAKDD2027_AUDIT_20261112\\\\env\\\\pakdd2027-repro\\\\Scripts\\\\python.exe\",",
+      "+  \"platform\": \"Windows-11-10.0.26300-SP0\",",
+      "-    \"K:\\\\VSEF NEW PAPER\\\\paper_outputs\\\\PAKDD2027_EMPIRICAL_FINAL_20261102T165645Z\\\\vendor\",",
+      "+    \"K:\\\\VSEF NEW PAPER\\\\PAKDD2027_AUDIT_20261112\\\\reproduced_outputs\\\\run1_workspace\\\\vendor\","
+    ]
+  },
+  {
+    "kind": "text",
+    "artifact": "config/run_v1.json",
+    "rel_len": 871,
+    "rep_len": 874,
+    "identical_after_path_normalisation": false,
+    "diff_lines_after_normalisation": 2,
+    "diff_sample": [
+      "-  \"workspace\": \"K:\\\\VSEF NEW PAPER\\\\paper_outputs\\\\PAKDD2027_EMPIRICAL_FINAL_20261102T165645Z\",",
+      "+  \"workspace\": \"K:\\\\VSEF NEW PAPER\\\\PAKDD2027_AUDIT_20261112\\\\reproduced_outputs\\\\run1_workspace\","
+    ]
+  },
+  {
+    "kind": "csv",
+    "artifact": "evidence/ACTIVE_DOCUMENT_MANIFEST.csv",
+    "rel_shape": [
+      115,
+      11
+    ],
+    "rep_shape": [
+      115,
+      11
+    ],
+    "cols_only_in_release": [],
+    "cols_only_in_repro": [],
+    "col_order_same": true,
+    "row_count_differs": false,
+    "differing_cells_raw": 29,
+    "differing_cells_normalised": 0,
+    "differing_cols_normalised": {},
+    "total_cells_compared": 1265
+  },
+  {
+    "kind": "csv",
+    "artifact": "evidence/Q5_RECIPROCAL_LINK_CHECK.csv",
+    "rel_shape": [
+      226,
+      5
+    ],
+    "rep_shape": [
+      226,
+      5
+    ],
+    "cols_only_in_release": [],
+    "cols_only_in_repro": [],
+    "col_order_same": true,
+    "row_count_differs": false,
+    "differing_cells_raw": 110,
+    "differing_cells_normalised": 110,
+    "differing_cols_normalised": {
+      "reference_packet_id": 110
+    },
+    "total_cells_compared": 1130
+  },
+  {
+    "kind": "text",
+    "artifact": "evidence/FINAL_PRESERVATION_VERIFICATION.json",
+    "rel_len": 123,
+    "rep_len": 123,
+    "identical_after_path_normalisation": false,
+    "diff_lines_after_normalisation": 2,
+    "diff_sample": [
+      "-  \"at_utc\": \"2026-11-02T18:26:10.841894+00:00\",",
+      "+  \"at_utc\": \"2026-11-12T12:08:24.408855+00:00\","
+    ]
+  },
+  {
+    "kind": "text",
+    "artifact": "evidence/SEALED_E4_RECONCILIATION.json",
+    "rel_len": 1375,
+    "rep_len": 1375,
+    "identical_after_path_normalisation": false,
+    "diff_lines_after_normalisation": 2,
+    "diff_sample": [
+      "-  \"at_utc\": \"2026-11-02T18:22:36.678798+00:00\",",
+      "+  \"at_utc\": \"2026-11-12T12:06:23.960445+00:00\","
+    ]
+  },
+  {
+    "kind": "text",
+    "artifact": "logs/TEST_EXECUTION_RECEIPT.json",
+    "rel_len": 1135,
+    "rep_len": 1136,
+    "identical_after_path_normalisation": false,
+    "diff_lines_after_normalisation": 8,
+    "diff_sample": [
+      "-  \"at_utc\": \"2026-11-02T18:24:33.167916+00:00\",",
+      "+  \"at_utc\": \"2026-11-12T12:42:54.633389+00:00\",",
+      "-      \"exit_code\": 0,",
+      "+      \"exit_code\": 1,",
+      "-      \"errors\": 0,",
+      "+      \"errors\": 1,",
+      "-  \"pass_check\": true",
+      "+  \"pass_check\": false"
+    ]
+  },
+  {
+    "kind": "text",
+    "artifact": "outputs/RUN_COMPLETION.json",
+    "rel_len": 274,
+    "rep_len": 274,
+    "identical_after_path_normalisation": false,
+    "diff_lines_after_normalisation": 2,
+    "diff_sample": [
+      "-  \"at_utc\": \"2026-11-02T18:25:36.552174+00:00\",",
+      "+  \"at_utc\": \"2026-11-12T12:07:57.305599+00:00\","
+    ]
+  },
+  {
+    "kind": "text",
+    "artifact": "outputs/FINAL_ANALYSIS_EXECUTION.json",
+    "rel_len": 300,
+    "rep_len": 300,
+    "identical_after_path_normalisation": false,
+    "diff_lines_after_normalisation": 2,
+    "diff_sample": [
+      "-  \"at_utc\": \"2026-11-02T18:26:02.075236+00:00\",",
+      "+  \"at_utc\": \"2026-11-12T12:08:16.342167+00:00\","
+    ]
+  },
+  {
+    "kind": "text",
+    "artifact": "outputs/FINAL_COMPLETION_AUDIT.json",
+    "rel_len": 308,
+    "rep_len": 308,
+    "identical_after_path_normalisation": false,
+    "diff_lines_after_normalisation": 2,
+    "diff_sample": [
+      "-  \"at_utc\": \"2026-11-02T18:26:12.081899+00:00\",",
+      "+  \"at_utc\": \"2026-11-12T12:08:25.462274+00:00\","
+    ]
+  },
+  {
+    "kind": "text",
+    "artifact": "outputs/FINAL_REPEATABILITY.json",
+    "rel_len": 1235,
+    "rep_len": 1235,
+    "identical_after_path_normalisation": false,
+    "diff_lines_after_normalisation": 2,
+    "diff_sample": [
+      "-  \"at_utc\": \"2026-11-02T18:26:07.651720+00:00\",",
+      "+  \"at_utc\": \"2026-11-12T12:08:21.333412+00:00\","
+    ]
+  },
+  {
+    "kind": "csv",
+    "artifact": "outputs/FINAL_REPEATABILITY_ARTIFACTS.csv",
+    "rel_shape": [
+      58,
+      4
+    ],
+    "rep_shape": [
+      58,
+      4
+    ],
+    "cols_only_in_release": [],
+    "cols_only_in_repro": [],
+    "col_order_same": true,
+    "row_count_differs": false,
+    "differing_cells_raw": 2,
+    "differing_cells_normalised": 2,
+    "differing_cols_normalised": {
+      "before_sha256": 1,
+      "after_sha256": 1
+    },
+    "total_cells_compared": 232
+  },
+  {
+    "kind": "text",
+    "artifact": "outputs/INDEPENDENT_REFERENCE_INSPECTION.json",
+    "rel_len": 373,
+    "rep_len": 373,
+    "identical_after_path_normalisation": false,
+    "diff_lines_after_normalisation": 2,
+    "diff_sample": [
+      "-  \"at_utc\": \"2026-11-02T18:26:02.942001+00:00\",",
+      "+  \"at_utc\": \"2026-11-12T12:08:17.142146+00:00\","
+    ]
+  },
+  {
+    "kind": "text",
+    "artifact": "outputs/AUTHOR_HANDOFF_BUILD.json",
+    "rel_len": 266,
+    "rep_len": 266,
+    "identical_after_path_normalisation": false,
+    "diff_lines_after_normalisation": 2,
+    "diff_sample": [
+      "-  \"at_utc\": \"2026-11-02T18:26:11.367696+00:00\",",
+      "+  \"at_utc\": \"2026-11-12T12:08:24.903427+00:00\","
+    ]
+  },
+  {
+    "kind": "text",
+    "artifact": "outputs/REPORT_BUILD_RECEIPT.json",
+    "rel_len": 239,
+    "rep_len": 238,
+    "identical_after_path_normalisation": false,
+    "diff_lines_after_normalisation": 4,
+    "diff_sample": [
+      "-  \"at_utc\": \"2026-11-02T18:24:02.155278+00:00\",",
+      "+  \"at_utc\": \"2026-11-12T12:42:34.601616+00:00\",",
+      "-  \"test_pass\": false,",
+      "+  \"test_pass\": true,"
+    ]
+  }
+]

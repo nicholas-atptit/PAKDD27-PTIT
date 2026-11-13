@@ -1,0 +1,12 @@
+{
+  "version": "E4-1.0.0",
+  "repository": "K:\\VSEF NEW PAPER",
+  "workspace": "K:\\VSEF NEW PAPER\\paper_outputs\\PAKDD2027_ACTIVE_REMEDIATION_20261102T062437Z",
+  "source_reconciliation": "K:\\VSEF NEW PAPER\\paper_outputs\\PAKDD2027_SOURCE_ONTOLOGY_RECONCILIATION_20261102T120436",
+  "human_release": "K:\\VSEF NEW PAPER\\paper_outputs\\PAKDD2027_HUMAN_LABEL_INTEGRATION_20261102T094734",
+  "historical": "K:\\VSEF NEW PAPER\\paper_outputs\\PAKDD2027_DATA_VALIDITY_EXPERIMENTS_20261101T104910",
+  "human_workbook": "C:/Users/luong/Downloads/label.xlsx",
+  "H4_available": false,
+  "purpose": "Execute source-supported E4 corrections and all dependent outcome/evaluation calculations; preserve originals; no human impersonation",
+  "created_at_utc": "2026-11-02T06:24:38.140797+00:00"
+}

@@ -1,0 +1,80 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:45:18.098681+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-061",
+  "final_url": "https://www.bing.com/search?format=rss&q=site%3Asec.or.th+%22%22+OR+%22SAWAD%22+2024",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "site:sec.or.th \"\" OR \"SAWAD\" 2024",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-061/REGULATOR_ARCHIVE.xml",
+  "response_bytes": 5515,
+  "response_sha256": "74ed4e2ee7355ee6bc24f5eb349081b24ba47f083f439159ad97fc4cea2a4e51",
+  "result_count": 10,
+  "results": [
+    {
+      "description": "\u4e0b\u8f09\u53ca\u5b89\u88dd Chrome \u7db2\u8def\u700f\u89bd\u5668\u4e0d\u5fc5\u4ed8\u8cbb\uff0c\u4f60\u53ef\u4ee5\u4f7f\u7528\u9019\u500b\u700f\u89bd\u5668\u5b89\u5fc3\u4e0a\u7db2\u3002 \u67e5\u770b Chrome \u7684\u7cfb\u7d71\u9700\u6c42 Windows \u5982\u8981\u5728\u642d\u8f09 In",
+      "published_at": "CN, 23 thg 8 2026 11:39:00 GMT",
+      "title": "\u4e0b\u8f09\u53ca\u5b89\u88dd Google Chrome",
+      "url": "https://support.google.com/chrome/answer/95346?hl=zh-Hant&co=GENIE.Platform%3DDesktop"
+    },
+    {
+      "description": "Voc\u00ea pode baixar e instalar o navegador da Web Chrome sem custos financeiros e us\u00e1-lo para navegar na Web. Conferir os requisitos do sistema",
+      "published_at": "CN, 23 thg 8 2026 08:04:00 GMT",
+      "title": "Fazer o download e instalar o Google Chrome",
+      "url": "https://support.google.com/chrome/answer/95346?hl=pt-BR&co=GENIE.Platform%3DDesktop"
+    },
+    {
+      "description": "Bonjour, Nous serons \u00e0 Rome la premi\u00e8re semaine de mai (du 30 avril au 4 mai), malheureusement, nous nous y prenons tard pour r\u00e9server la Gallerie Borghese, et tout est d\u00e9j\u00e0 complet.",
+      "published_at": "Th 7, 18 thg 7 2026 16:53:00 GMT",
+      "title": "Aide pour la r\u00e9servation de Villa Borghese - Rome - Routard.com",
+      "url": "https://www.routard.com/forums/t/aide-pour-la-reservation-de-villa-borghese/12054"
+    },
+    {
+      "description": "Pr\u00e9parez votre voyage \u00e0 Rome : incontournables et itin\u00e9raires, infos culturelles et pratiques, id\u00e9es voyage, photos et forum.",
+      "published_at": "Th 2, 24 thg 8 2026 03:16:00 GMT",
+      "title": "Voyage Rome - Partir en vacances \u00e0 Rome - Routard.com",
+      "url": "https://www.routard.com/fr/guide/europe/italie/rome"
+    },
+    {
+      "description": "You can download and install the Chrome web browser at no charge, and use it to browse the web.",
+      "published_at": "CN, 23 thg 8 2026 13:04:00 GMT",
+      "title": "Download and install Google Chrome",
+      "url": "https://support.google.com/chrome/answer/95346?hl=en&co=GENIE.Platform%3DDesktop"
+    },
+    {
+      "description": "Chrome \uc6f9\ube0c\ub77c\uc6b0\uc800\ub97c \ubb34\ub8cc\ub85c \ub2e4\uc6b4\ub85c\ub4dc\ud558\uc5ec \uc124\uce58\ud558\uace0 \uc6f9\uc744 \ud0d0\uc0c9\ud574 \ubcf4\uc138\uc694. Chrome \uc0ac\uc6a9\uc5d0 \ud544\uc694\ud55c \uc2dc\uc2a4\ud15c \uc694\uad6c\uc0ac\ud56d \ud655\uc778\ud558\uae30 Windows",
+      "published_at": "CN, 23 thg 8 2026 08:18:00 GMT",
+      "title": "Chrome \ub2e4\uc6b4\ub85c\ub4dc \ubc0f \uc124\uce58 - \ucef4\ud4e8\ud130 - Google Chrome \uace0\uac1d\uc13c\ud130",
+      "url": "https://support.google.com/chrome/answer/95346?hl=ko&co=GENIE.Platform%3DDesktop"
+    },
+    {
+      "description": "Kirjaudu Gmailiin Vinkki: Jos kirjaudut sis\u00e4\u00e4n julkisella tietokoneella, muista kirjautua ulos ennen kuin poistut tietokoneelta. Lue lis\u00e4\u00e4 kirjautumisesta laitteella, joka ei ole sinun.",
+      "published_at": "Th 6, 21 thg 8 2026 17:03:00 GMT",
+      "title": "Kirjautuminen Gmailiin - Tietokone - Gmail Ohjeet",
+      "url": "https://support.google.com/mail/answer/8494?hl=fi&co=GENIE.Platform%3DDesktop"
+    },
+    {
+      "description": "Na po\u010d\u00edta\u010di st\u00e1hn\u011bte instala\u010dn\u00ed soubor. Podle pokyn\u016f na obrazovce soubor nainstalujte. Pokud se zobraz\u00ed zpr\u00e1va \u201eChcete tento soubor spustit?\u201c, vyberte Spustit. Pokud se zobraz\u00ed dotaz, zda aplikaci chcete povolit prov\u00e1d\u011bt zm\u011bny v za\u0159\u00edzen\u00ed, vyberte Ano. Spus\u0165te Chrome. Ve Windows 10 a nov\u011bj\u0161\u00edch se po dokon\u010den\u00ed instalace otev\u0159e okno Chromu. Pot\u00e9 m\u016f\u017eete Chrome nastavit jako v\u00fdchoz\u00ed prohl\u00ed\u017ee\u010d.",
+      "published_at": "CN, 23 thg 8 2026 21:47:00 GMT",
+      "title": "Sta\u017een\u00ed a instalace prohl\u00ed\u017ee\u010de Google Chrome",
+      "url": "https://support.google.com/chrome/answer/95346?hl=cs&co=GENIE.Platform%3DDesktop"
+    },
+    {
+      "description": "Nos suggestions d'itin\u00e9raires et de circuits en fonction de la dur\u00e9e de votre s\u00e9jour Rome.",
+      "published_at": "Th 3, 18 thg 8 2026 02:40:00 GMT",
+      "title": "Id\u00e9es d'itin\u00e9raires et city trip pour un voyage \u00e0 Rome",
+      "url": "https://www.routard.com/fr/guide/a/itineraires-conseilles/europe/italie/rome"
+    },
+    {
+      "description": "Avec routard.com, toutes les informations Incontournables pour pr\u00e9parer votre voyage \u00e0 Rome. Carte Rome, formalit\u00e9, m\u00e9t\u00e9o Rome, activit\u00e9s, suggestions d'itin\u00e9raire, photos des plus beaux ...",
+      "published_at": "Th 6, 21 thg 8 2026 06:19:00 GMT",
+      "title": "Rome : les incontournables | Que faire, que voir, que visiter",
+      "url": "https://www.routard.com/fr/guide/top/europe/italie/rome"
+    }
+  ],
+  "route": "REGULATOR_ARCHIVE",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

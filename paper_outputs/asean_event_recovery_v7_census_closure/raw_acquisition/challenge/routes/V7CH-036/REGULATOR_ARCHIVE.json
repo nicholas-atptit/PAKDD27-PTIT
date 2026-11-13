@@ -1,0 +1,80 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:45:05.447172+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-036",
+  "final_url": "https://www.bing.com/search?format=rss&q=site%3Asc.com.my+%22%22+OR+%221961%22+2023",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "site:sc.com.my \"\" OR \"1961\" 2023",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-036/REGULATOR_ARCHIVE.xml",
+  "response_bytes": 6043,
+  "response_sha256": "493612ab428d9f54ad23a36f6aa8e4c1a9734022b66ad444cc2a09e5eb8d1939",
+  "result_count": 10,
+  "results": [
+    {
+      "description": "\u6e29\u5c7f17 2022-06-27 \u00b7 TA\u83b7\u5f97\u8d85\u8fc71.4\u4e07\u4e2a\u8d5e",
+      "published_at": "CN, 23 thg 8 2026 09:08:00 GMT",
+      "title": "\u667a\u5b66\u7f51\u7edf\u4e00\u767b\u9646\u5e73\u53f0\u5165\u53e3\uff1ahttp://www.zhixue.com/login.html",
+      "url": "https://zhidao.baidu.com/question/991925355584235219.html"
+    },
+    {
+      "description": "\u77e5\u4e4e\uff0c\u4e2d\u6587\u4e92\u8054\u7f51\u9ad8\u8d28\u91cf\u7684\u95ee\u7b54\u793e\u533a\u548c\u521b\u4f5c\u8005\u805a\u96c6\u7684\u539f\u521b\u5185\u5bb9\u5e73\u53f0\uff0c\u4e8e 2011 \u5e74 1 \u6708\u6b63\u5f0f\u4e0a\u7ebf\uff0c\u4ee5\u300c\u8ba9\u4eba\u4eec\u66f4\u597d\u7684\u5206\u4eab\u77e5\u8bc6\u3001\u7ecf\u9a8c\u548c\u89c1\u89e3\uff0c\u627e\u5230\u81ea\u5df1\u7684\u89e3\u7b54\u300d\u4e3a\u54c1\u724c\u4f7f\u547d\u3002\u77e5\u4e4e\u51ed\u501f\u8ba4\u771f\u3001\u4e13\u4e1a\u3001\u53cb\u5584\u7684\u793e\u533a\u6c1b\u56f4\u3001\u72ec\u7279\u7684\u4ea7\u54c1\u673a\u5236\u4ee5\u53ca\u7ed3\u6784\u5316\u548c\u6613\u83b7\u5f97\u7684\u4f18\u8d28\u5185\u5bb9\uff0c\u805a\u96c6\u4e86\u4e2d\u6587\u4e92\u8054\u7f51\u79d1\u6280\u3001\u5546\u4e1a\u3001\u5f71\u89c6 ...",
+      "published_at": "Th 7, 22 thg 8 2026 16:12:00 GMT",
+      "title": "\u77e5\u4e4e - \u6709\u95ee\u9898\uff0c\u5c31\u4f1a\u6709\u7b54\u6848",
+      "url": "https://www.zhihu.com/"
+    },
+    {
+      "description": "\u62fc\u591a\u591a\u7535\u8111\u7248\u7f51\u9875\u767b\u5f55\u5165\u53e3\u4e3a https://mms.pinduoduo.com \uff08\u5546\u5bb6\u540e\u53f0\uff09\u548c https://mobile.pinduoduo.com \uff08\u6d88\u8d39\u8005\u8d2d\u7269\u9875\u9762\uff09\uff0c\u5177\u4f53\u64cd\u4f5c\u65b9\u5f0f\u5982\u4e0b\uff1a \u4e00\u3001\u5546\u5bb6\u540e\u53f0\u767b\u5f55\u5165\u53e3\u53ca\u64cd\u4f5c \u767b\u5f55\u5165\u53e3 \u5546\u5bb6\u9700\u8bbf\u95ee\u62fc\u591a\u591a\u5546\u5bb6\u540e\u53f0\u7f51\u5740\uff1a https://mms.pinduoduo.com\uff0c\u8fdb\u5165\u767b\u5f55\u9875\u9762\u3002 \u767b\u5f55\u65b9\u5f0f \u626b\u7801\u767b\u5f55\uff1a \u9700\u63d0\u524d\u5728\u624b\u673a\u5b89\u88c5\u201c\u62fc\u591a\u591a\u5546\u5bb6 ...",
+      "published_at": "CN, 23 thg 8 2026 09:44:00 GMT",
+      "title": "\u62fc\u591a\u591a\u7535\u8111\u7248\u7f51\u9875\u767b\u5f55\u5165\u53e3 \u62fc\u591a\u591a\u7f51\u9875\u767b\u5f55\u5165\u53e3\u9875\u9762_\u767e\u5ea6\u77e5\u9053",
+      "url": "https://zhidao.baidu.com/question/1960540317682721108.html"
+    },
+    {
+      "description": "\u5f88\u4e0d\u5e78\uff0c\u4e00\u822c\u6765\u8bf4\uff0c\u5982\u679c\u6ca1\u6709\u7ecf\u5386 Reviewers invited\uff08\u5ba1\u7a3f\u4eba\u5ba1\u7a3f\uff09 \u72b6\u6001\uff0c\u76f4\u63a5\u8fdb\u5165 Decision in process\uff08\u51b3\u5b9a\uff09 \u72b6\u6001\uff0c\u8bf4\u660e\u7f16\u8f91\u5e76 \u6ca1\u6709\u5c06\u7a3f\u4ef6\u5206\u53d1\u7ed9\u5ba1\u7a3f \u4eba\uff0c\u800c\u662f \u81ea\u5df1\u76f4\u63a5\u505a\u4e86\u51b3\u5b9a\uff0c\u800c\u8fd9\u4e2a\u51b3\u5b9a\u4e00\u822c\u662f Reject\uff08\u62d2\u7a3f\uff09\u3002 \u4e0b\u9762\u5c31\u8fd9\u4e2a\u95ee\u9898\uff0c\u8be6\u7ec6\u804a\u4e00\u804aSCI\u8bba\u6587\u6295\u9012\u5b8c\u6210\u540e\uff0c \u4e0d\u540c\u9636\u6bb5\u6295\u7a3f\u7cfb\u7edf\u4e2d\u7684\u72b6\u6001\u4e00\u680f\u7684 ...",
+      "published_at": "Th 7, 22 thg 8 2026 12:01:00 GMT",
+      "title": "elsevier\u51fa\u7248\u793e\u65d7\u4e0b\u7684\u671f\u520a\uff0c\u524d\u4e24\u5468\u72b6\u6001\u662fwith Editor\uff0c\u4e4b\u540e\u5c31\u53d8\u6210\u4e86decision in process\uff0c\u4ec0\u4e48\u60c5\u51b5\u554a\uff1f",
+      "url": "https://www.zhihu.com/question/29619549"
+    },
+    {
+      "description": "Explore Almada Forum, a shopping center offering stores, restaurants, and cinemas for a complete shopping and leisure experience.",
+      "published_at": "Th 7, 22 thg 8 2026 21:34:00 GMT",
+      "title": "Home - Almada Forum",
+      "url": "https://www.almadaforum.com/EN"
+    },
+    {
+      "description": "Descubra o Almada Forum, um centro comercial com lojas, restaurantes e cinemas para uma experi\u00eancia completa de compras e lazer.",
+      "published_at": "CN, 23 thg 8 2026 06:59:00 GMT",
+      "title": "Home - Almada Forum",
+      "url": "https://www.almadaforum.com/PT"
+    },
+    {
+      "description": "I\uff0cIV \uff0cIII\uff0cII\uff0cIIV\u662f \u7f57\u9a6c\u6570\u5b57\u3002 \u5bf9\u5e94 \u963f\u62c9\u4f2f\u6570\u5b57\uff0c\u4e5f\u5c31\u662f\u73b0\u5728\u56fd\u9645\u901a\u7528\u7684\u6570\u5b57\u4e3a\uff1a\u2160\u662f1\uff0c\u2161\u662f2\uff0c\u2162\u662f3\uff0c\u2163\u662f4\uff0c\u2164\u662f5\uff0c\u2165\u662f6\uff0c\u2166\u662f7\uff0c\u2167\u662f8\uff0c\u2168\u662f9\uff0c\u2169\u662f10\u3002 \u53ef\u4ee5\u901a\u8fc7\u6253\u5f00\u8f6f\u952e\u76d8\u6253\u51fa\u7f57\u9a6c\u6570\u5b57\u3002 \u70b9\u51fb\u201c\u8f6f\u952e\u76d8\u201d\uff0c\u9009\u62e9\u6570\u5b57\u7b26\u53f7\u5373\u53ef\uff0c\u952e\u76d8\u4e0a\u5bf9\u5e94\u4e86\u76f8\u5e94\u7684\u6570\u5b57\u3002 \u6269\u5c55\u8d44\u6599\uff1a \u7f57\u9a6c\u6570\u5b57\u662f\u6b27\u6d32\u5728 ...",
+      "published_at": "Th 7, 22 thg 8 2026 13:06:00 GMT",
+      "title": "I,IV ,III,II,IIV\u662f\u4ec0\u4e48\u6570\u5b57. - \u767e\u5ea6\u77e5\u9053",
+      "url": "https://zhidao.baidu.com/question/552326060.html"
+    },
+    {
+      "description": "pixiv\u5b98\u7f51\u7f51\u5740Pixiv\u7684\u5b98\u7f51\u7f51\u5740\u662f\uff1ahttps://www.pixiv.net/\u3002\u4ee5\u4e0b\u662f\u5173\u4e8ePixiv\u5b98\u7f51\u7684\u4e00\u4e9b\u6ce8\u610f\u4e8b\u9879\u548c\u4f7f\u7528\u5efa\u8bae\uff1a1. \u7f51\u5740\u53d8\u66f4\u63d0\u793a\uff1a\u8bf7\u6ce8\u610f ...",
+      "published_at": "CN, 23 thg 8 2026 08:11:00 GMT",
+      "title": "pixiv\u5b98\u7f51\u7f51\u5740 - \u767e\u5ea6\u77e5\u9053",
+      "url": "https://zhidao.baidu.com/question/1124044363277117139.html"
+    },
+    {
+      "description": "Outlook\u90ae\u7bb1\u6ce8\u518c\u5165\u53e3Outlook.com \u662f Microsoft \u6240\u63d0\u4f9b\u7684\u514d\u8d39\u4e2a\u4eba\u7535\u5b50\u90ae\u4ef6\u670d\u52a1\uff0c\u672c\u6587\u5c06\u5206\u4eabOutlook\u90ae\u7bb1\u6ce8\u518c\u5165\u53e3\uff06\u6ce8\u518c\u6559\u7a0b\u3002Outlook\u90ae\u7bb1\u6ce8\u518c\u5165\u53e3Outlook\u90ae\u7bb1\u6ce8\u518c\u7684\u552f\u4e00\u5165\u53e3\u662f\uff1awww.outlook.com\uff0c\u6709\u4e14\u53ea\u6709\u8fd9\u4e00\u4e2a\u6ce8\u518c\u5165",
+      "published_at": "CN, 23 thg 8 2026 09:23:00 GMT",
+      "title": "Outlook\u90ae\u7bb1\u6ce8\u518c\u5165\u53e3 - \u767e\u5ea6\u77e5\u9053",
+      "url": "https://zhidao.baidu.com/question/316431122890820204.html"
+    },
+    {
+      "description": "\u73a9RPG\u6e38\u620f,\u6253\u4e0d\u5f00.\u63d0\u793aRPGVXAce RTP is required to run this game\u89e3\u51b3\u65b9\u6cd5\uff1a\u7528RPG\u5236\u4f5c\u5927\u5e08\u8fd0\u884c\u6e38\u620f\u3002\u89e3\u538b\u8fdb\u6e38\u620f\u7684\u76ee\u5f55\uff0c\u5b89\u88c5\u5c31\u597d\u3002\u6253\u5f00\u6e38\u620f\u76ee\u5f55\u6587\u4ef6Game.ini\u628a\u91cc\u9762\u7684RTP=RPGVXAce\u8fd9\u4e00\u884c\u5220\u6389\uff0c\u4fdd\u5b58\u3002\u5982\u679c\u8fd8\u662f\u4e0d\u884c\uff0c",
+      "published_at": "CN, 23 thg 8 2026 09:51:00 GMT",
+      "title": "\u73a9RPG\u6e38\u620f,\u6253\u4e0d\u5f00.\u63d0\u793aRPGVXAce RTP is required to run this game",
+      "url": "https://zhidao.baidu.com/question/573123858/answer/3063657018.html"
+    }
+  ],
+  "route": "REGULATOR_ARCHIVE",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

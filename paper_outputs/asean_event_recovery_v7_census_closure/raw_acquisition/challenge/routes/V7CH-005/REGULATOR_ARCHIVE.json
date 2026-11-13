@@ -1,0 +1,80 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:44:50.092784+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-005",
+  "final_url": "https://www.bing.com/search?format=rss&q=site%3Aojk.go.id+%22%22+OR+%22TKIM%22+2024",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "site:ojk.go.id \"\" OR \"TKIM\" 2024",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-005/REGULATOR_ARCHIVE.xml",
+  "response_bytes": 4800,
+  "response_sha256": "14c6973d326fe04f3584857ab03de2e749a44ee5c4b068f9753a66769f5b4ae9",
+  "result_count": 10,
+  "results": [
+    {
+      "description": "Find out what happened on any date or day in history with On This Day. Explore historical events, birthdays, deaths and famous people, from 4000 BC to today.",
+      "published_at": "Th 2, 24 thg 8 2026 02:19:00 GMT",
+      "title": "On This Day - Today in History, Film, Music and Sport",
+      "url": "https://www.onthisday.com/"
+    },
+    {
+      "description": "Learn about important and interesting historical events that happened on today in history. Hundreds of events and facts from history, film, music and sport.",
+      "published_at": "Th 2, 24 thg 8 2026 04:21:00 GMT",
+      "title": "Today in History - On This Day",
+      "url": "https://www.onthisday.com/today/events.php"
+    },
+    {
+      "description": "Important and famous sporting events from the long and illustrious history of sport. Sports include baseball, boxing, cricket, football, golf, and tennis.",
+      "published_at": "Th 2, 24 thg 8 2026 03:52:00 GMT",
+      "title": "Today's Events in Sports History - On This Day",
+      "url": "https://www.onthisday.com/sport/events.php"
+    },
+    {
+      "description": "Find out which celebrities are celebrating birthdays today and which celebs were born on this day in history including famous actors, musicians and sports stars.",
+      "published_at": "Th 2, 24 thg 8 2026 03:52:00 GMT",
+      "title": "Celebrity Birthdays Today - On This Day",
+      "url": "https://www.onthisday.com/today/celebrity-birthdays.php"
+    },
+    {
+      "description": "Birthdays of famous musicians, composers, jazz musicians, opera singers, pop stars, rappers, R&B singer-songwriters and rockers born today in music history.",
+      "published_at": "Th 2, 24 thg 8 2026 03:38:00 GMT",
+      "title": "Today's Birthdays in Music - On This Day",
+      "url": "https://www.onthisday.com/music/birthdays.php"
+    },
+    {
+      "description": "Fun facts from today in history. Funny, interesting and simply incredible events that happened on this day in history.",
+      "published_at": "Th 2, 24 thg 8 2026 04:28:00 GMT",
+      "title": "Today in History Fun Facts - On This Day",
+      "url": "https://www.onthisday.com/today/fun-facts.php"
+    },
+    {
+      "description": "Important, famous and notable people from throughout history who died on this day. Search over 40,000 famous deaths in our today in history database.",
+      "published_at": "Th 2, 24 thg 8 2026 03:52:00 GMT",
+      "title": "Who Died Today in History? - On This Day",
+      "url": "https://www.onthisday.com/today/deaths.php"
+    },
+    {
+      "description": "Explore key events in United States history, celebrate the birthdays of Americans born today and remember those who passed away on this day in US history.",
+      "published_at": "Th 2, 24 thg 8 2026 04:28:00 GMT",
+      "title": "Today in American History - On This Day",
+      "url": "https://www.onthisday.com/today/american-history.php"
+    },
+    {
+      "description": "Music events, musician birthdays and deaths on this day in music history. Our archives are fully searchable and contain over 29,000 music related entries.",
+      "published_at": "Th 2, 24 thg 8 2026 02:33:00 GMT",
+      "title": "Today in Music History - On This Day",
+      "url": "https://www.onthisday.com/music/"
+    },
+    {
+      "description": "Explore key events in Britain's history, celebrate the birthdays of Brits born today and remember those who passed away on this day in UK history.",
+      "published_at": "Th 2, 24 thg 8 2026 04:21:00 GMT",
+      "title": "Today in British History - On This Day",
+      "url": "https://www.onthisday.com/today/british-history.php"
+    }
+  ],
+  "route": "REGULATOR_ARCHIVE",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

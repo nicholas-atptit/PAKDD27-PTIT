@@ -1,0 +1,18 @@
+{
+  "at_utc": "2026-11-12T15:45:00.729195+00:00",
+  "artifacts": 58,
+  "pass_check": true,
+  "failed": [],
+  "criterion": "BYTE_IDENTICAL_FINAL_DATA_MATCHED_COMMON_SUPPORT_RISKSETS_ABLATIONS_BOOTSTRAPS_AND_6FIGURES_ALL_FORMATS; dynamic receipts and status documents excluded",
+  "source_schema_checkpoint": "Versioned source annotations reassembled after intact legacy-report tests; diagnostic enrichment is separately archived, final implemented source-to-event roles remain checked",
+  "numerical_tolerance_for_historical_path_reconstruction": 1e-12,
+  "script_sha256": {
+    "assemble_evidence.py": "75f4e7fe4b52a056e77ea1dda7c175c9da6550e0d449cc278b74f3a4d81264bd",
+    "run_e4.py": "59a2bc518635f00c92bc8306a449a5ce100215d0ec00034ea67e7fe76b2fe04b",
+    "evaluate_e4.py": "a46503c512dfa920c644ca86d2fdf20b6bcf8bb41d1fa01be3d867d5086c48eb",
+    "build_chronology.py": "668cd2ca0dc9d644e0f4feb2c9b5b325b8854f3211e9bf6cca0d24c600e7c803",
+    "final_analysis.py": "f2560469bc81a6ed819541c53b29827397168bca51ca82a70a6c6aa83bf057f2",
+    "build_failure_evidence.py": "b1dbaf5e4d78aede52e4c8b577b6992ddc0dbae3eb708eb944e4361cb793e2e6",
+    "make_final_figures.py": "e9e175432895151292b5028cabc689fe38f0eff2de0a315ef350fff1c9d60a45"
+  }
+}

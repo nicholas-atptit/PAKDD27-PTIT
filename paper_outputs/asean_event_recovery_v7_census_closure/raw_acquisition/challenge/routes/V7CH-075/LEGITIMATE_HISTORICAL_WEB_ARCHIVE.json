@@ -1,0 +1,32 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:45:24.892222+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-075",
+  "final_url": "https://www.bing.com/search?format=rss&q=site%3Aweb.archive.org+%22%22+%22SAWAD%22+2026",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "site:web.archive.org \"\" \"SAWAD\" 2026",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-075/LEGITIMATE_HISTORICAL_WEB_ARCHIVE.xml",
+  "response_bytes": 1872,
+  "response_sha256": "006a1416216a33f7cf284d5b18227d69d6603273a3b4d1fb2b1d2cdf08877fe4",
+  "result_count": 2,
+  "results": [
+    {
+      "description": "We would like to show you a description here but the site won\u2019t allow us.",
+      "published_at": "CN, 23 thg 8 2026 08:11:00 GMT",
+      "title": "OpenAI",
+      "url": "https://chat.openai.com/auth/login?next=/chat"
+    },
+    {
+      "description": "fl=745f75 h=ios.chat.openai.com ip=157.55.39.9 ts=1787547663.000 visit_scheme=https uag=Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; bingbot/2.0 ...",
+      "published_at": "Th 2, 24 thg 8 2026 04:57:00 GMT",
+      "title": "ios.chat.openai.com",
+      "url": "https://ios.chat.openai.com/cdn-cgi/trace"
+    }
+  ],
+  "route": "LEGITIMATE_HISTORICAL_WEB_ARCHIVE",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

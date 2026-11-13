@@ -1,0 +1,44 @@
+{
+  "access_bypass_used": false,
+  "bounded_attempts": 1,
+  "completed_at_utc": "2026-08-24T05:25:03.576690+00:00",
+  "content_type": "application/json; charset=utf-8",
+  "final_url": "https://api.hsx.vn/n/api/v1/1/news/cate?pageIndex=1&pageSize=100&startDate=2021-01-01&endDate=2021-12-31&aliasCate=tin-tuc%2Ftin-to-chuc-niem-yet&title=VNM%3A",
+  "http_status": 200,
+  "json_parse_error": "",
+  "json_row_count": 0,
+  "market": "Vietnam",
+  "ontology_filter_applied": false,
+  "outcome": "HTTP_RESPONSE",
+  "probe_id": "HOSE_VNM_2021",
+  "request_headers": {
+    "Referer": "https://www.hsx.vn/"
+  },
+  "request_method": "GET",
+  "request_params": {
+    "aliasCate": "tin-tuc/tin-to-chuc-niem-yet",
+    "endDate": "2021-12-31",
+    "pageIndex": 1,
+    "pageSize": 100,
+    "startDate": "2021-01-01",
+    "title": "VNM:"
+  },
+  "request_url": "https://api.hsx.vn/n/api/v1/1/news/cate",
+  "request_url_encoded": "https://api.hsx.vn/n/api/v1/1/news/cate?pageIndex=1&pageSize=100&startDate=2021-01-01&endDate=2021-12-31&aliasCate=tin-tuc%2Ftin-to-chuc-niem-yet&title=VNM%3A",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/cell_closure/source_probes/HOSE_VNM_2021_BODY.json",
+  "response_bytes": 134,
+  "response_headers": {
+    "Set-Cookie": "TS01f06596=01343ddb6aae6751e8c3ae1e1615d5c739ae1bdeab30a2f5d8335564c3586477cd168c7b0ee57f6a4ee446da626fae3afcb8e2b58d; Path=/",
+    "cache-control": "public,max-age=1",
+    "content-length": "134",
+    "content-type": "application/json; charset=utf-8",
+    "date": "Mon, 24 Aug 2026 05:03:21 GMT",
+    "x-envoy-upstream-service-time": "1697"
+  },
+  "response_sha256": "bcb5ae6949af20b626605ff3e76447c60600505c30fe8c219f0a5e874e700987",
+  "route": "EXCHANGE_PRIMARY",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_OFFICIAL_ENDPOINT_PROBE_1.0",
+  "started_at_utc": "2026-08-24T05:25:01.578520+00:00",
+  "timeout_seconds": 30,
+  "warm_request": null
+}

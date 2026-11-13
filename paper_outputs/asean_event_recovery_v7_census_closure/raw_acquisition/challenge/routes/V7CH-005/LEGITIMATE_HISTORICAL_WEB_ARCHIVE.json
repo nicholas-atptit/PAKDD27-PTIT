@@ -1,0 +1,80 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:44:51.051147+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-005",
+  "final_url": "https://www.bing.com/search?format=rss&q=site%3Aweb.archive.org+%22%22+%22TKIM%22+2024",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "site:web.archive.org \"\" \"TKIM\" 2024",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-005/LEGITIMATE_HISTORICAL_WEB_ARCHIVE.xml",
+  "response_bytes": 4391,
+  "response_sha256": "b12e3ce4f0d15837763b556b4767c9368b0f1389824f36f50a12c1713adf7f3c",
+  "result_count": 10,
+  "results": [
+    {
+      "description": "What is Scholastic Learning Zone? TM \u00ae & \u00a9 2026 Scholastic Inc. All Rights Reserved.",
+      "published_at": "Th 2, 24 thg 8 2026 01:22:00 GMT",
+      "title": "Scholastic Learning Zone",
+      "url": "https://slz02.scholasticlearningzone.com/"
+    },
+    {
+      "description": "Welcome to Scholastic Learning Zone Privacy Policy \u2022 TM \u00ae & \u00a9 1996-2012 Scholastic Inc. All Rights Reserved.",
+      "published_at": "CN, 23 thg 8 2026 13:04:00 GMT",
+      "title": "Scholastic Learning Zone",
+      "url": "https://www.scholasticlearningzone.com/"
+    },
+    {
+      "description": "What is Scholastic Learning Zone? If you have forgotten your username or password, please contact your teacher. Not a student? Sign in as an educator. TM \u00ae & \u00a9 2026 Scholastic Inc. All Rights Reserved.",
+      "published_at": "CN, 23 thg 8 2026 22:59:00 GMT",
+      "title": "Scholastic Learning Zone - login page",
+      "url": "https://slz01.scholasticlearningzone.com/auth/intl/Login/ECUHXP3"
+    },
+    {
+      "description": "Welcome to Scholastic Learning Zone Privacy Policy \u2022 \u2122 \u00ae & \u00a9 2026 Scholastic Inc. All Rights Reserved.",
+      "published_at": "Th 2, 24 thg 8 2026 00:10:00 GMT",
+      "title": "Scholastic Learning Zone",
+      "url": "http://www.scholasticlearningzone.com/groups/doga/index.html"
+    },
+    {
+      "description": "What is Scholastic Learning Zone? The URL you are trying to access is incorrect. Please click on [CHANGE SCHOOL] below. If you have forgotten your username or password, please contact your teacher. Not a student? Sign in as an educator. TM \u00ae & \u00a9 2026 Scholastic Inc. All Rights Reserved.",
+      "published_at": "Th 5, 20 thg 8 2026 10:02:00 GMT",
+      "title": "Scholastic Learning Zone - login page",
+      "url": "https://slz03.scholasticlearningzone.com/auth/intl/Login/GBR9JRD"
+    },
+    {
+      "description": "Need help logging in? PR1ME PROFESSIONAL LEARNING NOW!",
+      "published_at": "CN, 23 thg 8 2026 17:15:00 GMT",
+      "title": "Scholastic Learning Zone",
+      "url": "https://slz04.scholasticlearningzone.com/auth/intl/SchoolCode/AUS?lang=en"
+    },
+    {
+      "description": "Customer Service Phone from within US: 573-632-1687 Phone from outside US: 646-330-5288 international@scholastic.com",
+      "published_at": "Th 2, 24 thg 8 2026 03:02:00 GMT",
+      "title": "Scholastic Learning Zone",
+      "url": "https://slz05.cercba.com/slz-portals/"
+    },
+    {
+      "description": "Which sign-in should I use?",
+      "published_at": "CN, 23 thg 8 2026 18:12:00 GMT",
+      "title": "Scholastic Literacy Platform",
+      "url": "https://platform.scholastic.com/sign-in"
+    },
+    {
+      "description": "Set B PreK K 1 2 3 4 5 6 7 8 There are no items available",
+      "published_at": "CN, 23 thg 8 2026 14:38:00 GMT",
+      "title": "Log In - real.scholastic.com",
+      "url": "https://real.scholastic.com/log-in.html"
+    },
+    {
+      "description": "Scholastic Login and Register",
+      "published_at": "Th 5, 20 thg 8 2026 20:39:00 GMT",
+      "title": "My Scholastic",
+      "url": "https://account.scholastic.com/?esp=SES%2Fib%2F20230802%2Fmy-scholastic%2Flogin%2Fnavitem2%2FsesNav%2Fsignin%2F"
+    }
+  ],
+  "route": "LEGITIMATE_HISTORICAL_WEB_ARCHIVE",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

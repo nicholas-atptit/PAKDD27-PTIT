@@ -1,0 +1,10 @@
+{
+  "artifacts_compared": 93,
+  "builder": "scripts/event_recovery/paper_split/build_papers.py",
+  "deterministic_replay_pass": true,
+  "frozen_at_utc": "2026-08-25T00:00:00+00:00",
+  "mismatch_count": 0,
+  "mismatches": [],
+  "paper": "P2",
+  "schema": "ASEAN_PAPER_SPLIT_DETERMINISTIC_REPLAY_1.0"
+}

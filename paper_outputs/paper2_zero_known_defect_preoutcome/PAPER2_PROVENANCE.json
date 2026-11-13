@@ -1,0 +1,152 @@
+{
+  "build_qa": {
+    "abstract_word_count": 240,
+    "ambiguous_current_final_n": 0,
+    "analytical_unit_fail_n": 0,
+    "appendix_count": 20,
+    "citation_claim_unresolved_n": 0,
+    "claim_strength_unresolved_n": 0,
+    "docx": {
+      "a4": true,
+      "comments_present": false,
+      "embedded_media_count": 6,
+      "native_equation_count": 56,
+      "native_table_count": 10,
+      "page_field_present": true,
+      "page_height_cm": 29.7,
+      "page_width_cm": 21.0,
+      "paragraph_count": 287,
+      "pass": true,
+      "total_pages_field_present": true,
+      "tracked_changes_present": false
+    },
+    "equation_mismatch_n": 0,
+    "figure_count": 6,
+    "figure_fail_n": 0,
+    "main_text_word_count": 10034,
+    "numeric_mismatch_n": 0,
+    "outcome_firewall": "PASS",
+    "pdf": {
+      "a4_all_pages": true,
+      "nonblank_text_all_pages": true,
+      "pass": true,
+      "unique_page_sizes_points": [
+        [
+          595.44,
+          841.68
+        ]
+      ]
+    },
+    "pdf_page_count": 37,
+    "reference_count": 47,
+    "reference_unresolved_n": 0,
+    "schema": "PAPER2_ZERO_KNOWN_DEFECT_QA_1.0",
+    "table_count": 10,
+    "table_fail_n": 0,
+    "taxonomy_rows": 17,
+    "temporal_review_required_n": 0,
+    "total_markdown_word_count": 11911
+  },
+  "contains_empirical_recovery_outcomes": false,
+  "current_counts": {
+    "audited_primary": 249,
+    "main": 232,
+    "strict": 60,
+    "technical_exclusions": 17
+  },
+  "parent_releases": [
+    {
+      "artifacts_checked": 91,
+      "manifest_sha256": "98068b768c7c0e93b9dee87a482b8d9def0c175e811a9bed1c911e6b7e1b4843",
+      "path": "paper_outputs/paper2_primary_shock_recovery",
+      "status": "PASS"
+    },
+    {
+      "artifacts_checked": 45,
+      "manifest_sha256": "5ab65dd4a215eb6c821deba85a40811576fcc2ea8e17abdbf3db2ede0cf1ac1d",
+      "path": "paper_outputs/paper2_primary_shock_recovery_a3",
+      "status": "PASS"
+    },
+    {
+      "artifacts_checked": 41,
+      "manifest_sha256": "b8bd9095cf9bf861fd4391f0489e112ead0ef99cb1e3a372de09acfa11b4f73b",
+      "path": "paper_outputs/paper2_primary_shock_recovery_a31",
+      "status": "PASS"
+    },
+    {
+      "artifacts_checked": 35,
+      "manifest_sha256": "58ca6a5257068a123a779d217acd3131cf2b3c267db514ff0f87bd4266455a8d",
+      "path": "paper_outputs/paper2_primary_shock_recovery_a32",
+      "status": "PASS"
+    },
+    {
+      "artifacts_checked": 30,
+      "manifest_sha256": "f14888346850e40b0235fe2291fa84f036bbd1bbc44c70c271121f1caf65edf1",
+      "path": "paper_outputs/paper2_primary_shock_recovery_a32b",
+      "status": "PASS"
+    },
+    {
+      "artifacts_checked": 12,
+      "manifest_sha256": "161fbe0498829d0dfe94d1f3e18cfed528e93f8295da51e4d5d1d62dbb02002e",
+      "path": "paper_outputs/paper2_primary_shock_recovery_a32c",
+      "status": "PASS"
+    }
+  ],
+  "pre_outcome": true,
+  "recovery_authorized": false,
+  "release_time": "2026-08-27T17:00:00+07:00",
+  "replay_pass": true,
+  "schema": "PAPER2_ZERO_KNOWN_DEFECT_PROVENANCE_1.0",
+  "source_files": [
+    {
+      "bytes": 228364,
+      "path": "paper_outputs/paper2_primary_shock_recovery_a3/P2_A3_MAXIMUM_FEASIBLE_CENSUS_SNAPSHOT.csv",
+      "sha256": "76fa5a47a720026e218ea6f7dd2e060e7fd075a26c7c8987f8a69f0893ebadd0"
+    },
+    {
+      "bytes": 36754552,
+      "path": "paper_outputs/paper2_primary_shock_recovery_a32b/AUDITED_A32B_PRIMARY_REGISTRY.csv",
+      "sha256": "b7e4b7a6bdce16f13faadf07b3b26dcd5247fb4e94ef6836ed5f38cc985aef15"
+    },
+    {
+      "bytes": 68839,
+      "path": "paper_outputs/paper2_primary_shock_recovery_a32b/P2_A32B_PRIMARY_ADJUDICATION.csv",
+      "sha256": "15c38e1820c14d0400f8f43af77b538540129ca342ed42d67b389d29f321d5dd"
+    },
+    {
+      "bytes": 329890,
+      "path": "paper_outputs/paper2_primary_shock_recovery_a32b/P2_A32B_VN_330_PRIMARY_PROVENANCE.csv",
+      "sha256": "b1a5c0a776f6fa993f062db046bb6d359ae9fa293a70817c13dfa99ddcae98d1"
+    },
+    {
+      "bytes": 137334,
+      "path": "paper_outputs/paper2_primary_shock_recovery_a32c/P2_A32C_TECHNICAL_ELIGIBILITY_AUDIT.csv",
+      "sha256": "91d24b6f97b69094c3e548662b96b0953771296bd1d1004bbd7eb15dc7c2f72d"
+    },
+    {
+      "bytes": 56671,
+      "path": "paper_outputs/paper2_primary_shock_recovery_a32c/P2_A32C_EVENT_ORDER_AND_CENSOR_PLAN.csv",
+      "sha256": "6e31d5e8f2c1a3864ee689ebb9af292aa95f683a9f1e7cb6fd680e1988b3504f"
+    },
+    {
+      "bytes": 14249923,
+      "path": "paper_outputs/asean_event_recovery_v6_full_coverage/FOUR_MARKET_RECOVERY_PRICE_PANEL_V6.parquet",
+      "sha256": "f357219c8483e2564f52c75c70d2dd6333b0a8550d217857e420227293c93848"
+    },
+    {
+      "bytes": 9236,
+      "path": "scripts/event_recovery/paper_split/recovery_math.py",
+      "sha256": "442506937a61aed8aa7e7eca8ec783c3098c2a5c73dd39a828ec92dbee5472f4"
+    },
+    {
+      "bytes": 75891,
+      "path": "scripts/event_recovery/paper_split/a2.py",
+      "sha256": "2a2ce4d30ebd1702e345164088387b9947aaf7e60acd31a31a464b0ac5f508e9"
+    },
+    {
+      "bytes": 72632,
+      "path": "scripts/event_recovery/paper_split/paper2_zero_known_defect_preoutcome_template.md",
+      "sha256": "ef4efc0b2c288d00bfcaf27115c27ef56bcfa66b3836189c2191d16fdf4a5a36"
+    }
+  ]
+}

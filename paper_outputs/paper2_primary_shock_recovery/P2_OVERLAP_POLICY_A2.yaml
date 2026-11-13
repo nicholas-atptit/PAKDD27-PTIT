@@ -1,0 +1,8 @@
+schema: ASEAN_PAPER2_OVERLAP_POLICY_A2_1.0
+next_shock_censor_session: first subsequent validated PRIMARY_SHOCK session of the
+  same security
+unrecovered_censoring: min(next_primary_shock_session, last_valid_price_session, analysis_horizon)
+recovered_before_next_shock: record recovery normally
+isolated_only_specification_retained_as: STRICT_ROBUSTNESS_COHORT
+outcome_based_inclusion_decisions_forbidden: true
+silent_deletion_forbidden: true

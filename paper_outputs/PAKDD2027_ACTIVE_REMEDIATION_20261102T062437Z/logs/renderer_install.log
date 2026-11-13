@@ -1,0 +1,5 @@
+Collecting pypdfium2
+  Using cached pypdfium2-5.14.0-py3-none-win_amd64.whl.metadata (63 kB)
+Using cached pypdfium2-5.14.0-py3-none-win_amd64.whl (3.9 MB)
+Installing collected packages: pypdfium2
+Successfully installed pypdfium2-5.14.0

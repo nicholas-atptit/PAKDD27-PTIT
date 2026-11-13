@@ -1,0 +1,80 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:45:17.242867+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-059",
+  "final_url": "https://www.bing.com/search?format=rss&q=site%3Aweb.archive.org+%22%22+%22TU%22+2023",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "site:web.archive.org \"\" \"TU\" 2023",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-059/LEGITIMATE_HISTORICAL_WEB_ARCHIVE.xml",
+  "response_bytes": 4873,
+  "response_sha256": "5a7075695e45882c42681461a0cb520238178e5d9f02676b3941e5d06737a234",
+  "result_count": 10,
+  "results": [
+    {
+      "description": "CONTACT US Kirtipur, Kathmandu Phone: 4330346 Email: info@tu.edu.np Website: https://tu.edu.np RELATED LINKS Exam & Results info (Hotline no: +977-1-5384167, 015672783, 015384167) Certificate Verification (Email: tuexam@tribhuvan-university.edu.np) Curriculum Development Center (Ph. No.- 4334041,4330856) Ministry of Education, Science and ...",
+      "published_at": "CN, 23 thg 8 2026 11:24:00 GMT",
+      "title": "Tribhuvan University",
+      "url": "https://tu.edu.np/"
+    },
+    {
+      "description": "\u092a\u0930\u0940\u0915\u094d\u0937\u093e \u0930\u094b\u0932 \u0928\u0902 \u0939\u0947\u0930\u094d\u0928\u0947 \u0928\u093f\u0935\u0947\u0926\u0928 \u092b\u093e\u0930\u092e \u092a\u094d\u0930\u0924\u093f\u0932\u093f\u092a\u093f_TU_Registration_Card_\u092a\u093e\u0901\u090a_\u0928\u093f\u0935\u0947\u0926\u0928 \u0922\u093e\u0901\u091a\u093e \u092a\u094d\u0930\u0924\u093f\u0932\u093f\u092a\u093f_\u092e\u093e\u0930\u094d\u0915\u0938\u093f\u091f_\u092a\u093e\u0901\u090a_\u0928\u093f\u0935\u0947\u0926\u0928 VPN INSTALLATION MANUAL (PDF) STUDENT APPLICATION FORMS",
+      "published_at": "CN, 23 thg 8 2026 20:21:00 GMT",
+      "title": "Office of the Controller of Examinations",
+      "url": "https://exam.tu.edu.np/"
+    },
+    {
+      "description": "Tribhuvan University (TU): Nepal's Premier Institution of Higher Education ... 2.Governance Bodies",
+      "published_at": "CN, 23 thg 8 2026 12:36:00 GMT",
+      "title": "Tribhuvan University - tu.edu.np",
+      "url": "https://tu.edu.np/pages/about-us-2"
+    },
+    {
+      "description": "2026-08-15 MITM 2nd Semester Syllabus 2026 2026-08-14 CMAT Result Published for BBA, BITM, BBM, BBA-F, BHM, BTTM, BPA and BMS program under the Faculty of Management, TU for the admission batch of 2026 2026-08-10 Revised Date of Postponed Examination (MKT 511: Marketing Management - MBS 1st Semester) 2026-08-08",
+      "published_at": "Th 2, 24 thg 8 2026 03:09:00 GMT",
+      "title": "Faculty of Management",
+      "url": "https://www.tudoms.org/"
+    },
+    {
+      "description": "Exam Form Open: 4-Year B.Ed., BBS, BA, B.S., BFA,Third Year Regular and partial-2083",
+      "published_at": "Th 2, 24 thg 8 2026 01:15:00 GMT",
+      "title": "Office of the Controller of Examinations - exam.tu.edu.np",
+      "url": "https://exam.tu.edu.np/notices"
+    },
+    {
+      "description": "student.exam.tu.edu.np ... Loading...",
+      "published_at": "CN, 23 thg 8 2026 16:32:00 GMT",
+      "title": "student.exam.tu.edu.np",
+      "url": "https://student.exam.tu.edu.np/"
+    },
+    {
+      "description": "Copyright \u00a9 Faculty of Humanities and Social Sciences \u00b7 Office of the Dean Tribhuvan University",
+      "published_at": "CN, 23 thg 8 2026 15:06:00 GMT",
+      "title": "Tu Exam - Student Portal",
+      "url": "https://student.tufohss.edu.np/login"
+    },
+    {
+      "description": "Check your exam results from Tribhuvan University.",
+      "published_at": "CN, 23 thg 8 2026 18:05:00 GMT",
+      "title": "Student Exam Result | Tribhuvan University",
+      "url": "https://result.tuexam.edu.np/"
+    },
+    {
+      "description": "About 50% of TU's citations come from IoST. Research can inform decision-making in higher education by providing evidence-based recommendations for policies and practices that can improve student outcomes and enhance the overall quality of education.",
+      "published_at": "CN, 23 thg 8 2026 14:09:00 GMT",
+      "title": "INSTITUTE OF SCIENCE AND TECHNOLOGY",
+      "url": "https://iost.tu.edu.np/"
+    },
+    {
+      "description": "Global superstar Shakira\u2019s Grammy winning 12th studio album Las Mujeres Ya No Lloran features 8 brand new songs and a remix in addition to 7 global smash hits, including \u201cTe Felicito\u201d with ...",
+      "published_at": "CN, 23 thg 8 2026 04:08:00 GMT",
+      "title": "Shakira - T\u00fa (Official HD Video) - YouTube",
+      "url": "https://www.youtube.com/watch?v=wTZ7A-h8yTs"
+    }
+  ],
+  "route": "LEGITIMATE_HISTORICAL_WEB_ARCHIVE",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

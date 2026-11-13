@@ -1,0 +1,80 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:45:16.416306+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-056",
+  "final_url": "https://www.bing.com/search?format=rss&q=site%3Aweb.archive.org+%22%22+%22BEM%22+2023",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "site:web.archive.org \"\" \"BEM\" 2023",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-056/LEGITIMATE_HISTORICAL_WEB_ARCHIVE.xml",
+  "response_bytes": 5888,
+  "response_sha256": "c6cfa48d3243c5b42873080f34152dd0c729d0d9c5a4d7d61db0a434861c1634",
+  "result_count": 10,
+  "results": [
+    {
+      "description": "Bem Design \u2014 th\u1eddi trang n\u1eef thi\u1ebft k\u1ebf chuy\u00ean \u0111\u1ea7m v\u00e1y hoa nh\u00ed, \u0111\u1ea7m hoa, v\u00e1y hoa v\u00e0 \u0111\u1ea7m ch\u1ea5m bi. C\u1eeda h\u00e0ng Ph\u00fa Nhu\u1eadn, TP.HCM.",
+      "published_at": "Th 6, 21 thg 8 2026 21:21:00 GMT",
+      "title": "Bem Design \u2014 \u0110\u1ea7m v\u00e1y hoa nh\u00ed, h\u1ecda ti\u1ebft hoa & ch\u1ea5m bi",
+      "url": "https://bem.com.vn/"
+    },
+    {
+      "description": "BEM \u2014 Block Element Modifier is a methodology, that helps you to achieve reusable components and code sharing in the front-end.",
+      "published_at": "CN, 23 thg 8 2026 01:01:00 GMT",
+      "title": "BEM \u2014 Block Element Modifier",
+      "url": "https://getbem.com/"
+    },
+    {
+      "description": "Board of Engineers Malaysia (BEM) is the official statutory body regulating professional engineers in Malaysia, overseeing engineer registration, professional practice, examinations, accreditation, and continuing professional development (CPD).",
+      "published_at": "CN, 23 thg 8 2026 17:15:00 GMT",
+      "title": "BEM - Board of Engineers Malaysia - Official Website",
+      "url": "https://bem.org.my/"
+    },
+    {
+      "description": "BEM l\u00e0 vi\u1ebft t\u1eaft c\u1ee7a Block-Element-Modifier, l\u00e0 m\u1ed9t ti\u00eau chu\u1ea9n quy \u01b0\u1edbc \u0111\u1eb7t t\u00ean cho c\u00e1c t\u00ean l\u1edbp CSS. BEM gi\u00fap cho vi\u1ec7c code Frontend d\u1ec5 \u0111\u1ecdc v\u00e0 d\u1ec5 hi\u1ec3u h\u01a1n, d\u1ec5 l\u00e0m vi\u1ec7c v\u00e0 d\u1ec5 m\u1edf r\u1ed9ng c\u0169ng nh\u01b0 b\u1ea3o tr\u00ec khi l\u00e0m vi\u1ec7c v\u1edbi CSS.",
+      "published_at": "Th 3, 18 thg 8 2026 22:22:00 GMT",
+      "title": "BEM l\u00e0 g\u00ec? | Quy \u01b0\u1edbc \u0111\u1eb7t t\u00ean d\u00e0nh cho class CSS - TopDev",
+      "url": "https://topdev.vn/blog/bem-la-gi/"
+    },
+    {
+      "description": "Thi\u1ebft k\u1ebf \ud835\udc3f\ud835\udc4e\ud835\udc62\ud835\udc5f\ud835\udc52\ud835\udc5b \ud835\udc37\ud835\udc5f\ud835\udc52\ud835\udc60\ud835\udc60 v\u1edbi phi\u00ean b\u1ea3n xanh thi\u00ean thanh d\u1ecbu nh\u1eb9 t\u1ea3n m\u00e0u ombre sang tr\u1ecdng, d\u00e1ng \u0111\u1ea7m x\u00f2e basic n\u1ecbnh d\u00e1ng, t\u1ea1o n\u00ean t\u1ed5ng th\u1ec3 h\u00e0i h\u00f2a v\u00e0 thanh nh\u00e3, l\u00e0 s\u1ef1 l\u1ef1a ch\u1ecdn ho\u00e0n h\u1ea3o cho nh\u1eefng ng\u00e0y thu n\u1eafng nh\u1eb9, khi n\u00e0ng mu\u1ed1n ra ngo\u00e0i v\u1edbi giao di\u1ec7n nh\u1eb9 nh\u00e0ng v\u00e0 v\u1eabn \u0111\u1ee7 thu h\u00fat. \ud83c\udf38TH\u00d4NG TIN S\u1ea2N PH\u1ea8M - M\u00e3 s\u1ea3n ph\u1ea9m: DR980 - Size: S | M | L | XL | XXL - D\u00e0i \u0111\u1ea7m: 115cm - Ch\u1ea5t li\u1ec7u: T\u01a1 x\u01a1 x\u01b0\u1edbc (V\u1ea3i l\u00f3t l\u1ee5a) ______________________ CONTACT US: \ud835\udc08\ud835\udc27\ud835\udc2c\ud835\udc2d\ud835\udc1a\ud835\udc20\ud835\udc2b\ud835\udc1a\ud835\udc26: Bem Design \ud835\udc12\ud835\udc21\ud835\udc28\ud835\udc29\ud835\udc1e\ud835\udc1e: Bem Design \ud835\udc13\ud835\udc22\ud835\udc24\ud835\udc2d\ud835\udc28\ud835\udc24 \ud835\udc12\ud835\udc21\ud835\udc28\ud835\udc29: Bem Design \ud835\udc07\ud835\udc28\ud835\udc2d\ud835\udc25\ud835\udc22\ud835\udc27\ud835\udc1e: 0971 277 357",
+      "published_at": "Th 7, 22 thg 8 2026 06:53:00 GMT",
+      "title": "BEM Design - Facebook",
+      "url": "https://www.facebook.com/Bem.com.vn/"
+    },
+    {
+      "description": "BEM \u2014 Block Element Modifier is a methodology, that helps you to achieve reusable components and code sharing in the front-end.",
+      "published_at": "CN, 23 thg 8 2026 01:30:00 GMT",
+      "title": "Introduction - BEM",
+      "url": "https://getbem.com/introduction/"
+    },
+    {
+      "description": "\u1ede b\u00e0i n\u00e0y m\u00ecnh gi\u1edbi thi\u1ec7u s\u01a1 qua v\u1ec1 BEM, c\u00e1ch s\u1eed d\u1ee5ng c\u1ee7a n\u00f3. \u00c1p d\u1ee5ng n\u00f3 v\u00e0o d\u1ef1 \u00e1n th\u1ef1c t\u1ebf. \u0110\u1ec3 hi\u1ec3u th\u00eam v\u1ec1 n\u00f3 c\u00e1c b\u1ea1n c\u00f3 th\u1ec3 t\u00ecm hi\u1ec3u qua google ho\u1eb7c 1 s\u1ed1 link d\u01b0\u1edbi \u0111\u00e2y",
+      "published_at": "Th 7, 22 thg 8 2026 08:26:00 GMT",
+      "title": "T\u00ecm hi\u1ec3u v\u1ec1 BEM trong 15 ph\u00fat - Viblo",
+      "url": "https://viblo.asia/p/tim-hieu-ve-bem-trong-15-phut-924lJOk65PM"
+    },
+    {
+      "description": "Recipients are entitled to use the post-nominal letters \" BEM \" with special privileges to use St Paul's Cathedral for funerals, baptisms and weddings. BEM holders can also apply for a coat of arms designed by the Monarch\u2019s artist.",
+      "published_at": "CN, 23 thg 8 2026 09:08:00 GMT",
+      "title": "British Empire Medal - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/British_Empire_Medal"
+    },
+    {
+      "description": "BEM (vi\u1ebft t\u1eaft: Block-Element-Modifier) l\u00e0 m\u1ed9t ti\u00eau chu\u1ea9n trong vi\u1ec7c vi\u1ebft CSS, s\u1eed d\u1ee5ng BEM r\u1ea5t h\u1eefu \u00edch - l\u00e0m cho code CSS d\u1ec5 \u0111\u1ecdc, hi\u1ec3u, b\u1ea3o tr\u00ec hay m\u1edf r\u1ed9ng\u2026",
+      "published_at": "Th 7, 22 thg 8 2026 14:53:00 GMT",
+      "title": "T\u1ed5ng quan v\u1ec1 BEM - Viblo",
+      "url": "https://viblo.asia/p/tong-quan-ve-bem-Ljy5Vpe3Zra"
+    },
+    {
+      "description": "BEM l\u00e0 g\u00ec? BEM l\u00e0 vi\u1ebft t\u1eaft c\u1ee7a c\u1ee5m Block \u2013 Element \u2013 Modifier, l\u00e0 ti\u00eau chu\u1ea9n quy \u01b0\u1edbc \u0111\u1eb7t t\u00ean cho c\u00e1c t\u00ean l\u1edbp CSS, gi\u00fap vi\u1ec7c l\u1eadp tr\u00ecnh Frontend d\u1ec5 hi\u1ec3u, d\u1ec5 \u0111\u1ecdc h\u01a1n, d\u1ec5 l\u00e0m vi\u1ec7c v\u00e0 d\u1ec5 m\u1edf r\u1ed9ng c\u0169ng nh\u01b0 b\u1ea3o tr\u00ec khi l\u00e0m vi\u1ec7c v\u1edbi CSS.",
+      "published_at": "Th 3, 18 thg 8 2026 22:43:00 GMT",
+      "title": "Kh\u00e1i ni\u1ec7m v\u1ec1 BEM V\u00e0 C\u00e1ch s\u1eed d\u1ee5ng trong Block, Element, Modifier",
+      "url": "https://aptech.fpt.edu.vn/bem-la-gi.html"
+    }
+  ],
+  "route": "LEGITIMATE_HISTORICAL_WEB_ARCHIVE",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

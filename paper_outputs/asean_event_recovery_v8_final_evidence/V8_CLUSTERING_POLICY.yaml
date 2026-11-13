@@ -1,0 +1,12 @@
+schema: ASEAN_EVENT_RECOVERY_V8_CLUSTERING_POLICY_1.0
+frozen_on: "2026-08-24"
+frozen_before_v8_clustering_results: true
+record_roles: [INITIAL, UPDATE, CLARIFICATION, FOLLOW_UP, DUPLICATE, INDEPENDENT_NEW_EVENT]
+price_inputs_permitted: false
+mandatory_v7_high_density_review_cells: 30
+true:
+  unresolved_primary_relevant_clusters: 0
+  duplicate_primary_records_counted_as_shocks: 0
+  update_primary_records_counted_as_shocks: 0
+  price_outcome_used: 0
+routine_only_residual_ambiguity_permitted: true

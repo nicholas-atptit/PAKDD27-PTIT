@@ -1,0 +1,71 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:45:01.918394+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-031",
+  "http_status": "NOT_APPLICABLE_LOCAL_FROZEN_SOURCE",
+  "provider": "FROZEN_REPOSITORY_V1_3_AND_V1_6",
+  "query": "security_id=SEC-12ed6a39a79c1743ea18e5ee;year=2022",
+  "result_count": 8,
+  "results": [
+    {
+      "description": "",
+      "published_at": "2022-01-11T05:30:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://3dnews.ru/1057706/rivian-udalos-vipustit-v-proshlom-godu-1015-elektromobiley-na-ocheredi-velosipedi"
+    },
+    {
+      "description": "",
+      "published_at": "2022-04-28T23:30:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.joplinglobe.com/region/national_business/wilson-company-names-seven-additional-shareholders-to-further-company-growth/article_a115ba79-1015-5ea0-a472-207b648e8a00.html"
+    },
+    {
+      "description": "",
+      "published_at": "2022-04-28T23:30:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.joplinglobe.com/region/national_business/wilson-company-names-seven-additional-shareholders-to-further-company-growth/article_a115ba79-1015-5ea0-a472-207b648e8a00.html"
+    },
+    {
+      "description": "",
+      "published_at": "2022-07-12T08:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.gorenjskiglas.si/article/20220712/C/220719957/1015/v-kranju-jutri-super-cepilni-dan-brez-narocanja"
+    },
+    {
+      "description": "",
+      "published_at": "2022-08-10T21:30:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "http://www.capitalgazette.com/maryland-gazette/ph-ac-gn-driveway-update-1015-20141014-story.html"
+    },
+    {
+      "description": "",
+      "published_at": "2022-10-11T01:30:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.salonfilaha.com/monde/condamnation-a-perpetuite-dans-le-proces-du-meurtre-de-deggendorf-baviere/1015/"
+    },
+    {
+      "description": "",
+      "published_at": "2022-10-11T01:30:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.salonfilaha.com/monde/condamnation-a-perpetuite-dans-le-proces-du-meurtre-de-deggendorf-baviere/1015/"
+    },
+    {
+      "description": "",
+      "published_at": "2022-10-11T01:30:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.salonfilaha.com/monde/condamnation-a-perpetuite-dans-le-proces-du-meurtre-de-deggendorf-baviere/1015/"
+    }
+  ],
+  "route": "REPUTABLE_FINANCIAL_NEWS_ARCHIVE",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

@@ -1,0 +1,15 @@
+schema: ASEAN_EVENT_RECOVERY_V8_SAMPLE_ADEQUACY_POLICY_1.0
+frozen_on: "2026-08-24"
+frozen_before_event_price_outcomes: true
+minimum_total_primary_events: 100
+minimum_primary_events_each_market: 20
+minimum_unique_securities_each_market: 10
+minimum_event_years_each_market: 4
+minimum_event_categories_each_market: 2
+maximum_single_issuer_share: 0.20
+minimum_risk_set_each_market_at_100: 10
+maximum_anticipated_recovery_probability_half_width_95: 0.25
+minimum_recovery_events_per_model_parameter: 10
+vietnam_same_standard_as_other_markets: true
+three_market_fallback_permitted: false
+

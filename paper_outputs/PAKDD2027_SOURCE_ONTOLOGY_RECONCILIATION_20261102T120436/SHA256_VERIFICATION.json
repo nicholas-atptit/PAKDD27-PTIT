@@ -1,0 +1,9 @@
+{
+  "checked": 454,
+  "missing": [],
+  "changed": [],
+  "pass": true,
+  "verified_at_utc": "2026-11-02T06:12:03.985743+00:00",
+  "scope": "All release files except root checksum manifest and its verification receipt; no self-reference",
+  "manifest_sha256": "6ff492f8c0290dcee27e2306762f52bb53c416ecf603697de1f0d9f1988c2188"
+}

@@ -1,0 +1,76 @@
+{
+  "H1_anchor_is_deterministic_function_of_timing": {
+    "events_tested": 396,
+    "declared_ref_date_equals_prior_session": 386,
+    "declared_ref_value_equals_prior_session_close": 396,
+    "share_ref_date_matches": 0.974747,
+    "share_ref_value_matches": 1.0,
+    "by_condition": {
+      "B0": {
+        "n": 104,
+        "date_match": 104,
+        "value_match": 104
+      },
+      "FINAL": {
+        "n": 292,
+        "date_match": 282,
+        "value_match": 292
+      }
+    },
+    "conclusion": "reference_price is the prior session's close for every event tested, in both conditions. The anchor is therefore a deterministic function of the effective session, not an independent measurement decision.",
+    "implication": "'re-anchoring' is not a separate mechanism from 'timing change'; it is the arithmetic consequence. Where the paper reports root replacement, timing change AND reference change as three channels, there are at most two: which disclosure is the root, and what support the resulting window has. The reference channel carries no independent variation and must not be given its own causal label."
+  },
+  "H2_boundary_rule": {
+    "B0_boundary_of_BTS_root": "2024-08-02",
+    "B0_boundary_points_into_B0_outcome_cohort": false,
+    "B0_boundary_event_id": "",
+    "B0_boundary_event_absent_from_B0_outcome_cohort": true,
+    "FINAL_boundaries_in_this_security": [
+      {
+        "event_id": "V9EVT-c2aab3049732943a8cb84951",
+        "event_date": "2024-07-26",
+        "boundary": "2026-03-02",
+        "next_any_event": "2024-08-02 V9EVT-f3b6a0c089b315460bfdbeb4",
+        "next_eligible_event": "2026-02-27 V9EVT-5f45fa1a661f2469d4dee7c3",
+        "matches_next_eligible": false
+      }
+    ],
+    "FINAL_all_boundaries_equal_next_outcome_eligible": false,
+    "rule_changed": true,
+    "consequence": "B0 terminated a path at the next event of ANY kind (including events with no outcome eligibility); the final pipeline terminates at the next outcome-eligible event. The BTS boundary moved because that RULE changed, not because a spurious event was deleted from the chronology: the event V9EVT-f3b6a0c089b315460bfdbeb4 is still in the final registry with underlying_event_validity=VALID and is still between the two boundary dates. The genuine defect is that B0 cached a boundary computed under a rule the final pipeline no longer uses; the manuscript's causal sentence ('that event ... is no longer active') is factually wrong about the record's status."
+  },
+  "H3_cohort_arithmetic": {
+    "source_linked_matched_pairs": 18,
+    "paths_unchanged": 14,
+    "paths_changed": 4,
+    "mean_paired_delta_pp": -2.635648,
+    "median_paired_delta_pp": 0.0,
+    "sum_paired_delta_pp": -47.44166,
+    "boundary_pairs_defined": 17,
+    "boundary_component_sum_pp": -54.066993,
+    "boundary_component_mean_over_defined_pp": -3.180411,
+    "boundary_component_nonzero_pairs": 1,
+    "boundary_component_share_of_pairs_that_are_exact_zero": 0.941176,
+    "note": "'-3.18 pp over the 17 pairs where it is defined, all from BTS' is arithmetically right but rhetorically misleading: 16 of the 17 components are identically zero by construction (the counterfactual equals the final path), so the 'average' is a single number divided by 17. It is not evidence that boundary effects are typically small."
+  },
+  "H3b_changed_pairs": [
+    {
+      "ticker": "SAB",
+      "ref_change_pct": -1.428571,
+      "paired_delta_pp": -18.568919,
+      "path_n_change": 361
+    },
+    {
+      "ticker": "MAPI",
+      "ref_change_pct": -10.996557,
+      "paired_delta_pp": 12.525035,
+      "path_n_change": 1
+    },
+    {
+      "ticker": "INTP",
+      "ref_change_pct": -9.671361,
+      "paired_delta_pp": 12.669217,
+      "path_n_change": -26
+    }
+  ]
+}

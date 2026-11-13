@@ -1,0 +1,37 @@
+[
+  {
+    "packet": "HA-0035",
+    "in_exposure": 0,
+    "in_residual": 0
+  },
+  {
+    "packet": "HA-0055",
+    "in_exposure": 0,
+    "in_residual": 0
+  },
+  {
+    "packet": "HA-0091",
+    "in_exposure": 0,
+    "in_residual": 0
+  },
+  {
+    "packet": "HA-0191",
+    "in_exposure": 1,
+    "in_residual": 1
+  },
+  {
+    "packet": "HA-0234",
+    "in_exposure": 0,
+    "in_residual": 0
+  },
+  {
+    "packet": "HA-0248",
+    "in_exposure": 0,
+    "in_residual": 0
+  },
+  {
+    "packet": "HA-0257",
+    "in_exposure": 0,
+    "in_residual": 0
+  }
+]

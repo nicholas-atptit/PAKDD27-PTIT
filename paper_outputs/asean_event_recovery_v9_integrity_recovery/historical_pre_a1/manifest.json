@@ -1,0 +1,752 @@
+{
+  "artifact_count": 136,
+  "artifacts": [
+    {
+      "bytes": 262107,
+      "path": "CAMPAIGN1_ACQUISITION_ATTEMPTS_V9.csv",
+      "sha256": "c1866409e8ffacffd1027818e9d10d180c90703ebff252ed597381e4b9767e6f"
+    },
+    {
+      "bytes": 747,
+      "path": "CAMPAIGN1_ACQUISITION_REPORT_V9.md",
+      "sha256": "60079bb2bc73a1b63e4a6ba7d441554b08522e4e8aa8714365fb585fc352c49c"
+    },
+    {
+      "bytes": 426854,
+      "path": "campaign_execution/CAMPAIGN1_DOWNLOAD_LOG_V9.csv",
+      "sha256": "a92e191f3083174b6810eea7ba385497386679e8ae819b262a8a2b6ed7870fbf"
+    },
+    {
+      "bytes": 363372,
+      "path": "campaign_execution/CAMPAIGN1_OFFICIAL_URL_CANDIDATES_V9.csv",
+      "sha256": "88c0340dfeec07377a31748b4532bc0885eea409f8d0575ad98d5f3953359817"
+    },
+    {
+      "bytes": 278670,
+      "path": "campaign_execution/CAMPAIGN1_QUERY_QUEUE_V9.csv",
+      "sha256": "2db20a411e4bb7ac03d60751c765494e0a1628ea603e0e2553733fc8c7ee5e3d"
+    },
+    {
+      "bytes": 271,
+      "path": "campaign_execution/CAMPAIGN3_PREUNBLINDING_FREEZE_V9.json",
+      "sha256": "979aba820dff6d74aa3031fa26ec7bf5ba70cc931cdba0c916d449ab41c5fe9b"
+    },
+    {
+      "bytes": 456948,
+      "path": "campaign_execution/CAMPAIGN3_QUERY_QUEUE_V9.csv",
+      "sha256": "3557ad1cdb672f4e9140687fbde0181cf6cb79337352af24cd4d0adee1d3065f"
+    },
+    {
+      "bytes": 543,
+      "path": "campaign_execution/CAMPAIGN3_SCORING_COMPLETE_V9.json",
+      "sha256": "ac3a2d2786fe7f237c7962860b02d339661e97276511571463eea4638cbe3586"
+    },
+    {
+      "bytes": 250,
+      "path": "campaign_execution/PREPARATION_STATUS_V9.json",
+      "sha256": "bac3ad245755abc7f21784089d5b23f112c14cd1919b4dc1a474982439f93f17"
+    },
+    {
+      "bytes": 476,
+      "path": "campaign_execution/SEMANTIC_MODEL_ADJUDICATION_STATUS_V9.json",
+      "sha256": "bf1555ef048e62c43eb8fc70b5ff5279805c4a496ad81f4918c0c2173c7b1525"
+    },
+    {
+      "bytes": 356,
+      "path": "campaign_execution/SEMANTIC_MODEL_REVIEW_A_FREEZE_V9.json",
+      "sha256": "3b867a24347e2dd9631f06a8e105282c9f46a84254a19323f4fdd787d5b81163"
+    },
+    {
+      "bytes": 356,
+      "path": "campaign_execution/SEMANTIC_MODEL_REVIEW_B_FREEZE_V9.json",
+      "sha256": "88a2f2b8ce00b19b52084d280741595db6bb737d31d8594f2731965c9a5eed64"
+    },
+    {
+      "bytes": 832689,
+      "path": "campaign_execution/SEMANTIC_MODEL_UNRESOLVED_BLINDED_V9.csv",
+      "sha256": "c3b2cf497850bcba84642bb5d4635e2eb4d152f6d2fe3b9ce0c3929da659b0f3"
+    },
+    {
+      "bytes": 173067,
+      "path": "campaign_execution/web_results/campaign1_indonesia.jsonl",
+      "sha256": "4d12d30d01523efc27fbef66abf9a24385d1f0ea54c94db709d1078d690778c0"
+    },
+    {
+      "bytes": 78804,
+      "path": "campaign_execution/web_results/campaign1_malaysia.jsonl",
+      "sha256": "3632eb2bb22e9c78a31cb38bd6389f9c2c4a4b743ab43cffafa1534a620a4201"
+    },
+    {
+      "bytes": 1943570,
+      "path": "campaign_execution/web_results/campaign1_search_results.jsonl",
+      "sha256": "94792ec84565a456fbcac4da7352771a39d757c41bfb58251dfaa46baa66b931"
+    },
+    {
+      "bytes": 1565751,
+      "path": "campaign_execution/web_results/campaign1_thailand.jsonl",
+      "sha256": "2c4a42977e5d0878dca1e0656470c49eb67ef6e4e2d6f93953c6f022dbdef4ac"
+    },
+    {
+      "bytes": 125231,
+      "path": "campaign_execution/web_results/campaign1_vietnam.jsonl",
+      "sha256": "fa68cbe8809c8a285bd9f8b6e298187a7f133c8fae00c18a8a3132f4d88404bb"
+    },
+    {
+      "bytes": 4088552,
+      "path": "campaign_execution/web_results/campaign3_open_indonesia.jsonl",
+      "sha256": "605ab123ba1f7499849ab9caae83176b1c6e8086761e9589a7357b2e2f8c7083"
+    },
+    {
+      "bytes": 4275303,
+      "path": "campaign_execution/web_results/campaign3_open_malaysia.jsonl",
+      "sha256": "23e0a80decd969436220e35a04d36c2ba27cc7ebae1c9d777721896501484058"
+    },
+    {
+      "bytes": 4974248,
+      "path": "campaign_execution/web_results/campaign3_open_thailand.jsonl",
+      "sha256": "0778c1f09ed31baea32e7fd069ed27d8c2b86ea4369122b371928ffd2153e532"
+    },
+    {
+      "bytes": 4617736,
+      "path": "campaign_execution/web_results/campaign3_open_vietnam.jsonl",
+      "sha256": "e5673dd6d0869182763580e3367167b1b07096f737f6513c293a4c960e6bad59"
+    },
+    {
+      "bytes": 9544095,
+      "path": "campaign_execution/web_results/campaign3_positive_controls.jsonl",
+      "sha256": "e9a02cb9434bda547d3421f3f32960986aa3b121a65c473e11f9572a18b5246f"
+    },
+    {
+      "bytes": 27501734,
+      "path": "campaign_execution/web_results/campaign3_search_results.jsonl",
+      "sha256": "4100e5aa8992d84eb89e9cd2877670d8363a30478bb37df0bc3a0e23b462da9f"
+    },
+    {
+      "bytes": 36600316,
+      "path": "CANONICAL_EVENT_REGISTRY_V9.csv",
+      "sha256": "4fd23dad19d1812af5a76e5f917dabe8cdfbd5c088b821658a4df5d73e2f4cbd"
+    },
+    {
+      "bytes": 2570,
+      "path": "CENSUS_SELECTION_BIAS_V9.csv",
+      "sha256": "07d7e20ad9e86789efdf90be4f689c06a0942f675065a89256cbecaee514410b"
+    },
+    {
+      "bytes": 1816,
+      "path": "DETERMINISTIC_REPLAY_V9.json",
+      "sha256": "8c00dbccdf3ae4e94106e7fdb1b427c533429037bcedc513c1c129e854123d31"
+    },
+    {
+      "bytes": 301,
+      "path": "EVENT_CENSUS_BY_MARKET_V9.csv",
+      "sha256": "4c06f31813af684e27c226a84a2ea83b32c09416305fe73194f3217ccde30e5e"
+    },
+    {
+      "bytes": 1026,
+      "path": "EVENT_CENSUS_BY_MARKET_YEAR_V9.csv",
+      "sha256": "56cbfa46c2b04d718d84fdd87e8d8e941980859710d5564ace38c77184f2066c"
+    },
+    {
+      "bytes": 892972,
+      "path": "EVENT_COVERAGE_LEDGER_V9.csv",
+      "sha256": "a7124b00040003e1f05bc78eb8ad404ef658f5cdd7bf05df1c3e8e79fb0adc8e"
+    },
+    {
+      "bytes": 12622217,
+      "path": "EVENT_PRICE_ELIGIBILITY_V9.csv",
+      "sha256": "b6f6cc5b415b338d26bbe5f5a3bc98313c90bddf96d3b585949af0516944296c"
+    },
+    {
+      "bytes": 958,
+      "path": "EVENT_RECOVERY_ATTRITION_V9.csv",
+      "sha256": "0d9b07a5d172b22a403f4046060acc2f7cd7d00e310750a171f4e487857fa029"
+    },
+    {
+      "bytes": 2691,
+      "path": "EXHAUSTED_ROUTE_REGISTRY_V9.csv",
+      "sha256": "a16122197ee83c31509a048d67fd504e5daacd9a143f142c7ff1ce9ac5d5faa0"
+    },
+    {
+      "bytes": 282029,
+      "path": "FINAL_HUMAN_ACQUISITION_BACKLOG_V9.csv",
+      "sha256": "54a1bd26b0b2f87a2f50079704f9c21029f0debd597040d3d24dbb7f452a2407"
+    },
+    {
+      "bytes": 1502,
+      "path": "forensics/V7_EXPECTED_MANUSCRIPT_FINDINGS_RECOVERED.md",
+      "sha256": "684453236c8a7f78b44a38b92a7fd7aaba72fc31a238fccd09a1a73ccebaca97"
+    },
+    {
+      "bytes": 522,
+      "path": "HISTORICAL_PROVENANCE_BREAKS_V9.csv",
+      "sha256": "b6e78d6729b81b1a2b76b687298fd8123a9f6d4d29b3a2b69056c7a9ae268404"
+    },
+    {
+      "bytes": 118980,
+      "path": "human_acquisition/indonesia/ACQUISITION_QUEUE.csv",
+      "sha256": "7d084e94e3c872f9ea5bbb03998ca4cc1dffdc58c55e34914fe58a546d11be32"
+    },
+    {
+      "bytes": 257,
+      "path": "human_acquisition/indonesia/FILE_NAMING_RULES.md",
+      "sha256": "49b624b39b8891f0ee88f6335d0312d172e5a5e0bb77f6dda5d5babeb3528eb3"
+    },
+    {
+      "bytes": 448,
+      "path": "human_acquisition/indonesia/README.md",
+      "sha256": "597082df1c99da80ed7bf20f372fe4744962e785dea4efddc0f4592db987965a"
+    },
+    {
+      "bytes": 382,
+      "path": "human_acquisition/indonesia/request_templates/IDX_HISTORICAL_REQUEST_ID.md",
+      "sha256": "c9b3bafdc7fe4e96b11422cba5a7731a28dfd054991c1933ad36bf2a2148b54e"
+    },
+    {
+      "bytes": 614,
+      "path": "human_acquisition/indonesia/request_templates/INDONESIA_HISTORICAL_REQUEST_EN.md",
+      "sha256": "7f5c31fabbf456fecbe4e5fc581e7f78b7792f1c4d21390c3dbbafac7b8462fb"
+    },
+    {
+      "bytes": 673,
+      "path": "human_acquisition/indonesia/request_templates/ISSUER_IR_REQUEST_INDONESIA_EN.md",
+      "sha256": "afc7e0b1696ea8e14a475818daf9f0c59e7c0bb9fb9e15adfefdb164ef84ea67"
+    },
+    {
+      "bytes": 534,
+      "path": "human_acquisition/indonesia/REVIEW_CHECKLIST.md",
+      "sha256": "c5f35e280d3219911137f878b9739f5ef1c02a8bb16eaabae09f397388d2099b"
+    },
+    {
+      "bytes": 350,
+      "path": "human_acquisition/indonesia/SOURCE_GUIDE.md",
+      "sha256": "53a0433cef604bff04953d980d4a280845e9f1095f012ea62ace611515220492"
+    },
+    {
+      "bytes": 154010,
+      "path": "human_acquisition/malaysia/ACQUISITION_QUEUE.csv",
+      "sha256": "329aea92b4892ecffacdbbe6a03c271d010f928a566fc517e9e4fd4d2422545b"
+    },
+    {
+      "bytes": 257,
+      "path": "human_acquisition/malaysia/FILE_NAMING_RULES.md",
+      "sha256": "49b624b39b8891f0ee88f6335d0312d172e5a5e0bb77f6dda5d5babeb3528eb3"
+    },
+    {
+      "bytes": 446,
+      "path": "human_acquisition/malaysia/README.md",
+      "sha256": "50d2dab8888d91583dc4434ffaaaa81cca37a610d71f5d07ec3b1b2016d5653c"
+    },
+    {
+      "bytes": 357,
+      "path": "human_acquisition/malaysia/request_templates/BURSA_HISTORICAL_REQUEST_MS.md",
+      "sha256": "164b5814163d93af5c5584a55efc5f6332ed5bba854a67850f248149ba1a41d7"
+    },
+    {
+      "bytes": 672,
+      "path": "human_acquisition/malaysia/request_templates/ISSUER_IR_REQUEST_MALAYSIA_EN.md",
+      "sha256": "a4bf2eb1ce9c510b9e236bc4070f11999a58ba7ed14d562c5e93f3734122fcd3"
+    },
+    {
+      "bytes": 613,
+      "path": "human_acquisition/malaysia/request_templates/MALAYSIA_HISTORICAL_REQUEST_EN.md",
+      "sha256": "0d7f6bb29ab2d0f3fe87d1fc67df73564b5613d2f1bd0e1c1dc47596ff806cfd"
+    },
+    {
+      "bytes": 534,
+      "path": "human_acquisition/malaysia/REVIEW_CHECKLIST.md",
+      "sha256": "c5f35e280d3219911137f878b9739f5ef1c02a8bb16eaabae09f397388d2099b"
+    },
+    {
+      "bytes": 369,
+      "path": "human_acquisition/malaysia/SOURCE_GUIDE.md",
+      "sha256": "c48911fa2ec618eb262e49c95fc29e479959e71e9283cd481e043285e5897ad3"
+    },
+    {
+      "bytes": 61493,
+      "path": "human_acquisition/thailand/ACQUISITION_QUEUE.csv",
+      "sha256": "2adf0bed64f7f0ea8fe9004825c7bb80a936073c7a3ed703e8ba7e19194fb03a"
+    },
+    {
+      "bytes": 257,
+      "path": "human_acquisition/thailand/FILE_NAMING_RULES.md",
+      "sha256": "49b624b39b8891f0ee88f6335d0312d172e5a5e0bb77f6dda5d5babeb3528eb3"
+    },
+    {
+      "bytes": 445,
+      "path": "human_acquisition/thailand/README.md",
+      "sha256": "f4dbf8ad4aeba7ded9fee83bd55e70db61c96e6c85435649df05e0c5095acb9e"
+    },
+    {
+      "bytes": 672,
+      "path": "human_acquisition/thailand/request_templates/ISSUER_IR_REQUEST_THAILAND_EN.md",
+      "sha256": "813baa4fd2de121007ed0ee849bcd87a4a548267a25a012115131c36e541f3ae"
+    },
+    {
+      "bytes": 687,
+      "path": "human_acquisition/thailand/request_templates/SET_HISTORICAL_REQUEST_TH.md",
+      "sha256": "275bac69292c2686eabcb46aa66e0235e53b151cf6d728897fc6ff7631ea1f33"
+    },
+    {
+      "bytes": 613,
+      "path": "human_acquisition/thailand/request_templates/THAILAND_HISTORICAL_REQUEST_EN.md",
+      "sha256": "381f8c4d72fdfd8daec16649d2cbdc1e629f5cb64ee88490a44768fb5087aa17"
+    },
+    {
+      "bytes": 534,
+      "path": "human_acquisition/thailand/REVIEW_CHECKLIST.md",
+      "sha256": "c5f35e280d3219911137f878b9739f5ef1c02a8bb16eaabae09f397388d2099b"
+    },
+    {
+      "bytes": 371,
+      "path": "human_acquisition/thailand/SOURCE_GUIDE.md",
+      "sha256": "105a6521c508fc5b8b539661ae2a9a443548b47166a9e9987560e0d5c0e7648e"
+    },
+    {
+      "bytes": 180922,
+      "path": "human_acquisition/vietnam/ACQUISITION_QUEUE.csv",
+      "sha256": "0bd53d13d0dffecc01175ff056ee7c896d5f69354c70056925973b2c45a4e2fa"
+    },
+    {
+      "bytes": 257,
+      "path": "human_acquisition/vietnam/FILE_NAMING_RULES.md",
+      "sha256": "49b624b39b8891f0ee88f6335d0312d172e5a5e0bb77f6dda5d5babeb3528eb3"
+    },
+    {
+      "bytes": 444,
+      "path": "human_acquisition/vietnam/README.md",
+      "sha256": "2bd9e21197272d4e78f92e5c4eb776ed06e822d358b980f3bca1e4da88ae08b3"
+    },
+    {
+      "bytes": 478,
+      "path": "human_acquisition/vietnam/request_templates/HOSE_HNX_HISTORICAL_REQUEST_VI.md",
+      "sha256": "870a936a6f021dfd01a279283d2d6cb1cd3fcf5680ddec98c7e89df6e2a46b46"
+    },
+    {
+      "bytes": 671,
+      "path": "human_acquisition/vietnam/request_templates/ISSUER_IR_REQUEST_VIETNAM_EN.md",
+      "sha256": "947ea133587539574f6b3aefc8681e44f59bec1fe89de3bc6fa45137a5ce8824"
+    },
+    {
+      "bytes": 612,
+      "path": "human_acquisition/vietnam/request_templates/VIETNAM_HISTORICAL_REQUEST_EN.md",
+      "sha256": "2bd24926bfabebd92e7ac36e8972126ac737512d10e791ac60eca13c09d5b575"
+    },
+    {
+      "bytes": 534,
+      "path": "human_acquisition/vietnam/REVIEW_CHECKLIST.md",
+      "sha256": "c5f35e280d3219911137f878b9739f5ef1c02a8bb16eaabae09f397388d2099b"
+    },
+    {
+      "bytes": 366,
+      "path": "human_acquisition/vietnam/SOURCE_GUIDE.md",
+      "sha256": "1295bf7f4abe68b9999991c6ba510edf3f6867a2a627763c3601d34dc8549a23"
+    },
+    {
+      "bytes": 514319,
+      "path": "HUMAN_EVIDENCE_ACQUISITION_MASTER_V9.csv",
+      "sha256": "9f745395ef4e30a05c362bddf9c4188d3e8fdc3108bd81a98d45a864bf87d8cd"
+    },
+    {
+      "bytes": 135,
+      "path": "MANUAL_EVIDENCE_CELL_LINKS_V9.csv",
+      "sha256": "6c866d8da6724e6ee33c9609a927f59b0641f5a2f2ff8d7e4475d71721239c9b"
+    },
+    {
+      "bytes": 198,
+      "path": "MANUAL_EVIDENCE_EXTRACTED_EVENTS_V9.csv",
+      "sha256": "2190c6317ab5908c7edabe78940b6291f356f1dc925ac77e01f8d2171c3a2528"
+    },
+    {
+      "bytes": 54,
+      "path": "MANUAL_EVIDENCE_HASHES_V9.csv",
+      "sha256": "3072cc642f15229a6f25fbd61ae4d5350a6ec12d5e3eb4683dca38812fdee120"
+    },
+    {
+      "bytes": 128,
+      "path": "MANUAL_EVIDENCE_INGESTION_STATUS_V9.json",
+      "sha256": "58223fe95848ea4a601049c55080ac64dc35b71f530b023a049e383b364c700a"
+    },
+    {
+      "bytes": 127,
+      "path": "MANUAL_EVIDENCE_INVENTORY_V9.csv",
+      "sha256": "1f2eaf52626adb82740bf8ea05a1eaab884d0ec19ff9348eea07911e4bb8bdf0"
+    },
+    {
+      "bytes": 1588,
+      "path": "MANUAL_EVIDENCE_SCHEMA_V9.yaml",
+      "sha256": "aa309c91edf5fc2ccbcb3425a81d258feeb04c119daa6982787f10f25db24cb9"
+    },
+    {
+      "bytes": 127,
+      "path": "MANUAL_EVIDENCE_VALIDATION_V9.csv",
+      "sha256": "0b297d6a973f5005da5cf04663c2f5dc6d468ebd70333c8475873003b602cf16"
+    },
+    {
+      "bytes": 1227,
+      "path": "MANUSCRIPT_CLAIM_MAP_V9.csv",
+      "sha256": "eb49a4e873d6257a940eb2e05663faa914741fb7bd0791bec05fa500f71e0a7e"
+    },
+    {
+      "bytes": 1347,
+      "path": "MANUSCRIPT_FINDINGS_V9.md",
+      "sha256": "19a5a3cace8568c0a28bfbf6d4bff07651bc5a8fbc52821a803f5433398c5dfa"
+    },
+    {
+      "bytes": 1567,
+      "path": "MANUSCRIPT_V9_EVIDENCE_METHODS_ONLY.md",
+      "sha256": "bf319be9661a838c5507f919466512aaf2676080fb1a9abb81683dd1aedaa5a1"
+    },
+    {
+      "bytes": 100586,
+      "path": "OPEN_RECALL_RESULTS_V9.csv",
+      "sha256": "153365f2b3b555ccd9c7bd15555da897bcad7a6bc50681c8b86a61a4b27cf049"
+    },
+    {
+      "bytes": 3524735,
+      "path": "OPEN_RECALL_SEARCH_LOG_V9.csv",
+      "sha256": "4355dc1f5de6f945a2643f8003c54a4b6308a6af413e8a1226c2185f8815f1df"
+    },
+    {
+      "bytes": 40324,
+      "path": "POSITIVE_CONTROL_RESULTS_V9.csv",
+      "sha256": "545d80d56ce1a3b353e45e7112804e913862cd82bc906698a70d95899742afa5"
+    },
+    {
+      "bytes": 1907094,
+      "path": "POSITIVE_CONTROL_SEARCH_LOG_V9.csv",
+      "sha256": "51a5fc92d792172aa6ae41b13bf0ff18615e4f3dfacf17c9274d056bab66e5d3"
+    },
+    {
+      "bytes": 1091,
+      "path": "PRIMARY_SAMPLE_ADEQUACY_REPORT_V9.md",
+      "sha256": "e9039838d396f6ac3f9263b28ded00693d1bb919db85223f63f1aaa90d155ede"
+    },
+    {
+      "bytes": 425,
+      "path": "PRIMARY_SAMPLE_ADEQUACY_V9.csv",
+      "sha256": "f8d1afa62195312ce647a69d49780be73f112dbc127487fe9a83e065885b4580"
+    },
+    {
+      "bytes": 118447,
+      "path": "protected_unblinding/SEMANTIC_HUMAN_REVIEW_KEY_V9.csv",
+      "sha256": "13abd7c76cfa7792d54066f4e81835e43167a28f0324bdc75524d22d138beb70"
+    },
+    {
+      "bytes": 242,
+      "path": "raw_manual_evidence_v9/indonesia/_README.md",
+      "sha256": "ccc8851b8b22981e32b000a2723864db3c70202e8575b0ee44ea47b08d44e465"
+    },
+    {
+      "bytes": 241,
+      "path": "raw_manual_evidence_v9/malaysia/_README.md",
+      "sha256": "d7a3a4d106e596b232e2f2dfea0f3d45614729e9b45439b1301ae213548d9fbc"
+    },
+    {
+      "bytes": 241,
+      "path": "raw_manual_evidence_v9/thailand/_README.md",
+      "sha256": "b45c1ef75a7e95abddf9bb8cbac52395e0d329c2f0f7ce86c43d79530bad7531"
+    },
+    {
+      "bytes": 240,
+      "path": "raw_manual_evidence_v9/vietnam/_README.md",
+      "sha256": "a96083c8a5f51a4ad2ac2027fe32670b8f0d337d4e9a71aa0618e6a3a4311450"
+    },
+    {
+      "bytes": 640,
+      "path": "README_V9.md",
+      "sha256": "6ed03df7b6559e684dfe1099fbc7df5e684d97fadd6a0264079d2261fdbc84ca"
+    },
+    {
+      "bytes": 357,
+      "path": "RECALL_EXACT_BOUNDS_V9.csv",
+      "sha256": "61b1b6aee8a987d2761fce2e1258cd7fae518686b027043ac4200bb958435dcd"
+    },
+    {
+      "bytes": 80883,
+      "path": "RECALL_OPEN_BLINDED_V9.csv",
+      "sha256": "82aef231337790780e144e0625536610c358b5af41fe992316550b5a243d53a9"
+    },
+    {
+      "bytes": 40013,
+      "path": "RECALL_POSITIVE_CONTROL_BLINDED_V9.csv",
+      "sha256": "a9126bc0471350ef33aba09b4becc81f9deb1ddbf37e32e4e629342171163a16"
+    },
+    {
+      "bytes": 509,
+      "path": "RECALL_SENSITIVITY_V9.csv",
+      "sha256": "251734f3dfa913f772e5a2d55a25697bf0c31ab767144eaf1bef38af98bf8b44"
+    },
+    {
+      "bytes": 1714168,
+      "path": "RECALL_UNBLINDING_KEY_V9.csv",
+      "sha256": "0e212efa9323f4fffffd62da13e195cb319722dba186ee41dfb4fe30e09deeda"
+    },
+    {
+      "bytes": 703,
+      "path": "RECALL_VALIDATION_REPORT_V9.md",
+      "sha256": "82bc05d7d7470c2a9d3f63fba3d2bdb78f2b0dde46892dfb4db0972734e09749"
+    },
+    {
+      "bytes": 488,
+      "path": "REPRODUCIBILITY_REPORT_V9.md",
+      "sha256": "124c628669c6b2c33ea5cb198855a97b5da58eb1ed4bfb44ecf8a0db48894626"
+    },
+    {
+      "bytes": 324,
+      "path": "SEMANTIC_HUMAN_QA_REPORT_V9.md",
+      "sha256": "c706a7918554933f379ea6af2ffe073873e38163ef6d9ef5c103bf634c3fda47"
+    },
+    {
+      "bytes": 228,
+      "path": "SEMANTIC_HUMAN_QA_V9.csv",
+      "sha256": "2b1be922d0cdaf032d801c247ff31f327ad220882bacdce6b58c051211c47a8d"
+    },
+    {
+      "bytes": 187706,
+      "path": "SEMANTIC_HUMAN_REVIEW_BLINDED_V9.csv",
+      "sha256": "03789414ebeed03dd49fa77e37543b8bda5ec18edd89c69abe900f9ba02643b2"
+    },
+    {
+      "bytes": 146398,
+      "path": "SEMANTIC_MODEL_ADJUDICATION_V9.csv",
+      "sha256": "c042093a43de5dffb4d4068d4d7c2555e341c04bbf146124f42d31a7776f711f"
+    },
+    {
+      "bytes": 1028,
+      "path": "SEMANTIC_MODEL_QA_REPORT_V9.md",
+      "sha256": "3209a9b473570941eaf86cf57506e86276ca934f9546f2ad805ba80bf5e31649"
+    },
+    {
+      "bytes": 339,
+      "path": "SEMANTIC_MODEL_QA_V9.csv",
+      "sha256": "0d19f1fa3909d1b74e7dca3ad4d127aee8ea56e2c65bc34cfa3d08d6534b22f5"
+    },
+    {
+      "bytes": 123225,
+      "path": "SEMANTIC_MODEL_REVIEW_A_V9.csv",
+      "sha256": "bc3a4db5f4dd2d640d91172e61dfe3334c44c216b5f7db16e93dbbf85640c8a1"
+    },
+    {
+      "bytes": 110970,
+      "path": "SEMANTIC_MODEL_REVIEW_B_V9.csv",
+      "sha256": "a649754f10e9eec94bbe785701e8e1b03d5d0154e1d3d8255929b945a863a4f7"
+    },
+    {
+      "bytes": 6903420,
+      "path": "SEMANTIC_MODEL_UNRESOLVED_REVIEW_A_V9.csv",
+      "sha256": "ee2bb207674c8601db2b91aa5f17e77c816741276d91797c60bc06dd56e8c4b8"
+    },
+    {
+      "bytes": 6866564,
+      "path": "SEMANTIC_MODEL_UNRESOLVED_REVIEW_B_V9.csv",
+      "sha256": "4cfb98db761f9847b3f2aa8753303a72a2f93265391d5960a204220bf125b7bd"
+    },
+    {
+      "bytes": 722249,
+      "path": "SEMANTIC_MODEL_UNRESOLVED_REVIEW_V9.csv",
+      "sha256": "81fe20eef0d63843cdaf439bd6a20c27a4178e2669d03f3a71844e21219faa5a"
+    },
+    {
+      "bytes": 4853,
+      "path": "TEST_RESULTS_FOCUSED_V9.xml",
+      "sha256": "7fb9c82cc79bb5fa5cdbb88e1f6827d5bf188e7f46caf742ea1d164345790d4d"
+    },
+    {
+      "bytes": 395,
+      "path": "TEST_RESULTS_FULL_REPOSITORY_RETRY_V9.xml",
+      "sha256": "b65bbb80899ae2fe39e4042fb8757ee1bfd1d4f0be6613b110bb6c3d7ab31d35"
+    },
+    {
+      "bytes": 72187,
+      "path": "TEST_RESULTS_FULL_REPOSITORY_V9.xml",
+      "sha256": "171207579cb4aabb4351c0b4f9baab7aed06b72ea4482186fa812cb5d0f70d20"
+    },
+    {
+      "bytes": 5569,
+      "path": "TRUST_ROOT_V9.json",
+      "sha256": "59502339ea90d856a795ab82028d02a234fbd0ada944bb973bd141ae9a403fba"
+    },
+    {
+      "bytes": 86,
+      "path": "TRUST_ROOT_V9_SHA256.txt",
+      "sha256": "716c37fccdf7ca248cc3a395bf85697fe4734b68e76a864967961920abe4f024"
+    },
+    {
+      "bytes": 339,
+      "path": "V7_EXPECTED_BYTES_SEARCH_V9.csv",
+      "sha256": "432393d88c7bce95e23b8b901cf279bccc3c0be879a2c56269eafdd521c1aa48"
+    },
+    {
+      "bytes": 860,
+      "path": "V7_MANIFEST_MISMATCH_FORENSIC_V9.csv",
+      "sha256": "08782f2a3edef47293996aa001ad67a7e8aa9d750eb266d4fdc246884d0c9557"
+    },
+    {
+      "bytes": 2178,
+      "path": "V7_MANIFEST_MISMATCH_FORENSIC_V9.md",
+      "sha256": "785f2ff9cf1bc3dfec98a4a6fde2a33167844d0fb98581ee4b39b409c0fb0447"
+    },
+    {
+      "bytes": 442,
+      "path": "V9_CENSUS_POLICY.md",
+      "sha256": "df288cbaadf3d0ce77140a4458ca4f4c8357e1010498d88236e59acc17e31631"
+    },
+    {
+      "bytes": 315,
+      "path": "V9_CENSUS_POLICY.yaml",
+      "sha256": "b4bfbfce2da3b0b7a8edcee229799cc31ad8793dd7654179431e56bfcecdd3a6"
+    },
+    {
+      "bytes": 4877,
+      "path": "V9_FULL_RESULTS_REPORT.md",
+      "sha256": "cb8bff7a236a890a51cdd9a2c69e2fce5aa1014339584a00b271fe02ca26980c"
+    },
+    {
+      "bytes": 1488,
+      "path": "V9_READINESS_GATES.json",
+      "sha256": "874ecb39a6c06601db7910ee2703dd04ccddb47df01edfb444471d9d8dc61c86"
+    },
+    {
+      "bytes": 495,
+      "path": "V9_RECALL_POLICY.md",
+      "sha256": "342bf079ce12b948d562487813a69f9641a6bbc762bdbe8b6cc208ca3cf6c4e4"
+    },
+    {
+      "bytes": 344,
+      "path": "V9_RECALL_POLICY.yaml",
+      "sha256": "4deaada6cac9de8ab770495bcffe4761ede57b5f92dd56ecce500f3ec24f859b"
+    },
+    {
+      "bytes": 945,
+      "path": "V9_RELEASE_INTEGRITY_GATES.json",
+      "sha256": "6ea6d3838c6bda89cf1f796e87c0bfe172202f9d9f4999e4d677f753f85cc9f2"
+    },
+    {
+      "bytes": 631,
+      "path": "V9_RESTART_POLICY.md",
+      "sha256": "b0b35e044d8711c7308605083689716b6e82b398a2e36dc82597a5feb6c2ff34"
+    },
+    {
+      "bytes": 497,
+      "path": "V9_RESTART_POLICY.yaml",
+      "sha256": "65503edd0ab22d8e9818b7ad3a060ce0fa92c7bba7cfd186401bd8998578ab2e"
+    },
+    {
+      "bytes": 434,
+      "path": "V9_SAMPLE_ADEQUACY_POLICY.md",
+      "sha256": "01dff42537f495357026bed6b1d77f43541da032bcb0b77f8599064108e7d2e5"
+    },
+    {
+      "bytes": 279,
+      "path": "V9_SAMPLE_ADEQUACY_POLICY.yaml",
+      "sha256": "5ed7ee1ceb3d10977b8bf98ae71b8dfe979632a1d452497cb0558ff76c0e39f0"
+    },
+    {
+      "bytes": 363,
+      "path": "V9_SEMANTIC_POLICY.md",
+      "sha256": "f975021d67a946a485702b3d06924e4609a3d711f2908fc93b4731c8c986561c"
+    },
+    {
+      "bytes": 230,
+      "path": "V9_SEMANTIC_POLICY.yaml",
+      "sha256": "b39d5e55dc2c5bbbdab6a5f8c753fdaa30bbacd0500f86f744e9718de62423ff"
+    },
+    {
+      "bytes": 1375,
+      "path": "V9_STARTING_STATE_VERIFICATION.csv",
+      "sha256": "ebf4929ec69692dbfbf7fc3d54d70281eb0f2c0483c0387214fc41d7a2211312"
+    },
+    {
+      "bytes": 2071,
+      "path": "V9_STARTING_STATE_VERIFICATION.json",
+      "sha256": "8fe3abc6383e2a940530971e20fd47c6bab59c58140c7c943e7af3ec0a1cf057"
+    },
+    {
+      "bytes": 1132,
+      "path": "V9_VALIDATION_REPORT.md",
+      "sha256": "c2f361f57744929478944d0a5646d2204a045d7e928985e12eedd72398d137a8"
+    },
+    {
+      "bytes": 180922,
+      "path": "VN_PRIMARY_EVENT_ACQUISITION_V9.csv",
+      "sha256": "0bd53d13d0dffecc01175ff056ee7c896d5f69354c70056925973b2c45a4e2fa"
+    },
+    {
+      "bytes": 448,
+      "path": "VN_PRIMARY_EVENT_REPORT_V9.md",
+      "sha256": "af3ffb5c51ab236ae65b20684c82e64a034f8a1a88204ef8d20c39b026882428"
+    },
+    {
+      "bytes": 256,
+      "path": "VN_PRIMARY_EVENT_SEMANTIC_REVIEW_V9.csv",
+      "sha256": "351c447ed35830c28d4c9a31ce3b3f06803ffa824e4eaf0bfefca708f457f211"
+    }
+  ],
+  "conditional_recovery_outputs_created": false,
+  "deterministic_replay_pass": true,
+  "focused_tests": {
+    "errors": 0,
+    "failures": 0,
+    "file": "TEST_RESULTS_FOCUSED_V9.xml",
+    "skipped": 0,
+    "tests": 35
+  },
+  "frozen_at_utc": "2026-08-24T00:00:00+00:00",
+  "full_repository_first_pass_clean": true,
+  "full_repository_retry": {
+    "errors": 0,
+    "failures": 0,
+    "file": "TEST_RESULTS_FULL_REPOSITORY_RETRY_V9.xml",
+    "skipped": 0,
+    "tests": 1
+  },
+  "full_repository_tests": {
+    "errors": 0,
+    "failures": 0,
+    "file": "TEST_RESULTS_FULL_REPOSITORY_V9.xml",
+    "skipped": 0,
+    "tests": 497
+  },
+  "original_v7_seal_valid": false,
+  "parent_trust_root_sha256": "59502339ea90d856a795ab82028d02a234fbd0ada944bb973bd141ae9a403fba",
+  "recovery_restart_allowed": false,
+  "release_valid_under_trust_root_v9": true,
+  "resolved_non_substantive_timeout": false,
+  "schema": "ASEAN_EVENT_RECOVERY_V9_MANIFEST_1.0",
+  "scientific_lineage_valid": true,
+  "source_files": [
+    {
+      "bytes": 12768,
+      "path": "scripts/event_recovery/recovery_v9/core.py",
+      "sha256": "d8f179636eaa1e0286b191a43f1f569ef4efd4bb8e220f398bb8e58994a7e276"
+    },
+    {
+      "bytes": 9630,
+      "path": "scripts/event_recovery/recovery_v9/manual_evidence.py",
+      "sha256": "4080efd8a9f934213256dcac8a7b45120144153c7234c9bec8c9bcb237b4ca3a"
+    },
+    {
+      "bytes": 84439,
+      "path": "scripts/event_recovery/recovery_v9/build_v9.py",
+      "sha256": "84e3b15df92ce77294321f4cad4a314a3a6653138ed04bd568ba3cdc91105b98"
+    },
+    {
+      "bytes": 2544,
+      "path": "scripts/event_recovery/recovery_v9/replay_v9.py",
+      "sha256": "b69e67cef0e8de587ba8811aa043a1fd903ade83a32e07453edb60b0f30403aa"
+    },
+    {
+      "bytes": 14124,
+      "path": "scripts/event_recovery/recovery_v9/finalize_v9.py",
+      "sha256": "0f4cfb504793692be9f881286cc93cb8371dafdb678e063094894818af97ce1c"
+    },
+    {
+      "bytes": 17179,
+      "path": "tests/event_recovery/test_recovery_v9.py",
+      "sha256": "ce1b1a0b92bcf81ecf37b6b75dde754321108c53a9a7f9ec28d39e1492603219"
+    }
+  ],
+  "substantive_test_failures": 0,
+  "tests_pass": true,
+  "version": "9.0.0"
+}

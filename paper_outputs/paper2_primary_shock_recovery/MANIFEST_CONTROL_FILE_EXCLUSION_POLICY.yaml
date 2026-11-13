@@ -1,0 +1,37 @@
+schema: ASEAN_PAPER_SPLIT_MANIFEST_CONTROL_FILE_EXCLUSION_POLICY_1.0
+match_mode: EXACT_FILENAME_WHITELIST_ONLY_NO_GLOBS_NO_DIRECTORY_EXCLUSIONS_NO_SUFFIX_EXCLUSIONS
+exclusions:
+- filename: DETERMINISTIC_REPLAY_P1.json
+  reason: Self-referential runtime verification artifact written after manifests;
+    non-scientific control file.
+  scientific_content: false
+  control_file: true
+- filename: DETERMINISTIC_REPLAY_P2.json
+  reason: Self-referential runtime verification artifact written after manifests;
+    non-scientific control file.
+  scientific_content: false
+  control_file: true
+invariants:
+  NO_SCIENTIFIC_ARTIFACT_CAN_BE_EXCLUDED_BY_CONTROL_POLICY: true
+  scientific_artifacts_include:
+  - event registries
+  - analysis cohorts
+  - semantic outputs
+  - census outputs
+  - price audits
+  - sample audits
+  - CSV research outputs
+  - tables
+  - figures
+  - manuscripts
+  - protocol files
+  - claim maps
+  - validation reports
+  - readiness gates
+  - reproducibility reports
+  - SHA256SUMS
+  - scientific manifests
+  valid_states:
+  - STATE_A scientific artifact manifested=true excluded_control=false
+  - STATE_B non-scientific control artifact manifested=false exact_whitelist_match=true
+  no_third_state_no_untracked_files: true

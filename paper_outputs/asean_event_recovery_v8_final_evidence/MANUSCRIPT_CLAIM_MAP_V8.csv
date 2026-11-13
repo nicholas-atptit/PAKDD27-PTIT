@@ -1,0 +1,7 @@
+claim,status,approved_wording,evidence_file
+The defined price layer has near-full four-market coverage,SUPPORTED,The four-market price layer reaches near-full coverage of the defined PIT universe.,SECURITY_PRICE_READINESS_V6.csv
+The V8 event census is complete or near-exhaustive,NOT_SUPPORTED,"A broad PIT disclosure registry with material, explicitly measured archive gaps.",EVENT_CENSUS_COVERAGE_SUMMARY_V8.csv
+V8 completed official full-document review for the seven observed Vietnam semantic targets,SUPPORTED_WITH_LIMITATION,"Seven observed Vietnam A-channel semantic targets were resolved from official documents, but 258 Vietnam security-year cells remain nonterminal.",VN_SEMANTIC_RESCUE_V8.csv
+The V8 recall validation demonstrates publication-grade sensitivity,NOT_SUPPORTED,"Zero critical misses were observed in the evaluable legacy challenge cells, but the exact miss bound and positive-control sensitivity thresholds did not pass.",RECALL_STATISTICAL_BOUNDS_V8.csv
+Recovery time or four-market heterogeneity is estimated,NOT_ASSESSABLE,"Recovery outcomes were not estimated because required census, semantic, recall, Vietnam, and sample gates failed.",V8_READINESS_GATES.json
+"Post-event patterns imply alpha, arbitrage, profitability, or causality",NOT_SUPPORTED,No profitability or causal claim is made.,MANUSCRIPT_FINDINGS_V8.md

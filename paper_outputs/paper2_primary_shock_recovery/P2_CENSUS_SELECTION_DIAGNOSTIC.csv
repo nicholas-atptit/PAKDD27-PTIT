@@ -1,0 +1,5 @@
+market,cells_total,terminal_cells,nonterminal_cells,disclosure_records_mean_terminal,disclosure_records_mean_nonterminal,disclosure_records_missingness_note,securities_price_ready_share,years_represented_terminal,years_represented_nonterminal
+Indonesia,354,177,177,49.503,6.797,"zero/blank records in nonterminal cells reflect failed access, not verified absence",0.966102,3,3
+Malaysia,258,60,198,177.483,0.0,"zero/blank records in nonterminal cells reflect failed access, not verified absence",0.232558,6,6
+Thailand,504,420,84,32.912,11.202,"zero/blank records in nonterminal cells reflect failed access, not verified absence",0.833333,5,1
+Vietnam,372,114,258,52.219,0.0,"zero/blank records in nonterminal cells reflect failed access, not verified absence",0.887097,2,6

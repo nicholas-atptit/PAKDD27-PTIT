@@ -1,0 +1,80 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:45:11.865518+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-053",
+  "final_url": "https://www.bing.com/search?format=rss&q=site%3Asec.or.th+%22%22+OR+%22DELTA%22+2022",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "site:sec.or.th \"\" OR \"DELTA\" 2022",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-053/REGULATOR_ARCHIVE.xml",
+  "response_bytes": 5970,
+  "response_sha256": "d0f95cb668a7929385bdabaac44f94fe609447ac5e70f3ad4ef06afbaf88ce78",
+  "result_count": 10,
+  "results": [
+    {
+      "description": "ChatGPT DAN, Jailbreaks prompt. Contribute to 0xk1h0/ChatGPT_DAN development by creating an account on GitHub.",
+      "published_at": "Th 3, 21 thg 3 2023 10:43:00 GMT",
+      "title": "GitHub - 0xk1h0/ChatGPT_DAN: ChatGPT DAN, Jailbreaks prompt",
+      "url": "https://github.com/0xk1h0/ChatGPT_DAN"
+    },
+    {
+      "description": "Simple collaboration from your desktop Download GitHub Desktop Focus on what matters instead of fighting with Git. Whether you're new to Git or a seasoned user, GitHub Desktop simplifies your development workflow. Download for Windows (64bit)",
+      "published_at": "CN, 23 thg 8 2026 13:04:00 GMT",
+      "title": "Download GitHub Desktop",
+      "url": "https://desktop.github.com/download/"
+    },
+    {
+      "description": "ChatGPT2API \u4e3b\u8981\u662f\u5bf9 ChatGPT \u5b98\u7f51\u76f8\u5173\u80fd\u529b\u8fdb\u884c\u9006\u5411\u6574\u7406\u4e0e\u5c01\u88c5\uff0c\u63d0\u4f9b\u9762\u5411 ChatGPT \u56fe\u7247\u751f\u6210\u3001\u56fe\u7247\u7f16\u8f91\u3001\u591a\u56fe\u7ec4\u56fe\u7f16\u8f91\u573a\u666f\u7684 OpenAI \u517c\u5bb9\u56fe\u7247 API / \u4ee3\u7406\uff0c\u5e76\u96c6\u6210\u5728\u7ebf\u753b\u56fe\u3001\u53f7\u6c60\u7ba1\u7406\u3001\u591a\u79cd\u8d26\u53f7\u5bfc\u5165\u65b9\u5f0f\u4e0e Docker \u81ea\u6258\u7ba1\u90e8\u7f72\u80fd\u529b\u3002",
+      "published_at": "CN, 23 thg 8 2026 22:16:00 GMT",
+      "title": "GitHub - basketikun/chatgpt2api: ChatGPT\u5b98\u7f51\u63a5\u53e3\u7eaf\u534f\u8bae\u7684\u9006\u5411\u5b9e\u73b0\uff0c\u652f\u6301GPT-Image-2\u6a21\u578b\u3001\u6587\u672c ...",
+      "url": "https://github.com/basketikun/chatgpt2api"
+    },
+    {
+      "description": "\u6211\u7ecf\u5e38\u7528\u8fd9\u4e2a\u5de5\u5177\uff0c\u4e5f\u63a8\u8350\u7ed9\u4e86\u5f88\u591a\u4eba\u3002 \u5728\u6709\u8fd9\u4e2a skill \u4e4b\u524d\uff0c\u6211\u901a\u5e38\u4f1a\u5728\u4e00\u6bb5 instruction \u7684\u7ed3\u5c3e\u8981\u6c42 agent\uff1a\u201c \u5982\u679c\u6211\u7684\u9700\u6c42\u6216\u8bbe\u8ba1\u6709\u4efb\u4f55\u4e0d\u6e05\u6670\u7684\u5730\u65b9\uff0c\u6216\u8005\u4f60\u60f3\u53cd\u9a73\u7684\u5730\u65b9\uff0c\u8bf7\u76f4\u63a5\u95ee\u6211\u201d\u3002 \u4f46\u6211\u6bcf\u6b21\u6253\u76f8\u540c\u7684\u6307\u4ee4\u89c9\u5f97\u5f88\u9ebb\u70e6\uff0c\u4e8e\u662f\u6211\u6e10\u6e10\u5f00\u59cb\u81ea\u5df1\u5199\u4e86\u4e00\u4e2a\u7b80\u5355\u7684 prompt\u3002\u5f53\u7136\uff0c\u6211\u7684 Skill \u5176\u5b9e\u4e0d\u5982 grill-me \u7528\u8d77\u6765\u8fd9\u4e48\u65b9\u4fbf\uff0c\u5305\u62ec\u5b83\u73b0\u5728\u4f1a\u53d8\u6210\u5f88\u591a IDE \u9ed8\u8ba4\u7684 Skill\uff0c\u800c\u4e14\u5b83\u7684 ...",
+      "published_at": "CN, 23 thg 8 2026 20:14:00 GMT",
+      "title": "\u5927\u5bb6\u7528 grill-me (\u62f7\u95ee\u6211) \u8fd9\u4e2a AI Agent Skill \u7684\u4f53\u9a8c\u5982\u4f55\uff1f - \u77e5\u4e4e",
+      "url": "https://www.zhihu.com/question/2054005413406946147"
+    },
+    {
+      "description": "\u4e00\u89c9\u9192\u6765\uff0ccodex\u4e0echatgpt\u5408\u5e76\u6210\u4e86\u4e00\u4e2a\u7a0b\u5e8f\uff0c\u5404\u4f4d\u600e\u4e48\u770b\uff1f\u4f60\u8ba4\u4e3a\u8fd9\u4f1a\u66f4\u6709\u5229\u4e8e\u4f60\u7684\u5de5\u4f5c\u6d41\u5417\uff1fGPT-5.6\u5168\u9762\u2026",
+      "published_at": "CN, 23 thg 8 2026 16:25:00 GMT",
+      "title": "\u5982\u4f55\u770b\u5f85 Codex \u4e0eChatGPT \u5408\u5e76\uff0c\u5b9e\u9645\u4f7f\u7528\u4f53\u9a8c\u6709\u4ec0\u4e48\u53d8\u5316\uff1f",
+      "url": "https://www.zhihu.com/question/2058849029027632241"
+    },
+    {
+      "description": "Community for current and past members of the US Air Force.",
+      "published_at": "Th 7, 17 thg 8 2024 06:02:00 GMT",
+      "title": "United States Air Force Reddit",
+      "url": "https://www.reddit.com/r/AirForce/"
+    },
+    {
+      "description": "LONDON, ON (March 22, 2019) \u2013 The now 18-year-old son of murder victim Lisa Leckie, and police investigators pleaded today for someone to finally bring closure to the 10-year search for her killer. Sean Leckie, who was eight at the time of his mother\u2019s murder, is calling for anyone with any information, even something that may seem insignificant, to come forward. \u201cIt's unbelievable that 10 years ago, she was taken from us,\u201d he said in a video statement released by London Police today ...",
+      "published_at": "Th 7, 17 thg 8 2024 03:17:00 GMT",
+      "title": "London, Ontario - Reddit",
+      "url": "https://www.reddit.com/r/londonontario/"
+    },
+    {
+      "description": "\u8fd9\u4e5f\u7b97\u662f\u4e00\u4e2a\u80fd\u5206\u4eab\u7684\u5c0f\u6280\u5de7\u3002 \u6bd5\u7adf\u5982\u679c\u4e00\u4e2a\u4eba\u81ea\u5df1\u5f00\u4e86 20x ChatGPT Pro \u8ba2\u9605\u7545\u7528\uff0c\u90a3\u81f3\u5c11\u8fd9\u4e2a\u4eba\u7684\u94b1\u5305\u6211\u89c9\u5f97\u4e0d\u662f\u5f88\u666e\u901a\uff0c\u56fd\u5185 AI \u7684 Codex Plan \u5bf9\u5927\u591a\u6570\u6765\u8bf4\u53ef\u80fd\u8fd8\u662f\u66f4\u5e38\u89c1\u7684\u9009\u62e9\u3002",
+      "published_at": "CN, 23 thg 8 2026 03:10:00 GMT",
+      "title": "\u666e\u901a\u4eba\u8981Codex\u6709\u4ec0\u4e48\u7528\uff1f - \u77e5\u4e4e",
+      "url": "https://www.zhihu.com/question/2020702567198410280"
+    },
+    {
+      "description": "This repository contains the code for developing, pretraining, and finetuning a GPT-like LLM and is the official code repository for the book Build a Large Language Model (From Scratch). In Build a Large Language Model (From Scratch), you'll learn and understand how large language models (LLMs) work ...",
+      "published_at": "Th 3, 26 thg 3 2024 10:40:00 GMT",
+      "title": "GitHub - rasbt/LLMs-from-scratch: Implement a ChatGPT-like LLM in ...",
+      "url": "https://github.com/rasbt/LLMs-from-scratch"
+    },
+    {
+      "description": "ChatGPT\u662f\u7531OpenAI\u63a8\u51fa\u7684\u4e00\u6b3eAI\u804a\u5929\u5bf9\u8bdd\u673a\u5668\u4eba\uff0c\u80fd\u591f\u8fdb\u884c\u81ea\u7136\u8bed\u8a00\u4ea4\u4e92\uff0c\u5e2e\u52a9\u7528\u6237\u5b8c\u6210\u95ee\u7b54\u3001\u5199\u4f5c\u3001\u7f16\u7a0b\u7b49\u591a\u79cd\u4efb\u52a1\u3002",
+      "published_at": "CN, 23 thg 8 2026 03:10:00 GMT",
+      "title": "chatGPT\u5728\u56fd\u5185\u600e\u4e48\u4f7f\u7528\uff1f - \u77e5\u4e4e",
+      "url": "https://www.zhihu.com/question/1963658042986962975"
+    }
+  ],
+  "route": "REGULATOR_ARCHIVE",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

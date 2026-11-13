@@ -1,0 +1,53 @@
+{
+  "ruleset_version": "VDQ-QC-1.0.0",
+  "comment": "Fixed before any downstream outcome was recomputed under the corrected pipeline. Values follow the frozen design where one exists (staleness ceiling 5, horizons, relapse rule); new QC parameters are justified in QC_GATE_SPECIFICATIONS.md and varied only in the robustness experiment.",
+  "stale_run_min_sessions": 5,
+  "stale_run_robustness_grid": [
+    2,
+    3,
+    5,
+    10,
+    20
+  ],
+  "discontinuity_abs_return": 0.5,
+  "suspension_evidence_days": 30,
+  "reference_max_staleness_sessions": 5,
+  "entity_window_sessions": 120,
+  "similarity_window_sessions": 20,
+  "similarity_threshold": 0.5,
+  "horizons": [
+    20,
+    40,
+    60,
+    100
+  ],
+  "relapse_window": 20,
+  "relapse_threshold": 0.95,
+  "timing_cutoffs_local": {
+    "Indonesia": [
+      "Asia/Jakarta",
+      "16:00"
+    ],
+    "Malaysia": [
+      "Asia/Kuala_Lumpur",
+      "17:00"
+    ],
+    "Thailand": [
+      "Asia/Bangkok",
+      "16:30"
+    ],
+    "Vietnam": [
+      "Asia/Ho_Chi_Minh",
+      "15:00"
+    ]
+  },
+  "cluster_bootstrap_reps": 2000,
+  "random_seed": 20261101,
+  "canonical_rules": [
+    "C1",
+    "C2",
+    "C3",
+    "C4"
+  ],
+  "short_window_sessions": 5
+}

@@ -1,0 +1,80 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:45:30.438137+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-087",
+  "final_url": "https://www.bing.com/search?format=rss&q=site%3Aweb.archive.org+%22%22+%22VHM%22+2025",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "site:web.archive.org \"\" \"VHM\" 2025",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-087/LEGITIMATE_HISTORICAL_WEB_ARCHIVE.xml",
+  "response_bytes": 6017,
+  "response_sha256": "a08a91efff7b9bcf4e393bba616f2d312e467b6708d03c7398b51caafb44d688",
+  "result_count": 10,
+  "results": [
+    {
+      "description": "Get ready for the fastest speeds offered yet with Sky. Introducing the new Gigafast+ subscription offering speeds up to 2.5Gb and 5Gb. This article gives you the low down of the new hub, tech specs and pricing for Gigafast+.",
+      "published_at": "Th 7, 22 thg 8 2026 05:13:00 GMT",
+      "title": "Introducing Gigafast+ - Sky Help Forum",
+      "url": "https://helpforum.sky.com/t5/Broadband-Talk/Introducing-Gigafast/bc-p/5135020"
+    },
+    {
+      "description": "Have any questions on your Sky account or have billing issues? Why not raise a post with our Sky Community members?",
+      "published_at": "CN, 23 thg 8 2026 06:16:00 GMT",
+      "title": "Account & Billing Board | Sky Community",
+      "url": "https://helpforum.sky.com/t5/Account-Billing/bd-p/skyvip/redirect_from_archived_page/true"
+    },
+    {
+      "description": "When you're using a browser (Chrome, Edge, Firefox), it saves some information in its cache and cookies. These files can mount up and cause issues with websites, including loading speed, slow features and outdated information. If you're regularly experiencing a slow running or crashing browser, o...",
+      "published_at": "Th 3, 18 thg 8 2026 03:45:00 GMT",
+      "title": "Clearing browser cache and cookies for Sky websites",
+      "url": "https://helpforum.sky.com/t5/Online-Apps-Email/Clearing-browser-cache-and-cookies-for-Sky-websites/ba-p/4338870"
+    },
+    {
+      "description": "Help out sky Q box keeps losing the WiFi signal even though our WiFi is on and in use on all other devices including standard tv. Why?",
+      "published_at": "Th 3, 11 thg 8 2026 08:18:00 GMT",
+      "title": "Sky Q Box not connecting to wifi | Sky Community",
+      "url": "https://helpforum.sky.com/t5/Sky-Q/Sky-Q-Box-not-connecting-to-wifi/td-p/5108385"
+    },
+    {
+      "description": "There are a multitude of chains about the issue of Sky Go not loading on laptops and just 'hanging' at the start screen. Hopefully this will be the one peopl pick first. This works in virtually every case. THIS WILL FIX 99% OF THE PEOPLE HAVING THIS PROBLEM ON WINDOWS 10/11 ON A LAPTOP 1. Compl...",
+      "published_at": "Th 7, 22 thg 8 2026 05:42:00 GMT",
+      "title": "SKY GO & WINDOWS 10/11 LAPTOP ISSUES",
+      "url": "https://helpforum.sky.com/t5/Sky-Go/SKY-GO-amp-WINDOWS-10-11-LAPTOP-ISSUES/td-p/4564740"
+    },
+    {
+      "description": "Have downloaded the SkyGo desktop app for windows intop my laptop and when trying to run it says 'checking for updates' which seems to be fine and then it just gets stuck wirth the big play button on the screen, this just stays there and doesn't load any further. I have uninstalled and re-installed ...",
+      "published_at": "CN, 23 thg 8 2026 04:00:00 GMT",
+      "title": "Sky go desktop app not working on windows | Sky Community",
+      "url": "https://helpforum.sky.com/t5/Sky-Go/Sky-go-desktop-app-not-working-on-windows/td-p/4409395"
+    },
+    {
+      "description": "Looking for help with your Sky Email, check out Sky Community - We can offer help with email clients, setup and security.",
+      "published_at": "Th 2, 24 thg 8 2026 04:21:00 GMT",
+      "title": "Email Help & Security | Sky Community",
+      "url": "https://helpforum.sky.com/t5/Email/bd-p/emailsandtools"
+    },
+    {
+      "description": "Great news! The Premier Sports app is now available on Sky Q, Sky Glass and Sky Stream. Check out this article for more information about how to subscribe, pricing and how to activate Premier Sports on Sky.",
+      "published_at": "Th 7, 22 thg 8 2026 12:30:00 GMT",
+      "title": "Premier Sports App: Now available on Sky Glass & Sky Stream",
+      "url": "https://helpforum.sky.com/t5/Sky-TV/Premier-Sports-App-Now-available-on-Sky-Glass-amp-Sky-Stream/ba-p/4986315"
+    },
+    {
+      "description": "Hi, I have seen a very similar post where a person is having the same problems as me. Back in December 2022 I installed Sky go and it worked fine, but this week I click on the app and it comes up looking for updates and then shuts down. I have deleted and installed the app, I have deleted the app ...",
+      "published_at": "CN, 16 thg 8 2026 18:06:00 GMT",
+      "title": "Sky go app not working on windows 11 | Sky Community",
+      "url": "https://helpforum.sky.com/t5/Sky-Go/Sky-go-app-not-working-on-windows-11/td-p/4306924"
+    },
+    {
+      "description": "Answered: We will be watching Sky Q and the TV screen goes completely black for a second or two then comes back on. This also happens on recordings.",
+      "published_at": "Th 2, 24 thg 8 2026 01:22:00 GMT",
+      "title": "Answered: Screen goes black momentarily then comes back on a... | Sky ...",
+      "url": "https://helpforum.sky.com/t5/Sky-Q/Screen-goes-black-momentarily-then-comes-back-on-after-a-serving-of-two/td-p/4343578"
+    }
+  ],
+  "route": "LEGITIMATE_HISTORICAL_WEB_ARCHIVE",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

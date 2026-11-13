@@ -1,0 +1,34 @@
+{
+  "K:\\VSEF NEW PAPER\\paper_outputs\\PAKDD2027_SOURCE_ONTOLOGY_RECONCILIATION_20261102T120436": {
+    "files": 454,
+    "missing": [],
+    "changed": [],
+    "pass": true
+  },
+  "K:\\VSEF NEW PAPER\\paper_outputs\\PAKDD2027_HUMAN_LABEL_INTEGRATION_20261102T094734": {
+    "files": 1853,
+    "missing": [],
+    "changed": [],
+    "pass": true
+  },
+  "K:\\VSEF NEW PAPER\\paper_outputs\\PAKDD2027_DATA_VALIDITY_EXPERIMENTS_20261101T104910": {
+    "files": 85,
+    "missing": [],
+    "changed": [
+      "K:\\VSEF NEW PAPER\\paper_outputs\\PAKDD2027_DATA_VALIDITY_EXPERIMENTS_20261101T104910\\logs\\CHANGE_LOG.txt",
+      "K:\\VSEF NEW PAPER\\paper_outputs\\PAKDD2027_DATA_VALIDITY_EXPERIMENTS_20261101T104910\\logs\\run_experiments.log",
+      "K:\\VSEF NEW PAPER\\paper_outputs\\PAKDD2027_DATA_VALIDITY_EXPERIMENTS_20261101T104910\\scripts\\run_experiments.py",
+      "K:\\VSEF NEW PAPER\\paper_outputs\\PAKDD2027_DATA_VALIDITY_EXPERIMENTS_20261101T104910\\tests\\test_vdq.py",
+      "K:\\VSEF NEW PAPER\\paper_outputs\\PAKDD2027_DATA_VALIDITY_EXPERIMENTS_20261101T104910\\vdq\\__init__.py",
+      "K:\\VSEF NEW PAPER\\paper_outputs\\PAKDD2027_DATA_VALIDITY_EXPERIMENTS_20261101T104910\\vdq\\estimands.py",
+      "K:\\VSEF NEW PAPER\\paper_outputs\\PAKDD2027_DATA_VALIDITY_EXPERIMENTS_20261101T104910\\vdq\\registry_qc.py"
+    ],
+    "pass": false
+  },
+  "K:\\VSEF NEW PAPER\\paper_outputs\\PAKDD2027_DATA_VALIDITY_EXPERIMENTS_20261101T104910\\FINAL_CLOSEOUT_20261101T143506": {
+    "files": 67,
+    "missing": [],
+    "changed": [],
+    "pass": true
+  }
+}

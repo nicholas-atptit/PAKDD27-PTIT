@@ -1,0 +1,80 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:44:53.023797+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-012",
+  "final_url": "https://www.bing.com/search?format=rss&q=site%3Aojk.go.id+%22%22+OR+%22AMRT%22+2025",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "site:ojk.go.id \"\" OR \"AMRT\" 2025",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-012/REGULATOR_ARCHIVE.xml",
+  "response_bytes": 6849,
+  "response_sha256": "9eaac4a8a80e823b97031b9f9f451b974f57eb6e26ca9c19c0ace2d7748e5bf3",
+  "result_count": 10,
+  "results": [
+    {
+      "description": "I converted a bedrock world I have on my computer to Java using Chunker. Everything was converted properly, however mobs will no longer naturally\u2026 I converted a bedrock world I have on my computer to Java using Chunker. Everything was converted properly, however mobs will no longer naturally spawn anywhere near my house. Anyone know why this might be, or how to fix it?",
+      "published_at": "CN, 12 thg 5 2024 14:16:00 GMT",
+      "title": "World converted from Bedrock to Java no longer spawns mobs",
+      "url": "https://www.reddit.com/r/Minecraft/comments/18xygv1/world_converted_from_bedrock_to_java_no_longer/"
+    },
+    {
+      "description": "Share Sort by: Best Open comment sort options Best Top New Controversial Old Q&A Add a Comment MinecraftModBot \u2022 Upvote this comment if this is a good quality post that fits the purpose of r/Minecraft Downvote this comment if this post is poor quality or does not fit the purpose of r/Minecraft Downvote this comment and report the post if it breaks the rules Subreddit Rules Gaming Sports ...",
+      "published_at": "Th 7, 17 thg 8 2024 03:24:00 GMT",
+      "title": "Chunker alternatives? : r/Minecraft - Reddit",
+      "url": "https://www.reddit.com/r/Minecraft/comments/1b128lu/chunker_alternatives/"
+    },
+    {
+      "description": "The no name tag shouldn\u2019t matter, as villagers don\u2019t (or rather, shouldn\u2019t) despawn. They spawn on terrain generation, like shulkers, and are coded to not bow to the rules of despawning. However, they also can\u2019t spawn other than at world gen (or villager breeder/spawn egg or commands) Reply reply more replies more replies More replies more replies more replies More replies [deleted] \u2022",
+      "published_at": "Th 2, 24 thg 6 2024 22:22:00 GMT",
+      "title": "Why did all my villagers disappear!?? : r/Minecraft - Reddit",
+      "url": "https://www.reddit.com/r/Minecraft/comments/rs8h55/why_did_all_my_villagers_disappear/"
+    },
+    {
+      "description": "Minecraft official: Chunker A map editor and conversion tool! You can prune your maps so the newly explored chunks contain the new 1.19 update! Tutorial",
+      "published_at": "Th 7, 17 thg 8 2024 04:29:00 GMT",
+      "title": "Minecraft official: Chunker A map editor and conversion tool ...",
+      "url": "https://www.reddit.com/r/Minecraft/comments/uv5p4c/minecraft_official_chunker_a_map_editor_and/"
+    },
+    {
+      "description": "I tried really hard to transfer my beloved world from ps4 to pc but there was no place whatsoever that could help me really so now that i finally did it i decided to write a tutorial for anyone in case anyone needs it anytime because I know the pain of losing a world you\u2019ve been working on forever.",
+      "published_at": "Th 7, 17 thg 8 2024 04:50:00 GMT",
+      "title": "In depth tutorial how to transfer worlds from ps4 to pc : r/Minecraft",
+      "url": "https://www.reddit.com/r/Minecraft/comments/xbjea1/in_depth_tutorial_how_to_transfer_worlds_from_ps4/"
+    },
+    {
+      "description": "I had a Minecraft realm on bedrock with a villager farm, and I downloaded the world and put it through chunker to the latest Minecraft version for java, and when I got on the world singleplayer, all the villagers were gone, what do I do? Archived post. New comments cannot be posted and votes cannot be cast.",
+      "published_at": "Th 6, 28 thg 6 2024 08:56:00 GMT",
+      "title": "Chunker deleted all my villagers : r/Minecraft - Reddit",
+      "url": "https://www.reddit.com/r/Minecraft/comments/x8fz73/chunker_deleted_all_my_villagers/"
+    },
+    {
+      "description": "Thanks for being a part of r/Admincraft! Join thousands of other Minecraft administrators for real-time discussion of all things related to running a quality server. I am a bot, and this action was performed automatically. Please contact the moderators of this subreddit if you have any questions or concerns.",
+      "published_at": "Th 6, 23 thg 2 2024 21:41:00 GMT",
+      "title": "Chunker app alternative? : r/admincraft - Reddit",
+      "url": "https://www.reddit.com/r/admincraft/comments/1ayciyu/chunker_app_alternative/"
+    },
+    {
+      "description": "Upvote this comment if this is a good quality post that fits the purpose of r/Minecraft Downvote this comment if this post is poor quality or does not fit the purpose of r/Minecraft",
+      "published_at": "Th 3, 27 thg 2 2024 04:54:00 GMT",
+      "title": "Chunker alternatives? : r/Minecraft - Reddit",
+      "url": "https://www.reddit.com/r/Minecraft/comments/1b128m0/chunker_alternatives/"
+    },
+    {
+      "description": "Chunker Conversions So I recently used Chunker to convert a Bedrock world to Java and no friendly mobs spawn at all. The only friendly mob I found was salmon, besides that only hostile mobs. Any advice on what the problem could be? Archived post. New comments cannot be posted and votes cannot be cast.",
+      "published_at": "Th 7, 17 thg 8 2024 06:09:00 GMT",
+      "title": "Chunker Conversions : r/Minecraft - Reddit",
+      "url": "https://www.reddit.com/r/Minecraft/comments/znqnbj/chunker_conversions/"
+    },
+    {
+      "description": "All conversion Programms SUCK. Heres WHY! I had my first experience with Minecraft back on the Ps3. Since then, my map grew larger and larger. After the update to 1.6 i joined the Java version though. I now want to convert my Ps3 World to the Java Edition. And guess what: You CANT!",
+      "published_at": "Th 5, 31 thg 8 2023 00:35:00 GMT",
+      "title": "All conversion Programms SUCK. Heres WHY! : r/Minecraft",
+      "url": "https://www.reddit.com/r/Minecraft/comments/pt9y0y/all_conversion_programms_suck_heres_why/"
+    }
+  ],
+  "route": "REGULATOR_ARCHIVE",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

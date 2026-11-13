@@ -1,0 +1,32 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:45:03.707427+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-035",
+  "final_url": "https://www.bing.com/search?format=rss&q=site%3Asc.com.my+%22%22+OR+%225296%22+2023",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "site:sc.com.my \"\" OR \"5296\" 2023",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-035/REGULATOR_ARCHIVE.xml",
+  "response_bytes": 1754,
+  "response_sha256": "f63ec9df2ff582c931c47224784d9628ea3deda4e0c1ff4931069a4294343f55",
+  "result_count": 2,
+  "results": [
+    {
+      "description": "Sign up OR Sign up with IntuitSign up with Xero",
+      "published_at": "Th 2, 20 thg 7 2026 10:32:00 GMT",
+      "title": "Sign Up | LodgeiT",
+      "url": "https://go.lodgeit.net.au/signup?%20Dividend%20Income"
+    },
+    {
+      "description": "OR Sign in with IntuitSign in with Xero No account yet? Sign up",
+      "published_at": "Th 5, 26 thg 3 2026 05:32:00 GMT",
+      "title": "Sign In | LodgeiT",
+      "url": "https://go.lodgeit.net.au/organisations/526036/work"
+    }
+  ],
+  "route": "REGULATOR_ARCHIVE",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

@@ -1,0 +1,64 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:45:04.740495+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-038",
+  "http_status": "NOT_APPLICABLE_LOCAL_FROZEN_SOURCE",
+  "provider": "FROZEN_REPOSITORY_V1_3_AND_V1_6",
+  "query": "security_id=SEC-12ed6a39a79c1743ea18e5ee;year=2024",
+  "result_count": 7,
+  "results": [
+    {
+      "description": "",
+      "published_at": "2024-01-09T20:30:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.adnsureste.info/perfilan-revocar-sentencia-contra-salomon-jara-por-dichos-sobre-galvez-1015-h/"
+    },
+    {
+      "description": "",
+      "published_at": "2024-01-09T20:30:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.adnsureste.info/perfilan-revocar-sentencia-contra-salomon-jara-por-dichos-sobre-galvez-1015-h/"
+    },
+    {
+      "description": "",
+      "published_at": "2024-10-08T02:00:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://performancedrive.com.au/peugeot-citroen-toyota-continue-partnership-for-future-mpv-1015/"
+    },
+    {
+      "description": "",
+      "published_at": "2024-10-08T02:00:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://performancedrive.com.au/peugeot-citroen-toyota-continue-partnership-for-future-mpv-1015/"
+    },
+    {
+      "description": "",
+      "published_at": "2024-10-08T13:30:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://sofokleous10.gr/2024/10/08/%CF%80%CE%BB%CE%B7%CE%BC%CE%BC%CF%8D%CF%81%CE%B5%CF%82-1015-%CE%B5%CE%BA%CE%B1%CF%84-%CE%B5%CF%85%CF%81%CF%8E-%CE%B3%CE%B9%CE%B1-%CE%B5%CE%BB%CE%BB%CE%AC%CE%B4%CE%B1-%CE%B1%CF%80%CF%8C-%CF%84%CE%BF/"
+    },
+    {
+      "description": "",
+      "published_at": "2024-10-08T17:00:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://1015.iheart.com/featured/dangerous-dave/content/2024-10-08-trevor-d-mini-mornin-show-visit-with-grand-forks-mayor-brandon-bochenski/"
+    },
+    {
+      "description": "",
+      "published_at": "2024-10-08T17:00:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://1015.iheart.com/featured/dangerous-dave/content/2024-10-08-trevor-d-mini-mornin-show-visit-with-grand-forks-mayor-brandon-bochenski/"
+    }
+  ],
+  "route": "REPUTABLE_FINANCIAL_NEWS_ARCHIVE",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

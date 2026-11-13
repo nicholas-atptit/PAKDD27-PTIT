@@ -1,0 +1,9 @@
+{
+ "traded_unchanged_close_rows": 35083,
+ "traded_unchanged_close_rows_rejected": 0,
+ "isolated_zero_volume_rows_below_threshold": 3512,
+ "isolated_zero_volume_rows_rejected": 0,
+ "previously_safe_rows_reclassified_out_of_clock": 1213,
+ "total_rows": 297736,
+ "coverage_retained": 0.9959259209501035
+}

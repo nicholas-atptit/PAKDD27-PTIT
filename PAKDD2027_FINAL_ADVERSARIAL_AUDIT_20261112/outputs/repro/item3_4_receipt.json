@@ -1,0 +1,171 @@
+{
+  "item3": {
+    "current_verified_at_utc": "2026-11-12T11:25:48.969824+00:00",
+    "original_verified_at_utc": "2026-11-02T18:29:21.387450+00:00",
+    "current_status": "FAIL",
+    "original_status": "PASS",
+    "differs": true,
+    "differing_fields": {
+      "changed": {
+        "original": [],
+        "current": [
+          "README_REPRODUCE.md"
+        ]
+      },
+      "covered_bytes": {
+        "original": 316187055,
+        "current": 316187147
+      },
+      "pass_check": {
+        "original": true,
+        "current": false
+      },
+      "status": {
+        "original": "PASS",
+        "current": "FAIL"
+      },
+      "verified_at_utc": {
+        "original": "2026-11-02T18:29:21.387450+00:00",
+        "current": "2026-11-12T11:25:48.969824+00:00"
+      }
+    },
+    "field_count_original": 15,
+    "field_count_current": 15,
+    "identical_fields": [
+      "coverage",
+      "covered_files",
+      "exclusions",
+      "manifest_sha256",
+      "missing",
+      "preservation_receipt_sha256",
+      "repeat_receipt_sha256",
+      "requirements_receipt_sha256",
+      "test_receipt_sha256",
+      "unexpected"
+    ],
+    "current_mtime_utc": "2026-11-12T11:25:48.986123Z",
+    "current_size_bytes": 996,
+    "manifest_sha256_unchanged": true,
+    "manifest_sha256": "b443586ee44d8b394a35191454520ebd521ee9e6f71daabdc5a423c9b82028de",
+    "covered_files_unchanged": true,
+    "covered_bytes_original": 316187055,
+    "covered_bytes_current": 316187147,
+    "covered_bytes_delta": 92,
+    "tree_bytes_excluding_manifest_and_receipt": 316187147,
+    "tree_bytes_minus_current_covered": 0
+  },
+  "item4": {
+    "readme_declared_sha256": "e2d1f624d3d4e8ee1f931f5460435ae2a369608df878dc21971701cc805d7f48",
+    "readme_actual_sha256": "906485d2c428558b2c876e75cb9b1dd9cfa73e94111eb4d9ddaae9d595658193",
+    "hash_matches": false,
+    "readme_size_now": 6186,
+    "readme_mtime_utc": "2026-11-02T18:52:57.413658Z",
+    "sha256sums_mtime_utc": "2026-11-02T18:26:28.911865Z",
+    "seal_verification_mtime_utc": "2026-11-12T11:25:48.986123Z",
+    "minutes_readme_after_manifest": 26.475,
+    "implied_original_size": 316187055,
+    "size_delta_vs_original_receipt": 92,
+    "original_size_if_6094": 6094,
+    "observed_minus_6094": 92,
+    "covered_bytes_delta_equals_readme_delta": true,
+    "surviving_readme_candidates": [
+      {
+        "path": "K:\\VSEF NEW PAPER\\paper_outputs\\PAKDD2027_EMPIRICAL_FINAL_20261102T165645Z\\README_REPRODUCE.md",
+        "sha256": "906485d2c428558b2c876e75cb9b1dd9cfa73e94111eb4d9ddaae9d595658193",
+        "size": 6186,
+        "matches_declared_original": false
+      },
+      {
+        "path": "K:\\VSEF NEW PAPER\\paper_outputs\\PAKDD2027_EMPIRICAL_FINAL_20261102T165645Z\\legacy_validation\\source_reconciliation\\README_REPRODUCE.md",
+        "sha256": "39f9680340d34c327d0b86d555ea2a516c110475670e6dd318599dd8d5a45702",
+        "size": 2952,
+        "matches_declared_original": false
+      },
+      {
+        "path": "K:\\VSEF NEW PAPER\\paper_outputs\\PAKDD2027_EMPIRICAL_FINAL_20261102T165645Z\\legacy_validation\\source_reconciliation\\README_REPRODUCE.md",
+        "sha256": "39f9680340d34c327d0b86d555ea2a516c110475670e6dd318599dd8d5a45702",
+        "size": 2952,
+        "matches_declared_original": false
+      },
+      {
+        "path": "K:\\VSEF NEW PAPER\\PAKDD2027_AUDIT_20261112\\README.md",
+        "sha256": "efd0e36b05bb30781715e46e51f10b0d9d50e1cc0671ba6e2a8b595347578b9c",
+        "size": 3702,
+        "matches_declared_original": false
+      },
+      {
+        "path": "K:\\VSEF NEW PAPER\\PAKDD2027_AUDIT_20261112\\env\\pakdd2027-repro\\Lib\\site-packages\\fontTools\\ttLib\\tables\\table_API_readme.txt",
+        "sha256": "13d970196d4ffdd1aacb515805c60b5440c39a291bb2a5b8a54b69bf544a0895",
+        "size": 2839,
+        "matches_declared_original": false
+      },
+      {
+        "path": "K:\\VSEF NEW PAPER\\PAKDD2027_AUDIT_20261112\\env\\pakdd2027-repro\\Lib\\site-packages\\matplotlib\\mpl-data\\fonts\\pdfcorefonts\\readme.txt",
+        "sha256": "311bfca694884d86006fb96de443b0f4359635921b95fc6c161bb94d013b7292",
+        "size": 828,
+        "matches_declared_original": false
+      },
+      {
+        "path": "K:\\VSEF NEW PAPER\\PAKDD2027_AUDIT_20261112\\env\\pakdd2027-repro\\Lib\\site-packages\\matplotlib\\mpl-data\\sample_data\\README.txt",
+        "sha256": "001cf5f5504a7c67b0758dfd4089c6f5071c827d4c4d85776d3e4f87b4c2cb66",
+        "size": 128,
+        "matches_declared_original": false
+      },
+      {
+        "path": "K:\\VSEF NEW PAPER\\PAKDD2027_AUDIT_20261112\\env\\pakdd2027-repro\\Lib\\site-packages\\numpy\\ma\\README.rst",
+        "sha256": "fcc1eba874c4f0be3088926abda3a1d65fb14f189dc1d8a573f4999056e0b9b3",
+        "size": 10110,
+        "matches_declared_original": false
+      },
+      {
+        "path": "K:\\VSEF NEW PAPER\\PAKDD2027_AUDIT_20261112\\env\\pakdd2027-repro\\Lib\\site-packages\\numpy\\_core\\tests\\data\\umath-validation-set-README.txt",
+        "sha256": "19fae4994ff04e3a4b90e7ed583b866b2103755dd13e93761915505fad558162",
+        "size": 982,
+        "matches_declared_original": false
+      },
+      {
+        "path": "K:\\VSEF NEW PAPER\\PAKDD2027_AUDIT_20261112\\env\\pakdd2027-repro\\Lib\\site-packages\\pyarrow\\tests\\data\\orc\\README.md",
+        "sha256": "e89df8361d9e2bddf4498e2f06465b4e54e7c82ec898c995b8938544863cc832",
+        "size": 954,
+        "matches_declared_original": false
+      },
+      {
+        "path": "K:\\VSEF NEW PAPER\\PAKDD2027_AUDIT_20261112\\manuscript_revision\\README_COMPILE.md",
+        "sha256": "24d3c3c35fa3af88225a297531acac6563f3b5d616801f0171b3f263d71f4e8d",
+        "size": 2040,
+        "matches_declared_original": false
+      },
+      {
+        "path": "K:\\VSEF NEW PAPER\\PAKDD2027_AUDIT_20261112\\reproduced_outputs\\run1_workspace\\README_REPRODUCE.md",
+        "sha256": "906485d2c428558b2c876e75cb9b1dd9cfa73e94111eb4d9ddaae9d595658193",
+        "size": 6186,
+        "matches_declared_original": false
+      },
+      {
+        "path": "K:\\VSEF NEW PAPER\\PAKDD2027_AUDIT_20261112\\reproduced_outputs\\run1_workspace\\legacy_validation\\source_reconciliation\\README_REPRODUCE.md",
+        "sha256": "39f9680340d34c327d0b86d555ea2a516c110475670e6dd318599dd8d5a45702",
+        "size": 2952,
+        "matches_declared_original": false
+      },
+      {
+        "path": "K:\\VSEF NEW PAPER\\PAKDD2027_AUDIT_20261112\\source_inventory\\manuscript_source\\PAKDD2027_LAB_FINAL_SOURCE\\README_COMPILE.md",
+        "sha256": "24d3c3c35fa3af88225a297531acac6563f3b5d616801f0171b3f263d71f4e8d",
+        "size": 2040,
+        "matches_declared_original": false
+      },
+      {
+        "path": "K:\\VSEF NEW PAPER\\PAKDD2027_FINAL_ADVERSARIAL_AUDIT_20261112\\outputs\\repro\\fresh_ws\\README_REPRODUCE.md",
+        "sha256": "906485d2c428558b2c876e75cb9b1dd9cfa73e94111eb4d9ddaae9d595658193",
+        "size": 6186,
+        "matches_declared_original": false
+      },
+      {
+        "path": "K:\\VSEF NEW PAPER\\PAKDD2027_FINAL_ADVERSARIAL_AUDIT_20261112\\outputs\\repro\\fresh_ws\\legacy_validation\\source_reconciliation\\README_REPRODUCE.md",
+        "sha256": "39f9680340d34c327d0b86d555ea2a516c110475670e6dd318599dd8d5a45702",
+        "size": 2952,
+        "matches_declared_original": false
+      }
+    ],
+    "original_bytes_recoverable": false
+  }
+}

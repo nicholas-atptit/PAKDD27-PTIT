@@ -1,0 +1,3 @@
+# Stability and relapse forensic audit
+
+The main policy first requires observed recovery at `P >= P0`. Only subsequent valid observations are relapse eligible. A relapse is the first single valid observed session with `P < 0.95 P0` within 20 valid sessions after recovery. Equality to 95% is not a breach. Prespecified windows are 10/20/40 and threshold sensitivities are 90%/95%/97.5%. Inputs must be truncated at the next-shock and administrative boundaries. Unrecovered observations return `NOT_RELAPSE_ELIGIBLE` with a null relapse indicator and never enter a relapse denominator. No empirical relapse result exists.

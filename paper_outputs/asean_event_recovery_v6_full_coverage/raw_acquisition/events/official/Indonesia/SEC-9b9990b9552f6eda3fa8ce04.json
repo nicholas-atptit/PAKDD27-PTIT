@@ -1,0 +1,3256 @@
+{
+  "acquisition_status": "OBSERVED",
+  "aliases_queried": [
+    "ICBP"
+  ],
+  "attempts": [
+    {
+      "alias": "ICBP",
+      "effective_end": "2026-06-01",
+      "effective_start": "2023-08-25",
+      "market": "Indonesia",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "reason": "IDX_PUBLIC_WINDOW_ROWS_OBSERVED",
+      "records": 71,
+      "request_reference": "https://block.idx.id/primary/NewsAnnouncement/GetAllAnnouncement",
+      "requested_end": "2026-06-01",
+      "requested_start": "2021-01-01",
+      "retrieved_at": "2026-08-24T04:26:52.697154+00:00",
+      "security_id": "SEC-9b9990b9552f6eda3fa8ce04",
+      "status": "OBSERVED"
+    }
+  ],
+  "full_disclosure_enumeration": true,
+  "market": "Indonesia",
+  "ontology_filter_applied": false,
+  "provider": "IDX_DISCLOSURE_PROVIDER",
+  "query_end": "2026-06-01",
+  "query_start": "2021-01-01",
+  "record_count": 71,
+  "records": [
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "ICBP",
+      "language": "en",
+      "matched_alias": "ICBP",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2023-09-08T16:54:58+07:00",
+      "published_at_original": "2023-09-08T16:54:58",
+      "published_at_utc": "2023-09-08T09:54:58+00:00",
+      "raw": {
+        "AnnouncementNo": "042/ICBP/CS/IX/23",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202309/4d352703fb_25430530eb.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230904_ICBP_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31395797.pdf",
+            "PDFFilename": "4d352703fb_25430530eb.pdf"
+          }
+        ],
+        "Code": "ICBP                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230908165458-042/ICBP/CS/IX/23_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31395797-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "{\"JMSXGroupID\":\"f-31395797-0\",\"PDFFilename\":\"4d352703fb_25430530eb.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202309/4d352703fb_25430530eb.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230904_ICBP_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31395797.pdf\"}",
+        "Perihal": null,
+        "PublishDate": "2023-09-08T16:54:58",
+        "Title": "Monthly Report of Securities Holders Registration"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Monthly Report of Securities Holders Registration",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202309/4d352703fb_25430530eb.pdf",
+      "v6_record_day": "2023-09-08"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "ICBP",
+      "language": "en",
+      "matched_alias": "ICBP",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2023-10-10T18:02:45+07:00",
+      "published_at_original": "2023-10-10T18:02:45",
+      "published_at_utc": "2023-10-10T11:02:45+00:00",
+      "raw": {
+        "AnnouncementNo": "044/ICBP/CS/X/23",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202310/6d77d6c0f6_f22a7aae76.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20231004_ICBP_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31434951.pdf",
+            "PDFFilename": "6d77d6c0f6_f22a7aae76.pdf"
+          }
+        ],
+        "Code": "ICBP                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20231010180245-044/ICBP/CS/X/23_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31434951-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "{\"JMSXGroupID\":\"f-31434951-0\",\"PDFFilename\":\"6d77d6c0f6_f22a7aae76.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202310/6d77d6c0f6_f22a7aae76.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20231004_ICBP_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31434951.pdf\"}",
+        "Perihal": null,
+        "PublishDate": "2023-10-10T18:02:45",
+        "Title": "Monthly Report of Securities Holders Registration"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Monthly Report of Securities Holders Registration",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202310/6d77d6c0f6_f22a7aae76.pdf",
+      "v6_record_day": "2023-10-10"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "ICBP",
+      "language": "en",
+      "matched_alias": "ICBP",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2023-10-31T17:25:58+07:00",
+      "published_at_original": "2023-10-31T17:25:58",
+      "published_at_utc": "2023-10-31T10:25:58+00:00",
+      "raw": {
+        "AnnouncementNo": "047/ICBP/CS/X/23",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202310/90b459a1ea_3dc383c81d.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20231027_ICBP_Laporan Informasi dan Fakta Material_31482451.pdf",
+            "PDFFilename": "90b459a1ea_3dc383c81d.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202310/94aed15505_16c146ec7d.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20231027_ICBP_Laporan Informasi dan Fakta Material_31482451_lamp1.pdf",
+            "PDFFilename": "94aed15505_16c146ec7d.pdf"
+          }
+        ],
+        "Code": "ICBP                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20231031172558-047/ICBP/CS/X/23_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31482451-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31482451-0\",\"PDFFilename\":\"94aed15505_16c146ec7d.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202310/94aed15505_16c146ec7d.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20231027_ICBP_Laporan Informasi dan Fakta Material_31482451_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31482451-0\",\"PDFFilename\":\"90b459a1ea_3dc383c81d.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202310/90b459a1ea_3dc383c81d.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20231027_ICBP_Laporan Informasi dan Fakta Material_31482451.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-10-31T17:25:58",
+        "Title": "Material Information or Facts Report Submission of Financial Performance Press Release of PT Indofood CBP Sukses Makmur Tbk for the Period Ended on 30 September 2023"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Material Information or Facts Report Submission of Financial Performance Press Release of PT Indofood CBP Sukses Makmur Tbk for the Period Ended on 30 September 2023",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202310/90b459a1ea_3dc383c81d.pdf",
+      "v6_record_day": "2023-10-31"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "ICBP",
+      "language": "en",
+      "matched_alias": "ICBP",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2023-11-10T16:40:31+07:00",
+      "published_at_original": "2023-11-10T16:40:31",
+      "published_at_utc": "2023-11-10T09:40:31+00:00",
+      "raw": {
+        "AnnouncementNo": "048/ICBP/CS/XI/23",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202311/afe40661a3_d2f51759d9.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20231101_ICBP_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31484230.pdf",
+            "PDFFilename": "afe40661a3_d2f51759d9.pdf"
+          }
+        ],
+        "Code": "ICBP                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20231110164031-048/ICBP/CS/XI/23_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31484230-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "{\"JMSXGroupID\":\"f-31484230-0\",\"PDFFilename\":\"afe40661a3_d2f51759d9.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202311/afe40661a3_d2f51759d9.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20231101_ICBP_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31484230.pdf\"}",
+        "Perihal": null,
+        "PublishDate": "2023-11-10T16:40:31",
+        "Title": "Monthly Report of Securities Holders Registration"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Monthly Report of Securities Holders Registration",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202311/afe40661a3_d2f51759d9.pdf",
+      "v6_record_day": "2023-11-10"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "ICBP",
+      "language": "en",
+      "matched_alias": "ICBP",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2023-12-08T16:27:35+07:00",
+      "published_at_original": "2023-12-08T16:27:35",
+      "published_at_utc": "2023-12-08T09:27:35+00:00",
+      "raw": {
+        "AnnouncementNo": "050/ICBP/CS/XII/23",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202312/3d7d02ad83_2a9406a544.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20231204_ICBP_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31545124.pdf",
+            "PDFFilename": "3d7d02ad83_2a9406a544.pdf"
+          }
+        ],
+        "Code": "ICBP                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20231208162735-050/ICBP/CS/XII/23_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31545124-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "{\"JMSXGroupID\":\"f-31545124-0\",\"PDFFilename\":\"3d7d02ad83_2a9406a544.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202312/3d7d02ad83_2a9406a544.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20231204_ICBP_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31545124.pdf\"}",
+        "Perihal": null,
+        "PublishDate": "2023-12-08T16:27:35",
+        "Title": "Monthly Report of Securities Holders Registration"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Monthly Report of Securities Holders Registration",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202312/3d7d02ad83_2a9406a544.pdf",
+      "v6_record_day": "2023-12-08"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "ICBP",
+      "language": "en",
+      "matched_alias": "ICBP",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2024-01-10T17:45:53+07:00",
+      "published_at_original": "2024-01-10T17:45:53",
+      "published_at_utc": "2024-01-10T10:45:53+00:00",
+      "raw": {
+        "AnnouncementNo": "010/ICBP/CS/I/24",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202401/d2aed356dd_973e1f27d9.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20240103_ICBP_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31563911.pdf",
+            "PDFFilename": "d2aed356dd_973e1f27d9.pdf"
+          }
+        ],
+        "Code": "ICBP                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20240110174553-010/ICBP/CS/I/24_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31563911-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "{\"JMSXGroupID\":\"f-31563911-0\",\"PDFFilename\":\"d2aed356dd_973e1f27d9.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202401/d2aed356dd_973e1f27d9.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20240103_ICBP_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31563911.pdf\"}",
+        "Perihal": null,
+        "PublishDate": "2024-01-10T17:45:53",
+        "Title": "Monthly Report of Securities Holders Registration"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Monthly Report of Securities Holders Registration",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202401/d2aed356dd_973e1f27d9.pdf",
+      "v6_record_day": "2024-01-10"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "ICBP",
+      "language": "en",
+      "matched_alias": "ICBP",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2024-02-09T09:35:08+07:00",
+      "published_at_original": "2024-02-09T09:35:08",
+      "published_at_utc": "2024-02-09T02:35:08+00:00",
+      "raw": {
+        "AnnouncementNo": "012/ICBP/CS/II/24",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202402/d12e90db3d_763e579084.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20240202_ICBP_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31574070.pdf",
+            "PDFFilename": "d12e90db3d_763e579084.pdf"
+          }
+        ],
+        "Code": "ICBP                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20240209093508-012/ICBP/CS/II/24_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31574070-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "{\"JMSXGroupID\":\"f-31574070-0\",\"PDFFilename\":\"d12e90db3d_763e579084.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202402/d12e90db3d_763e579084.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20240202_ICBP_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31574070.pdf\"}",
+        "Perihal": null,
+        "PublishDate": "2024-02-09T09:35:08",
+        "Title": "Monthly Report of Securities Holders Registration"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Monthly Report of Securities Holders Registration",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202402/d12e90db3d_763e579084.pdf",
+      "v6_record_day": "2024-02-09"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "ICBP",
+      "language": "en",
+      "matched_alias": "ICBP",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2024-03-08T16:19:17+07:00",
+      "published_at_original": "2024-03-08T16:19:17",
+      "published_at_utc": "2024-03-08T09:19:17+00:00",
+      "raw": {
+        "AnnouncementNo": "014/ICBP/CS/III/24",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202403/e50a986d13_f2417bdd89.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20240301_ICBP_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31582379.pdf",
+            "PDFFilename": "e50a986d13_f2417bdd89.pdf"
+          }
+        ],
+        "Code": "ICBP                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20240308161917-014/ICBP/CS/III/24_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31582379-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "{\"JMSXGroupID\":\"f-31582379-0\",\"PDFFilename\":\"e50a986d13_f2417bdd89.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202403/e50a986d13_f2417bdd89.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20240301_ICBP_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31582379.pdf\"}",
+        "Perihal": null,
+        "PublishDate": "2024-03-08T16:19:17",
+        "Title": "Monthly Report of Securities Holders Registration"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Monthly Report of Securities Holders Registration",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202403/e50a986d13_f2417bdd89.pdf",
+      "v6_record_day": "2024-03-08"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "ICBP",
+      "language": "en",
+      "matched_alias": "ICBP",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2024-03-25T19:47:05+07:00",
+      "published_at_original": "2024-03-25T19:47:05",
+      "published_at_utc": "2024-03-25T12:47:05+00:00",
+      "raw": {
+        "AnnouncementNo": "017/ICBP/CS/III/24",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202403/5d9c3dfb4b_83f4926187.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20240325_ICBP_Public Expose_31619421.pdf",
+            "PDFFilename": "5d9c3dfb4b_83f4926187.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202403/4c9389fb02_9418866229.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20240325_ICBP_Public Expose_31619421_lamp1.pdf",
+            "PDFFilename": "4c9389fb02_9418866229.pdf"
+          }
+        ],
+        "Code": "ICBP                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20240325194705-017/ICBP/CS/III/24_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31619421-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31619421-0\",\"PDFFilename\":\"4c9389fb02_9418866229.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202403/4c9389fb02_9418866229.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20240325_ICBP_Public Expose_31619421_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31619421-0\",\"PDFFilename\":\"5d9c3dfb4b_83f4926187.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202403/5d9c3dfb4b_83f4926187.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20240325_ICBP_Public Expose_31619421.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2024-03-25T19:47:05",
+        "Title": "Submission of Information on Fulfillment of Public Expose Obligations - Annual"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Submission of Information on Fulfillment of Public Expose Obligations - Annual",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202403/5d9c3dfb4b_83f4926187.pdf",
+      "v6_record_day": "2024-03-25"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "ICBP",
+      "language": "en",
+      "matched_alias": "ICBP",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2024-03-25T16:36:32+07:00",
+      "published_at_original": "2024-03-25T16:36:32",
+      "published_at_utc": "2024-03-25T09:36:32+00:00",
+      "raw": {
+        "AnnouncementNo": "016/ICBP/CS/III/24",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202403/c6565da55d_02f8dfe488.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20240319_ICBP_Laporan Informasi dan Fakta Material_31607492.pdf",
+            "PDFFilename": "c6565da55d_02f8dfe488.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202403/e962b098df_17fa40f646.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20240319_ICBP_Laporan Informasi dan Fakta Material_31607492_lamp1.pdf",
+            "PDFFilename": "e962b098df_17fa40f646.pdf"
+          }
+        ],
+        "Code": "ICBP                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20240325163632-016/ICBP/CS/III/24_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31607492-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31607492-0\",\"PDFFilename\":\"e962b098df_17fa40f646.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202403/e962b098df_17fa40f646.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20240319_ICBP_Laporan Informasi dan Fakta Material_31607492_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31607492-0\",\"PDFFilename\":\"c6565da55d_02f8dfe488.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202403/c6565da55d_02f8dfe488.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20240319_ICBP_Laporan Informasi dan Fakta Material_31607492.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2024-03-25T16:36:32",
+        "Title": "Submission of Financial Performance Press Release of PT Indofood CBP Sukses Makmur Tbk for The Year Ended On 31 December 2023"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Submission of Financial Performance Press Release of PT Indofood CBP Sukses Makmur Tbk for The Year Ended On 31 December 2023",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202403/c6565da55d_02f8dfe488.pdf",
+      "v6_record_day": "2024-03-25"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "ICBP",
+      "language": "en",
+      "matched_alias": "ICBP",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2024-04-05T17:43:23+07:00",
+      "published_at_original": "2024-04-05T17:43:23",
+      "published_at_utc": "2024-04-05T10:43:23+00:00",
+      "raw": {
+        "AnnouncementNo": "018/ICBP/CS/IV/24",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202404/b6925ef26d_ea21ef01b1.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20240402_ICBP_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31622732.pdf",
+            "PDFFilename": "b6925ef26d_ea21ef01b1.pdf"
+          }
+        ],
+        "Code": "ICBP                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20240405174323-018/ICBP/CS/IV/24_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31622732-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "{\"JMSXGroupID\":\"f-31622732-0\",\"PDFFilename\":\"b6925ef26d_ea21ef01b1.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202404/b6925ef26d_ea21ef01b1.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20240402_ICBP_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31622732.pdf\"}",
+        "Perihal": null,
+        "PublishDate": "2024-04-05T17:43:23",
+        "Title": "Monthly Report of Securities Holders Registration"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Monthly Report of Securities Holders Registration",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202404/b6925ef26d_ea21ef01b1.pdf",
+      "v6_record_day": "2024-04-05"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "ICBP",
+      "language": "en",
+      "matched_alias": "ICBP",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2024-04-22T18:31:34+07:00",
+      "published_at_original": "2024-04-22T18:31:34",
+      "published_at_utc": "2024-04-22T11:31:34+00:00",
+      "raw": {
+        "AnnouncementNo": "020/ICBP/CS/IV/24",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202404/87c21b7b83_206f33ef79.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20240422_ICBP_Tanggapan atas Permintaan Penjelasan Bursa_31627995.pdf",
+            "PDFFilename": "87c21b7b83_206f33ef79.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202404/67c8ca9be9_44b7c97157.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20240422_ICBP_Tanggapan atas Permintaan Penjelasan Bursa_31627995_lamp1.pdf",
+            "PDFFilename": "67c8ca9be9_44b7c97157.pdf"
+          }
+        ],
+        "Code": "ICBP                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20240422183134-020/ICBP/CS/IV/24_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31627995-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31627995-0\",\"PDFFilename\":\"67c8ca9be9_44b7c97157.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202404/67c8ca9be9_44b7c97157.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20240422_ICBP_Tanggapan atas Permintaan Penjelasan Bursa_31627995_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31627995-0\",\"PDFFilename\":\"87c21b7b83_206f33ef79.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202404/87c21b7b83_206f33ef79.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20240422_ICBP_Tanggapan atas Permintaan Penjelasan Bursa_31627995.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2024-04-22T18:31:34",
+        "Title": "Explanation on Request for Explanation of the Exchange"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Explanation on Request for Explanation of the Exchange",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202404/87c21b7b83_206f33ef79.pdf",
+      "v6_record_day": "2024-04-22"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "ICBP",
+      "language": "en",
+      "matched_alias": "ICBP",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2024-04-30T16:53:40+07:00",
+      "published_at_original": "2024-04-30T16:53:40",
+      "published_at_utc": "2024-04-30T09:53:40+00:00",
+      "raw": {
+        "AnnouncementNo": "021/ICBP/CS/IV/24",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202404/212352a39b_478a54167b.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20240425_ICBP_Laporan Informasi dan Fakta Material_31629747.pdf",
+            "PDFFilename": "212352a39b_478a54167b.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202404/c586158fd0_6bbf48ffb1.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20240425_ICBP_Laporan Informasi dan Fakta Material_31629747_lamp1.pdf",
+            "PDFFilename": "c586158fd0_6bbf48ffb1.pdf"
+          }
+        ],
+        "Code": "ICBP                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20240430165340-021/ICBP/CS/IV/24_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31629747-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31629747-0\",\"PDFFilename\":\"c586158fd0_6bbf48ffb1.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202404/c586158fd0_6bbf48ffb1.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20240425_ICBP_Laporan Informasi dan Fakta Material_31629747_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31629747-0\",\"PDFFilename\":\"212352a39b_478a54167b.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202404/212352a39b_478a54167b.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20240425_ICBP_Laporan Informasi dan Fakta Material_31629747.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2024-04-30T16:53:40",
+        "Title": "Submission of Financial Performance Press Release of PT Indofood CBP Sukses Makmur Tbk for the Period Ended on 31 March 2024"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Submission of Financial Performance Press Release of PT Indofood CBP Sukses Makmur Tbk for the Period Ended on 31 March 2024",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202404/212352a39b_478a54167b.pdf",
+      "v6_record_day": "2024-04-30"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "ICBP",
+      "language": "en",
+      "matched_alias": "ICBP",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2024-04-30T18:26:11+07:00",
+      "published_at_original": "2024-04-30T18:26:11",
+      "published_at_utc": "2024-04-30T11:26:11+00:00",
+      "raw": {
+        "AnnouncementNo": "SKE.003/CNTRL/IV/2024",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202404/622c2413ce_46f56114e4.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20240429_ICBP_Laporan Informasi dan Fakta Material_31630895.pdf",
+            "PDFFilename": "622c2413ce_46f56114e4.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202404/c5d15f5762_0217b331d2.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20240429_ICBP_Laporan Informasi dan Fakta Material_31630895_lamp1.pdf",
+            "PDFFilename": "c5d15f5762_0217b331d2.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202404/9b77336176_642cdac006.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20240429_ICBP_Laporan Informasi dan Fakta Material_31630895_lamp2.pdf",
+            "PDFFilename": "9b77336176_642cdac006.pdf"
+          }
+        ],
+        "Code": "ICBP                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20240430182611-SKE.003/CNTRL/IV/2024_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31630895-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31630895-0\",\"PDFFilename\":\"c5d15f5762_0217b331d2.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202404/c5d15f5762_0217b331d2.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20240429_ICBP_Laporan Informasi dan Fakta Material_31630895_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31630895-0\",\"PDFFilename\":\"9b77336176_642cdac006.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202404/9b77336176_642cdac006.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20240429_ICBP_Laporan Informasi dan Fakta Material_31630895_lamp2.pdf\"},{\"JMSXGroupID\":\"f-31630895-0\",\"PDFFilename\":\"622c2413ce_46f56114e4.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202404/622c2413ce_46f56114e4.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20240429_ICBP_Laporan Informasi dan Fakta Material_31630895.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2024-04-30T18:26:11",
+        "Title": "Submission of Financial Report"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Submission of Financial Report",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202404/622c2413ce_46f56114e4.pdf",
+      "v6_record_day": "2024-04-30"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "ICBP",
+      "language": "en",
+      "matched_alias": "ICBP",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2024-04-30T22:15:24+07:00",
+      "published_at_original": "2024-04-30T22:15:24",
+      "published_at_utc": "2024-04-30T15:15:24+00:00",
+      "raw": {
+        "AnnouncementNo": "022/ICBP/CS/IV/24",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202404/bb36d825ff_5defb8ebf2.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "AnnualReport2023-ICBP.pdf",
+            "PDFFilename": "bb36d825ff_5defb8ebf2.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202404/d0a402f38a_63b63a468d.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "AnnualReport2023-ICBP-att1.pdf",
+            "PDFFilename": "d0a402f38a_63b63a468d.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202404/1088de1307_bd0fc31c44.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "AnnualReport2023-ICBP-att2.pdf",
+            "PDFFilename": "1088de1307_bd0fc31c44.pdf"
+          }
+        ],
+        "Code": "ICBP                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20240430221524-022/ICBP/CS/IV/24_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31631166-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31631166-0\",\"PDFFilename\":\"d0a402f38a_63b63a468d.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202404/d0a402f38a_63b63a468d.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"AnnualReport2023-ICBP-att1.pdf\"},{\"JMSXGroupID\":\"f-31631166-0\",\"PDFFilename\":\"1088de1307_bd0fc31c44.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202404/1088de1307_bd0fc31c44.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"AnnualReport2023-ICBP-att2.pdf\"},{\"JMSXGroupID\":\"f-31631166-0\",\"PDFFilename\":\"bb36d825ff_5defb8ebf2.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202404/bb36d825ff_5defb8ebf2.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"AnnualReport2023-ICBP.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2024-04-30T22:15:24",
+        "Title": "Submission of Annual and Continuity Report"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Submission of Annual and Continuity Report",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202404/bb36d825ff_5defb8ebf2.pdf",
+      "v6_record_day": "2024-04-30"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "ICBP",
+      "language": "en",
+      "matched_alias": "ICBP",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2024-05-10T16:34:05+07:00",
+      "published_at_original": "2024-05-10T16:34:05",
+      "published_at_utc": "2024-05-10T09:34:05+00:00",
+      "raw": {
+        "AnnouncementNo": "023/ICBP/CS/V/24",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202405/70e5aa7c02_24b84bc51a.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20240503_ICBP_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31634259.pdf",
+            "PDFFilename": "70e5aa7c02_24b84bc51a.pdf"
+          }
+        ],
+        "Code": "ICBP                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20240510163405-023/ICBP/CS/V/24_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31634259-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "{\"JMSXGroupID\":\"f-31634259-0\",\"PDFFilename\":\"70e5aa7c02_24b84bc51a.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202405/70e5aa7c02_24b84bc51a.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20240503_ICBP_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31634259.pdf\"}",
+        "Perihal": null,
+        "PublishDate": "2024-05-10T16:34:05",
+        "Title": "Monthly Report of Securities Holders Registration"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Monthly Report of Securities Holders Registration",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202405/70e5aa7c02_24b84bc51a.pdf",
+      "v6_record_day": "2024-05-10"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "ICBP",
+      "language": "en",
+      "matched_alias": "ICBP",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2024-05-22T16:38:13+07:00",
+      "published_at_original": "2024-05-22T16:38:13",
+      "published_at_utc": "2024-05-22T09:38:13+00:00",
+      "raw": {
+        "AnnouncementNo": "026/ICBP/CS/V/24",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202405/24eae3dc8b_38fdabc77d.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20240520_ICBP_Pengumuman RUPS_31640799.pdf",
+            "PDFFilename": "24eae3dc8b_38fdabc77d.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202405/5342f5f561_b92820442a.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20240520_ICBP_Pengumuman RUPS_31640799_lamp1.pdf",
+            "PDFFilename": "5342f5f561_b92820442a.pdf"
+          }
+        ],
+        "Code": "ICBP                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20240522163813-026/ICBP/CS/V/24_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31640799-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31640799-0\",\"PDFFilename\":\"5342f5f561_b92820442a.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202405/5342f5f561_b92820442a.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20240520_ICBP_Pengumuman RUPS_31640799_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31640799-0\",\"PDFFilename\":\"24eae3dc8b_38fdabc77d.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202405/24eae3dc8b_38fdabc77d.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20240520_ICBP_Pengumuman RUPS_31640799.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2024-05-22T16:38:13",
+        "Title": "Announcement of Planning of Annual General Meeting of Shareholders"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Announcement of Planning of Annual General Meeting of Shareholders",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202405/24eae3dc8b_38fdabc77d.pdf",
+      "v6_record_day": "2024-05-22"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "ICBP",
+      "language": "en",
+      "matched_alias": "ICBP",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2024-06-06T17:03:39+07:00",
+      "published_at_original": "2024-06-06T17:03:39",
+      "published_at_utc": "2024-06-06T10:03:39+00:00",
+      "raw": {
+        "AnnouncementNo": "027/ICBP/CS/VI/24",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202406/da54f03183_79c121d120.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20240603_ICBP_Pemanggilan RUPS_31645586.pdf",
+            "PDFFilename": "da54f03183_79c121d120.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202406/6d6b9d6262_f6eaf32ccc.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20240603_ICBP_Pemanggilan RUPS_31645586_lamp1.pdf",
+            "PDFFilename": "6d6b9d6262_f6eaf32ccc.pdf"
+          }
+        ],
+        "Code": "ICBP                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20240606170339-027/ICBP/CS/VI/24_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31645586-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31645586-0\",\"PDFFilename\":\"6d6b9d6262_f6eaf32ccc.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202406/6d6b9d6262_f6eaf32ccc.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20240603_ICBP_Pemanggilan RUPS_31645586_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31645586-0\",\"PDFFilename\":\"da54f03183_79c121d120.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202406/da54f03183_79c121d120.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20240603_ICBP_Pemanggilan RUPS_31645586.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2024-06-06T17:03:39",
+        "Title": "Invitation of Annual General Meeting of Shareholders"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Invitation of Annual General Meeting of Shareholders",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202406/da54f03183_79c121d120.pdf",
+      "v6_record_day": "2024-06-06"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "ICBP",
+      "language": "en",
+      "matched_alias": "ICBP",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2024-06-10T17:42:37+07:00",
+      "published_at_original": "2024-06-10T17:42:37",
+      "published_at_utc": "2024-06-10T10:42:37+00:00",
+      "raw": {
+        "AnnouncementNo": "028/ICBP/CS/VI/24",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202406/b8030e40d2_196f5f5caf.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20240604_ICBP_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31645947.pdf",
+            "PDFFilename": "b8030e40d2_196f5f5caf.pdf"
+          }
+        ],
+        "Code": "ICBP                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20240610174237-028/ICBP/CS/VI/24_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31645947-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "{\"JMSXGroupID\":\"f-31645947-0\",\"PDFFilename\":\"b8030e40d2_196f5f5caf.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202406/b8030e40d2_196f5f5caf.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20240604_ICBP_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31645947.pdf\"}",
+        "Perihal": null,
+        "PublishDate": "2024-06-10T17:42:37",
+        "Title": "Monthly Report of Securities Holders Registration"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Monthly Report of Securities Holders Registration",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202406/b8030e40d2_196f5f5caf.pdf",
+      "v6_record_day": "2024-06-10"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "ICBP",
+      "language": "en",
+      "matched_alias": "ICBP",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2024-06-28T16:30:22+07:00",
+      "published_at_original": "2024-06-28T16:30:22",
+      "published_at_utc": "2024-06-28T09:30:22+00:00",
+      "raw": {
+        "AnnouncementNo": "032/ICBP/CS/VI/24",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202406/19d1a6dd90_a584ea18f8.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20240624_ICBP_Laporan Informasi dan Fakta Material_31674501.pdf",
+            "PDFFilename": "19d1a6dd90_a584ea18f8.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202406/90a50ea51c_d790d88ee6.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20240624_ICBP_Laporan Informasi dan Fakta Material_31674501_lamp1.pdf",
+            "PDFFilename": "90a50ea51c_d790d88ee6.pdf"
+          }
+        ],
+        "Code": "ICBP                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20240628163022-032/ICBP/CS/VI/24_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31674501-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31674501-0\",\"PDFFilename\":\"90a50ea51c_d790d88ee6.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202406/90a50ea51c_d790d88ee6.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20240624_ICBP_Laporan Informasi dan Fakta Material_31674501_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31674501-0\",\"PDFFilename\":\"19d1a6dd90_a584ea18f8.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202406/19d1a6dd90_a584ea18f8.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20240624_ICBP_Laporan Informasi dan Fakta Material_31674501.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2024-06-28T16:30:22",
+        "Title": "Submission of Press Release for the Annual General Meeting of Shareholders of PT Indofood CBP Sukses Makmur Tbk"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Submission of Press Release for the Annual General Meeting of Shareholders of PT Indofood CBP Sukses Makmur Tbk",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202406/19d1a6dd90_a584ea18f8.pdf",
+      "v6_record_day": "2024-06-28"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "ICBP",
+      "language": "en",
+      "matched_alias": "ICBP",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2024-07-02T18:30:26+07:00",
+      "published_at_original": "2024-07-02T18:30:26",
+      "published_at_utc": "2024-07-02T11:30:26+00:00",
+      "raw": {
+        "AnnouncementNo": "033/ICBP/CS/VII/24",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202407/1e4d96760f_57a63c407f.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20240701_ICBP_Ringkasan Risalah/Risalah RUPS_31677352.pdf",
+            "PDFFilename": "1e4d96760f_57a63c407f.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202407/ad1894d85d_bf11bb0e9f.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20240701_ICBP_Ringkasan Risalah/Risalah RUPS_31677352_lamp1.pdf",
+            "PDFFilename": "ad1894d85d_bf11bb0e9f.pdf"
+          }
+        ],
+        "Code": "ICBP                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20240702183026-033/ICBP/CS/VII/24_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31677352-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31677352-0\",\"PDFFilename\":\"ad1894d85d_bf11bb0e9f.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202407/ad1894d85d_bf11bb0e9f.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20240701_ICBP_Ringkasan Risalah/Risalah RUPS_31677352_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31677352-0\",\"PDFFilename\":\"1e4d96760f_57a63c407f.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202407/1e4d96760f_57a63c407f.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20240701_ICBP_Ringkasan Risalah/Risalah RUPS_31677352.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2024-07-02T18:30:26",
+        "Title": "Treatise Summary/Treatise General Meeting of Shareholder's"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Treatise Summary/Treatise General Meeting of Shareholder's",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202407/1e4d96760f_57a63c407f.pdf",
+      "v6_record_day": "2024-07-02"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "ICBP",
+      "language": "en",
+      "matched_alias": "ICBP",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2024-07-02T19:06:54+07:00",
+      "published_at_original": "2024-07-02T19:06:54",
+      "published_at_utc": "2024-07-02T12:06:54+00:00",
+      "raw": {
+        "AnnouncementNo": "034/ICBP/CS/VII/24",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202407/fda2ad89c7_6fbc7d0a0d.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20240702_ICBP_Keterbukaan Informasi terkait Aksi Korporasi_31678609.pdf",
+            "PDFFilename": "fda2ad89c7_6fbc7d0a0d.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202407/70b3d91579_10c8708dbd.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20240702_ICBP_Keterbukaan Informasi terkait Aksi Korporasi_31678609_lamp1.pdf",
+            "PDFFilename": "70b3d91579_10c8708dbd.pdf"
+          }
+        ],
+        "Code": "ICBP                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20240702190654-034/ICBP/CS/VII/24_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31678609-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31678609-0\",\"PDFFilename\":\"70b3d91579_10c8708dbd.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202407/70b3d91579_10c8708dbd.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20240702_ICBP_Keterbukaan Informasi terkait Aksi Korporasi_31678609_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31678609-0\",\"PDFFilename\":\"fda2ad89c7_6fbc7d0a0d.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202407/fda2ad89c7_6fbc7d0a0d.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20240702_ICBP_Keterbukaan Informasi terkait Aksi Korporasi_31678609.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2024-07-02T19:06:54",
+        "Title": "Keterbukaan Informasi terkait Aksi Korporasi"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Keterbukaan Informasi terkait Aksi Korporasi",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202407/fda2ad89c7_6fbc7d0a0d.pdf",
+      "v6_record_day": "2024-07-02"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "ICBP",
+      "language": "en",
+      "matched_alias": "ICBP",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2024-07-10T17:02:24+07:00",
+      "published_at_original": "2024-07-10T17:02:24",
+      "published_at_utc": "2024-07-10T10:02:24+00:00",
+      "raw": {
+        "AnnouncementNo": "035/ICBP/CS/VII/24",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202407/e51f0cfb67_19428442d1.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20240703_ICBP_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31678693.pdf",
+            "PDFFilename": "e51f0cfb67_19428442d1.pdf"
+          }
+        ],
+        "Code": "ICBP                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20240710170224-035/ICBP/CS/VII/24_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31678693-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "{\"JMSXGroupID\":\"f-31678693-0\",\"PDFFilename\":\"e51f0cfb67_19428442d1.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202407/e51f0cfb67_19428442d1.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20240703_ICBP_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31678693.pdf\"}",
+        "Perihal": null,
+        "PublishDate": "2024-07-10T17:02:24",
+        "Title": "Monthly Report of Securities Holders Registration"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Monthly Report of Securities Holders Registration",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202407/e51f0cfb67_19428442d1.pdf",
+      "v6_record_day": "2024-07-10"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "ICBP",
+      "language": "en",
+      "matched_alias": "ICBP",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2024-07-31T17:35:52+07:00",
+      "published_at_original": "2024-07-31T17:35:52",
+      "published_at_utc": "2024-07-31T10:35:52+00:00",
+      "raw": {
+        "AnnouncementNo": "039/ICBP/CS/VII/24",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202407/24cbade9a2_530e5e00df.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20240730_ICBP_Laporan Informasi dan Fakta Material_31688705.pdf",
+            "PDFFilename": "24cbade9a2_530e5e00df.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202407/f18f45805f_7e14429108.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20240730_ICBP_Laporan Informasi dan Fakta Material_31688705_lamp1.pdf",
+            "PDFFilename": "f18f45805f_7e14429108.pdf"
+          }
+        ],
+        "Code": "ICBP                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20240731173552-039/ICBP/CS/VII/24_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31688705-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31688705-0\",\"PDFFilename\":\"f18f45805f_7e14429108.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202407/f18f45805f_7e14429108.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20240730_ICBP_Laporan Informasi dan Fakta Material_31688705_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31688705-0\",\"PDFFilename\":\"24cbade9a2_530e5e00df.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202407/24cbade9a2_530e5e00df.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20240730_ICBP_Laporan Informasi dan Fakta Material_31688705.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2024-07-31T17:35:52",
+        "Title": "Submission of Financial Performance Press Release of PT Indofood CBP Sukses Makmur Tbk for the Period Ended on 30 June 2024"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Submission of Financial Performance Press Release of PT Indofood CBP Sukses Makmur Tbk for the Period Ended on 30 June 2024",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202407/24cbade9a2_530e5e00df.pdf",
+      "v6_record_day": "2024-07-31"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "ICBP",
+      "language": "en",
+      "matched_alias": "ICBP",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2024-08-09T18:14:09+07:00",
+      "published_at_original": "2024-08-09T18:14:09",
+      "published_at_utc": "2024-08-09T11:14:09+00:00",
+      "raw": {
+        "AnnouncementNo": "040/ICBP/CS/VIII/24",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202408/1d8d3cc0e2_eee8d0d127.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20240801_ICBP_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31690152.pdf",
+            "PDFFilename": "1d8d3cc0e2_eee8d0d127.pdf"
+          }
+        ],
+        "Code": "ICBP                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20240809181409-040/ICBP/CS/VIII/24_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31690152-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "{\"JMSXGroupID\":\"f-31690152-0\",\"PDFFilename\":\"1d8d3cc0e2_eee8d0d127.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202408/1d8d3cc0e2_eee8d0d127.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20240801_ICBP_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31690152.pdf\"}",
+        "Perihal": null,
+        "PublishDate": "2024-08-09T18:14:09",
+        "Title": "Monthly Report of Securities Holders Registration"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Monthly Report of Securities Holders Registration",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202408/1d8d3cc0e2_eee8d0d127.pdf",
+      "v6_record_day": "2024-08-09"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "ICBP",
+      "language": "en",
+      "matched_alias": "ICBP",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2024-09-10T18:07:25+07:00",
+      "published_at_original": "2024-09-10T18:07:25",
+      "published_at_utc": "2024-09-10T11:07:25+00:00",
+      "raw": {
+        "AnnouncementNo": "044/ICBP/CS/IX/24",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202409/b77b9ff56e_01770d2b54.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20240903_ICBP_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31721026.pdf",
+            "PDFFilename": "b77b9ff56e_01770d2b54.pdf"
+          }
+        ],
+        "Code": "ICBP                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20240910180725-044/ICBP/CS/IX/24_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31721026-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "{\"JMSXGroupID\":\"f-31721026-0\",\"PDFFilename\":\"b77b9ff56e_01770d2b54.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202409/b77b9ff56e_01770d2b54.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20240903_ICBP_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31721026.pdf\"}",
+        "Perihal": null,
+        "PublishDate": "2024-09-10T18:07:25",
+        "Title": "Monthly Report of Securities Holders Registration"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Monthly Report of Securities Holders Registration",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202409/b77b9ff56e_01770d2b54.pdf",
+      "v6_record_day": "2024-09-10"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "ICBP",
+      "language": "en",
+      "matched_alias": "ICBP",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2024-10-07T18:51:36+07:00",
+      "published_at_original": "2024-10-07T18:51:36",
+      "published_at_utc": "2024-10-07T11:51:36+00:00",
+      "raw": {
+        "AnnouncementNo": "046/ICBP/CS/X/24",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202410/81fa6629de_e4e4d7e141.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20241002_ICBP_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31730999.pdf",
+            "PDFFilename": "81fa6629de_e4e4d7e141.pdf"
+          }
+        ],
+        "Code": "ICBP                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20241007185136-046/ICBP/CS/X/24_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31730999-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "{\"JMSXGroupID\":\"f-31730999-0\",\"PDFFilename\":\"81fa6629de_e4e4d7e141.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202410/81fa6629de_e4e4d7e141.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20241002_ICBP_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31730999.pdf\"}",
+        "Perihal": null,
+        "PublishDate": "2024-10-07T18:51:36",
+        "Title": "Monthly Report of Securities Holders Registration"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Monthly Report of Securities Holders Registration",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202410/81fa6629de_e4e4d7e141.pdf",
+      "v6_record_day": "2024-10-07"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "ICBP",
+      "language": "en",
+      "matched_alias": "ICBP",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2024-10-15T16:49:04+07:00",
+      "published_at_original": "2024-10-15T16:49:04",
+      "published_at_utc": "2024-10-15T09:49:04+00:00",
+      "raw": {
+        "AnnouncementNo": "048/ICBP/CS/X/24",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202410/18165d2a37_c421f66cab.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20241015_ICBP_Perubahan Profesi Penunjang_31746158.pdf",
+            "PDFFilename": "18165d2a37_c421f66cab.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202410/9a4abb6b57_f71bdd9ebf.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20241015_ICBP_Perubahan Profesi Penunjang_31746158_lamp1.pdf",
+            "PDFFilename": "9a4abb6b57_f71bdd9ebf.pdf"
+          }
+        ],
+        "Code": "ICBP                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20241015164904-048/ICBP/CS/X/24_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31746158-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31746158-0\",\"PDFFilename\":\"9a4abb6b57_f71bdd9ebf.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202410/9a4abb6b57_f71bdd9ebf.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20241015_ICBP_Perubahan Profesi Penunjang_31746158_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31746158-0\",\"PDFFilename\":\"18165d2a37_c421f66cab.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202410/18165d2a37_c421f66cab.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20241015_ICBP_Perubahan Profesi Penunjang_31746158.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2024-10-15T16:49:04",
+        "Title": "Change of Supporting Professions"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Change of Supporting Professions",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202410/18165d2a37_c421f66cab.pdf",
+      "v6_record_day": "2024-10-15"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "ICBP",
+      "language": "en",
+      "matched_alias": "ICBP",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2024-10-31T17:33:57+07:00",
+      "published_at_original": "2024-10-31T17:33:57",
+      "published_at_utc": "2024-10-31T10:33:57+00:00",
+      "raw": {
+        "AnnouncementNo": "050/ICBP/CS/X/24",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202410/69f6ee064c_417c88b9d2.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20241028_ICBP_Laporan Informasi dan Fakta Material_31749901.pdf",
+            "PDFFilename": "69f6ee064c_417c88b9d2.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202410/036bf58401_bf19dc4b70.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20241028_ICBP_Laporan Informasi dan Fakta Material_31749901_lamp1.pdf",
+            "PDFFilename": "036bf58401_bf19dc4b70.pdf"
+          }
+        ],
+        "Code": "ICBP                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20241031173357-050/ICBP/CS/X/24_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31749901-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31749901-0\",\"PDFFilename\":\"036bf58401_bf19dc4b70.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202410/036bf58401_bf19dc4b70.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20241028_ICBP_Laporan Informasi dan Fakta Material_31749901_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31749901-0\",\"PDFFilename\":\"69f6ee064c_417c88b9d2.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202410/69f6ee064c_417c88b9d2.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20241028_ICBP_Laporan Informasi dan Fakta Material_31749901.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2024-10-31T17:33:57",
+        "Title": "Submission of Financial Performance Press Release of PT Indofood CBP Sukses Makmur Tbk for the Period Ended on 30 September 2024"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Submission of Financial Performance Press Release of PT Indofood CBP Sukses Makmur Tbk for the Period Ended on 30 September 2024",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202410/69f6ee064c_417c88b9d2.pdf",
+      "v6_record_day": "2024-10-31"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "ICBP",
+      "language": "en",
+      "matched_alias": "ICBP",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2024-11-08T16:13:57+07:00",
+      "published_at_original": "2024-11-08T16:13:57",
+      "published_at_utc": "2024-11-08T09:13:57+00:00",
+      "raw": {
+        "AnnouncementNo": "051/ICBP/CS/XI/24",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202411/8c6eaf192b_427681307d.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20241104_ICBP_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31752630.pdf",
+            "PDFFilename": "8c6eaf192b_427681307d.pdf"
+          }
+        ],
+        "Code": "ICBP                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20241108161357-051/ICBP/CS/XI/24_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31752630-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "{\"JMSXGroupID\":\"f-31752630-0\",\"PDFFilename\":\"8c6eaf192b_427681307d.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202411/8c6eaf192b_427681307d.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20241104_ICBP_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31752630.pdf\"}",
+        "Perihal": null,
+        "PublishDate": "2024-11-08T16:13:57",
+        "Title": "Monthly Report of Securities Holders Registration"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Monthly Report of Securities Holders Registration",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202411/8c6eaf192b_427681307d.pdf",
+      "v6_record_day": "2024-11-08"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "ICBP",
+      "language": "en",
+      "matched_alias": "ICBP",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2024-12-10T17:27:26+07:00",
+      "published_at_original": "2024-12-10T17:27:26",
+      "published_at_utc": "2024-12-10T10:27:26+00:00",
+      "raw": {
+        "AnnouncementNo": "054/ICBP/CS/XII/24",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202412/121b6e6dfa_904c95b829.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20241203_ICBP_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31804089.pdf",
+            "PDFFilename": "121b6e6dfa_904c95b829.pdf"
+          }
+        ],
+        "Code": "ICBP                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20241210172726-054/ICBP/CS/XII/24_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31804089-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "{\"JMSXGroupID\":\"f-31804089-0\",\"PDFFilename\":\"121b6e6dfa_904c95b829.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202412/121b6e6dfa_904c95b829.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20241203_ICBP_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31804089.pdf\"}",
+        "Perihal": null,
+        "PublishDate": "2024-12-10T17:27:26",
+        "Title": "Monthly Report of Securities Holders Registration"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Monthly Report of Securities Holders Registration",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202412/121b6e6dfa_904c95b829.pdf",
+      "v6_record_day": "2024-12-10"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "ICBP",
+      "language": "en",
+      "matched_alias": "ICBP",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2024-12-10T17:44:25+07:00",
+      "published_at_original": "2024-12-10T17:44:25",
+      "published_at_utc": "2024-12-10T10:44:25+00:00",
+      "raw": {
+        "AnnouncementNo": "056/ICBP/CS/XII/24",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202412/c893a60cb1_0b64e60115.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20241204_ICBP_Perubahan Corsec Komite Audit Alamat NPWP Internal Audit_31804678.pdf",
+            "PDFFilename": "c893a60cb1_0b64e60115.pdf"
+          }
+        ],
+        "Code": "ICBP                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20241210174425-056/ICBP/CS/XII/24_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31804678-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "{\"JMSXGroupID\":\"f-31804678-0\",\"PDFFilename\":\"c893a60cb1_0b64e60115.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202412/c893a60cb1_0b64e60115.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20241204_ICBP_Perubahan Corsec Komite Audit Alamat NPWP Internal Audit_31804678.pdf\"}",
+        "Perihal": null,
+        "PublishDate": "2024-12-10T17:44:25",
+        "Title": "Change of Corporate Secretary/Audit Committee/Adress/NPWP/Internal Audit"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Change of Corporate Secretary/Audit Committee/Adress/NPWP/Internal Audit",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202412/c893a60cb1_0b64e60115.pdf",
+      "v6_record_day": "2024-12-10"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "ICBP",
+      "language": "en",
+      "matched_alias": "ICBP",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2024-12-17T17:39:32+07:00",
+      "published_at_original": "2024-12-17T17:39:32",
+      "published_at_utc": "2024-12-17T10:39:32+00:00",
+      "raw": {
+        "AnnouncementNo": "057/ICBP/CS/XII/24",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202412/1296a50c1b_499b685e9a.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20241211_ICBP_Perubahan Corsec Komite Audit Alamat NPWP Internal Audit_31818450.pdf",
+            "PDFFilename": "1296a50c1b_499b685e9a.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202412/e1c0c6cce0_45c47d33cd.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20241211_ICBP_Perubahan Corsec Komite Audit Alamat NPWP Internal Audit_31818450_lamp1.pdf",
+            "PDFFilename": "e1c0c6cce0_45c47d33cd.pdf"
+          }
+        ],
+        "Code": "ICBP                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20241217173932-057/ICBP/CS/XII/24_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31818450-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31818450-0\",\"PDFFilename\":\"e1c0c6cce0_45c47d33cd.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202412/e1c0c6cce0_45c47d33cd.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20241211_ICBP_Perubahan Corsec Komite Audit Alamat NPWP Internal Audit_31818450_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31818450-0\",\"PDFFilename\":\"1296a50c1b_499b685e9a.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202412/1296a50c1b_499b685e9a.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20241211_ICBP_Perubahan Corsec Komite Audit Alamat NPWP Internal Audit_31818450.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2024-12-17T17:39:32",
+        "Title": "Change of Corporate Secretary/Audit Committee/Adress/NPWP/Internal Audit"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Change of Corporate Secretary/Audit Committee/Adress/NPWP/Internal Audit",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202412/1296a50c1b_499b685e9a.pdf",
+      "v6_record_day": "2024-12-17"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "ICBP",
+      "language": "en",
+      "matched_alias": "ICBP",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2024-12-19T18:46:40+07:00",
+      "published_at_original": "2024-12-19T18:46:40",
+      "published_at_utc": "2024-12-19T11:46:40+00:00",
+      "raw": {
+        "AnnouncementNo": "058/ICBP/CS/XII/24",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202412/df7ce55154_e719a8ae5e.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20241219_ICBP_Tanggapan atas Permintaan Penjelasan Bursa_31830219.pdf",
+            "PDFFilename": "df7ce55154_e719a8ae5e.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202412/3775619f0d_84dee0b60a.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20241219_ICBP_Tanggapan atas Permintaan Penjelasan Bursa_31830219_lamp1.pdf",
+            "PDFFilename": "3775619f0d_84dee0b60a.pdf"
+          }
+        ],
+        "Code": "ICBP                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20241219184640-058/ICBP/CS/XII/24_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31830219-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31830219-0\",\"PDFFilename\":\"3775619f0d_84dee0b60a.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202412/3775619f0d_84dee0b60a.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20241219_ICBP_Tanggapan atas Permintaan Penjelasan Bursa_31830219_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31830219-0\",\"PDFFilename\":\"df7ce55154_e719a8ae5e.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202412/df7ce55154_e719a8ae5e.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20241219_ICBP_Tanggapan atas Permintaan Penjelasan Bursa_31830219.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2024-12-19T18:46:40",
+        "Title": "Explanation on Request for Explanation of the Exchange"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Explanation on Request for Explanation of the Exchange",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202412/df7ce55154_e719a8ae5e.pdf",
+      "v6_record_day": "2024-12-19"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "ICBP",
+      "language": "en",
+      "matched_alias": "ICBP",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2025-01-10T17:11:04+07:00",
+      "published_at_original": "2025-01-10T17:11:04",
+      "published_at_utc": "2025-01-10T10:11:04+00:00",
+      "raw": {
+        "AnnouncementNo": "010/ICBP/CS/I/25",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202501/56aa3ed832_ec1bd602a8.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20250103_ICBP_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31842294.pdf",
+            "PDFFilename": "56aa3ed832_ec1bd602a8.pdf"
+          }
+        ],
+        "Code": "ICBP                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20250110171104-010/ICBP/CS/I/25_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31842294-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "{\"JMSXGroupID\":\"f-31842294-0\",\"PDFFilename\":\"56aa3ed832_ec1bd602a8.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202501/56aa3ed832_ec1bd602a8.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20250103_ICBP_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31842294.pdf\"}",
+        "Perihal": null,
+        "PublishDate": "2025-01-10T17:11:04",
+        "Title": "Monthly Report of Securities Holders Registration"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Monthly Report of Securities Holders Registration",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202501/56aa3ed832_ec1bd602a8.pdf",
+      "v6_record_day": "2025-01-10"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "ICBP",
+      "language": "en",
+      "matched_alias": "ICBP",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2025-02-10T16:59:27+07:00",
+      "published_at_original": "2025-02-10T16:59:27",
+      "published_at_utc": "2025-02-10T09:59:27+00:00",
+      "raw": {
+        "AnnouncementNo": "012/ICBP/CS/II/25",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202502/204298f7a0_7ef7f73662.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20250205_ICBP_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31849552.pdf",
+            "PDFFilename": "204298f7a0_7ef7f73662.pdf"
+          }
+        ],
+        "Code": "ICBP                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20250210165927-012/ICBP/CS/II/25_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31849552-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "{\"JMSXGroupID\":\"f-31849552-0\",\"PDFFilename\":\"204298f7a0_7ef7f73662.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202502/204298f7a0_7ef7f73662.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20250205_ICBP_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31849552.pdf\"}",
+        "Perihal": null,
+        "PublishDate": "2025-02-10T16:59:27",
+        "Title": "Monthly Report of Securities Holders Registration"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Monthly Report of Securities Holders Registration",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202502/204298f7a0_7ef7f73662.pdf",
+      "v6_record_day": "2025-02-10"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "ICBP",
+      "language": "en",
+      "matched_alias": "ICBP",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2025-03-10T17:15:37+07:00",
+      "published_at_original": "2025-03-10T17:15:37",
+      "published_at_utc": "2025-03-10T10:15:37+00:00",
+      "raw": {
+        "AnnouncementNo": "015/ICBP/CS/III/25",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202503/387d2cf90f_ce36630d4a.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20250304_ICBP_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31865856.pdf",
+            "PDFFilename": "387d2cf90f_ce36630d4a.pdf"
+          }
+        ],
+        "Code": "ICBP                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20250310171537-015/ICBP/CS/III/25_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31865856-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "{\"JMSXGroupID\":\"f-31865856-0\",\"PDFFilename\":\"387d2cf90f_ce36630d4a.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202503/387d2cf90f_ce36630d4a.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20250304_ICBP_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31865856.pdf\"}",
+        "Perihal": null,
+        "PublishDate": "2025-03-10T17:15:37",
+        "Title": "Monthly Report of Securities Holders Registration"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Monthly Report of Securities Holders Registration",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202503/387d2cf90f_ce36630d4a.pdf",
+      "v6_record_day": "2025-03-10"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "ICBP",
+      "language": "en",
+      "matched_alias": "ICBP",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2025-03-25T16:35:06+07:00",
+      "published_at_original": "2025-03-25T16:35:06",
+      "published_at_utc": "2025-03-25T09:35:06+00:00",
+      "raw": {
+        "AnnouncementNo": "017/ICBP/CS/III/25",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202503/296a0def5a_10ec9bb58f.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20250325_ICBP_Public Expose_31871068.pdf",
+            "PDFFilename": "296a0def5a_10ec9bb58f.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202503/d92069c0c9_fd825bf0ed.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20250325_ICBP_Public Expose_31871068_lamp1.pdf",
+            "PDFFilename": "d92069c0c9_fd825bf0ed.pdf"
+          }
+        ],
+        "Code": "ICBP                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20250325163506-017/ICBP/CS/III/25_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31871068-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31871068-0\",\"PDFFilename\":\"d92069c0c9_fd825bf0ed.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202503/d92069c0c9_fd825bf0ed.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20250325_ICBP_Public Expose_31871068_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31871068-0\",\"PDFFilename\":\"296a0def5a_10ec9bb58f.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202503/296a0def5a_10ec9bb58f.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20250325_ICBP_Public Expose_31871068.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2025-03-25T16:35:06",
+        "Title": "Submission of Information on Fulfillment of Public Expose Obligations - Annual"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Submission of Information on Fulfillment of Public Expose Obligations - Annual",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202503/296a0def5a_10ec9bb58f.pdf",
+      "v6_record_day": "2025-03-25"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "ICBP",
+      "language": "en",
+      "matched_alias": "ICBP",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2025-03-25T16:28:43+07:00",
+      "published_at_original": "2025-03-25T16:28:43",
+      "published_at_utc": "2025-03-25T09:28:43+00:00",
+      "raw": {
+        "AnnouncementNo": "016/ICBP/CS/III/25",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202503/49e5b86fa0_6b7d22b4e1.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20250321_ICBP_Laporan Informasi dan Fakta Material_31870305.pdf",
+            "PDFFilename": "49e5b86fa0_6b7d22b4e1.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202503/83bbc9f69f_0b0c6d195d.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20250321_ICBP_Laporan Informasi dan Fakta Material_31870305_lamp1.pdf",
+            "PDFFilename": "83bbc9f69f_0b0c6d195d.pdf"
+          }
+        ],
+        "Code": "ICBP                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20250325162843-016/ICBP/CS/III/25_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31870305-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31870305-0\",\"PDFFilename\":\"83bbc9f69f_0b0c6d195d.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202503/83bbc9f69f_0b0c6d195d.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20250321_ICBP_Laporan Informasi dan Fakta Material_31870305_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31870305-0\",\"PDFFilename\":\"49e5b86fa0_6b7d22b4e1.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202503/49e5b86fa0_6b7d22b4e1.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20250321_ICBP_Laporan Informasi dan Fakta Material_31870305.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2025-03-25T16:28:43",
+        "Title": "Submission of Financial Performance Press Releases of PT Indofood CBP Sukses Makmur Tbk for The Year Ended On 31 December 2024"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Submission of Financial Performance Press Releases of PT Indofood CBP Sukses Makmur Tbk for The Year Ended On 31 December 2024",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202503/49e5b86fa0_6b7d22b4e1.pdf",
+      "v6_record_day": "2025-03-25"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "ICBP",
+      "language": "en",
+      "matched_alias": "ICBP",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2025-04-10T17:02:40+07:00",
+      "published_at_original": "2025-04-10T17:02:40",
+      "published_at_utc": "2025-04-10T10:02:40+00:00",
+      "raw": {
+        "AnnouncementNo": "018/ICBP/CS/IV/25",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202504/c5964216d9_928d75467e.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20250407_ICBP_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31872603.pdf",
+            "PDFFilename": "c5964216d9_928d75467e.pdf"
+          }
+        ],
+        "Code": "ICBP                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20250410170240-018/ICBP/CS/IV/25_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31872603-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "{\"JMSXGroupID\":\"f-31872603-0\",\"PDFFilename\":\"c5964216d9_928d75467e.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202504/c5964216d9_928d75467e.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20250407_ICBP_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31872603.pdf\"}",
+        "Perihal": null,
+        "PublishDate": "2025-04-10T17:02:40",
+        "Title": "Monthly Report of Securities Holders Registration"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Monthly Report of Securities Holders Registration",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202504/c5964216d9_928d75467e.pdf",
+      "v6_record_day": "2025-04-10"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "ICBP",
+      "language": "en",
+      "matched_alias": "ICBP",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2025-04-30T19:42:59+07:00",
+      "published_at_original": "2025-04-30T19:42:59",
+      "published_at_utc": "2025-04-30T12:42:59+00:00",
+      "raw": {
+        "AnnouncementNo": "020/ICBP/CS/IV/25",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202504/646b25646a_2d8b272d02.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20250424_ICBP_Laporan Informasi dan Fakta Material_31877795.pdf",
+            "PDFFilename": "646b25646a_2d8b272d02.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202504/5834375846_87a1c8afbb.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20250424_ICBP_Laporan Informasi dan Fakta Material_31877795_lamp1.pdf",
+            "PDFFilename": "5834375846_87a1c8afbb.pdf"
+          }
+        ],
+        "Code": "ICBP                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20250430194259-020/ICBP/CS/IV/25_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31877795-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31877795-0\",\"PDFFilename\":\"5834375846_87a1c8afbb.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202504/5834375846_87a1c8afbb.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20250424_ICBP_Laporan Informasi dan Fakta Material_31877795_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31877795-0\",\"PDFFilename\":\"646b25646a_2d8b272d02.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202504/646b25646a_2d8b272d02.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20250424_ICBP_Laporan Informasi dan Fakta Material_31877795.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2025-04-30T19:42:59",
+        "Title": "Submission of Financial Performance Press Release of PT Indofood CBP Sukses Makmur Tbk for the Period Ended on 31 March 2025"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Submission of Financial Performance Press Release of PT Indofood CBP Sukses Makmur Tbk for the Period Ended on 31 March 2025",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202504/646b25646a_2d8b272d02.pdf",
+      "v6_record_day": "2025-04-30"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "ICBP",
+      "language": "en",
+      "matched_alias": "ICBP",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2025-04-30T17:00:55+07:00",
+      "published_at_original": "2025-04-30T17:00:55",
+      "published_at_utc": "2025-04-30T10:00:55+00:00",
+      "raw": {
+        "AnnouncementNo": "019/ICBP/CS/IV/25",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202504/e099901276_3c79f4e82c.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "ESG2024-ICBP.pdf",
+            "PDFFilename": "e099901276_3c79f4e82c.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202504/c30ce4a03e_20fd6ee648.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "AnnualReport2024-ICBP-att1.pdf",
+            "PDFFilename": "c30ce4a03e_20fd6ee648.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202504/d1bbf19d4c_2dcc3df217.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "AnnualReport2024-ICBP-att2.pdf",
+            "PDFFilename": "d1bbf19d4c_2dcc3df217.pdf"
+          }
+        ],
+        "Code": "ICBP                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20250430170055-019/ICBP/CS/IV/25_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31877790-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31877790-0\",\"PDFFilename\":\"c30ce4a03e_20fd6ee648.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202504/c30ce4a03e_20fd6ee648.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"AnnualReport2024-ICBP-att1.pdf\"},{\"JMSXGroupID\":\"f-31877790-0\",\"PDFFilename\":\"d1bbf19d4c_2dcc3df217.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202504/d1bbf19d4c_2dcc3df217.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"AnnualReport2024-ICBP-att2.pdf\"},{\"JMSXGroupID\":\"f-31877790-0\",\"PDFFilename\":\"e099901276_3c79f4e82c.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202504/e099901276_3c79f4e82c.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"ESG2024-ICBP.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2025-04-30T17:00:55",
+        "Title": "Submission of Annual And Sustainability Report"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Submission of Annual And Sustainability Report",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202504/e099901276_3c79f4e82c.pdf",
+      "v6_record_day": "2025-04-30"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "ICBP",
+      "language": "en",
+      "matched_alias": "ICBP",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2025-05-09T16:38:16+07:00",
+      "published_at_original": "2025-05-09T16:38:16",
+      "published_at_utc": "2025-05-09T09:38:16+00:00",
+      "raw": {
+        "AnnouncementNo": "022/ICBP/CS/V/25",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202505/93580e923b_07ea0204ae.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20250505_ICBP_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31881934.pdf",
+            "PDFFilename": "93580e923b_07ea0204ae.pdf"
+          }
+        ],
+        "Code": "ICBP                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20250509163816-022/ICBP/CS/V/25_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31881934-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "{\"JMSXGroupID\":\"f-31881934-0\",\"PDFFilename\":\"93580e923b_07ea0204ae.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202505/93580e923b_07ea0204ae.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20250505_ICBP_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31881934.pdf\"}",
+        "Perihal": null,
+        "PublishDate": "2025-05-09T16:38:16",
+        "Title": "Monthly Report of Securities Holders Registration"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Monthly Report of Securities Holders Registration",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202505/93580e923b_07ea0204ae.pdf",
+      "v6_record_day": "2025-05-09"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "ICBP",
+      "language": "en",
+      "matched_alias": "ICBP",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2025-05-13T17:06:08+07:00",
+      "published_at_original": "2025-05-13T17:06:08",
+      "published_at_utc": "2025-05-13T10:06:08+00:00",
+      "raw": {
+        "AnnouncementNo": "023/ICBP/CS/V/25",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202505/f08cd095c5_88e4fa902b.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20250506_ICBP_Pengumuman RUPS_31882702.pdf",
+            "PDFFilename": "f08cd095c5_88e4fa902b.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202505/2a77893767_96fdf17b7b.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20250506_ICBP_Pengumuman RUPS_31882702_lamp1.pdf",
+            "PDFFilename": "2a77893767_96fdf17b7b.pdf"
+          }
+        ],
+        "Code": "ICBP                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20250513170608-023/ICBP/CS/V/25_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31882702-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31882702-0\",\"PDFFilename\":\"2a77893767_96fdf17b7b.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202505/2a77893767_96fdf17b7b.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20250506_ICBP_Pengumuman RUPS_31882702_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31882702-0\",\"PDFFilename\":\"f08cd095c5_88e4fa902b.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202505/f08cd095c5_88e4fa902b.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20250506_ICBP_Pengumuman RUPS_31882702.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2025-05-13T17:06:08",
+        "Title": "Announcement of Planning of Annual General Meeting of Shareholders"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Announcement of Planning of Annual General Meeting of Shareholders",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202505/f08cd095c5_88e4fa902b.pdf",
+      "v6_record_day": "2025-05-13"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "ICBP",
+      "language": "en",
+      "matched_alias": "ICBP",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2025-05-28T18:21:25+07:00",
+      "published_at_original": "2025-05-28T18:21:25",
+      "published_at_utc": "2025-05-28T11:21:25+00:00",
+      "raw": {
+        "AnnouncementNo": "024/ICBP/CS/V/25",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202505/a080409d88_7f7afad1da.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20250520_ICBP_Pemanggilan RUPS_31887119.pdf",
+            "PDFFilename": "a080409d88_7f7afad1da.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202505/ae67b6b4b0_19b5135695.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20250520_ICBP_Pemanggilan RUPS_31887119_lamp1.pdf",
+            "PDFFilename": "ae67b6b4b0_19b5135695.pdf"
+          }
+        ],
+        "Code": "ICBP                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20250528182125-024/ICBP/CS/V/25_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31887119-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31887119-0\",\"PDFFilename\":\"ae67b6b4b0_19b5135695.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202505/ae67b6b4b0_19b5135695.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20250520_ICBP_Pemanggilan RUPS_31887119_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31887119-0\",\"PDFFilename\":\"a080409d88_7f7afad1da.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202505/a080409d88_7f7afad1da.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20250520_ICBP_Pemanggilan RUPS_31887119.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2025-05-28T18:21:25",
+        "Title": "Invitation of Annual General Meeting of Shareholders"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Invitation of Annual General Meeting of Shareholders",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202505/a080409d88_7f7afad1da.pdf",
+      "v6_record_day": "2025-05-28"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "ICBP",
+      "language": "en",
+      "matched_alias": "ICBP",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2025-06-10T18:56:09+07:00",
+      "published_at_original": "2025-06-10T18:56:09",
+      "published_at_utc": "2025-06-10T11:56:09+00:00",
+      "raw": {
+        "AnnouncementNo": "025/ICBP/CS/VI/2025",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202506/924be2ae27_c13f7428bb.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20250603_ICBP_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31891386.pdf",
+            "PDFFilename": "924be2ae27_c13f7428bb.pdf"
+          }
+        ],
+        "Code": "ICBP                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20250610185609-025/ICBP/CS/VI/2025_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31891386-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "{\"JMSXGroupID\":\"f-31891386-0\",\"PDFFilename\":\"924be2ae27_c13f7428bb.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202506/924be2ae27_c13f7428bb.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20250603_ICBP_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31891386.pdf\"}",
+        "Perihal": null,
+        "PublishDate": "2025-06-10T18:56:09",
+        "Title": "Monthly Report of Securities Holders Registration"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Monthly Report of Securities Holders Registration",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202506/924be2ae27_c13f7428bb.pdf",
+      "v6_record_day": "2025-06-10"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "ICBP",
+      "language": "en",
+      "matched_alias": "ICBP",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2025-06-20T17:06:11+07:00",
+      "published_at_original": "2025-06-20T17:06:11",
+      "published_at_utc": "2025-06-20T10:06:11+00:00",
+      "raw": {
+        "AnnouncementNo": "026/ICBP/CS/VI/2025",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202506/6c966103be_9891118e3e.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20250620_ICBP_Laporan Informasi dan Fakta Material_31897169.pdf",
+            "PDFFilename": "6c966103be_9891118e3e.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202506/4aaa347de3_a33652e21f.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20250620_ICBP_Laporan Informasi dan Fakta Material_31897169_lamp1.pdf",
+            "PDFFilename": "4aaa347de3_a33652e21f.pdf"
+          }
+        ],
+        "Code": "ICBP                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20250620170611-026/ICBP/CS/VI/2025_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31897169-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31897169-0\",\"PDFFilename\":\"4aaa347de3_a33652e21f.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202506/4aaa347de3_a33652e21f.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20250620_ICBP_Laporan Informasi dan Fakta Material_31897169_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31897169-0\",\"PDFFilename\":\"6c966103be_9891118e3e.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202506/6c966103be_9891118e3e.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20250620_ICBP_Laporan Informasi dan Fakta Material_31897169.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2025-06-20T17:06:11",
+        "Title": "Submission of Press Release for the Annual General Meeting of Shareholders of PT Indofood CBP Sukses Makmur Tbk"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Submission of Press Release for the Annual General Meeting of Shareholders of PT Indofood CBP Sukses Makmur Tbk",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202506/6c966103be_9891118e3e.pdf",
+      "v6_record_day": "2025-06-20"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "ICBP",
+      "language": "en",
+      "matched_alias": "ICBP",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2025-06-24T17:39:02+07:00",
+      "published_at_original": "2025-06-24T17:39:02",
+      "published_at_utc": "2025-06-24T10:39:02+00:00",
+      "raw": {
+        "AnnouncementNo": "028/ICBP/CS/VI/25",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202506/3c86a9503b_b5a48338db.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20250624_ICBP_Keterbukaan Informasi terkait Aksi Korporasi_31908219.pdf",
+            "PDFFilename": "3c86a9503b_b5a48338db.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202506/960366a0d1_604545932a.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20250624_ICBP_Keterbukaan Informasi terkait Aksi Korporasi_31908219_lamp1.pdf",
+            "PDFFilename": "960366a0d1_604545932a.pdf"
+          }
+        ],
+        "Code": "ICBP                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20250624173902-028/ICBP/CS/VI/25_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31908219-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31908219-0\",\"PDFFilename\":\"960366a0d1_604545932a.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202506/960366a0d1_604545932a.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20250624_ICBP_Keterbukaan Informasi terkait Aksi Korporasi_31908219_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31908219-0\",\"PDFFilename\":\"3c86a9503b_b5a48338db.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202506/3c86a9503b_b5a48338db.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20250624_ICBP_Keterbukaan Informasi terkait Aksi Korporasi_31908219.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2025-06-24T17:39:02",
+        "Title": "Keterbukaan Informasi terkait Aksi Korporasi"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Keterbukaan Informasi terkait Aksi Korporasi",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202506/3c86a9503b_b5a48338db.pdf",
+      "v6_record_day": "2025-06-24"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "ICBP",
+      "language": "en",
+      "matched_alias": "ICBP",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2025-06-24T16:54:56+07:00",
+      "published_at_original": "2025-06-24T16:54:56",
+      "published_at_utc": "2025-06-24T09:54:56+00:00",
+      "raw": {
+        "AnnouncementNo": "027/ICBP/CS/VI/25",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202506/5d153ee379_b4d38e43d1.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20250623_ICBP_Ringkasan Risalah/Risalah RUPS_31907662.pdf",
+            "PDFFilename": "5d153ee379_b4d38e43d1.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202506/9d9933917b_4fdf672560.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20250623_ICBP_Ringkasan Risalah/Risalah RUPS_31907662_lamp1.pdf",
+            "PDFFilename": "9d9933917b_4fdf672560.pdf"
+          }
+        ],
+        "Code": "ICBP                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20250624165456-027/ICBP/CS/VI/25_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31907662-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31907662-0\",\"PDFFilename\":\"9d9933917b_4fdf672560.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202506/9d9933917b_4fdf672560.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20250623_ICBP_Ringkasan Risalah/Risalah RUPS_31907662_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31907662-0\",\"PDFFilename\":\"5d153ee379_b4d38e43d1.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202506/5d153ee379_b4d38e43d1.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20250623_ICBP_Ringkasan Risalah/Risalah RUPS_31907662.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2025-06-24T16:54:56",
+        "Title": "Treatise Summary/Treatise General Meeting of Shareholder's"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Treatise Summary/Treatise General Meeting of Shareholder's",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202506/5d153ee379_b4d38e43d1.pdf",
+      "v6_record_day": "2025-06-24"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "ICBP",
+      "language": "en",
+      "matched_alias": "ICBP",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2025-07-10T17:06:43+07:00",
+      "published_at_original": "2025-07-10T17:06:43",
+      "published_at_utc": "2025-07-10T10:06:43+00:00",
+      "raw": {
+        "AnnouncementNo": "030/ICBP/CS/VII/25",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202507/4400c4939e_59a9ad55e8.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20250702_ICBP_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31910622.pdf",
+            "PDFFilename": "4400c4939e_59a9ad55e8.pdf"
+          }
+        ],
+        "Code": "ICBP                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20250710170643-030/ICBP/CS/VII/25_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31910622-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "{\"JMSXGroupID\":\"f-31910622-0\",\"PDFFilename\":\"4400c4939e_59a9ad55e8.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202507/4400c4939e_59a9ad55e8.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20250702_ICBP_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31910622.pdf\"}",
+        "Perihal": null,
+        "PublishDate": "2025-07-10T17:06:43",
+        "Title": "Monthly Report of Securities Holders Registration"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Monthly Report of Securities Holders Registration",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202507/4400c4939e_59a9ad55e8.pdf",
+      "v6_record_day": "2025-07-10"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "ICBP",
+      "language": "en",
+      "matched_alias": "ICBP",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2025-07-31T19:00:32+07:00",
+      "published_at_original": "2025-07-31T19:00:32",
+      "published_at_utc": "2025-07-31T12:00:32+00:00",
+      "raw": {
+        "AnnouncementNo": "033/ICBP/CS/VII/25",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202507/58aac1c304_0c0a162ecc.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20250730_ICBP_Laporan Informasi dan Fakta Material_31928631.pdf",
+            "PDFFilename": "58aac1c304_0c0a162ecc.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202507/c90115f90a_9f33081e5a.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20250730_ICBP_Laporan Informasi dan Fakta Material_31928631_lamp1.pdf",
+            "PDFFilename": "c90115f90a_9f33081e5a.pdf"
+          }
+        ],
+        "Code": "ICBP                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20250731190032-033/ICBP/CS/VII/25_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31928631-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31928631-0\",\"PDFFilename\":\"c90115f90a_9f33081e5a.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202507/c90115f90a_9f33081e5a.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20250730_ICBP_Laporan Informasi dan Fakta Material_31928631_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31928631-0\",\"PDFFilename\":\"58aac1c304_0c0a162ecc.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202507/58aac1c304_0c0a162ecc.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20250730_ICBP_Laporan Informasi dan Fakta Material_31928631.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2025-07-31T19:00:32",
+        "Title": "Submission of Financial Performance Press Release of PT Indofood CBP Sukses Makmur Tbk for the Period Ended on 30 June 2025"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Submission of Financial Performance Press Release of PT Indofood CBP Sukses Makmur Tbk for the Period Ended on 30 June 2025",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202507/58aac1c304_0c0a162ecc.pdf",
+      "v6_record_day": "2025-07-31"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "ICBP",
+      "language": "en",
+      "matched_alias": "ICBP",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2025-08-08T17:38:05+07:00",
+      "published_at_original": "2025-08-08T17:38:05",
+      "published_at_utc": "2025-08-08T10:38:05+00:00",
+      "raw": {
+        "AnnouncementNo": "034/ICBP/CS/VIII/25",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202508/9f40e6bff1_04929c097b.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20250804_ICBP_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31929625.pdf",
+            "PDFFilename": "9f40e6bff1_04929c097b.pdf"
+          }
+        ],
+        "Code": "ICBP                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20250808173805-034/ICBP/CS/VIII/25_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31929625-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "{\"JMSXGroupID\":\"f-31929625-0\",\"PDFFilename\":\"9f40e6bff1_04929c097b.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202508/9f40e6bff1_04929c097b.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20250804_ICBP_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31929625.pdf\"}",
+        "Perihal": null,
+        "PublishDate": "2025-08-08T17:38:05",
+        "Title": "Monthly Report of Securities Holders Registration"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Monthly Report of Securities Holders Registration",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202508/9f40e6bff1_04929c097b.pdf",
+      "v6_record_day": "2025-08-08"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "ICBP",
+      "language": "en",
+      "matched_alias": "ICBP",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2025-09-10T16:50:32+07:00",
+      "published_at_original": "2025-09-10T16:50:32",
+      "published_at_utc": "2025-09-10T09:50:32+00:00",
+      "raw": {
+        "AnnouncementNo": "037/ICBP/CS/IX/25",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202509/b9e0636c89_309d18f271.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20250904_ICBP_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31937296.pdf",
+            "PDFFilename": "b9e0636c89_309d18f271.pdf"
+          }
+        ],
+        "Code": "ICBP                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20250910165032-037/ICBP/CS/IX/25_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31937296-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "{\"JMSXGroupID\":\"f-31937296-0\",\"PDFFilename\":\"b9e0636c89_309d18f271.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202509/b9e0636c89_309d18f271.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20250904_ICBP_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31937296.pdf\"}",
+        "Perihal": null,
+        "PublishDate": "2025-09-10T16:50:32",
+        "Title": "Monthly Report of Securities Holders Registration"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Monthly Report of Securities Holders Registration",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202509/b9e0636c89_309d18f271.pdf",
+      "v6_record_day": "2025-09-10"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "ICBP",
+      "language": "en",
+      "matched_alias": "ICBP",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2025-09-15T22:21:41+07:00",
+      "published_at_original": "2025-09-15T22:21:41",
+      "published_at_utc": "2025-09-15T15:21:41+00:00",
+      "raw": {
+        "AnnouncementNo": "038/ICBP/CS/IX/25",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202509/61801d3db4_7ab466fa2d.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20250915_ICBP_Tanggapan atas Permintaan Penjelasan Bursa_31950132.pdf",
+            "PDFFilename": "61801d3db4_7ab466fa2d.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202509/2b3fac56c3_7b8ee3a155.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20250915_ICBP_Tanggapan atas Permintaan Penjelasan Bursa_31950132_lamp1.pdf",
+            "PDFFilename": "2b3fac56c3_7b8ee3a155.pdf"
+          }
+        ],
+        "Code": "ICBP                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20250915222141-038/ICBP/CS/IX/25_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31950132-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31950132-0\",\"PDFFilename\":\"2b3fac56c3_7b8ee3a155.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202509/2b3fac56c3_7b8ee3a155.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20250915_ICBP_Tanggapan atas Permintaan Penjelasan Bursa_31950132_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31950132-0\",\"PDFFilename\":\"61801d3db4_7ab466fa2d.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202509/61801d3db4_7ab466fa2d.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20250915_ICBP_Tanggapan atas Permintaan Penjelasan Bursa_31950132.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2025-09-15T22:21:41",
+        "Title": "Explanation on Request for Explanation of the Exchange"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Explanation on Request for Explanation of the Exchange",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202509/61801d3db4_7ab466fa2d.pdf",
+      "v6_record_day": "2025-09-15"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "ICBP",
+      "language": "en",
+      "matched_alias": "ICBP",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2025-10-10T16:30:04+07:00",
+      "published_at_original": "2025-10-10T16:30:04",
+      "published_at_utc": "2025-10-10T09:30:04+00:00",
+      "raw": {
+        "AnnouncementNo": "041/ICBP/CS/X/25",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202510/814eaa1bb9_0097ac9a34.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20251003_ICBP_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31954213.pdf",
+            "PDFFilename": "814eaa1bb9_0097ac9a34.pdf"
+          }
+        ],
+        "Code": "ICBP                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20251010163004-041/ICBP/CS/X/25_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31954213-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "{\"JMSXGroupID\":\"f-31954213-0\",\"PDFFilename\":\"814eaa1bb9_0097ac9a34.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202510/814eaa1bb9_0097ac9a34.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20251003_ICBP_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31954213.pdf\"}",
+        "Perihal": null,
+        "PublishDate": "2025-10-10T16:30:04",
+        "Title": "Monthly Report of Securities Holders Registration"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Monthly Report of Securities Holders Registration",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202510/814eaa1bb9_0097ac9a34.pdf",
+      "v6_record_day": "2025-10-10"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "ICBP",
+      "language": "en",
+      "matched_alias": "ICBP",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2025-10-31T16:31:40+07:00",
+      "published_at_original": "2025-10-31T16:31:40",
+      "published_at_utc": "2025-10-31T09:31:40+00:00",
+      "raw": {
+        "AnnouncementNo": "042/ICBP/CS/X/25",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202510/771469cda7_ebe7ad673a.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20251022_ICBP_Laporan Informasi dan Fakta Material_31978929.pdf",
+            "PDFFilename": "771469cda7_ebe7ad673a.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202510/12d359dbac_cd481bd732.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20251022_ICBP_Laporan Informasi dan Fakta Material_31978929_lamp1.pdf",
+            "PDFFilename": "12d359dbac_cd481bd732.pdf"
+          }
+        ],
+        "Code": "ICBP                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20251031163140-042/ICBP/CS/X/25_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31978929-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31978929-0\",\"PDFFilename\":\"12d359dbac_cd481bd732.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202510/12d359dbac_cd481bd732.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20251022_ICBP_Laporan Informasi dan Fakta Material_31978929_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31978929-0\",\"PDFFilename\":\"771469cda7_ebe7ad673a.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202510/771469cda7_ebe7ad673a.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20251022_ICBP_Laporan Informasi dan Fakta Material_31978929.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2025-10-31T16:31:40",
+        "Title": "Submission of Financial Performance Press Release of PT Indofood CBP Sukses Makmur Tbk for the Period Ended on 30 September 2025"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Submission of Financial Performance Press Release of PT Indofood CBP Sukses Makmur Tbk for the Period Ended on 30 September 2025",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202510/771469cda7_ebe7ad673a.pdf",
+      "v6_record_day": "2025-10-31"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "ICBP",
+      "language": "en",
+      "matched_alias": "ICBP",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2025-11-10T16:01:29+07:00",
+      "published_at_original": "2025-11-10T16:01:29",
+      "published_at_utc": "2025-11-10T09:01:29+00:00",
+      "raw": {
+        "AnnouncementNo": "043/ICBP/CS/XI/25",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202511/22060477a9_d8186ef378.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20251105_ICBP_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31982546.pdf",
+            "PDFFilename": "22060477a9_d8186ef378.pdf"
+          }
+        ],
+        "Code": "ICBP                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20251110160129-043/ICBP/CS/XI/25_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31982546-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "{\"JMSXGroupID\":\"f-31982546-0\",\"PDFFilename\":\"22060477a9_d8186ef378.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202511/22060477a9_d8186ef378.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20251105_ICBP_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31982546.pdf\"}",
+        "Perihal": null,
+        "PublishDate": "2025-11-10T16:01:29",
+        "Title": "Monthly Report of Securities Holders Registration"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Monthly Report of Securities Holders Registration",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202511/22060477a9_d8186ef378.pdf",
+      "v6_record_day": "2025-11-10"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "ICBP",
+      "language": "en",
+      "matched_alias": "ICBP",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2025-11-26T18:31:35+07:00",
+      "published_at_original": "2025-11-26T18:31:35",
+      "published_at_utc": "2025-11-26T11:31:35+00:00",
+      "raw": {
+        "AnnouncementNo": "044/ICBP/CS/XI/25",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202511/212849ba69_0f566d946d.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20251126_ICBP_Tanggapan atas Permintaan Penjelasan Bursa_31987891.pdf",
+            "PDFFilename": "212849ba69_0f566d946d.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202511/798c43c593_5bced3e77f.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20251126_ICBP_Tanggapan atas Permintaan Penjelasan Bursa_31987891_lamp1.pdf",
+            "PDFFilename": "798c43c593_5bced3e77f.pdf"
+          }
+        ],
+        "Code": "ICBP                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20251126183135-044/ICBP/CS/XI/25_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31987891-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31987891-0\",\"PDFFilename\":\"798c43c593_5bced3e77f.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202511/798c43c593_5bced3e77f.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20251126_ICBP_Tanggapan atas Permintaan Penjelasan Bursa_31987891_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31987891-0\",\"PDFFilename\":\"212849ba69_0f566d946d.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202511/212849ba69_0f566d946d.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20251126_ICBP_Tanggapan atas Permintaan Penjelasan Bursa_31987891.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2025-11-26T18:31:35",
+        "Title": "Explanation on Request for Explanation of the Exchange"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Explanation on Request for Explanation of the Exchange",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202511/212849ba69_0f566d946d.pdf",
+      "v6_record_day": "2025-11-26"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "ICBP",
+      "language": "en",
+      "matched_alias": "ICBP",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2025-12-10T16:44:57+07:00",
+      "published_at_original": "2025-12-10T16:44:57",
+      "published_at_utc": "2025-12-10T09:44:57+00:00",
+      "raw": {
+        "AnnouncementNo": "045/ICBP/CS/XII/25",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202512/937e11e0d6_315ef32732.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20251202_ICBP_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31998959.pdf",
+            "PDFFilename": "937e11e0d6_315ef32732.pdf"
+          }
+        ],
+        "Code": "ICBP                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20251210164457-045/ICBP/CS/XII/25_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31998959-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "{\"JMSXGroupID\":\"f-31998959-0\",\"PDFFilename\":\"937e11e0d6_315ef32732.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202512/937e11e0d6_315ef32732.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20251202_ICBP_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31998959.pdf\"}",
+        "Perihal": null,
+        "PublishDate": "2025-12-10T16:44:57",
+        "Title": "Monthly Report of Securities Holders Registration"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Monthly Report of Securities Holders Registration",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202512/937e11e0d6_315ef32732.pdf",
+      "v6_record_day": "2025-12-10"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "ICBP",
+      "language": "en",
+      "matched_alias": "ICBP",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2026-01-09T16:40:29+07:00",
+      "published_at_original": "2026-01-09T16:40:29",
+      "published_at_utc": "2026-01-09T09:40:29+00:00",
+      "raw": {
+        "AnnouncementNo": "010/ICBP/CS/I/26",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202601/614c9dd37c_2739bb70f6.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20260105_ICBP_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_32016497.pdf",
+            "PDFFilename": "614c9dd37c_2739bb70f6.pdf"
+          }
+        ],
+        "Code": "ICBP                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20260109164029-010/ICBP/CS/I/26_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-32016497-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "{\"JMSXGroupID\":\"f-32016497-0\",\"PDFFilename\":\"614c9dd37c_2739bb70f6.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202601/614c9dd37c_2739bb70f6.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20260105_ICBP_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_32016497.pdf\"}",
+        "Perihal": null,
+        "PublishDate": "2026-01-09T16:40:29",
+        "Title": "Monthly Report of Securities Holders Registration"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Monthly Report of Securities Holders Registration",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202601/614c9dd37c_2739bb70f6.pdf",
+      "v6_record_day": "2026-01-09"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "ICBP",
+      "language": "en",
+      "matched_alias": "ICBP",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2026-02-06T17:58:37+07:00",
+      "published_at_original": "2026-02-06T17:58:37",
+      "published_at_utc": "2026-02-06T10:58:37+00:00",
+      "raw": {
+        "AnnouncementNo": "012/ICBP/CS/II/26",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202602/2247f666a8_98a7b92079.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20260203_ICBP_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_32023666.pdf",
+            "PDFFilename": "2247f666a8_98a7b92079.pdf"
+          }
+        ],
+        "Code": "ICBP                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20260206175837-012/ICBP/CS/II/26_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-32023666-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "{\"JMSXGroupID\":\"f-32023666-0\",\"PDFFilename\":\"2247f666a8_98a7b92079.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202602/2247f666a8_98a7b92079.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20260203_ICBP_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_32023666.pdf\"}",
+        "Perihal": null,
+        "PublishDate": "2026-02-06T17:58:37",
+        "Title": "Monthly Report of Securities Holders Registration"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Monthly Report of Securities Holders Registration",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202602/2247f666a8_98a7b92079.pdf",
+      "v6_record_day": "2026-02-06"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "ICBP",
+      "language": "en",
+      "matched_alias": "ICBP",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2026-02-06T17:56:21+07:00",
+      "published_at_original": "2026-02-06T17:56:21",
+      "published_at_utc": "2026-02-06T10:56:21+00:00",
+      "raw": {
+        "AnnouncementNo": "011/ICBP/CS/II/26",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202602/ac6732ce22_623d53d723.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20260206_ICBP_Tanggapan atas Permintaan Penjelasan Bursa_32025173.pdf",
+            "PDFFilename": "ac6732ce22_623d53d723.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202602/a4bf0c4334_cfb55c952f.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20260206_ICBP_Tanggapan atas Permintaan Penjelasan Bursa_32025173_lamp1.pdf",
+            "PDFFilename": "a4bf0c4334_cfb55c952f.pdf"
+          }
+        ],
+        "Code": "ICBP                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20260206175621-011/ICBP/CS/II/26_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-32025173-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-32025173-0\",\"PDFFilename\":\"a4bf0c4334_cfb55c952f.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202602/a4bf0c4334_cfb55c952f.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20260206_ICBP_Tanggapan atas Permintaan Penjelasan Bursa_32025173_lamp1.pdf\"},{\"JMSXGroupID\":\"f-32025173-0\",\"PDFFilename\":\"ac6732ce22_623d53d723.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202602/ac6732ce22_623d53d723.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20260206_ICBP_Tanggapan atas Permintaan Penjelasan Bursa_32025173.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2026-02-06T17:56:21",
+        "Title": "Explanation on Request for Explanation of the Exchange"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Explanation on Request for Explanation of the Exchange",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202602/ac6732ce22_623d53d723.pdf",
+      "v6_record_day": "2026-02-06"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "ICBP",
+      "language": "en",
+      "matched_alias": "ICBP",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2026-03-10T17:37:01+07:00",
+      "published_at_original": "2026-03-10T17:37:01",
+      "published_at_utc": "2026-03-10T10:37:01+00:00",
+      "raw": {
+        "AnnouncementNo": "013/ICBP/CS/III/26",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202603/9b6b3f67d8_458dfe205e.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20260309_ICBP_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_32052515.pdf",
+            "PDFFilename": "9b6b3f67d8_458dfe205e.pdf"
+          }
+        ],
+        "Code": "ICBP                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20260310173701-013/ICBP/CS/III/26_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-32052515-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "{\"JMSXGroupID\":\"f-32052515-0\",\"PDFFilename\":\"9b6b3f67d8_458dfe205e.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202603/9b6b3f67d8_458dfe205e.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20260309_ICBP_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_32052515.pdf\"}",
+        "Perihal": null,
+        "PublishDate": "2026-03-10T17:37:01",
+        "Title": "Monthly Report of Securities Holders Registration"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Monthly Report of Securities Holders Registration",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202603/9b6b3f67d8_458dfe205e.pdf",
+      "v6_record_day": "2026-03-10"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "ICBP",
+      "language": "en",
+      "matched_alias": "ICBP",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2026-03-30T20:26:47+07:00",
+      "published_at_original": "2026-03-30T20:26:47",
+      "published_at_utc": "2026-03-30T13:26:47+00:00",
+      "raw": {
+        "AnnouncementNo": "015/ICBP/CS/III/26",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202603/02b98871bb_8bb7be4835.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20260330_ICBP_Public Expose_32056047_lamp1.pdf",
+            "PDFFilename": "02b98871bb_8bb7be4835.pdf"
+          }
+        ],
+        "Code": "ICBP                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20260330202647-015/ICBP/CS/III/26_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-32056047-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "{\"JMSXGroupID\":\"f-32056047-0\",\"PDFFilename\":\"02b98871bb_8bb7be4835.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202603/02b98871bb_8bb7be4835.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20260330_ICBP_Public Expose_32056047_lamp1.pdf\"}",
+        "Perihal": null,
+        "PublishDate": "2026-03-30T20:26:47",
+        "Title": "Submission of Information on Fulfillment of Public Expose Obligations - Annual"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Submission of Information on Fulfillment of Public Expose Obligations - Annual",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202603/02b98871bb_8bb7be4835.pdf",
+      "v6_record_day": "2026-03-30"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "ICBP",
+      "language": "en",
+      "matched_alias": "ICBP",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2026-03-30T19:03:12+07:00",
+      "published_at_original": "2026-03-30T19:03:12",
+      "published_at_utc": "2026-03-30T12:03:12+00:00",
+      "raw": {
+        "AnnouncementNo": "014/ICBP/CS/III/26",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202603/67c64e56db_fe11a4c82a.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20260327_ICBP_Laporan Informasi dan Fakta Material_32055531_lamp1.pdf",
+            "PDFFilename": "67c64e56db_fe11a4c82a.pdf"
+          }
+        ],
+        "Code": "ICBP                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20260330190312-014/ICBP/CS/III/26_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-32055531-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "{\"JMSXGroupID\":\"f-32055531-0\",\"PDFFilename\":\"67c64e56db_fe11a4c82a.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202603/67c64e56db_fe11a4c82a.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20260327_ICBP_Laporan Informasi dan Fakta Material_32055531_lamp1.pdf\"}",
+        "Perihal": null,
+        "PublishDate": "2026-03-30T19:03:12",
+        "Title": "Submission of Financial Performance Press Release of PT Indofood CBP Sukses Makmur Tbk For The Year Ended On 31 December 2025"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Submission of Financial Performance Press Release of PT Indofood CBP Sukses Makmur Tbk For The Year Ended On 31 December 2025",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202603/67c64e56db_fe11a4c82a.pdf",
+      "v6_record_day": "2026-03-30"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "ICBP",
+      "language": "en",
+      "matched_alias": "ICBP",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2026-04-10T16:49:09+07:00",
+      "published_at_original": "2026-04-10T16:49:09",
+      "published_at_utc": "2026-04-10T09:49:09+00:00",
+      "raw": {
+        "AnnouncementNo": "016/ICBP/CS/IV/26",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202604/2c960e4562_9035530992.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20260406_ICBP_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_32067932.pdf",
+            "PDFFilename": "2c960e4562_9035530992.pdf"
+          }
+        ],
+        "Code": "ICBP                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20260410164909-016/ICBP/CS/IV/26_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-32067932-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "{\"JMSXGroupID\":\"f-32067932-0\",\"PDFFilename\":\"2c960e4562_9035530992.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202604/2c960e4562_9035530992.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20260406_ICBP_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_32067932.pdf\"}",
+        "Perihal": null,
+        "PublishDate": "2026-04-10T16:49:09",
+        "Title": "Monthly Report of Securities Holders Registration"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Monthly Report of Securities Holders Registration",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202604/2c960e4562_9035530992.pdf",
+      "v6_record_day": "2026-04-10"
+    },
+    {
+      "category": "(Form Koreksi)",
+      "issuer_id": "ICBP",
+      "language": "en",
+      "matched_alias": "ICBP",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2026-04-24T19:24:00+07:00",
+      "published_at_original": "2026-04-24T19:24:00",
+      "published_at_utc": "2026-04-24T12:24:00+00:00",
+      "raw": {
+        "AnnouncementNo": "017/ICBP/CS/IV/26",
+        "AnnouncementType": "(Form Koreksi)",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202604/b6a12c763d_a8fb4ad532.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20260424_ICBP_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_32073684.pdf",
+            "PDFFilename": "b6a12c763d_a8fb4ad532.pdf"
+          }
+        ],
+        "Code": "ICBP                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20260424192400-017/ICBP/CS/IV/26_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-32073684-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "{\"JMSXGroupID\":\"f-32073684-0\",\"PDFFilename\":\"b6a12c763d_a8fb4ad532.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202604/b6a12c763d_a8fb4ad532.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20260424_ICBP_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_32073684.pdf\"}",
+        "Perihal": null,
+        "PublishDate": "2026-04-24T19:24:00",
+        "Title": "Monthly Report of Securities Holders Registration (CORRECTION)"
+      },
+      "timestamp_precision": "MINUTE",
+      "title": "Monthly Report of Securities Holders Registration (CORRECTION)",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202604/b6a12c763d_a8fb4ad532.pdf",
+      "v6_record_day": "2026-04-24"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "ICBP",
+      "language": "en",
+      "matched_alias": "ICBP",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2026-04-30T17:47:00+07:00",
+      "published_at_original": "2026-04-30T17:47:00",
+      "published_at_utc": "2026-04-30T10:47:00+00:00",
+      "raw": {
+        "AnnouncementNo": "018/ICBP/CS/IV/26",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202604/46ed83fbb1_4b48c8ba37.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20260423_ICBP_Laporan Informasi dan Fakta Material_32072950.pdf",
+            "PDFFilename": "46ed83fbb1_4b48c8ba37.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202604/7e91c87c17_c3089d1ced.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20260423_ICBP_Laporan Informasi dan Fakta Material_32072950_lamp1.pdf",
+            "PDFFilename": "7e91c87c17_c3089d1ced.pdf"
+          }
+        ],
+        "Code": "ICBP                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20260430174700-018/ICBP/CS/IV/26_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-32072950-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-32072950-0\",\"PDFFilename\":\"7e91c87c17_c3089d1ced.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202604/7e91c87c17_c3089d1ced.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20260423_ICBP_Laporan Informasi dan Fakta Material_32072950_lamp1.pdf\"},{\"JMSXGroupID\":\"f-32072950-0\",\"PDFFilename\":\"46ed83fbb1_4b48c8ba37.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202604/46ed83fbb1_4b48c8ba37.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20260423_ICBP_Laporan Informasi dan Fakta Material_32072950.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2026-04-30T17:47:00",
+        "Title": "Submission of the Financial Performance Press Release of PT Indofood CBP Sukses Makmur Tbk for The Period Ended on 31 March 2026"
+      },
+      "timestamp_precision": "MINUTE",
+      "title": "Submission of the Financial Performance Press Release of PT Indofood CBP Sukses Makmur Tbk for The Period Ended on 31 March 2026",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202604/46ed83fbb1_4b48c8ba37.pdf",
+      "v6_record_day": "2026-04-30"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "ICBP",
+      "language": "en",
+      "matched_alias": "ICBP",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2026-04-30T17:58:48+07:00",
+      "published_at_original": "2026-04-30T17:58:48",
+      "published_at_utc": "2026-04-30T10:58:48+00:00",
+      "raw": {
+        "AnnouncementNo": "019/ICBP/CS/IV/26",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202604/7a53d33da4_18223a82c3.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "ESG2025-ICBP.pdf",
+            "PDFFilename": "7a53d33da4_18223a82c3.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202604/4b5f4a051f_7beec412ea.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "AnnualReport2025-ICBP-att1.pdf",
+            "PDFFilename": "4b5f4a051f_7beec412ea.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202604/71f58090a0_404e607e0c.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "AnnualReport2025-ICBP-att2.pdf",
+            "PDFFilename": "71f58090a0_404e607e0c.pdf"
+          }
+        ],
+        "Code": "ICBP                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20260430175848-019/ICBP/CS/IV/26_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-32071744-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-32071744-0\",\"PDFFilename\":\"4b5f4a051f_7beec412ea.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202604/4b5f4a051f_7beec412ea.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"AnnualReport2025-ICBP-att1.pdf\"},{\"JMSXGroupID\":\"f-32071744-0\",\"PDFFilename\":\"71f58090a0_404e607e0c.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202604/71f58090a0_404e607e0c.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"AnnualReport2025-ICBP-att2.pdf\"},{\"JMSXGroupID\":\"f-32071744-0\",\"PDFFilename\":\"7a53d33da4_18223a82c3.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202604/7a53d33da4_18223a82c3.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"ESG2025-ICBP.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2026-04-30T17:58:48",
+        "Title": "Submission of Annual And Sustainability Report"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Submission of Annual And Sustainability Report",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202604/7a53d33da4_18223a82c3.pdf",
+      "v6_record_day": "2026-04-30"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "ICBP",
+      "language": "en",
+      "matched_alias": "ICBP",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2026-05-11T17:39:36+07:00",
+      "published_at_original": "2026-05-11T17:39:36",
+      "published_at_utc": "2026-05-11T10:39:36+00:00",
+      "raw": {
+        "AnnouncementNo": "021/ICBP/CS/V/26",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202605/e063642d53_4325a7f5ca.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20260506_ICBP_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_32078037.pdf",
+            "PDFFilename": "e063642d53_4325a7f5ca.pdf"
+          }
+        ],
+        "Code": "ICBP                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20260511173936-021/ICBP/CS/V/26_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-32078037-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "{\"JMSXGroupID\":\"f-32078037-0\",\"PDFFilename\":\"e063642d53_4325a7f5ca.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202605/e063642d53_4325a7f5ca.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20260506_ICBP_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_32078037.pdf\"}",
+        "Perihal": null,
+        "PublishDate": "2026-05-11T17:39:36",
+        "Title": "Monthly Report of Securities Holders Registration"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Monthly Report of Securities Holders Registration",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202605/e063642d53_4325a7f5ca.pdf",
+      "v6_record_day": "2026-05-11"
+    },
+    {
+      "category": "LISTED_COMPANY_ANNOUNCEMENT",
+      "issuer_id": "ICBP",
+      "language": "en",
+      "matched_alias": "ICBP",
+      "provider": "IDX_DISCLOSURE_PROVIDER",
+      "provider_tier": "TIER_1",
+      "published_at_exchange_local": "2026-05-20T16:32:04+07:00",
+      "published_at_original": "2026-05-20T16:32:04",
+      "published_at_utc": "2026-05-20T09:32:04+00:00",
+      "raw": {
+        "AnnouncementNo": "023/ICBP/CS/V/26",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202605/d7991818ec_99ad02ce8e.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20260519_ICBP_Pengumuman RUPS_32092297.pdf",
+            "PDFFilename": "d7991818ec_99ad02ce8e.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202605/5c5be94a5e_fb2eeb66fe.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20260519_ICBP_Pengumuman RUPS_32092297_lamp1.pdf",
+            "PDFFilename": "5c5be94a5e_fb2eeb66fe.pdf"
+          }
+        ],
+        "Code": "ICBP                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20260520163204-023/ICBP/CS/V/26_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-32092297-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-32092297-0\",\"PDFFilename\":\"5c5be94a5e_fb2eeb66fe.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202605/5c5be94a5e_fb2eeb66fe.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20260519_ICBP_Pengumuman RUPS_32092297_lamp1.pdf\"},{\"JMSXGroupID\":\"f-32092297-0\",\"PDFFilename\":\"d7991818ec_99ad02ce8e.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202605/d7991818ec_99ad02ce8e.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20260519_ICBP_Pengumuman RUPS_32092297.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2026-05-20T16:32:04",
+        "Title": "Announcement of Planning of Annual General Meeting of Shareholders"
+      },
+      "timestamp_precision": "SECOND",
+      "title": "Announcement of Planning of Annual General Meeting of Shareholders",
+      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202605/d7991818ec_99ad02ce8e.pdf",
+      "v6_record_day": "2026-05-20"
+    }
+  ],
+  "request_count": 1,
+  "retrieved_at_utc": "2026-08-24T04:26:52.713643+00:00",
+  "retry_count": 0,
+  "schema": "ASEAN_EVENT_RECOVERY_V6_OFFICIAL_RAW_1.0",
+  "security_id": "SEC-9b9990b9552f6eda3fa8ce04",
+  "status_reason": "IDX_PUBLIC_WINDOW_ROWS_OBSERVED",
+  "superseded_attempt": {
+    "acquisition_status": "PROVIDER_UNAVAILABLE",
+    "bytes": 1136,
+    "retrieved_at_utc": "2026-08-24T04:24:04.129821+00:00",
+    "sha256": "27447e6c5cc6288d727fcabb6f509fe8ba1112ef5a7e02ae6fdaab1cc8437e6f",
+    "status_reason": "HTTP_503"
+  },
+  "ticker": "ICBP"
+}

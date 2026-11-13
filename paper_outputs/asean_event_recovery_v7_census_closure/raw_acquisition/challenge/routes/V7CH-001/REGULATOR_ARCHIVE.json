@@ -1,0 +1,80 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:44:50.147815+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-001",
+  "final_url": "https://www.bing.com/search?format=rss&q=site%3Aojk.go.id+%22Jasa+Marga+%28Persero%29+Tbk.%22+OR+%22JSMR%22+2024",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "site:ojk.go.id \"Jasa Marga (Persero) Tbk.\" OR \"JSMR\" 2024",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-001/REGULATOR_ARCHIVE.xml",
+  "response_bytes": 7414,
+  "response_sha256": "fb801444c8a04c24ce58b5d91c5ce21853881fcedf374c75a7bfcd60c2c6edee",
+  "result_count": 10,
+  "results": [
+    {
+      "description": "Bom dia, n\u00e3o sei como proceder para instalar o whatsweb, Minha programa\u00e7\u00e3o entra em colapso. Dentro do que eu tenho de apps e padr\u00e3o (googlechrome) gostaria de continuar dentro destes programas. Li em um dos coment\u00e1rios neste forum de sugest\u00f5es que o app redireciona e muda tudo, Como assim??? N\u00e3o me devolva a pergunta. N\u00e3o quero modificar nada, meu antivirus \u00e9 o avast, tudo que fa\u00e7o \u00e9 pelo google. S\u00f3 quero que me ajude em colocar ordem nesses apps. Sei que sabem...",
+      "published_at": "Th 6, 21 thg 8 2026 00:21:00 GMT",
+      "title": "Whatsweb [R\u00e9solu] - F\u00f3rum Softwares e aplicativos - CCM",
+      "url": "https://br.ccm.net/forum/affich-456308-whatsweb"
+    },
+    {
+      "description": "H\u00e1 casos em que \u00e9 imposs\u00edvel baixar ou enviar um arquivo de m\u00eddia por WhatsApp. Algumas dicas ajudam a resolver esse problema. Geralmente, o WhatsApp funciona muito bem mas, \u00e0s vezes, podem surgir alguns probleminhas como, por exemplo, alguns usu\u00e1rios t\u00eam dificuldade para baixar ou enviar um ...",
+      "published_at": "Th 6, 31 thg 7 2020 14:08:00 GMT",
+      "title": "Imposs\u00edvel abrir ou enviar arquivo de m\u00eddia no WhatsApp - CCM",
+      "url": "https://br.ccm.net/faq/23123-impossivel-abrir-ou-enviar-arquivo-de-multimidia-no-whatsapp"
+    },
+    {
+      "description": "Problema com o roteador Perguntou 8 anos atr\u00e1s Estou tendo este problema de vez em quando aqui em casa, o t\u00e9cnico veio e resolveu mas n\u00e3o disse como, e eu gostaria de saber como resolver: H\u00e1 um modem na sala aqui de casa mas o sinal n\u00e3o \u00e9 muito grande e n\u00e3o vai para meu quarto, ent\u00e3o no meu quarto h\u00e1 um cabo conectado no modem que se conecta a um D-LINK, mas esses dias o sinal do D-LINK est\u00e1 apenas dizendo que est\u00e1 conectado mas sem internet, e quando eu mexo nos cabos tanto na ...",
+      "published_at": "Th 4, 10 thg 9 2025 12:04:00 GMT",
+      "title": "Problema com o roteador - F\u00f3rum TechTudo",
+      "url": "https://forum.techtudo.com.br/perguntas/252145/problema-com-o-roteador"
+    },
+    {
+      "description": "Vou trocar de n\u00famero, usando o chip de outra operadora por 1 semana, num iPhone 6S onde uso Whatsapp. Meu whatsapp continuar\u00e1 operativo com o nr antigo?",
+      "published_at": "Th 6, 26 thg 9 2025 10:54:00 GMT",
+      "title": "Whatsapp , tenho que mudar o n\u00famero para continuar a usar, ou n\u00e3o \u00e9 ...",
+      "url": "https://forum.techtudo.com.br/perguntas/236901/whatsapp-tenho-que-mudar-o-numero-para-continuar-a-usar-ou-nao-e-necessario"
+    },
+    {
+      "description": "Microsoft Teams for Mac does not support baseline functionality. That is, to receive a message in real time. Currently, I will get messages delayed by as much as 20 minutes, they'll all come in the right order apparently, just very late. Sometimes I'll\u2026",
+      "published_at": "CN, 01 thg 3 2026 22:23:00 GMT",
+      "title": "Microsoft Teams for Mac is completely useless - messages are delayed 20 ...",
+      "url": "https://answers.microsoft.com/en-us/msteams/forum/all/microsoft-teams-for-mac-is-completely-useless/227b7dbb-db49-463a-899d-1c6d90886f13"
+    },
+    {
+      "description": "Microsoft Community",
+      "published_at": "CN, 23 thg 8 2026 11:39:00 GMT",
+      "title": "Microsoft Community",
+      "url": "https://www.answers.microsoft.com/zh-hans/windows/forum/all/\u00c3\u0192\u00c6\u2019\u00c3\u2020\u00e2\u20ac\u2122\u00c3\u0192\u00e2\u20ac\u0161\u00c3\u201a\u00c2\u00a5\u00c3\u0192\u00c6\u2019\u00c3\u00a2\u00e2\u201a\u00ac\u00c5\u00a1\u00c3\u0192\u00e2\u20ac\u0161\u00c3\u201a\u00c2\u00a6\u00c3\u0192\u00c6\u2019\u00c3\u201a\u00c2\u00a2\u00c3\u0192\u00c2\u00a2\u00c3\u00a2\u00e2\u201a\u00ac\u00c5\u00a1\u00c3\u201a\u00c2\u00ac\u00c3\u0192\u00e2\u20ac\u00a6\u00c3\u201a\u00c2\u00a1\u00c3\u0192\u00c6\u2019\u00c3\u2020\u00e2\u20ac\u2122\u00c3\u0192\u00e2\u20ac\u0161\u00c3\u201a\u00c2\u00a4\u00c3\u0192\u00c6\u2019\u00c3\u00a2\u00e2\u201a\u00ac\u00c5\u00a1\u00c3\u0192\u00e2\u20ac\u0161\u00c3\u201a\u00c2\u00bd\u00c3\u0192\u00c6\u2019\u00c3\u201a\u00c2\u00a2\u00c3\u0192\u00c2\u00a2\u00c3\u00a2\u00e2\u201a\u00ac\u00c5\u00a1\u00c3\u201a\u00c2\u00ac\u00c3\u0192\u00e2\u20ac\u0161\u00c3\u201a\u00c2\u00a2\u00c3\u0192\u00c6\u2019\u00c3\u2020\u00e2\u20ac\u2122\u00c3\u0192\u00e2\u20ac\u0161\u00c3\u201a\u00c2\u00a4\u00c3\u0192\u00c6\u2019\u00c3\u00a2\u00e2\u201a\u00ac\u00c5\u00a1\u00c3\u0192\u00e2\u20ac\u0161\u00c3\u201a\u00c2\u00bb\u00c3\u0192\u00c6\u2019\u00c3\u00a2\u00e2\u201a\u00ac\u00c2\u00a6\u00c3\u0192\u00e2\u20ac\u0161\u00c3\u201a\u00c2\u00bdwin8\u00c3\u0192\u00c6\u2019\u00c3\u2020\u00e2\u20ac\u2122\u00c3\u0192\u00e2\u20ac\u0161\u00c3\u201a\u00c2\u00a6\u00c3\u0192\u00c6\u2019\u00c3\u201a\u00c2\u00a2\u00c3\u0192\u00c2\u00a2\u00c3\u00a2\u00e2\u201a\u00ac\u00c5\u00a1\u00c3\u201a\u00c2\u00ac\u00c3\u0192\u00e2\u20ac\u0161\u00c3\u201a\u00c2\u00ba\u00c3\u0192\u00c6\u2019\u00c3\u00a2\u00e2\u201a\u00ac\u00c5\u00a1\u00c3\u0192\u00e2\u20ac\u0161\u00c3\u201a\u00c2\u00b4\u00c3\u0192\u00c6\u2019\u00c3\u2020\u00e2\u20ac\u2122\u00c3\u0192\u00e2\u20ac\u0161\u00c3\u201a\u00c2\u00a6\u00c3\u0192\u00c6\u2019\u00c3\u201a\u00c2\u00a2\u00c3\u0192\u00c2\u00a2\u00c3\u00a2\u00e2\u201a\u00ac\u00c5\u00a1\u00c3\u201a\u00c2\u00ac\u00c3\u0192\u00c2\u00a2\u00c3\u00a2\u00e2\u20ac\u0161\u00c2\u00ac\u00c3\u2026\u00e2\u20ac\u0153\u00c3\u0192\u00c6\u2019\u00c3\u00a2\u00e2\u201a\u00ac\u00c5\u00a1\u00c3\u0192\u00e2\u20ac\u0161\u00c3\u201a\u00c2\u00b0/d8c51abf-b863-4da3-9596-797deace59f7"
+    },
+    {
+      "description": "Para saber como habilitar e utilizar o WhatsWeb no seu PC, veja Como instalar e usar o WhatsApp Web. WhatsApp Business O WhatsApp Business \u00e9 a vers\u00e3o para empresas do aplicativo. Com ele, \u00e9 poss\u00edvel ter uma conta comercial na rede social.",
+      "published_at": "Th 2, 25 thg 1 2021 04:17:00 GMT",
+      "title": "O que \u00e9 o WhatsApp? Saiba tudo sobre o aplicativo - CCM",
+      "url": "https://br.ccm.net/faq/15037-whatsapp-o-que-e-isso"
+    },
+    {
+      "description": "Ol\u00e1 Queria saber se \u00e9 poss\u00edvel acessar o WhatsApp Web somente com o n\u00famero do celular. Precisa instalar algum aplicativo? Existe algum site espec\u00edfico?",
+      "published_at": "Th 3, 21 thg 5 2019 23:57:00 GMT",
+      "title": "Como entrar no WhatsApp Web somente com o n\u00famero?",
+      "url": "https://br.ccm.net/forum/affich-444495-como-entrar-no-whatsapp-web-somente-com-o-numero"
+    },
+    {
+      "description": "O Google Chrome 64 bits da Google, &eacute; um navegador baseado no projeto do Google chamado Chromium. O objetivo dele era oferecer aos internautas um navegador mais r&aacute;pido e que apresentasse inova&ccedil;&otilde;es em rela&ccedil;&atilde;o ao Firefox e o Internet Explorer. Assim,...",
+      "published_at": "Th 4, 26 thg 5 2021 03:48:00 GMT",
+      "title": "Baixar a \u00faltima vers\u00e3o do Google Chrome gr\u00e1tis em Portugu\u00eas ... - CCM",
+      "url": "https://br.ccm.net/download/baixaki-1675-google-chrome"
+    },
+    {
+      "description": "Usar o WhatsApp no PC &eacute; um jeito f&aacute;cil de responder suas mensagens enquanto trabalha sem precisar pegar o celular. Saiba nesse artigo como baixar e ativar o software do aplicativo de mensagens no seu computador. Uma das formas de aproveitar o...",
+      "published_at": "Th 3, 28 thg 7 2020 14:40:00 GMT",
+      "title": "Como instalar e usar o WhatsApp no seu computador - CCM",
+      "url": "https://br.ccm.net/faq/29184-como-instalar-e-usar-o-whatsapp-web-no-seu-computador"
+    }
+  ],
+  "route": "REGULATOR_ARCHIVE",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

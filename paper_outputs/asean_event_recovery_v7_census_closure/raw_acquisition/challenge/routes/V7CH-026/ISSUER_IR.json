@@ -1,0 +1,80 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:44:59.476030+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-026",
+  "final_url": "https://www.bing.com/search?format=rss&q=%22%22+%224677%22+2021+investor+relations+announcement",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "\"\" \"4677\" 2021 investor relations announcement",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-026/ISSUER_IR.xml",
+  "response_bytes": 5335,
+  "response_sha256": "51ab236cb85da8febfa2c7b50b46a441de0d755d524293f74497f0608e8a8f69",
+  "result_count": 10,
+  "results": [
+    {
+      "description": "Simply peel and slice the apples, toss them in sugar and spice, add them to a baking pan and top with a buttery, sweet streusel topping. Once baked, this apple crisp is bubbly and warm and begs for a scoop of ice cream.",
+      "published_at": "Th 5, 13 thg 8 2020 23:03:00 GMT",
+      "title": "Easy Apple Crisp Recipe - Taste of Home",
+      "url": "https://www.tasteofhome.com/recipes/easy-apple-crisp/"
+    },
+    {
+      "description": "This recipe for apple crisp is easy to make with fresh, crisp apples and a buttery cinnamon streusel; bake until golden for a quick and simple dessert.",
+      "published_at": "CN, 23 thg 8 2026 12:00:00 GMT",
+      "title": "Perfect and Easy Apple Crisp Recipe",
+      "url": "https://www.allrecipes.com/recipe/229274/apple-crisp-perfect-and-easy/"
+    },
+    {
+      "description": "Bake sliced apples topped with streusel, and you've got a winning apple crisp in a matter of minutes! You only need sliced apples, oats, brown sugar, and butter for this fast apple dessert. Assembly is as simple as tossing apples with lemon and vanilla, then topping with a crumb mixture.",
+      "published_at": "CN, 23 thg 8 2026 04:36:00 GMT",
+      "title": "Easy Apple Crisp Recipe - Simply Recipes",
+      "url": "https://www.simplyrecipes.com/recipes/apple_crisp/"
+    },
+    {
+      "description": "This easy apple crisp bakes in the oven until golden brown and bubbly for a simple, fragrant, and deliciously sweet and crunchy fall dessert.",
+      "published_at": "CN, 23 thg 8 2026 11:31:00 GMT",
+      "title": "Easy Apple Crisp with Oat Topping Recipe",
+      "url": "https://www.allrecipes.com/recipe/229088/apple-crisp-with-oat-topping/"
+    },
+    {
+      "description": "Our apple crisp recipe is a classic fall dessert that\u2019s easy enough to make for casual family suppers or fall entertaining\u2014whether it\u2019s brunch, a potluck or the big Thanksgiving spread.",
+      "published_at": "CN, 23 thg 8 2026 04:58:00 GMT",
+      "title": "Apple Crisp Recipe - Betty Crocker",
+      "url": "https://www.bettycrocker.com/recipes/apple-crisp/3715a45c-3c00-430c-bbe2-9865f9013238"
+    },
+    {
+      "description": "This Homemade Apple Crisp Recipe is a simple dessert made with crisp tart apples mixed with sugar and cinnamon and sprinkled with a crunchy sweet oatmeal crumb topping.",
+      "published_at": "CN, 23 thg 8 2026 12:00:00 GMT",
+      "title": "Mom's Easy Apple Crisp Recipe - Small Town Woman",
+      "url": "https://www.smalltownwoman.com/easy-apple-crisp-recipe/"
+    },
+    {
+      "description": "For a quick and cozy fall dessert, try this easy no-fuss Apple Crisp recipe made with juicy apples, cinnamon and an streusel oat topping!",
+      "published_at": "Th 6, 21 thg 8 2026 12:10:00 GMT",
+      "title": "Easy Apple Crisp Recipe - FeelGoodFoodie",
+      "url": "https://feelgoodfoodie.net/recipe/easy-apple-crisp/"
+    },
+    {
+      "description": "Apple Crisp is a baked dessert made with sliced apples tossed in sugar and cinnamon, then topped with a crumbly mixture of oats, butter, and brown sugar. As it bakes, the apples become soft and caramelized while the topping turns golden and crunchy.",
+      "published_at": "Th 6, 21 thg 8 2026 22:25:00 GMT",
+      "title": "Easy Apple Crisp Recipe - Gordon Ramsay Eats",
+      "url": "https://gordonramsayeats.com/apple-crisp/"
+    },
+    {
+      "description": "This easy apple crisp recipe is a classic dessert made with cinnamon apples and crunchy oat topping. Serve with a scoop of vanilla ice cream!",
+      "published_at": "Th 6, 21 thg 8 2026 12:02:00 GMT",
+      "title": "Easy Apple Crisp Recipe | Life Love & Sugar",
+      "url": "https://www.lifeloveandsugar.com/easy-apple-crisp/"
+    },
+    {
+      "description": "Easy Old Fashioned Apple Crisp with golden oats, warm spices, and tender apples. Simple ingredients create this beloved American dessert in 50 minutes.",
+      "published_at": "Th 5, 20 thg 8 2026 14:05:00 GMT",
+      "title": "Easy Old Fashioned Apple Crisp Recipe - Tasty At Home",
+      "url": "https://www.tastyathome.com/old-fashioned-apple-crisp/"
+    }
+  ],
+  "route": "ISSUER_IR",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

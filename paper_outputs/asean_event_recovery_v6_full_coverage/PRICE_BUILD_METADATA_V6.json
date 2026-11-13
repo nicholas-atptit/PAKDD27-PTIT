@@ -1,0 +1,20 @@
+{
+  "coverage_class": "NEAR_FULL",
+  "frozen_at_utc": "2026-08-24T00:00:00+00:00",
+  "full_four_market_price_scope_ready": "PASS_WITH_WARNINGS",
+  "inputs": {
+    "kbs_manifest_sha256": "c21c23a8fc0c3c68bddf8c0c0639a0bac015f7e606d48919f3d2e479b44a2e4a",
+    "yahoo_manifest_sha256": "dd227918fb22c3c15bd903014e1944695ca1bee6412457cfaad73e398d040940"
+  },
+  "large_jump_rows": 121,
+  "panel_rows": 296741,
+  "pit_securities": 248,
+  "safe_by_market": {
+    "Indonesia": 57,
+    "Malaysia": 42,
+    "Thailand": 71,
+    "Vietnam": 56
+  },
+  "safe_securities": 226,
+  "schema": "ASEAN_EVENT_RECOVERY_V6_PRICE_BUILD_1.0"
+}

@@ -1,0 +1,15 @@
+schema: P2_A32_TEXT_QUALITY_POLICY_1.0
+pre_outcome: true
+minimum_meaningful_characters: 40
+minimum_alphabetic_share: 0.15
+maximum_replacement_character_rate: 0.02
+maximum_control_character_rate: 0.01
+maximum_repeated_character_run: 30
+statuses:
+- TEXT_USABLE
+- TEXT_PARTIAL_WARNING
+- TEXT_UNUSABLE
+- TEXT_NOT_AVAILABLE
+semantic_outcome_used_for_quality: false
+maximum_pdf_bytes_for_embedded_text_parser: 0
+resource_bound_status: PARSER_RESOURCE_BOUND_EXCEEDED

@@ -1,0 +1,645 @@
+{
+  "access_control_bypass_used": false,
+  "acquisition_method": "OFFICIAL_IDX_CANONICAL_MIRROR_EXACT_GAP_QUERY",
+  "archive_pages_inspected": 1,
+  "attempt_timestamp": "2026-08-24T05:29:48.241612+00:00",
+  "closure_evidence": "NONTERMINAL_EXACT_GAP_ATTEMPT;NO_COMPLETE_ENUMERATION_EVIDENCE",
+  "date_range_observed_end": "2023-08-24",
+  "date_range_observed_start": "2023-01-01",
+  "final_url": "https://block.idx.id/primary/NewsAnnouncement/GetAllAnnouncement?keywords=GOTO&pageNumber=1&pageSize=1000&dateFrom=20230101&dateTo=20230824&lang=en",
+  "http_access_result": "HTTP_200",
+  "http_status": 200,
+  "market": "Indonesia",
+  "notes": "Old-window IDX response cannot establish full archive enumeration.",
+  "ontology_filter_applied": false,
+  "primary_status_after": "PARTIAL",
+  "primary_status_before": "PARTIAL",
+  "provider_declared_total": 17,
+  "records_retrieved": 17,
+  "request_error": "",
+  "request_params": {
+    "dateFrom": "20230101",
+    "dateTo": "20230824",
+    "keywords": "GOTO",
+    "lang": "en",
+    "pageNumber": 1,
+    "pageSize": 1000
+  },
+  "request_url": "https://block.idx.id/primary/NewsAnnouncement/GetAllAnnouncement",
+  "response_bytes": 32783,
+  "response_headers": {
+    "Age": "0",
+    "CF-RAY": "a2fff6284e5e5de7-HKG",
+    "Cache-Control": "public, max-age=300",
+    "Connection": "keep-alive",
+    "Content-Encoding": "gzip",
+    "Content-Type": "application/json; charset=utf-8",
+    "Date": "Mon, 24 Aug 2026 05:29:50 GMT",
+    "Expires": "-1",
+    "Permissions-Policy": "geolocation=(), camera=(), microphone=()",
+    "Referrer-Policy": "strict-origin-when-cross-origin",
+    "Server": "cloudflare",
+    "Set-Cookie": "EGRUM_BTM=1398b843-84b3-407f-850c-32228fb0c6e8#~#1.B.11||0; path=/; secure, __cf_bm=c9K0iNVT08W0RNM3I4KrJl42Yc01kBP4aRoVbMa.JhQ-1787549390.130388-1.0.1.1-FDLbZzdTcaLIf1PeZE9FWexPfuplCVgCK23BVTwojv_jPZn8shHV2RjPC1_V3ynEYEsN95nhVfgIvZSbw2bwEcrNLnhpfZrnwGZ1eTb3Vg1F2w3uRUpwyez_6aV0Ep2R; HttpOnly; SameSite=None; Secure; Path=/; Domain=idx.id; Expires=Mon, 24 Aug 2026 05:59:50 GMT",
+    "Strict-Transport-Security": "max-age=63072000; includeSubDomains; preload, max-age=31536000; includeSubDomains; preload",
+    "Transfer-Encoding": "chunked",
+    "X-Cache": "MISS",
+    "X-Cache-Hits": "0",
+    "X-Content-Type-Options": "nosniff, nosniff",
+    "X-Frame-Options": "SAMEORIGIN, SAMEORIGIN",
+    "X-Permitted-Cross-Domain-Policies": "strict-origin-when-cross-origin;",
+    "X-Served-By": "app1",
+    "X-XSS-Protection": "0",
+    "cf-cache-status": "DYNAMIC"
+  },
+  "response_json": {
+    "ItemCount": 17,
+    "Items": [
+      {
+        "AnnouncementNo": "140/GOTO/CS/JKT/VIII/2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/2a8059b970_f02432e33b.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230823_GOTO_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31383354.pdf",
+            "PDFFilename": "2a8059b970_f02432e33b.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/0c3cc6d8b9_791c1bb445.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230823_GOTO_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31383354_lamp1.pdf",
+            "PDFFilename": "0c3cc6d8b9_791c1bb445.pdf"
+          }
+        ],
+        "Code": "GOTO                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230823195702-140/GOTO/CS/JKT/VIII/2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31383354-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31383354-0\",\"PDFFilename\":\"0c3cc6d8b9_791c1bb445.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/0c3cc6d8b9_791c1bb445.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230823_GOTO_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31383354_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31383354-0\",\"PDFFilename\":\"2a8059b970_f02432e33b.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/2a8059b970_f02432e33b.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230823_GOTO_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31383354.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-08-23T19:57:02",
+        "Title": "Ownership Report or Any Changes in Ownership of Public Company Shares"
+      },
+      {
+        "AnnouncementNo": "139/GOTO/CS/JKT/VIII/2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/ec3c5d3578_6ca6453708.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230823_GOTO_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31383342.pdf",
+            "PDFFilename": "ec3c5d3578_6ca6453708.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/e434f3042c_731aa29380.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230823_GOTO_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31383342_lamp1.pdf",
+            "PDFFilename": "e434f3042c_731aa29380.pdf"
+          }
+        ],
+        "Code": "GOTO                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230823195436-139/GOTO/CS/JKT/VIII/2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31383342-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31383342-0\",\"PDFFilename\":\"e434f3042c_731aa29380.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/e434f3042c_731aa29380.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230823_GOTO_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31383342_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31383342-0\",\"PDFFilename\":\"ec3c5d3578_6ca6453708.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/ec3c5d3578_6ca6453708.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230823_GOTO_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31383342.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-08-23T19:54:36",
+        "Title": "Ownership Report or Any Changes in Ownership of Public Company Shares"
+      },
+      {
+        "AnnouncementNo": "138/GOTO/CS/JKT/VIII/2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/4c73e05f9d_a5b4d614e9.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230821_GOTO_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31382669.pdf",
+            "PDFFilename": "4c73e05f9d_a5b4d614e9.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/0faf7c354b_c601cbdad8.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230821_GOTO_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31382669_lamp1.pdf",
+            "PDFFilename": "0faf7c354b_c601cbdad8.pdf"
+          }
+        ],
+        "Code": "GOTO                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230821190555-138/GOTO/CS/JKT/VIII/2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31382669-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31382669-0\",\"PDFFilename\":\"0faf7c354b_c601cbdad8.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/0faf7c354b_c601cbdad8.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230821_GOTO_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31382669_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31382669-0\",\"PDFFilename\":\"4c73e05f9d_a5b4d614e9.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/4c73e05f9d_a5b4d614e9.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230821_GOTO_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31382669.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-08-21T19:05:55",
+        "Title": "Ownership Report or Any Changes in Ownership of Public Company Shares"
+      },
+      {
+        "AnnouncementNo": "137/GOTO/CS/JKT/VIII/2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/6cb11f1b1e_8f668fa19a.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230815_GOTO_Laporan Informasi dan Fakta Material_31371605.pdf",
+            "PDFFilename": "6cb11f1b1e_8f668fa19a.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/f7fe0828b8_0940148c67.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230815_GOTO_Laporan Informasi dan Fakta Material_31371605_lamp1.pdf",
+            "PDFFilename": "f7fe0828b8_0940148c67.pdf"
+          }
+        ],
+        "Code": "GOTO                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230815183324-137/GOTO/CS/JKT/VIII/2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31371605-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31371605-0\",\"PDFFilename\":\"f7fe0828b8_0940148c67.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/f7fe0828b8_0940148c67.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230815_GOTO_Laporan Informasi dan Fakta Material_31371605_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31371605-0\",\"PDFFilename\":\"6cb11f1b1e_8f668fa19a.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/6cb11f1b1e_8f668fa19a.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230815_GOTO_Laporan Informasi dan Fakta Material_31371605.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-08-15T18:33:24",
+        "Title": "Material Information or Facts Report Press Release - GoTo Group Closer to Profitability with Adjusted EBITDA Improving by 72% as Company Reports 2023 Second Quarter Results"
+      },
+      {
+        "AnnouncementNo": "134/GOTO/CS/JKT/VIII/2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/5e3734ba59_823f18204c.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230809_GOTO_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31359702.pdf",
+            "PDFFilename": "5e3734ba59_823f18204c.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/dfdcb0554d_013ef122be.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230809_GOTO_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31359702_lamp1.pdf",
+            "PDFFilename": "dfdcb0554d_013ef122be.pdf"
+          }
+        ],
+        "Code": "GOTO                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230809181734-134/GOTO/CS/JKT/VIII/2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31359702-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31359702-0\",\"PDFFilename\":\"dfdcb0554d_013ef122be.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/dfdcb0554d_013ef122be.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230809_GOTO_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31359702_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31359702-0\",\"PDFFilename\":\"5e3734ba59_823f18204c.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/5e3734ba59_823f18204c.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230809_GOTO_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31359702.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-08-09T18:17:34",
+        "Title": "Monthly Report of Securities Holders Registration"
+      },
+      {
+        "AnnouncementNo": "133/GOTO/CS/JKT/VIII/2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/2c967eb6c0_2d606655b2.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230803_GOTO_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31357804.pdf",
+            "PDFFilename": "2c967eb6c0_2d606655b2.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/79cb6a8dfc_6bc5f89b21.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230803_GOTO_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31357804_lamp1.pdf",
+            "PDFFilename": "79cb6a8dfc_6bc5f89b21.pdf"
+          }
+        ],
+        "Code": "GOTO                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230803181105-133/GOTO/CS/JKT/VIII/2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31357804-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31357804-0\",\"PDFFilename\":\"2c967eb6c0_2d606655b2.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/2c967eb6c0_2d606655b2.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230803_GOTO_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31357804.pdf\"},{\"JMSXGroupID\":\"f-31357804-0\",\"PDFFilename\":\"79cb6a8dfc_6bc5f89b21.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/79cb6a8dfc_6bc5f89b21.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230803_GOTO_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31357804_lamp1.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-08-03T18:11:05",
+        "Title": "Ownership Report or Any Changes in Ownership of Public Company Shares"
+      },
+      {
+        "AnnouncementNo": "130/GOTO/CS/JKT/VII/2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/dd06e12017_69d7db2ead.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230728_GOTO_Rencana Penyampaian Laporan Keuangan_31355277.pdf",
+            "PDFFilename": "dd06e12017_69d7db2ead.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/2724e8ef48_81babc2095.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230728_GOTO_Rencana Penyampaian Laporan Keuangan_31355277_lamp1.pdf",
+            "PDFFilename": "2724e8ef48_81babc2095.pdf"
+          }
+        ],
+        "Code": "GOTO                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230728163320-130/GOTO/CS/JKT/VII/2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31355277-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31355277-0\",\"PDFFilename\":\"dd06e12017_69d7db2ead.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/dd06e12017_69d7db2ead.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230728_GOTO_Rencana Penyampaian Laporan Keuangan_31355277.pdf\"},{\"JMSXGroupID\":\"f-31355277-0\",\"PDFFilename\":\"2724e8ef48_81babc2095.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/2724e8ef48_81babc2095.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230728_GOTO_Rencana Penyampaian Laporan Keuangan_31355277_lamp1.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-07-28T16:33:20",
+        "Title": "Rencana Penyampaian Laporan Keuangan Kuartal II 2023 Ditelaah secara terbatas"
+      },
+      {
+        "AnnouncementNo": "129/GOTO/CS/JKT/VII/2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/7ad61f7e49_2b84e0f8cc.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230727_GOTO_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31354957.pdf",
+            "PDFFilename": "7ad61f7e49_2b84e0f8cc.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/7760032a4c_0738219db5.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230727_GOTO_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31354957_lamp1.pdf",
+            "PDFFilename": "7760032a4c_0738219db5.pdf"
+          }
+        ],
+        "Code": "GOTO                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230727181707-129/GOTO/CS/JKT/VII/2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31354957-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31354957-0\",\"PDFFilename\":\"7ad61f7e49_2b84e0f8cc.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/7ad61f7e49_2b84e0f8cc.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230727_GOTO_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31354957.pdf\"},{\"JMSXGroupID\":\"f-31354957-0\",\"PDFFilename\":\"7760032a4c_0738219db5.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/7760032a4c_0738219db5.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230727_GOTO_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31354957_lamp1.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-07-27T18:17:07",
+        "Title": "Ownership Report or Any Changes in Ownership of Public Company Shares"
+      },
+      {
+        "AnnouncementNo": "128/GOTO/CS/JKT/VII/2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/74409c7c02_e831ae26e1.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230726_GOTO_Laporan Informasi dan Fakta Material_31354557.pdf",
+            "PDFFilename": "74409c7c02_e831ae26e1.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/b41a95f21c_6ba5906b02.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230726_GOTO_Laporan Informasi dan Fakta Material_31354557_lamp1.pdf",
+            "PDFFilename": "b41a95f21c_6ba5906b02.pdf"
+          }
+        ],
+        "Code": "GOTO                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230726171925-128/GOTO/CS/JKT/VII/2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31354557-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31354557-0\",\"PDFFilename\":\"74409c7c02_e831ae26e1.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/74409c7c02_e831ae26e1.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230726_GOTO_Laporan Informasi dan Fakta Material_31354557.pdf\"},{\"JMSXGroupID\":\"f-31354557-0\",\"PDFFilename\":\"b41a95f21c_6ba5906b02.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/b41a95f21c_6ba5906b02.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230726_GOTO_Laporan Informasi dan Fakta Material_31354557_lamp1.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-07-26T17:19:25",
+        "Title": "Material Information or Facts Report Press Release_GoTo Financial officially launches the GoPay App in Indonesia, expanding its reach to Indonesians from all levels of society"
+      },
+      {
+        "AnnouncementNo": "125/GOTO/CS/JKT/VII/2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/15b9db20d2_fa49189327.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230713_GOTO_Laporan Penggunaan Dana Hasil Penawaran Umum_31341433.pdf",
+            "PDFFilename": "15b9db20d2_fa49189327.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/6dbe3286de_ffdcc9c0c5.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230713_GOTO_Laporan Penggunaan Dana Hasil Penawaran Umum_31341433_lamp1.pdf",
+            "PDFFilename": "6dbe3286de_ffdcc9c0c5.pdf"
+          }
+        ],
+        "Code": "GOTO                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230713184239-125/GOTO/CS/JKT/VII/2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31341433-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31341433-0\",\"PDFFilename\":\"15b9db20d2_fa49189327.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/15b9db20d2_fa49189327.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230713_GOTO_Laporan Penggunaan Dana Hasil Penawaran Umum_31341433.pdf\"},{\"JMSXGroupID\":\"f-31341433-0\",\"PDFFilename\":\"6dbe3286de_ffdcc9c0c5.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/6dbe3286de_ffdcc9c0c5.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230713_GOTO_Laporan Penggunaan Dana Hasil Penawaran Umum_31341433_lamp1.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-07-13T18:42:39",
+        "Title": "Report of Use of Fund from The Public Offering"
+      },
+      {
+        "AnnouncementNo": "123/GOTO/CS/JKT/VII/2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/68477dfc1a_b3cc910323.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230707_GOTO_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31338978.pdf",
+            "PDFFilename": "68477dfc1a_b3cc910323.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/eecda1bf7a_f6bf1106fa.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230707_GOTO_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31338978_lamp1.pdf",
+            "PDFFilename": "eecda1bf7a_f6bf1106fa.pdf"
+          }
+        ],
+        "Code": "GOTO                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230707173949-123/GOTO/CS/JKT/VII/2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31338978-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31338978-0\",\"PDFFilename\":\"eecda1bf7a_f6bf1106fa.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/eecda1bf7a_f6bf1106fa.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230707_GOTO_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31338978_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31338978-0\",\"PDFFilename\":\"68477dfc1a_b3cc910323.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/68477dfc1a_b3cc910323.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230707_GOTO_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31338978.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-07-07T17:39:49",
+        "Title": "Monthly Report of Securities Holders Registration"
+      },
+      {
+        "AnnouncementNo": "122/GOTO/CS/JKT/VII/2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/b663a4504a_62691b8ac3.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230706_GOTO_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31338199.pdf",
+            "PDFFilename": "b663a4504a_62691b8ac3.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/481bd813af_7ef391be68.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230706_GOTO_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31338199_lamp1.pdf",
+            "PDFFilename": "481bd813af_7ef391be68.pdf"
+          }
+        ],
+        "Code": "GOTO                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230706174211-122/GOTO/CS/JKT/VII/2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31338199-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31338199-0\",\"PDFFilename\":\"481bd813af_7ef391be68.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/481bd813af_7ef391be68.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230706_GOTO_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31338199_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31338199-0\",\"PDFFilename\":\"b663a4504a_62691b8ac3.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/b663a4504a_62691b8ac3.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230706_GOTO_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31338199.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-07-06T17:42:11",
+        "Title": "Ownership Report or Any Changes in Ownership of Public Company Shares"
+      },
+      {
+        "AnnouncementNo": "121/GOTO/CS/JKT/VII/2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/2890f4f64e_c5fc8dcf85.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230705_GOTO_Penyampaian Bukti Iklan_31337418.pdf",
+            "PDFFilename": "2890f4f64e_c5fc8dcf85.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/54a8aba71c_1c3a0a8194.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230705_GOTO_Penyampaian Bukti Iklan_31337418_lamp1.pdf",
+            "PDFFilename": "54a8aba71c_1c3a0a8194.pdf"
+          }
+        ],
+        "Code": "GOTO                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230705151547-121/GOTO/CS/JKT/VII/2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31337418-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31337418-0\",\"PDFFilename\":\"54a8aba71c_1c3a0a8194.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/54a8aba71c_1c3a0a8194.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230705_GOTO_Penyampaian Bukti Iklan_31337418_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31337418-0\",\"PDFFilename\":\"2890f4f64e_c5fc8dcf85.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/2890f4f64e_c5fc8dcf85.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230705_GOTO_Penyampaian Bukti Iklan_31337418.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-07-05T15:15:47",
+        "Title": "Advertisement Submission"
+      },
+      {
+        "AnnouncementNo": "119/GOTO/CS/JKT/VII/2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202310/9110b19a79_788cdef5ac.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230704_GOTO_Ringkasan Risalah/Risalah RUPS_31336602.pdf",
+            "PDFFilename": "9110b19a79_788cdef5ac.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202310/a80d43054c_29bc397c6d.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230704_GOTO_Ringkasan Risalah/Risalah RUPS_31336602_lamp2.pdf",
+            "PDFFilename": "a80d43054c_29bc397c6d.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202310/4b0dacc4b4_d14236b170.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230704_GOTO_Ringkasan Risalah/Risalah RUPS_31336602_lamp1.pdf",
+            "PDFFilename": "4b0dacc4b4_d14236b170.pdf"
+          }
+        ],
+        "Code": "GOTO                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230704172849-119/GOTO/CS/JKT/VII/2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31336602-0-1",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31336602-0-1\",\"PDFFilename\":\"a80d43054c_29bc397c6d.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202310/a80d43054c_29bc397c6d.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230704_GOTO_Ringkasan Risalah/Risalah RUPS_31336602_lamp2.pdf\"},{\"JMSXGroupID\":\"f-31336602-0-1\",\"PDFFilename\":\"4b0dacc4b4_d14236b170.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202310/4b0dacc4b4_d14236b170.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230704_GOTO_Ringkasan Risalah/Risalah RUPS_31336602_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31336602-0-1\",\"PDFFilename\":\"9110b19a79_788cdef5ac.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202310/9110b19a79_788cdef5ac.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230704_GOTO_Ringkasan Risalah/Risalah RUPS_31336602.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-07-04T17:28:49",
+        "Title": "Treatise Summary/Treatise General Meeting of Shareholder's"
+      },
+      {
+        "AnnouncementNo": "117/GOTO/CS/JKT/VII/2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/af78ef95d7_de42dcaa0e.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230703_GOTO_Perubahan Profesi Penunjang_31336315.pdf",
+            "PDFFilename": "af78ef95d7_de42dcaa0e.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/07993957a8_f0848ea32d.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230703_GOTO_Perubahan Profesi Penunjang_31336315_lamp1.pdf",
+            "PDFFilename": "07993957a8_f0848ea32d.pdf"
+          }
+        ],
+        "Code": "GOTO                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230703184151-117/GOTO/CS/JKT/VII/2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31336315-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31336315-0\",\"PDFFilename\":\"07993957a8_f0848ea32d.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/07993957a8_f0848ea32d.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230703_GOTO_Perubahan Profesi Penunjang_31336315_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31336315-0\",\"PDFFilename\":\"af78ef95d7_de42dcaa0e.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/af78ef95d7_de42dcaa0e.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230703_GOTO_Perubahan Profesi Penunjang_31336315.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-07-03T18:41:51",
+        "Title": "Change of Supporting Professions"
+      },
+      {
+        "AnnouncementNo": "115/GOTO/CS/JKT/VII/2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/d33b53e9aa_b83ffd8d49.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230703_GOTO_Laporan Informasi dan Fakta Material_31336297.pdf",
+            "PDFFilename": "d33b53e9aa_b83ffd8d49.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/861d9af389_6b219be2a9.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230703_GOTO_Laporan Informasi dan Fakta Material_31336297_lamp2.pdf",
+            "PDFFilename": "861d9af389_6b219be2a9.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/17ab7b0760_2250c8ff65.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230703_GOTO_Laporan Informasi dan Fakta Material_31336297_lamp1.pdf",
+            "PDFFilename": "17ab7b0760_2250c8ff65.pdf"
+          }
+        ],
+        "Code": "GOTO                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230703181114-115/GOTO/CS/JKT/VII/2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31336297-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31336297-0\",\"PDFFilename\":\"861d9af389_6b219be2a9.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/861d9af389_6b219be2a9.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230703_GOTO_Laporan Informasi dan Fakta Material_31336297_lamp2.pdf\"},{\"JMSXGroupID\":\"f-31336297-0\",\"PDFFilename\":\"17ab7b0760_2250c8ff65.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/17ab7b0760_2250c8ff65.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230703_GOTO_Laporan Informasi dan Fakta Material_31336297_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31336297-0\",\"PDFFilename\":\"d33b53e9aa_b83ffd8d49.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/d33b53e9aa_b83ffd8d49.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230703_GOTO_Laporan Informasi dan Fakta Material_31336297.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-07-03T18:11:14",
+        "Title": "Material Information or Facts Report Submission of Summary of the Minutes of (i) Annual General Meeting of Shareholders 2022; and (ii) Extraordinary General Meeting of Shareholders (Independent) "
+      },
+      {
+        "AnnouncementNo": "114/GOTO/CS/JKT/VII/2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/d81c07608c_dead53ad14.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230703_GOTO_Laporan Informasi dan Fakta Material_31336222.pdf",
+            "PDFFilename": "d81c07608c_dead53ad14.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/8bfaf6c07e_1ade53f2cf.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230703_GOTO_Laporan Informasi dan Fakta Material_31336222_lamp1.pdf",
+            "PDFFilename": "8bfaf6c07e_1ade53f2cf.pdf"
+          }
+        ],
+        "Code": "GOTO                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230703174821-114/GOTO/CS/JKT/VII/2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31336222-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31336222-0\",\"PDFFilename\":\"8bfaf6c07e_1ade53f2cf.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/8bfaf6c07e_1ade53f2cf.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230703_GOTO_Laporan Informasi dan Fakta Material_31336222_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31336222-0\",\"PDFFilename\":\"d81c07608c_dead53ad14.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/d81c07608c_dead53ad14.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230703_GOTO_Laporan Informasi dan Fakta Material_31336222.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-07-03T17:48:21",
+        "Title": "Material Information or Facts Report Changes in Board of Director or Commissioner"
+      }
+    ],
+    "PageCount": 1,
+    "PageNumber": 1,
+    "PageSize": 1000
+  },
+  "response_sha256": "7ab6445c1833a6b68c8015665156c337409deafc4ea04018db31885832777881",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CELL_CLOSURE_CAPTURE_1.0",
+  "secondary_diagnostic_flags": "ARCHIVE_TRUNCATION;HISTORICAL_EXPORT_REQUIRED",
+  "security_id": "SEC-8e4cf3a869299e3c86deba74",
+  "source": "IDX",
+  "source_type": "TIER_1_EXCHANGE",
+  "structurally_unresolved": true,
+  "ticker": "GOTO",
+  "warm_http_status": null,
+  "year": 2023
+}

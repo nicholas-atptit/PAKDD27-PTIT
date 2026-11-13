@@ -1,0 +1,80 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:45:05.787295+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-040",
+  "final_url": "https://www.bing.com/search?format=rss&q=site%3Abursamalaysia.com+%223034%22+2024+company+announcement",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "site:bursamalaysia.com \"3034\" 2024 company announcement",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-040/EXCHANGE_ALTERNATIVE_INTERFACE.xml",
+  "response_bytes": 5844,
+  "response_sha256": "de4fb7080fb2be55169fd09cf39eeea71b74d4b6fa125d60c3e2762c042bf969",
+  "result_count": 10,
+  "results": [
+    {
+      "description": "There are several ways to create a table in a text document. You can insert a table from a toolbar, through a menu command, or from a spreadsheet. Place the cursor in your document where you want to insert the table. On the Standard or the Insert bar, click the arrow next to the Table icon.",
+      "published_at": "CN, 23 thg 8 2026 14:59:00 GMT",
+      "title": "Inserting Tables - LibreOffice",
+      "url": "https://help.libreoffice.org/latest/en-US/text/swriter/guide/table_insert.html"
+    },
+    {
+      "description": "To quickly create a table with the default properties, click the Insert Table icon on the Standard toolbar. On the drop-down graphic, choose the size of the table (up to fifteen rows and up to ten columns).",
+      "published_at": "Th 5, 20 thg 8 2026 20:53:00 GMT",
+      "title": "Chapter 13, Tables - LibreOffice",
+      "url": "https://books.libreoffice.org/en/WG76/WG7613-Tables.html"
+    },
+    {
+      "description": "To insert a table into a table, click in a cell in the table and choose Table - Insert Table. LibreOffice can automatically format numbers that you enter in a table cell, for example, dates and times.",
+      "published_at": "CN, 16 thg 8 2026 23:00:00 GMT",
+      "title": "Insert Table - LibreOffice",
+      "url": "https://help.libreoffice.org/latest/en-US/text/swriter/01/04150000.html"
+    },
+    {
+      "description": "Creating tables in LibreOffice is simpler than you thought! Whether you\u2019re drafting a report, designing a resume, or comparing data, tables help you organize information like a champ.",
+      "published_at": "Th 3, 04 thg 8 2026 15:14:00 GMT",
+      "title": "Create a Table in LibreOffice: A Step-by-Step Guide",
+      "url": "https://completeera.com/create-a-table-in-libreoffice-a-step-by-step-guide/"
+    },
+    {
+      "description": "In this tutorial, we will learn about how to create a table in #LibreOffice Calc which is more of arrangements of Rows and Columns, having their borders in place and shading them, adding...",
+      "published_at": "Th 5, 13 thg 8 2026 11:07:00 GMT",
+      "title": "How to create a table in LibreOffice Calc? Calc doesn't have ... - YouTube",
+      "url": "https://www.youtube.com/watch?v=h5mizQ05YTM"
+    },
+    {
+      "description": "LibreOffice provides unfettered access to our office productivity tools, at no cost to you. The LibreOffice community encourages the translation, documentation and maintenance of our software in all of the world\u2019s languages.",
+      "published_at": "CN, 23 thg 8 2026 13:33:00 GMT",
+      "title": "LibreOffice",
+      "url": "https://www.libreoffice.org/"
+    },
+    {
+      "description": "In Writer, you can create table in any size, control its horizontal & vertical lines, merge & split cells, even apply a color theme for it, and finally to automatically sort out table contents as you wish. You will learn by examples once again in this tutorial. Happy learning!",
+      "published_at": "CN, 23 thg 8 2026 00:47:00 GMT",
+      "title": "LibreOffice Writer: Inserting Tables - Ubuntu Buzz",
+      "url": "https://www.ubuntubuzz.com/2020/01/libreoffice-writer-inserting-tables.html"
+    },
+    {
+      "description": "Tables can often be used as an alternative to spreadsheets to organize materials. A well-designed table can help readers understand better what you are saying. While you would normally use tables for text or numbers, you could put other objects, such as pictures, in cells.",
+      "published_at": "CN, 23 thg 8 2026 06:31:00 GMT",
+      "title": "Working with Tables - LibreOffice",
+      "url": "https://documentation.libreoffice.org/assets/Uploads/Documentation/en/WG4.2/PDF/WG4209-WorkingWithTables.pdf"
+    },
+    {
+      "description": "The Table Menu in LibreOffice Writer is used to insert, format, and manage tables within a document. Tables help organize data into rows and columns \u2014 ideal for reports, invoices, and structured layouts.",
+      "published_at": "Th 6, 21 thg 8 2026 20:31:00 GMT",
+      "title": "Tables Menu in LibreOffice Writer | QuiteXams",
+      "url": "https://quitexams.com/courses/o_level_notes/libreoffice_writer_practical_tables_menu.php"
+    },
+    {
+      "description": "LibreOffice comes with a database component which can generate real database tables. I think, that \u201cTables\u201d in Excel are somewhat like \u201cDatabase Ranges\u201d in Calc.",
+      "published_at": "Th 2, 17 thg 8 2026 04:00:00 GMT",
+      "title": "Creating Tables in Calc - English - Ask LibreOffice",
+      "url": "https://ask.libreoffice.org/t/creating-tables-in-calc/1433"
+    }
+  ],
+  "route": "EXCHANGE_ALTERNATIVE_INTERFACE",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

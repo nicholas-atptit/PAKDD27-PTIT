@@ -1,0 +1,80 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:45:18.783029+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-060",
+  "final_url": "https://www.bing.com/search?format=rss&q=site%3Aweb.archive.org+%22%22+%22MINT%22+2023",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "site:web.archive.org \"\" \"MINT\" 2023",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-060/LEGITIMATE_HISTORICAL_WEB_ARCHIVE.xml",
+  "response_bytes": 4613,
+  "response_sha256": "0304d019ff94c4ab6f751f160160592656981f935fd1de7e2f8742e7dc5613e1",
+  "result_count": 10,
+  "results": [
+    {
+      "description": "\ubc29\ubb38 \uc911\uc778 \uc0ac\uc774\ud2b8\uc5d0\uc11c \uc124\uba85\uc744 \uc81c\uacf5\ud558\uc9c0 \uc54a\uc2b5\ub2c8\ub2e4.",
+      "published_at": "CN, 23 thg 8 2026 17:15:00 GMT",
+      "title": "Gmail",
+      "url": "https://mail.google.com/mail?hl=ko"
+    },
+    {
+      "description": "Gmail is email that's intuitive, efficient, and useful. 15 GB of storage, less spam, and mobile access.",
+      "published_at": "CN, 23 thg 8 2026 08:18:00 GMT",
+      "title": "Gmail - Email from Google",
+      "url": "https://mail.google.com/mail"
+    },
+    {
+      "description": "Gmail is email that\u2019s intuitive, efficient, and useful. 15 GB of storage, less spam, and mobile access.",
+      "published_at": "CN, 23 thg 8 2026 18:19:00 GMT",
+      "title": "Gmail",
+      "url": "https://accounts.google.com/login?service=mail"
+    },
+    {
+      "description": "Not your computer? Use a private browsing window to sign in. Learn more about using Guest mode Next Create account",
+      "published_at": "CN, 23 thg 8 2026 13:04:00 GMT",
+      "title": "Sign in - Google Accounts",
+      "url": "https://accounts.google.com/Login"
+    },
+    {
+      "description": "Google \uc9c0\uc6d0 \uc5b8\uc5b4: English \uad11\uace0 Google \uc815\ubcf4 Google.com in English",
+      "published_at": "CN, 23 thg 8 2026 08:04:00 GMT",
+      "title": "Google",
+      "url": "https://www.google.com/?hl=ko"
+    },
+    {
+      "description": "Search the world's information, including webpages, images, videos and more. Google has many special features to help you find exactly what you're looking for.",
+      "published_at": "CN, 23 thg 8 2026 13:04:00 GMT",
+      "title": "Google",
+      "url": "https://www.google.com/"
+    },
+    {
+      "description": "To open Gmail, you can sign in from a computer or add your account to the Gmail app on your phone or tablet. Once you're signed in, open your inbox to check your mail.",
+      "published_at": "CN, 23 thg 8 2026 13:12:00 GMT",
+      "title": "Sign in to Gmail",
+      "url": "https://support.google.com/mail/answer/8494?hl=en&co=GENIE.Platform%3DDesktop"
+    },
+    {
+      "description": "\uc774\uc81c Gemini AI\ub97c \uae30\ubc18\uc73c\ub85c \ud558\ub294 Gmail\ub85c \uc0c8\ub85c\uc6b4 \ubc29\uc2dd\uc73c\ub85c \uc774\uba54\uc77c\uc744 \uc791\uc131\ud558\uace0, \ub2f5\uc7a5\ud558\uace0, \uc815\ub9ac\ud558\uc138\uc694. \ub354\uc6b1 \uc9c0\ub2a5\uc801\uc774\uace0 \ubcf4\uc548\uc774 \uac15\ud654\ub41c \ubc1b\uc740\ud3b8\uc9c0\ud568\uc744 \uc774\uc6a9\ud560 \uc218 \uc788\uc2b5\ub2c8\ub2e4.",
+      "published_at": "CN, 23 thg 8 2026 10:41:00 GMT",
+      "title": "Gmail: \ubaa8\ub450\ub97c \uc704\ud55c \uc548\uc804\ud55c AI \uae30\ubc18 \uc774\uba54\uc77c | Google Workspace",
+      "url": "https://workspace.google.com/intl/ko/gmail/"
+    },
+    {
+      "description": "Gmail\uc5d0 \ub85c\uadf8\uc778\ud558\uae30 \ucef4\ud4e8\ud130\uc5d0\uc11c \ub85c\uadf8\uc778\ud558\uac70\ub098 \uc2a4\ub9c8\ud2b8\ud3f0 \ub610\ub294 \ud0dc\ube14\ub9bf\uc758 Gmail \uc571\uc5d0 \uacc4\uc815\uc744 \ucd94\uac00\ud558\uc5ec Gmail\uc744 \uc5f4 \uc218 \uc788\uc2b5\ub2c8\ub2e4. \ub85c\uadf8\uc778\ud558\uba74 \ubc1b\uc740\ud3b8\uc9c0\ud568\uc744 \uc5f4\uc5b4 \uba54\uc77c\uc744 \ud655\uc778\ud558\uc138\uc694.",
+      "published_at": "CN, 23 thg 8 2026 17:01:00 GMT",
+      "title": "Gmail\uc5d0 \ub85c\uadf8\uc778\ud558\uae30 - \ucef4\ud4e8\ud130 - Gmail \uace0\uac1d\uc13c\ud130 - Google Help",
+      "url": "https://support.google.com/mail/answer/8494?hl=ko&co=GENIE.Platform%3DDesktop"
+    },
+    {
+      "description": "The official Gmail app brings the best of Gmail to your Android phone or tablet with enhanced security protections, multiple account support, and powerful search to find the details you need....",
+      "published_at": "CN, 23 thg 8 2026 13:04:00 GMT",
+      "title": "Gmail - Apps on Google Play",
+      "url": "https://play.google.com/store/apps/details?id=com.google.android.gm&hl=en-US"
+    }
+  ],
+  "route": "LEGITIMATE_HISTORICAL_WEB_ARCHIVE",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

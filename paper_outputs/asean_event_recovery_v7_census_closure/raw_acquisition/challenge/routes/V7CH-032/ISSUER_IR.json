@@ -1,0 +1,80 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:45:02.035937+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-032",
+  "final_url": "https://www.bing.com/search?format=rss&q=%22%22+%226742%22+2022+investor+relations+announcement",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "\"\" \"6742\" 2022 investor relations announcement",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-032/ISSUER_IR.xml",
+  "response_bytes": 4815,
+  "response_sha256": "cfd103295af5d4db3660b1c5bb5dc9cc764a0a79ef3617f1e52f6d8ab5d4078d",
+  "result_count": 10,
+  "results": [
+    {
+      "description": "Create an account or log in to Instagram - Share what you're into with the people who get you.",
+      "published_at": "CN, 23 thg 8 2026 13:12:00 GMT",
+      "title": "Instagram",
+      "url": "https://www.instagram.com/"
+    },
+    {
+      "description": "686M Followers, 276 Following, 8,562 Posts - Instagram (@instagram) on Instagram: \"Discover what's new on Instagram \ud83d\udd0e \"",
+      "published_at": "CN, 23 thg 8 2026 08:18:00 GMT",
+      "title": "Instagram (@instagram) \u2022 Instagram photos and videos",
+      "url": "https://www.instagram.com/instagram/"
+    },
+    {
+      "description": "- Turn your life into a movie and discover short, entertaining videos on Instagram with Reels. - Customize your posts with exclusive templates, music, stickers and filters.",
+      "published_at": "CN, 23 thg 8 2026 13:12:00 GMT",
+      "title": "Instagram - Apps on Google Play",
+      "url": "https://play.google.com/store/apps/details?id=com.instagram.android&hl=en-GB"
+    },
+    {
+      "description": "Instagram is one of the world\u2019s most popular social networking apps. With billions of users worldwide, it\u2019s a place where people share photos, videos, and everyday moments.",
+      "published_at": "CN, 23 thg 8 2026 11:31:00 GMT",
+      "title": "Instagram - Download",
+      "url": "https://instagram.en.softonic.com/"
+    },
+    {
+      "description": "Instagram makes it easy to capture, create and share what you love. Discover more about our features and commitment to community, safety and well-being.",
+      "published_at": "CN, 23 thg 8 2026 15:35:00 GMT",
+      "title": "Instagram - Capture, Create & Share What You Love",
+      "url": "https://about.instagram.com/"
+    },
+    {
+      "description": "We want Instagram to be a place where people can be inspired every day. We foster a safe and welcoming community where people can express themselves, feel closer to anyone they care about and turn a passion into a living.",
+      "published_at": "CN, 23 thg 8 2026 14:30:00 GMT",
+      "title": "Instagram - Meta",
+      "url": "https://www.meta.com/instagram/"
+    },
+    {
+      "description": "In February 2011, it was reported that Instagram had raised $7 million (equivalent to $9,601,662 in 2024) in Series A funding from a variety of investors, including Benchmark Capital, Jack Dorsey, Chris Sacca (through Capital fund), and Adam D'Angelo. [19] The deal valued Instagram at around $20 million.",
+      "published_at": "Th 7, 22 thg 8 2026 15:43:00 GMT",
+      "title": "Instagram - Wikipedia",
+      "url": "https://en.m.wikipedia.org/wiki/Instagram"
+    },
+    {
+      "description": "Instagram @instagram Discover what's new on Instagram \ud83d\udd0e help.instagram.com Joined August 2010",
+      "published_at": "CN, 23 thg 8 2026 13:04:00 GMT",
+      "title": "Instagram (@instagram) / X - Twitter",
+      "url": "https://x.com/instagram"
+    },
+    {
+      "description": "Find answers to your questions and get help with Instagram features, account settings, privacy, and more at the Help Center.",
+      "published_at": "Th 7, 22 thg 8 2026 07:15:00 GMT",
+      "title": "Help Center",
+      "url": "https://help.instagram.com/"
+    },
+    {
+      "description": "Download Instagram for Android - Over 1 billion users love Instagram! It's a free, fun, and simple way to make and share gorgeous photos on your Android.",
+      "published_at": "CN, 23 thg 8 2026 04:51:00 GMT",
+      "title": "Instagram for Android Download APK Free - 443.0.0.48 | TechSpot",
+      "url": "https://www.techspot.com/downloads/5762-instagram-for-android.html"
+    }
+  ],
+  "route": "ISSUER_IR",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

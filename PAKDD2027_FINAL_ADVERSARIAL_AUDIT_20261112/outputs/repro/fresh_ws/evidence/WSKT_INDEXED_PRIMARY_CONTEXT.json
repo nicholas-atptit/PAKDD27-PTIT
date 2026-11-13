@@ -1,0 +1,19 @@
+{
+  "source_url": "https://investor.waskita.co.id/newsroom/55f3a8412c_05ef42c885.pdf",
+  "accessed_at_utc": "2026-11-02T08:58:18.121223+00:00",
+  "representation": "PRIMARY_DOMAIN_SEARCH_INDEX_TEXT_ONLY_NOT_ORIGINAL_PDF_BYTES",
+  "original_bytes_available": false,
+  "primary_document_publication_context": "April 2024 filing about 18 April 2024 case-390 verdict",
+  "source_fact_summary": "Indexed issuer PDF states the PKPU request was rejected and the petitioner ordered to pay court costs; it states no operational or financial impact. This narrows the case-stage question, but full original PDF bytes remain unavailable through direct retrieval.",
+  "direct_fetch_status": "Host DNS/network failures; web open returned 502; no access-control bypass",
+  "research_consequence": "Do not infer granted insolvency from trial/PKPU category titles. No source-confirmed registry membership is created from this indexed representation.",
+  "supplementary_primary_indexed_context": [
+    {
+      "url": "https://investor.waskita.co.id/newsroom/LK_Konsolidasian_30_Juni_2024.pdf",
+      "printed_page": "194",
+      "representation": "PRIMARY_PDF_INDEXED_TEXT_NOT_ORIGINAL_BYTES",
+      "facts": "Case116/2024 petition was rejected on20June2024; case117/2024 petitioner sought withdrawal on24June2024. These are distinct cases and neither fact establishes a granted insolvency order.",
+      "limit": "Retrospective financial-statement context does not establish the first contemporaneous public notice timestamp or authenticate every earlier generic filing."
+    }
+  ]
+}

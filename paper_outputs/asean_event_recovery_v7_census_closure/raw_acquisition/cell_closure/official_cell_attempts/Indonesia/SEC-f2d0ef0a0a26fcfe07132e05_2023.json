@@ -1,0 +1,402 @@
+{
+  "access_control_bypass_used": false,
+  "acquisition_method": "OFFICIAL_IDX_CANONICAL_MIRROR_EXACT_GAP_QUERY",
+  "archive_pages_inspected": 1,
+  "attempt_timestamp": "2026-08-24T05:30:02.781115+00:00",
+  "closure_evidence": "NONTERMINAL_EXACT_GAP_ATTEMPT;NO_COMPLETE_ENUMERATION_EVIDENCE",
+  "date_range_observed_end": "2023-08-24",
+  "date_range_observed_start": "2023-01-01",
+  "final_url": "https://block.idx.id/primary/NewsAnnouncement/GetAllAnnouncement?keywords=PTPP&pageNumber=1&pageSize=1000&dateFrom=20230101&dateTo=20230824&lang=en",
+  "http_access_result": "HTTP_200",
+  "http_status": 200,
+  "market": "Indonesia",
+  "notes": "Old-window IDX response cannot establish full archive enumeration.",
+  "ontology_filter_applied": false,
+  "primary_status_after": "PARTIAL",
+  "primary_status_before": "PARTIAL",
+  "provider_declared_total": 10,
+  "records_retrieved": 10,
+  "request_error": "",
+  "request_params": {
+    "dateFrom": "20230101",
+    "dateTo": "20230824",
+    "keywords": "PTPP",
+    "lang": "en",
+    "pageNumber": 1,
+    "pageSize": 1000
+  },
+  "request_url": "https://block.idx.id/primary/NewsAnnouncement/GetAllAnnouncement",
+  "response_bytes": 17955,
+  "response_headers": {
+    "Age": "0",
+    "CF-RAY": "a2fff682d946094e-HKG",
+    "Cache-Control": "public, max-age=300",
+    "Connection": "keep-alive",
+    "Content-Encoding": "gzip",
+    "Content-Type": "application/json; charset=utf-8",
+    "Date": "Mon, 24 Aug 2026 05:30:05 GMT",
+    "Expires": "-1",
+    "Permissions-Policy": "geolocation=(), camera=(), microphone=()",
+    "Referrer-Policy": "strict-origin-when-cross-origin",
+    "Server": "cloudflare",
+    "Set-Cookie": "EGRUM_BTM=b8d71db8-469f-4d99-82f2-257a468b6280#~#1.B.11||0; path=/; secure, __cf_bm=aHPzKliKDInJ46x8X26Sk4flkxteXqMRUW_cENCml3Q-1787549404.6177673-1.0.1.1-TNU42plSiiXKU7hfoHquXDEDG9NoSWKlIEYdxHgyEFAdLxlVJSMPR1hPjv80b9pRnb9CtGcec.cWSta7cKmOFOIutfmcjPFyJ3R7nu.t2lchY7t.tKoiuvc7BQdggUCx; HttpOnly; SameSite=None; Secure; Path=/; Domain=idx.id; Expires=Mon, 24 Aug 2026 06:00:05 GMT",
+    "Strict-Transport-Security": "max-age=63072000; includeSubDomains; preload, max-age=31536000; includeSubDomains; preload",
+    "Transfer-Encoding": "chunked",
+    "X-Cache": "MISS",
+    "X-Cache-Hits": "0",
+    "X-Content-Type-Options": "nosniff, nosniff",
+    "X-Frame-Options": "SAMEORIGIN, SAMEORIGIN",
+    "X-Permitted-Cross-Domain-Policies": "strict-origin-when-cross-origin;",
+    "X-Served-By": "app2",
+    "X-XSS-Protection": "0",
+    "cf-cache-status": "DYNAMIC"
+  },
+  "response_json": {
+    "ItemCount": 10,
+    "Items": [
+      {
+        "AnnouncementNo": "142/EXT/PP/SEKPER/2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/53043b90a7_161df45756.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230812_PTPP_Laporan Informasi dan Fakta Material_31361058.pdf",
+            "PDFFilename": "53043b90a7_161df45756.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/6642e1d2fb_933f5c632d.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230812_PTPP_Laporan Informasi dan Fakta Material_31361058_lamp1.pdf",
+            "PDFFilename": "6642e1d2fb_933f5c632d.pdf"
+          }
+        ],
+        "Code": "PTPP                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230812081539-142/EXT/PP/SEKPER/2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31361058-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31361058-0\",\"PDFFilename\":\"6642e1d2fb_933f5c632d.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/6642e1d2fb_933f5c632d.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230812_PTPP_Laporan Informasi dan Fakta Material_31361058_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31361058-0\",\"PDFFilename\":\"53043b90a7_161df45756.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/53043b90a7_161df45756.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230812_PTPP_Laporan Informasi dan Fakta Material_31361058.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-08-12T08:15:39",
+        "Title": "Material Information or Facts Report null"
+      },
+      {
+        "AnnouncementNo": "140/EXT/PP/SEKPER/2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/ded654e1e1_d0fb0e0504.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230810_PTPP_Laporan Informasi dan Fakta Material_31360519.pdf",
+            "PDFFilename": "ded654e1e1_d0fb0e0504.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/170e6a551c_cfe73669f6.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230810_PTPP_Laporan Informasi dan Fakta Material_31360519_lamp1.pdf",
+            "PDFFilename": "170e6a551c_cfe73669f6.pdf"
+          }
+        ],
+        "Code": "PTPP                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230810163122-140/EXT/PP/SEKPER/2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31360519-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31360519-0\",\"PDFFilename\":\"170e6a551c_cfe73669f6.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/170e6a551c_cfe73669f6.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230810_PTPP_Laporan Informasi dan Fakta Material_31360519_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31360519-0\",\"PDFFilename\":\"ded654e1e1_d0fb0e0504.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/ded654e1e1_d0fb0e0504.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230810_PTPP_Laporan Informasi dan Fakta Material_31360519.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-08-10T16:31:22",
+        "Title": "Material Information or Facts Report null"
+      },
+      {
+        "AnnouncementNo": "136/EXT/PP/SEKPER/2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/332c394138_013fb7138c.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230803_PTPP_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31357721.pdf",
+            "PDFFilename": "332c394138_013fb7138c.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/c7f34d61b7_ccf713312e.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230803_PTPP_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31357721_lamp1.pdf",
+            "PDFFilename": "c7f34d61b7_ccf713312e.pdf"
+          }
+        ],
+        "Code": "PTPP                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230803162545-136/EXT/PP/SEKPER/2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31357721-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31357721-0\",\"PDFFilename\":\"c7f34d61b7_ccf713312e.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/c7f34d61b7_ccf713312e.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230803_PTPP_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31357721_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31357721-0\",\"PDFFilename\":\"332c394138_013fb7138c.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/332c394138_013fb7138c.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230803_PTPP_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31357721.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-08-03T16:25:45",
+        "Title": "Monthly Report of Securities Holders Registration"
+      },
+      {
+        "AnnouncementNo": "135/EXT/PP/SEKPER/2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/8da16720d6_c7b61ae158.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230803_PTPP_Laporan Informasi dan Fakta Material_31357500.pdf",
+            "PDFFilename": "8da16720d6_c7b61ae158.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/70f935e544_667620c459.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230803_PTPP_Laporan Informasi dan Fakta Material_31357500_lamp1.pdf",
+            "PDFFilename": "70f935e544_667620c459.pdf"
+          }
+        ],
+        "Code": "PTPP                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230803093616-135/EXT/PP/SEKPER/2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31357500-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31357500-0\",\"PDFFilename\":\"70f935e544_667620c459.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/70f935e544_667620c459.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230803_PTPP_Laporan Informasi dan Fakta Material_31357500_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31357500-0\",\"PDFFilename\":\"8da16720d6_c7b61ae158.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/8da16720d6_c7b61ae158.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230803_PTPP_Laporan Informasi dan Fakta Material_31357500.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-08-03T09:36:16",
+        "Title": "Material Information or Facts Report Press Release \"1000 Orang Mahasiswa Hadir Pada Acara Srikandi BUMN Goes to Campus oleh PTPP\""
+      },
+      {
+        "AnnouncementNo": "134/EXT/PP/SEKPER/2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/7bfca704ae_fb8789ed8a.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230731_PTPP_Laporan Informasi dan Fakta Material_31355810.pdf",
+            "PDFFilename": "7bfca704ae_fb8789ed8a.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/456bdaeadd_e254c905b3.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230731_PTPP_Laporan Informasi dan Fakta Material_31355810_lamp1.pdf",
+            "PDFFilename": "456bdaeadd_e254c905b3.pdf"
+          }
+        ],
+        "Code": "PTPP                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230731162640-134/EXT/PP/SEKPER/2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31355810-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31355810-0\",\"PDFFilename\":\"456bdaeadd_e254c905b3.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/456bdaeadd_e254c905b3.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230731_PTPP_Laporan Informasi dan Fakta Material_31355810_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31355810-0\",\"PDFFilename\":\"7bfca704ae_fb8789ed8a.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/7bfca704ae_fb8789ed8a.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230731_PTPP_Laporan Informasi dan Fakta Material_31355810.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-07-31T16:26:40",
+        "Title": "Material Information or Facts Report null"
+      },
+      {
+        "AnnouncementNo": "129/EXT/PP/SEKPER/2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/294ef9501a_81a2e8c6dd.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230724_PTPP_Laporan Informasi dan Fakta Material_31353766.pdf",
+            "PDFFilename": "294ef9501a_81a2e8c6dd.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/44c21cf2ed_a48ff175b7.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230724_PTPP_Laporan Informasi dan Fakta Material_31353766_lamp1.pdf",
+            "PDFFilename": "44c21cf2ed_a48ff175b7.pdf"
+          }
+        ],
+        "Code": "PTPP                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230724161931-129/EXT/PP/SEKPER/2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31353766-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31353766-0\",\"PDFFilename\":\"44c21cf2ed_a48ff175b7.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/44c21cf2ed_a48ff175b7.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230724_PTPP_Laporan Informasi dan Fakta Material_31353766_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31353766-0\",\"PDFFilename\":\"294ef9501a_81a2e8c6dd.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/294ef9501a_81a2e8c6dd.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230724_PTPP_Laporan Informasi dan Fakta Material_31353766.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-07-24T16:19:31",
+        "Title": "Material Information or Facts Report null"
+      },
+      {
+        "AnnouncementNo": "124/EXT/PP/SEKPER/2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/5d886dd520_04d2f1010e.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230713_PTPP_Laporan Informasi dan Fakta Material_31341218.pdf",
+            "PDFFilename": "5d886dd520_04d2f1010e.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/031472c61d_8d32327ade.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230713_PTPP_Laporan Informasi dan Fakta Material_31341218_lamp1.pdf",
+            "PDFFilename": "031472c61d_8d32327ade.pdf"
+          }
+        ],
+        "Code": "PTPP                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230713073638-124/EXT/PP/SEKPER/2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31341218-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31341218-0\",\"PDFFilename\":\"031472c61d_8d32327ade.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/031472c61d_8d32327ade.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230713_PTPP_Laporan Informasi dan Fakta Material_31341218_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31341218-0\",\"PDFFilename\":\"5d886dd520_04d2f1010e.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/5d886dd520_04d2f1010e.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230713_PTPP_Laporan Informasi dan Fakta Material_31341218.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-07-13T07:36:38",
+        "Title": "Material Information or Facts Report Release \"PTPP Catatkan Kontrak Baru Sebesar Rp. 11,62 Triliun\""
+      },
+      {
+        "AnnouncementNo": "120/EXT/PP/SEKPER/2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/f333a06709_e8616a2675.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230705_PTPP_Laporan Penggunaan Dana Hasil Penawaran Umum_31337170.pdf",
+            "PDFFilename": "f333a06709_e8616a2675.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/d85705b497_7d868cfaee.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230705_PTPP_Laporan Penggunaan Dana Hasil Penawaran Umum_31337170_lamp1.pdf",
+            "PDFFilename": "d85705b497_7d868cfaee.pdf"
+          }
+        ],
+        "Code": "PTPP                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230706145335-120/EXT/PP/SEKPER/2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31337170-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31337170-0\",\"PDFFilename\":\"d85705b497_7d868cfaee.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/d85705b497_7d868cfaee.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230705_PTPP_Laporan Penggunaan Dana Hasil Penawaran Umum_31337170_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31337170-0\",\"PDFFilename\":\"f333a06709_e8616a2675.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/f333a06709_e8616a2675.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230705_PTPP_Laporan Penggunaan Dana Hasil Penawaran Umum_31337170.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-07-06T14:53:35",
+        "Title": "Report of Use of Fund from The Public Offering"
+      },
+      {
+        "AnnouncementNo": "Peng-JTO-00045/BEI.PP3/07-2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/0e41a25a1f_328d7809d4.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230705_PTPP_Pengumuman Jatuh Tempo Obligasi dan Sukuk_31337220.pdf",
+            "PDFFilename": "0e41a25a1f_328d7809d4.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/696864f569_27939dd757.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230705_PTPP_Pengumuman Jatuh Tempo Obligasi dan Sukuk_31337220_lamp1.pdf",
+            "PDFFilename": "696864f569_27939dd757.pdf"
+          }
+        ],
+        "Code": "PTPP                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230705162925-Peng-JTO-00045/BEI.PP3/07-2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31337220-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31337220-0\",\"PDFFilename\":\"696864f569_27939dd757.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/696864f569_27939dd757.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230705_PTPP_Pengumuman Jatuh Tempo Obligasi dan Sukuk_31337220_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31337220-0\",\"PDFFilename\":\"0e41a25a1f_328d7809d4.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/0e41a25a1f_328d7809d4.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230705_PTPP_Pengumuman Jatuh Tempo Obligasi dan Sukuk_31337220.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-07-05T16:29:25",
+        "Title": "Maturity of Corporate Bond/sukuk"
+      },
+      {
+        "AnnouncementNo": "121/EXT/PP/SEKPER/2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/c13de7d654_36821eb89f.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230705_PTPP_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31337166.pdf",
+            "PDFFilename": "c13de7d654_36821eb89f.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/e52f144ca8_1f64739bd8.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230705_PTPP_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31337166_lamp1.pdf",
+            "PDFFilename": "e52f144ca8_1f64739bd8.pdf"
+          }
+        ],
+        "Code": "PTPP                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230705113144-121/EXT/PP/SEKPER/2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31337166-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31337166-0\",\"PDFFilename\":\"e52f144ca8_1f64739bd8.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/e52f144ca8_1f64739bd8.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230705_PTPP_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31337166_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31337166-0\",\"PDFFilename\":\"c13de7d654_36821eb89f.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/c13de7d654_36821eb89f.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230705_PTPP_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31337166.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-07-05T11:31:44",
+        "Title": "Monthly Report of Securities Holders Registration"
+      }
+    ],
+    "PageCount": 1,
+    "PageNumber": 1,
+    "PageSize": 1000
+  },
+  "response_sha256": "acf7cd32ca162ab389b3d0cf386d776691376933ca68ec920950dc9071ac230c",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CELL_CLOSURE_CAPTURE_1.0",
+  "secondary_diagnostic_flags": "ARCHIVE_TRUNCATION;HISTORICAL_EXPORT_REQUIRED",
+  "security_id": "SEC-f2d0ef0a0a26fcfe07132e05",
+  "source": "IDX",
+  "source_type": "TIER_1_EXCHANGE",
+  "structurally_unresolved": true,
+  "ticker": "PTPP",
+  "warm_http_status": null,
+  "year": 2023
+}

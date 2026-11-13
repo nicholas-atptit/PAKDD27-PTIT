@@ -1,0 +1,33 @@
+schema: ASEAN_EVENT_RECOVERY_V8_RECALL_POLICY_1.0
+frozen_on: "2026-08-24"
+frozen_before_v8_challenge_selection: true
+gate_scope: GLOBAL_DATASET_QA_GATE
+canonical_registry_may_seed_search: false
+price_inputs_permitted: false
+open_challenge:
+  true:
+    minimum_evaluable_cells: 300
+    minimum_evaluable_each_market: 60
+    minimum_years: 6
+    maximum_critical_primary_misses: 0
+    maximum_primary_miss_upper_95_one_sided: 0.01
+  warning:
+    minimum_evaluable_cells: 200
+    minimum_evaluable_each_market: 40
+    minimum_years: 6
+    maximum_critical_primary_misses: 0
+    maximum_primary_miss_upper_95_one_sided: 0.02
+positive_control:
+  true:
+    minimum_complete_with_events_cells: 200
+    minimum_general_rediscovery_sensitivity: 0.80
+    minimum_primary_controls_for_stable_rate: 40
+    minimum_primary_rediscovery_sensitivity: 0.90
+  warning:
+    minimum_complete_with_events_cells: 100
+    minimum_general_rediscovery_sensitivity: 0.70
+    minimum_primary_rediscovery_sensitivity: 0.80
+exact_confidence_intervals_required: true
+provider_failure_fallback_required: true
+access_control_bypass_permitted: false
+

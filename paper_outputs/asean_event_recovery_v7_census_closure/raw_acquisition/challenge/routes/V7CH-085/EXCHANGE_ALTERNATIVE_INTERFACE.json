@@ -1,0 +1,80 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:45:28.621028+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-085",
+  "final_url": "https://www.bing.com/search?format=rss&q=site%3Ahsx.vn+%22BVH%22+2025+company+announcement",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "site:hsx.vn \"BVH\" 2025 company announcement",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-085/EXCHANGE_ALTERNATIVE_INTERFACE.xml",
+  "response_bytes": 6128,
+  "response_sha256": "80f62ebda7a945ff82af91657fab1f56eeaebad082ec0b084a333219ae415020",
+  "result_count": 10,
+  "results": [
+    {
+      "description": "In 2009, BVH shares began trading on the Ho Chi Minh City Stock Exchange (HOSE). Its main services include life insurance, non-life insurance, life and non-life reinsurance, investment advisory, fund management, securities investment, banking, and real estate business.",
+      "published_at": "Th 7, 22 thg 8 2026 17:16:00 GMT",
+      "title": "BVH: BaoViet Holdings - T\u1eadp \u0110o\u00e0n B\u1ea3o Vi\u1ec7t | Vietstockfinance",
+      "url": "https://finance.vietstock.vn/BVH-.htm?languageid=2"
+    },
+    {
+      "description": "T\u1eadp \u0111o\u00e0n B\u1ea3o Vi\u1ec7t (HOSE: BVH), c\u00f3 ti\u1ec1n th\u00e2n l\u00e0 C\u00f4ng ty B\u1ea3o hi\u1ec3m Vi\u1ec7t Nam (B\u1ea3o Vi\u1ec7t) \u0111\u01b0\u1ee3c th\u00e0nh l\u1eadp t\u1eeb n\u0103m 1965, t\u1ef1 h\u00e0o v\u1edbi h\u00e0nh tr\u00ecnh 60 n\u0103m kh\u00f4ng ng\u1eebng ph\u1ea5n \u0111\u1ea5u v\u00ec s\u1ee9 m\u1ec7nh \u201cB\u1ea3o \u0111\u1ea3m s\u1ef1 b\u00ecnh an, th\u1ecbnh v\u01b0\u1ee3ng v\u00e0 l\u1ee3i \u00edch l\u00e2u d\u00e0i cho kh\u00e1ch h\u00e0ng, nh\u00e0 \u0111\u1ea7u t\u01b0, ng\u01b0\u1eddi lao \u0111\u1ed9ng v\u00e0 c\u1ed9ng \u0111\u1ed3ng\u201d.",
+      "published_at": "CN, 23 thg 8 2026 10:13:00 GMT",
+      "title": "BVH: T\u1eadp \u0111o\u00e0n B\u1ea3o Vi\u1ec7t - T\u1eadp \u0110o\u00e0n B\u1ea3o Vi\u1ec7t | VietstockFinance",
+      "url": "https://finance.vietstock.vn/BVH-tap-doan-bao-viet.htm"
+    },
+    {
+      "description": "T\u1eadp \u0111o\u00e0n B\u1ea3o Vi\u1ec7t \u0111\u01b0\u1ee3c ph\u00ea duy\u1ec7t \u0110\u1ec1 \u00e1n c\u1ed5 ph\u1ea7n h\u00f3a T\u1ed5ng c\u00f4ng ty B\u1ea3o hi\u1ec3m VN theo Quy\u1ebft \u0111\u1ecbnh s\u1ed1 310/2005/Q\u0110-TTg ng\u00e0y 28/11/2005 c\u1ee7a Th\u1ee7 t\u01b0\u1edbng Ch\u00ednh ph\u1ee7.",
+      "published_at": "CN, 23 thg 8 2026 11:53:00 GMT",
+      "title": "BVH: T\u1eadp \u0111o\u00e0n B\u1ea3o Vi\u1ec7t (HOSE) - CafeF",
+      "url": "https://cafef.vn/du-lieu/hose/bvh-tap-doan-bao-viet.chn"
+    },
+    {
+      "description": "T\u1eadp \u0111o\u00e0n B\u1ea3o Vi\u1ec7t (m\u00e3 ch\u1ee9ng kho\u00e1n: BVH) k\u00ednh g\u1eedi \u1ee6y ban Ch\u1ee9ng kho\u00e1n Nh\u00e0 n\u01b0\u1edbc v\u00e0 S\u1edf Giao d\u1ecbch Ch\u1ee9ng kho\u00e1n Tp. HCM HoSE v\u1ec1 n\u1ed9i dung c\u00f4ng b\u1ed1 B\u00e1o c\u00e1o th\u01b0\u1eddng ni\u00ean 2025, nh\u01b0 c\u00e1c t\u00e0i li\u1ec7u d\u01b0\u1edbi \u0111\u00e2y.",
+      "published_at": "CN, 23 thg 8 2026 16:32:00 GMT",
+      "title": "T\u1eadp \u0111o\u00e0n B\u1ea3o Vi\u1ec7t (m\u00e3 ch\u1ee9ng kho\u00e1n BVH) c\u00f4ng b\u1ed1 B\u00e1o c\u00e1o th\u01b0\u1eddng ni\u00ean 2025",
+      "url": "https://www.baoviet.com.vn/vi/node/1277"
+    },
+    {
+      "description": "Ngay t\u1eeb th\u00e1ng 04/2019, BVH \u0111\u00e3 ch\u00ednh th\u1ee9c ra m\u1eaft \u1ee9ng d\u1ee5ng b\u1ea3o hi\u1ec3m s\u1ed1 Baoviet Direct tr\u00ean th\u1ecb tr\u01b0\u1eddng. \u00d0\u00e2y l\u00e0 \u1ee9ng d\u1ee5ng t\u00edch h\u1ee3p qu\u1ea3n l\u00fd b\u1ea3o hi\u1ec3m tr\u00ean \u0111i\u1ec7n tho\u1ea1i \u0111\u1ea7u ti\u00ean t\u1ea1i th\u1ecb tr\u01b0\u1eddng Vi\u1ec7t Nam d\u00e0nh cho kh\u00e1ch h\u00e0ng c\u00e1 nh\u00e2n.",
+      "published_at": "Th 6, 05 thg 9 2025 10:58:00 GMT",
+      "title": "BVH \u2013 \u201cH\u00e0ng hi\u1ec7u\u201d t\u1ef7 \u0111\u00f4 (K\u1ef3 1) | Vietstock",
+      "url": "https://vietstock.vn/2025/09/bvh-8211-hang-hieu-ty-do-ky-1-582-1347753.htm"
+    },
+    {
+      "description": "D\u00f9 \u0111ang n\u1eafm trong tay danh m\u1ee5c \u0111\u1ea7u t\u01b0 t\u00e0i ch\u00ednh l\u00ean t\u1edbi h\u01a1n 290.000 t\u1ef7 \u0111\u1ed3ng, mang v\u1ec1 h\u00e0ng ngh\u00ecn t\u1ef7 \u0111\u1ed3ng ti\u1ec1n l\u00e3i m\u1ed7i qu\u00fd t\u1eeb ti\u1ec1n g\u1eedi v\u00e0 tr\u00e1i phi\u1ebfu, T\u1eadp \u0111o\u00e0n B\u1ea3o Vi\u1ec7t (HoSE: BVH) v\u1eabn ghi nh\u1eadn chi ph\u00ed t\u00e0i ch\u00ednh t\u0103ng m\u1ea1nh trong n\u1eeda \u0111\u1ea7u n\u0103m 2026.",
+      "published_at": "CN, 23 thg 8 2026 11:53:00 GMT",
+      "title": "BVH - T\u1eadp \u0111o\u00e0n B\u1ea3o Vi\u1ec7t",
+      "url": "https://fireant.vn/ma-chung-khoan/BVH"
+    },
+    {
+      "description": "Baoviet Holdings was listed on the Ho Chi Minh City Stock Exchange (Code: BVH) Baoviet Invest Joint Stock Company was established. HSBC Insurance increased its stake in Baoviet to 18%.",
+      "published_at": "Th 7, 22 thg 8 2026 10:57:00 GMT",
+      "title": "About Baoviet | Bao Viet",
+      "url": "https://www.baoviet.com.vn/en/about-baoviet"
+    },
+    {
+      "description": "Xem th\u00f4ng tin chi ti\u1ebft v\u1ec1 c\u1ed5 phi\u1ebfu T\u1eadp \u0111o\u00e0n B\u1ea3o Vi\u1ec7t (Ch\u1ee9ng kho\u00e1n BVH) g\u1ed3m \u0110\u1ecbnh Gi\u00e1, Bi\u1ec3u \u0110\u1ed3, L\u1ecbch Tr\u1ea3 C\u1ed5 T\u1ee9c, B\u00e1o C\u00e1o v\u1ec1 T\u1eadp \u0111o\u00e0n B\u1ea3o Vi\u1ec7t v\u00e0 h\u01a1n th\u1ebf n\u1eefa.",
+      "published_at": "CN, 23 thg 8 2026 11:53:00 GMT",
+      "title": "Gi\u00e1 C\u1ed5 Phi\u1ebfu BVH H\u00f4m Nay + Bi\u1ec3u \u0110\u1ed3 & L\u1ecbch Tr\u1ea3 C\u1ed5 T\u1ee9c",
+      "url": "https://simplize.vn/co-phieu/BVH"
+    },
+    {
+      "description": "T\u1eadp \u0111o\u00e0n B\u1ea3o Vi\u1ec7t \u0111\u01b0\u1ee3c ph\u00ea duy\u1ec7t \u0110\u1ec1 \u00e1n c\u1ed5 ph\u1ea7n h\u00f3a T\u1ed5ng c\u00f4ng ty B\u1ea3o hi\u1ec3m VN theo Quy\u1ebft \u0111\u1ecbnh s\u1ed1 310/2005/Q\u0110-TTg ng\u00e0y 28/11/2005 c\u1ee7a Th\u1ee7 t\u01b0\u1edbng Ch\u00ednh ph\u1ee7.",
+      "published_at": "CN, 23 thg 8 2026 20:00:00 GMT",
+      "title": "BVH: T\u1eadp \u0111o\u00e0n B\u1ea3o Vi\u1ec7t | T\u1ed5ng quan | 24HMoney",
+      "url": "https://24hmoney.vn/stock/BVH"
+    },
+    {
+      "description": "Th\u00e0nh l\u1eadp ng\u00e0y 15/1/1965, \u0111\u1ebfn nay B\u1ea3o Vi\u1ec7t \u0111\u00e3 tr\u1edf th\u00e0nh T\u1eadp \u0111o\u00e0n T\u00e0i ch\u00ednh - B\u1ea3o hi\u1ec3m h\u00e0ng \u0111\u1ea7u Vi\u1ec7t Nam. Kh\u00f4ng ch\u1ec9 c\u00f3 m\u1ea1ng l\u01b0\u1edbi r\u1ed9ng kh\u1eafp tr\u00ean to\u00e0n qu\u1ed1c, B\u1ea3o Vi\u1ec7t c\u00f2n \u0111\u01b0\u1ee3c bi\u1ebft \u0111\u1ebfn l\u00e0 th\u01b0\u01a1ng hi\u1ec7u m\u1ea1nh, uy t\u00edn s\u1ed1 1 trong l\u0129nh v\u1ef1c b\u1ea3o hi\u1ec3m.",
+      "published_at": "CN, 23 thg 8 2026 12:07:00 GMT",
+      "title": "T\u1eadp \u0111o\u00e0n B\u1ea3o Vi\u1ec7t (BVH - HOSE) - Nguoiquansat.vn",
+      "url": "https://dulieu.nguoiquansat.vn/doanh-nghiep/BVH"
+    }
+  ],
+  "route": "EXCHANGE_ALTERNATIVE_INTERFACE",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

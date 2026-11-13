@@ -1,0 +1,26 @@
+{
+  "manifests": {
+    "adversarial_primary_registry": {
+      "path": "paper_outputs/paper2_primary_shock_recovery_a32b/manifest.json",
+      "sha256": "f14888346850e40b0235fe2291fa84f036bbd1bbc44c70c271121f1caf65edf1"
+    },
+    "current_recent_preoutcome_parent": {
+      "path": "paper_outputs/paper2_final_recent_empirical/manifest.json",
+      "sha256": "033e585f7b9b66b2c79cae44bf7d6b9159a6289f51f4fef91c96539efaa6b8ea"
+    },
+    "maximum_feasible_census": {
+      "path": "paper_outputs/paper2_primary_shock_recovery_a3/manifest.json",
+      "sha256": "5ab65dd4a215eb6c821deba85a40811576fcc2ea8e17abdbf3db2ede0cf1ac1d"
+    },
+    "rights_price_integrity": {
+      "path": "paper_outputs/paper2_rights_offering_price_integrity/manifest.json",
+      "sha256": "35bb5842e376d6b4c913e04c5b11a138506671f55acf0c5708208c8152dd8c26"
+    },
+    "technical_rebuild": {
+      "path": "paper_outputs/paper2_primary_shock_recovery_a32c/manifest.json",
+      "sha256": "161fbe0498829d0dfe94d1f3e18cfed528e93f8295da51e4d5d1d62dbb02002e"
+    }
+  },
+  "mismatches": 0,
+  "status": "PASS"
+}

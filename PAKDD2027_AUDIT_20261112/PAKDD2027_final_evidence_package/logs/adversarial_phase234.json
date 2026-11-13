@@ -1,0 +1,142 @@
+[
+  {
+    "claim": "cohort is exactly 34 events with 27 securities",
+    "method": "count rows, securities, and check no duplicate event_id",
+    "survived": true,
+    "detail": "rows=34 sec=27 unique=True",
+    "severity": "MATERIAL"
+  },
+  {
+    "claim": "no event is shared between the final cohort and B0",
+    "method": "intersect cohort ids with B0_ORIGINAL_FROZEN ids",
+    "survived": true,
+    "detail": "cohort=34 b0=0 overlap=0",
+    "severity": "MATERIAL"
+  },
+  {
+    "claim": "strict-confirmation arms are subsets and no arm has implausible size",
+    "method": "inclusion test on the two narrowing-by-construction arms + size bounds",
+    "survived": true,
+    "detail": "violations=[]",
+    "severity": "MATERIAL"
+  },
+  {
+    "claim": "the ablation narrative matches the data (boundaries removal drops 2 events)",
+    "method": "compare WITHOUT_BOUNDARIES ids with the cohort",
+    "survived": true,
+    "detail": "dropped=2 added=0",
+    "severity": "MATERIAL"
+  },
+  {
+    "claim": "median MRL -16.9953 is not an artifact of one code path",
+    "method": "recompute from raw closes then compare to the release column",
+    "survived": true,
+    "detail": "independent=-16.995324 release=-16.995324",
+    "severity": "MATERIAL"
+  },
+  {
+    "claim": "no outcome rests on fewer than 5 observations",
+    "method": "count observations per event in the final condition",
+    "survived": true,
+    "detail": "events with <5 obs = {}",
+    "severity": "MATERIAL"
+  },
+  {
+    "claim": "no look-ahead: reference date strictly precedes the effective session",
+    "method": "compare registry reference_date with effective_session per cohort event",
+    "survived": true,
+    "detail": "events checked=34 violations=0",
+    "severity": "MATERIAL"
+  },
+  {
+    "claim": "TPIPL's two events share a bitwise-identical price path",
+    "method": "compare dates, closes and reference arrays element-wise",
+    "survived": true,
+    "detail": "n=82/82 identical=True",
+    "severity": "MATERIAL"
+  },
+  {
+    "claim": "episode reweighting leaves identification conclusions unchanged",
+    "method": "compare Recovery@20, median MRL and Recovery@100 identifiability",
+    "survived": true,
+    "detail": "dRec20=0.0018 dMedian=0.0061 same_id100=True",
+    "severity": "MATERIAL"
+  },
+  {
+    "claim": "exactly 7 cohort events lack a lineage row",
+    "method": "set difference between cohort ids and lineage ids",
+    "survived": true,
+    "detail": "n=7",
+    "severity": "MATERIAL"
+  },
+  {
+    "claim": "only HA-0191 of the 7 missing packets is in a missing-source register",
+    "method": "scan SOURCE_MISSING_* registers for the 7 packet ids",
+    "survived": true,
+    "detail": "hits=[('SOURCE_MISSING_EXPOSURE_AND_PRIORITY.csv', 'HA-0191'), ('SOURCE_MISSING_RESIDUAL.csv', 'HA-0191')] unexpected=[]",
+    "severity": "MATERIAL"
+  },
+  {
+    "claim": "all 7 packets do appear in the canonical registry (so the cohort is intact)",
+    "method": "scan E4_CORRECTED_CANONICAL_GROUPS.csv for the 7 packet ids",
+    "survived": true,
+    "detail": "found 7/7: ['HA-0035', 'HA-0257', 'HA-0055', 'HA-0248', 'HA-0191', 'HA-0234', 'HA-0091']",
+    "severity": "MATERIAL"
+  },
+  {
+    "claim": "exposure (53) is a strict subset of residual (66)",
+    "method": "set intersection/union on packet ids",
+    "survived": true,
+    "detail": "|E|=53 |R|=66 E<=R=True inter=53 only_R=13",
+    "severity": "MATERIAL"
+  },
+  {
+    "claim": "all 59 printed manuscript values are present and recomputed",
+    "method": "read the reconciliation ledger and require 100%",
+    "survived": true,
+    "detail": "found=59/59 verified=59/59",
+    "severity": "MATERIAL"
+  },
+  {
+    "claim": "the sealed release is unchanged by this audit",
+    "method": "compare whole-tree fingerprint before and after",
+    "survived": true,
+    "detail": "added=[] removed=[] changed=[]",
+    "severity": "MATERIAL"
+  },
+  {
+    "claim": "the revision preserves every previously verified printed value",
+    "method": "check each ledger string is still present in the revised source",
+    "survived": true,
+    "detail": "dropped=[]",
+    "severity": "MATERIAL"
+  },
+  {
+    "claim": "every number the revision added traces to an artifact",
+    "method": "run the provenance tracer and require 100%",
+    "survived": true,
+    "detail": "traced=6/6",
+    "severity": "MATERIAL"
+  },
+  {
+    "claim": "all four case final MRLs recompute from their own price paths",
+    "method": "recompute each final MRL from observations and compare",
+    "survived": true,
+    "detail": "mismatches=[]",
+    "severity": "MATERIAL"
+  },
+  {
+    "claim": "no non-identified final-cohort estimate is printed as a bare point estimate",
+    "method": "scan table rows for Recovery@100 / RMST100 followed by a number",
+    "survived": true,
+    "detail": "candidates=[]",
+    "severity": "MATERIAL"
+  },
+  {
+    "claim": "the paper states the bounds for the non-identified estimands",
+    "method": "require the bounded intervals to appear in the text",
+    "survived": true,
+    "detail": "Recovery@100 in [97.06,100], RMST100 in [5.68,6.85] present",
+    "severity": "MATERIAL"
+  }
+]

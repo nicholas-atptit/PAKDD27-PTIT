@@ -1,0 +1,8 @@
+{
+  "at_utc": "2026-11-02T13:59:36.863369+00:00",
+  "artifacts": 31,
+  "pass_check": true,
+  "criterion": "BYTE_IDENTICAL_DETERMINISTIC_TABLES_PATHS_KM_BOOTSTRAP_AND_EVALUATION; dynamic timestamps and release-status reports excluded",
+  "historical_aggregate_tolerance": 1e-12,
+  "failed": []
+}

@@ -1,0 +1,80 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:44:50.712543+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-001",
+  "final_url": "https://www.bing.com/search?format=rss&q=%22Jasa+Marga+%28Persero%29+Tbk.%22+%22JSMR%22+2024+%28default+OR+merger+OR+fire+OR+suspension+OR+acquisition+OR+sanction+OR+rights+issue%29",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "\"Jasa Marga (Persero) Tbk.\" \"JSMR\" 2024 (default OR merger OR fire OR suspension OR acquisition OR sanction OR rights issue)",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-001/WEB_SEARCH_DISCOVERY.xml",
+  "response_bytes": 7216,
+  "response_sha256": "11e695b2754fbdd16f58a3c6e7687622bc47ecec87009282115a28df7faccdf8",
+  "result_count": 10,
+  "results": [
+    {
+      "description": "Find and open File Explorer in Windows, and customize Quick access by pinning and removing files and folders. Quick access Starting with Windows 11, version 22H2, the known Windows folders\u2014 Desktop, Documents, Downloads, Pictures, Music, and Videos \u2014are available by default as pinned folders in Quick access in both File Explorer Home and the left navigation pane. These default folders are ...",
+      "published_at": "CN, 23 thg 8 2026 15:28:00 GMT",
+      "title": "File Explorer in Windows | Microsoft Support",
+      "url": "https://support.microsoft.com/en-US/Windows/Experience/FileExplorer/file-explorer-in-windows"
+    },
+    {
+      "description": "Windows 11 Windows 10 Um Explorer in Windows 11 zu \u00f6ffnen, w\u00e4hlen Sie ihn auf der Taskleiste oder im Startmen\u00fc aus, oder dr\u00fccken Sie die Windows-Logo-Taste + E auf der Tastatur. Verwenden von Explorer: Um einen Ordner an den Schnellzugriff anzuheften, klicken Sie mit der rechten Maustaste auf den Ordner (oder halten Sie diesen gedr\u00fcckt), und w\u00e4hlen Sie An Schnellzugriff anheften aus ...",
+      "published_at": "CN, 23 thg 8 2026 20:00:00 GMT",
+      "title": "Explorer unter Windows | Microsoft Support",
+      "url": "https://support.microsoft.com/de-de/windows/experience/fileexplorer/file-explorer-in-windows"
+    },
+    {
+      "description": "This tutorial will show you different ways to open File Explorer in Windows 11. File Explorer (\"C:\\\\Windows\\\\explorer.exe\") in Windows 11 helps you get the files you need quickly and easily. Reference...",
+      "published_at": "CN, 23 thg 8 2026 04:08:00 GMT",
+      "title": "Open File Explorer in Windows 11",
+      "url": "https://www.elevenforum.com/t/open-file-explorer-in-windows-11.20591/"
+    },
+    {
+      "description": "Hi All - When I got my new computer a bit over a year ago, I ordered it with Windows 11 Pro. It worked pretty well, but I had one complaint: No matter what I did in folder options, every time I opened a folder in the main pane of File Explorer, the navigation pane on the left would...",
+      "published_at": "CN, 23 thg 8 2026 04:51:00 GMT",
+      "title": "File Explorer has gone back to automatically expanding drive folders in the navigation pane - Windows 11 Forum",
+      "url": "https://www.elevenforum.com/t/file-explorer-has-gone-back-to-automatically-expanding-drive-folders-in-the-navigation-pane.28458/"
+    },
+    {
+      "description": "Windows 11 Windows 10 To check the total disk space left on your Windows 11 device, select File Explorer from the taskbar, and then select This PC on the left. The available space on your drive will appear under Devices and drives.",
+      "published_at": "CN, 23 thg 8 2026 08:11:00 GMT",
+      "title": "Free up drive space in Windows | Microsoft Support",
+      "url": "https://support.microsoft.com/en-US/Windows/Experience/Storage-FileManagement/free-up-drive-space-in-windows"
+    },
+    {
+      "description": "Acc\u00e8s rapide \u00c0 compter de Windows 11, version 22H2, les dossiers Windows connus (Bureau, Documents, T\u00e9l\u00e9chargements, Images, Musique et Vid\u00e9os) sont disponibles par d\u00e9faut en tant que dossiers \u00e9pingl\u00e9s dans Acc\u00e8s rapide dans Explorateur de fichiers Accueil et le volet de navigation gauche.",
+      "published_at": "CN, 23 thg 8 2026 11:24:00 GMT",
+      "title": "Explorateur de fichiers dans Windows | Microsoft Support",
+      "url": "https://support.microsoft.com/fr-FR/Windows/Experience/FileExplorer/file-explorer-in-windows"
+    },
+    {
+      "description": "If you add, change, or delete a file or folder in your OneDrive folder, the file or folder is added, changed, or deleted on the OneDrive website and vice versa. You can work with your synced files directly in File Explorer in Windows or Finder in macOS. Whenever you\u2019re online, any changes that you or others make will sync automatically.",
+      "published_at": "CN, 23 thg 8 2026 08:11:00 GMT",
+      "title": "Sync your computer's files and folders with OneDrive",
+      "url": "https://support.microsoft.com/en-us/onedrive/sync-your-computer-s-files-and-folders-with-onedrive"
+    },
+    {
+      "description": "Acceso r\u00e1pido A partir de Windows 11, versi\u00f3n 22H2, las carpetas conocidas de Windows (Escritorio, Documentos, Descargas, Im\u00e1genes, M\u00fasica y V\u00eddeos) est\u00e1n disponibles de forma predeterminada como carpetas ancladas en Acceso r\u00e1pido, tanto en Explorador de archivos Inicio como en el panel de navegaci\u00f3n izquierdo.",
+      "published_at": "CN, 23 thg 8 2026 08:11:00 GMT",
+      "title": "Explorador de archivos en Windows | Microsoft Support",
+      "url": "https://support.microsoft.com/es-ES/Windows/Experience/FileExplorer/file-explorer-in-windows"
+    },
+    {
+      "description": "Learn how to back up and restore apps, settings, files, photos, and Microsoft Edge favorites and preferences on your Windows PC using Windows Backup.",
+      "published_at": "Th 2, 24 thg 8 2026 04:35:00 GMT",
+      "title": "Back up and restore with Windows Backup | Microsoft Support",
+      "url": "https://support.microsoft.com/en-US/Windows/Experience/Backup-Recovery/back-up-and-restore-with-windows-backup"
+    },
+    {
+      "description": "Summary Zipped (compressed) files reduce file size and bundle multiple files for easier sharing. In Windows, users can create ZIP files via the right\u2011click menu or File Explorer tools. Contents can be extracted using \u201cExtract All\u201d or by dragging files out of the archive.",
+      "published_at": "CN, 23 thg 8 2026 12:14:00 GMT",
+      "title": "Zip and unzip files | Microsoft Support",
+      "url": "https://support.microsoft.com/en-US/Windows/Experience/Storage-FileManagement/zip-and-unzip-files"
+    }
+  ],
+  "route": "WEB_SEARCH_DISCOVERY",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

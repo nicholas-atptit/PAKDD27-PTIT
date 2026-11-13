@@ -1,0 +1,80 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:44:49.605130+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-003",
+  "final_url": "https://www.bing.com/search?format=rss&q=site%3Aidx.co.id+%22PTPP%22+2024+company+announcement",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "site:idx.co.id \"PTPP\" 2024 company announcement",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-003/EXCHANGE_ALTERNATIVE_INTERFACE.xml",
+  "response_bytes": 6351,
+  "response_sha256": "5d7ecd1832237865d5a7093908725a4a8124a550b55924be9e8772f347b4eb0f",
+  "result_count": 10,
+  "results": [
+    {
+      "description": "Delete all cookies Important: If you delete cookies, you may get signed out of sites that remember you. Your saved preferences can also be deleted. This applies whenever a cookie is deleted. On your computer, open Chrome. At the top right, select More Delete browsing data . Select Basic or Advanced Cookies and other site data. Next to \"Time range,\" from the dropdown menu, choose the browsing data time range you want to delete: Last hour Last 24 hours Last 7 days Last 4 weeks All time Check ...",
+      "published_at": "Th 6, 21 thg 8 2026 06:19:00 GMT",
+      "title": "Delete, allow, and manage cookies in Chrome - Google Help",
+      "url": "https://support.google.com/chrome/answer/95647?hl=en&co=GENIE.Platform%3DDesktop"
+    },
+    {
+      "description": "\u8981\u5173\u6ce8\u7684\u91cd\u70b9\u662f\u4e0a\u56fe\u4e2d\u7eff\u8272\u65b9\u6846\u6807\u8bb0\u7684\u8f6f\u4ef6\uff0c\u662f\u5426\u9898\u4e3b\u6240\u9700\u8981\u8fd0\u884c\u7684\u3002 \u5047\u5982\uff0c\u6211\u662f\u8bf4\u5047\u5982\uff0c\u8fd9\u4e2a\u6587\u4ef6\u540d\u201cAacAmbientlighting.exe\u201d\u7684\u8f6f\u4ef6\u786e\u5b9e\u662f\u9898\u4e3b\u6240\u9700\u8981\u8fd0\u884c\u7684\u8f6f\u4ef6\u7684\u8bdd\uff0c\u90a3\u4e48\u5c31\u9700\u8981\u6309\u7167\u84dd\u8272\u65b9\u6846\u4e2d\u6807\u8bb0\u5f97\u64cd\u4f5c\u53bb\u6267\u884c\u5373\u53ef\u3002 \u5bf9\uff0c\u5c31\u662f\u5b89\u88c5 .NET Desktop \u7684 Runtime\u3002 \u5173\u4e8e AacAmbientLighting.exe \u901a\u5e38\u4e0e\u534e\u7855\u7684\u5965\u521b\uff08Armoury Crate\uff09\u8f6f\u4ef6\u53ca\u5176\u76f8\u5173\u7684\u52a8\u6001\u7167\u660e\u63d2\u4ef6\u6709\u5173\u3002",
+      "published_at": "CN, 23 thg 8 2026 22:09:00 GMT",
+      "title": "\u5982\u4f55\u89e3\u51b3You must install .NET Desktop Runtime\u2026\u2026 \uff1f - \u77e5\u4e4e",
+      "url": "https://www.zhihu.com/question/1926320080226070989"
+    },
+    {
+      "description": "How to remove insta post from gooogle? I want to remove my instagram post from google site.",
+      "published_at": "CN, 19 thg 7 2026 15:05:00 GMT",
+      "title": "How to remove insta post from gooogle? - Google Help",
+      "url": "https://support.google.com/websearch/thread/8047077/how-to-remove-insta-post-from-gooogle?hl=en"
+    },
+    {
+      "description": "\u6211\u4e5f\u9047\u89c1\u8fc7\u8fd9\u79cd\u60c5\u51b5 \u89e6\u6478\u5c4f\u6ca1\u53cd\u5e94\u86cb\u5916\u63a5\u9f20\u6807\u80fd\u7528\u7684\u8bdd\u6709\u4e09\u79cd\u53ef\u80fd\u6027\uff1b \u7b14\u8bb0\u672c\u89e6\u6478\u677f\u88ab\u9501\u5b9a\uff0c\u6309\u7ec4\u5408\u4ef6fn+f9\uff08\u4e00\u822c\u90fd\u4ee5\u8fd9\u4e24\u4e2a\u952e\uff09\u4f46\u662flenovo\u662f\u76f4\u63a5\u6309f6\u5c31\u80fd\u6253\u5f00\u6216\u5173\u95ed\u89e6\u6478\u677f\u3002acer\u662f\u4f7f\u7528fn+f7\uff0c\u4e0d\u884c\u7684\u8bdd\u5c31\u770b\u770b\u662f\u4e0d\u662f\u5728bios\u4e2d\u628a\u89e6\u63a7\u677f\u9a71\u52a8\u5173\u95ed\u4e86\uff0c\u5177\u4f53\u7684\u505a\u6cd5\u662f\uff0c\u5f00\u673a\u6309f2\u952e\u8fdb\u5165BIOS \u3002\u5728Advaced--PointingDeivce--\u770b\u770b\u662f\u4e0d\u662f\u9009\u7684\u662fdisabled\uff0c\u5982\u679c\u662f\u7684\u8bdd\u5c31\u6539\u4e3aenable\u5373\u53ef\u3002 2\uff0c\u70b9\u51fb\u5f00\u59cb ...",
+      "published_at": "CN, 23 thg 8 2026 15:42:00 GMT",
+      "title": "\u7535\u8111\u89e6\u6478\u677f\u7a81\u7136\u5931\u7075\uff0c\u4f46\u662f\u5916\u63a5\u9f20\u6807\u53ef\u4ee5\u7528\uff0c\u662f\u600e\u4e48\u56de\u4e8b\uff1f",
+      "url": "https://www.zhihu.com/question/297824823"
+    },
+    {
+      "description": "Insta Booster : free instagram Growth tool for followers , likes , saves , shares ,and views - EZIOxtn/InstaBooster",
+      "published_at": "Th 6, 21 thg 8 2026 18:50:00 GMT",
+      "title": "GitHub - EZIOxtn/InstaBooster: Insta Booster : free instagram Growth ...",
+      "url": "https://github.com/EZIOxtn/InstaBooster"
+    },
+    {
+      "description": "Official implementation of \"Depth Any Panoramas: A Foundation Model for Panoramic Depth Estimation\". - Insta360-Research-Team/DAP",
+      "published_at": "Th 7, 13 thg 6 2026 11:01:00 GMT",
+      "title": "GitHub - Insta360-Research-Team/DAP: Official implementation of \"Depth ...",
+      "url": "https://github.com/Insta360-Research-Team/DAP"
+    },
+    {
+      "description": "GitHub Gist: instantly share code, notes, and snippets.",
+      "published_at": "Th 7, 22 thg 8 2026 11:25:00 GMT",
+      "title": "insta_hack.py \u00b7 GitHub",
+      "url": "https://gist.github.com/eteamin/78a7753e2555275c03bab199c8cc7022"
+    },
+    {
+      "description": "Y You can download and install the Chrome web browser at no charge, and use it to browse the web. Check system requirements to use Chrome To use Chrome on Mac, you ...",
+      "published_at": "CN, 23 thg 8 2026 19:02:00 GMT",
+      "title": "Download Chrome - Google Chrome Help",
+      "url": "https://support.google.com/chrome/answer/16737628?hl=en"
+    },
+    {
+      "description": "Meixi Song1 \u00b7 Dizhe Zhang1,* \u00b7 Hao Ren1,2 \u00b7 Ruiyang Zhang1,3 \u00b7 Bo Du4 \u00b7 Ming-Hsuan Yang5 \u00b7 Lu Qi1,4,* 1 Insta360 Research \u00b7 2 Sun Yat-sen University \u00b7 3 Beihang University \u00b7 4 Wuhan University \u00b7 5 University of California, Merced UniSHARP extends SHARP-style photorealistic monocular view synthesis to universal camera systems. Given a single image from a perspective, wide-FoV, fisheye, or panoramic camera, UniSHARP predicts a 3D Gaussian representation and renders high-quality novel ...",
+      "published_at": "Th 4, 03 thg 6 2026 12:10:00 GMT",
+      "title": "GitHub - Insta360-Research-Team/UniSHARP: Official implementation of ...",
+      "url": "https://github.com/Insta360-Research-Team/UniSHARP"
+    },
+    {
+      "description": "To download Chrome browser for the enterprise: Go to the Chrome browser download page. Choose the channel that you want. Choose the file type that you want. Google recomme",
+      "published_at": "Th 7, 22 thg 8 2026 20:44:00 GMT",
+      "title": "1. Download installer - Chrome Enterprise and Education Help",
+      "url": "https://support.google.com/chrome/a/answer/9020580?hl=en"
+    }
+  ],
+  "route": "EXCHANGE_ALTERNATIVE_INTERFACE",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

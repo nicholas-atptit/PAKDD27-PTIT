@@ -1,0 +1,15 @@
+blocker_id,scope,affected_n,blocks_main_restart,reason,resolution_required
+P2_FOUR_MARKET_CENSUS_MINIMUM_READY,GLOBAL,,True,Terminal-cell coverage below the 80% ceiling floor overall or in any mandatory market.,"Close cells toward maximum feasible coverage; floor remains minimum, never stopping rule."
+P2_EXTERNAL_ACQUISITION_COMPLETE,GLOBAL,,True,"Remaining external routes: exchange bulk responses, licensed/paid archives, authenticated historical access, issuer responses, manual archive retrieval, digitization.",Acquire external evidence; each closure must pass the frozen semantic process.
+P2_FINAL_PRE_OUTCOME_CENSUS_FROZEN,GLOBAL,,True,Maximum-feasible snapshot freeze reserved until acquisition completes.,Freeze snapshot after exhaustion.
+P2_FINAL_PRIMARY_REGISTRY_REBUILT,GLOBAL,,True,Final primary registry not yet rebuilt post-census.,Execute freeze-policy steps 1-6.
+P2_FINAL_EVENT_ORDER_REBUILT_AFTER_CENSUS,GLOBAL,,True,Chronological event ordering is INTERIM.,Execute freeze-policy step 8.
+P2_FINAL_NEXT_SHOCK_CENSOR_PLAN_REBUILT,GLOBAL,,True,Next-shock censor plan is INTERIM and hash-bound to the interim registry.,Execute freeze-policy steps 9-10.
+P2_VIETNAM_PRIMARY_SAMPLE_PRESENT,GLOBAL,,True,Zero validated Vietnamese PRIMARY_SHOCK events.,Legitimate Vietnam evidence acquisition through the full pipeline.
+P2_FINAL_MAIN_COHORT_FROZEN,GLOBAL,,True,Main cohort is INTERIM_PRE_FINAL_CENSUS.,Execute freeze-policy step 14.
+P2_DESCRIPTIVE_RECOVERY_READY,GLOBAL,,True,Descriptive recovery authorization requires all upstream final-freeze gates.,Complete the readiness tree.
+ROW_LEVEL_PRICE_EXCLUSION::V9EVT-05868a4841881084bb6a8a72,ROW_LEVEL,1,False,No authoritative local price series; fail-closed row exclusion (no interpolation/fabrication/future prices).,Licensed authoritative history for this security; event remains in the audit registry.
+ROW_LEVEL_PRICE_EXCLUSION::V9EVT-8e4415719b051155efc4d027,ROW_LEVEL,1,False,No authoritative local price series; fail-closed row exclusion (no interpolation/fabrication/future prices).,Licensed authoritative history for this security; event remains in the audit registry.
+ROW_LEVEL_PRICE_EXCLUSION::V9EVT-9d0ac3c86583ef2b8c45cfdd,ROW_LEVEL,1,False,No authoritative local price series; fail-closed row exclusion (no interpolation/fabrication/future prices).,Licensed authoritative history for this security; event remains in the audit registry.
+ROW_LEVEL_PRICE_EXCLUSION::V9EVT-bf73096d877a6a2cd1e4b86e,ROW_LEVEL,1,False,No authoritative local price series; fail-closed row exclusion (no interpolation/fabrication/future prices).,Licensed authoritative history for this security; event remains in the audit registry.
+ROW_LEVEL_PRICE_EXCLUSION::V9EVT-f5ad5c7256ec1d5959158f0f,ROW_LEVEL,1,False,No authoritative local price series; fail-closed row exclusion (no interpolation/fabrication/future prices).,Licensed authoritative history for this security; event remains in the audit registry.

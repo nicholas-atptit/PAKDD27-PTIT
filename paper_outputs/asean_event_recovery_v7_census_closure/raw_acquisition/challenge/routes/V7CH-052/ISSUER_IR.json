@@ -1,0 +1,80 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:45:10.693315+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-052",
+  "final_url": "https://www.bing.com/search?format=rss&q=%22%22+%22CCET%22+2022+investor+relations+announcement",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "\"\" \"CCET\" 2022 investor relations announcement",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-052/ISSUER_IR.xml",
+  "response_bytes": 5459,
+  "response_sha256": "752b452cca980a5bddab93c902efb536b7262d5fd61f024f5da6526b7460e57d",
+  "result_count": 10,
+  "results": [
+    {
+      "description": "Discover the 5 best walk-in closet layouts to maximize space & style. Explore floor plans like galley-style, double-entry, and island closets.",
+      "published_at": "CN, 23 thg 8 2026 12:50:00 GMT",
+      "title": "5 Best 6x8 Walk in Closet Layout Ideas For Maximum Functionality",
+      "url": "https://designingidea.com/6x8-walk-in-closet-layout-ideas/"
+    },
+    {
+      "description": "Organize smarter with 30 small walk in closet ideas. Discover storage layouts, shelving hacks, and style tips-get your system today now!",
+      "published_at": "Th 7, 22 thg 8 2026 13:34:00 GMT",
+      "title": "30 Small Walk In Closet Ideas to Organize More, Stress Less",
+      "url": "https://suite101.com/30-small-walk-in-closet-ideas/"
+    },
+    {
+      "description": "We walk you through the 3 ways to avoid mistakes in your walk in closet layout! Jump start your walk-in closet layout design & ideas here!",
+      "published_at": "CN, 23 thg 8 2026 14:59:00 GMT",
+      "title": "Walk In Closet Layout: 3 Steps to Avoid Mistakes In Your Closet Design!",
+      "url": "https://thebrainandthebrawn.com/walk-in-closet-layout-design-tips/"
+    },
+    {
+      "description": "Looking for walk-in closet organizing ideas? These clever small walk-in closet ideas will transform the way your home looks. Try these closet organization ideas and enjoy your new wardrobe!",
+      "published_at": "Th 6, 21 thg 8 2026 22:11:00 GMT",
+      "title": "31 The Most Clever Small Walk-In Closet Ideas - Craftsy Hacks",
+      "url": "https://craftsyhacks.com/small-walk-in-closet-ideas/"
+    },
+    {
+      "description": "The Double-sided Layout Parallel or double-sided layouts feature two walls with storage running parallel to each other, separated by a central walking aisle. Double-sided walk-ins\u2019 narrow walk-in closet dimensions are typically 6 feet wide and 4-6 feet long. They\u2019re a great medium-sized option for those with long, narrow spaces.",
+      "published_at": "Th 5, 20 thg 8 2026 06:56:00 GMT",
+      "title": "The Ultimate Guide to Walk-in Closet Dimensions",
+      "url": "https://bossdesigncenter.com/the-ultimate-guide-to-walk-in-closet-dimensions/"
+    },
+    {
+      "description": "A detailed examination of what design elements every walk in wardrobe needs, 9 walk-in wardrobes that will inspire your next renovation, and how you can DIY a flatpack walk in robe at home. Plus, tips from professional interior designers and renovators on how to plan a walk in wardrobe.",
+      "published_at": "CN, 23 thg 8 2026 02:35:00 GMT",
+      "title": "9 of the best walk in wardrobe ideas for your bedroom",
+      "url": "https://www.bhg.com.au/homes/renovating/best-walk-in-wardrobe-design-ideas/"
+    },
+    {
+      "description": "Think that you don\u2019t have space for a walk-in closet? That\u2019s not true, today I\u2019m sharing small, even tiny walk-in closets and ideas to organize them.",
+      "published_at": "CN, 23 thg 8 2026 11:53:00 GMT",
+      "title": "5 Small Walk-In Closet Organization Tips And 40 Ideas",
+      "url": "https://www.digsdigs.com/walk-in-closet-organization/"
+    },
+    {
+      "description": "Discover practical walk-in robe ideas for small spaces. Get clever layout tips, smart storage solutions, and stylish design features with Aussie Cut.",
+      "published_at": "Th 7, 22 thg 8 2026 21:41:00 GMT",
+      "title": "Walk-In Robe Ideas: Small Space Design Guide for 2025",
+      "url": "https://aussiecut.com.au/walk-in-robe-ideas/"
+    },
+    {
+      "description": "Struggling with a small walk-in closet space? Discover smart design layouts, planning strategies & ideas to make the most of your space.",
+      "published_at": "CN, 16 thg 8 2026 14:17:00 GMT",
+      "title": "How to Maximize a Small Walk-In Closet Space | The Wardrobe Man",
+      "url": "https://wardrobeman.com.au/maximize-small-walk-in-closet-space/"
+    },
+    {
+      "description": "Transform your cluttered space with these 15 DIY small walk-in closet designs, including a revolutionary game-changer!",
+      "published_at": "CN, 23 thg 8 2026 02:20:00 GMT",
+      "title": "15 Inspiring DIY Small Walk-In Closet Layouts To Try",
+      "url": "https://newtrendsetter.com/walk-in-closet-layouts/"
+    }
+  ],
+  "route": "ISSUER_IR",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

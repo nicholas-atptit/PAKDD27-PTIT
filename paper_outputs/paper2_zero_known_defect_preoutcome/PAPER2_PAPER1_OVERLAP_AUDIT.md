@@ -1,0 +1,3 @@
+# Paper 1 / Paper 2 overlap audit
+
+Paper 1 owns the event-registry, data-quality, and reproducibility contribution. Paper 2 owns the dynamic post-shock path estimands, censoring design, pre-outcome technical cohort, and eventual recovery/stability analysis. Paper 2 retains only the registry detail needed to establish measurement validity and sample provenance. It does not reproduce Paper 1's full acquisition architecture or claim the registry itself as its main contribution. Internal A-stage names are confined to provenance and appendices. The new scientific narrative describes the multilingual measurement problem, bridge, adversarial validation, and fail-closed adjudication without presenting a software diary.

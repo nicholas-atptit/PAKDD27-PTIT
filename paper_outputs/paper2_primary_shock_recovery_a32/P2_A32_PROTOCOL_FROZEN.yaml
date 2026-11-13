@@ -1,0 +1,39 @@
+schema: P2_A32_PROTOCOL_FROZEN_1.0
+release: P2_A32_VIETNAMESE_SEMANTIC_BRIDGE
+frozen_at_utc: '2026-08-27T08:00:00+00:00'
+pre_outcome: true
+ontology_changed: false
+semantic_threshold_changed: false
+event_definition_changed: false
+price_information_accessible_to_classifier: false
+recovery_information_accessible_to_classifier: false
+future_market_information_accessible_to_classifier: false
+expected_vietnam_population_n: 16143
+bridge_version: P2_A32_BRIDGE_1.0
+v7_rule_version: FROZEN_V7_UNCHANGED
+permitted_changes:
+- source-field preservation
+- UTF-8 and Vietnamese handling
+- attachment and body linkage
+- document-text extraction
+- language and translation normalization
+- semantic-input construction
+- evidence-level tracking
+- schema compatibility
+forbidden_changes:
+- PRIMARY_SHOCK ontology
+- semantic thresholds
+- event materiality thresholds
+- clustering and update-chain science
+- census thresholds
+- timing, price, recovery, relapse, and overlap definitions
+a3_integrity:
+  status: PASS
+  artifacts_checked: 45
+  manifest_sha256: 5ab65dd4a215eb6c821deba85a40811576fcc2ea8e17abdbf3db2ede0cf1ac1d
+  failures: []
+a31_integrity:
+  status: PASS
+  artifacts_checked: 41
+  manifest_sha256: b8bd9095cf9bf861fd4391f0489e112ead0ef99cb1e3a372de09acfa11b4f73b
+  failures: []

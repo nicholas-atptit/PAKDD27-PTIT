@@ -1,0 +1,34 @@
+claim_id,claim,artifact,status
+P2-C01,PRIMARY_SHOCK ontology unchanged; four mandatory markets; Vietnam mandatory.,P2_PROTOCOL_A1.yaml,FROZEN
+P2-C02,80% floor is minimum readiness only; acquisition continues to maximum achievable.,P2_PROTOCOL_A1.yaml; P2_CENSUS_PROGRESS_TO_MAXIMUM.csv,FROZEN
+P2-C03,Canonical branch retains 80 primary shocks; strict A1 robustness yields 25.,P2_SEMANTIC_PRIMARY_CANONICAL.csv; P2_SEMANTIC_STRICT_A1.csv,SUPPORTED
+P2-C04,Row-level technical eligibility (44) preserved independently of global authorization (0).,P2_EVENT_ATTRITION.csv; P2_EVENT_PRICE_ELIGIBILITY.csv,SUPPORTED
+P2-C05,Recovery outcomes are NOT computed; restart gate FALSE with enumerated reasons.,P2_READINESS_GATES.json; P2_BLOCKER_REPORT.md,SUPPORTED
+P2-X01,"Recovery characteristics, KM/RMST/Cox/AFT results, causal or profitability claims.",ABSENT_BY_DESIGN,PROHIBITED_UNTIL_RESTART_ALLOWED
+P2-A2-C01,Event validity separated from cell completeness at row level; census remains the global >=80% per-market floor.,P2_EVENT_VALIDITY_VS_CENSUS_POLICY_A2.yaml; P2_PROTOCOL_A2.yaml,FROZEN
+P2-A2-C02,"Overlapping primaries are right-censored at the next primary session, not deleted; isolated-only retained as strict robustness.",P2_OVERLAP_POLICY_A2.yaml; P2_OVERLAP_RESCUE_AUDIT.csv,FROZEN
+P2-A2-C03,Short follow-up is right-censored; unobserved horizons are never coded as failures; upstream rule audited equivalent.,P2_FOLLOWUP_POLICY_A2.yaml; P2_FOLLOWUP_RESCUE_AUDIT.csv,FROZEN
+P2-A2-C04,CENSUS_ONLY_TECHNICAL_N = 51 confirmed arithmetically (44 + 7); eligibility flags untouched.,P2_TECHNICAL_SAMPLE_CEILING_AUDIT.csv,SUPPORTED
+P2-A2-C05,Known-primary scientifically usable N = 75 of 80; FINAL_PRIMARY_N UNKNOWN_PRE_CENSUS_COMPLETION.,P2_SAMPLE_RESCUE_WATERFALL.csv; P2_READINESS_GATES.json,SUPPORTED
+P2-X02,"Any recovery outcome, KM/RMST/Cox/AFT result, or outcome-informed selection decision.",ABSENT_BY_DESIGN,PROHIBITED_UNTIL_RESTART_ALLOWED
+P2-A2-S01,"The high-stringency subset is a STRICT_EVIDENCE_SENSITIVITY_COHORT (N=8: ID 3/MY 1/TH 4/VN 0), not an automatically powered inferential robustness sample.",P2_STRICT_EVIDENCE_SENSITIVITY_POLICY_A2.yaml; P2_STRICT_SAMPLE_ADEQUACY.csv,FROZEN
+P2-A2-S02,"Strict evidence sensitivity READY while strict inferential robustness is NOT_RUN_SAMPLE_UNSUPPORTED (VN=0, MY=1); neither gate blocks the main cohort.",P2_READINESS_GATES.json; P2_STRICT_EVIDENCE_SENSITIVITY_POLICY_A2.md,SUPPORTED
+P2-A2-S03,Strict inferential readiness may upgrade only via the automatic rule-based criterion after final cohort freeze and first outcomes; selection never changes based on outcomes.,P2_STRICT_EVIDENCE_SENSITIVITY_POLICY_A2.yaml,FROZEN
+P2-X03,'The robustness test confirms the result' or any strict-subset replication claim before inferential robustness is supported.,ABSENT_BY_DESIGN,PROHIBITED_UNTIL_RESTART_ALLOWED
+P2-H01,KNOWN_PRIMARY_N = 80,P2_ALL_80_PRIMARY_ELIGIBILITY_AUDIT.csv,SUPPORTED_PRE_OUTCOME
+P2-H02,KNOWN_PRIMARY_USABLE_MAIN_N = 75,P2_MAIN_COHORT_A2.csv,SUPPORTED_PRE_OUTCOME
+P2-H03,KNOWN_PRIMARY_PRICE_EXCLUDED_N = 5 (row-level exclusions only),P2_GLOBAL_VS_ROW_BLOCKERS.csv,SUPPORTED_PRE_OUTCOME
+P2-H04,STRICT_CURRENT_N = 8 (ID3/MY1/TH4/VN0),P2_STRICT_EVIDENCE_SENSITIVITY_COHORT_A2.csv,SUPPORTED_PRE_OUTCOME
+P2-H05,FINAL_PRIMARY_N,P2_TECHNICAL_SAMPLE_CEILING_AUDIT.csv,UNKNOWN_PRE_CENSUS_COMPLETION
+P2-H06,FINAL_TECHNICAL_N,P2_TECHNICAL_SAMPLE_CEILING_AUDIT.csv,UNKNOWN_PRE_CENSUS_COMPLETION
+P2-H07,STRICT_STRUCTURAL_SENSITIVITY,P2_READINESS_GATES.json,READY_PRE_OUTCOME
+P2-H08,STRICT_OUTCOME_SENSITIVITY,P2_READINESS_GATES.json,NOT_AUTHORIZED_PRE_OUTCOME
+P2-H09,STRICT_INFERENTIAL_ROBUSTNESS,P2_READINESS_GATES.json,NOT_RUN_SAMPLE_UNSUPPORTED
+P2-H10,RECOVERY_OUTCOMES,ABSENT_BY_DESIGN,PROHIBITED_UNTIL_AUTHORIZED
+P2-H11,FOUR_MARKET_HETEROGENEITY,ABSENT_BY_DESIGN,PROHIBITED_UNTIL_POST_OUTCOME_ADEQUACY
+P2-H12,CAUSAL_EFFECT,ABSENT_BY_DESIGN,PROHIBITED
+P2-H13,PROFITABILITY,ABSENT_BY_DESIGN,PROHIBITED
+P2-H14,ALPHA,ABSENT_BY_DESIGN,PROHIBITED
+P2-H15,Census gaps oracle-verified: 80% 420/438; 85% 494/496; 90% 569/570; 95% 643/645; 98% 688/688; 100% 717/717 (overall-only / joint-per-market).,P2_CENSUS_GAP_RECONCILIATION_REPORT.md; P2_READINESS_GATES.json census_gap_oracle,SUPPORTED_PRE_OUTCOME
+P2-H16,"Pre-fix census-gap pairs 351/497, 569/631, 643/683, and 688/713 are rejected by the independent regression fixture and absent from census-gap artifacts.",tests/event_recovery/test_paper_split_paper2_arithmetic_oracle.py,SUPPORTED_PRE_OUTCOME
+P2-H17,Vietnam blocker derived from canonical positive gate only: BLOCK_VIETNAM_PRIMARY = NOT P2_VIETNAM_PRIMARY_SAMPLE_PRESENT.,P2_READINESS_GATES.json positive_predicate_semantics,SUPPORTED_PRE_OUTCOME

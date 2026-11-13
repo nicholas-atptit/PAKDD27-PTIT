@@ -1,0 +1,18 @@
+schema: P2_A31_EXTERNAL_EVIDENCE_INGESTION_1.0
+dropzone: malaysia_bursa
+evidence_only: true
+synthetic_or_example_evidence_forbidden: true
+required_metadata:
+- expectation_id
+- source_authority
+- source_url_or_export_reference
+- retrieved_at_utc
+- original_filename
+- sha256
+- bytes
+- license_or_access_basis
+ingestion_policy:
+  preserve_source_bytes: true
+  no_semantic_inference_to_close_cells: true
+  no_price_or_recovery_inputs_for_semantic_qa: true
+  manual_review_required_before_promotion: true

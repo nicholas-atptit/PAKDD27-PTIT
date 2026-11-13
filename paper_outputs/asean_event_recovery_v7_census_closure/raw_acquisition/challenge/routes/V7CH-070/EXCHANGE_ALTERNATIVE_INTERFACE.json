@@ -1,0 +1,80 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:45:21.113003+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-070",
+  "final_url": "https://www.bing.com/search?format=rss&q=site%3Aset.or.th+%22INTUCH%22+2025+company+announcement",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "site:set.or.th \"INTUCH\" 2025 company announcement",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-070/EXCHANGE_ALTERNATIVE_INTERFACE.xml",
+  "response_bytes": 5665,
+  "response_sha256": "b76f296115dfb13eebd8cda63959ca7adb1dd45d23421314921ccd798ff41e62",
+  "result_count": 10,
+  "results": [
+    {
+      "description": "Get help in Windows 11 using 10 proven methods. From the Get Help app and troubleshooters to Copilot and Microsoft support\u2014fix any Windows problem fast.",
+      "published_at": "CN, 23 thg 8 2026 02:42:00 GMT",
+      "title": "How to Get Help in Windows 11: 10 Ways That Actually Work",
+      "url": "https://www.how2shout.com/how-to/how-to-get-help-in-windows-11.html"
+    },
+    {
+      "description": "Ways to Get Help in Windows 11 Open the Get Help app, type what's going on, then use the suggestions to fix the issue. Open your Settings app and navigate to System > Troubleshoot > Other troubleshooters to run a troubleshooter that can help with your issue.",
+      "published_at": "Th 2, 24 thg 8 2026 01:29:00 GMT",
+      "title": "How to Get Help in Windows 11: 3 Quick & Easy Ways",
+      "url": "https://www.wikihow.com/Get-Help-in-Windows-11"
+    },
+    {
+      "description": "Learn how to get help in Windows 11 with built-in support tools, troubleshooting guides, and Microsoft's virtual assistant for quick problem resolution",
+      "published_at": "CN, 23 thg 8 2026 08:32:00 GMT",
+      "title": "How To Get Help In Windows 11 (All Methods)",
+      "url": "https://thetechgorilla.com/how-to-get-help-in-windows-11/"
+    },
+    {
+      "description": "Windows 11 has built-in tools and resources that make it easy to get the help you need. Whether you\u2019re troubleshooting something on your own or contacting Microsoft support, here\u2019s a full guide on how to get help in Windows 11.",
+      "published_at": "Th 2, 24 thg 8 2026 00:10:00 GMT",
+      "title": "How to Get Help in Windows 11: Complete Guide to Windows 11 Support",
+      "url": "https://www.izoate.com/blog/how-to-get-help-in-windows-11-complete-guide-to-windows-11-support/"
+    },
+    {
+      "description": "Need help with Windows 11? Whether it\u2019s a system error, missing feature, or setup issue, this guide shows you exactly where to find answers, tools, and live support \u2013 fast. Follow these steps to solve any Windows 11 problem with built-in help options and expert tips.",
+      "published_at": "Th 5, 06 thg 11 2025 09:01:00 GMT",
+      "title": "How to get Help in Windows 11 [Fast] - MSPoweruser",
+      "url": "https://mspoweruser.com/how-to-get-help-in-windows-11/"
+    },
+    {
+      "description": "Stuck on a PC issue? Learn exactly how to get help in Windows 11 instantly. Discover how to use the built-in app, Windows Copilot, or contact a live Microsoft support agent today.",
+      "published_at": "CN, 23 thg 8 2026 08:04:00 GMT",
+      "title": "How to Get Help in Windows 11 & 10: 18 Fast Methods",
+      "url": "https://geekzag.com/guides/computers/how-to-get-help-in-windows-11-10/"
+    },
+    {
+      "description": "Find the Windows help and support you need. From account setup to device support, search for quick answers and helpful resources so you can get the most out of Windows.",
+      "published_at": "Th 6, 29 thg 5 2026 14:18:00 GMT",
+      "title": "Windows Help & Support: Find Quick Answers & Helpful Resources ...",
+      "url": "https://www.microsoft.com/en-us/windows/help-and-support"
+    },
+    {
+      "description": "Learn how to get help in Windows 11 using the Get Help app, F1, troubleshooters, Quick Assist, and more \u2014 with tips on which method actually works.",
+      "published_at": "CN, 23 thg 8 2026 04:43:00 GMT",
+      "title": "How to Get Help in Windows 11: Every Built-In Option Explained",
+      "url": "https://www.needsomefun.net/how-to-get-help-in-windows-11/"
+    },
+    {
+      "description": "Click on Search from the toolbar. Type in Get Help. Now, select Open. That\u2019s it, you can search for your issue. Your computer has a dedicated shortcut key to open help in different windows. You can press the F1 key across a browser, File Explorer, and Microsoft apps to open help centers directly.",
+      "published_at": "CN, 23 thg 8 2026 18:12:00 GMT",
+      "title": "How to Get Help in Windows 11 - TechCult",
+      "url": "https://techcult.com/how-to-get-help-in-windows-11/"
+    },
+    {
+      "description": "Learn the best ways to get help in Windows 11 PC. Using these ways you can find help to solve issues in Windows 11.",
+      "published_at": "CN, 23 thg 8 2026 06:02:00 GMT",
+      "title": "How to Get Help in Windows 11: Complete Guide - TechCommuters",
+      "url": "https://www.techcommuters.com/how-to-get-help-in-windows-11/"
+    }
+  ],
+  "route": "EXCHANGE_ALTERNATIVE_INTERFACE",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

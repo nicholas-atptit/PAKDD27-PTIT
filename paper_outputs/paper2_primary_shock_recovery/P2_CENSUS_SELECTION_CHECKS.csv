@@ -1,0 +1,6 @@
+check,result
+uses_only_pre_outcome_characteristics,PASS
+post_event_returns_used_anywhere,PASS_NONE_PRESENT
+missing_evidence_counted_as_zero,PASS_EXPLICIT_MISSINGNESS_NOTE
+coverage_by_market_and_year_reported,PASS
+unresolved_cells_used_as_controls_or_zeros,PASS_NEVER

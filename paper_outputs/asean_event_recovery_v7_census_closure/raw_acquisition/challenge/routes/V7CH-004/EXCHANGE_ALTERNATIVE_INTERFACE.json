@@ -1,0 +1,80 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:44:49.616613+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-004",
+  "final_url": "https://www.bing.com/search?format=rss&q=site%3Aidx.co.id+%22BBRI%22+2024+company+announcement",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "site:idx.co.id \"BBRI\" 2024 company announcement",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-004/EXCHANGE_ALTERNATIVE_INTERFACE.xml",
+  "response_bytes": 5360,
+  "response_sha256": "0b961b1dc941d2a73a6c107895a02e9233a6f644ab4741971890818b03b5d740",
+  "result_count": 10,
+  "results": [
+    {
+      "description": "Track PT Bank Rakyat Indonesia (Persero) Tbk Class B stock price today with the live chart. Find BBRI news, trading ideas, forecasts, financials, and more.",
+      "published_at": "Th 7, 22 thg 8 2026 04:59:00 GMT",
+      "title": "BBRI Stock Price and Chart \u2014 IDX:BBRI \u2014 TradingView",
+      "url": "https://www.tradingview.com/symbols/IDX-BBRI/"
+    },
+    {
+      "description": "Get real-time stock quotes, news, financial details, and analytics for Bank Rakyat Indonesia (Persero) Tbk PT from Google Finance.",
+      "published_at": "Th 2, 24 thg 8 2026 03:59:00 GMT",
+      "title": "Bank Rakyat Indonesia (Persero) Tbk PT (BBRI) Stock Price & News ...",
+      "url": "https://www.google.com/finance/quote/BBRI:IDX"
+    },
+    {
+      "description": "Day's Range: 3,190 - 3,240 52 Weeks' Range: 2,540 - 4,270 Company: Bank Rakyat Indonesia Stock Code: BBRI Currency: IDR view more",
+      "published_at": "Th 2, 24 thg 8 2026 02:12:00 GMT",
+      "title": "PT. Bank Rakyat Indonesia (Persero) Tbk. - Investor Relations: Home",
+      "url": "https://www.ir-bri.com/"
+    },
+    {
+      "description": "Find the latest PT Bank Rakyat Indonesia (Persero) Tbk (BBRI.JK) stock quote, history, news and other vital information to help you with your stock trading and investing.",
+      "published_at": "Th 6, 29 thg 8 2025 11:28:00 GMT",
+      "title": "PT Bank Rakyat Indonesia (Persero) Tbk (BBRI.JK)",
+      "url": "https://finance.yahoo.com/quote/BBRI.JK/"
+    },
+    {
+      "description": "Get the latest PT Bank Rakyat Indonesia (Persero) Tbk (IDX:BBRI) stock price quote with financials, statistics, dividends, charts, historical data and more.",
+      "published_at": "CN, 23 thg 8 2026 20:35:00 GMT",
+      "title": "PT Bank Rakyat Indonesia (Persero) Tbk (IDX:BBRI)",
+      "url": "https://stockanalysis.com/quote/idx/BBRI/"
+    },
+    {
+      "description": "Info Saham BRI Terakhir diperbarui 2026/08/21 16:14:53 Untuk transaksi kurang dari eq. USD 2.500 Lebih Lanjut BBRI 3.220,00 +30.00 (+2.87%) Volume 349.663.900,00 Day's Range 3.160,00 - 3.250,00 52wk Range 2.540,00 - 4.270,00",
+      "published_at": "CN, 23 thg 8 2026 17:01:00 GMT",
+      "title": "Home - Bank BRI | Melayani Dengan Setulus Hati",
+      "url": "https://bri.co.id/web/guest/id"
+    },
+    {
+      "description": "\u67e5\u770b\u6700\u65b0\u7684PT Bank Rakyat Indonesia (Persero) Tbk (BBRI.JK) \u80a1\u7968\u5831\u50f9\u3001\u8a18\u9304\u3001\u65b0\u805e\u53ca\u5176\u4ed6\u91cd\u8981\u8cc7\u8a0a\uff0c\u52a9\u4f60\u8ce3\u8cb7\u80a1\u7968\u53ca\u6295\u8cc7\u3002",
+      "published_at": "Th 4, 15 thg 4 2026 05:59:00 GMT",
+      "title": "PT Bank Rakyat Indonesia (Persero) Tbk (BBRI.JK)",
+      "url": "https://hk.finance.yahoo.com/quote/BBRI.JK/"
+    },
+    {
+      "description": "Buildwise (previously BBRI) is a private research institute founded in 1959 under impulse of the National Federation of Belgian Building Contractors in application of the so-called \"De Groote\" decree-law of 1947.",
+      "published_at": "Th 6, 21 thg 8 2026 10:01:00 GMT",
+      "title": "Buildwise - The innovation center for the Construction sector",
+      "url": "https://www.buildwise.be/en/"
+    },
+    {
+      "description": "Bank Rakyat Indonesia Persero stock price live, this page displays JK BBRI stock exchange data. View the BBRI premarket stock price ahead of the market session or assess the after hours quote.",
+      "published_at": "Th 2, 23 thg 2 2026 16:25:00 GMT",
+      "title": "Bank Rakyat Indonesia Persero Stock Price Today | JK: BBRI Live ...",
+      "url": "https://www.investing.com/equities/bank-rakyat-in"
+    },
+    {
+      "description": "PT Bank Rakyat Indonesia (Persero) Tbk (lit. \"Indonesian People's Bank\"), commonly known as Bank BRI or just BRI, is one of the largest banks in Indonesia. [7] It specialises in small scale and microfinance [8] style borrowing from and lending to its approximately 30 million retail clients through its over 8,600 branches, units and rural service posts. It also has a comparatively small, but ...",
+      "published_at": "Th 2, 24 thg 8 2026 03:16:00 GMT",
+      "title": "Bank Rakyat Indonesia - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Bank_Rakyat_Indonesia"
+    }
+  ],
+  "route": "EXCHANGE_ALTERNATIVE_INTERFACE",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

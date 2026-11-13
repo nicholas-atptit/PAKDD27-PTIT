@@ -1,0 +1,525 @@
+{
+  "access_control_bypass_used": false,
+  "acquisition_method": "OFFICIAL_IDX_CANONICAL_MIRROR_EXACT_GAP_QUERY",
+  "archive_pages_inspected": 1,
+  "attempt_timestamp": "2026-08-24T05:29:43.120239+00:00",
+  "closure_evidence": "NONTERMINAL_EXACT_GAP_ATTEMPT;NO_COMPLETE_ENUMERATION_EVIDENCE",
+  "date_range_observed_end": "2023-08-24",
+  "date_range_observed_start": "2023-01-01",
+  "final_url": "https://block.idx.id/primary/NewsAnnouncement/GetAllAnnouncement?keywords=LPPF&pageNumber=1&pageSize=1000&dateFrom=20230101&dateTo=20230824&lang=en",
+  "http_access_result": "HTTP_200",
+  "http_status": 200,
+  "market": "Indonesia",
+  "notes": "Old-window IDX response cannot establish full archive enumeration.",
+  "ontology_filter_applied": false,
+  "primary_status_after": "PARTIAL",
+  "primary_status_before": "PARTIAL",
+  "provider_declared_total": 9,
+  "records_retrieved": 9,
+  "request_error": "",
+  "request_params": {
+    "dateFrom": "20230101",
+    "dateTo": "20230824",
+    "keywords": "LPPF",
+    "lang": "en",
+    "pageNumber": 1,
+    "pageSize": 1000
+  },
+  "request_url": "https://block.idx.id/primary/NewsAnnouncement/GetAllAnnouncement",
+  "response_bytes": 32586,
+  "response_headers": {
+    "Age": "0",
+    "CF-RAY": "a2fff60898177a6b-HKG",
+    "Cache-Control": "public, max-age=300",
+    "Connection": "keep-alive",
+    "Content-Encoding": "gzip",
+    "Content-Type": "application/json; charset=utf-8",
+    "Date": "Mon, 24 Aug 2026 05:29:45 GMT",
+    "Expires": "-1",
+    "Permissions-Policy": "geolocation=(), camera=(), microphone=()",
+    "Referrer-Policy": "strict-origin-when-cross-origin",
+    "Server": "cloudflare",
+    "Set-Cookie": "EGRUM_BTM=449dc070-e9cd-450b-9d44-ff0e587a6361#~#1.B.11||0; path=/; secure, __cf_bm=Ks4maYoPNvKYtfzghmgXVYewu5jJeEd1ehTtOHKpSgE-1787549385.0581968-1.0.1.1-R5nzDL7anon0mNJDACC4hzS.9CMODFo5e2IoZZT6MSr8EgFeJKNul0YGrAf_lvo7sls2tSzWj98XVZJF3UVFVzzklWMRM_gY8YQTNgHOVYj6u7bzpwOdyxyXiLmATokm; HttpOnly; SameSite=None; Secure; Path=/; Domain=idx.id; Expires=Mon, 24 Aug 2026 05:59:45 GMT",
+    "Strict-Transport-Security": "max-age=63072000; includeSubDomains; preload, max-age=31536000; includeSubDomains; preload",
+    "Transfer-Encoding": "chunked",
+    "X-Cache": "MISS",
+    "X-Cache-Hits": "0",
+    "X-Content-Type-Options": "nosniff, nosniff",
+    "X-Frame-Options": "SAMEORIGIN, SAMEORIGIN",
+    "X-Permitted-Cross-Domain-Policies": "strict-origin-when-cross-origin;",
+    "X-Served-By": "app1",
+    "X-XSS-Protection": "0",
+    "cf-cache-status": "DYNAMIC"
+  },
+  "response_json": {
+    "ItemCount": 9,
+    "Items": [
+      {
+        "AnnouncementNo": "102/MDS/CSL/8/2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/a0bdeaa47d_8fe67db90a.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230823_LPPF_Laporan Informasi dan Fakta Material_31383234.pdf",
+            "PDFFilename": "a0bdeaa47d_8fe67db90a.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/211cdf2086_4757e1b4e0.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230823_LPPF_Laporan Informasi dan Fakta Material_31383234_lamp2.pdf",
+            "PDFFilename": "211cdf2086_4757e1b4e0.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/b05a7454f6_2c50063294.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230823_LPPF_Laporan Informasi dan Fakta Material_31383234_lamp1.pdf",
+            "PDFFilename": "b05a7454f6_2c50063294.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/63f8a65fb2_5a59a0d603.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230823_LPPF_Laporan Informasi dan Fakta Material_31383234_lamp4.pdf",
+            "PDFFilename": "63f8a65fb2_5a59a0d603.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/7fd79d3c95_edd348b863.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230823_LPPF_Laporan Informasi dan Fakta Material_31383234_lamp3.pdf",
+            "PDFFilename": "7fd79d3c95_edd348b863.pdf"
+          }
+        ],
+        "Code": "LPPF                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230824162000-102/MDS/CSL/8/2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31383234-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31383234-0\",\"PDFFilename\":\"211cdf2086_4757e1b4e0.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/211cdf2086_4757e1b4e0.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230823_LPPF_Laporan Informasi dan Fakta Material_31383234_lamp2.pdf\"},{\"JMSXGroupID\":\"f-31383234-0\",\"PDFFilename\":\"b05a7454f6_2c50063294.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/b05a7454f6_2c50063294.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230823_LPPF_Laporan Informasi dan Fakta Material_31383234_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31383234-0\",\"PDFFilename\":\"63f8a65fb2_5a59a0d603.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/63f8a65fb2_5a59a0d603.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230823_LPPF_Laporan Informasi dan Fakta Material_31383234_lamp4.pdf\"},{\"JMSXGroupID\":\"f-31383234-0\",\"PDFFilename\":\"7fd79d3c95_edd348b863.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/7fd79d3c95_edd348b863.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230823_LPPF_Laporan Informasi dan Fakta Material_31383234_lamp3.pdf\"},{\"JMSXGroupID\":\"f-31383234-0\",\"PDFFilename\":\"a0bdeaa47d_8fe67db90a.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/a0bdeaa47d_8fe67db90a.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230823_LPPF_Laporan Informasi dan Fakta Material_31383234.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-08-24T16:20:00",
+        "Title": "Material Information or Facts Report Press Release"
+      },
+      {
+        "AnnouncementNo": "100/MDS/CSL/8/2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/e2fea6406a_aec77f84c9.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230808_LPPF_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31359035.pdf",
+            "PDFFilename": "e2fea6406a_aec77f84c9.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/f8fe710c7a_e21cce5b21.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230808_LPPF_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31359035_lamp2.pdf",
+            "PDFFilename": "f8fe710c7a_e21cce5b21.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/c31ff15a5e_bd3b08ad86.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230808_LPPF_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31359035_lamp4.pdf",
+            "PDFFilename": "c31ff15a5e_bd3b08ad86.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/118bfb027d_a87c93331d.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230808_LPPF_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31359035_lamp1.pdf",
+            "PDFFilename": "118bfb027d_a87c93331d.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/ebc2c037fb_faff069f45.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230808_LPPF_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31359035_lamp3.pdf",
+            "PDFFilename": "ebc2c037fb_faff069f45.pdf"
+          }
+        ],
+        "Code": "LPPF                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230808145246-100/MDS/CSL/8/2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31359035-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31359035-0\",\"PDFFilename\":\"f8fe710c7a_e21cce5b21.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/f8fe710c7a_e21cce5b21.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230808_LPPF_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31359035_lamp2.pdf\"},{\"JMSXGroupID\":\"f-31359035-0\",\"PDFFilename\":\"c31ff15a5e_bd3b08ad86.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/c31ff15a5e_bd3b08ad86.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230808_LPPF_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31359035_lamp4.pdf\"},{\"JMSXGroupID\":\"f-31359035-0\",\"PDFFilename\":\"118bfb027d_a87c93331d.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/118bfb027d_a87c93331d.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230808_LPPF_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31359035_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31359035-0\",\"PDFFilename\":\"ebc2c037fb_faff069f45.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/ebc2c037fb_faff069f45.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230808_LPPF_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31359035_lamp3.pdf\"},{\"JMSXGroupID\":\"f-31359035-0\",\"PDFFilename\":\"e2fea6406a_aec77f84c9.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/e2fea6406a_aec77f84c9.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230808_LPPF_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31359035.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-08-08T14:52:46",
+        "Title": "Monthly Report of Securities Holders Registration"
+      },
+      {
+        "AnnouncementNo": "098/MDS/CSL/8/2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/635b8c0cf8_a279b2ee71.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230802_LPPF_Laporan Informasi dan Fakta Material_31357124.pdf",
+            "PDFFilename": "635b8c0cf8_a279b2ee71.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/aa0615272b_5cee233819.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230802_LPPF_Laporan Informasi dan Fakta Material_31357124_lamp1.pdf",
+            "PDFFilename": "aa0615272b_5cee233819.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/a757b44e3f_96d09016af.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230802_LPPF_Laporan Informasi dan Fakta Material_31357124_lamp2.pdf",
+            "PDFFilename": "a757b44e3f_96d09016af.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/542e532140_9221cb1bf3.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230802_LPPF_Laporan Informasi dan Fakta Material_31357124_lamp3.pdf",
+            "PDFFilename": "542e532140_9221cb1bf3.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/72bb1e6ba2_4cacb98277.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230802_LPPF_Laporan Informasi dan Fakta Material_31357124_lamp4.pdf",
+            "PDFFilename": "72bb1e6ba2_4cacb98277.pdf"
+          }
+        ],
+        "Code": "LPPF                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230803162510-098/MDS/CSL/8/2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31357124-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31357124-0\",\"PDFFilename\":\"aa0615272b_5cee233819.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/aa0615272b_5cee233819.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230802_LPPF_Laporan Informasi dan Fakta Material_31357124_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31357124-0\",\"PDFFilename\":\"a757b44e3f_96d09016af.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/a757b44e3f_96d09016af.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230802_LPPF_Laporan Informasi dan Fakta Material_31357124_lamp2.pdf\"},{\"JMSXGroupID\":\"f-31357124-0\",\"PDFFilename\":\"542e532140_9221cb1bf3.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/542e532140_9221cb1bf3.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230802_LPPF_Laporan Informasi dan Fakta Material_31357124_lamp3.pdf\"},{\"JMSXGroupID\":\"f-31357124-0\",\"PDFFilename\":\"72bb1e6ba2_4cacb98277.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/72bb1e6ba2_4cacb98277.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230802_LPPF_Laporan Informasi dan Fakta Material_31357124_lamp4.pdf\"},{\"JMSXGroupID\":\"f-31357124-0\",\"PDFFilename\":\"635b8c0cf8_a279b2ee71.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/635b8c0cf8_a279b2ee71.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230802_LPPF_Laporan Informasi dan Fakta Material_31357124.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-08-03T16:25:10",
+        "Title": "Material Information or Facts Report Press Release"
+      },
+      {
+        "AnnouncementNo": "099/MDS/CSL/8/2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/598b4ab846_6878e21c40.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230803_LPPF_Laporan Informasi dan Fakta Material_31357561.pdf",
+            "PDFFilename": "598b4ab846_6878e21c40.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/64499b6207_ed1eb5384f.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230803_LPPF_Laporan Informasi dan Fakta Material_31357561_lamp4.pdf",
+            "PDFFilename": "64499b6207_ed1eb5384f.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/d21ce71063_fb644f1dd7.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230803_LPPF_Laporan Informasi dan Fakta Material_31357561_lamp1.pdf",
+            "PDFFilename": "d21ce71063_fb644f1dd7.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/c034401133_57610f303e.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230803_LPPF_Laporan Informasi dan Fakta Material_31357561_lamp2.pdf",
+            "PDFFilename": "c034401133_57610f303e.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/6f81c94a4c_8ee5c3a9c2.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230803_LPPF_Laporan Informasi dan Fakta Material_31357561_lamp3.pdf",
+            "PDFFilename": "6f81c94a4c_8ee5c3a9c2.pdf"
+          }
+        ],
+        "Code": "LPPF                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230803123626-099/MDS/CSL/8/2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31357561-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31357561-0\",\"PDFFilename\":\"64499b6207_ed1eb5384f.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/64499b6207_ed1eb5384f.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230803_LPPF_Laporan Informasi dan Fakta Material_31357561_lamp4.pdf\"},{\"JMSXGroupID\":\"f-31357561-0\",\"PDFFilename\":\"d21ce71063_fb644f1dd7.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/d21ce71063_fb644f1dd7.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230803_LPPF_Laporan Informasi dan Fakta Material_31357561_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31357561-0\",\"PDFFilename\":\"c034401133_57610f303e.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/c034401133_57610f303e.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230803_LPPF_Laporan Informasi dan Fakta Material_31357561_lamp2.pdf\"},{\"JMSXGroupID\":\"f-31357561-0\",\"PDFFilename\":\"6f81c94a4c_8ee5c3a9c2.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/6f81c94a4c_8ee5c3a9c2.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230803_LPPF_Laporan Informasi dan Fakta Material_31357561_lamp3.pdf\"},{\"JMSXGroupID\":\"f-31357561-0\",\"PDFFilename\":\"598b4ab846_6878e21c40.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/598b4ab846_6878e21c40.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230803_LPPF_Laporan Informasi dan Fakta Material_31357561.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-08-03T12:36:26",
+        "Title": "Material Information or Facts Report Clarification Statement regarding Negative Equity submitted in the Appendix to the Company's letter."
+      },
+      {
+        "AnnouncementNo": "093/MDS/CSL/7/2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/feb7ec4205_d0a35da8a3.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230727_LPPF_Laporan Informasi dan Fakta Material_31354946.pdf",
+            "PDFFilename": "feb7ec4205_d0a35da8a3.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/4e1efa63ae_9b056ac076.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230727_LPPF_Laporan Informasi dan Fakta Material_31354946_lamp2.pdf",
+            "PDFFilename": "4e1efa63ae_9b056ac076.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/7858d200a1_01a396ff8d.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230727_LPPF_Laporan Informasi dan Fakta Material_31354946_lamp4.pdf",
+            "PDFFilename": "7858d200a1_01a396ff8d.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/c4142915d1_93d02c15e7.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230727_LPPF_Laporan Informasi dan Fakta Material_31354946_lamp1.pdf",
+            "PDFFilename": "c4142915d1_93d02c15e7.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/de90567186_601eaca2ec.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230727_LPPF_Laporan Informasi dan Fakta Material_31354946_lamp3.pdf",
+            "PDFFilename": "de90567186_601eaca2ec.pdf"
+          }
+        ],
+        "Code": "LPPF                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230728161622-093/MDS/CSL/7/2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31354946-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31354946-0\",\"PDFFilename\":\"4e1efa63ae_9b056ac076.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/4e1efa63ae_9b056ac076.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230727_LPPF_Laporan Informasi dan Fakta Material_31354946_lamp2.pdf\"},{\"JMSXGroupID\":\"f-31354946-0\",\"PDFFilename\":\"7858d200a1_01a396ff8d.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/7858d200a1_01a396ff8d.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230727_LPPF_Laporan Informasi dan Fakta Material_31354946_lamp4.pdf\"},{\"JMSXGroupID\":\"f-31354946-0\",\"PDFFilename\":\"c4142915d1_93d02c15e7.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/c4142915d1_93d02c15e7.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230727_LPPF_Laporan Informasi dan Fakta Material_31354946_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31354946-0\",\"PDFFilename\":\"de90567186_601eaca2ec.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/de90567186_601eaca2ec.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230727_LPPF_Laporan Informasi dan Fakta Material_31354946_lamp3.pdf\"},{\"JMSXGroupID\":\"f-31354946-0\",\"PDFFilename\":\"feb7ec4205_d0a35da8a3.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/feb7ec4205_d0a35da8a3.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230727_LPPF_Laporan Informasi dan Fakta Material_31354946.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-07-28T16:16:22",
+        "Title": "Material Information or Facts Report Press Release"
+      },
+      {
+        "AnnouncementNo": "095/MDS/CSL/7/2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/b4a16f0792_06cbbf033e.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230727_LPPF_Laporan Informasi dan Fakta Material_31354771.pdf",
+            "PDFFilename": "b4a16f0792_06cbbf033e.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/78b33de4af_3481f7f446.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230727_LPPF_Laporan Informasi dan Fakta Material_31354771_lamp1.pdf",
+            "PDFFilename": "78b33de4af_3481f7f446.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/fc1a132d1d_b204a9d9a1.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230727_LPPF_Laporan Informasi dan Fakta Material_31354771_lamp2.pdf",
+            "PDFFilename": "fc1a132d1d_b204a9d9a1.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/9c2f2e00f9_ad1a28e518.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230727_LPPF_Laporan Informasi dan Fakta Material_31354771_lamp3.pdf",
+            "PDFFilename": "9c2f2e00f9_ad1a28e518.pdf"
+          }
+        ],
+        "Code": "LPPF                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230728161557-095/MDS/CSL/7/2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31354771-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31354771-0\",\"PDFFilename\":\"78b33de4af_3481f7f446.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/78b33de4af_3481f7f446.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230727_LPPF_Laporan Informasi dan Fakta Material_31354771_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31354771-0\",\"PDFFilename\":\"fc1a132d1d_b204a9d9a1.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/fc1a132d1d_b204a9d9a1.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230727_LPPF_Laporan Informasi dan Fakta Material_31354771_lamp2.pdf\"},{\"JMSXGroupID\":\"f-31354771-0\",\"PDFFilename\":\"9c2f2e00f9_ad1a28e518.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/9c2f2e00f9_ad1a28e518.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230727_LPPF_Laporan Informasi dan Fakta Material_31354771_lamp3.pdf\"},{\"JMSXGroupID\":\"f-31354771-0\",\"PDFFilename\":\"b4a16f0792_06cbbf033e.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/b4a16f0792_06cbbf033e.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230727_LPPF_Laporan Informasi dan Fakta Material_31354771.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-07-28T16:15:57",
+        "Title": "Material Information or Facts Report Presentation Slide"
+      },
+      {
+        "AnnouncementNo": "092/MDS/CSL/7/2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/2a44236bd1_583b54bfea.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230718_LPPF_Laporan Informasi dan Fakta Material_31342396.pdf",
+            "PDFFilename": "2a44236bd1_583b54bfea.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/fb47c8186a_f9f03fc8bb.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230718_LPPF_Laporan Informasi dan Fakta Material_31342396_lamp2.pdf",
+            "PDFFilename": "fb47c8186a_f9f03fc8bb.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/a2858279f1_0aeb4a8885.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230718_LPPF_Laporan Informasi dan Fakta Material_31342396_lamp1.pdf",
+            "PDFFilename": "a2858279f1_0aeb4a8885.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/4a5fde20ed_e0a67141b6.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230718_LPPF_Laporan Informasi dan Fakta Material_31342396_lamp4.pdf",
+            "PDFFilename": "4a5fde20ed_e0a67141b6.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/79964ab9cd_d6468315c3.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230718_LPPF_Laporan Informasi dan Fakta Material_31342396_lamp3.pdf",
+            "PDFFilename": "79964ab9cd_d6468315c3.pdf"
+          }
+        ],
+        "Code": "LPPF                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230720165231-092/MDS/CSL/7/2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31342396-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31342396-0\",\"PDFFilename\":\"2a44236bd1_583b54bfea.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/2a44236bd1_583b54bfea.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230718_LPPF_Laporan Informasi dan Fakta Material_31342396.pdf\"},{\"JMSXGroupID\":\"f-31342396-0\",\"PDFFilename\":\"fb47c8186a_f9f03fc8bb.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/fb47c8186a_f9f03fc8bb.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230718_LPPF_Laporan Informasi dan Fakta Material_31342396_lamp2.pdf\"},{\"JMSXGroupID\":\"f-31342396-0\",\"PDFFilename\":\"a2858279f1_0aeb4a8885.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/a2858279f1_0aeb4a8885.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230718_LPPF_Laporan Informasi dan Fakta Material_31342396_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31342396-0\",\"PDFFilename\":\"4a5fde20ed_e0a67141b6.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/4a5fde20ed_e0a67141b6.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230718_LPPF_Laporan Informasi dan Fakta Material_31342396_lamp4.pdf\"},{\"JMSXGroupID\":\"f-31342396-0\",\"PDFFilename\":\"79964ab9cd_d6468315c3.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/79964ab9cd_d6468315c3.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230718_LPPF_Laporan Informasi dan Fakta Material_31342396_lamp3.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-07-20T16:52:31",
+        "Title": "Material Information or Facts Report Press Release"
+      },
+      {
+        "AnnouncementNo": "091/MDS/CSL/7/2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/414bf22fba_9a8e4ba466.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230707_LPPF_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31338710.pdf",
+            "PDFFilename": "414bf22fba_9a8e4ba466.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/b51d3affcf_23bdf38cbc.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230707_LPPF_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31338710_lamp1.pdf",
+            "PDFFilename": "b51d3affcf_23bdf38cbc.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/43d409f221_ae6d3d639f.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230707_LPPF_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31338710_lamp2.pdf",
+            "PDFFilename": "43d409f221_ae6d3d639f.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/b57a873b7e_6f39db6e04.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230707_LPPF_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31338710_lamp3.pdf",
+            "PDFFilename": "b57a873b7e_6f39db6e04.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/d78f3b6184_e65853966e.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230707_LPPF_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31338710_lamp4.pdf",
+            "PDFFilename": "d78f3b6184_e65853966e.pdf"
+          }
+        ],
+        "Code": "LPPF                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230707150818-091/MDS/CSL/7/2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31338710-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31338710-0\",\"PDFFilename\":\"b51d3affcf_23bdf38cbc.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/b51d3affcf_23bdf38cbc.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230707_LPPF_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31338710_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31338710-0\",\"PDFFilename\":\"43d409f221_ae6d3d639f.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/43d409f221_ae6d3d639f.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230707_LPPF_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31338710_lamp2.pdf\"},{\"JMSXGroupID\":\"f-31338710-0\",\"PDFFilename\":\"b57a873b7e_6f39db6e04.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/b57a873b7e_6f39db6e04.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230707_LPPF_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31338710_lamp3.pdf\"},{\"JMSXGroupID\":\"f-31338710-0\",\"PDFFilename\":\"d78f3b6184_e65853966e.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/d78f3b6184_e65853966e.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230707_LPPF_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31338710_lamp4.pdf\"},{\"JMSXGroupID\":\"f-31338710-0\",\"PDFFilename\":\"414bf22fba_9a8e4ba466.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/414bf22fba_9a8e4ba466.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230707_LPPF_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31338710.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-07-07T15:08:18",
+        "Title": "Monthly Report of Securities Holders Registration"
+      },
+      {
+        "AnnouncementNo": "089/MDS/CSL/7/2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/77698a77ad_50436ac47e.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230705_LPPF_Laporan Informasi dan Fakta Material_31337539.pdf",
+            "PDFFilename": "77698a77ad_50436ac47e.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/12f341e950_000d69d214.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230705_LPPF_Laporan Informasi dan Fakta Material_31337539_lamp1.pdf",
+            "PDFFilename": "12f341e950_000d69d214.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/7330ce2bff_71a8967fa7.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230705_LPPF_Laporan Informasi dan Fakta Material_31337539_lamp4.pdf",
+            "PDFFilename": "7330ce2bff_71a8967fa7.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/75d41b3500_5890993880.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230705_LPPF_Laporan Informasi dan Fakta Material_31337539_lamp3.pdf",
+            "PDFFilename": "75d41b3500_5890993880.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/e85c2297e6_a412fa9096.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230705_LPPF_Laporan Informasi dan Fakta Material_31337539_lamp2.pdf",
+            "PDFFilename": "e85c2297e6_a412fa9096.pdf"
+          }
+        ],
+        "Code": "LPPF                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230706211022-089/MDS/CSL/7/2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31337539-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31337539-0\",\"PDFFilename\":\"12f341e950_000d69d214.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/12f341e950_000d69d214.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230705_LPPF_Laporan Informasi dan Fakta Material_31337539_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31337539-0\",\"PDFFilename\":\"7330ce2bff_71a8967fa7.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/7330ce2bff_71a8967fa7.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230705_LPPF_Laporan Informasi dan Fakta Material_31337539_lamp4.pdf\"},{\"JMSXGroupID\":\"f-31337539-0\",\"PDFFilename\":\"75d41b3500_5890993880.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/75d41b3500_5890993880.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230705_LPPF_Laporan Informasi dan Fakta Material_31337539_lamp3.pdf\"},{\"JMSXGroupID\":\"f-31337539-0\",\"PDFFilename\":\"e85c2297e6_a412fa9096.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/e85c2297e6_a412fa9096.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230705_LPPF_Laporan Informasi dan Fakta Material_31337539_lamp2.pdf\"},{\"JMSXGroupID\":\"f-31337539-0\",\"PDFFilename\":\"77698a77ad_50436ac47e.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/77698a77ad_50436ac47e.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230705_LPPF_Laporan Informasi dan Fakta Material_31337539.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-07-06T21:10:22",
+        "Title": "Material Information or Facts Report Press Release"
+      }
+    ],
+    "PageCount": 1,
+    "PageNumber": 1,
+    "PageSize": 1000
+  },
+  "response_sha256": "9c7ae2370ca0322edc900465558f5ada632475b9bab693c03c8a9f41db0cf222",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CELL_CLOSURE_CAPTURE_1.0",
+  "secondary_diagnostic_flags": "ARCHIVE_TRUNCATION;HISTORICAL_EXPORT_REQUIRED",
+  "security_id": "SEC-54f92a7e59103d0270b575be",
+  "source": "IDX",
+  "source_type": "TIER_1_EXCHANGE",
+  "structurally_unresolved": true,
+  "ticker": "LPPF",
+  "warm_http_status": null,
+  "year": 2023
+}

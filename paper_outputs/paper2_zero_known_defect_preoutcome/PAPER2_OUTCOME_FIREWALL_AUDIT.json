@@ -1,0 +1,8 @@
+{
+  "EMPIRICAL_RECOVERY_OUTCOME_N": 0,
+  "files_scanned": 30,
+  "findings": [],
+  "recovery_authorized": false,
+  "schema": "PAPER2_OUTCOME_FIREWALL_AUDIT_1.0",
+  "status": "PASS"
+}

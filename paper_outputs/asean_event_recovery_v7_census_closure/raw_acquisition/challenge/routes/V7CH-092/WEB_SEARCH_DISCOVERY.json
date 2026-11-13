@@ -1,0 +1,80 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:45:32.748636+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-092",
+  "final_url": "https://www.bing.com/search?format=rss&q=%22%22+%22BCM%22+2026+%28default+OR+merger+OR+fire+OR+suspension+OR+acquisition+OR+sanction+OR+rights+issue%29",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "\"\" \"BCM\" 2026 (default OR merger OR fire OR suspension OR acquisition OR sanction OR rights issue)",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-092/WEB_SEARCH_DISCOVERY.xml",
+  "response_bytes": 6086,
+  "response_sha256": "183d592fc7325ed9dee4e5b7a40bdd651fe8e30c41791068f9f0d6eed0489b29",
+  "result_count": 10,
+  "results": [
+    {
+      "description": "Hasil dan klasemen Liga Spanyol 2026/2027 terbaru. Barcelona menang 5-0 atas Elche, sementara Sevilla memimpin klasemen dengan enam poin.",
+      "published_at": "Th 2, 24 thg 8 2026 03:09:00 GMT",
+      "title": "Hasil dan Klasemen Liga Spanyol 2026/2027: Barcelona Hancurkan Elche 5-0",
+      "url": "https://sport.espos.id/hasil-dan-klasemen-liga-spanyol-20262027-barcelona-hancurkan-elche-5-0-2244731"
+    },
+    {
+      "description": "Ikutilah statistik H2H, berita dan hasil terkini dari Elche vs Barcelona 23/08/2026 dan banyak lagi informasi lainnya di Flashscore.",
+      "published_at": "Th 2, 24 thg 8 2026 04:35:00 GMT",
+      "title": "Elche vs Barcelona 23/08/2026 | Sepak Bola - Flashscore",
+      "url": "https://www.flashscore.co.id/pertandingan/sepak-bola/barcelona-SKbpVP5K/elche-4jl02tPF/"
+    },
+    {
+      "description": "Sementara itu, klasemen Elche vs Barcelona memperlihatkan Elche berada di posisi ke-15 dengan satu poin. Kekalahan 0-5 dari Barcelona menjadi kekalahan pertama Elche musim ini, sedangkan Blaugrana langsung memberikan tekanan kepada tim-tim papan atas melalui kemenangan besar pada pertandingan pertamanya.",
+      "published_at": "Th 2, 24 thg 8 2026 01:00:00 GMT",
+      "title": "Klasemen Elche vs Barcelona Usai Blaugrana Menang 5-0, Barca Naik ke ...",
+      "url": "https://www.headline.co.id/124119/klasemen-elche-vs-barcelona-usai-blaugrana-menang-5-0-barca-naik-ke-posisi-empat-laliga/"
+    },
+    {
+      "description": "LaLiga Elche vs Barcelona summary: score, stats, goals & highlights | LaLiga 2026/27 The reigning LaLiga champions got off to the ideal start as they begin their campaign away to Elche.",
+      "published_at": "CN, 23 thg 8 2026 21:11:00 GMT",
+      "title": "Elche vs Barcelona summary: score, stats, goals & highlights | LaLiga ...",
+      "url": "https://en.as.com/soccer/elche-vs-barcelona-live-online-score-stats-goals-updates-laliga-202627-f202608-n/"
+    },
+    {
+      "description": "Goal! Elche 0, Barcelona 5. Ferm\u00edn L\u00f3pez (Barcelona) left footed shot from the centre of the box to the centre of the goal. Assisted by Xavi Espart.",
+      "published_at": "CN, 23 thg 8 2026 22:09:00 GMT",
+      "title": "Elche CF vs FC Barcelona - LALIGA EA SPORTS",
+      "url": "https://www.laliga.com/en-GB/match/temporada-2026-2027-laliga-ea-sports-elche-cf-fc-barcelona-2"
+    },
+    {
+      "description": "Barcelona menghancurkan Elche 5-0 pada laga pembuka La Liga 2026-27 lewat dua gol Raphinha dan Fermin Lopez.",
+      "published_at": "Th 2, 24 thg 8 2026 01:50:00 GMT",
+      "title": "Hasil Elche vs Barcelona: Raphinha dan Fermin Lopez Menggila",
+      "url": "https://www.bola.net/spanyol/hasil-elche-vs-barcelona-raphinha-dan-fermin-lopez-menggila-d31481.html"
+    },
+    {
+      "description": "Hasil Elche vs Barcelona berakhir 0-5 pada pekan kedua La Liga 2026/2027. Raphinha mencetak dua gol, Karim Adeyemi mencetak gol debut, dan Ferm\u00edn L\u00f3pez menyumbang dua gol untuk kemenangan telak Blaugrana.",
+      "published_at": "CN, 23 thg 8 2026 21:47:00 GMT",
+      "title": "Barcelona Pesta Gol di Kandang Elche, Raphinha Bersinar, Adeyemi Cetak ...",
+      "url": "https://mediata.id/2026/08/elche-vs-barcelona/"
+    },
+    {
+      "description": "Elche vs Barcelona pada Sun, Aug 23, 2026, 19:30 UTC. Periksa hasil langsung, H2H, statistik pertandingan, susunan pemain, penilaian pemain, wawasan, formasi tim ...",
+      "published_at": "Th 2, 24 thg 8 2026 04:35:00 GMT",
+      "title": "Elche vs Barcelona - skor langsung, susunan pemain prediksi, dan ...",
+      "url": "https://www.fotmob.com/id/matches/barcelona-vs-elche/2ydbmf"
+    },
+    {
+      "description": "Barcelona menang telak 5-0 atas Elche pada laga perdana La Liga 2026/2027. Raphinha dan Fermin Lopez mencetak dua gol, sementara Adeyemi serta Gordon tampil impresif.",
+      "published_at": "Th 2, 24 thg 8 2026 04:06:00 GMT",
+      "title": "Hasil Elche Vs Barcelona: Blaugrana Menggila di Laga Perdana La Liga",
+      "url": "https://www.medcom.id/olahraga/liga-spanyol/nbw5R7JK-hasil-elche-vs-barcelona-blaugrana-menggila-di-laga-perdana-la-liga"
+    },
+    {
+      "description": "Elche, INDONEWS.ID - Sang juara bertahan Barcelona membuka musim 2026-2027 La Liga Spanyol dengan pesta gol di kandang lawan. Bermain di Stadion Martinez Valero, Senin (24/8/2026), Barca menang telak dengan skor akhir 5-0.",
+      "published_at": "Th 2, 24 thg 8 2026 03:45:00 GMT",
+      "title": "Hasil Elche Vs Barcelona 0-5: Blaugrana Buka Musim dengan Pesta Gol",
+      "url": "https://indonews.id/artikel/353892/Hasil-Elche-Vs-Barcelona-0-5-Blaugrana-Buka-Musim-dengan-Pesta-Gol/"
+    }
+  ],
+  "route": "WEB_SEARCH_DISCOVERY",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

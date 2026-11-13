@@ -1,0 +1,35 @@
+{
+  "seal_manifest_mtime_utc": "2026-11-02T18:26:28Z",
+  "total_files": 1074,
+  "total_bytes_excluding_manifest_and_receipt": 316187147,
+  "receipt_covered_bytes": 316187147,
+  "receipt_covers_current_tree_exactly": true,
+  "files_after_seal_count": 3,
+  "files_after_seal": [
+    {
+      "path": "README_REPRODUCE.md",
+      "size": 6186,
+      "mtime_utc": "2026-11-02T18:52:57Z",
+      "mtime_ep": 1793645577.4136584,
+      "after_seal": true
+    },
+    {
+      "path": "SEAL_VERIFICATION.json",
+      "size": 996,
+      "mtime_utc": "2026-11-12T11:25:48Z",
+      "mtime_ep": 1794482748.986123,
+      "after_seal": true
+    },
+    {
+      "path": "legacy_validation/source_reconciliation/outputs/H4_CONTRACT_VALIDATION.json",
+      "size": 19182,
+      "mtime_utc": "2026-11-12T15:41:50Z",
+      "mtime_ep": 1794498110.4078653,
+      "after_seal": true
+    }
+  ],
+  "post_seal_extension_histogram": {
+    ".md": 1,
+    ".json": 2
+  }
+}

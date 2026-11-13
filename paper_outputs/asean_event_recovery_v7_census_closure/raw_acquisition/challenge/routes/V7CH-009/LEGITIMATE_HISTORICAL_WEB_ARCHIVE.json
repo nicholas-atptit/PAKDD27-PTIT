@@ -1,0 +1,80 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:44:53.978690+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-009",
+  "final_url": "https://www.bing.com/search?format=rss&q=site%3Aweb.archive.org+%22Aneka+Tambang+Tbk.%22+%22ANTM%22+2024",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "site:web.archive.org \"Aneka Tambang Tbk.\" \"ANTM\" 2024",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-009/LEGITIMATE_HISTORICAL_WEB_ARCHIVE.xml",
+  "response_bytes": 5583,
+  "response_sha256": "5ece0b568ae491e90728b05959dcac14ad29c835d9c529ad3988e955c4a8c9e5",
+  "result_count": 10,
+  "results": [
+    {
+      "description": "iRacing OAuth",
+      "published_at": "CN, 23 thg 8 2026 21:18:00 GMT",
+      "title": "iRacing OAuth",
+      "url": "https://members.iracing.com/membersite/member/Home.do"
+    },
+    {
+      "description": "To complete your iRacing account registration, please temporarily disable your VPN, Proxy, TOR or Hosted Server, then refresh here. If you continue to have issues, please reach out to support@iracing.com",
+      "published_at": "Th 4, 12 thg 8 2026 20:13:00 GMT",
+      "title": "Sign up | iRacing.com",
+      "url": "https://members.iracing.com/membersite/SubscriptionChoices.do"
+    },
+    {
+      "description": "iRacing - r\u00e9glages FFB Direct Drive toutes marques AustinPower 24 avril 2020 R\u00e9ponses 175 Vues 53k 175 7Zorn 18 mars 2026",
+      "published_at": "Th 4, 29 thg 7 2026 22:24:00 GMT",
+      "title": "iRacing - Support Technique - racingfr.net",
+      "url": "https://www.racingfr.net/wbb/index.php?board/54-iracing-support-technique/"
+    },
+    {
+      "description": "iRacing - Championnats officiels Fils de discussion 45 Messages 7,6k iRacing - Indycar Tarawa 20 mai 2026 iRacing - Nascar tous championnats confondus Marc_63 21 mars 2026",
+      "published_at": "Th 7, 22 thg 8 2026 20:37:00 GMT",
+      "title": "iRacing - racingfr.net",
+      "url": "https://www.racingfr.net/wbb/index.php?board/51-iracing/"
+    },
+    {
+      "description": "Personnaliser votre auto ou plus simplement, r\u00e9nover un marquage adh\u00e9sif ancien n'aura jamais \u00e9t\u00e9 aussi simple qu'avec GT-Stickers ! ils proposent depuis plus de 10 ans un catalogue en ligne dot\u00e9 de nombreux mod\u00e8les de stickers voiture de qualit\u00e9 pour toutes les plus grands constructeurs automobiles actuel et anciens. Test\u00e9 et approuv\u00e9 par l'\u00e9quipe de iRacing.fr !",
+      "published_at": "Th 6, 21 thg 8 2026 20:02:00 GMT",
+      "title": "iRacing.fr - Magazine d'actualit\u00e9 auto et moto",
+      "url": "https://iracing.fr/"
+    },
+    {
+      "description": "iRacing credits and dollars are non-transferable. If you are buying this for someone else, do not add them to your own account. Please Note: Steam iRacing accounts cannot use iRacing gift cards towards subscription purchases. Steam iRacing accounts can only use iRacing gift cards towards content or hosted sessions.",
+      "published_at": "Th 3, 18 thg 8 2026 04:49:00 GMT",
+      "title": "Buy Gift Cards | iRacing.com",
+      "url": "https://members.iracing.com/membersite/store/GiftCards.do"
+    },
+    {
+      "description": "1.3.1. \u65b0\u805e\u4e2d\u5fc3\u548c\u8cfd\u4e8b\u516c\u4f48\u6b04\u9801\u9762\u4e0a\u53ef\u4ee5\u770b\u5230\u300c\u670d\u52d9\u72c0\u614b\u300d,\u6b64\u5340\u584a\u544a\u77e5\u4f7f\u7528\u8005\u51fa\u73fe\u66f4\u65b0\u901a\u77e5\u6216\u8b8a\u66f4,\u5fc5\u9808\u66f4\u65b0\u8edf\u9ad4\u3002\u6839\u64da\u4e0d\u540c\u4f7f\u7528\u8005\u4f7f\u7528\u670d\u52d9\u7684\u72c0\u614b,\u53ef\u6b78\u985e\u56db\u7a2e\u72c0\u614b\u8cc7\u8a0a\u3002\u672c\u5340\u584a\u53ef\u4ee5\u6536\u5408\u3002 \u300c\u670d\u52d9\u5b8c\u6210\u66f4\u65b0\u300d(Service Up-to-Date) \u2013 \u670d\u52d9\u5df2\u5728\u6700\u65b0\u72c0\u614b,\u4e0d\u9700\u8b8a\u66f4\u3002",
+      "published_at": "Th 6, 14 thg 8 2026 02:17:00 GMT",
+      "title": "\u5b98\u65b9\u4f7f\u7528\u624b\u518a - iRacing",
+      "url": "https://members.iracing.com/pdfs/20100212_UserGuide_ch.pdf"
+    },
+    {
+      "description": "2.5.3. iRacing\u306eFAQs(\u3088\u304f\u3042\u308b\u8cea\u554f)\u3068Knowledge Base(\u77e5\u8b58\u30d9\u30fc\u30b9)\u306f\u3001\u30b5\u30dd\u30fc\u30c8\u306e\u30db\u30fc\u30e0\u30da\u30fc\u30b8\u304b\u3089iRacing.com Knowledge Base (i Racing.com\u77e5\u8b58\u30d9\u30fc\u30b9)\u3092\u30af\u30ea\u30c3\u30af\u3059\u308b\u304b\u3001\u307e\u305f\u306f\u300cMy Account(\u30de\u30a4\u30a2\u30ab\u30a6\u30f3\u30c8)\u300d\u3092\u9664\u304f\u5168\u3066\u306e\u30da\u30fc\u30b8\u306e\u30c8\u30c3\u30d7\u306b\u3042\u308bFAQ(\u3088\u304f\u3042\u308b\u3054\u8cea\u554f)\u306e\u30ea\u30f3\u30af\u3092 ...",
+      "published_at": "Th 6, 21 thg 8 2026 16:42:00 GMT",
+      "title": "iRacing User Guide",
+      "url": "https://members.iracing.com/pdfs/20100212_UserGuide_JP.pdf"
+    },
+    {
+      "description": "This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.",
+      "published_at": "Th 6, 21 thg 8 2026 12:10:00 GMT",
+      "title": "iRacing Authentication",
+      "url": "https://members.iracing.com/download/member/home.jsp"
+    },
+    {
+      "description": "The iRacing FAQs and Knowledge Base can be found by clicking the iRacing Knowledge Base link from the Support home page or by clicking the FAQs link, which appears among the Site Utilities links at the top of all pages except those in the My Account section.",
+      "published_at": "CN, 23 thg 8 2026 20:35:00 GMT",
+      "title": "OFFICIAL USER GUIDE",
+      "url": "https://members.iracing.com/pdfs/OFFICIAL_USER_GUIDE_5.4.10.pdf"
+    }
+  ],
+  "route": "LEGITIMATE_HISTORICAL_WEB_ARCHIVE",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

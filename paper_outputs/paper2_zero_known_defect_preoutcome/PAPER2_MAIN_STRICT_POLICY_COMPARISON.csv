@@ -1,0 +1,11 @@
+policy_dimension,MAIN,STRICT,interpretation
+Audited canonical PRIMARY_SHOCK,Required,Required,Same parent audited registry
+Valid PIT identity and timing,Required,Required,No future information
+Permitted price series,Required,Required,No fabricated series
+Reference price,Within 5 market sessions,Within 1 market session,Strict tightens staleness
+Post-event follow-up,>=1 valid observed session,>=1 valid observed session,Short histories right-censored
+Cell terminality,Not a row-level requirement,Required,Global census gate remains mandatory for both
+Overlap within 100 sessions,Retained with next-shock censoring,Excluded,Strict is isolated-shock sensitivity
+Semantic evidence,Audited canonical primary,Predefined stricter semantic confirmation,Strict is not selected by outcomes
+Price quality,READY or documented warning when technically permitted,READY only,Warnings remain visible
+Interpretation,Primary current technical cohort,Evidence-sensitivity subset,Strict is not inherently better and not a replacement

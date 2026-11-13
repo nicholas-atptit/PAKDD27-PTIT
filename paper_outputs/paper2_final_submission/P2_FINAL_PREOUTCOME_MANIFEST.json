@@ -1,0 +1,122 @@
+{
+  "EMPIRICAL_RECOVERY_OUTCOMES_GENERATED": 0,
+  "RECOVERY_AUTHORIZATION": true,
+  "artifacts": [
+    {
+      "bytes": 125152,
+      "path": "P2_FINAL_ANALYSIS_SCOPE_CENSUS.csv",
+      "sha256": "a1c3e557f170d8cc4a3c600e4dca670a4dba2c8f5174fc2fc7fb7e01c04f6143"
+    },
+    {
+      "bytes": 36366,
+      "path": "P2_FINAL_EVENT_ORDER.csv",
+      "sha256": "fe0aca12ab4d2b7264f550fa3dbe555f21a029dfc3b6e3e377c3d9615ef76d82"
+    },
+    {
+      "bytes": 36366,
+      "path": "P2_FINAL_NEXT_SHOCK_MAP.csv",
+      "sha256": "fe0aca12ab4d2b7264f550fa3dbe555f21a029dfc3b6e3e377c3d9615ef76d82"
+    },
+    {
+      "bytes": 1389,
+      "path": "P2_FINAL_NUMERIC_ORACLE.csv",
+      "sha256": "ac41ab0ef0f6d0ff8fbc0d8193b6dba1e0179e271fd5da24fa89bafbf9f10935"
+    },
+    {
+      "bytes": 416,
+      "path": "P2_FINAL_ORIGINAL_UNIVERSE_CONTEXT.csv",
+      "sha256": "0558a5c1b0fa9228523ed8dce9f8214a8668c2f1d4a77f8c63dfde3328af0242"
+    },
+    {
+      "bytes": 59732,
+      "path": "P2_FINAL_OUTCOME_ELIGIBLE_MAIN.csv",
+      "sha256": "644c611609d907e13530ee83446db084a361d2cd50183c0cc07096b217cf9161"
+    },
+    {
+      "bytes": 17585,
+      "path": "P2_FINAL_OUTCOME_ELIGIBLE_STRICT.csv",
+      "sha256": "cbfc8ac9ba086d70e3441395685db805e919eed576734185c69cd765a6c83778"
+    },
+    {
+      "bytes": 348,
+      "path": "P2_FINAL_OUTCOME_FIREWALL_AUDIT.json",
+      "sha256": "cb53c84e95b2ff3b5ab2389caafaff581ef42ef0c1ff1314b6a345c2655d6281"
+    },
+    {
+      "bytes": 1082,
+      "path": "P2_FINAL_PARENT_INTEGRITY.json",
+      "sha256": "ca966c6245c974f38f3eb0acf375fa123425e7244d001796dcba33724d96f7c3"
+    },
+    {
+      "bytes": 482,
+      "path": "P2_FINAL_PARENT_NOMENCLATURE_MAP.csv",
+      "sha256": "afd42e3a65ccc8371a974b7cf3ce25093cdc9b50c31a4d09f0cecb166fe71430"
+    },
+    {
+      "bytes": 113682,
+      "path": "P2_FINAL_PRICE_INTEGRITY_AUDIT.csv",
+      "sha256": "400e1be91292cafb59a4be33b0a1715b7bb1805c6a94e20d0ef1ea4b7e3a64bf"
+    },
+    {
+      "bytes": 22049,
+      "path": "P2_FINAL_PRICE_INTEGRITY_AUDIT_STRICT.csv",
+      "sha256": "5bd1c5d029995a21a6604732942c472149151a153beb4391a6c690ed20c3e0bd"
+    },
+    {
+      "bytes": 121785,
+      "path": "P2_FINAL_PRIMARY_REGISTRY.csv",
+      "sha256": "cf604c3c55edaeba7d77a42c94dc498f488cfad04f78d63eeb7612d15dd19d36"
+    },
+    {
+      "bytes": 877,
+      "path": "P2_FINAL_RECOVERY_AUTHORIZATION.json",
+      "sha256": "01d05e7d1a1afa1c7278964243348a674a799209806d6d60858da01a57d7a449"
+    },
+    {
+      "bytes": 782,
+      "path": "P2_FINAL_REGISTRY_REBUILD_AUDIT.json",
+      "sha256": "2f24760e392f28cb38ba342ec752d9e33f5874cef3a0d3ea18eda1deed89be14"
+    },
+    {
+      "bytes": 525,
+      "path": "P2_FINAL_SAMPLE_FLOW.csv",
+      "sha256": "9e6b9ee840c2c498aadbed395b5ef42cbe1dacb3038ed9339fc3b13d0bda2f04"
+    },
+    {
+      "bytes": 61800,
+      "path": "P2_FINAL_STUDY_UNIVERSE.csv",
+      "sha256": "8d8c4260722592d8a54d5da2560204df4155e27703d7487f820855eea18c5589"
+    },
+    {
+      "bytes": 787,
+      "path": "P2_FINAL_STUDY_UNIVERSE_FREEZE.json",
+      "sha256": "589c5a610f1ca0d22b5bc1c1b79df74b834ac54e0eb01a623731b81a3abf1e91"
+    },
+    {
+      "bytes": 83822,
+      "path": "P2_FINAL_TECHNICAL_AUDIT.csv",
+      "sha256": "30932f456a3da7c4a3ed851217085cbcdf5658ade1a736dc7a5e44739eb7c425"
+    },
+    {
+      "bytes": 85636,
+      "path": "P2_FINAL_TECHNICAL_MAIN.csv",
+      "sha256": "9945fadb946fa4c1c274578d139af3bc0926f1290a975e2f50fe774ff9021743"
+    },
+    {
+      "bytes": 16914,
+      "path": "P2_FINAL_TECHNICAL_STRICT.csv",
+      "sha256": "fe45a65723dbb8c3e5bb4601887ad6d40b9ee8ec1d292bb532e28e3d596ad8f9"
+    },
+    {
+      "bytes": 19591,
+      "path": "P2_FINAL_VN_OBSERVABLE_SUBUNIVERSE.csv",
+      "sha256": "903908d71b79b53c3dd0416d9184b69d2df6d1928bccecd77f58f9f3bdd702a5"
+    }
+  ],
+  "builder_sha256": "c5bcbd7d7ef8c53b0fd4231238afc98e432ab256cc0a346217880713e24d01a6",
+  "frozen_at_utc": "2026-08-28T04:00:00+00:00",
+  "pre_outcome": true,
+  "release": "PAPER2_FINAL_OBSERVABILITY_SCOPE_PREOUTCOME_FREEZE_1.0",
+  "schema": "P2_FINAL_PREOUTCOME_MANIFEST_1.0",
+  "study_universe_sha256": "8d8c4260722592d8a54d5da2560204df4155e27703d7487f820855eea18c5589"
+}

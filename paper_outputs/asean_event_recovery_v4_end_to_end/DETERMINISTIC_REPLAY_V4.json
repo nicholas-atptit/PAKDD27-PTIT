@@ -1,0 +1,16 @@
+{
+  "checked_at_utc": "2026-08-24T00:00:00+00:00",
+  "core_hash_match_previous_run": true,
+  "deterministic_core_artifacts": {
+    "CANONICAL_EVENT_REGISTRY_V4.csv": "a8623225b861c80cd51f63197b28fedede29a6a733d5aa342a5d4c9a9019c611",
+    "EVENT_EVIDENCE_LINKS_V4.csv": "7265ec11fedfca7c598fd96616a7aaa2a6eafd9cbb9ce6a0db92505bd0ff8ddc",
+    "EVENT_PRICE_ELIGIBILITY_V4.csv": "b07ae21e3a39b0e001179cbe6f593471746cca011c7ddc163f0207ef4dae180a",
+    "FULL_EVENT_ACQUISITION_COVERAGE_V4.csv": "87673d919bfdafa3342fd8d93e713217f676086816a657ee843e958e7b8b0dac",
+    "PRICE_RECONSTRUCTION_POLICY_V4.yaml": "ce28c9901d80cb8ea5afd0899415a031209826a517eac775e84aab08c756f9e4",
+    "RECOVERY_EVENT_ONTOLOGY_V4.yaml": "7fc2b95e388b374c05d5528c910d044009494cad847b59bc7d72f7d93f13a072",
+    "RECOVERY_PRICE_PANEL_V4.parquet": "407984fedde96a1f66c87c86d502aece4620af9efde8ed183a3694a1e3fe2389",
+    "V4_READINESS_GATES.json": "1acad75990e1128824d3132fb370b8fb082802fd2f8eee065d34d0e13d837e1b"
+  },
+  "frozen_snapshots_only": true,
+  "nondeterministic_acquisition_performed": false
+}

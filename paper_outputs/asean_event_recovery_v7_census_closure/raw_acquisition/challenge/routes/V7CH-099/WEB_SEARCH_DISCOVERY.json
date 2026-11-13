@@ -1,0 +1,80 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:45:35.998213+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-099",
+  "final_url": "https://www.bing.com/search?format=rss&q=%22%22+%22BID%22+2026+%28default+OR+merger+OR+fire+OR+suspension+OR+acquisition+OR+sanction+OR+rights+issue%29",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "\"\" \"BID\" 2026 (default OR merger OR fire OR suspension OR acquisition OR sanction OR rights issue)",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-099/WEB_SEARCH_DISCOVERY.xml",
+  "response_bytes": 4718,
+  "response_sha256": "f0336d38ec7ad3747c2647c204c3f5c5ad6f3715c590b73aaab3e29dc09c2380",
+  "result_count": 10,
+  "results": [
+    {
+      "description": "\ub124\uc774\ubc84 \uc9c0\ub3c4\ub97c \ud1b5\ud574 \ub2e4\uc591\ud55c \uc7a5\uc18c\ub97c \uac80\uc0c9\ud558\uace0 \uc704\uce58 \uc815\ubcf4\ub97c \ud655\uc778\ud558\uc138\uc694.",
+      "published_at": "Th 4, 12 thg 8 2026 22:14:00 GMT",
+      "title": "\ub124\uc774\ubc84 \uc9c0\ub3c4",
+      "url": "https://map.naver.com/v5/"
+    },
+    {
+      "description": "\ub124\uc774\ubc84 \uc9c0\ub3c4\ub294 \ub2e4\uc591\ud55c \uc704\uce58 \uac80\uc0c9\uacfc \uae38\ucc3e\uae30 \uc11c\ube44\uc2a4\ub97c \uc81c\uacf5\ud569\ub2c8\ub2e4.",
+      "published_at": "CN, 23 thg 8 2026 08:18:00 GMT",
+      "title": "\ub124\uc774\ubc84 \uc9c0\ub3c4",
+      "url": "https://map.naver.com/p/"
+    },
+    {
+      "description": "OpenStreetMap / \uad6d\ud1a0\uad50\ud1b5\ubd80 / \uacbd\ucc30\uccad (UTIC) / \uc11c\uc6b8\uc2dc\uc124\uacf5\ub2e8 / \uacbd\uae30\ub3c4\uad50\ud1b5\uc815\ubcf4\uc13c\ud130",
+      "published_at": "Th 2, 24 thg 8 2026 04:49:00 GMT",
+      "title": "\ub124\uc774\ubc84\uc9c0\ub3c4 \uc2e4\uc2dc\uac04 \uad50\ud1b5\uc815\ubcf4",
+      "url": "http://rtt.map.naver.com/end-traffic/ends/web/home"
+    },
+    {
+      "description": "\uc6b4\ud56d\uc815\ubcf4\ub294 \uae30\uc0c1 \uc0c1\ud669\uc5d0 \ub530\ub77c \ubcc0\uacbd\ub420 \uc218 \uc788\uc73c\uba70, \uc815\ud655\ud55c \uc815\ubcf4\ub294 \ucd9c\ubc1c\uc9c0 \ud130\ubbf8\ub110 \ub610\ub294 \uc120\uc0ac\uc5d0 \ubb38\uc758\ud574\uc8fc\uc2dc\uae30 \ubc14\ub78d\ub2c8\ub2e4. \uc694\uae08\uc740 \uc77c\ubc18 \ub300\uc778 1\uc778 \uc694\uae08 \uae30\uc900\uc774\uba70, \uc790\uc138\ud55c \uc694\uae08 \uc815\ubcf4\ub294 \ud55c\uad6d\ud574\uc6b4\uc870\ud569 \uc608\ub9e4 \uc0ac\uc774\ud2b8\ub97c \ucc38\uace0\ud574\uc8fc\uc138\uc694. \ucd9c\ucc98: \ud55c\uad6d\ud574\uc6b4\uc870\ud569 \ub124\uc774\ubc84\ub294 \uc6b4\ud589\uc815\ubcf4 \uc81c\uacf5 \ubc0f \uc2b9\ucc28\uad8c \ud310\ub9e4\uc758 \ub2f9\uc0ac\uc790\uac00 ...",
+      "published_at": "CN, 23 thg 8 2026 18:34:00 GMT",
+      "title": "\ub124\uc774\ubc84\uc9c0\ub3c4 - \uc5f0\uc548\uc5ec\uac1d\uc120",
+      "url": "https://ferry.map.naver.com/ends/web/11831625/home"
+    },
+    {
+      "description": "\ub124\uc774\ubc84\uc9c0\ub3c4 - \uc9c0\ud558\ucca0, \uc120\ubc14\uc704\uc5ed, \uacbd\uae30 \uacfc\ucc9c\uc2dc \uc911\uc559\ub85c 440, \uc774\uc804\uc5ed - \ub0a8\ud0dc\ub839\uc5ed, \ub2e4\uc74c\uc5ed - \uacbd\ub9c8\uacf5\uc6d0\uc5ed",
+      "published_at": "Th 2, 24 thg 8 2026 04:28:00 GMT",
+      "title": "\uc120\ubc14\uc704\uc5ed 4\ud638\uc120 \uc218\ub3c4\uad8c \uc9c0\ud558\ucca0 - Naver",
+      "url": "https://pts.map.naver.com/end-subway/ends/web/435/home"
+    },
+    {
+      "description": "\ub124\uc774\ubc84\uc9c0\ub3c4 - \uc9c0\ud558\ucca0, \uc6d4\uace1\uc5ed, \uc11c\uc6b8 \uc131\ubd81\uad6c \uc6d4\uace1\ub85c 107, \uc774\uc804\uc5ed - \uace0\ub824\ub300\uc5ed, \ub2e4\uc74c\uc5ed - \uc0c1\uc6d4\uace1\uc5ed",
+      "published_at": "Th 2, 24 thg 8 2026 04:28:00 GMT",
+      "title": "\uc6d4\uace1\uc5ed 6\ud638\uc120 \uc218\ub3c4\uad8c \uc9c0\ud558\ucca0 - Naver",
+      "url": "https://pts.map.naver.com/end-subway/ends/web/641/home"
+    },
+    {
+      "description": "\uc11c\uc6b8 \ub9db\ub3d9\uc5ec\uc9c0\ub3c4 \uc911\ubd80\ud3b8: \uc6a9\uc0b0\u00b7\ud55c\ub0a8 Ended Exhibition Go to Booking home",
+      "published_at": "Th 7, 22 thg 8 2026 15:57:00 GMT",
+      "title": "\ub124\uc774\ubc84\uc9c0\ub3c4",
+      "url": "https://booking.map.naver.com/promotions/hyvclefqs04z"
+    },
+    {
+      "description": "Unable to see the list as it has been set to private.",
+      "published_at": "Th 6, 24 thg 7 2026 18:48:00 GMT",
+      "title": "\ub124\uc774\ubc84\uc9c0\ub3c4 \uc800\uc7a5",
+      "url": "https://pages.map.naver.com/save-pages/web/detail-list/a48f291c64b74f4a87a579a638a7e49b?at=a"
+    },
+    {
+      "description": "78-66 Woncheon-dong Yeongtong-gu, Suwon-si Gyeonggi-do",
+      "published_at": "Th 7, 25 thg 7 2026 23:04:00 GMT",
+      "title": "\ub124\uc774\ubc84\uc9c0\ub3c4 \uc800\uc7a5",
+      "url": "https://pages.map.naver.com/save-pages/web/detail-list/fee652be72f44641b28fb7c15eccaa47?at=a"
+    },
+    {
+      "description": "\uc11c\uc6b8 \uc11c\ucd08\uad6c \uc2e0\ubc18\ud3ec\ub85c 176 \uc13c\ud2b8\ub7f4\uc2dc\ud2f0",
+      "published_at": "CN, 23 thg 8 2026 23:20:00 GMT",
+      "title": "\ub124\uc774\ubc84\uc9c0\ub3c4 - \ubc84\uc2a4\ud130\ubbf8\ub110 - Naver",
+      "url": "https://pt.map.naver.com/end-bus/ends/web/11815569/home"
+    }
+  ],
+  "route": "WEB_SEARCH_DISCOVERY",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

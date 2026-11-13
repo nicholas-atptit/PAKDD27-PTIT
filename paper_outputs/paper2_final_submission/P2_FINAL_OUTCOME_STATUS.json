@@ -1,0 +1,10 @@
+{
+  "aft_status": "NOT_RUN_INSUFFICIENT_SUPPORT",
+  "authorization_verified": true,
+  "cox_status": "NOT_RUN_INSUFFICIENT_SUPPORT",
+  "critical_outcome_errors": 0,
+  "empirical_recovery_outcomes_generated": 57,
+  "outcome_cohort_exact_match": true,
+  "preoutcome_seal_status": "PASS",
+  "schema": "P2_FINAL_OUTCOME_STATUS_2.0"
+}

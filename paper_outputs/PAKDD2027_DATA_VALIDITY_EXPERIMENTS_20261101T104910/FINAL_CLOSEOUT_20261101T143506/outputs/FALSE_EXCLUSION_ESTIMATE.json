@@ -1,0 +1,20 @@
+{
+ "rejected_population": 25550,
+ "sample_n": 176,
+ "label_Y": 14,
+ "label_U": 34,
+ "weighted_est_qualifying_Y": 589.65,
+ "weighted_est_uncertain_U": 987.3666666666668,
+ "Y_by_stratum": {
+  "Indonesia|C+": 5,
+  "Malaysia|C-": 1,
+  "Thailand|C+": 4,
+  "Vietnam|C+": 4
+ },
+ "weighted_rate_Y": 0.023078277886497064,
+ "weighted_est_Y_se": 430.584910478269,
+ "weighted_est_Y_ci95_normal": [
+  -254.29642453740735,
+  1433.5964245374073
+ ]
+}

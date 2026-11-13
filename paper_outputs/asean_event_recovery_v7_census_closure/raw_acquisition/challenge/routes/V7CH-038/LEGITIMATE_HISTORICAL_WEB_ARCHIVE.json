@@ -1,0 +1,80 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:45:06.889398+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-038",
+  "final_url": "https://www.bing.com/search?format=rss&q=site%3Aweb.archive.org+%22%22+%221015%22+2024",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "site:web.archive.org \"\" \"1015\" 2024",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-038/LEGITIMATE_HISTORICAL_WEB_ARCHIVE.xml",
+  "response_bytes": 5794,
+  "response_sha256": "a54ee67db57d61c739fca470aa966d226b3b00e451a26b263f31dafc6d2138d9",
+  "result_count": 10,
+  "results": [
+    {
+      "description": "Upcoming events near you and other things to do that fit your interest.",
+      "published_at": "CN, 23 thg 8 2026 23:56:00 GMT",
+      "title": "Events Near Me | Facebook",
+      "url": "https://www.facebook.com/events/"
+    },
+    {
+      "description": "Uniontown/Fayette County PA Events, Uniontown. 27,510 likes \u00b7 483 talking about this \u00b7 37 were here. What's going on in Uniontown and the surrounding Fayette County areas? Find it here! List your...",
+      "published_at": "Th 2, 24 thg 8 2026 00:03:00 GMT",
+      "title": "Uniontown/Fayette County PA Events - Facebook",
+      "url": "https://www.facebook.com/Uniontown.FayetteCounty.PA.Events/"
+    },
+    {
+      "description": "Events near me. 18,175 likes \u00b7 1 talking about this. Discover events happening around you anywhere today, this week or this weekend. Add events to your calender. Events include nightlife, fashion,...",
+      "published_at": "CN, 23 thg 8 2026 23:49:00 GMT",
+      "title": "Events near me - Facebook",
+      "url": "https://www.facebook.com/eventsnearmeIn/"
+    },
+    {
+      "description": "This is a group for informing the public about all kinds of events happening in the greater Williamsport area or events that may be farther away but...",
+      "published_at": "CN, 23 thg 8 2026 23:49:00 GMT",
+      "title": "Williamsport Happenings and Events - Facebook",
+      "url": "https://www.facebook.com/groups/703081028414991/"
+    },
+    {
+      "description": "Upcoming events near you and other things to do that fit your interest.",
+      "published_at": "CN, 23 thg 8 2026 23:56:00 GMT",
+      "title": "Events Today | Facebook",
+      "url": "https://www.facebook.com/events/explore/today/"
+    },
+    {
+      "description": "Community Events Calendar for Northern New York. \u2b50\ufe0f\u2b50\ufe0f\u2b50\ufe0fUPDATE\u2b50\ufe0f\u2b50\ufe0f\u2b50\ufe0f Please re-read! I am seeing more and more rule breakers lately and so, I decided to repost the rules again. I have started removing repeat offenders and will start deleting without warning from now on. If your event does not have a date, a place and a time on it, it will be immediately deleted. No ...",
+      "published_at": "CN, 23 thg 8 2026 23:42:00 GMT",
+      "title": "Community Events Calendar of Northern New York - Facebook",
+      "url": "https://www.facebook.com/groups/eventscalendarnny/"
+    },
+    {
+      "description": "It\u2019ll be a mix of news, events and local information, as well as a place where you can find out about local community groups and businesses. I\u2019d love to hear from anyone who has news and events they\u2019d like to see included, or from local community groups, clubs and businesses who\u2019d like to be featured.",
+      "published_at": "CN, 23 thg 8 2026 23:20:00 GMT",
+      "title": "Village Tribune on Facebook",
+      "url": "https://www.facebook.com/groups/villagetribune/"
+    },
+    {
+      "description": "We invite you to share events and info about art exhibits, music and concerts, children's activities, classes, fundraisers, parade info, community events, book signings, grand opening and open house, performances, farmers markets, festivals, yard sales etc.. You may also include breaking news within 25 miles of Pittsburgh, PA such as sudden road closures, fires, emergencies, school lockd owns ...",
+      "published_at": "CN, 23 thg 8 2026 23:34:00 GMT",
+      "title": "Pittsburgh PA Happenings - Events, Festivals, Theatre ...",
+      "url": "https://www.facebook.com/groups/BurghHappenings/"
+    },
+    {
+      "description": "Gateway Church, Ashtabula \ud83d\udcc5 Saturday, July 18, 2026 \ud83d\udd50 1:00 PM \u2013 5:00 PM \ud83d\udccd Gateway Church - 2300 Austinburg Road - Ashtabula, OH For more than 100 years, Gateway Church has been a place where people have encountered God's love, found hope, and built lasting relationships. Now we're opening our doors to celebrate with the entire community! Whether you attended Gateway years ago, call ...",
+      "published_at": "CN, 23 thg 8 2026 23:20:00 GMT",
+      "title": "Events Near Me Today - Facebook",
+      "url": "https://www.facebook.com/groups/eventsnearmetoday/"
+    },
+    {
+      "description": "This group is to promote your events and happenings in the Delco area . Keep all post PG and have fun sharing your event . No promoting of a businesses without an event attached without admin approval. Only one post per day to promote an event . All post not following these simple rules will be removed .",
+      "published_at": "CN, 23 thg 8 2026 23:49:00 GMT",
+      "title": "Delco Events and Happenings - Facebook",
+      "url": "https://www.facebook.com/groups/1952665441634397/"
+    }
+  ],
+  "route": "LEGITIMATE_HISTORICAL_WEB_ARCHIVE",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

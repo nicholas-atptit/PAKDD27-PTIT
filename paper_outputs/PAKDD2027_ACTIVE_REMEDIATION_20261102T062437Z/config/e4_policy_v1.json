@@ -1,0 +1,32 @@
+{
+  "version": "E4-1.0.0",
+  "frozen_before_e4_outcome_execution": true,
+  "decided_at_utc": "2026-11-02T08:15:00Z",
+  "authority": "CODEX_WORKING_INTERPRETATION_NOT_AUTHOR_APPROVAL",
+  "main": "E4_SOURCE_SUPPORTED_REMEDIATION",
+  "unresolved_baseline_policy": "Retain unresolved original-registry underlying-event groups as UNRESOLVED for comparability, unless a frozen-rule exclusion is established. A source-supported later realized stage can replace an ineligible proposal root within that same retained group; materiality remains unresolved and strict excludes it. This is a proposed policy extension, never source confirmation.",
+  "new_intake_policy": "New underlying events need captured primary evidence supporting qualifying material change, or enter only explicit sensitivity. A new disclosure of an existing unresolved baseline underlying group follows the separately disclosed retention policy, including later-stage root replacement.",
+  "event_unit": "Distinct issuer-level underlying corporate event; source transaction/case identity overrides same-session and headline similarity. Q5 is a partial graph and cannot by itself prove economic identity.",
+  "formal_commitment": "A definitive signed major merger or formally commenced control-acquiring tender is a realized commitment, not completed acquisition. This is a RULE_CLARIFICATION. Board proposals awaiting approval remain uncertain.",
+  "litigation_unit": "A final binding material resolution may be a distinct legal-resolution event from initial filing. RULE_CLARIFICATION; broad-process sensitivity excludes resolutions with known pre-window proceedings.",
+  "same_session_boundary": "Next primary is the next STRICTLY LATER effective session; distinct simultaneous cases remain distinct events, share an analysis episode, and are clustered by security. RULE_CLARIFICATION; sequential-boundary alternative retained.",
+  "materiality": "No new universal numerical cutoff. Source-established major corporate-control, legal-control, financing-risk or operating-asset change qualifies. Undetermined fines and parent exposure remain uncertain.",
+  "chronology": "Use earliest captured qualifying public disclosure; do not substitute internal dates. An update whose earlier qualifying public notice is referenced but not captured stays an update with initial chronology unresolved, rather than being relabeled initial.",
+  "strict": "Captured original source, qualifying material realized change, initial qualifying record captured, no unresolved event-unit or parent-materiality interpretation.",
+  "price_policy": "Same permitted price panel and technical QC parameters as preserved release. New source events undergo identical reference, clock, corporate-action and boundary checks; no frozen-member veto on newly admitted events.",
+  "rights_policy": "Valid issuer cash-rights event remains outcome-ineligible pending fully validated economic adjustment; shareholder purchase-right transactions are a separate instrument/focal assessment.",
+  "sensitivity": [
+    "EXCLUDE_UNRESOLVED",
+    "INCLUDE_POSSIBLE",
+    "COMPLETION_ONLY",
+    "BROAD_LITIGATION_PROCESS",
+    "SEQUENTIAL_SAME_SESSION_BOUNDARY"
+  ],
+  "horizon_mrl": "Preserve historical available-prefix MRL_h for comparison; add full-horizon MRL_h requiring path_len >= h and report support explicitly.",
+  "fresh_evaluation_seed": 2026110204,
+  "fresh_evaluation_n_per_market": 12,
+  "bootstrap_reps": 2000,
+  "bootstrap_seed": 2026110205,
+  "completion_only_scope": "Completion-only applies to source-documented transaction/capital commitments. It excludes captured commitments without captured completion; unsourced baseline uncertainty remains visible under the comparability policy. It is not a fully completion-authenticated cohort.",
+  "implementation_corrections": "Generic family descriptions, later-source provenance and false-exclusion targets were corrected after initial engine execution without tuning to financial outcomes. The final hash records this explicit policy documentation; original seed and outcome definitions remain fixed."
+}

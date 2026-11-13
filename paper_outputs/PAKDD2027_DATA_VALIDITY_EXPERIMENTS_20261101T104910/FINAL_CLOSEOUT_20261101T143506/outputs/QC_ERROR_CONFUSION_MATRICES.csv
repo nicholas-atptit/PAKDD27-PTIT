@@ -1,0 +1,11 @@
+gate,evaluation_set,TP,FP,FN,TN,abstained_or_review
+QC2+QC3 semantic invalidity (routine/subject/instrument),REGISTRY_107_IN_SAMPLE_DEVELOPMENT,49,0,0,50,8
+QC3 event-family consistency (incl. rights reclassification),REGISTRY_107_IN_SAMPLE_DEVELOPMENT,1,1,0,105,0
+QC4 canonicalization (ruleset v1.0),REGISTRY_SEMANTICALLY_VALID_SUBSET_IN_SAMPLE,8,1,4,45,0
+QC4 canonicalization (ruleset v1.1),REGISTRY_SEMANTICALLY_VALID_SUBSET_IN_SAMPLE,11,1,1,45,0
+QC2 insider/related-party/holder-trade subject detector,HELDOUT_176_STRATIFIED_REJECTED_DISCLOSURES,8,13,13,142,0
+QC2 warrant-instrument administration detector,HELDOUT_176_STRATIFIED_REJECTED_DISCLOSURES,0,0,2,174,0
+QC3 routine debt-documentation detector,HELDOUT_176_STRATIFIED_REJECTED_DISCLOSURES,24,3,1,148,0
+QC3 concept screen as missed-primary flag (rejected population),HELDOUT_176_STRATIFIED_REJECTED_DISCLOSURES,13,45,1,83,34
+QC7 stale/suspended run detection (run level),ALL_FLAGGED_RUNS_FULL_PANEL,27,0,0,0,5
+QC8 reference validity,REGISTRY_107_EVENTS_WITH_PRICE_SERIES,5,0,0,99,0

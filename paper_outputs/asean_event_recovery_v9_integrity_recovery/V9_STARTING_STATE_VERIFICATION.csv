@@ -1,0 +1,16 @@
+check,expected,observed,status
+price_by_market,"{""Indonesia"": 57, ""Malaysia"": 42, ""Thailand"": 71, ""Vietnam"": 56}","{""Indonesia"": 57, ""Malaysia"": 42, ""Thailand"": 71, ""Vietnam"": 56}",PASS
+price_total,226,226,PASS
+strict_universe,"{""Indonesia"": 59, ""Malaysia"": 43, ""Thailand"": 84, ""Vietnam"": 62}","{""Indonesia"": 59, ""Malaysia"": 43, ""Thailand"": 84, ""Vietnam"": 62}",PASS
+ledger_rows,1488,1488,PASS
+ledger_unique_cells,1488,1488,PASS
+terminal_cells,771,771,PASS
+nonterminal_cells,717,717,PASS
+terminal_by_market,"{""Indonesia"": 177, ""Malaysia"": 60, ""Thailand"": 420, ""Vietnam"": 114}","{""Indonesia"": 177, ""Malaysia"": 60, ""Thailand"": 420, ""Vietnam"": 114}",PASS
+unresolved_statuses,"{""ARCHIVE_UNAVAILABLE"": 84, ""AUTOMATION_BLOCKED"": 198, ""EXCHANGE_REQUEST_REQUIRED"": 248, ""ISSUER_REQUEST_REQUIRED"": 10, ""PAID_REQUIRED"": 118, ""PARTIAL"": 59}","{""ARCHIVE_UNAVAILABLE"": 84, ""AUTOMATION_BLOCKED"": 198, ""EXCHANGE_REQUEST_REQUIRED"": 248, ""ISSUER_REQUEST_REQUIRED"": 10, ""PAID_REQUIRED"": 118, ""PARTIAL"": 59}",PASS
+residual_queue_rows,717,717,PASS
+registry_rows,39496,39496,PASS
+primary_shocks,80,80,PASS
+primary_by_market,"{""Indonesia"": 14, ""Malaysia"": 2, ""Thailand"": 64, ""Vietnam"": 0}","{""Indonesia"": 14, ""Malaysia"": 2, ""Thailand"": 64, ""Vietnam"": 0}",PASS
+technical_eligible,44,44,PASS
+authorized,0,0,PASS

@@ -1,0 +1,8 @@
+{
+  "api_packet_rows": 39,
+  "same_preserved_publication_instant": 39,
+  "packet_date_differs_from_exchange_local_date": 13,
+  "timestamp_edits": 0,
+  "effective_session_rule_changed": false,
+  "scope": "Epoch decoding consistency with preserved population; no external certification of API epoch semantics or new timing method"
+}

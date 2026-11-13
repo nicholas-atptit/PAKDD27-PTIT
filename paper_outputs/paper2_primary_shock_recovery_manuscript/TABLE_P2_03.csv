@@ -1,0 +1,5 @@
+Stage,Vietnam disclosures,Primary interpretation,Finding
+A3,16143,Not interpretable,Critical Vietnamese category/body evidence was not processed correctly
+A3.1,16143,Not interpretable,Zero-primary output failed semantic-integrity gate
+A3.2,16143,330 provisional candidates,Bilingual bridge; frozen V7 ontology; no outcomes
+A3.2b,330,169 audited events,155 unresolved; 6 merged; 169 confirmed

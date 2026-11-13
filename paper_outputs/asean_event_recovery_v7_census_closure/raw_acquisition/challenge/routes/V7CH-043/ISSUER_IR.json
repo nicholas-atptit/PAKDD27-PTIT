@@ -1,0 +1,62 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:45:07.368124+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-043",
+  "final_url": "https://www.bing.com/search?format=rss&q=%22%22+%223034%22+2025+investor+relations+announcement",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "\"\" \"3034\" 2025 investor relations announcement",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-043/ISSUER_IR.xml",
+  "response_bytes": 4126,
+  "response_sha256": "1b45276027c41ca8dcb891c14517ff66696edc3dac7bfde8b24c32b82b1d0ca5",
+  "result_count": 7,
+  "results": [
+    {
+      "description": "\u7121\u7dab\u65b0\u805e (TVB News)\u63d0\u4f9b24\u5c0f\u6642\u65b0\u805e\u76f4\u64ad\uff0c\u7dca\u8cbc\u9999\u6e2f\u7a81\u767c\u8981\u805e\u3001\u5169\u5cb8\u570b\u969b\u65b0\u805e\u3001\u5929\u6c23\u9810\u6e2c\u3001\u8ca1\u7d93\u53ca\u9ad4\u80b2\u6d88\u606f\u3002 \u514d\u8cbb\u89c0\u770b\u65b0\u805e\u5c08\u984c\u7bc0\u76ee\u3002 \u4e0b\u8f09\u300c\u7121\u7dab\u65b0\u805e\u300dApp\u96a8\u6642\u63a5\u6536\u65b0\u805e...",
+      "published_at": "Th 5, 23 thg 7 2026 11:40:00 GMT",
+      "title": "\u7121\u7dab\u65b0\u805e TVB News | \u514d\u8cbb24\u5c0f\u6642\u5373\u6642\u65b0\u805e\u76f4\u64ad\u3001\u8ca1\u7d93\u3001\u5929\u6c23\u3001\u9ad4\u80b2\u8cc7\u8a0a",
+      "url": "https://news.tvb.com/tc"
+    },
+    {
+      "description": "\u7121\u7dab\u65b0\u805e (TVB News)\u63d0\u4f9b24\u5c0f\u6642\u5373\u6642\u65b0\u805e\u76f4\u64ad\uff0c\u7dca\u8cbc\u9999\u6e2f\u7a81\u767c\u8981\u805e\u3001\u5169\u5cb8\u570b\u969b\u65b0\u805e\u3001\u5929\u6c23\u9810\u6e2c\u3001\u8ca1\u7d93\u53ca\u9ad4\u80b2\u6d88\u606f\u3002 \u514d\u8cbb\u89c0\u770b\u65b0\u805e\u5c08\u984c\u7bc0\u76ee\u3002 \u4e0b\u8f09\u300c\u7121\u7dab\u65b0\u805e\u300dApp\u96a8\u6642\u63a5\u6536\u65b0\u805e...",
+      "published_at": "Th 2, 24 thg 8 2026 01:29:00 GMT",
+      "title": "\u7121\u7dab\u65b0\u805e TVB News | \u514d\u8cbb24\u5c0f\u6642\u5373\u6642\u65b0\u805e\u76f4\u64ad\u3001\u8ca1\u7d93\u3001\u5929\u6c23\u3001\u9ad4\u80b2\u8cc7\u8a0a",
+      "url": "https://news.tvb.com/en/live/C"
+    },
+    {
+      "description": "\u7121\u7dab\u65b0\u805e TVB News\u65b0\u805e\u5217\u8868.",
+      "published_at": "Th 4, 17 thg 6 2026 23:28:00 GMT",
+      "title": "\u65b0\u805e | \u7121\u7dab\u65b0\u805e TVB News",
+      "url": "https://news.tvb.com/tc/nav/zone/1/1-%E6%B8%AF%E8%81%9E"
+    },
+    {
+      "description": "\u7121\u7dab\u65b0\u805e TVB News. 252,774 likes \u00b7 79,058 talking about this. \u7121\u7dab\u65b0\u805e TVB News \u591a\u89d2\u5ea6\u7db2\u7f85\u65b0\u805e\u8cc7\u8a0a\uff0c\u7dca\u8cbc\u6e2f\u6fb3\u3001\u5169\u5cb8\u3001\u570b\u969b\u3001\u8ca1\u7d93\u3001\u9ad4\u80b2\u8cc7\u8a0a\uff0c\u53ca\u6700\u65b0\u5929\u6c23\u5831\u544a \u2014 \u914d\u5408\u6700\u5feb\u3001\u6700\u65b0\u9001\u4e0a\u7684\u63a1\u8a2a\u7247\u6bb5 \uff0c\u95dc\u6ce8\u793e\u6703\u52d5\u614b",
+      "published_at": "Th 2, 24 thg 8 2026 04:21:00 GMT",
+      "title": "\u7121\u7dab\u65b0\u805e TVB News - Facebook",
+      "url": "https://www.facebook.com/tvbnewsofficial/"
+    },
+    {
+      "description": "Hong Kong TVB News Channel is a 24-hour non-stop Cantonese news and information channel based in Hong Kong and operated by TVB. TVB News Channel is run by the TVB News Division.",
+      "published_at": "Th 5, 20 thg 8 2026 13:30:00 GMT",
+      "title": "TVB NEWS Official \u7121\u7dab\u65b0\u805e - YouTube",
+      "url": "https://www.youtube.com/@tvbnewsofficial/videos"
+    },
+    {
+      "description": "[\u76f4\u64ad\u4e2d] \u5373\u6642\u7dda\u4e0a\u770bmyTV SUPER 83 \u7121\u7dab\u65b0\u805e\u53f0 (\u514d\u8cbb) \u96fb\u8996\u76f4\u64ad\u3002",
+      "published_at": "Th 2, 24 thg 8 2026 03:23:00 GMT",
+      "title": "[LIVE] 83 \u7121\u7dab\u65b0\u805e\u53f0 (\u514d\u8cbb) | \u96fb\u8996\u76f4\u64ad\u983b\u9053 - myTV SUPER\u7dda\u4e0a\u770b",
+      "url": "https://www.mytvsuper.com/tc/live/83/%E7%84%A1%E7%B6%AB%E6%96%B0%E8%81%9E%E5%8F%B0/"
+    },
+    {
+      "description": "\u7121\u7dda\u65b0\u805e ( TVB News ) \u6bcf\u65e5\u66f4\u65b0\u9999\u6e2f\u672c\u5730\u8981\u805e \u6642\u523b\u7dca\u8cbc\u7121\u7dab\u65b0\u805e TVB News\u65b0\u805e\u8cc7\u8a0a\uff1a \u7acb\u5373\u4e0b\u8f09\u300a\u7121\u7dab\u65b0\u805e\u300bApp\uff1a https://bit.ly/TVBNewsApp \u300a\u7121\u7dab\u65b0\u805e\u300b\u7db2\u7ad9 ...",
+      "published_at": "Th 6, 21 thg 8 2026 15:44:00 GMT",
+      "title": "\u7121\u7dab\u65b0\u805e\uff5c\u6bcf\u65e5\u9999\u6e2f\u672c\u5730\u8981\u805e\uff5cTVB News - YouTube",
+      "url": "https://www.youtube.com/playlist?list=PLKoXXVQa3yxBnI6kQGrHHsXiTTcK1QYUQ"
+    }
+  ],
+  "route": "ISSUER_IR",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

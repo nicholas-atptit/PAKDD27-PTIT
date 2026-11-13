@@ -1,0 +1,6 @@
+market,target_pct,required_terminal_cells,current_terminal_cells,gap_cells_to_target,floor_already_passed,overall_target_cells,overall_current_cells,overall_only_gap,joint_per_market_gap
+Indonesia,95,337,177,160,False,1414,771,643,645
+Malaysia,95,246,60,186,False,1414,771,643,645
+Thailand,95,479,420,59,False,1414,771,643,645
+Vietnam,95,354,114,240,False,1414,771,643,645
+OVERALL,95,1414,771,643,False,1414,771,643,645

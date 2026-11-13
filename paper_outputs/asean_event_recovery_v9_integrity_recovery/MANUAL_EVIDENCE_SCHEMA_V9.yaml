@@ -1,0 +1,73 @@
+$schema: https://json-schema.org/draft/2020-12/schema
+title: ASEAN V9 manual evidence sidecar
+sidecar_naming: <original-file-name>.metadata.yaml
+required:
+- market
+- security_id
+- ticker
+- issuer
+- source
+- source_authority
+- retrieval_date
+- coverage_start
+- coverage_end
+- document_date
+- original_filename
+- source_url_or_identifier
+- human_reviewer
+- notes
+- enumeration_complete
+- declared_event_count
+- human_review_complete
+- no_event_assertion_supported
+properties:
+  market:
+    enum:
+    - Indonesia
+    - Malaysia
+    - Thailand
+    - Vietnam
+  security_id:
+    type: string
+  ticker:
+    type: string
+  issuer:
+    type: string
+  source:
+    type: string
+  source_authority:
+    type: string
+  retrieval_date:
+    type: string
+    format: date
+  coverage_start:
+    type: string
+    format: date
+  coverage_end:
+    type: string
+    format: date
+  document_date:
+    type: string
+    format: date
+  original_filename:
+    type: string
+  source_url_or_identifier:
+    type: string
+  human_reviewer:
+    type: string
+  notes:
+    type: string
+  enumeration_complete:
+    type: boolean
+  declared_event_count:
+    type: integer
+    minimum: 0
+  human_review_complete:
+    type: boolean
+  no_event_assertion_supported:
+    type: boolean
+  events:
+    type: array
+    description: Optional contemporaneous event records; never price-derived.
+closure_rule: Full gap coverage + complete enumeration + completed human review; zero-event
+  closure additionally requires an explicit supported no-event assertion.

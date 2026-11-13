@@ -1,0 +1,344 @@
+{
+  "artifact_count": 66,
+  "artifacts": [
+    {
+      "bytes": 9026327,
+      "path": "AB_EVENT_MATCHING_V8.csv",
+      "sha256": "a190abde85277fd37e812bc8aff8a9a8f766dca42029533122ca1a4c2c5fc219"
+    },
+    {
+      "bytes": 223667,
+      "path": "AB_MATCHING_QA_V8.csv",
+      "sha256": "90e8860be0ef71bfb6fe7e53012c981dc64d88d95cb79c29ebcc6ced73d864c2"
+    },
+    {
+      "bytes": 607,
+      "path": "AB_MATCHING_REPORT_V8.md",
+      "sha256": "140b429d9c2c6843013a9e35a9bf80a962544c7023e826e987dee233cba9ab39"
+    },
+    {
+      "bytes": 687,
+      "path": "ATTRITION_GATE_LOGIC_AUDIT_V8.csv",
+      "sha256": "0d94a8409c3de00075ba463d66808a2626b4ff5423ee13a709ffb5945cabe3c5"
+    },
+    {
+      "bytes": 1364,
+      "path": "ATTRITION_GATE_LOGIC_REPORT_V8.md",
+      "sha256": "cff4ad9e7c402a76649a5c94008ab70346d824a86c2ac35d22d6228d141d1018"
+    },
+    {
+      "bytes": 27349289,
+      "path": "CANONICAL_EVENT_REGISTRY_V8.csv",
+      "sha256": "d8bdb0a6811c60e5971ac6ef7bad7252ab1ea530435b1d9c5563ec1ab97cd39b"
+    },
+    {
+      "bytes": 2537,
+      "path": "DETERMINISTIC_REPLAY_V8.json",
+      "sha256": "5d1d6b07650d9f95c4e4f7ae9934b59e1d9c7aaeaa4f1664e693313dd9906a65"
+    },
+    {
+      "bytes": 942,
+      "path": "EVENT_CENSUS_BY_MARKET_YEAR_V8.csv",
+      "sha256": "c211bc36d29d970a00f8be228dc3eb94314979273eb7de1f704c5748087be697"
+    },
+    {
+      "bytes": 269,
+      "path": "EVENT_CENSUS_COVERAGE_SUMMARY_V8.csv",
+      "sha256": "7437d2891607a7f85a05ea27e9b38a86cfd628da412377064801d5fdb893247b"
+    },
+    {
+      "bytes": 2423,
+      "path": "EVENT_CENSUS_SELECTION_DIAGNOSTIC_V8.csv",
+      "sha256": "8af40e435650afedfe92c46cf057e9ab68952d1cd66944f17e8f47ae5656f9e7"
+    },
+    {
+      "bytes": 772772,
+      "path": "EVENT_COVERAGE_LEDGER_V8.csv",
+      "sha256": "4e89f1ca46173c1f5c3e4c042e9601cc1655f299953c44c30ccc4e82db0da59c"
+    },
+    {
+      "bytes": 9225424,
+      "path": "EVENT_PRICE_ELIGIBILITY_V8.csv",
+      "sha256": "0d3784e0d7ff40be68951a598d80a8239f99b6efbe1ce900179312e0919013f7"
+    },
+    {
+      "bytes": 967,
+      "path": "EVENT_RECOVERY_ATTRITION_V8.csv",
+      "sha256": "8ff4df34429684b67f0874018d64b56f8c273be439feefbfdbdc1b6cd903ba10"
+    },
+    {
+      "bytes": 9678,
+      "path": "EVENT_REGISTRY_SUMMARY_V8.csv",
+      "sha256": "c419dfe41566a7c7ddc8add3fcf8cb7fee5b4c383635a4763018c44e1d3c7d05"
+    },
+    {
+      "bytes": 2096180,
+      "path": "FULL_DOCUMENT_SEMANTIC_REVIEW_V8.csv",
+      "sha256": "8fe43e6aedad7e82456f2a669094975fa42461f1648ea6320d694ebf0e86d83c"
+    },
+    {
+      "bytes": 10999,
+      "path": "HIGH_DENSITY_CLUSTERING_REVIEW_V8.csv",
+      "sha256": "17a5361dbce1f2e698aecf928923187826f03dfd34f961a588de4855e825ce5e"
+    },
+    {
+      "bytes": 1193948,
+      "path": "LEGACY_IMMUTABILITY_AUDIT_V8.csv",
+      "sha256": "653ee149f92bb01de07a932f8cb52de46cf81ecaa475a3bd1952e5b85c4ebbd5"
+    },
+    {
+      "bytes": 1347,
+      "path": "MANUSCRIPT_CLAIM_MAP_V8.csv",
+      "sha256": "0dd2b493050e804ef6f6bc75c3604e8bcd905f34222fe28dd29989e3331d40c6"
+    },
+    {
+      "bytes": 528,
+      "path": "MANUSCRIPT_FIGURE_MAP_V8.md",
+      "sha256": "737c717cbae6059aec1a3bc7f5b483d5d5d3a479598a2d19a065cd07d236cbdb"
+    },
+    {
+      "bytes": 1726,
+      "path": "MANUSCRIPT_FINDINGS_V8.md",
+      "sha256": "372c5398a0e5eedd77d84408bef8d71f1ae655e095fcd6a8afa04d6d08f4d2f5"
+    },
+    {
+      "bytes": 524,
+      "path": "MANUSCRIPT_TABLE_MAP_V8.md",
+      "sha256": "7015993ad7bac1d30cef89916f53f1a7c22029efc4ecd9fe42733a41d1192dce"
+    },
+    {
+      "bytes": 4259,
+      "path": "MANUSCRIPT_V8_DATA_METHODS_DRAFT.md",
+      "sha256": "85a2f882076d0ad5e71034426430e0a18a9cddd8ffe5cd53b22bd4ca8774a4c6"
+    },
+    {
+      "bytes": 832,
+      "path": "OPEN_MISSED_EVENT_CHALLENGE_REPORT_V8.md",
+      "sha256": "0ce71f1963cf670bce6d1b964891b110a02f577fa5fc76f0b1beb9d0728fdf90"
+    },
+    {
+      "bytes": 139304,
+      "path": "OPEN_MISSED_EVENT_CHALLENGE_V8.csv",
+      "sha256": "d3cf7b3bc43d22d7e86d34a36f97526774a748496c057d2389e406102094a99c"
+    },
+    {
+      "bytes": 746,
+      "path": "POSITIVE_CONTROL_RECALL_REPORT_V8.md",
+      "sha256": "ad9536c7728af65f9cc3acd3e0f610c6a95576897dc51cbb16078dffa1f2018a"
+    },
+    {
+      "bytes": 49793,
+      "path": "POSITIVE_CONTROL_RECALL_V8.csv",
+      "sha256": "11d07835a0f28bf5ca9da4b9de4da0d25615e4fda7475ffe1e9f22d6856baad4"
+    },
+    {
+      "bytes": 1307,
+      "path": "PRIMARY_SAMPLE_ADEQUACY_REPORT_V8.md",
+      "sha256": "be4e6d0fa2dff3c357c8520c3a5dbe482e13b9badfe8d255fb11acd49031167e"
+    },
+    {
+      "bytes": 634,
+      "path": "PRIMARY_SAMPLE_ADEQUACY_V8.csv",
+      "sha256": "f5fe10cb53db3714196097063507ee91b8ab333ebf9f630143c23519d704159e"
+    },
+    {
+      "bytes": 1035176,
+      "path": "raw_acquisition/control/LEGACY_BASELINE_V8.csv",
+      "sha256": "9c00e1141a35aa113a966ff69b17f5463a74c1c0290f7c86f5f987f900ee54cc"
+    },
+    {
+      "bytes": 1671074,
+      "path": "raw_acquisition/control/LEGACY_BASELINE_V8.json",
+      "sha256": "f98043eb72a30787f01aa78815c190b559c5767d5c009b8c4c9bda3b083b33b3"
+    },
+    {
+      "bytes": 1428,
+      "path": "raw_acquisition/V8_LIVE_ROUTE_AUDIT.csv",
+      "sha256": "ca1172105840c5a6f974bb21e5020de3dfbc0addf2e5e1dfe57cc0cdb1c7368b"
+    },
+    {
+      "bytes": 4087,
+      "path": "raw_acquisition/vn_semantic_official_evidence_v8.csv",
+      "sha256": "7ee6d3203d691b01bdf0febec9eff59bd2e7cac6ba37f30f228c60de3100dfc3"
+    },
+    {
+      "bytes": 691,
+      "path": "README_V8.md",
+      "sha256": "fa5c35a905dacb5a419f54c1fcbd8124c108fca0f0447613792f9f7042d641af"
+    },
+    {
+      "bytes": 266,
+      "path": "RECALL_SENSITIVITY_SUMMARY_V8.csv",
+      "sha256": "3eb74bf9ae3104cacde952430b37d05290adf08932622ba22ea52f2b011e0841"
+    },
+    {
+      "bytes": 458,
+      "path": "RECALL_STATISTICAL_BOUNDS_V8.csv",
+      "sha256": "c589747d60854c529d4dcdacc940d0191089f647db3b999337184556257464e3"
+    },
+    {
+      "bytes": 1653,
+      "path": "REFERENCE_AUDIT_V8.csv",
+      "sha256": "6d9a73ed8874a3a3b4d00117c8770a5d72b3d4279577a2e7cac89d25acd43396"
+    },
+    {
+      "bytes": 443,
+      "path": "REPRODUCIBILITY_REPORT_V8.md",
+      "sha256": "2cf2eed78714f0d5aca27ab8fe5956c79257472021094186c37840dc4d514b97"
+    },
+    {
+      "bytes": 904,
+      "path": "SEMANTIC_REVIEW_QA_REPORT_V8.md",
+      "sha256": "56247888adbb7d7aae7b4720b6da89585764d0d4f439fbe48279fc570cb0ca64"
+    },
+    {
+      "bytes": 216960,
+      "path": "SEMANTIC_REVIEW_QA_V8.csv",
+      "sha256": "1cd3707e3b9681818739ccda91d70cc0bb88192f55106e33dd0c28bec7749920"
+    },
+    {
+      "bytes": 8839,
+      "path": "TARGETED_PRIMARY_EVENT_PRICE_RESCUE_V8.csv",
+      "sha256": "24b22a1c1300ab89e6e3d93209b3e49890bbb9f642a6009c2acf6053165d8bd2"
+    },
+    {
+      "bytes": 4743,
+      "path": "TEST_RESULTS_FOCUSED_V8.xml",
+      "sha256": "979693ff75d0713543bd3d74d90a083a807af0f5d8d20f348c572f4c4f88d31d"
+    },
+    {
+      "bytes": 67580,
+      "path": "TEST_RESULTS_FULL_REPOSITORY_V8.xml",
+      "sha256": "95510331e1ed0140f2ccc099e9e3347e18c99e901a89d8d0aac370a9c8f64549"
+    },
+    {
+      "bytes": 339222,
+      "path": "V8_CELL_ACQUISITION_ATTEMPTS.csv",
+      "sha256": "8db5ffab2a4632e0cec36a3bdcbdaf18b8a4adcc972399ec38f4fac4e66f8326"
+    },
+    {
+      "bytes": 622011,
+      "path": "V8_CELL_ACQUISITION_EVIDENCE.csv",
+      "sha256": "387630237a7a584eaa7d213475184391ba247a387f93880b9651f076d233f7cc"
+    },
+    {
+      "bytes": 114212,
+      "path": "V8_CELL_STATUS_TRANSITIONS.csv",
+      "sha256": "b84c9d0ff6aaf2b19dfe38adfe3c55fcc3b5c606dd5f1572f3819fc7fdffd73f"
+    },
+    {
+      "bytes": 911,
+      "path": "V8_CLUSTERING_POLICY.md",
+      "sha256": "b5ad960d2457707cbd05deb4d5008162ca16fcd5a3b5b42c321c22adc1a4eb42"
+    },
+    {
+      "bytes": 500,
+      "path": "V8_CLUSTERING_POLICY.yaml",
+      "sha256": "1c6ac3d66ce8326e4dd0547a3a974d1944fc61bbbca99eb45b495853340bd8b5"
+    },
+    {
+      "bytes": 1126,
+      "path": "V8_EVENT_CENSUS_READINESS_POLICY.md",
+      "sha256": "cfbd7d60df413a9ffbb6a4f6f67c6c52ff3a5e15cda439657f5d584c5ff74928"
+    },
+    {
+      "bytes": 861,
+      "path": "V8_EVENT_CENSUS_READINESS_POLICY.yaml",
+      "sha256": "bcb4eb50df4b3e40af79cdd25e502f78d43ffebdba9166823f94ef5c1b7497df"
+    },
+    {
+      "bytes": 10434,
+      "path": "V8_FULL_RESULTS_REPORT.md",
+      "sha256": "bb0572b40878338fe891255943fccd48c5b76402ed084b00ffdd734409b7a2f7"
+    },
+    {
+      "bytes": 2487,
+      "path": "V8_INPUT_PROVENANCE_AUDIT.csv",
+      "sha256": "ff98ba344dab4f9321fadb04700bf33b6291e1b53ac0b24a7abf6a54fbeaa29e"
+    },
+    {
+      "bytes": 3156,
+      "path": "V8_INPUT_PROVENANCE_REPORT.md",
+      "sha256": "911b3d3bb811f044e35c2453dd9fa66401301f8e4f36ac3463de49d92d15bc73"
+    },
+    {
+      "bytes": 1020,
+      "path": "V8_PRIMARY_SAMPLE_ADEQUACY_POLICY.md",
+      "sha256": "81225b94263fd2cf7619284142eec493aa2e64a002b32511d0c2d33d248e4cb3"
+    },
+    {
+      "bytes": 582,
+      "path": "V8_PRIMARY_SAMPLE_ADEQUACY_POLICY.yaml",
+      "sha256": "72330b22917c318f9e36d2b1f09ec1a788823bee6549e9df6228cccc4d0d4aa6"
+    },
+    {
+      "bytes": 1747,
+      "path": "V8_READINESS_GATES.json",
+      "sha256": "84304b85b598b848c2e0845fd645067df604c6900d3116878a18de8fd0fb0579"
+    },
+    {
+      "bytes": 1296,
+      "path": "V8_RECALL_VALIDATION_POLICY.md",
+      "sha256": "f0f8cf4723561d04462b389b84ae54211c3ecea54fda76c814439e605d05596c"
+    },
+    {
+      "bytes": 1118,
+      "path": "V8_RECALL_VALIDATION_POLICY.yaml",
+      "sha256": "9a834a57e7b01b667cfe95f3a128785a22c638d871216560f84a26c52ac6af5d"
+    },
+    {
+      "bytes": 416469,
+      "path": "V8_RESIDUAL_ACQUISITION_REQUIREMENTS.csv",
+      "sha256": "a3773518500d4297e943bae91a7f9592304cc605b7f34d81b08bb329be56f7e3"
+    },
+    {
+      "bytes": 2162,
+      "path": "V8_RESIDUAL_ACQUISITION_REQUIREMENTS.md",
+      "sha256": "fc7f8acc9a4363a483ebfa13e34be073f2b13b760dbe95abd551e9bfa3e00ce7"
+    },
+    {
+      "bytes": 1649,
+      "path": "V8_SEMANTIC_VALIDATION_POLICY.md",
+      "sha256": "6be913560b358a0b984a40b60ce453a95ee4dd971cd3e9f70621316efc650f46"
+    },
+    {
+      "bytes": 953,
+      "path": "V8_SEMANTIC_VALIDATION_POLICY.yaml",
+      "sha256": "8b6b264f7e610fc704f9b2cf1379a2224099db56ff8f1bb8a71d5a0de6d7f748"
+    },
+    {
+      "bytes": 687,
+      "path": "V8_V7_COMPATIBILITY_AUDIT.csv",
+      "sha256": "0d94a8409c3de00075ba463d66808a2626b4ff5423ee13a709ffb5945cabe3c5"
+    },
+    {
+      "bytes": 1353,
+      "path": "V8_V7_COMPATIBILITY_AUDIT.md",
+      "sha256": "c0cfabcffc56e3242d73b966e27706021d2dad90d23ee51478a4176825d12317"
+    },
+    {
+      "bytes": 1263,
+      "path": "V8_VALIDATION_REPORT.md",
+      "sha256": "1a92b584e878a44a643ac8194182233bab56747cc12344684ada5b379ab4f717"
+    },
+    {
+      "bytes": 1343,
+      "path": "VN_SEMANTIC_RESCUE_REPORT_V8.md",
+      "sha256": "82c4c64ee07dc86cf405fe0d6aaef3fb6df952b4040e2f274e05d1295f2b4fa0"
+    },
+    {
+      "bytes": 8576,
+      "path": "VN_SEMANTIC_RESCUE_V8.csv",
+      "sha256": "c95706f6a572361e3abdbbfd2d8541bb51e7c1a16eaafc20f142023c997ffad9"
+    }
+  ],
+  "deterministic_replay_pass": true,
+  "frozen_at_utc": "2026-08-24T00:00:00+00:00",
+  "legacy_files_modified_during_v8": 0,
+  "preexisting_legacy_manifest_mismatches": 1,
+  "release_invalid_reason": "PREEXISTING_V7_MANIFEST_MISMATCH:MANUSCRIPT_FINDINGS_V7.md",
+  "release_valid": false,
+  "schema": "ASEAN_EVENT_RECOVERY_V8_MANIFEST_1.0",
+  "scientific_pipeline_status": "PASS_FAIL_CLOSED",
+  "tests_pass": true
+}

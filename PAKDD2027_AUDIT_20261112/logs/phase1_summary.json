@@ -1,0 +1,223 @@
+{
+  "generated_utc": "2026-11-12T11:24:48Z",
+  "total": 34,
+  "n_class": {
+    "RETAINED_COMPARABILITY_POLICY_UNDERLYING_UNRESOLVED_SOURCE_IMAGE_ONLY": 10,
+    "SOURCE_SUPPORTED_INTERPRETATION_SOURCE_READABLE": 10,
+    "SOURCE_ARTIFACT_MISSING": 7,
+    "RETAINED_COMPARABILITY_POLICY_UNDERLYING_UNRESOLVED_SOURCE_READABLE": 3,
+    "SOURCE_CONFIRMED": 2,
+    "RETAINED_COMPARABILITY_POLICY_UNDERLYING_UNRESOLVED_SOURCE_RERENDERED_VERIFIED": 1,
+    "SOURCE_SUPPORTED_INTERPRETATION_SOURCE_RERENDERED_VERIFIED": 1
+  },
+  "n_impact": {
+    "NO_IDENTIFIED_IMPACT": 14,
+    "POSSIBLY_RELEVANT": 13,
+    "POTENTIALLY_MATERIAL": 7
+  },
+  "strict": 2,
+  "valid": 13,
+  "unresolved": 21,
+  "has_lineage": 27,
+  "no_lineage": 7,
+  "readable": 15,
+  "image_only": 12,
+  "summary": [
+    {
+      "metric": "TOTAL_OUTCOME_EVENTS",
+      "value": 34,
+      "source_artifact": "FINAL_EVENT_LEVEL_OUTCOMES.csv, condition=FINAL_SOURCE_SUPPORTED_FAILURE_ANALYSIS",
+      "definition_and_overlap": "Denominator for every per-event rate below."
+    },
+    {
+      "metric": "UNIQUE_EVENT_IDS",
+      "value": 34,
+      "source_artifact": "same",
+      "definition_and_overlap": "Event-ID uniqueness check."
+    },
+    {
+      "metric": "UNIQUE_SECURITIES",
+      "value": 27,
+      "source_artifact": "same",
+      "definition_and_overlap": "27 as reported in manuscript."
+    },
+    {
+      "metric": "MARKETS_REPRESENTED",
+      "value": 4,
+      "source_artifact": "same",
+      "definition_and_overlap": "Indonesia, Malaysia, Thailand, Vietnam."
+    },
+    {
+      "metric": "SOURCE_CONFIRMED_STRICT",
+      "value": 2,
+      "source_artifact": "FINAL_EVENT_REGISTRY.csv strict_source_confirmed==True",
+      "definition_and_overlap": "Subset of TOTAL. Only these are strictly source-confirmed outcomes."
+    },
+    {
+      "metric": "SOURCE_SUPPORTED_INTERPRETATION",
+      "value": 11,
+      "source_artifact": "FINAL_EVENT_REGISTRY.csv evidence_tier",
+      "definition_and_overlap": "Overlaps other categories; machine-assisted interpretation, NOT source confirmation."
+    },
+    {
+      "metric": "UNDERLYING_EVENT_VALIDITY_VALID",
+      "value": 13,
+      "source_artifact": "FINAL_EVENT_REGISTRY.csv underlying_event_validity",
+      "definition_and_overlap": "Validity axis only; independent of strict source confirmation."
+    },
+    {
+      "metric": "UNDERLYING_EVENT_VALIDITY_UNRESOLVED",
+      "value": 21,
+      "source_artifact": "same",
+      "definition_and_overlap": "Retained under the comparability policy, NOT source-confirmed."
+    },
+    {
+      "metric": "OUTCOME_ELIGIBLE_TRUE",
+      "value": 34,
+      "source_artifact": "FINAL_EVENT_REGISTRY.csv",
+      "definition_and_overlap": "All 34 by construction of the exported cohort."
+    },
+    {
+      "metric": "HAS_SOURCE_LINEAGE_ROW",
+      "value": 27,
+      "source_artifact": "SOURCE_TO_EVENT_LINEAGE.csv",
+      "definition_and_overlap": "Denominator for artifact checks."
+    },
+    {
+      "metric": "NO_SOURCE_LINEAGE_ROW",
+      "value": 7,
+      "source_artifact": "same, anti-join on event_id",
+      "definition_and_overlap": "No captured artifact AND no exposure-register entry; audit blocker."
+    },
+    {
+      "metric": "ARTIFACT_PRESENT_AND_HASH_MATCHED",
+      "value": 27,
+      "source_artifact": "recomputed SHA-256 vs DOCUMENT lineage",
+      "definition_and_overlap": "Bytes on disk verified independently of the release manifest."
+    },
+    {
+      "metric": "ARTIFACT_TEXT_LAYER_USABLE_GT200CHARS",
+      "value": 15,
+      "source_artifact": "evidence/text/*.txt after stripping page markers",
+      "definition_and_overlap": "Enables direct lexical verification of the disclosure."
+    },
+    {
+      "metric": "ARTIFACT_IMAGE_ONLY_NO_PERSISTED_RASTER",
+      "value": 12,
+      "source_artifact": "evidence/pages/<sha>/ absent",
+      "definition_and_overlap": "Content re-verifiable only by re-rendering the PDF; not covered by the release."
+    },
+    {
+      "metric": "EVIDENCE_CLASS_SOURCE_CONFIRMED",
+      "value": 2,
+      "source_artifact": "this audit",
+      "definition_and_overlap": "Audit annotation."
+    },
+    {
+      "metric": "EVIDENCE_CLASS_SOURCE_SUPPORTED_READABLE",
+      "value": 10,
+      "source_artifact": "this audit",
+      "definition_and_overlap": "Audit annotation."
+    },
+    {
+      "metric": "EVIDENCE_CLASS_SOURCE_SUPPORTED_IMAGE_ONLY",
+      "value": 0,
+      "source_artifact": "this audit",
+      "definition_and_overlap": "Image-only and still unread. Zero because both such documents were re-rendered."
+    },
+    {
+      "metric": "EVIDENCE_CLASS_RETAINED_READABLE",
+      "value": 3,
+      "source_artifact": "this audit",
+      "definition_and_overlap": "Audit annotation."
+    },
+    {
+      "metric": "EVIDENCE_CLASS_RETAINED_IMAGE_ONLY",
+      "value": 10,
+      "source_artifact": "this audit",
+      "definition_and_overlap": "Audit annotation."
+    },
+    {
+      "metric": "EVIDENCE_CLASS_RERENDERED_AND_VERIFIED",
+      "value": 2,
+      "source_artifact": "this audit",
+      "definition_and_overlap": "Image-only in the release, but re-rendered from the shipped PDF and read during this audit (PVD, SAB). Out-of-band verification, not covered by the seal."
+    },
+    {
+      "metric": "EVIDENCE_CLASS_SOURCE_ARTIFACT_MISSING",
+      "value": 7,
+      "source_artifact": "this audit",
+      "definition_and_overlap": "Audit blocker."
+    },
+    {
+      "metric": "IMPACT_POTENTIALLY_MATERIAL",
+      "value": 7,
+      "source_artifact": "this audit",
+      "definition_and_overlap": ""
+    },
+    {
+      "metric": "IMPACT_POSSIBLY_RELEVANT",
+      "value": 13,
+      "source_artifact": "this audit",
+      "definition_and_overlap": ""
+    },
+    {
+      "metric": "IMPACT_NO_IDENTIFIED_IMPACT",
+      "value": 14,
+      "source_artifact": "this audit",
+      "definition_and_overlap": ""
+    },
+    {
+      "metric": "RECOMPUTE_MRL_ALL_WITHIN_1E12",
+      "value": true,
+      "source_artifact": "independent recomputation",
+      "definition_and_overlap": "Event-level arithmetic reproduces from published paths."
+    },
+    {
+      "metric": "RECOMPUTE_OBS_COUNT_ALL_MATCH",
+      "value": true,
+      "source_artifact": "same",
+      "definition_and_overlap": ""
+    },
+    {
+      "metric": "RECOMPUTE_TBOTTOM_ALL_MATCH",
+      "value": true,
+      "source_artifact": "same",
+      "definition_and_overlap": ""
+    },
+    {
+      "metric": "LOOKAHEAD_REFERENCE_VIOLATIONS",
+      "value": 0,
+      "source_artifact": "same",
+      "definition_and_overlap": "Count of events whose reference date is not strictly before the effective session."
+    },
+    {
+      "metric": "CENSORED_ADMINISTRATIVE_END",
+      "value": 1,
+      "source_artifact": "cohort",
+      "definition_and_overlap": ""
+    }
+  ],
+  "follow_up": [
+    "E4PUB-d2a30a19c17dfd9345b9",
+    "P2A32VN-5379a84dc546a24c12677662",
+    "P2A32VN-6d8a9894f16cb4cf8d7ff665",
+    "P2A32VN-718062e887e0688a62af52d6",
+    "P2A32VN-bb0ffbd67ddbf1349c31de17",
+    "P2A32VN-c7fff9a64ecd0c7458bfac5c",
+    "P2A32VN-dedcd74a9000afbb05573dc8",
+    "P2A32VN-e9ef6e19e3ceb8021385f011",
+    "P2A32VN-ec576e7720abbb530c12c28a",
+    "V9EVT-32d2d5a4f16fe977b69364a3",
+    "V9EVT-5928ab7bdb9fd4c1aa8cfada",
+    "V9EVT-5ba2b7d57995be18d7a2e037",
+    "V9EVT-5f45fa1a661f2469d4dee7c3",
+    "V9EVT-68f8e0b4d3b15a27615b699b",
+    "V9EVT-770f8f78b970ccbd1b6f6fb6",
+    "V9EVT-90d9a1f3e0fffeb4ab532096",
+    "V9EVT-a03ba2e4a20f294ba32aa4e8",
+    "V9EVT-de73de3e0186b47cd603b2c4",
+    "V9EVT-e7e67abe63815e516bb9906e",
+    "V9EVT-fbd93fa4885bf6c5e37fe5a8"
+  ]
+}

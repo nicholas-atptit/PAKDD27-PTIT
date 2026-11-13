@@ -1,0 +1,825 @@
+{
+  "access_control_bypass_used": false,
+  "acquisition_method": "OFFICIAL_IDX_CANONICAL_MIRROR_EXACT_GAP_QUERY",
+  "archive_pages_inspected": 1,
+  "attempt_timestamp": "2026-08-24T05:29:50.689095+00:00",
+  "closure_evidence": "NONTERMINAL_EXACT_GAP_ATTEMPT;NO_COMPLETE_ENUMERATION_EVIDENCE",
+  "date_range_observed_end": "2023-08-24",
+  "date_range_observed_start": "2023-01-01",
+  "final_url": "https://block.idx.id/primary/NewsAnnouncement/GetAllAnnouncement?keywords=BBTN&pageNumber=1&pageSize=1000&dateFrom=20230101&dateTo=20230824&lang=en",
+  "http_access_result": "HTTP_200",
+  "http_status": 200,
+  "market": "Indonesia",
+  "notes": "Old-window IDX response cannot establish full archive enumeration.",
+  "ontology_filter_applied": false,
+  "primary_status_after": "PARTIAL",
+  "primary_status_before": "PARTIAL",
+  "provider_declared_total": 21,
+  "records_retrieved": 21,
+  "request_error": "",
+  "request_params": {
+    "dateFrom": "20230101",
+    "dateTo": "20230824",
+    "keywords": "BBTN",
+    "lang": "en",
+    "pageNumber": 1,
+    "pageSize": 1000
+  },
+  "request_url": "https://block.idx.id/primary/NewsAnnouncement/GetAllAnnouncement",
+  "response_bytes": 46175,
+  "response_headers": {
+    "Age": "0",
+    "CF-RAY": "a2fff6379dca74bd-HKG",
+    "Cache-Control": "public, max-age=300",
+    "Connection": "keep-alive",
+    "Content-Encoding": "gzip",
+    "Content-Type": "application/json; charset=utf-8",
+    "Date": "Mon, 24 Aug 2026 05:29:52 GMT",
+    "Expires": "-1",
+    "Permissions-Policy": "geolocation=(), camera=(), microphone=()",
+    "Referrer-Policy": "strict-origin-when-cross-origin",
+    "Server": "cloudflare",
+    "Set-Cookie": "EGRUM_BTM=3757fb55-ebae-41c6-80d9-be3833dc0f33#~#1.B.11||0; path=/; secure, __cf_bm=UCTIig45rZHNd8nbI6X11JsqRQ3EydOeHdYSjICpbd8-1787549392.5747666-1.0.1.1-6sOwGLbsnHUCbp8k3q9ylyGK_lWX133.V_Czm2lF5dcsqD85v4oMz_sYqoYmt5mxUPdR8igErCamavv9fdDCNe_R1ZhNDART67fouKQPubkh_uSyvzv9347.vsSv7R6o; HttpOnly; SameSite=None; Secure; Path=/; Domain=idx.id; Expires=Mon, 24 Aug 2026 05:59:52 GMT",
+    "Strict-Transport-Security": "max-age=63072000; includeSubDomains; preload, max-age=31536000; includeSubDomains; preload",
+    "Transfer-Encoding": "chunked",
+    "X-Cache": "MISS",
+    "X-Cache-Hits": "0",
+    "X-Content-Type-Options": "nosniff, nosniff",
+    "X-Frame-Options": "SAMEORIGIN, SAMEORIGIN",
+    "X-Permitted-Cross-Domain-Policies": "strict-origin-when-cross-origin;",
+    "X-Served-By": "app2",
+    "X-XSS-Protection": "0",
+    "cf-cache-status": "DYNAMIC"
+  },
+  "response_json": {
+    "ItemCount": 21,
+    "Items": [
+      {
+        "AnnouncementNo": "808/CSD/RCD/VIII/2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/493090d1a3_866e74c55f.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230822_BBTN_Laporan Informasi dan Fakta Material_31382996.pdf",
+            "PDFFilename": "493090d1a3_866e74c55f.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/dd8a3cfb0d_8a4613df4c.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230822_BBTN_Laporan Informasi dan Fakta Material_31382996_lamp1.pdf",
+            "PDFFilename": "dd8a3cfb0d_8a4613df4c.pdf"
+          }
+        ],
+        "Code": "BBTN                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230822185840-808/CSD/RCD/VIII/2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31382996-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31382996-0\",\"PDFFilename\":\"dd8a3cfb0d_8a4613df4c.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/dd8a3cfb0d_8a4613df4c.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230822_BBTN_Laporan Informasi dan Fakta Material_31382996_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31382996-0\",\"PDFFilename\":\"493090d1a3_866e74c55f.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/493090d1a3_866e74c55f.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230822_BBTN_Laporan Informasi dan Fakta Material_31382996.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-08-22T18:58:40",
+        "Title": "Material Information or Facts Report Principal Settlement Report of B Series and 12th Interest Payments of Sustainable Bond IV Bank BTN Phase I Year 2020 B-C Series"
+      },
+      {
+        "AnnouncementNo": "Peng-JTO-00067/BEI.PP3/08-2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/abd5555e04_8ac4e1a989.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230818_BBTN_Pengumuman Jatuh Tempo Obligasi dan Sukuk_31372061.pdf",
+            "PDFFilename": "abd5555e04_8ac4e1a989.pdf"
+          }
+        ],
+        "Code": "BBTN                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230818161609-Peng-JTO-00067/BEI.PP3/08-2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31372061-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "{\"JMSXGroupID\":\"f-31372061-0\",\"PDFFilename\":\"abd5555e04_8ac4e1a989.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/abd5555e04_8ac4e1a989.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230818_BBTN_Pengumuman Jatuh Tempo Obligasi dan Sukuk_31372061.pdf\"}",
+        "Perihal": null,
+        "PublishDate": "2023-08-18T16:16:09",
+        "Title": "Maturity of Corporate Bond/sukuk"
+      },
+      {
+        "AnnouncementNo": "796/CSD/RCD/VIII/2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/c8ced84b51_f808ef32ab.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230816_BBTN_Perubahan Corsec Komite Audit Alamat NPWP Internal Audit_31371971.pdf",
+            "PDFFilename": "c8ced84b51_f808ef32ab.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/e2ab5d8a35_6927dcc43a.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230816_BBTN_Perubahan Corsec Komite Audit Alamat NPWP Internal Audit_31371971_lamp1.pdf",
+            "PDFFilename": "e2ab5d8a35_6927dcc43a.pdf"
+          }
+        ],
+        "Code": "BBTN                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230816190417-796/CSD/RCD/VIII/2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31371971-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31371971-0\",\"PDFFilename\":\"e2ab5d8a35_6927dcc43a.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/e2ab5d8a35_6927dcc43a.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230816_BBTN_Perubahan Corsec Komite Audit Alamat NPWP Internal Audit_31371971_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31371971-0\",\"PDFFilename\":\"c8ced84b51_f808ef32ab.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/c8ced84b51_f808ef32ab.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230816_BBTN_Perubahan Corsec Komite Audit Alamat NPWP Internal Audit_31371971.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-08-16T19:04:17",
+        "Title": "Change of Corporate Secretary/Audit Committee/Adress/NPWP/Internal Audit"
+      },
+      {
+        "AnnouncementNo": "783/CSD/RCD/VIII/2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/5b6974c770_08116e7dd3.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230814_BBTN_Laporan Informasi dan Fakta Material_31371311.pdf",
+            "PDFFilename": "5b6974c770_08116e7dd3.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/8a616097e9_d2e66b21ec.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230814_BBTN_Laporan Informasi dan Fakta Material_31371311_lamp1.pdf",
+            "PDFFilename": "8a616097e9_d2e66b21ec.pdf"
+          }
+        ],
+        "Code": "BBTN                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230814184552-783/CSD/RCD/VIII/2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31371311-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31371311-0\",\"PDFFilename\":\"8a616097e9_d2e66b21ec.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/8a616097e9_d2e66b21ec.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230814_BBTN_Laporan Informasi dan Fakta Material_31371311_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31371311-0\",\"PDFFilename\":\"5b6974c770_08116e7dd3.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/5b6974c770_08116e7dd3.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230814_BBTN_Laporan Informasi dan Fakta Material_31371311.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-08-14T18:45:52",
+        "Title": "Material Information or Facts Report Members of the Board of Commissioners (Independent Commissioner) of the Company passed away"
+      },
+      {
+        "AnnouncementNo": "764/CSD/RCD/VIII/2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/3fcec4f774_80672e2f21.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230804_BBTN_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31358018.pdf",
+            "PDFFilename": "3fcec4f774_80672e2f21.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/5c10c0afea_d7d0eb25fa.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230804_BBTN_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31358018_lamp1.pdf",
+            "PDFFilename": "5c10c0afea_d7d0eb25fa.pdf"
+          }
+        ],
+        "Code": "BBTN                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230804201347-764/CSD/RCD/VIII/2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31358018-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31358018-0\",\"PDFFilename\":\"5c10c0afea_d7d0eb25fa.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/5c10c0afea_d7d0eb25fa.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230804_BBTN_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31358018_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31358018-0\",\"PDFFilename\":\"3fcec4f774_80672e2f21.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/3fcec4f774_80672e2f21.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230804_BBTN_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31358018.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-08-04T20:13:47",
+        "Title": "Monthly Report of Securities Holders Registration"
+      },
+      {
+        "AnnouncementNo": "747/CSD/RCD/VII/2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/74974ab73a_5a50bd893f.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230724_BBTN_Penyampaian Bukti Iklan_31353885.pdf",
+            "PDFFilename": "74974ab73a_5a50bd893f.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/e2dc50d02b_d7cd76eaa4.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230724_BBTN_Penyampaian Bukti Iklan_31353885_lamp2.pdf",
+            "PDFFilename": "e2dc50d02b_d7cd76eaa4.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/a2a4790880_b3767f7b02.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230724_BBTN_Penyampaian Bukti Iklan_31353885_lamp1.pdf",
+            "PDFFilename": "a2a4790880_b3767f7b02.pdf"
+          }
+        ],
+        "Code": "BBTN                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230724201643-747/CSD/RCD/VII/2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31353885-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31353885-0\",\"PDFFilename\":\"e2dc50d02b_d7cd76eaa4.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/e2dc50d02b_d7cd76eaa4.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230724_BBTN_Penyampaian Bukti Iklan_31353885_lamp2.pdf\"},{\"JMSXGroupID\":\"f-31353885-0\",\"PDFFilename\":\"a2a4790880_b3767f7b02.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/a2a4790880_b3767f7b02.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230724_BBTN_Penyampaian Bukti Iklan_31353885_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31353885-0\",\"PDFFilename\":\"74974ab73a_5a50bd893f.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/74974ab73a_5a50bd893f.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230724_BBTN_Penyampaian Bukti Iklan_31353885.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-07-24T20:16:43",
+        "Title": "Advertisement Submission"
+      },
+      {
+        "AnnouncementNo": "745/CSD/RCD/VII/2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/78721bb01f_c771d3017e.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230721_BBTN_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31343554.pdf",
+            "PDFFilename": "78721bb01f_c771d3017e.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/12c0ec71ea_165aaad70b.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230721_BBTN_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31343554_lamp1.pdf",
+            "PDFFilename": "12c0ec71ea_165aaad70b.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/dd2f642d0a_15cb36ee70.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230721_BBTN_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31343554_lamp2.pdf",
+            "PDFFilename": "dd2f642d0a_15cb36ee70.pdf"
+          }
+        ],
+        "Code": "BBTN                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230722172329-745/CSD/RCD/VII/2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31343554-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31343554-0\",\"PDFFilename\":\"12c0ec71ea_165aaad70b.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/12c0ec71ea_165aaad70b.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230721_BBTN_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31343554_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31343554-0\",\"PDFFilename\":\"dd2f642d0a_15cb36ee70.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/dd2f642d0a_15cb36ee70.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230721_BBTN_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31343554_lamp2.pdf\"},{\"JMSXGroupID\":\"f-31343554-0\",\"PDFFilename\":\"78721bb01f_c771d3017e.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/78721bb01f_c771d3017e.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230721_BBTN_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31343554.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-07-22T17:23:29",
+        "Title": "Ownership Report or Any Changes in Ownership of Public Company Shares"
+      },
+      {
+        "AnnouncementNo": "746/CSD/RCD/VII/2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/830a15c53a_ce8e3d57a9.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230721_BBTN_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31343556.pdf",
+            "PDFFilename": "830a15c53a_ce8e3d57a9.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/527e956647_aa5e2cf8be.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230721_BBTN_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31343556_lamp2.pdf",
+            "PDFFilename": "527e956647_aa5e2cf8be.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/fa04559898_651a7402d9.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230721_BBTN_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31343556_lamp1.pdf",
+            "PDFFilename": "fa04559898_651a7402d9.pdf"
+          }
+        ],
+        "Code": "BBTN                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230722172244-746/CSD/RCD/VII/2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31343556-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31343556-0\",\"PDFFilename\":\"527e956647_aa5e2cf8be.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/527e956647_aa5e2cf8be.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230721_BBTN_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31343556_lamp2.pdf\"},{\"JMSXGroupID\":\"f-31343556-0\",\"PDFFilename\":\"fa04559898_651a7402d9.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/fa04559898_651a7402d9.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230721_BBTN_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31343556_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31343556-0\",\"PDFFilename\":\"830a15c53a_ce8e3d57a9.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/830a15c53a_ce8e3d57a9.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230721_BBTN_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31343556.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-07-22T17:22:44",
+        "Title": "Ownership Report or Any Changes in Ownership of Public Company Shares"
+      },
+      {
+        "AnnouncementNo": "744/CSD/RCD/VII/2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/4835509f99_2f433fb98e.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230721_BBTN_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31343552.pdf",
+            "PDFFilename": "4835509f99_2f433fb98e.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/98e9ee1a07_f210fec799.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230721_BBTN_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31343552_lamp1.pdf",
+            "PDFFilename": "98e9ee1a07_f210fec799.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/725bca4670_8c7030d511.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230721_BBTN_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31343552_lamp2.pdf",
+            "PDFFilename": "725bca4670_8c7030d511.pdf"
+          }
+        ],
+        "Code": "BBTN                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230722172144-744/CSD/RCD/VII/2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31343552-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31343552-0\",\"PDFFilename\":\"98e9ee1a07_f210fec799.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/98e9ee1a07_f210fec799.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230721_BBTN_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31343552_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31343552-0\",\"PDFFilename\":\"725bca4670_8c7030d511.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/725bca4670_8c7030d511.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230721_BBTN_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31343552_lamp2.pdf\"},{\"JMSXGroupID\":\"f-31343552-0\",\"PDFFilename\":\"4835509f99_2f433fb98e.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/4835509f99_2f433fb98e.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230721_BBTN_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31343552.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-07-22T17:21:44",
+        "Title": "Ownership Report or Any Changes in Ownership of Public Company Shares"
+      },
+      {
+        "AnnouncementNo": "743/CSD/RCD/VII/2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/2b9817dae0_139ce6a30c.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230721_BBTN_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31343551.pdf",
+            "PDFFilename": "2b9817dae0_139ce6a30c.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/75f50cc2cf_d06a8a35b8.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230721_BBTN_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31343551_lamp1.pdf",
+            "PDFFilename": "75f50cc2cf_d06a8a35b8.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/faf9cd2828_dcf6f533b8.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230721_BBTN_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31343551_lamp2.pdf",
+            "PDFFilename": "faf9cd2828_dcf6f533b8.pdf"
+          }
+        ],
+        "Code": "BBTN                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230722172046-743/CSD/RCD/VII/2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31343551-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31343551-0\",\"PDFFilename\":\"75f50cc2cf_d06a8a35b8.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/75f50cc2cf_d06a8a35b8.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230721_BBTN_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31343551_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31343551-0\",\"PDFFilename\":\"faf9cd2828_dcf6f533b8.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/faf9cd2828_dcf6f533b8.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230721_BBTN_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31343551_lamp2.pdf\"},{\"JMSXGroupID\":\"f-31343551-0\",\"PDFFilename\":\"2b9817dae0_139ce6a30c.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/2b9817dae0_139ce6a30c.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230721_BBTN_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31343551.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-07-22T17:20:46",
+        "Title": "Ownership Report or Any Changes in Ownership of Public Company Shares"
+      },
+      {
+        "AnnouncementNo": "742/CSD/RCD/VII/2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/857c972e51_80a639f05e.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230721_BBTN_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31343550.pdf",
+            "PDFFilename": "857c972e51_80a639f05e.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/73e636c209_0883e9c201.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230721_BBTN_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31343550_lamp1.pdf",
+            "PDFFilename": "73e636c209_0883e9c201.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/6e175d323c_8d3d02ccc3.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230721_BBTN_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31343550_lamp2.pdf",
+            "PDFFilename": "6e175d323c_8d3d02ccc3.pdf"
+          }
+        ],
+        "Code": "BBTN                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230722171954-742/CSD/RCD/VII/2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31343550-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31343550-0\",\"PDFFilename\":\"73e636c209_0883e9c201.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/73e636c209_0883e9c201.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230721_BBTN_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31343550_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31343550-0\",\"PDFFilename\":\"6e175d323c_8d3d02ccc3.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/6e175d323c_8d3d02ccc3.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230721_BBTN_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31343550_lamp2.pdf\"},{\"JMSXGroupID\":\"f-31343550-0\",\"PDFFilename\":\"857c972e51_80a639f05e.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/857c972e51_80a639f05e.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230721_BBTN_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31343550.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-07-22T17:19:54",
+        "Title": "Ownership Report or Any Changes in Ownership of Public Company Shares"
+      },
+      {
+        "AnnouncementNo": "741/CSD/RCD/VII/2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/c980e78f28_716c82871a.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230721_BBTN_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31343548.pdf",
+            "PDFFilename": "c980e78f28_716c82871a.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/714a47a413_87d19b14d9.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230721_BBTN_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31343548_lamp1.pdf",
+            "PDFFilename": "714a47a413_87d19b14d9.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/531caaa9cb_22bbc34453.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230721_BBTN_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31343548_lamp2.pdf",
+            "PDFFilename": "531caaa9cb_22bbc34453.pdf"
+          }
+        ],
+        "Code": "BBTN                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230722171848-741/CSD/RCD/VII/2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31343548-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31343548-0\",\"PDFFilename\":\"714a47a413_87d19b14d9.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/714a47a413_87d19b14d9.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230721_BBTN_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31343548_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31343548-0\",\"PDFFilename\":\"531caaa9cb_22bbc34453.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/531caaa9cb_22bbc34453.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230721_BBTN_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31343548_lamp2.pdf\"},{\"JMSXGroupID\":\"f-31343548-0\",\"PDFFilename\":\"c980e78f28_716c82871a.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/c980e78f28_716c82871a.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230721_BBTN_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31343548.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-07-22T17:18:48",
+        "Title": "Ownership Report or Any Changes in Ownership of Public Company Shares"
+      },
+      {
+        "AnnouncementNo": "740/CSD/RCD/VII/2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/2724a5b4da_b9dd217422.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230721_BBTN_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31343547.pdf",
+            "PDFFilename": "2724a5b4da_b9dd217422.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/8c12efb9eb_4b4cb95d62.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230721_BBTN_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31343547_lamp1.pdf",
+            "PDFFilename": "8c12efb9eb_4b4cb95d62.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/76ac1f5e82_f3c748a78c.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230721_BBTN_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31343547_lamp2.pdf",
+            "PDFFilename": "76ac1f5e82_f3c748a78c.pdf"
+          }
+        ],
+        "Code": "BBTN                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230722171716-740/CSD/RCD/VII/2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31343547-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31343547-0\",\"PDFFilename\":\"8c12efb9eb_4b4cb95d62.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/8c12efb9eb_4b4cb95d62.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230721_BBTN_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31343547_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31343547-0\",\"PDFFilename\":\"76ac1f5e82_f3c748a78c.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/76ac1f5e82_f3c748a78c.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230721_BBTN_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31343547_lamp2.pdf\"},{\"JMSXGroupID\":\"f-31343547-0\",\"PDFFilename\":\"2724a5b4da_b9dd217422.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/2724a5b4da_b9dd217422.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230721_BBTN_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31343547.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-07-22T17:17:16",
+        "Title": "Ownership Report or Any Changes in Ownership of Public Company Shares"
+      },
+      {
+        "AnnouncementNo": "739/CSD/RCD/VII/2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/0754a18de4_dd09e86f93.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230721_BBTN_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31343545.pdf",
+            "PDFFilename": "0754a18de4_dd09e86f93.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/43c924e8dd_42f9ba9ade.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230721_BBTN_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31343545_lamp1.pdf",
+            "PDFFilename": "43c924e8dd_42f9ba9ade.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/d7560b1b5a_5f042f9995.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230721_BBTN_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31343545_lamp2.pdf",
+            "PDFFilename": "d7560b1b5a_5f042f9995.pdf"
+          }
+        ],
+        "Code": "BBTN                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230722171632-739/CSD/RCD/VII/2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31343545-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31343545-0\",\"PDFFilename\":\"43c924e8dd_42f9ba9ade.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/43c924e8dd_42f9ba9ade.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230721_BBTN_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31343545_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31343545-0\",\"PDFFilename\":\"d7560b1b5a_5f042f9995.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/d7560b1b5a_5f042f9995.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230721_BBTN_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31343545_lamp2.pdf\"},{\"JMSXGroupID\":\"f-31343545-0\",\"PDFFilename\":\"0754a18de4_dd09e86f93.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/0754a18de4_dd09e86f93.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230721_BBTN_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31343545.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-07-22T17:16:32",
+        "Title": "Ownership Report or Any Changes in Ownership of Public Company Shares"
+      },
+      {
+        "AnnouncementNo": "738/CSD/RCD/VII/2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/4afa94e6b0_9a5d2f379e.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230721_BBTN_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31343544.pdf",
+            "PDFFilename": "4afa94e6b0_9a5d2f379e.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/8654bcc456_84ffe3b0b5.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230721_BBTN_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31343544_lamp2.pdf",
+            "PDFFilename": "8654bcc456_84ffe3b0b5.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/63bfbe873e_a0612c4979.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230721_BBTN_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31343544_lamp1.pdf",
+            "PDFFilename": "63bfbe873e_a0612c4979.pdf"
+          }
+        ],
+        "Code": "BBTN                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230722171513-738/CSD/RCD/VII/2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31343544-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31343544-0\",\"PDFFilename\":\"8654bcc456_84ffe3b0b5.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/8654bcc456_84ffe3b0b5.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230721_BBTN_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31343544_lamp2.pdf\"},{\"JMSXGroupID\":\"f-31343544-0\",\"PDFFilename\":\"63bfbe873e_a0612c4979.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/63bfbe873e_a0612c4979.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230721_BBTN_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31343544_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31343544-0\",\"PDFFilename\":\"4afa94e6b0_9a5d2f379e.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/4afa94e6b0_9a5d2f379e.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230721_BBTN_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31343544.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-07-22T17:15:13",
+        "Title": "Ownership Report or Any Changes in Ownership of Public Company Shares"
+      },
+      {
+        "AnnouncementNo": "733/CSD/RCD/VII/2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/569d1158dc_65f6329b2a.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230721_BBTN_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31343543.pdf",
+            "PDFFilename": "569d1158dc_65f6329b2a.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/590790f011_32694566e8.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230721_BBTN_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31343543_lamp1.pdf",
+            "PDFFilename": "590790f011_32694566e8.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/ac20276fc8_bb5ad40734.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230721_BBTN_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31343543_lamp2.pdf",
+            "PDFFilename": "ac20276fc8_bb5ad40734.pdf"
+          }
+        ],
+        "Code": "BBTN                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230722171351-733/CSD/RCD/VII/2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31343543-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31343543-0\",\"PDFFilename\":\"590790f011_32694566e8.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/590790f011_32694566e8.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230721_BBTN_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31343543_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31343543-0\",\"PDFFilename\":\"ac20276fc8_bb5ad40734.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/ac20276fc8_bb5ad40734.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230721_BBTN_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31343543_lamp2.pdf\"},{\"JMSXGroupID\":\"f-31343543-0\",\"PDFFilename\":\"569d1158dc_65f6329b2a.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/569d1158dc_65f6329b2a.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230721_BBTN_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31343543.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-07-22T17:13:51",
+        "Title": "Ownership Report or Any Changes in Ownership of Public Company Shares"
+      },
+      {
+        "AnnouncementNo": "727/CSD/RCD/VII/2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/b5294eb80a_1b55fd172e.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230720_BBTN_Laporan Informasi dan Fakta Material_31343067.pdf",
+            "PDFFilename": "b5294eb80a_1b55fd172e.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/f9ac323192_1708b98e59.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230720_BBTN_Laporan Informasi dan Fakta Material_31343067_lamp1.pdf",
+            "PDFFilename": "f9ac323192_1708b98e59.pdf"
+          }
+        ],
+        "Code": "BBTN                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230720192004-727/CSD/RCD/VII/2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31343067-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31343067-0\",\"PDFFilename\":\"f9ac323192_1708b98e59.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/f9ac323192_1708b98e59.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230720_BBTN_Laporan Informasi dan Fakta Material_31343067_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31343067-0\",\"PDFFilename\":\"b5294eb80a_1b55fd172e.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/b5294eb80a_1b55fd172e.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230720_BBTN_Laporan Informasi dan Fakta Material_31343067.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-07-20T19:20:04",
+        "Title": "Material Information or Facts Report Submission of Analyst Meeting Material for the 1H2023 of PT Bank Tabungan Negara (Persero) Tbk"
+      },
+      {
+        "AnnouncementNo": "710/CSD/RCD/VII/2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/7dcd16d0ba_afc315afb4.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230717_BBTN_Pembayaran Kupon/Bagi Hasil/Ijarah/Pokok_31342361.pdf",
+            "PDFFilename": "7dcd16d0ba_afc315afb4.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/16449eb942_3104a5c2d4.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230717_BBTN_Pembayaran Kupon/Bagi Hasil/Ijarah/Pokok_31342361_lamp1.pdf",
+            "PDFFilename": "16449eb942_3104a5c2d4.pdf"
+          }
+        ],
+        "Code": "BBTN                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230717211155-710/CSD/RCD/VII/2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31342361-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31342361-0\",\"PDFFilename\":\"16449eb942_3104a5c2d4.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/16449eb942_3104a5c2d4.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230717_BBTN_Pembayaran Kupon/Bagi Hasil/Ijarah/Pokok_31342361_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31342361-0\",\"PDFFilename\":\"7dcd16d0ba_afc315afb4.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/7dcd16d0ba_afc315afb4.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230717_BBTN_Pembayaran Kupon/Bagi Hasil/Ijarah/Pokok_31342361.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-07-17T21:11:55",
+        "Title": "Payment Information of Coupon/Profit Sharing/Ijarah Fee/Principal"
+      },
+      {
+        "AnnouncementNo": "704/CSD/RCD/VII/2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/1f555ef6e5_5caa50066d.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230711_BBTN_Pembayaran Kupon/Bagi Hasil/Ijarah/Pokok_31340723.pdf",
+            "PDFFilename": "1f555ef6e5_5caa50066d.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/3d13e0d329_114e25b56c.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230711_BBTN_Pembayaran Kupon/Bagi Hasil/Ijarah/Pokok_31340723_lamp1.pdf",
+            "PDFFilename": "3d13e0d329_114e25b56c.pdf"
+          }
+        ],
+        "Code": "BBTN                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230712051733-704/CSD/RCD/VII/2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31340723-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31340723-0\",\"PDFFilename\":\"3d13e0d329_114e25b56c.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/3d13e0d329_114e25b56c.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230711_BBTN_Pembayaran Kupon/Bagi Hasil/Ijarah/Pokok_31340723_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31340723-0\",\"PDFFilename\":\"1f555ef6e5_5caa50066d.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/1f555ef6e5_5caa50066d.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230711_BBTN_Pembayaran Kupon/Bagi Hasil/Ijarah/Pokok_31340723.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-07-12T05:17:33",
+        "Title": "Payment Information of Coupon/Profit Sharing/Ijarah Fee/Principal"
+      },
+      {
+        "AnnouncementNo": "687/CSD/RCD/VII/2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/6543a6fbcd_e94847258c.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230705_BBTN_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31337409.pdf",
+            "PDFFilename": "6543a6fbcd_e94847258c.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/20394e926f_57150fe6bf.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230705_BBTN_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31337409_lamp1.pdf",
+            "PDFFilename": "20394e926f_57150fe6bf.pdf"
+          }
+        ],
+        "Code": "BBTN                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230705184217-687/CSD/RCD/VII/2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31337409-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31337409-0\",\"PDFFilename\":\"20394e926f_57150fe6bf.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/20394e926f_57150fe6bf.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230705_BBTN_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31337409_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31337409-0\",\"PDFFilename\":\"6543a6fbcd_e94847258c.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/6543a6fbcd_e94847258c.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230705_BBTN_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31337409.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-07-05T18:42:17",
+        "Title": "Monthly Report of Securities Holders Registration"
+      },
+      {
+        "AnnouncementNo": "686/CSD/RCD/VII/2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/1e156a42f1_ec6c31d162.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230704_BBTN_Pembayaran Kupon/Bagi Hasil/Ijarah/Pokok_31337033.pdf",
+            "PDFFilename": "1e156a42f1_ec6c31d162.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/81bbe1309c_6eabfb4473.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230704_BBTN_Pembayaran Kupon/Bagi Hasil/Ijarah/Pokok_31337033_lamp1.pdf",
+            "PDFFilename": "81bbe1309c_6eabfb4473.pdf"
+          }
+        ],
+        "Code": "BBTN                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230704195833-686/CSD/RCD/VII/2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31337033-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31337033-0\",\"PDFFilename\":\"81bbe1309c_6eabfb4473.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/81bbe1309c_6eabfb4473.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230704_BBTN_Pembayaran Kupon/Bagi Hasil/Ijarah/Pokok_31337033_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31337033-0\",\"PDFFilename\":\"1e156a42f1_ec6c31d162.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/1e156a42f1_ec6c31d162.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230704_BBTN_Pembayaran Kupon/Bagi Hasil/Ijarah/Pokok_31337033.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-07-04T19:58:33",
+        "Title": "Payment Information of Coupon/Profit Sharing/Ijarah Fee/Principal"
+      }
+    ],
+    "PageCount": 1,
+    "PageNumber": 1,
+    "PageSize": 1000
+  },
+  "response_sha256": "6ff2609e6a589ac61c9e745f8f88281291ef164c53ce08af8afcb4dd8f404493",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CELL_CLOSURE_CAPTURE_1.0",
+  "secondary_diagnostic_flags": "ARCHIVE_TRUNCATION;HISTORICAL_EXPORT_REQUIRED",
+  "security_id": "SEC-a11cdb68d72a26687e18551f",
+  "source": "IDX",
+  "source_type": "TIER_1_EXCHANGE",
+  "structurally_unresolved": true,
+  "ticker": "BBTN",
+  "warm_http_status": null,
+  "year": 2023
+}

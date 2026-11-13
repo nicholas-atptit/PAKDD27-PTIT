@@ -1,0 +1,38 @@
+{
+  "acquisition_status": "NOT_SEARCHABLE",
+  "aliases_queried": [
+    "ITA"
+  ],
+  "attempts": [
+    {
+      "alias": "ITA",
+      "effective_end": "2026-06-01",
+      "effective_start": "2025-01-01",
+      "market": "Vietnam",
+      "provider": "HOSE_DISCLOSURE_PROVIDER",
+      "reason": "HOSE_RELATED_SECURITY_ID_UNRESOLVED",
+      "records": 0,
+      "request_reference": null,
+      "requested_end": "2026-06-01",
+      "requested_start": "2021-01-01",
+      "retrieved_at": "2026-08-24T04:29:49.733307+00:00",
+      "security_id": "SEC-514002b1614d08042f91b999",
+      "status": "NOT_SEARCHABLE"
+    }
+  ],
+  "full_disclosure_enumeration": true,
+  "market": "Vietnam",
+  "ontology_filter_applied": false,
+  "provider": "HOSE_DISCLOSURE_PROVIDER",
+  "query_end": "2026-06-01",
+  "query_start": "2021-01-01",
+  "record_count": 0,
+  "records": [],
+  "request_count": 1,
+  "retrieved_at_utc": "2026-08-24T04:29:49.733347+00:00",
+  "retry_count": 0,
+  "schema": "ASEAN_EVENT_RECOVERY_V6_OFFICIAL_RAW_1.0",
+  "security_id": "SEC-514002b1614d08042f91b999",
+  "status_reason": "HOSE_RELATED_SECURITY_ID_UNRESOLVED",
+  "ticker": "ITA"
+}

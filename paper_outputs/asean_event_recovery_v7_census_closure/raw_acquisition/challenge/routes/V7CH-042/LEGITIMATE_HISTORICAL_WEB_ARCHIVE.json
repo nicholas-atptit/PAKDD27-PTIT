@@ -1,0 +1,80 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:45:09.468570+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-042",
+  "final_url": "https://www.bing.com/search?format=rss&q=site%3Aweb.archive.org+%22%22+%225246%22+2025",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "site:web.archive.org \"\" \"5246\" 2025",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-042/LEGITIMATE_HISTORICAL_WEB_ARCHIVE.xml",
+  "response_bytes": 5251,
+  "response_sha256": "9a4d4297bc3840aa7fed65580559857e762b7ff2c47ffd50c789460e69a0e540",
+  "result_count": 10,
+  "results": [
+    {
+      "description": "Chrome is the official web browser from Google, built to be fast, secure, and customizable. Download now and make it yours.",
+      "published_at": "CN, 23 thg 8 2026 13:04:00 GMT",
+      "title": "Google Chrome - The Fast & Secure Web Browser Built to be Yours",
+      "url": "https://www.google.com/chrome/"
+    },
+    {
+      "description": "M\u00e1s sencillo, seguro y r\u00e1pido que nunca gracias a las funciones inteligentes de Google.",
+      "published_at": "CN, 23 thg 8 2026 13:12:00 GMT",
+      "title": "Navegador web Google Chrome",
+      "url": "https://www.google.com/intl/es_es/chrome/"
+    },
+    {
+      "description": "Add new features to your browser and personalize your browsing experience.",
+      "published_at": "Th 2, 24 thg 8 2026 01:22:00 GMT",
+      "title": "Chrome Web Store",
+      "url": "https://chromewebstore.google.com/"
+    },
+    {
+      "description": "Voc\u00ea pode baixar e instalar o navegador da Web Chrome sem custos financeiros e us\u00e1-lo para navegar na Web. Conferir os requisitos do sistema",
+      "published_at": "CN, 23 thg 8 2026 08:04:00 GMT",
+      "title": "Fazer o download e instalar o Google Chrome",
+      "url": "https://support.google.com/chrome/answer/95346?hl=pt-BR&co=GENIE.Platform%3DDesktop"
+    },
+    {
+      "description": "Whether you need to access your work computer from home, view a file from your home computer while traveling, or share your screen with friends or colleagues, Chrome Remote Desktop connects you to your devices using the latest web technologies.",
+      "published_at": "CN, 23 thg 8 2026 13:12:00 GMT",
+      "title": "Chrome Remote Desktop",
+      "url": "https://remotedesktop.google.com/"
+    },
+    {
+      "description": "You can download and install the Chrome web browser at no charge, and use it to browse the web.",
+      "published_at": "Th 6, 21 thg 8 2026 10:01:00 GMT",
+      "title": "Download and install Google Chrome",
+      "url": "https://support.google.com/chrome/answer/95346?hl=en-ID&co=GENIE.Platform%3DDesktop"
+    },
+    {
+      "description": "\u0993\u09af\u09bc\u09c7\u09ac\u09c7 \u09aa\u09be\u09b0\u09ab\u09b0\u09cd\u09ae \u0995\u09b0\u09be \u09af\u09be\u09df \u098f\u09ae\u09a8 \u09b8\u09ac \u0995\u09be\u099c \u0995\u09b0\u09a4\u09c7 Chrome \u0986\u09aa\u09a8\u09be\u0995\u09c7 \u09b8\u09be\u09b9\u09be\u09af\u09cd\u09af \u0995\u09b0\u09c7\u0964 Google-\u098f\u09b0 \u09a4\u09c8\u09b0\u09bf \u09a6\u09cd\u09b0\u09c1\u09a4 \u0993 \u09a8\u09bf\u09b0\u09be\u09aa\u09a6 \u09ac\u09cd\u09b0\u09be\u0989\u099c\u09be\u09b0 \u09ac\u09c7\u099b\u09c7 \u09a8\u09bf\u09a8\u0964 Chrome \u09ac\u09cd\u09b0\u09be\u0989\u099c\u09be\u09b0\u09c7 Google-\u098f\u09b0 \u09b8\u09c7\u09b0\u09be \u09b8\u09c1\u09ac\u09bf\u09a7\u09be \u09aa\u09be\u09a8 \u2022 Google-\u098f ...",
+      "published_at": "CN, 23 thg 8 2026 11:24:00 GMT",
+      "title": "Google Chrome - Google Play \u09a4\u09c7 \u0985\u09cd\u09af\u09be\u09aa",
+      "url": "https://play.google.com/store/apps/details?id=com.android.chrome&hl=bn"
+    },
+    {
+      "description": "Speed up, slow down, advance and rewind HTML5 audio/video with shortcuts",
+      "published_at": "CN, 23 thg 8 2026 11:24:00 GMT",
+      "title": "Video Speed Controller - Chrome Web Store",
+      "url": "https://chromewebstore.google.com/detail/video-speed-controller/nffaoalbilbmmfgbnbgppjihopabppdk"
+    },
+    {
+      "description": "Every school has unique needs. Search our Chromebook laptops for schools and find the right computers for educators, students, and administrators.",
+      "published_at": "Th 7, 22 thg 8 2026 09:31:00 GMT",
+      "title": "Find Computers & Laptops for Schools - Google for Education",
+      "url": "https://edu.google.com/intl/ALL_au/chromebooks/explore-chromebook-devices/"
+    },
+    {
+      "description": "Chrome ti aiuta a fare tutto ci\u00f2 che \u00e8 possibile sul web. Scegli il browser veloce e sicuro di Google. OTTIENI IL MEGLIO DI GOOGLE IN CHROME \u2022 CERCA CON GOOGLE: esegui ricerche e ricevi risposte rapidamente su Google. Fai ricerche usando i comandi vocali. \u2022 GOOGLE LENS: cerca quello che vedi intorno a te usando la fotocamera. \u2022 GOOGLE TRADUTTORE: esplora il web in oltre 130 lingue ...",
+      "published_at": "CN, 23 thg 8 2026 15:49:00 GMT",
+      "title": "Google Chrome - App su Google Play",
+      "url": "https://play.google.com/store/apps/details/?id=com.android.chrome&hl=it"
+    }
+  ],
+  "route": "LEGITIMATE_HISTORICAL_WEB_ARCHIVE",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

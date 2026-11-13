@@ -1,0 +1,80 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:44:59.906364+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-025",
+  "final_url": "https://www.bing.com/search?format=rss&q=site%3Aidx.co.id+%22BBTN%22+2026+company+announcement",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "site:idx.co.id \"BBTN\" 2026 company announcement",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-025/EXCHANGE_ALTERNATIVE_INTERFACE.xml",
+  "response_bytes": 5141,
+  "response_sha256": "514cc5ee62165bfde4405968f70a6b1f8db3b5ea00ece8d409967268db6af5a4",
+  "result_count": 10,
+  "results": [
+    {
+      "description": "2 + 2 = 5 or two plus two equals five is a mathematical falsehood which is used as an example of a simple logical error that is obvious to anyone familiar with basic arithmetic. The phrase has been used in various contexts since 1728, but is best known from the 1949 dystopian novel Nineteen Eighty-Four by George Orwell.",
+      "published_at": "Th 6, 21 thg 8 2026 15:16:00 GMT",
+      "title": "2 + 2 = 5 - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/2_%2B_2_%3D_5"
+    },
+    {
+      "description": "Use our free Integer Calculator to add and subtract positive and negative numbers and decimals with step-by-step solutions. This versatile integer calculator is designed for seamlessly adding and subtracting both integers and decimals.",
+      "published_at": "Th 6, 21 thg 8 2026 14:18:00 GMT",
+      "title": "Integer Calculator",
+      "url": "https://www.calculator.io/integer-calculator/"
+    },
+    {
+      "description": "Instead of just giving a final answer, Symbolab\u2019s AI Math Solver breaks problems down step-by-step. It shows what to do first, how each step builds on the last, and how each move brings you closer to the solution. It supports topics such as algebra, calculus, trigonometry, and more.",
+      "published_at": "Th 6, 21 thg 8 2026 17:53:00 GMT",
+      "title": "Math Solver - Trusted Online AI Math Calculator | Symbolab",
+      "url": "https://www.symbolab.com/"
+    },
+    {
+      "description": "Free online math calculator to add, subtract, multiply and divide positive and negative numbers. Online decimal calculator to find sum, difference and products of numbers.",
+      "published_at": "Th 6, 21 thg 8 2026 13:07:00 GMT",
+      "title": "Math Calculator",
+      "url": "https://www.calculatorsoup.com/calculators/math/math.php"
+    },
+    {
+      "description": "This is a free online math calculator together with a variety of other free math calculators that compute standard deviation, percentage, fractions, and more.",
+      "published_at": "Th 6, 21 thg 8 2026 13:07:00 GMT",
+      "title": "Math Calculators",
+      "url": "https://www.calculator.net/math-calculator.html"
+    },
+    {
+      "description": "Calculator to add and subtract integers and see the work.",
+      "published_at": "Th 7, 22 thg 8 2026 00:27:00 GMT",
+      "title": "Calculator to Add and Subtract Integers Showing the Work",
+      "url": "https://www.calculatorsoup.com/calculators/math/adding-and-subtracting-integers-calculator.php"
+    },
+    {
+      "description": "Free math problem solver answers your homework questions with step-by-step explanations.",
+      "published_at": "CN, 23 thg 8 2026 13:04:00 GMT",
+      "title": "Mathway | Basic Math Problem Solver",
+      "url": "https://www.mathway.com/BasicMath"
+    },
+    {
+      "description": "This is an online scientific calculator with double-digit precision that supports both button click and keyboard type.",
+      "published_at": "CN, 23 thg 8 2026 13:04:00 GMT",
+      "title": "Scientific Calculator",
+      "url": "https://www.calculator.net/scientific-calculator.html"
+    },
+    {
+      "description": "Basic Online Calculator with 10-digit keypad and 4 functions to add, subtract, multiply and divide numbers. Includes basic handheld calculator functions for square, square root, percent, sign change, Pi and memory.",
+      "published_at": "CN, 23 thg 8 2026 13:04:00 GMT",
+      "title": "Calculator | The Online Calculator",
+      "url": "https://www.theonlinecalculator.com/"
+    },
+    {
+      "description": "Some people think 2+2=5 ... and they might be right. A statistician explains how abstract math can have real-world limitations.",
+      "published_at": "Th 6, 07 thg 6 2024 00:38:00 GMT",
+      "title": "Why Some People Think 2+2=5 | Controversial Math Problem",
+      "url": "https://www.popularmechanics.com/science/math/a69798532/why-some-people-think-2-plus-2-equals-5-math/"
+    }
+  ],
+  "route": "EXCHANGE_ALTERNATIVE_INTERFACE",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

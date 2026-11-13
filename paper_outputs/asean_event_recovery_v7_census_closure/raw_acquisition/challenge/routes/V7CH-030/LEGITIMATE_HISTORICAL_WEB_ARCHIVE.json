@@ -1,0 +1,80 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:45:02.144457+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-030",
+  "final_url": "https://www.bing.com/search?format=rss&q=site%3Aweb.archive.org+%22%22+%225235SS%22+2022",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "site:web.archive.org \"\" \"5235SS\" 2022",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-030/LEGITIMATE_HISTORICAL_WEB_ARCHIVE.xml",
+  "response_bytes": 6953,
+  "response_sha256": "5d5349abeb37d35fcb66f58570a0f948b1a179f2128189d6949c89ce868c327c",
+  "result_count": 10,
+  "results": [
+    {
+      "description": "\u30d8\u30eb\u30d7\u306b\u3064\u3044\u3066 Windows Get Help \u30a2\u30d7\u30ea\u306f\u3001\u30c1\u30e5\u30fc\u30c8\u30ea\u30a2\u30eb\u3001FAQ\u3001\u30b3\u30df\u30e5\u30cb\u30c6\u30a3 \u30d5\u30a9\u30fc\u30e9\u30e0\u3001Microsoft \u30b5\u30dd\u30fc\u30c8\u62c5\u5f53\u8005\u304b\u3089\u306e\u76f4\u63a5\u30b5\u30dd\u30fc\u30c8\u306a\u3069\u3001\u3055\u307e\u3056\u307e\u306a\u30ea\u30bd\u30fc\u30b9\u306b\u30a2\u30af\u30bb\u30b9\u3059\u308b\u305f\u3081\u306e\u4e00\u5143\u5316\u3055\u308c\u305f\u30cf\u30d6\u3067\u3059\u3002",
+      "published_at": "CN, 23 thg 8 2026 11:53:00 GMT",
+      "title": "\u30d8\u30eb\u30d7\u306b\u3064\u3044\u3066 | Microsoft Support",
+      "url": "https://support.microsoft.com/ja-JP/support/get-help/about-get-help"
+    },
+    {
+      "description": "The Windows Get Help app is a centralized hub for accessing a wide range of resources, including tutorials, FAQs, community forums, and direct assistance from Microsoft support personnel.",
+      "published_at": "CN, 23 thg 8 2026 08:04:00 GMT",
+      "title": "About Get Help | Microsoft Support",
+      "url": "https://support.microsoft.com/en-US/support/get-help/about-get-help"
+    },
+    {
+      "description": "This tutorial will show you how to change the settings of a power plan to customize how you want in Windows 11. A power plan is a collection of hardware and system settings that manages how your computer uses power. Power plans can help you save energy, maximize system performance, or achieve a...",
+      "published_at": "CN, 23 thg 8 2026 12:00:00 GMT",
+      "title": "Change Power Plan Settings in Windows 11",
+      "url": "https://www.elevenforum.com/t/change-power-plan-settings-in-windows-11.6918/"
+    },
+    {
+      "description": "This tutorial will show you how to install or uninstall the VBScript optional feature for all users in Windows 11. A .vbs file is a Virtual Basic script written in the VBScript scripting language. It contains code that can be executed within Windows via the Windows-based script host...",
+      "published_at": "CN, 23 thg 8 2026 04:43:00 GMT",
+      "title": "Install or Uninstall VBScript Feature in Windows 11",
+      "url": "https://www.elevenforum.com/t/install-or-uninstall-vbscript-feature-in-windows-11.13095/"
+    },
+    {
+      "description": "If you are using a Windows 11 device, start by running the automated Windows Update troubleshooter in the Get Help app. It will automatically run diagnostics and attempt to fix most of the problems.",
+      "published_at": "CN, 23 thg 8 2026 11:31:00 GMT",
+      "title": "Windows Update Troubleshooter - Microsoft Support",
+      "url": "https://support.microsoft.com/en-us/windows/windows-update-troubleshooter-19bc41ca-ad72-ae67-af3c-89ce169755dd"
+    },
+    {
+      "description": "Quick access Starting with Windows 11, version 22H2, the known Windows folders\u2014 Desktop, Documents, Downloads, Pictures, Music, and Videos \u2014are available by default as pinned folders in Quick access in both File Explorer Home and the left navigation pane.",
+      "published_at": "CN, 23 thg 8 2026 15:28:00 GMT",
+      "title": "File Explorer in Windows | Microsoft Support",
+      "url": "https://support.microsoft.com/en-US/Windows/Experience/FileExplorer/file-explorer-in-windows"
+    },
+    {
+      "description": "Run the Windows audio troubleshooter If you are using a Windows 11 device, start by running the automated audio troubleshooter in the Get Help app. It will automatically run diagnostics and attempt to fix most audio problems. If you are using an older version of Windows or a mobile device, please skip to General troubleshooting steps.",
+      "published_at": "CN, 23 thg 8 2026 20:07:00 GMT",
+      "title": "Fix sound or audio problems in Windows | Microsoft Support",
+      "url": "https://support.microsoft.com/en-US/Windows/Hardware/Audio/fix-sound-or-audio-problems-in-windows"
+    },
+    {
+      "description": "Here's some of the things you can do in the PC Health Check app in Windows: Check Windows 11 eligibility If you\u2019re currently running Windows 10, PC Health Check provides a comprehensive eligibility check for your device to ensure it meets the Windows 11 minimum system requirements.",
+      "published_at": "CN, 23 thg 8 2026 15:49:00 GMT",
+      "title": "How to use the PC Health Check app | Microsoft Support",
+      "url": "https://support.microsoft.com/en-US/Windows/Experience/Compatibility/how-to-use-the-pc-health-check-app"
+    },
+    {
+      "description": "An existing Windows 10 device can be upgraded to Windows 11 if it meets the following criteria: The device is running a currently supported version of Windows 10. If the device isn't currently running a supported version of Windows 10, upgrade to a supported version of Windows 10. The device meets the minimum hardware specifications to run Windows 11. Specific timing for Windows 11 upgrade rollouts varies by device. Additionally, certain features have specific hardware requirements. For more ...",
+      "published_at": "CN, 23 thg 8 2026 11:03:00 GMT",
+      "title": "Can I upgrade to Windows 11? | Microsoft Support",
+      "url": "https://support.microsoft.com/en-US/Windows/Deployment/Install-Upgrade/can-i-upgrade-to-windows-11"
+    },
+    {
+      "description": "The Windows taskbar is a central part of the Windows operating system that helps you launch apps, switch between open windows, and access system features like notifications, search, and the Start menu. In Windows 11 and Windows 10, the taskbar can be customized to better match how you work\u2014whether that means centering taskbar icons, pinning your most-used apps, or controlling which system tray icons are visible. Customizing the taskbar lets you streamline multitasking and keep essential ...",
+      "published_at": "CN, 23 thg 8 2026 12:57:00 GMT",
+      "title": "Customize the Taskbar in Windows | Microsoft Support",
+      "url": "https://support.microsoft.com/en-US/Windows/Experience/Personalization/customize-the-taskbar-in-windows"
+    }
+  ],
+  "route": "LEGITIMATE_HISTORICAL_WEB_ARCHIVE",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

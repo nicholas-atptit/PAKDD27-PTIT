@@ -1,0 +1,62 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:45:00.723370+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-027",
+  "final_url": "https://www.bing.com/search?format=rss&q=site%3Asc.com.my+%22%22+OR+%227106%22+2021",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "site:sc.com.my \"\" OR \"7106\" 2021",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-027/REGULATOR_ARCHIVE.xml",
+  "response_bytes": 4313,
+  "response_sha256": "0e90810ad9269aa721904cfc9d073d3498678b77a488e0158547d1d3e104a5d8",
+  "result_count": 7,
+  "results": [
+    {
+      "description": "YouTube TV Senior Discount Options Explained Users often ask about eligibility and application process for senior or low-income discounts on YouTube TV. YouTube TV does not offer a direct senior discount, but some third-party organizations like AARP or AAA provide discounted streaming service offers.",
+      "published_at": "Th 5, 20 thg 8 2026 09:12:00 GMT",
+      "title": "YouTube TV Senior Discounts - AARP, AAA & Low Income Offers ...",
+      "url": "https://www.justanswer.com/computer/o0vnx-trying-sign-youtube-tv-seniors.html"
+    },
+    {
+      "description": "This is the most-searched question about YouTube TV among seniors, and the answer is a flat no. No senior citizen discount. No AARP partnership. No AAA deal. No SSI or Medicaid pricing. No military discount. YouTube TV operates with uniform pricing regardless of age, income, or status \u2014 it\u2019s structurally different from traditional cable companies that used demographic pricing as a ...",
+      "published_at": "CN, 23 thg 8 2026 10:06:00 GMT",
+      "title": "YouTube TV Deals for Seniors: Plans, Real Prices & How to Pay ...",
+      "url": "https://www.budgetseniors.com/telecom-streaming/youtube-tv-deals-for-seniors/"
+    },
+    {
+      "description": "Save with YouTube TV discount codes from Coupons.com. Use one of our 4 working codes and deals today!",
+      "published_at": "Th 2, 24 thg 8 2026 02:48:00 GMT",
+      "title": "$120 OFF YouTube TV Promo Codes & Coupons August 2026",
+      "url": "https://www.coupons.com/coupon-codes/youtubetv"
+    },
+    {
+      "description": "Get tv.youtube.com coupon codes, discounts, and promo codes, including $50 off. Find the top-rated discounts and save!",
+      "published_at": "Th 2, 24 thg 8 2026 03:02:00 GMT",
+      "title": "$50 Off YouTube TV Discount Code (26 Active) - Aug 2026",
+      "url": "https://dealrated.com/store/youtubetv"
+    },
+    {
+      "description": "We found 16 active YouTube TV promo codes & deals for August 2026. Get the latest offers for tv.youtube.com and save up to $50 off your order.",
+      "published_at": "Th 2, 24 thg 8 2026 02:41:00 GMT",
+      "title": "YouTube TV Promo Codes - $50 Off Coupon Code Aug 2026",
+      "url": "https://www.dontpayfull.com/at/tv.youtube.com"
+    },
+    {
+      "description": "Discover how to save money with YouTube TV promo codes! Our ultimate guide reveals tips for finding and redeeming codes, maximizing discounts, and enhancing your streaming experience. Start saving today!",
+      "published_at": "Th 6, 07 thg 8 2026 14:42:00 GMT",
+      "title": "YouTube TV Promo Codes: Your Ultimate Guide 2025",
+      "url": "https://savingshopperhub.com/blog/youtube-tv-promo-code/"
+    },
+    {
+      "description": "Save at YouTube TV with 13 active coupons & promos verified by our experts. Choose the best offers & deals starting from $13 to $78 off for August 2026!",
+      "published_at": "Th 2, 24 thg 8 2026 01:36:00 GMT",
+      "title": "$78 Off YouTube TV Coupons, Promo Codes, Deals - RetailMeNot",
+      "url": "https://www.retailmenot.com/view/tv.youtube.com"
+    }
+  ],
+  "route": "REGULATOR_ARCHIVE",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

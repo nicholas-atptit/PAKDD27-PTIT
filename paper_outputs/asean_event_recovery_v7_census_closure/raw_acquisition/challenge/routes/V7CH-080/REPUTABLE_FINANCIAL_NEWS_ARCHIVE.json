@@ -1,0 +1,169 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:45:25.710443+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-080",
+  "http_status": "NOT_APPLICABLE_LOCAL_FROZEN_SOURCE",
+  "provider": "FROZEN_REPOSITORY_V1_3_AND_V1_6",
+  "query": "security_id=SEC-3954c563bf2b071168b18b7e;year=2025",
+  "result_count": 22,
+  "results": [
+    {
+      "description": "",
+      "published_at": "2025-01-14T07:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.parlamentnilisty.cz/politika/politici-volicum/Lachnit-ANO-Mate-mobil-jen-na-volani-Platte-vic-Nesledujete-televizi-No-a-co-767716"
+    },
+    {
+      "description": "",
+      "published_at": "2025-01-14T07:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.parlamentnilisty.cz/politika/politici-volicum/Lachnit-ANO-Mate-mobil-jen-na-volani-Platte-vic-Nesledujete-televizi-No-a-co-767716"
+    },
+    {
+      "description": "",
+      "published_at": "2025-01-14T07:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.parlamentnilisty.cz/politika/politici-volicum/Lachnit-ANO-Mate-mobil-jen-na-volani-Platte-vic-Nesledujete-televizi-No-a-co-767716"
+    },
+    {
+      "description": "",
+      "published_at": "2025-01-14T08:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.afr.com/politics/acting-vic-premier-takes-swipe-at-pallas-over-73k-trip-to-europe-20250114-p5l47l"
+    },
+    {
+      "description": "",
+      "published_at": "2025-01-14T08:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.afr.com/politics/acting-vic-premier-takes-swipe-at-pallas-over-73k-trip-to-europe-20250114-p5l47l"
+    },
+    {
+      "description": "",
+      "published_at": "2025-01-14T08:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.afr.com/politics/acting-vic-premier-takes-swipe-at-pallas-over-73k-trip-to-europe-20250114-p5l47l"
+    },
+    {
+      "description": "",
+      "published_at": "2025-01-14T08:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.afr.com/politics/acting-vic-premier-takes-swipe-at-pallas-over-73k-trip-to-europe-20250114-p5l47l"
+    },
+    {
+      "description": "",
+      "published_at": "2025-04-08T00:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.abc.net.au/news/2025-04-08/vic-alleged-car-theft-syndicate-police/105148722"
+    },
+    {
+      "description": "",
+      "published_at": "2025-04-08T00:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.abc.net.au/news/2025-04-08/vic-alleged-car-theft-syndicate-police/105148722"
+    },
+    {
+      "description": "",
+      "published_at": "2025-04-08T00:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.abc.net.au/news/2025-04-08/vic-alleged-car-theft-syndicate-police/105148722"
+    },
+    {
+      "description": "",
+      "published_at": "2025-04-08T00:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.abc.net.au/news/2025-04-08/vic-alleged-car-theft-syndicate-police/105148722"
+    },
+    {
+      "description": "",
+      "published_at": "2025-04-08T00:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.abc.net.au/news/2025-04-08/vic-alleged-car-theft-syndicate-police/105148722"
+    },
+    {
+      "description": "",
+      "published_at": "2025-04-08T00:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.abc.net.au/news/2025-04-08/vic-alleged-car-theft-syndicate-police/105148722"
+    },
+    {
+      "description": "",
+      "published_at": "2025-04-08T00:45:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.abc.net.au/news/2025-04-08/vic-alleged-car-theft-syndicate-police/105148722"
+    },
+    {
+      "description": "",
+      "published_at": "2025-04-08T14:30:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://playbill.com/article/girl-from-the-north-country-will-return-to-the-old-vic-this-summer"
+    },
+    {
+      "description": "",
+      "published_at": "2025-04-08T15:15:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.reflex.cz/clanek/kultura/129726/comic-con-prague-2025-mnohem-vic-nez-jen-setkani-s-hvezdami.html"
+    },
+    {
+      "description": "",
+      "published_at": "2025-10-14T06:30:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.respekt.cz/informacni-servis/pirati-maji-smulu-a-ve-snemovne-nic-nepovedou-rika-schillerova-jmenem-budouci-vlady-pirati-ziskali-vic-hlasu-nez-spd-a-motoriste-2025-10-14-08-03"
+    },
+    {
+      "description": "",
+      "published_at": "2025-10-14T23:30:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.perthnow.com.au/news/vic/victoria-triple-zero-power-outage-plunges-the-emergency-network-into-chaos-critical-computer-system-crashes-c-20353721"
+    },
+    {
+      "description": "",
+      "published_at": "2025-10-14T23:30:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.perthnow.com.au/news/vic/victoria-triple-zero-power-outage-plunges-the-emergency-network-into-chaos-critical-computer-system-crashes-c-20353721"
+    },
+    {
+      "description": "",
+      "published_at": "2025-10-14T23:30:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.perthnow.com.au/news/vic/victoria-triple-zero-power-outage-plunges-the-emergency-network-into-chaos-critical-computer-system-crashes-c-20353721"
+    },
+    {
+      "description": "",
+      "published_at": "2025-10-14T23:30:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.perthnow.com.au/news/vic/victoria-triple-zero-power-outage-plunges-the-emergency-network-into-chaos-critical-computer-system-crashes-c-20353721"
+    },
+    {
+      "description": "",
+      "published_at": "2025-10-14T23:30:00+00:00",
+      "repository_source": "SEALED_V1_3_GDELT",
+      "title": "NO_MATERIAL_RULE_MATCH",
+      "url": "https://www.perthnow.com.au/news/vic/victoria-triple-zero-power-outage-plunges-the-emergency-network-into-chaos-critical-computer-system-crashes-c-20353721"
+    }
+  ],
+  "route": "REPUTABLE_FINANCIAL_NEWS_ARCHIVE",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

@@ -1,0 +1,80 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:44:58.947675+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-019",
+  "final_url": "https://www.bing.com/search?format=rss&q=site%3Aweb.archive.org+%22Waskita+Karya+%28Persero%29+Tbk.%22+%22WSKT%22+2026",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "site:web.archive.org \"Waskita Karya (Persero) Tbk.\" \"WSKT\" 2026",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-019/LEGITIMATE_HISTORICAL_WEB_ARCHIVE.xml",
+  "response_bytes": 4546,
+  "response_sha256": "bf8f20c0cfec75d3900eb29e92aa9a1b68e1e45f684e04fb1d62ab502b9a4525",
+  "result_count": 10,
+  "results": [
+    {
+      "description": "Access your Social Security System (SSS) account online through the My.SSS Portal for convenient transactions and services.",
+      "published_at": "Th 7, 22 thg 8 2026 07:36:00 GMT",
+      "title": "My.SSS Portal - sso.sss.gov.ph",
+      "url": "https://sso.sss.gov.ph/wsso/logtype"
+    },
+    {
+      "description": "JavaScript is required. Please enable JavaScript.",
+      "published_at": "Th 7, 22 thg 8 2026 07:29:00 GMT",
+      "title": "Republic of the Philippines Social Security System | Member",
+      "url": "https://member.sss.gov.ph/member/"
+    },
+    {
+      "description": "Create a My.SSS account or login Apply for an SS Number Online Check out the Pension Calculator Submit ACOP Compliance",
+      "published_at": "CN, 23 thg 8 2026 08:18:00 GMT",
+      "title": "Republic of the Philippines Social Security System",
+      "url": "https://www.sss.gov.ph/"
+    },
+    {
+      "description": "JavaScript is required. Please enable JavaScript.",
+      "published_at": "Th 7, 22 thg 8 2026 06:03:00 GMT",
+      "title": "Republic of the Philippines Social Security System",
+      "url": "https://employer.sss.gov.ph/employer/"
+    },
+    {
+      "description": "Access your Social Security System (SSS) account, manage contributions, loans, and benefits conveniently through the My.SSS Portal.",
+      "published_at": "CN, 23 thg 8 2026 08:11:00 GMT",
+      "title": "My.SSS Portal",
+      "url": "https://member.sss.gov.ph/members/"
+    },
+    {
+      "description": "Republic of the Philippines All content is in the public domain unless otherwise stated.",
+      "published_at": "CN, 23 thg 8 2026 07:57:00 GMT",
+      "title": "Republic of the Philippines Social Security System",
+      "url": "https://www.sss.gov.ph/register-to-mysss/"
+    },
+    {
+      "description": "Access your Social Security System account, manage your membership, and stay updated with the latest information on benefits and services.",
+      "published_at": "CN, 23 thg 8 2026 08:18:00 GMT",
+      "title": "My.SSS Portal - sso.sss.gov.ph",
+      "url": "https://sso.sss.gov.ph/wsso/"
+    },
+    {
+      "description": "Sign-in to your account. User ID",
+      "published_at": "CN, 23 thg 8 2026 12:22:00 GMT",
+      "title": "My.SSS Portal",
+      "url": "https://employer.sss.gov.ph/wsso/"
+    },
+    {
+      "description": "To exercise their rights, data subjects may submit a written request through the branch or usssaptayo@sss.gov.ph email address, or by contacting the Data Protection Officer (DPO) at dataprotectionofficers@sss.gov.ph.",
+      "published_at": "Th 6, 21 thg 8 2026 20:02:00 GMT",
+      "title": "Social Security System | eRecruitment Portal",
+      "url": "http://careers.sss.gov.ph/"
+    },
+    {
+      "description": "Registration Creation of multiple accounts is strictly prohibited. Multiple accounts with multiple application will mean automatic invalidation of submitted applications to an announcement. EMAIL PASSWORD CONFIRM PASSWORD LAST NAME SUFFIX GIVEN NAME MIDDLE NAME Not Applicable MOBILE Back to Login",
+      "published_at": "Th 4, 19 thg 8 2026 12:19:00 GMT",
+      "title": "Social Security System | eRecruitment Portal - careers.sss.gov.ph",
+      "url": "https://careers.sss.gov.ph/registration"
+    }
+  ],
+  "route": "LEGITIMATE_HISTORICAL_WEB_ARCHIVE",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

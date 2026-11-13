@@ -1,0 +1,7 @@
+REFERENCE_FIX 2026-11-01T04:07:56Z: reference_labels.reference_label made case-insensitive (4 SHB rows with 'Người nội bộ'); QC rules unchanged
+BUGFIX_V1_1_1 2026-11-01T04:09:58Z: C4 token-similarity rule now blocked by conflicting entity keys (found by test_canonicalization_rules). C4 fired on no registry record; outputs compared before/after below.
+IDENTICAL CORRECTED_EVENT_LEVEL_OUTCOMES.csv
+IDENTICAL QC_ABLATION_RESULTS.csv
+IDENTICAL BASELINE_VS_CORRECTED_RESULTS.csv
+ESTIMAND_FIX_V1_2_0 2026-11-01T07:35:06Z: KM recovery at H and RMST100 reported only when identified (H <= t_max or S reaches 0); otherwise NaN with bounds. Prior outputs/ (v1.1.1) retained unchanged as historical; closeout outputs regenerated.
+CLOSEOUT 2026-11-01T07:55:50Z: FINAL_CLOSEOUT_20261101T143506 created; errata in ERRATA_SUPERSEDED_BY_FINAL_CLOSEOUT.md; C1-C3 now parameter-gated (identical behaviour with existing params)

@@ -1,0 +1,80 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:45:18.181176+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-062",
+  "final_url": "https://www.bing.com/search?format=rss&q=site%3Asec.or.th+%22%22+OR+%22TPIPL%22+2024",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "site:sec.or.th \"\" OR \"TPIPL\" 2024",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-062/REGULATOR_ARCHIVE.xml",
+  "response_bytes": 4913,
+  "response_sha256": "65f8bc72f7c6ac6ac2d16d8c2592bb7f49049fa51eda6c4c879a97c224c59b43",
+  "result_count": 10,
+  "results": [
+    {
+      "description": "Search the world's information, including webpages, images, videos and more. Google has many special features to help you find exactly what you're looking for.",
+      "published_at": "Th 2, 24 thg 8 2026 01:50:00 GMT",
+      "title": "Google",
+      "url": "https://www.google.us/"
+    },
+    {
+      "description": "GUG is available now on Steam. Check out the GUG launch trailer for this sandbox simulation roguelike that lets you conjure up bizarre creatures with nothing but your imagination and a keyboard.",
+      "published_at": "CN, 23 thg 8 2026 18:34:00 GMT",
+      "title": "GUG - Official Launch Trailer - YouTube",
+      "url": "https://www.youtube.com/watch?v=WOmuSjmt2Y4"
+    },
+    {
+      "description": "GUG is a sandbox simulation roguelike where you generate monsters\u2014\u201dgugs\u201d\u2014by typing any word or phrase. Your choice of words determines how they look, behave and battle.",
+      "published_at": "Th 6, 21 thg 8 2026 20:52:00 GMT",
+      "title": "GUG on Steam",
+      "url": "https://store.steampowered.com/app/2824790/GUG/"
+    },
+    {
+      "description": "Gulbarga University",
+      "published_at": "CN, 23 thg 8 2026 22:09:00 GMT",
+      "title": "Gulbarga University",
+      "url": "https://gug.ac.in/"
+    },
+    {
+      "description": "GuG is a very unique roguelike game where you can choose the name of your characters and they take stats and abilities to support that name! Name your gug Dark hole and you get to destroy every...",
+      "published_at": "Th 6, 26 thg 6 2026 12:40:00 GMT",
+      "title": "GUG Beginners Guide! The Game Where You Can Create Any Unit You Want ...",
+      "url": "https://www.youtube.com/watch?v=Wm40tRaDfQY"
+    },
+    {
+      "description": "The GUG Student app offers features like viewing timetables and AI-generated responses for career options, study materials, and more.",
+      "published_at": "Th 2, 24 thg 8 2026 02:12:00 GMT",
+      "title": "GUG Student (DU) - Apps on Google Play",
+      "url": "https://play.google.com/store/apps/details?id=org.mkcl.gugdu&hl=en-US"
+    },
+    {
+      "description": "Type anything, generate a creature. Outwit, outlast, and out-weird your enemies in a sandbox tactics battler with deep simulation systems, wildly varied combat and endless procedurally-generated chaos! Get a taste of the GUG experience with the free demo.",
+      "published_at": "CN, 23 thg 8 2026 02:56:00 GMT",
+      "title": "GUG Demo on Steam",
+      "url": "https://store.steampowered.com/app/3256600/GUG_Demo/"
+    },
+    {
+      "description": "Welcome to Gondwana University, Gadchiroli! Students can do login, check profile, result, exam form. Gadchiroli - 442605. Copyright \u00a9 2023 Maharashtra Knowledge Corporation Limited. All Rights Reserved.",
+      "published_at": "Th 2, 24 thg 8 2026 04:35:00 GMT",
+      "title": "Students | Gondwana University, Gadchiroli",
+      "url": "https://gug.digitaluniversity.ac/students"
+    },
+    {
+      "description": "Type anything, generate a creature. Outwit, outlast, and out-weird your enemies in a sandbox tactics battler with deep simulation systems, wildly varied combat and endless procedurally-generated...",
+      "published_at": "CN, 23 thg 8 2026 05:26:00 GMT",
+      "title": "Gug - Kotaku",
+      "url": "https://kotaku.com/games/gug-1"
+    },
+    {
+      "description": "Learn more about the Guggenheim Active Allocation Fund (GUG: XNYS) fund quote with Morningstar rating and analysis including NAV, star rating, asset allocation, capital gains, and dividends to...",
+      "published_at": "Th 2, 30 thg 3 2026 12:30:00 GMT",
+      "title": "Guggenheim Active Allocation Fund (GUG) Quote | Morningstar",
+      "url": "https://www.morningstar.com/cefs/xnys/gug/quote"
+    }
+  ],
+  "route": "REGULATOR_ARCHIVE",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

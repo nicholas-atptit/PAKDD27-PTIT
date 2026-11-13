@@ -1,0 +1,80 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:45:15.889019+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-058",
+  "final_url": "https://www.bing.com/search?format=rss&q=site%3Asec.or.th+%22%22+OR+%22ADVANCADVANCED%22+2023",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "site:sec.or.th \"\" OR \"ADVANCADVANCED\" 2023",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-058/REGULATOR_ARCHIVE.xml",
+  "response_bytes": 4587,
+  "response_sha256": "12e43fcd25917ab572440ea71894c16880c45ccc23497c17404743909e74b572",
+  "result_count": 10,
+  "results": [
+    {
+      "description": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
+      "published_at": "CN, 23 thg 8 2026 13:12:00 GMT",
+      "title": "YouTube",
+      "url": "https://www.youtube.com/"
+    },
+    {
+      "description": "AboutPressCopyrightContact usCreatorsAdvertiseDevelopersTermsPrivacyPolicy & SafetyHow YouTube worksTest new featuresNFL Sunday Ticket \u00a9 2026 Google LLC",
+      "published_at": "CN, 23 thg 8 2026 08:04:00 GMT",
+      "title": "YouTube",
+      "url": "https://www.youtube.com/feed/ko"
+    },
+    {
+      "description": "YouTube's official YouTube channel Ahead of her headlining set at Rock in Rio, Brazilian pop queen @MarinaSenaOficial is revealing her mystical and magical Watch History. From luxury camping to ...",
+      "published_at": "CN, 23 thg 8 2026 11:53:00 GMT",
+      "title": "YouTube - YouTube",
+      "url": "https://www.youtube.com/youtube/kro"
+    },
+    {
+      "description": "@Youtube_Official_KR \u2022 886 subscribers \uc720\ud29c\ube0c \ucf54\ub9ac\uc544 \uacf5\uc2dd\uacc4\uc815 ...more \uc720\ud29c\ube0c \ucf54\ub9ac\uc544 \uacf5\uc2dd\uacc4\uc815 ...more ...more This channel doesn't have any content",
+      "published_at": "CN, 23 thg 8 2026 08:04:00 GMT",
+      "title": "\uc720\ud29c\ube0c\ucf54\ub9ac\uc544 - YouTube",
+      "url": "https://www.youtube.com/@Youtube_Official_KR"
+    },
+    {
+      "description": "YouTube Korea \uacf5\uc2dd \ucc44\ub110\uc5d0\uc11c\ub294 \ub2e4\uc591\ud55c \uc885\ub958\uc758 \ucf58\ud150\uce20\ub97c \uc18c\uac1c\ud558\uace0 \uc788\uc2b5\ub2c8\ub2e4. \ucc44\ub110 \uad6c\ub3c5\uc744 \ud1b5\ud574 \uad6d\ub0b4\uc678\uc5d0\uc11c \ud654\uc81c\uac00 \ub418\uace0 \uc788\ub294 \ucd5c\uc2e0 \ub3d9\uc601\uc0c1\uc744 \ud655\uc778\ud574\ubcf4\uc138\uc694.",
+      "published_at": "CN, 23 thg 8 2026 08:18:00 GMT",
+      "title": "YouTube Korea",
+      "url": "https://www.youtube.com/@youtubekorea"
+    },
+    {
+      "description": "Enjoy your favorite videos and channels with the official YouTube app.",
+      "published_at": "CN, 23 thg 8 2026 18:27:00 GMT",
+      "title": "YouTube - Apps on Google Play",
+      "url": "https://play.google.com/store/apps/details?id=com.google.android.youtube&hl=en-US"
+    },
+    {
+      "description": "\uc720\ud29c\ube0c \ud648\ud398\uc774\uc9c0 \ubc14\ub85c\uac00\uae30 \ubc0f \uc774\uc6a9 \uc548\ub0b4\uc785\ub2c8\ub2e4. youtube \uc720\ud29c\ube0c\ub294 \uc804 \uc138\uacc4\uc801\uc73c\ub85c \uac00\uc7a5 \uc778\uae30 \uc788\ub294 \ub3d9\uc601\uc0c1 \ud50c\ub7ab\ud3fc\uc73c\ub85c, \ub2e4\uc591\ud55c \ucf58\ud150\uce20\ub97c \ubb34\ub8cc\ub85c \uc2dc\uccad\ud560 \uc218 \uc788\ub294 \uc11c\ube44\uc2a4\uc785\ub2c8\ub2e4. \uc624\ub298\uc740 \uc720\ud29c\ube0c \uacf5\uc2dd \ud648\ud398\uc774\uc9c0 \ubc14\ub85c\uac00\uae30\uc640 \uc811\uc18d \ubc29\ubc95, \uadf8\ub9ac\uace0 \uc720\ud29c\ube0c\uc758 \uc8fc\uc694 \uae30\ub2a5",
+      "published_at": "CN, 23 thg 8 2026 11:53:00 GMT",
+      "title": "\uc720\ud29c\ube0c \ud648\ud398\uc774\uc9c0 \ubc14\ub85c\uac00\uae30",
+      "url": "https://eziro.com/info/%EC%9C%A0%ED%8A%9C%EB%B8%8C-%ED%99%88%ED%8E%98%EC%9D%B4%EC%A7%80-%EB%B0%94%EB%A1%9C%EA%B0%80%EA%B8%B0"
+    },
+    {
+      "description": "\ub124\uc774\ubc84\ub294 \ub2e4\uc591\ud55c \uc815\ubcf4\uc640 \uc720\uc6a9\ud55c \ucee8\ud150\uce20\ub97c \uc81c\uacf5\ud558\ub294 \ub300\ud55c\ubbfc\uad6d \ub300\ud45c \ud3ec\ud138 \uc0ac\uc774\ud2b8\uc785\ub2c8\ub2e4.",
+      "published_at": "CN, 23 thg 8 2026 08:04:00 GMT",
+      "title": "NAVER",
+      "url": "https://www.naver.com/"
+    },
+    {
+      "description": "Share your videos with friends, family, and the world",
+      "published_at": "CN, 23 thg 8 2026 16:32:00 GMT",
+      "title": "korea - YouTube",
+      "url": "https://www.youtube.com/korea"
+    },
+    {
+      "description": "Sign in to access videos that you\u2019ve liked or saved",
+      "published_at": "CN, 23 thg 8 2026 07:57:00 GMT",
+      "title": "Library - YouTube",
+      "url": "https://www.youtube.com/feed/you"
+    }
+  ],
+  "route": "REGULATOR_ARCHIVE",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

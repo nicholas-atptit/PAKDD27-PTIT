@@ -1,0 +1,80 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:44:50.772615+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-003",
+  "final_url": "https://www.bing.com/search?format=rss&q=%22PP+%28Persero%29+Tbk.%22+%22PTPP%22+2024+%28default+OR+merger+OR+fire+OR+suspension+OR+acquisition+OR+sanction+OR+rights+issue%29",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "\"PP (Persero) Tbk.\" \"PTPP\" 2024 (default OR merger OR fire OR suspension OR acquisition OR sanction OR rights issue)",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-003/WEB_SEARCH_DISCOVERY.xml",
+  "response_bytes": 5648,
+  "response_sha256": "88eb87bc8a2e922aa518ce7665d4d96ddf9e8dd68e61ef6ec4ce4d555760dbcf",
+  "result_count": 10,
+  "results": [
+    {
+      "description": "Polypropylene random crystallinity temperature (PP-RCT), also used for plastic pipework, is a new form of this plastic. It achieves higher strength at high temperature by \u03b2- crystallization.",
+      "published_at": "Th 7, 22 thg 8 2026 08:19:00 GMT",
+      "title": "Polypropylene - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Polypropylene"
+    },
+    {
+      "description": "Microsoft PowerPoint empowers you to create clean slideshow presentations and intricate pitch decks and gives you a powerful presentation maker to tell your story.",
+      "published_at": "Th 5, 30 thg 9 2021 20:16:00 GMT",
+      "title": "PowerPoint | Presentations and Slides Online | Microsoft 365",
+      "url": "https://www.microsoft.com/en-us/microsoft-365/powerpoint"
+    },
+    {
+      "description": "Phonics Song | Letter Pp | Phonics sounds of Alphabet | Nursery Rhymes for Kids Little Fox - Kids Stories and Songs 2.91M subscribers Subscribed",
+      "published_at": "CN, 23 thg 8 2026 01:37:00 GMT",
+      "title": "Phonics Song | Letter Pp | Phonics sounds of Alphabet | Nursery Rhymes ...",
+      "url": "https://www.youtube.com/watch?v=r9vgXNpuW-A"
+    },
+    {
+      "description": "This disambiguation page lists articles associated with the title PP. If an internal link incorrectly led you here, you may wish to change the link to point directly to the intended article.",
+      "published_at": "Th 7, 22 thg 8 2026 20:22:00 GMT",
+      "title": "PP - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/PP"
+    },
+    {
+      "description": "In this guide, you will understand how to make the right choice of PP for your formulation. From production, processing, sustainability, and the real-world applications, let's explore how PP redefines material innovation.",
+      "published_at": "Th 2, 24 thg 8 2026 04:14:00 GMT",
+      "title": "Polypropylene (PP) - Structure, types, and key applications",
+      "url": "https://www.specialchem.com/plastics/guide/polypropylene-pp-plastic"
+    },
+    {
+      "description": "Polypropylene, a popular synthetic resin built up by the polymerization of propylene.",
+      "published_at": "Th 2, 24 thg 8 2026 04:42:00 GMT",
+      "title": "Polypropylene | Properties, Definition, & Uses | Britannica",
+      "url": "https://www.britannica.com/science/polypropylene"
+    },
+    {
+      "description": "PP, made of propene monomer, was initially found in the mid-1950s by Italian scientists. It is considered stronger than PE plastic, especially its durability at high temperatures.",
+      "published_at": "Th 5, 20 thg 8 2026 19:20:00 GMT",
+      "title": "Polypropylene (PP): Definition, Types, and Characteristics",
+      "url": "https://chandra-asri.com/en/blog/what-is-polypropylene"
+    },
+    {
+      "description": "Propylene-ethylene random copolymer \u2013 PPR. Polypropylene can be divided into different categories according to the types of modified PP. For example, based on functionality, there are: flame-retardant PP, reinforced PP, high-gloss PP, weather-resistant PP, and rigid PP, etc.;",
+      "published_at": "CN, 23 thg 8 2026 19:31:00 GMT",
+      "title": "Polypropylene (PP) Plastic: Types, Uses and Processing",
+      "url": "https://www.useon.com/polypropylene/"
+    },
+    {
+      "description": "In packaging, PP stands for polypropylene, a popular and practical plastic used in a wide range of applications. This video covers what makes polypropylene s...",
+      "published_at": "Th 6, 21 thg 8 2026 00:21:00 GMT",
+      "title": "What is PP (Polypropylene)? | Lightweight, Tough, and Heat-Resistant ...",
+      "url": "https://www.youtube.com/watch?v=UluLeyNg7HA"
+    },
+    {
+      "description": "Polypropylene (PP) is a tough, rigid, crystalline thermoplastic polymer derived from the monomer propylene. It is characterized by its low density, making it the lightest among commodity plastics, and exhibits excellent chemical resistance.",
+      "published_at": "Th 7, 22 thg 8 2026 15:43:00 GMT",
+      "title": "Polypropylene (PP) | What Is It, Types, Properties, and Uses",
+      "url": "https://www.rtprototype.com/what-is-polypropylene/"
+    }
+  ],
+  "route": "WEB_SEARCH_DISCOVERY",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

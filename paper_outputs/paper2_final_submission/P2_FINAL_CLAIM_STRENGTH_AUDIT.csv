@@ -1,0 +1,7 @@
+claim_id,claim_rule,status
+C1,"Malaysia and Vietnam are observable subsets, not national-market samples",PASS
+C2,Cross-sample comparisons are descriptive and conditional on asymmetric sampling,PASS
+C3,"No causal, profitability, alpha, or trading claim",PASS
+C4,Malaysia standalone KM/inference suppressed for tiny N,PASS
+C5,"Event-entry period ends June 1, 2026, not June 30",PASS
+C6,Rights terms not fabricated and rights outcomes excluded,PASS

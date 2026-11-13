@@ -1,0 +1,80 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:45:12.406121+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-053",
+  "final_url": "https://www.bing.com/search?format=rss&q=%22%22+%22DELTA%22+2022+%28default+OR+merger+OR+fire+OR+suspension+OR+acquisition+OR+sanction+OR+rights+issue%29",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "\"\" \"DELTA\" 2022 (default OR merger OR fire OR suspension OR acquisition OR sanction OR rights issue)",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-053/WEB_SEARCH_DISCOVERY.xml",
+  "response_bytes": 5042,
+  "response_sha256": "0809e9457a249237bc07784bad3d625c867decce59e04f5d8202e82a424c66d2",
+  "result_count": 10,
+  "results": [
+    {
+      "description": "Enjoy the videos and music you love, upload original content and share it all with friends, family and the world on YouTube.",
+      "published_at": "",
+      "title": "YouTube",
+      "url": "https://www.youtube.com/?gl=IN"
+    },
+    {
+      "description": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
+      "published_at": "CN, 23 thg 8 2026 13:12:00 GMT",
+      "title": "YouTube",
+      "url": "https://www.youtube.com/"
+    },
+    {
+      "description": "Get the official YouTube app on iPhones and iPads. See what the world is watching -- from the hottest music videos to what\u2019s popular in gaming, fashion, beauty, news, learning and more.",
+      "published_at": "CN, 23 thg 8 2026 13:04:00 GMT",
+      "title": "YouTube - App Store",
+      "url": "https://apps.apple.com/us/app/youtube/id544007664"
+    },
+    {
+      "description": "It also offers YouTube Premium, a paid subscription option for watching videos without ads. YouTube incorporated the Google AdSense program, generating more revenue for both YouTube and approved users. In 2023, YouTube's advertising revenue totaled $31.7 billion, a 2% increase from the $31.1 billion reported in 2022. [13]",
+      "published_at": "CN, 23 thg 8 2026 19:24:00 GMT",
+      "title": "YouTube - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/YouTube"
+    },
+    {
+      "description": "Explore our official blog for the latest news about YouTube, creator and artist profiles, culture and trends analyses, and behind-the-scenes insights.",
+      "published_at": "Th 2, 18 thg 12 2023 21:05:00 GMT",
+      "title": "Official YouTube Blog for Latest YouTube News & Insights",
+      "url": "https://blog.youtube/"
+    },
+    {
+      "description": "Olivia Rodrigo reacts to her Watch History (you seem pretty sad for a girl so in love) YouTube 1.5M views \u2022 2 months ago CC 5:02",
+      "published_at": "CN, 23 thg 8 2026 13:12:00 GMT",
+      "title": "YouTube - YouTube",
+      "url": "https://www.youtube.com/youtube"
+    },
+    {
+      "description": "Share your videos with friends, family, and the world.",
+      "published_at": "CN, 23 thg 8 2026 19:02:00 GMT",
+      "title": "YouTube - Google Accounts",
+      "url": "https://accounts.google.com/InteractiveLogin?service=youtube"
+    },
+    {
+      "description": "Get the official YouTube app on Android phones and tablets. See what the world is watching -- from the hottest music videos to what\u2019s popular in gaming, fashion, beauty, news, learning and more....",
+      "published_at": "CN, 23 thg 8 2026 08:11:00 GMT",
+      "title": "YouTube - Apps on Google Play",
+      "url": "https://play.google.com/store/apps/details?id=com.google.android.youtube&hl=en-IN"
+    },
+    {
+      "description": "With the YouTube Music app, enjoy over 100 million songs at your fingertips, plus albums, playlists, remixes, music videos, live performances, covers, and hard-to-find music you can\u2019t get...",
+      "published_at": "CN, 23 thg 8 2026 13:12:00 GMT",
+      "title": "YouTube Music",
+      "url": "https://music.youtube.com/"
+    },
+    {
+      "description": "YouTube is a social media platform and video sharing website owned by Alphabet, Inc. It was registered on February 14, 2005, by Steve Chen, Chad Hurley, and Jawed Karim, three former employees of the American e-commerce company PayPal.",
+      "published_at": "CN, 23 thg 8 2026 07:50:00 GMT",
+      "title": "YouTube | History, Founders, Purchase, & Facts | Britannica",
+      "url": "https://www.britannica.com/topic/YouTube"
+    }
+  ],
+  "route": "WEB_SEARCH_DISCOVERY",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

@@ -1,0 +1,60 @@
+// JavaScript Document
+/* First Tab1 auto LOADER */
+jQuery(document).ready(function () {
+    jQuery('.content-green-bg-container').hide();
+    jQuery('#content-green-bg-container').show();
+});
+
+
+/* Click LOADER */
+jQuery(document).ready(function () {
+
+    $('#20241121-01').click(function () {
+        $('.content-green-bg-container').fadeIn();
+        $('#content-loader').ajaxloader('show', {
+            fade: true,
+            fadespeed: 'slow',
+            fadecallback: function () {
+                $('#content-loader').load('links/bursa-announcements/2024/nov/20241121-01.html');
+            }
+        }
+        );
+    });
+    $('#20241121-02').click(function () {
+        $('.content-green-bg-container').fadeIn();
+        $('#content-loader').ajaxloader('show', {
+            fade: true,
+            fadespeed: 'slow',
+            fadecallback: function () {
+                $('#content-loader').load('links/bursa-announcements/2024/nov/20241121-02.html');
+            }
+        }
+        );
+    });
+	$('#20241122-01').click(function () {
+        $('.content-green-bg-container').fadeIn();
+        $('#content-loader').ajaxloader('show', {
+            fade: true,
+            fadespeed: 'slow',
+            fadecallback: function () {
+                $('#content-loader').load('links/bursa-announcements/2024/nov/20241122-01.html');
+            }
+        }
+        );
+    });
+
+	$('#20241122-02').click(function () {
+        $('.content-green-bg-container').fadeIn();
+        $('#content-loader').ajaxloader('show', {
+            fade: true,
+            fadespeed: 'slow',
+            fadecallback: function () {
+                $('#content-loader').load('links/bursa-announcements/2024/nov/20241122-02.html');
+            }
+        }
+        );
+    });
+
+
+
+});/* Click LOADER */

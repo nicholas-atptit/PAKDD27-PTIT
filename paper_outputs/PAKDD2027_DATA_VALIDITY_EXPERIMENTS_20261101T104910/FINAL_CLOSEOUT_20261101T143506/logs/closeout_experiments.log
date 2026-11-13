@@ -1,0 +1,31 @@
+B0-B5 regenerated with VDQ-QC-1.2.0 estimands
+FN determinations: {'QUALIFYING': 9, 'QUALIFYING_RIGHTS': 2, 'NOT_SUFFICIENT_GENERIC_CATEGORY_LABEL': 1, 'REQUIRES_HUMAN_REVIEW': 1, 'UPDATE_OF_REGISTERED_EVENT': 1}; roles: {'INITIAL_DISCLOSURE_OF_OMITTED_EVENT': 8, 'UPDATE_OF_OMITTED_EVENT': 3, 'NOT_SUFFICIENT_GENERIC_CATEGORY_LABEL': 1, 'REQUIRES_HUMAN_REVIEW': 1, 'UPDATE_OF_REGISTERED_EVENT': 1}
+A_original_AI_label_P_eq_Y (as reported earlier): HT 589.6 SE 430.6 CP-envelope [  60.5 7517.6] zero-hit-upper 5199 hits 14
+B_qualifying_rejected_disclosures_after_source_review: HT 148.2 SE 38.7 CP-envelope [  42.5 6885.4] zero-hit-upper 6562 hits 12
+C_disclosures_of_events_omitted_from_registry: HT 132.3 SE 36.5 CP-envelope [  34.5 6867.1] zero-hit-upper 6562 hits 11
+D_initial_disclosures_of_omitted_events (approx. omitted distinct events): HT 92.0 SE 30.8 CP-envelope [  17.2 6818.2] zero-hit-upper 6562 hits 8
+E_upper_bound_C_plus_human_review_plus_all_U: HT 1548.9 SE 757.8 CP-envelope [ 285.  8754.4] zero-hit-upper 3069 hits 46
+B5C: semantic corrections reverted for 2 non-T1 rows; canonical rules C1,C3 only
+B5->B6 changes: {'UNCHANGED': 32, 'ADDED_NEW_EVENT': 5, 'SHORTENED_BY_NEW_BOUNDARY': 1}
+                                  condition  n  t_max t_max_type  S_at_t_max            risk_set_exhausted_by  km_rec_100_identifiable  rmst100_identifiable  rmst100_frozen_support_rule  risk_set_recomputation_matches
+                         B0_ORIGINAL_FROZEN 57  233.0      EVENT    0.000000                    SURVIVAL_ZERO                     True                  True                         True                            True
+                    B5_INTEGRATED_CORRECTED 33   60.0  CENSORING    0.060606 CENSORING_WITH_POSITIVE_SURVIVAL                    False                 False                        False                            True
+                 B5_STRICT_EXCLUDING_REVIEW 28   60.0  CENSORING    0.071429 CENSORING_WITH_POSITIVE_SURVIVAL                    False                 False                        False                            True
+B6_B5_PLUS_SOURCE_SUPPORTED_FALSE_NEGATIVES 38   60.0  CENSORING    0.052632 CENSORING_WITH_POSITIVE_SURVIVAL                    False                 False                        False                            True
+    B6P_B6_PLUS_HUMAN_REVIEW_FALSE_NEGATIVE 39   60.0  CENSORING    0.051282 CENSORING_WITH_POSITIVE_SURVIVAL                    False                 False                        False                            True
+    B5C_EVIDENCE_CONFIRMED_CORRECTIONS_ONLY 37  233.0      EVENT    0.000000                    SURVIVAL_ZERO                     True                  True                         True                            True
+          B1_EVENT_CLASSIFICATION_CORRECTED 44  233.0      EVENT    0.000000                    SURVIVAL_ZERO                     True                  True                         True                            True
+              B2_CANONICALIZATION_CORRECTED 50  233.0      EVENT    0.000000                    SURVIVAL_ZERO                     True                  True                         True                            True
+                B3_PRICE_VALIDITY_CORRECTED 51  233.0      EVENT    0.000000                    SURVIVAL_ZERO                     True                  True                         True                            True
+              B4_CORPORATE_ACTION_CORRECTED 57  233.0      EVENT    0.000000                    SURVIVAL_ZERO                     True                  True                         True                            True
+                        B5_WITHOUT_SEMANTIC 45  233.0      EVENT    0.000000                    SURVIVAL_ZERO                     True                  True                         True                            True
+                       B5_WITHOUT_CANONICAL 38  233.0      EVENT    0.000000                    SURVIVAL_ZERO                     True                  True                         True                            True
+                     B5_WITHOUT_PRICE_CLOCK 33   60.0  CENSORING    0.060606 CENSORING_WITH_POSITIVE_SURVIVAL                    False                 False                        False                            True
+                       B5_WITHOUT_REFERENCE 33   60.0  CENSORING    0.060606 CENSORING_WITH_POSITIVE_SURVIVAL                    False                 False                        False                            True
+                     B5_WITHOUT_CORP_ACTION 33   60.0  CENSORING    0.060606 CENSORING_WITH_POSITIVE_SURVIVAL                    False                 False                        False                            True
+                      B5_WITHOUT_BOUNDARIES 30   60.0  CENSORING    0.100000 CENSORING_WITH_POSITIVE_SURVIVAL                    False                 False                        False                            True
+   market  n  t_max  S_at_t_max  n_risk_at_t_max t_max_type  survival_reaches_zero            risk_set_exhausted_by  rec100_identifiable  published_rec100_carry_forward  rec100_bound_lo
+Indonesia  8    3.0    0.000000                1      EVENT                   True                    SURVIVAL_ZERO                 True                        1.000000         1.000000
+ Malaysia  1    1.0    0.000000                1      EVENT                   True                    SURVIVAL_ZERO                 True                        1.000000         1.000000
+ Thailand 33   60.0    0.065268                1  CENSORING                  False CENSORING_WITH_POSITIVE_SURVIVAL                False                        0.934732         0.934732
+  Vietnam 15  233.0    0.000000                2      EVENT                   True                    SURVIVAL_ZERO                 True                        0.866667         0.866667

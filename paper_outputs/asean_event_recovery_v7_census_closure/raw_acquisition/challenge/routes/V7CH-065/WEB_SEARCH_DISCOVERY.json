@@ -1,0 +1,80 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:45:19.379867+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-065",
+  "final_url": "https://www.bing.com/search?format=rss&q=%22%22+%22TIDLOR%22+2024+%28default+OR+merger+OR+fire+OR+suspension+OR+acquisition+OR+sanction+OR+rights+issue%29",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "\"\" \"TIDLOR\" 2024 (default OR merger OR fire OR suspension OR acquisition OR sanction OR rights issue)",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-065/WEB_SEARCH_DISCOVERY.xml",
+  "response_bytes": 6880,
+  "response_sha256": "e6ac1d4dbe872fa4ad142f81c609e93231f07644ba38aa80522c64a29f8085cc",
+  "result_count": 10,
+  "results": [
+    {
+      "description": "\u0e2b\u0e19\u0e49\u0e32\u0e2b\u0e25\u0e31\u0e01 \u0e02\u0e49\u0e2d\u0e21\u0e39\u0e25\u0e01\u0e32\u0e23\u0e0b\u0e37\u0e49\u0e2d\u0e02\u0e32\u0e22 \u0e1c\u0e25\u0e34\u0e15\u0e20\u0e31\u0e13\u0e11\u0e4c \u0e2b\u0e38\u0e49\u0e19 \u0e2b\u0e38\u0e49\u0e19\u0e23\u0e32\u0e22\u0e15\u0e31\u0e27 TIDLOR \u0e23\u0e32\u0e04\u0e32 \u0e1a\u0e23\u0e34\u0e29\u0e31\u0e17 \u0e15\u0e34\u0e14\u0e25\u0e49\u0e2d \u0e42\u0e2e\u0e25\u0e14\u0e34\u0e49\u0e07\u0e2a\u0e4c \u0e08\u0e33\u0e01\u0e31\u0e14 (\u0e21\u0e2b\u0e32\u0e0a\u0e19) Favorites TIDLOR",
+      "published_at": "Th 2, 24 thg 8 2026 01:58:00 GMT",
+      "title": "TIDLOR - \u0e23\u0e32\u0e04\u0e32 - \u0e15\u0e25\u0e32\u0e14\u0e2b\u0e25\u0e31\u0e01\u0e17\u0e23\u0e31\u0e1e\u0e22\u0e4c\u0e41\u0e2b\u0e48\u0e07\u0e1b\u0e23\u0e30\u0e40\u0e17\u0e28\u0e44\u0e17\u0e22",
+      "url": "https://www.set.or.th/th/market/product/stock/quote/TIDLOR/price"
+    },
+    {
+      "description": "\u0e01\u0e32\u0e23\u0e01\u0e14\u0e22\u0e37\u0e19\u0e22\u0e31\u0e19\u0e02\u0e49\u0e2d\u0e21\u0e39\u0e25 \u0e41\u0e2a\u0e14\u0e07\u0e27\u0e48\u0e32\u0e04\u0e38\u0e13\u0e2d\u0e48\u0e32\u0e19\u0e41\u0e25\u0e30\u0e23\u0e31\u0e1a\u0e17\u0e23\u0e32\u0e1a \u0e40\u0e23\u0e35\u0e22\u0e1a\u0e23\u0e49\u0e2d\u0e22\u0e41\u0e25\u0e49\u0e27 \u0e01\u0e39\u0e49\u0e40\u0e17\u0e48\u0e32\u0e17\u0e35\u0e48\u0e08\u0e33\u0e40\u0e1b\u0e47\u0e19\u0e41\u0e25\u0e30\u0e0a\u0e33\u0e23\u0e30\u0e04\u0e37\u0e19\u0e44\u0e2b\u0e27 \u0e2d\u0e31\u0e15\u0e23\u0e32\u0e14\u0e2d\u0e01\u0e40\u0e1a\u0e35\u0e49\u0e22 10* - 24% \u0e15\u0e48\u0e2d\u0e1b\u0e35 (\u0e13 \u0e27\u0e31\u0e19\u0e17\u0e35\u0e48 18 \u0e40\u0e21.\u0e22. 68)",
+      "published_at": "Th 7, 22 thg 8 2026 23:21:00 GMT",
+      "title": "\u0e40\u0e07\u0e34\u0e19\u0e01\u0e39\u0e49\u0e2d\u0e19\u0e38\u0e21\u0e31\u0e15\u0e34\u0e44\u0e27 \u0e44\u0e21\u0e48\u0e15\u0e49\u0e2d\u0e07\u0e43\u0e0a\u0e49\u0e04\u0e19\u0e04\u0e49\u0e33",
+      "url": "https://www.tidlor.com/th"
+    },
+    {
+      "description": "Ngern Tid Lor offers legal car title and land title loans with fast approval. Keep using your car, no title transfer or guarantor, refinance available.",
+      "published_at": "CN, 23 thg 8 2026 05:05:00 GMT",
+      "title": "Ngern Tid Lor | Legal Car Title Loans, No Guarantor",
+      "url": "https://www.tidlor.com/en"
+    },
+    {
+      "description": "Tidlor Holdings Public Company Limited was incorporated as the parent company of the group, operating as a holding company. Its core business is driven by...",
+      "published_at": "Th 2, 24 thg 8 2026 03:31:00 GMT",
+      "title": "Tidlor Holdings (TIDLOR)",
+      "url": "https://www.tidlorinvestor.com/en/home?lang=en"
+    },
+    {
+      "description": "TIDLOR quote Remark Market data provided for educational purpose use only, not intended for trading purpose. ATO - At the open price ATC - At the close price Volume/value included volume/value from Auto Matching, Trade Report, and Odd Lot",
+      "published_at": "CN, 23 thg 8 2026 12:14:00 GMT",
+      "title": "TIDLOR - Price - The Stock Exchange of Thailand",
+      "url": "https://www.set.or.th/en/market/product/stock/quote/TIDLOR/price"
+    },
+    {
+      "description": "\u0e04\u0e49\u0e19\u0e2b\u0e32\u0e02\u0e49\u0e2d\u0e21\u0e39\u0e25\u0e02\u0e2d\u0e07 TIDLOR ** \u0e1b\u0e23\u0e34\u0e21\u0e32\u0e13 / \u0e21\u0e39\u0e25\u0e04\u0e48\u0e32\u0e01\u0e32\u0e23\u0e0b\u0e37\u0e49\u0e2d\u0e02\u0e32\u0e22\u0e23\u0e27\u0e21\u0e08\u0e32\u0e01\u0e17\u0e38\u0e01\u0e27\u0e34\u0e18\u0e35\u0e01\u0e32\u0e23\u0e0b\u0e37\u0e49\u0e2d\u0e02\u0e32\u0e22 (Auto Matching,Trade Report \u0e41\u0e25\u0e30 Odd Lot)",
+      "published_at": "CN, 23 thg 8 2026 21:26:00 GMT",
+      "title": "TIDLOR - \u0e20\u0e32\u0e1e\u0e23\u0e27\u0e21 - SETTRADE.COM",
+      "url": "https://www.settrade.com/th/equities/quote/tidlor/overview"
+    },
+    {
+      "description": "\u0e08\u0e31\u0e14\u0e15\u0e31\u0e49\u0e07\u0e02\u0e36\u0e49\u0e19\u0e15\u0e32\u0e21\u0e41\u0e1c\u0e19\u0e01\u0e32\u0e23\u0e1b\u0e23\u0e31\u0e1a\u0e42\u0e04\u0e23\u0e07\u0e2a\u0e23\u0e49\u0e32\u0e07\u0e01\u0e32\u0e23\u0e16\u0e37\u0e2d\u0e2b\u0e38\u0e49\u0e19\u0e41\u0e25\u0e30\u0e01\u0e32\u0e23\u0e1a\u0e23\u0e34\u0e2b\u0e32\u0e23\u0e08\u0e31\u0e14\u0e01\u0e32\u0e23\u0e02\u0e2d\u0e07\u0e01\u0e25\u0e38\u0e48\u0e21\u0e1a\u0e23\u0e34\u0e29\u0e31\u0e17 \u0e41\u0e25\u0e30\u0e40\u0e02\u0e49\u0e32\u0e08\u0e14\u0e17\u0e30\u0e40\u0e1a\u0e35\u0e22\u0e19\u0e43\u0e19\u0e15\u0e25\u0e32\u0e14\u0e2b\u0e25\u0e31\u0e01\u0e17\u0e23\u0e31\u0e1e\u0e22\u0e4c\u0e41\u0e2b\u0e48\u0e07\u0e1b\u0e23\u0e30\u0e40\u0e17\u0e28\u0e44\u0e17\u0e22\u0e20\u0e32\u0e22\u0e43\u0e15\u0e49\u0e0a\u0e37\u0e48\u0e2d\u0e22\u0e48\u0e2d\u0e2b\u0e25\u0e31\u0e01\u0e17\u0e23\u0e31\u0e1e\u0e22\u0e4c \u201cTIDLOR\u201d \u0e40\u0e21\u0e37\u0e48\u0e2d\u0e27\u0e31\u0e19\u0e17\u0e35\u0e48 15 \u0e1e\u0e24\u0e29\u0e20\u0e32\u0e04\u0e21 2568",
+      "published_at": "Th 7, 22 thg 8 2026 08:55:00 GMT",
+      "title": "\u0e02\u0e49\u0e2d\u0e21\u0e39\u0e25\u0e17\u0e31\u0e48\u0e27\u0e44\u0e1b | \u0e15\u0e34\u0e14\u0e25\u0e49\u0e2d \u0e42\u0e2e\u0e25\u0e14\u0e34\u0e49\u0e07\u0e2a\u0e4c (TIDLOR)",
+      "url": "https://www.tidlorinvestor.com/th/corporate-information/general-information"
+    },
+    {
+      "description": "\u0e42\u0e14\u0e22\u0e2a\u0e21\u0e32\u0e04\u0e21\u0e19\u0e31\u0e01\u0e27\u0e34\u0e40\u0e04\u0e23\u0e32\u0e30\u0e2b\u0e4c\u0e01\u0e32\u0e23\u0e25\u0e07\u0e17\u0e38\u0e19 (IAA Consensus) TIDLOR: \u0e1a\u0e23\u0e34\u0e29\u0e31\u0e17 \u0e15\u0e34\u0e14\u0e25\u0e49\u0e2d \u0e42\u0e2e\u0e25\u0e14\u0e34\u0e49\u0e07\u0e2a\u0e4c \u0e08\u0e33\u0e01\u0e31\u0e14 (\u0e21\u0e2b\u0e32\u0e0a\u0e19) \u0e23\u0e32\u0e04\u0e32\u0e40\u0e1b\u0e49\u0e32\u0e2b\u0e21\u0e32\u0e22 \u0e13 \u0e1b\u0e35 2569F \u0e23\u0e32\u0e04\u0e32\u0e2a\u0e39\u0e07\u0e2a\u0e38\u0e14 28.00",
+      "published_at": "CN, 23 thg 8 2026 22:37:00 GMT",
+      "title": "TIDLOR - \u0e04\u0e27\u0e32\u0e21\u0e04\u0e34\u0e14\u0e40\u0e2b\u0e47\u0e19\u0e19\u0e31\u0e01\u0e27\u0e34\u0e40\u0e04\u0e23\u0e32\u0e30\u0e2b\u0e4c - SETTRADE.COM",
+      "url": "https://www.settrade.com/th/equities/quote/tidlor/analyst-consensus"
+    },
+    {
+      "description": "TIDLOR \u0e1a\u0e23\u0e34\u0e29\u0e31\u0e17 \u0e15\u0e34\u0e14\u0e25\u0e49\u0e2d \u0e42\u0e2e\u0e25\u0e14\u0e34\u0e49\u0e07\u0e2a\u0e4c \u0e08\u0e33\u0e01\u0e31\u0e14 (\u0e21\u0e2b\u0e32\u0e0a\u0e19) \u0e27\u0e31\u0e19\u0e19\u0e35\u0e49 \u0e23\u0e27\u0e21\u0e02\u0e48\u0e32\u0e27 \u0e41\u0e25\u0e30\u0e01\u0e32\u0e23\u0e1e\u0e39\u0e14\u0e04\u0e38\u0e22\u0e43\u0e19 social media Facebook Twitter Pantip \u0e21\u0e32\u0e44\u0e27\u0e49\u0e43\u0e19\u0e17\u0e35\u0e48\u0e40\u0e14\u0e35\u0e22\u0e27",
+      "published_at": "CN, 23 thg 8 2026 15:20:00 GMT",
+      "title": "\u0e02\u0e48\u0e32\u0e27\u0e2b\u0e38\u0e49\u0e19 TIDLOR : \u0e1a\u0e23\u0e34\u0e29\u0e31\u0e17 \u0e15\u0e34\u0e14\u0e25\u0e49\u0e2d \u0e42\u0e2e\u0e25\u0e14\u0e34\u0e49\u0e07\u0e2a\u0e4c \u0e08\u0e33\u0e01\u0e31\u0e14 (\u0e21\u0e2b\u0e32\u0e0a\u0e19) \u0e25\u0e48\u0e32\u0e2a\u0e38\u0e14",
+      "url": "https://stock.gapfocus.com/detail/TIDLOR"
+    },
+    {
+      "description": "\u0e15\u0e34\u0e14\u0e15\u0e32\u0e21\u0e23\u0e32\u0e04\u0e32\u0e2b\u0e38\u0e49\u0e19 Tidlor Holdings Public Company Limited \u0e27\u0e31\u0e19\u0e19\u0e35\u0e49\u0e1c\u0e48\u0e32\u0e19\u0e0a\u0e32\u0e23\u0e4c\u0e15\u0e41\u0e1a\u0e1a\u0e40\u0e23\u0e35\u0e22\u0e25\u0e44\u0e17\u0e21\u0e4c \u0e1e\u0e23\u0e49\u0e2d\u0e21\u0e14\u0e39\u0e02\u0e48\u0e32\u0e27\u0e2a\u0e32\u0e23 \u0e44\u0e2d\u0e40\u0e14\u0e35\u0e22\u0e43\u0e19\u0e01\u0e32\u0e23\u0e40\u0e17\u0e23\u0e14 \u0e01\u0e32\u0e23\u0e04\u0e32\u0e14\u0e01\u0e32\u0e23\u0e13\u0e4c \u0e02\u0e49\u0e2d\u0e21\u0e39\u0e25\u0e17\u0e32\u0e07\u0e01\u0e32\u0e23\u0e40\u0e07\u0e34\u0e19 \u0e41\u0e25\u0e30 ...",
+      "published_at": "CN, 23 thg 8 2026 10:48:00 GMT",
+      "title": "TIDLOR \u0e23\u0e32\u0e04\u0e32\u0e41\u0e25\u0e30\u0e0a\u0e32\u0e23\u0e4c\u0e15\u0e02\u0e2d\u0e07\u0e2b\u0e38\u0e49\u0e19 \u2014 SET:TIDLOR \u2014 TradingView",
+      "url": "https://th.tradingview.com/symbols/SET-TIDLOR/"
+    }
+  ],
+  "route": "WEB_SEARCH_DISCOVERY",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

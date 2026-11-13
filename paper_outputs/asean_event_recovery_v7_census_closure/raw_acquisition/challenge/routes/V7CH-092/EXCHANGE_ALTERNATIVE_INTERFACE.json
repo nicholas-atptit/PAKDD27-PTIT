@@ -1,0 +1,80 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:45:31.540745+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-092",
+  "final_url": "https://www.bing.com/search?format=rss&q=site%3Ahsx.vn+%22BCM%22+2026+company+announcement",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "site:hsx.vn \"BCM\" 2026 company announcement",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-092/EXCHANGE_ALTERNATIVE_INTERFACE.xml",
+  "response_bytes": 5449,
+  "response_sha256": "90f4950bfe9777ff46e98d0fa78356fe0a084936e0280ea4975ef9a919fd243c",
+  "result_count": 10,
+  "results": [
+    {
+      "description": "\ub124\uc774\ubc84\ub294 \ub2e4\uc591\ud55c \uc815\ubcf4\uc640 \uc720\uc6a9\ud55c \ucee8\ud150\uce20\ub97c \uc81c\uacf5\ud558\ub294 \ub300\ud55c\ubbfc\uad6d \ub300\ud45c \ud3ec\ud138 \uc0ac\uc774\ud2b8\uc785\ub2c8\ub2e4.",
+      "published_at": "CN, 23 thg 8 2026 08:04:00 GMT",
+      "title": "NAVER",
+      "url": "https://www.naver.com/"
+    },
+    {
+      "description": "Your smarter, smoother daily browser.",
+      "published_at": "Th 2, 24 thg 8 2026 04:35:00 GMT",
+      "title": "\ub124\uc774\ubc84 \uc6e8\uc77c \ube0c\ub77c\uc6b0\uc800",
+      "url": "https://whale.naver.com/ko/"
+    },
+    {
+      "description": "\uc911\uc694 \ud50c\ub808\uc774\uc2a4 \uacf5\ud1b5 \ud83d\udcf5\uc2a4\ub9c8\ud2b8\ud50c\ub808\uc774\uc2a4 \uc5c5\uccb4\uc815\ubcf4 \uad00\ub9ac \uc601\uc5c5 \uc804\ud654\ub97c \uc8fc\uc758\ud558\uc138\uc694. 2024.4.10 \ud50c\ub808\uc774\uc2a4 \uc2dd\ub2f9 \ub124\uc774\ubc84TV \uc11c\ube44\uc2a4 \uc885\ub8cc\uc5d0 \ub530\ub978 \uc2dd\ub2f9 \ubc29\uc1a1 \uc601\uc0c1 \ub178\ucd9c \uc885\ub8cc \uc548\ub0b4 2026.8.17 \ud50c\ub808\uc774\uc2a4 \uc2dd\ub2f9 \ud50c\ub808\uc774\uc2a4 \uc2dd\ub2f9 \uac80\uc0c9 A/B \ud14c\uc2a4\ud2b8\ub97c \uc2dc\uc791\ud569\ub2c8\ub2e4 2026.8.13 QR\uc8fc\ubb38 \ud14c\uc774\ube14\ub9c1 \ub124\uc774\ubc84\uc640 \uc5f0\uacb0\ub418\uc5b4 \ub354 \uac15\ub825\ud574\uc9c4 \ud14c\uc774\ube14\ub9c1 ...",
+      "published_at": "CN, 23 thg 8 2026 10:06:00 GMT",
+      "title": "Naver - \ub124\uc774\ubc84 \uc2a4\ub9c8\ud2b8\ud50c\ub808\uc774\uc2a4",
+      "url": "https://smartplace.naver.com/"
+    },
+    {
+      "description": "\ud55c\uc544\ub78c\uc758 \uc5b4\ub9b4 \uc801 \uc720\uc77c\ud55c \ub3c4\ud53c\ucc98\uc600\ub358 \uac8c\uc784 '\ub77c\uc2a4\ud2b8 \uc5d0\ub374' \uc544\ub78c\uc740 \uc790\uc2e0\uacfc \ub2ee\uc740 NPC \uc774\ube0c\uc640 \ud568\uaed8 \ub7ad\ud0b9 1\uc704\uc5d0 \uc624\ub974\uc9c0\ub9cc, \uac8c\uc784 \uc11c\ube44\uc2a4 \uc885\ub8cc\uc640 \ud568\uaed8 \ubaa8\ub4e0 \uac83\uc744 \uc783\ub294\ub2e4. \ud604\uc2e4\uacfc \uac8c\uc784\uc758 \uacbd\uacc4\uac00 \ubb34\ub108\uc9c0\uae38 \ubc14\ub77c\ub358 \uadf8\uc758 \uc55e\uc5d0 \uc774\ube0c\uac00 \ub098\ud0c0\ub098 \ub450 \uc138\uacc4\ub97c \ud558\ub098\ub85c \ub9cc\ub4e4\uace0 \ud568\uaed8 \uc138\uc0c1\uc744 \uc9c0\ubc30\ud558\uc790\uace0 \uc81c\uc548\ud55c\ub2e4. \"\uad73\uc774 ...",
+      "published_at": "CN, 23 thg 8 2026 14:09:00 GMT",
+      "title": "\uc694\uc77c\uc804\uccb4 : \ub124\uc774\ubc84 \uc6f9\ud230 - Naver",
+      "url": "https://comic.naver.com/webtoon"
+    },
+    {
+      "description": "Naver Keep is a platform to save and organize your favorite content online for easy access anytime.",
+      "published_at": "CN, 23 thg 8 2026 18:34:00 GMT",
+      "title": "Naver Keep",
+      "url": "http://keep.naver.com/"
+    },
+    {
+      "description": "\uc1fc\ud551BEST \uc0c1\ud488\uc744 \uc81c\uacf5\ud569\ub2c8\ub2e4.",
+      "published_at": "CN, 23 thg 8 2026 12:00:00 GMT",
+      "title": "\ub124\uc774\ubc84+ \uc2a4\ud1a0\uc5b4",
+      "url": "https://snxbest.naver.com/product/best/click"
+    },
+    {
+      "description": "Cung c\u1ea5p c\u00e1c ch\u1ee9c n\u0103ng nh\u01b0 nghe ti\u1ebfng Vi\u1ec7t/t\u1eeb \u0111\u1ea7u ti\u1ebfng H\u00e0n, IME ti\u1ebfng Vi\u1ec7t/H\u00e0n, m\u00e0n h\u00ecnh phi\u00ean b\u1ea3n ti\u1ebfng Vi\u1ec7t.",
+      "published_at": "CN, 23 thg 8 2026 22:44:00 GMT",
+      "title": "NAVER T\u1eeb \u0111i\u1ec3n H\u00e0n-Vi\u1ec7t",
+      "url": "https://korean.dict.naver.com/"
+    },
+    {
+      "description": "\uc911\ud55c\uc0ac\uc804 (\uace0\ub824\ub300\ud559\uad50) \ud55c\ud55c\uc911\uc0ac\uc804 (\uace0\ub824\ub300\ud559\uad50) \ud604\ub300\uc911\ud55c\uc0ac\uc804 (\uad50\ud559\uc0ac) \uc5d0\ub4c0\uc6d4\ub4dc \ud45c\uc900\ud55c\ud55c\uc911\uc0ac\uc804 (\ucc28\uc774\ub098\ub7a9) \uc911\ud55c\uc0ac\uc804 (\ud751\ub8e1\uac15\uc870\uc120\ubbfc\uc871\ucd9c\ud310\uc0ac) Collins Chinese Dictionary (Harper Collins Publishers Ltd) \ud55c\uad6d\uc5b4\ud559\uc2b5\uc0ac\uc804 (\ud55c\uad6d\uc678\ub300) \ud55c\uc911\uc0ac\uc804 (\ud751\ub8e1\uac15\uc870\uc120\ubbfc\uc871\ucd9c\ud310\uc0ac) \ucd5c\uc2e0 \uc911\ud55c\uc2e0\uc870\uc5b4\uc0ac\uc804 (\ud559\uace0\ubc29) \uc9c0\uc2dd\uc7ac\uc0b0\uad8c\uc6a9\uc5b4 ...",
+      "published_at": "CN, 23 thg 8 2026 22:23:00 GMT",
+      "title": "\ub124\uc774\ubc84 \uc911\uad6d\uc5b4\uc0ac\uc804",
+      "url": "http://cndic.naver.com/"
+    },
+    {
+      "description": "[\uc57c\uad6c] '\uc640 \uc624\ud0c0\ub2c8\ub3c4 \ubabb\ud588\ub294\ub370' \uc5b4\uba38\ub2c8\uc758 \ub098\ub77c \uac70\uc808\ud588\uc9c0\ub9cc, MLB \uc804\uc124\uae09 \ucd5c\ucd08 \uae30\ub85d \uc37c\ub2e4 \ub958\ud604\uc9c4 \uc120\ubc1c\uc778\ub370 \ucd5c\uc7ac\ud6c8 \ub300\uc2e0 \ud5c8\uc778\uc11c? \uc774\uc720\uac00 \uc788\ub2e4\u2026 \uae40\uacbd\ubb38 \uac10\ub3c5\uc774 \uacf5\uac1c\ud55c \ub450\uc0b0\uc804 \ub77c\uc778\uc5c5\uc758 \ube44\ubc00 \uc640 '\ub300\uc804 \uc608\uc218' \ub3cc\uc544\uc654\uad6c\ub098! 2\uc0ac \ub9cc\ub8e8\u2192K \ud0c8\ucd9c '\uc2b9\ub9ac\ud22c\uc218 \ub410\ub2e4'\u2026\ube45\ub9ac\uadf8 \ubcf5\uadc0 \ud604\uc2e4\ud654 \ub418\ub098 \"\uc720\ub2c8\ud3fc\uae4c\uc9c0 \uc8fc\ubb38\ud588\ub294\ub370 ...",
+      "published_at": "CN, 23 thg 8 2026 16:11:00 GMT",
+      "title": "\uc8fc\uc694\uc5b8\ub860\uc0ac : \ub124\uc774\ubc84 \ub274\uc2a4\uc2a4\ud0e0\ub4dc",
+      "url": "https://newsstand.naver.com/"
+    },
+    {
+      "description": "[\uba64\ubc84\uc2ed \ud61c\ud0dd] \u2022 \uba64\ubc84\uc2ed \ubb34\ub8cc\ubc30\uc1a1 \uad50\ud658 \ubc18\ud488 \ud61c\ud0dd\uc740 \uc77c\ubc18\ubc30\uc1a1 \uc804\ud658 \uc0c1\ud488, \uc120\ubb3c\ud558\uae30 \uc0c1\ud488\uc5d0\uc11c \uc81c\uc678\ub429\ub2c8\ub2e4. \u2022 \uba64\ubc84\uc2ed \ubb34\ub8cc\ubc30\uc1a1 \uad50\ud658 \ubc18\ud488 \ud61c\ud0dd\uc740 \ud604\uae08\uc131 \uc0c1\ud488 (e\ucfe0\ud3f0, \uc21c\uae08 \ub4f1) \uc815\uae30\uad6c\ub3c5, \ucc29\ubd88 \uc0c1\ud488\uc5d0\uc11c \uc81c\uc678\ub429\ub2c8\ub2e4. \u2022 \uc790\uc138\ud55c \ub0b4\uc6a9\uc740 \ub124\uc774\ubc84\ubc30\uc1a1 \ud65c\uc6a9\ubc31\uc11c \uc5d0\uc11c \ud655\uc778\ud558\uc2e4 \uc218 \uc788\uc2b5\ub2c8\ub2e4. \u2022 \ub124\uc774\ubc84\ud50c\ub7ec\uc2a4 ...",
+      "published_at": "CN, 23 thg 8 2026 15:06:00 GMT",
+      "title": "\ub124\uc774\ubc84\ud50c\ub7ec\uc2a4 \uc2a4\ud1a0\uc5b4",
+      "url": "https://mkt.naver.com/plus_app"
+    }
+  ],
+  "route": "EXCHANGE_ALTERNATIVE_INTERFACE",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

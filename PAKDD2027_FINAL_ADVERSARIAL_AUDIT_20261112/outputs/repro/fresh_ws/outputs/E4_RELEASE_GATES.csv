@@ -1,0 +1,9 @@
+﻿gate,question,verdict,basis
+A,Computational reproducibility,FAIL_OR_PENDING_FINAL_VALIDATION,"Executable E4 conditions, actual ablations, historical consistency, repeated deterministic outputs and isolated tests; consult independent final checksum receipt."
+B,Source-evidence integrity,PASS_CAPTURED_ORIGINALS_WITH_EXPLICIT_PROVENANCE_BOUNDARIES,"Hashes and issuer/date/title mappings verified; original bytes distinguished from distributor copies, wrappers and unavailable records."
+C,Event/canonicalization integrity,PARTIAL_SOURCE_LINKED_RULES_VERIFIED,Blank-ID bug fixed; source case keys and roles implemented. Unknown initial disclosures and unverified case years remain explicit.
+D,Corrected measurement integrity,PASS_CHECKED_PATHS_WITH_IDENTIFIABILITY_LIMITS,"Actual valid panel, references, clocks, CA cuts, boundaries and outcomes checked. Unsupported KM/RMST tails stay absent."
+E,Semantic validation coverage,INCOMPLETE,56/176 (31.8%) probability-sample disclosures have captured exact original evidence. Genuine Q1 agreement covers 233/294 decisive labels; no complete independent five-axis reference or population accuracy rate is available.
+F,Registry completeness,NOT_IDENTIFIABLE_EVENT_POPULATION_TOTAL,Weighted disclosure bounds are identifiable under working rules; event-population totals lack cluster inclusion probabilities.
+G,Limited Applied Data Science contribution,SUPPORTED_WITH_BOUNDED_FAILURE_MECHANISMS,Measured failures and downstream sensitivity support limited failure analysis; full registry/accuracy claims unsupported.
+H,Genuine fully human-adjudicated H4,NOT_AVAILABLE,Original final adjudicator cells remain blank; E4 execution does not depend on H4.

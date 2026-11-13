@@ -1,0 +1,10 @@
+schema: ASEAN_PAPER2_REFERENCE_PRICE_POLICY_A2_1.0
+definition_unchanged: last valid uncontaminated analysis close strictly before the
+  effective event session
+stale_preceding_calendar_gap_does_not_discard_event: true
+max_lookback_sessions_primary: 5
+sensitivity_lookback_sessions_strict_cohort: 1
+separate_report_for_2_to_5_session_references: true
+no_valid_close_within_bound: EXCLUDE_FAIL_CLOSED
+interpolation_forbidden: true
+future_or_post_event_backfill_forbidden: true

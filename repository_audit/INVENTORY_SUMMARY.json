@@ -1,0 +1,113 @@
+{
+  "generated_utc": "2026-11-13T02:17:22Z",
+  "project_root": "K:\\VSEF NEW PAPER",
+  "files_inventoried": 143612,
+  "bytes_inventoried": 26411114802,
+  "skipped_trees": [
+    ".git",
+    ".venv",
+    "repository_audit"
+  ],
+  "nested_git_repositories_not_enumerated": [
+    "PAKDD2027_FINAL_ADVERSARIAL_AUDIT_20261112/stage_repo/.git",
+    "PIT_BENCHMARK_PUBLICATION_20261026/repository/.git",
+    "PIT_DATA_RECOVERY_20261101/remote_verify/.git",
+    "financial_ml_transferability/github_release/paper-code/.git",
+    "pit-h5/.git"
+  ],
+  "junction_or_symlink_aliases_not_descended": [
+    {
+      "path": "JOURNAL_REVISION_2026_R4_REVALIDATION_2026-10-20/replay/financial_ml_transferability",
+      "target": "\\\\?\\K:\\VSEF NEW PAPER\\financial_ml_transferability"
+    },
+    {
+      "path": "_RECOVERY/regenerated/sandbox_p1p2/paper_outputs/asean_event_recovery_v6_full_coverage",
+      "target": "\\\\?\\K:\\VSEF NEW PAPER\\paper_outputs\\asean_event_recovery_v6_full_coverage"
+    },
+    {
+      "path": "_RECOVERY/regenerated/sandbox_p1p2/paper_outputs/asean_event_recovery_v9_integrity_recovery",
+      "target": "\\\\?\\K:\\VSEF NEW PAPER\\paper_outputs\\asean_event_recovery_v9_integrity_recovery"
+    },
+    {
+      "path": "_RECOVERY/regenerated/sandbox_p1p2/scripts",
+      "target": "\\\\?\\K:\\VSEF NEW PAPER\\scripts"
+    },
+    {
+      "path": "_RECOVERY/regenerated/sandbox_p2/paper_outputs/asean_event_recovery_v6_full_coverage",
+      "target": "\\\\?\\K:\\VSEF NEW PAPER\\paper_outputs\\asean_event_recovery_v6_full_coverage"
+    },
+    {
+      "path": "_RECOVERY/regenerated/sandbox_p2/paper_outputs/asean_event_recovery_v9_integrity_recovery",
+      "target": "\\\\?\\K:\\VSEF NEW PAPER\\paper_outputs\\asean_event_recovery_v9_integrity_recovery"
+    },
+    {
+      "path": "_RECOVERY/regenerated/sandbox_p2final/paper_outputs/asean_event_recovery_v9_integrity_recovery",
+      "target": "\\\\?\\K:\\VSEF NEW PAPER\\paper_outputs\\asean_event_recovery_v9_integrity_recovery"
+    },
+    {
+      "path": "_RECOVERY/regenerated/sandbox_p2final/paper_outputs/paper2_final_recent_empirical",
+      "target": "\\\\?\\K:\\VSEF NEW PAPER\\paper_outputs\\paper2_final_recent_empirical"
+    },
+    {
+      "path": "_RECOVERY/regenerated/sandbox_p2final/paper_outputs/paper2_primary_shock_recovery",
+      "target": "\\\\?\\K:\\VSEF NEW PAPER\\paper_outputs\\paper2_primary_shock_recovery"
+    },
+    {
+      "path": "_RECOVERY/regenerated/sandbox_p2final/paper_outputs/paper2_primary_shock_recovery_a32b",
+      "target": "\\\\?\\K:\\VSEF NEW PAPER\\paper_outputs\\paper2_primary_shock_recovery_a32b"
+    },
+    {
+      "path": "_RECOVERY/regenerated/sandbox_p2final/paper_outputs/paper2_primary_shock_recovery_a32c",
+      "target": "\\\\?\\K:\\VSEF NEW PAPER\\paper_outputs\\paper2_primary_shock_recovery_a32c"
+    },
+    {
+      "path": "_RECOVERY/regenerated/sandbox_p2final/paper_outputs/paper2_rights_offering_price_integrity",
+      "target": "\\\\?\\K:\\VSEF NEW PAPER\\paper_outputs\\paper2_rights_offering_price_integrity"
+    }
+  ],
+  "git_tracked_files": 198,
+  "hash_errors": [],
+  "hash_error_count": 0,
+  "case_insensitive_path_collisions": [],
+  "category_counts_bytes": {
+    "ARCHIVE": {
+      "files": 9036,
+      "bytes": 4318524582
+    },
+    "CANONICAL": {
+      "files": 580,
+      "bytes": 209522825
+    },
+    "CODE": {
+      "files": 5120,
+      "bytes": 89366818
+    },
+    "CONFIG": {
+      "files": 415,
+      "bytes": 2695810
+    },
+    "EXPERIMENT": {
+      "files": 34347,
+      "bytes": 10549537367
+    },
+    "MANUSCRIPT": {
+      "files": 1965,
+      "bytes": 1424724899
+    },
+    "SOURCE": {
+      "files": 4353,
+      "bytes": 3484878062
+    },
+    "TEMPORARY": {
+      "files": 79970,
+      "bytes": 4631737464
+    },
+    "UNKNOWN": {
+      "files": 7826,
+      "bytes": 1700126975
+    }
+  },
+  "duplicate_groups": 27783,
+  "duplicate_redundant_files": 61784,
+  "duplicate_redundant_bytes": 9922627620
+}

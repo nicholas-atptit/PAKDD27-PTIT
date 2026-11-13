@@ -1,0 +1,80 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:45:22.889351+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-072",
+  "final_url": "https://www.bing.com/search?format=rss&q=site%3Aset.or.th+%22EA%22+2026+company+announcement",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "site:set.or.th \"EA\" 2026 company announcement",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-072/EXCHANGE_ALTERNATIVE_INTERFACE.xml",
+  "response_bytes": 4751,
+  "response_sha256": "960b4dba455fb4d66031ccf763bb3cfa86393d9915f089180ab0e584f65a3770",
+  "result_count": 10,
+  "results": [
+    {
+      "description": "Summer of Football: How EA SPORTS brought fans closer to the world\u2019s game EA SPORTS wraps its Summer of Football campaign, highlighting FC 27 technology, esports champions, and the new Partner Program.",
+      "published_at": "CN, 23 thg 8 2026 04:51:00 GMT",
+      "title": "Electronic Arts Home Page - Official EA Site",
+      "url": "https://www.ea.com/"
+    },
+    {
+      "description": "The EA app is required in order to play EA games on PC. When you launch an EA title on Steam or Epic, we\u2019ll provide guidance for installing the EA app to ensure you can access & play your EA games.",
+      "published_at": "CN, 23 thg 8 2026 03:32:00 GMT",
+      "title": "Download the EA app \u2013 Powering next generation of PC gaming ...",
+      "url": "https://www.ea.com/ea-app"
+    },
+    {
+      "description": "SIGN IN Sign in to your EA Account or",
+      "published_at": "CN, 23 thg 8 2026 08:11:00 GMT",
+      "title": "Sign in to your EA Account - Electronic Arts",
+      "url": "https://store.ea.com/apex-legends/login"
+    },
+    {
+      "description": "EA SPORTS\u2122 College Football 27 Mobile - Patch Notes August 18th EA SPORTS\u2122 College Football Mobile has rolled out a new update that reduces the app size and improves stability - check it out now!Read more",
+      "published_at": "CN, 23 thg 8 2026 19:31:00 GMT",
+      "title": "EA Help: Official support",
+      "url": "https://help.ea.com/en/?showhome=true%22"
+    },
+    {
+      "description": "Learn how to download, install, and update the EA app for the best gaming experience on your Windows PC.",
+      "published_at": "CN, 23 thg 8 2026 11:03:00 GMT",
+      "title": "Download and update the EA app on your PC. - EA Help",
+      "url": "https://help.ea.com/en/articles/platforms/ea-app-download-install-update/"
+    },
+    {
+      "description": "In 1987, EA released Skate or Die!, its first internally developed game. EA continued publishing its external developers' games while experimenting with its internal development strategy.",
+      "published_at": "CN, 23 thg 8 2026 12:43:00 GMT",
+      "title": "Electronic Arts - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Electronic_Arts"
+    },
+    {
+      "description": "EA Desktop is a free video game utility tool that enables you to easily access all EA gaming content. Developed by Electronic Arts, this app is the official PC launcher and the new iteration of Origin.",
+      "published_at": "CN, 23 thg 8 2026 19:17:00 GMT",
+      "title": "EA Desktop App - Download",
+      "url": "https://ea-desktop-app.en.softonic.com/"
+    },
+    {
+      "description": "Unlock the world of EA. Experience unlimited access to a collection of top EA titles, trials of select new games, and more with an EA Play membership.",
+      "published_at": "CN, 23 thg 8 2026 11:03:00 GMT",
+      "title": "EA Play Membership - Official EA Site",
+      "url": "https://www.ea.com/ea-play"
+    },
+    {
+      "description": "We exist to inspire the world through Play. Electronic Arts is a leading publisher of games on Console, PC and Mobile.",
+      "published_at": "Th 2, 24 thg 8 2026 04:49:00 GMT",
+      "title": "Latest Games - Official EA Site",
+      "url": "https://www.ea.com/games"
+    },
+    {
+      "description": "Overview Learn how to set up your new EA Account to get the most out of your EA games.",
+      "published_at": "CN, 23 thg 8 2026 09:01:00 GMT",
+      "title": "Create your EA Account",
+      "url": "https://help.ea.com/en/articles/ea-account/how-to-create-ea-account/"
+    }
+  ],
+  "route": "EXCHANGE_ALTERNATIVE_INTERFACE",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

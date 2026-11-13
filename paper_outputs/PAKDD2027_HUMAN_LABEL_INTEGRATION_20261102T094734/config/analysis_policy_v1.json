@@ -1,0 +1,16 @@
+{
+  "version": "HUMAN-INTEGRATION-1.0.0",
+  "human_reference": "Actual workbook strings retained; independence user-attested; no adjudicator supplied",
+  "source_screen": "Machine evidence sufficiency audit, never a new human truth label",
+  "unsure": "Preserve as UNSURE; never impute NO",
+  "frozen_policy": "inputs/PRIMARY_SHOCK_SEMANTIC_POLICY_V7.yaml",
+  "h1": "Source-attribute correction baseline plus supported decisive human changes; unresolved frozen memberships explicitly retained",
+  "h2": "Only supported human YES eligible; unresolved memberships excluded from outcome and next-primary sets",
+  "h3": "Conditional possible records and Q5 links; literal-reviewer alternative; boundary-only alternative; never adjudicated truth",
+  "h4": "NOT_AVAILABLE",
+  "sampling": "Original 12-stratum SRS without replacement, exact original seed and sample identity revalidated",
+  "false_exclusion": "HT completion scenarios; FPC plug-in variance; simultaneous hypergeometric inversion; no distinct-event extrapolation",
+  "survival": "Unmodified VDQ v1.2.0 engine with explicit horizon identifiability and bounds",
+  "confidence_intervals": "Descriptive Clopper-Pearson for literal sample records; no binomial intervals on dependent pairs or weighted ratios; no significant-change claims",
+  "prohibited": ["manuscript revision", "fabricated adjudication", "replacement of historical outputs", "event-specific code exclusions", "outcome-driven ontology changes", "new ML models"]
+}

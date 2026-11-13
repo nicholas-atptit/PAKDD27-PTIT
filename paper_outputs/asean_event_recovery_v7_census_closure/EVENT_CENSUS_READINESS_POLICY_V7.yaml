@@ -1,0 +1,24 @@
+schema: ASEAN_EVENT_RECOVERY_V7_CENSUS_POLICY_1.0
+frozen_at_utc: "2026-08-24T00:00:00+00:00"
+frozen_before_v7_cell_closure_results: true
+denominator_cells: 1488
+terminal_states: [COMPLETE_WITH_EVENTS, COMPLETE_NO_EVENT]
+true:
+  minimum_overall_terminal_share: 1.00
+  minimum_each_market_terminal_share: 1.00
+  maximum_structurally_unresolved_share: 0.00
+  recall_gate_required: TRUE
+  critical_missed_events_required: 0
+warning:
+  minimum_overall_terminal_share: 0.98
+  minimum_each_market_terminal_share: 0.95
+  maximum_structurally_unresolved_share: 0.02
+  maximum_unresolved_share_each_market: 0.05
+  maximum_unresolved_share_each_year: 0.05
+  recall_gate_allowed: [TRUE, PASS_WITH_WARNINGS]
+  critical_missed_events_required: 0
+  maximum_valid_b_only_event_rate: 0.01
+false:
+  rule: otherwise
+inaccessible_cell_as_zero_event_permitted: false
+denominator_shrinkage_permitted: false

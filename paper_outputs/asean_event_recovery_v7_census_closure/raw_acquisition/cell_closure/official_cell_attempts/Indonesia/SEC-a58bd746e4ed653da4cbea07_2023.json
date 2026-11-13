@@ -1,0 +1,441 @@
+{
+  "access_control_bypass_used": false,
+  "acquisition_method": "OFFICIAL_IDX_CANONICAL_MIRROR_EXACT_GAP_QUERY",
+  "archive_pages_inspected": 1,
+  "attempt_timestamp": "2026-08-24T05:29:51.351268+00:00",
+  "closure_evidence": "NONTERMINAL_EXACT_GAP_ATTEMPT;NO_COMPLETE_ENUMERATION_EVIDENCE",
+  "date_range_observed_end": "2023-08-24",
+  "date_range_observed_start": "2023-01-01",
+  "final_url": "https://block.idx.id/primary/NewsAnnouncement/GetAllAnnouncement?keywords=AKRA&pageNumber=1&pageSize=1000&dateFrom=20230101&dateTo=20230824&lang=en",
+  "http_access_result": "HTTP_200",
+  "http_status": 200,
+  "market": "Indonesia",
+  "notes": "Old-window IDX response cannot establish full archive enumeration.",
+  "ontology_filter_applied": false,
+  "primary_status_after": "PARTIAL",
+  "primary_status_before": "PARTIAL",
+  "provider_declared_total": 11,
+  "records_retrieved": 11,
+  "request_error": "",
+  "request_params": {
+    "dateFrom": "20230101",
+    "dateTo": "20230824",
+    "keywords": "AKRA",
+    "lang": "en",
+    "pageNumber": 1,
+    "pageSize": 1000
+  },
+  "request_url": "https://block.idx.id/primary/NewsAnnouncement/GetAllAnnouncement",
+  "response_bytes": 20865,
+  "response_headers": {
+    "Age": "0",
+    "CF-RAY": "a2fff63c3c863eb0-HKG",
+    "Cache-Control": "public, max-age=300",
+    "Connection": "keep-alive",
+    "Content-Encoding": "gzip",
+    "Content-Type": "application/json; charset=utf-8",
+    "Date": "Mon, 24 Aug 2026 05:29:53 GMT",
+    "Expires": "-1",
+    "Permissions-Policy": "geolocation=(), camera=(), microphone=()",
+    "Referrer-Policy": "strict-origin-when-cross-origin",
+    "Server": "cloudflare",
+    "Set-Cookie": "EGRUM_BTM=eeaf62b5-f00f-4bb3-9968-7a8ae62f05e3#~#1.B.11||0; path=/; secure, __cf_bm=S_S6n5DFfhasHiWb0H7nW_JxAjwnVqm6wXPRAnFbFm8-1787549393.319079-1.0.1.1-vhvpeyhZs1OkKcuuZMG.Jww_K3BGOqI3rLhEsy.64RnXaFiK9kgQWgSBcZhV.A_Szap3ZDo02qVfvwk1d0JHlmAA2dnobndMgHXSePyU3xIeez1uBGncTuJDkMH8DBg1; HttpOnly; SameSite=None; Secure; Path=/; Domain=idx.id; Expires=Mon, 24 Aug 2026 05:59:53 GMT",
+    "Strict-Transport-Security": "max-age=63072000; includeSubDomains; preload, max-age=31536000; includeSubDomains; preload",
+    "Transfer-Encoding": "chunked",
+    "X-Cache": "MISS",
+    "X-Cache-Hits": "0",
+    "X-Content-Type-Options": "nosniff, nosniff",
+    "X-Frame-Options": "SAMEORIGIN, SAMEORIGIN",
+    "X-Permitted-Cross-Domain-Policies": "strict-origin-when-cross-origin;",
+    "X-Served-By": "app1",
+    "X-XSS-Protection": "0",
+    "cf-cache-status": "DYNAMIC"
+  },
+  "response_json": {
+    "ItemCount": 11,
+    "Items": [
+      {
+        "AnnouncementNo": "062/L-AKR-CS/2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/528600bab4_95e4199194.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230818_AKRA_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31372284.pdf",
+            "PDFFilename": "528600bab4_95e4199194.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/531189ee96_baddc69e5c.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230818_AKRA_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31372284_lamp1.pdf",
+            "PDFFilename": "531189ee96_baddc69e5c.pdf"
+          }
+        ],
+        "Code": "AKRA                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230818170820-062/L-AKR-CS/2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31372284-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31372284-0\",\"PDFFilename\":\"528600bab4_95e4199194.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/528600bab4_95e4199194.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230818_AKRA_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31372284.pdf\"},{\"JMSXGroupID\":\"f-31372284-0\",\"PDFFilename\":\"531189ee96_baddc69e5c.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/531189ee96_baddc69e5c.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230818_AKRA_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31372284_lamp1.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-08-18T17:08:20",
+        "Title": "Ownership Report or Any Changes in Ownership of Public Company Shares"
+      },
+      {
+        "AnnouncementNo": "061/L-AKR-CS/2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/8f8f99605c_133cc7a653.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230811_AKRA_Laporan Informasi dan Fakta Material_31360991.pdf",
+            "PDFFilename": "8f8f99605c_133cc7a653.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/2098c41b0a_3b796c72f2.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230811_AKRA_Laporan Informasi dan Fakta Material_31360991_lamp1.pdf",
+            "PDFFilename": "2098c41b0a_3b796c72f2.pdf"
+          }
+        ],
+        "Code": "AKRA                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230811173138-061/L-AKR-CS/2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31360991-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31360991-0\",\"PDFFilename\":\"8f8f99605c_133cc7a653.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/8f8f99605c_133cc7a653.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230811_AKRA_Laporan Informasi dan Fakta Material_31360991.pdf\"},{\"JMSXGroupID\":\"f-31360991-0\",\"PDFFilename\":\"2098c41b0a_3b796c72f2.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/2098c41b0a_3b796c72f2.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230811_AKRA_Laporan Informasi dan Fakta Material_31360991_lamp1.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-08-11T17:31:38",
+        "Title": "Material Information or Facts Report The Increase of Issued and Paid Up Capital of PT Anugerah Krida Retailindo"
+      },
+      {
+        "AnnouncementNo": "057/L-AKR-CS/2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/2d7f2db953_0c34bbafe5.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230808_AKRA_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31359286.pdf",
+            "PDFFilename": "2d7f2db953_0c34bbafe5.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/5c8ec33624_a4659184a0.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230808_AKRA_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31359286_lamp1.pdf",
+            "PDFFilename": "5c8ec33624_a4659184a0.pdf"
+          }
+        ],
+        "Code": "AKRA                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230808154123-057/L-AKR-CS/2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31359286-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31359286-0\",\"PDFFilename\":\"5c8ec33624_a4659184a0.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/5c8ec33624_a4659184a0.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230808_AKRA_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31359286_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31359286-0\",\"PDFFilename\":\"2d7f2db953_0c34bbafe5.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/2d7f2db953_0c34bbafe5.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230808_AKRA_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31359286.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-08-08T15:41:23",
+        "Title": "Monthly Report of Securities Holders Registration"
+      },
+      {
+        "AnnouncementNo": "056/L-AKR-CS/2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/c83381d336_d90b333e98.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230808_AKRA_Laporan Informasi dan Fakta Material_31359096.pdf",
+            "PDFFilename": "c83381d336_d90b333e98.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/13389c77ca_2f176e496f.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230808_AKRA_Laporan Informasi dan Fakta Material_31359096_lamp1.pdf",
+            "PDFFilename": "13389c77ca_2f176e496f.pdf"
+          }
+        ],
+        "Code": "AKRA                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230808103559-056/L-AKR-CS/2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31359096-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31359096-0\",\"PDFFilename\":\"13389c77ca_2f176e496f.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/13389c77ca_2f176e496f.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230808_AKRA_Laporan Informasi dan Fakta Material_31359096_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31359096-0\",\"PDFFilename\":\"c83381d336_d90b333e98.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/c83381d336_d90b333e98.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230808_AKRA_Laporan Informasi dan Fakta Material_31359096.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-08-08T10:35:59",
+        "Title": "Material Information or Facts Report The Increase of Issued and Paid Up Capital of PT Andahanesa Abadi"
+      },
+      {
+        "AnnouncementNo": "052/L-AKR-CS/2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/03d8493131_d4da67aecf.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230801_AKRA_Laporan Informasi dan Fakta Material_31356734.pdf",
+            "PDFFilename": "03d8493131_d4da67aecf.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/6c8919e1ec_9c837be174.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230801_AKRA_Laporan Informasi dan Fakta Material_31356734_lamp1.pdf",
+            "PDFFilename": "6c8919e1ec_9c837be174.pdf"
+          }
+        ],
+        "Code": "AKRA                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230801163813-052/L-AKR-CS/2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31356734-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31356734-0\",\"PDFFilename\":\"6c8919e1ec_9c837be174.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/6c8919e1ec_9c837be174.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230801_AKRA_Laporan Informasi dan Fakta Material_31356734_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31356734-0\",\"PDFFilename\":\"03d8493131_d4da67aecf.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/03d8493131_d4da67aecf.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230801_AKRA_Laporan Informasi dan Fakta Material_31356734.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-08-01T16:38:13",
+        "Title": "Material Information or Facts Report The Establishment of PT Anugerah Kreasi Pratama Indonesia"
+      },
+      {
+        "AnnouncementNo": "051/L-AKR-CS/2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/8fd73d3de4_22da792552.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230727_AKRA_Penyampaian Bukti Iklan_31354825.pdf",
+            "PDFFilename": "8fd73d3de4_22da792552.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/e0b4ed905f_5728e14919.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230727_AKRA_Penyampaian Bukti Iklan_31354825_lamp1.pdf",
+            "PDFFilename": "e0b4ed905f_5728e14919.pdf"
+          }
+        ],
+        "Code": "AKRA                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230727155211-051/L-AKR-CS/2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31354825-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31354825-0\",\"PDFFilename\":\"e0b4ed905f_5728e14919.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/e0b4ed905f_5728e14919.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230727_AKRA_Penyampaian Bukti Iklan_31354825_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31354825-0\",\"PDFFilename\":\"8fd73d3de4_22da792552.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/8fd73d3de4_22da792552.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230727_AKRA_Penyampaian Bukti Iklan_31354825.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-07-27T15:52:11",
+        "Title": "Advertisement Submission"
+      },
+      {
+        "AnnouncementNo": "050/L-AKR-CS/2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/c5bedf9cd6_a839831997.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230726_AKRA_Jadwal Aksi Korporasi (Khusus Penyampaian Dividen Interim)_31354600.pdf",
+            "PDFFilename": "c5bedf9cd6_a839831997.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/954f0c2f83_a3aad1f468.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230726_AKRA_Jadwal Aksi Korporasi (Khusus Penyampaian Dividen Interim)_31354600_lamp1.pdf",
+            "PDFFilename": "954f0c2f83_a3aad1f468.pdf"
+          }
+        ],
+        "Code": "AKRA                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230726183149-050/L-AKR-CS/2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31354600-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31354600-0\",\"PDFFilename\":\"954f0c2f83_a3aad1f468.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/954f0c2f83_a3aad1f468.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230726_AKRA_Jadwal Aksi Korporasi (Khusus Penyampaian Dividen Interim)_31354600_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31354600-0\",\"PDFFilename\":\"c5bedf9cd6_a839831997.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/c5bedf9cd6_a839831997.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230726_AKRA_Jadwal Aksi Korporasi (Khusus Penyampaian Dividen Interim)_31354600.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-07-26T18:31:49",
+        "Title": "Schedule of Corporate Action"
+      },
+      {
+        "AnnouncementNo": "049/L-AKR-CS/2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/f003cef777_00d7f39603.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230726_AKRA_Laporan Informasi dan Fakta Material_31354554.pdf",
+            "PDFFilename": "f003cef777_00d7f39603.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/dcf436ef0d_a35070fde5.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230726_AKRA_Laporan Informasi dan Fakta Material_31354554_lamp1.pdf",
+            "PDFFilename": "dcf436ef0d_a35070fde5.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/7b0b2047cf_58989dd1d0.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230726_AKRA_Laporan Informasi dan Fakta Material_31354554_lamp2.pdf",
+            "PDFFilename": "7b0b2047cf_58989dd1d0.pdf"
+          }
+        ],
+        "Code": "AKRA                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230726165702-049/L-AKR-CS/2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31354554-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31354554-0\",\"PDFFilename\":\"dcf436ef0d_a35070fde5.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/dcf436ef0d_a35070fde5.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230726_AKRA_Laporan Informasi dan Fakta Material_31354554_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31354554-0\",\"PDFFilename\":\"7b0b2047cf_58989dd1d0.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/7b0b2047cf_58989dd1d0.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230726_AKRA_Laporan Informasi dan Fakta Material_31354554_lamp2.pdf\"},{\"JMSXGroupID\":\"f-31354554-0\",\"PDFFilename\":\"f003cef777_00d7f39603.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/f003cef777_00d7f39603.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230726_AKRA_Laporan Informasi dan Fakta Material_31354554.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-07-26T16:57:02",
+        "Title": "Material Information or Facts Report Submission of The Consolidated Financial Statements June 30, 2023 PT AKR Corporindo Tbk and its Subsidiaries"
+      },
+      {
+        "AnnouncementNo": "048/L-AKR-CS/2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/51a7fca632_f198e2cdf6.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230714_AKRA_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31341893.pdf",
+            "PDFFilename": "51a7fca632_f198e2cdf6.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/9f465e9a62_abbf1bb114.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230714_AKRA_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31341893_lamp1.pdf",
+            "PDFFilename": "9f465e9a62_abbf1bb114.pdf"
+          }
+        ],
+        "Code": "AKRA                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230714171920-048/L-AKR-CS/2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31341893-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31341893-0\",\"PDFFilename\":\"9f465e9a62_abbf1bb114.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/9f465e9a62_abbf1bb114.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230714_AKRA_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31341893_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31341893-0\",\"PDFFilename\":\"51a7fca632_f198e2cdf6.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/51a7fca632_f198e2cdf6.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230714_AKRA_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31341893.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-07-14T17:19:20",
+        "Title": "Ownership Report or Any Changes in Ownership of Public Company Shares"
+      },
+      {
+        "AnnouncementNo": "046/L-AKR-CS/2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/ede980718c_e3b30cfa0c.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230710_AKRA_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31339669.pdf",
+            "PDFFilename": "ede980718c_e3b30cfa0c.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/903f2a352e_75ea69eb8f.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230710_AKRA_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31339669_lamp1.pdf",
+            "PDFFilename": "903f2a352e_75ea69eb8f.pdf"
+          }
+        ],
+        "Code": "AKRA                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230710171754-046/L-AKR-CS/2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31339669-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31339669-0\",\"PDFFilename\":\"903f2a352e_75ea69eb8f.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/903f2a352e_75ea69eb8f.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230710_AKRA_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31339669_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31339669-0\",\"PDFFilename\":\"ede980718c_e3b30cfa0c.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/ede980718c_e3b30cfa0c.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230710_AKRA_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31339669.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-07-10T17:17:54",
+        "Title": "Monthly Report of Securities Holders Registration"
+      },
+      {
+        "AnnouncementNo": "045/L-AKR-CS/2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/4d17b93c79_21a1c52355.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230707_AKRA_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31338953.pdf",
+            "PDFFilename": "4d17b93c79_21a1c52355.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/da6d0e6c7e_c8a8b78cfb.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230707_AKRA_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31338953_lamp1.pdf",
+            "PDFFilename": "da6d0e6c7e_c8a8b78cfb.pdf"
+          }
+        ],
+        "Code": "AKRA                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230707161624-045/L-AKR-CS/2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31338953-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31338953-0\",\"PDFFilename\":\"da6d0e6c7e_c8a8b78cfb.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/da6d0e6c7e_c8a8b78cfb.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230707_AKRA_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31338953_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31338953-0\",\"PDFFilename\":\"4d17b93c79_21a1c52355.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/4d17b93c79_21a1c52355.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230707_AKRA_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31338953.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-07-07T16:16:24",
+        "Title": "Ownership Report or Any Changes in Ownership of Public Company Shares"
+      }
+    ],
+    "PageCount": 1,
+    "PageNumber": 1,
+    "PageSize": 1000
+  },
+  "response_sha256": "036096de9fcab391f22aae84af84de56edca45a4a0179bf311d613952c88c8c1",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CELL_CLOSURE_CAPTURE_1.0",
+  "secondary_diagnostic_flags": "ARCHIVE_TRUNCATION;HISTORICAL_EXPORT_REQUIRED",
+  "security_id": "SEC-a58bd746e4ed653da4cbea07",
+  "source": "IDX",
+  "source_type": "TIER_1_EXCHANGE",
+  "structurally_unresolved": true,
+  "ticker": "AKRA",
+  "warm_http_status": null,
+  "year": 2023
+}

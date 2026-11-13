@@ -1,0 +1,80 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:45:09.068409+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-047",
+  "final_url": "https://www.bing.com/search?format=rss&q=site%3Asc.com.my+%22%22+OR+%223034%22+2026",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "site:sc.com.my \"\" OR \"3034\" 2026",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-047/REGULATOR_ARCHIVE.xml",
+  "response_bytes": 6371,
+  "response_sha256": "1e0f5c823e021542d5a8a03e5f62b9ddfad570f2d87361a27c55245089aceacb",
+  "result_count": 10,
+  "results": [
+    {
+      "description": "Windows \ucef4\ud4e8\ud130\uc5d0 Chrome\uc744 \ub2e4\uc6b4\ub85c\ub4dc\ud560 \ub54c \ubb38\uc81c\uac00 \uc788\ub294 \uacbd\uc6b0 \ub300\uccb4 \ub9c1\ud06c\ub97c \uc0ac\uc6a9\ud558\uc5ec \ub2e4\ub978 \ucef4\ud4e8\ud130\uc5d0 Chrome\uc744 \ub2e4\uc6b4\ub85c\ub4dc\ud558\uc138\uc694. \ucef4\ud4e8\ud130\uc5d0 \ub2e4\ub978 \ucef4\ud4e8\ud130\uc6a9 Chrome \uc124\uce58 \ud504\ub85c\uadf8\ub7a8 \uc744 \ub2e4\uc6b4\ub85c\ub4dc\ud569\ub2c8\ub2e4. \ud398\uc774\uc9c0 \ud558\ub2e8\uc758 'Chrome \uc81c\ud488\uad70'\uc5d0\uc11c \uae30\ud0c0 \ud50c\ub7ab\ud3fc \uc744 \uc120\ud0dd\ud569\ub2c8\ub2e4.",
+      "published_at": "CN, 23 thg 8 2026 14:02:00 GMT",
+      "title": "Chrome \ub2e4\uc6b4\ub85c\ub4dc \ubc0f \uc124\uce58 - \ucef4\ud4e8\ud130 - Google Chrome \uace0\uac1d\uc13c\ud130",
+      "url": "https://support.google.com/chrome/answer/95346?hl=ko-kr&co=GENIE.Platform%3DDesktop"
+    },
+    {
+      "description": "If you have issues when you download Chrome on your Windows computer, use the alternative link to download Chrome on a different computer. On your computer, download a Chrome installer for a different computer. At the bottom of the page, under 'Chrome family', select Other platforms. Select the OS of the device that you wish to install Chrome on.",
+      "published_at": "Th 6, 21 thg 8 2026 10:01:00 GMT",
+      "title": "Download and install Google Chrome",
+      "url": "https://support.google.com/chrome/answer/95346?hl=en-ID&co=GENIE.Platform%3DDesktop"
+    },
+    {
+      "description": "Turned off the assistive AI and it seems much better than Google engine! Staying on Google Chrome for now only for quick access to gmail and drive, but I did download Vivaldi and the side links on the left look like I may be able to add in Gmail and drive, so I may switch to that!",
+      "published_at": "Th 5, 27 thg 6 2024 13:29:00 GMT",
+      "title": "What is an anti-AI alternative to Google Chrome? - Reddit",
+      "url": "https://www.reddit.com/r/browsers/comments/1d2xonl/what_is_an_antiai_alternative_to_google_chrome/"
+    },
+    {
+      "description": "But I can't tell a real difference between chromium and chrome. I will personally never use Chrome again. I use chromium if I'm gonna use that browser. But, to truly answer your question, \"What should I prefer\". Well, that's on you. What do you prefer. Only you know. There is no right answer. But imo the browser rankings are Firefox > Chromium ...",
+      "published_at": "Th 7, 17 thg 8 2024 04:57:00 GMT",
+      "title": "Chrome Vs Chromium. What should i prefer/use? - Reddit",
+      "url": "https://www.reddit.com/r/linuxquestions/comments/bfftgp/chrome_vs_chromium_what_should_i_preferuse/"
+    },
+    {
+      "description": "On your computer, open Chrome. At the top, select More Passwords and autofill Google Password Manager. Alternatively, on the address bar, you can also enter: chrome://password-manager/settings On the left side menu, select Settings Change Google Password Manager PIN. Authenticate. Enter a new PIN. Select Confirm.",
+      "published_at": "CN, 23 thg 8 2026 04:43:00 GMT",
+      "title": "Manage your Google Password Manager PIN - Computer - Google Chrome Help",
+      "url": "https://support.google.com/chrome/answer/16608973?hl=en&co=GENIE.Platform%3DDesktop"
+    },
+    {
+      "description": "\u5982\u679c\u60a8\u5728 Windows \u8ba1\u7b97\u673a\u4e0a\u4e0b\u8f7d Chrome \u65f6\u9047\u5230\u95ee\u9898\uff0c\u8bf7\u4f7f\u7528\u5907\u7528\u94fe\u63a5\u5728\u5176\u4ed6\u8ba1\u7b97\u673a\u4e0a\u4e0b\u8f7d Chrome\u3002 \u5728\u60a8\u7684\u8ba1\u7b97\u673a\u4e0a\uff0c\u4e0b\u8f7d\u9002\u7528\u4e8e\u5176\u4ed6\u8ba1\u7b97\u673a\u7684 Chrome \u5b89\u88c5\u7a0b\u5e8f\u3002 \u5728\u9875\u9762\u5e95\u90e8\u7684\u201cChrome \u7cfb\u5217\u201d\u4e0b\uff0c\u9009\u62e9 \u5176\u4ed6\u5e73\u53f0\u3002 \u9009\u62e9\u60a8\u8981\u5c06 Chrome \u5b89\u88c5\u5230\u54ea\u4e2a\u8bbe\u5907\u64cd\u4f5c\u7cfb\u7edf\u4e0a\u3002 \u4e0b\u8f7d\u6587\u4ef6\u3002",
+      "published_at": "CN, 23 thg 8 2026 04:58:00 GMT",
+      "title": "\u4e0b\u8f7d\u548c\u5b89\u88c5 Google Chrome - \u8ba1\u7b97\u673a - Google Chrome\u5e2e\u52a9",
+      "url": "https://support.google.com/chrome/answer/95346?hl=zh-419&co=GENIE.Platform%3DDesktop"
+    },
+    {
+      "description": "\u0e28\u0e39\u0e19\u0e22\u0e4c\u0e0a\u0e48\u0e27\u0e22\u0e40\u0e2b\u0e25\u0e37\u0e2d\u0e2d\u0e22\u0e48\u0e32\u0e07\u0e40\u0e1b\u0e47\u0e19\u0e17\u0e32\u0e07\u0e01\u0e32\u0e23\u0e02\u0e2d\u0e07 Google Chrome \u0e17\u0e35\u0e48\u0e04\u0e38\u0e13\u0e2a\u0e32\u0e21\u0e32\u0e23\u0e16\u0e1e\u0e1a ...",
+      "published_at": "Th 2, 24 thg 8 2026 01:15:00 GMT",
+      "title": "Google Chrome \u0e04\u0e27\u0e32\u0e21\u0e0a\u0e48\u0e27\u0e22\u0e40\u0e2b\u0e25\u0e37\u0e2d",
+      "url": "https://support.google.com/chrome/?hl=th"
+    },
+    {
+      "description": "\u0395\u03c0\u03af\u03c3\u03b7\u03bc\u03bf \u039a\u03ad\u03bd\u03c4\u03c1\u03bf \u03b2\u03bf\u03ae\u03b8\u03b5\u03b9\u03b1\u03c2 \u03c4\u03bf\u03c5 Google Chrome, \u03cc\u03c0\u03bf\u03c5 \u03bc\u03c0\u03bf\u03c1\u03b5\u03af\u03c4\u03b5 \u03bd\u03b1 \u03b2\u03c1\u03b5\u03af\u03c4\u03b5 \u03c3\u03c5\u03bc\u03b2\u03bf\u03c5\u03bb\u03ad\u03c2 \u03ba\u03b1\u03b9 \u03bf\u03b4\u03b7\u03b3\u03bf\u03cd\u03c2 \u03c3\u03c7\u03b5\u03c4\u03b9\u03ba\u03ac \u03bc\u03b5 \u03c4\u03b7 \u03c7\u03c1\u03ae\u03c3\u03b7 \u03c4\u03bf\u03c5 \u03c0\u03c1\u03bf\u03ca\u03cc\u03bd\u03c4\u03bf\u03c2 \u03ba\u03b1\u03b9 \u03ac\u03bb\u03bb\u03b5\u03c2 \u03b1\u03c0\u03b1\u03bd\u03c4\u03ae\u03c3\u03b5\u03b9\u03c2 \u03c3\u03b5 \u03c3\u03c5\u03bd\u03ae\u03b8\u03b5\u03b9\u03c2 \u03b5\u03c1\u03c9\u03c4\u03ae\u03c3\u03b5\u03b9\u03c2.",
+      "published_at": "Th 7, 22 thg 8 2026 06:10:00 GMT",
+      "title": "\u0392\u03bf\u03ae\u03b8\u03b5\u03b9\u03b1 Google Chrome",
+      "url": "https://support.google.com/chrome/?hl=el"
+    },
+    {
+      "description": "Official Chrome Web Store Help Center where you can find tips and tutorials on using Chrome Web Store and other answers to frequently asked questions.",
+      "published_at": "Th 7, 22 thg 8 2026 07:01:00 GMT",
+      "title": "Chrome Web Store Help - Google Help",
+      "url": "https://support.google.com/chrome_webstore/?hl=en"
+    },
+    {
+      "description": "Google Chromes offisielle brukerst\u00f8tte, der du kan finne tips og veiledninger for hvordan du bruker produktet, og andre svar p\u00e5 vanlige sp\u00f8rsm\u00e5l.",
+      "published_at": "CN, 23 thg 8 2026 22:30:00 GMT",
+      "title": "Google Chrome Hjelp",
+      "url": "https://support.google.com/chrome/?hl=no"
+    }
+  ],
+  "route": "REGULATOR_ARCHIVE",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

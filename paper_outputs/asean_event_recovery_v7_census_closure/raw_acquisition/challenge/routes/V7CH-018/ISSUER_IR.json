@@ -1,0 +1,80 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:44:54.718206+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-018",
+  "final_url": "https://www.bing.com/search?format=rss&q=%22United+Tractors+Tbk.%22+%22UNTR%22+2026+investor+relations+announcement",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "\"United Tractors Tbk.\" \"UNTR\" 2026 investor relations announcement",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-018/ISSUER_IR.xml",
+  "response_bytes": 5262,
+  "response_sha256": "f4ed0e5c013430d2b2fc8e80a555e752e44bc94cf5bc0c8bc255725ef50d1249",
+  "result_count": 10,
+  "results": [
+    {
+      "description": "Indicates an external site that may or may not meet accessibility guidelines. Copyright \u00a9 2026 United Airlines, Inc. All rights reserved.",
+      "published_at": "Th 2, 24 thg 8 2026 04:49:00 GMT",
+      "title": "United Airlines - Airline Tickets, Travel Deals and Flights",
+      "url": "https://www.united.com/ual/en/us/"
+    },
+    {
+      "description": "Search for flights on United and more than 80 airlines. Find adult, senior, child and pet fares, and use money or miles to book. Apply promo codes and use certificates.",
+      "published_at": "Th 2, 24 thg 8 2026 04:42:00 GMT",
+      "title": "United Airlines Reservations - Book a Flight on More Than 80 Airlines",
+      "url": "https://www.united.com/en/us/book-flight/"
+    },
+    {
+      "description": "Offering up to 12 daily flights to 15 destinations in five countries from Guam, United Airlines flies more than one million customers and 7.9 million kilograms of cargo each year, including critical medical supplies.",
+      "published_at": "Th 2, 24 thg 8 2026 05:04:00 GMT",
+      "title": "Home | United Airlines Guam Hub",
+      "url": "https://guam.united.com/"
+    },
+    {
+      "description": "United Airlines ... United Airlines, Inc. is a major airline in the United States headquartered in Chicago, Illinois. It operates an extensive domestic and international route network across the United States and to destinations on six continents.",
+      "published_at": "CN, 23 thg 8 2026 13:12:00 GMT",
+      "title": "United Airlines - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/United_Airlines"
+    },
+    {
+      "description": "The Official Manchester United Website offers latest news, videos and fixtures information for our Men's, Women's and Academy teams",
+      "published_at": "Th 2, 24 thg 8 2026 04:57:00 GMT",
+      "title": "Official Manchester United Website | ManUtd.com | Manchester United",
+      "url": "https://www.manutd.com/"
+    },
+    {
+      "description": "Find and compare United Airlines flights & tickets for all destinations, read 10,000 reviews, see United Airlines fees, cancellation policy and flight information | KAYAK",
+      "published_at": "Th 2, 24 thg 8 2026 04:28:00 GMT",
+      "title": "United Airlines (UA) - Flights, Airline Tickets & Reviews",
+      "url": "https://www.kayak.com/United-Airlines.UA.airline.html"
+    },
+    {
+      "description": "Check in for your United or United Express-operated flight, depending on where you are in your travel experience.",
+      "published_at": "Th 2, 24 thg 8 2026 04:49:00 GMT",
+      "title": "United Airlines - Flight Check In",
+      "url": "https://www.united.com/en/us/checkin"
+    },
+    {
+      "description": "Check the status of your United Airlines flight by searching by route or flight number. Stay up to date with our flight status tools.",
+      "published_at": "Th 2, 24 thg 8 2026 04:57:00 GMT",
+      "title": "Check Your United Flight Status - Search by Route or Flight Number",
+      "url": "https://www.united.com/en/us/flightstatus"
+    },
+    {
+      "description": "Book United Airlines cheap flights to 300+ destinations worldwide on our official site. Find our most popular flight deals and earn MileagePlus\u00ae miles.",
+      "published_at": "Th 2, 24 thg 8 2026 04:14:00 GMT",
+      "title": "United Cheap Flights to 300+ Destinations Worldwide",
+      "url": "https://www.united.com/en/us/deals/flights"
+    },
+    {
+      "description": "Welcome to CoBrowse united.com! During a phone conversation with an agent, we may be able to better assist you with CoBrowse, a customer support solution. CoBrowse will allow the agent to see what you see and answer your questions. They will only be able to see united.com - nothing else.",
+      "published_at": "CN, 23 thg 8 2026 20:21:00 GMT",
+      "title": "Sign in to Your United MileagePlus Account - United Airlines",
+      "url": "https://www.united.com/en/us/united-mileageplus-signin"
+    }
+  ],
+  "route": "ISSUER_IR",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

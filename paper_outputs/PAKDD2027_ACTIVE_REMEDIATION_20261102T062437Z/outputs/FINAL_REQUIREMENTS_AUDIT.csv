@@ -1,0 +1,18 @@
+﻿requirement,pass_check,evidence,remaining_boundary
+All named deliverables,True,E4_CORRECTED_EVENT_REGISTRY.csv;E4_CORRECTED_CANONICAL_GROUPS.csv;E4_CORRECTED_EVENT_TIMELINE.csv;E4_CORRECTED_PRICE_AND_REFERENCE_FLAGS.parquet;E4_CORRECTED_OUTCOME_COHORT.parquet;E4_EVENT_LEVEL_OUTCOMES.csv;RECOVERED_DOCUMENT_REVIEW.csv;SOURCE_SUPPORTED_CORRECTIONS.csv;SOURCE_MISSING_RESIDUAL.csv;ONTOLOGY_IMPLEMENTATION_CHANGELOG.md;EVENT_CLASSIFICATION_RECONCILIATION.csv;CANONICALIZATION_REPAIR_REPORT.md;BASELINE_VS_E4_RESULTS.csv;E4_QC_DETECTION_RESULTS.csv;E4_QC_ABLATION_RESULTS.csv;E4_FALSE_EXCLUSION_ESTIMATES.csv;E4_SURVIVAL_IDENTIFIABILITY.csv;E4_EVENT_LEVEL_IMPACT_ATTRIBUTION.csv;E4_FINAL_SCIENTIFIC_RESULTS.md;PAKDD_APPLIED_FINAL_EMPIRICAL_READINESS.md;README_REPRODUCE.md;ENVIRONMENT_MANIFEST.json,
+Protected original bytes,True,evidence/FINAL_PRESERVATION_VERIFICATION.json; evidence/FROZEN_ORIGINAL_RELEASE_MANIFEST_CHECK.json,Historical seven pre-existing manifest mismatches remain separately disclosed.
+All 86 recovered originals processed,True,RECOVERED_DOCUMENT_REVIEW.csv; evidence/DOCUMENT_MANIFEST.csv,
+Scanned-page review,True,Recorded visual facts with page references; 19 preserved contact sheets,Long source appendices were inspected only where relevant; no fabricated OCR.
+Captured source identity and mapping,True,evidence/ACTIVE_DOCUMENT_MANIFEST.csv; RECOVERED_DOCUMENT_REVIEW.csv,Context and distributor copies do not certify exact packet-original bytes.
+All 66 missing-source cases worked,True,SOURCE_MISSING_RESIDUAL.csv; evidence/acquisition/REQUESTS.jsonl; evidence/ISSUER_ROUTE_INSPECTION.csv; evidence/ADDITIONAL_ROUTE_LIMITATIONS.json,"Finite public routes recorded; inaccessible originals remain unavailable, not fabricated."
+Five axes and registry schema,True,E4_CORRECTED_EVENT_REGISTRY.csv,Source-known event validity and observed price eligibility remain distinct.
+Required case remediation and chronology,True,outputs/E4_REQUIRED_CASE_REMEDIATION.csv; outputs/E4_LEGAL_PROCESS_CHRONOLOGY_TRACE.csv,Unrecovered PKPU orders and case years remain unverified.
+Canonicalization and blank-ID repair,True,tests/test_e4.py; evidence/Q5_RECIPROCAL_LINK_CHECK.csv; outputs/E4_HISTORICAL_BLANK_ID_REPAIR.csv,Partial Q5 links are not complete canonicalization ground truth.
+Probability/nonprobability separation,True,outputs/E4_PROBABILITY_SAMPLE_REASSESSMENT_176.csv; outputs/E4_NONPROBABILITY_TRACING_REVIEW.csv,Event-cluster inclusion probabilities remain unknown; no event-population HT total.
+Locked additional independent draw,True,evidence/FRESH_SAMPLE_FRAME_V1.csv; evidence/FRESH_SAMPLE_DRAW_V1.csv,Independent random sampling is executed; independent reference judgments are unavailable.
+No unsupported survival points,True,E4_SURVIVAL_IDENTIFIABILITY.csv; tests/test_e4.py,Conditional censoring assumptions remain scientific limits beyond computational identifiability.
+Actual scenarios and ablations,True,BASELINE_VS_E4_RESULTS.csv; E4_QC_ABLATION_RESULTS.csv,Five explicit sensitivity configurations are not global bounds over every unknown registry.
+Historical results reconciled,True,outputs/HISTORICAL_BASELINE_CONSISTENCY.csv; tolerance 1e-12,
+Executed tests,True,logs/TEST_EXECUTION_RECEIPT.json; intact isolated legacy suites,
+Deterministic independent rerun,True,outputs/REPRODUCIBILITY_REPEAT_CHECK.json; outputs/REPRODUCIBILITY_REPEAT_ARTIFACTS.csv; current bytes match repeated artifacts,
+No fabricated human adjudication,True,Preserved original label.xlsx; copied genuine reviewer cells,Gate H is NOT_AVAILABLE and does not block E4 completion.

@@ -1,0 +1,24 @@
+{
+  "A_reproduce_check": 31,
+  "B_repeat_final": 34,
+  "C_figure_manifest_paths": 24,
+  "A_and_B": 6,
+  "A_and_C": 0,
+  "B_and_C": 0,
+  "all_three": 0,
+  "union": 83,
+  "A_not_B": 25,
+  "B_not_A": 28,
+  "C_rows_in_manifest": 18,
+  "figure_formats": null,
+  "canonical_107": {
+    "original_registry_member_true": 107,
+    "distinct_securities": 40,
+    "self_canonical_within_107": 35,
+    "distinct_canonical_event_id_within_107": 37,
+    "b0_events": 57,
+    "b0_events_inside_the_107": 57,
+    "registry_distinct_canonical_event_id_all359": 204,
+    "registry_self_canonical_all359": 203
+  }
+}

@@ -1,0 +1,258 @@
+[
+  {
+    "junit_created": true,
+    "return_code": 0,
+    "status": "PASS",
+    "stderr_tail": "C:\\Users\\luong\\.venv\\Lib\\site-packages\\requests\\__init__.py:92: RequestsDependencyWarning: Unable to find acceptable character detection dependency (chardet or charset_normalizer).\n  warnings.warn(\n",
+    "stdout_tail": "============================= test session starts =============================\nplatform win32 -- Python 3.13.5, pytest-9.0.3, pluggy-1.6.0\nrootdir: K:\\VSEF NEW PAPER\nconfigfile: pytest.ini\nplugins: anyio-4.13.0, langsmith-0.7.32\ncollected 18 items\n\ntests\\event_recovery\\event_registry_v3\\test_event_registry_v3.py ....... [ 38%]\n...........                                                              [100%]\n\n-- generated xml file: K:\\VSEF NEW PAPER\\pytest_v9_a1_full_08fo2kyk\\001.xml ---\n============================= 18 passed in 0.35s ==============================\n",
+    "test_file": "tests/event_recovery/event_registry_v3/test_event_registry_v3.py"
+  },
+  {
+    "junit_created": true,
+    "return_code": 0,
+    "status": "PASS",
+    "stderr_tail": "C:\\Users\\luong\\.venv\\Lib\\site-packages\\requests\\__init__.py:92: RequestsDependencyWarning: Unable to find acceptable character detection dependency (chardet or charset_normalizer).\n  warnings.warn(\n",
+    "stdout_tail": "============================= test session starts =============================\nplatform win32 -- Python 3.13.5, pytest-9.0.3, pluggy-1.6.0\nrootdir: K:\\VSEF NEW PAPER\nconfigfile: pytest.ini\nplugins: anyio-4.13.0, langsmith-0.7.32\ncollected 8 items\n\ntests\\event_recovery\\news_v1\\test_news_ingestion_v1.py ........          [100%]\n\n-- generated xml file: K:\\VSEF NEW PAPER\\pytest_v9_a1_full_08fo2kyk\\002.xml ---\n============================== 8 passed in 8.00s ==============================\n",
+    "test_file": "tests/event_recovery/news_v1/test_news_ingestion_v1.py"
+  },
+  {
+    "junit_created": true,
+    "return_code": 0,
+    "status": "PASS",
+    "stderr_tail": "C:\\Users\\luong\\.venv\\Lib\\site-packages\\requests\\__init__.py:92: RequestsDependencyWarning: Unable to find acceptable character detection dependency (chardet or charset_normalizer).\n  warnings.warn(\n",
+    "stdout_tail": "============================= test session starts =============================\nplatform win32 -- Python 3.13.5, pytest-9.0.3, pluggy-1.6.0\nrootdir: K:\\VSEF NEW PAPER\nconfigfile: pytest.ini\nplugins: anyio-4.13.0, langsmith-0.7.32\ncollected 11 items\n\ntests\\event_recovery\\news_v1_1\\test_provider_recovery.py ...........     [100%]\n\n-- generated xml file: K:\\VSEF NEW PAPER\\pytest_v9_a1_full_08fo2kyk\\003.xml ---\n============================= 11 passed in 10.71s =============================\n",
+    "test_file": "tests/event_recovery/news_v1_1/test_provider_recovery.py"
+  },
+  {
+    "junit_created": true,
+    "return_code": 0,
+    "status": "PASS",
+    "stderr_tail": "C:\\Users\\luong\\.venv\\Lib\\site-packages\\requests\\__init__.py:92: RequestsDependencyWarning: Unable to find acceptable character detection dependency (chardet or charset_normalizer).\n  warnings.warn(\n",
+    "stdout_tail": "============================= test session starts =============================\nplatform win32 -- Python 3.13.5, pytest-9.0.3, pluggy-1.6.0\nrootdir: K:\\VSEF NEW PAPER\nconfigfile: pytest.ini\nplugins: anyio-4.13.0, langsmith-0.7.32\ncollected 12 items\n\ntests\\event_recovery\\news_v1_2\\test_historical_coverage_2021.py ........ [ 66%]\n....                                                                     [100%]\n\n-- generated xml file: K:\\VSEF NEW PAPER\\pytest_v9_a1_full_08fo2kyk\\004.xml ---\n============================= 12 passed in 1.11s ==============================\n",
+    "test_file": "tests/event_recovery/news_v1_2/test_historical_coverage_2021.py"
+  },
+  {
+    "junit_created": true,
+    "return_code": 0,
+    "status": "PASS",
+    "stderr_tail": "C:\\Users\\luong\\.venv\\Lib\\site-packages\\requests\\__init__.py:92: RequestsDependencyWarning: Unable to find acceptable character detection dependency (chardet or charset_normalizer).\n  warnings.warn(\n",
+    "stdout_tail": "============================= test session starts =============================\nplatform win32 -- Python 3.13.5, pytest-9.0.3, pluggy-1.6.0\nrootdir: K:\\VSEF NEW PAPER\nconfigfile: pytest.ini\nplugins: anyio-4.13.0, langsmith-0.7.32\ncollected 15 items\n\ntests\\event_recovery\\news_v1_3\\test_common_discovery_2021.py ........... [ 73%]\n....                                                                     [100%]\n\n-- generated xml file: K:\\VSEF NEW PAPER\\pytest_v9_a1_full_08fo2kyk\\005.xml ---\n============================= 15 passed in 21.75s =============================\n",
+    "test_file": "tests/event_recovery/news_v1_3/test_common_discovery_2021.py"
+  },
+  {
+    "junit_created": true,
+    "return_code": 0,
+    "status": "PASS",
+    "stderr_tail": "C:\\Users\\luong\\.venv\\Lib\\site-packages\\requests\\__init__.py:92: RequestsDependencyWarning: Unable to find acceptable character detection dependency (chardet or charset_normalizer).\n  warnings.warn(\n",
+    "stdout_tail": "============================= test session starts =============================\nplatform win32 -- Python 3.13.5, pytest-9.0.3, pluggy-1.6.0\nrootdir: K:\\VSEF NEW PAPER\nconfigfile: pytest.ini\nplugins: anyio-4.13.0, langsmith-0.7.32\ncollected 10 items\n\ntests\\event_recovery\\news_v1_4\\test_targeted_gkg_recovery.py ..........  [100%]\n\n-- generated xml file: K:\\VSEF NEW PAPER\\pytest_v9_a1_full_08fo2kyk\\006.xml ---\n============================= 10 passed in 0.48s ==============================\n",
+    "test_file": "tests/event_recovery/news_v1_4/test_targeted_gkg_recovery.py"
+  },
+  {
+    "junit_created": true,
+    "return_code": 0,
+    "status": "PASS",
+    "stderr_tail": "C:\\Users\\luong\\.venv\\Lib\\site-packages\\requests\\__init__.py:92: RequestsDependencyWarning: Unable to find acceptable character detection dependency (chardet or charset_normalizer).\n  warnings.warn(\n",
+    "stdout_tail": "============================= test session starts =============================\nplatform win32 -- Python 3.13.5, pytest-9.0.3, pluggy-1.6.0\nrootdir: K:\\VSEF NEW PAPER\nconfigfile: pytest.ini\nplugins: anyio-4.13.0, langsmith-0.7.32\ncollected 15 items\n\ntests\\event_recovery\\news_v1_5\\test_market_specific_2021.py ............ [ 80%]\n...                                                                      [100%]\n\n-- generated xml file: K:\\VSEF NEW PAPER\\pytest_v9_a1_full_08fo2kyk\\007.xml ---\n============================= 15 passed in 0.41s ==============================\n",
+    "test_file": "tests/event_recovery/news_v1_5/test_market_specific_2021.py"
+  },
+  {
+    "junit_created": true,
+    "return_code": 0,
+    "status": "PASS",
+    "stderr_tail": "C:\\Users\\luong\\.venv\\Lib\\site-packages\\requests\\__init__.py:92: RequestsDependencyWarning: Unable to find acceptable character detection dependency (chardet or charset_normalizer).\n  warnings.warn(\n",
+    "stdout_tail": "============================= test session starts =============================\nplatform win32 -- Python 3.13.5, pytest-9.0.3, pluggy-1.6.0\nrootdir: K:\\VSEF NEW PAPER\nconfigfile: pytest.ini\nplugins: anyio-4.13.0, langsmith-0.7.32\ncollected 24 items\n\ntests\\event_recovery\\news_v1_6\\test_public_archive_recovery_2021.py .... [ 16%]\n....................                                                     [100%]\n\n-- generated xml file: K:\\VSEF NEW PAPER\\pytest_v9_a1_full_08fo2kyk\\008.xml ---\n============================= 24 passed in 0.48s ==============================\n",
+    "test_file": "tests/event_recovery/news_v1_6/test_public_archive_recovery_2021.py"
+  },
+  {
+    "junit_created": true,
+    "return_code": 0,
+    "status": "PASS",
+    "stderr_tail": "C:\\Users\\luong\\.venv\\Lib\\site-packages\\requests\\__init__.py:92: RequestsDependencyWarning: Unable to find acceptable character detection dependency (chardet or charset_normalizer).\n  warnings.warn(\n",
+    "stdout_tail": "============================= test session starts =============================\nplatform win32 -- Python 3.13.5, pytest-9.0.3, pluggy-1.6.0\nrootdir: K:\\VSEF NEW PAPER\nconfigfile: pytest.ini\nplugins: anyio-4.13.0, langsmith-0.7.32\ncollected 22 items\n\ntests\\event_recovery\\recovery_v2\\test_recovery_v2.py ................... [ 86%]\n...                                                                      [100%]\n\n-- generated xml file: K:\\VSEF NEW PAPER\\pytest_v9_a1_full_08fo2kyk\\009.xml ---\n============================= 22 passed in 1.42s ==============================\n",
+    "test_file": "tests/event_recovery/recovery_v2/test_recovery_v2.py"
+  },
+  {
+    "junit_created": true,
+    "return_code": 0,
+    "status": "PASS",
+    "stderr_tail": "C:\\Users\\luong\\.venv\\Lib\\site-packages\\requests\\__init__.py:92: RequestsDependencyWarning: Unable to find acceptable character detection dependency (chardet or charset_normalizer).\n  warnings.warn(\n",
+    "stdout_tail": "============================= test session starts =============================\nplatform win32 -- Python 3.13.5, pytest-9.0.3, pluggy-1.6.0\nrootdir: K:\\VSEF NEW PAPER\nconfigfile: pytest.ini\nplugins: anyio-4.13.0, langsmith-0.7.32\ncollected 30 items\n\ntests\\event_recovery\\recovery_v4\\test_recovery_v4.py ................... [ 63%]\n...........                                                              [100%]\n\n-- generated xml file: K:\\VSEF NEW PAPER\\pytest_v9_a1_full_08fo2kyk\\010.xml ---\n============================= 30 passed in 0.94s ==============================\n",
+    "test_file": "tests/event_recovery/recovery_v4/test_recovery_v4.py"
+  },
+  {
+    "junit_created": true,
+    "return_code": 0,
+    "status": "PASS",
+    "stderr_tail": "C:\\Users\\luong\\.venv\\Lib\\site-packages\\requests\\__init__.py:92: RequestsDependencyWarning: Unable to find acceptable character detection dependency (chardet or charset_normalizer).\n  warnings.warn(\n",
+    "stdout_tail": "============================= test session starts =============================\nplatform win32 -- Python 3.13.5, pytest-9.0.3, pluggy-1.6.0\nrootdir: K:\\VSEF NEW PAPER\nconfigfile: pytest.ini\nplugins: anyio-4.13.0, langsmith-0.7.32\ncollected 22 items\n\ntests\\event_recovery\\recovery_v5\\test_recovery_v5.py ................... [ 86%]\n...                                                                      [100%]\n\n-- generated xml file: K:\\VSEF NEW PAPER\\pytest_v9_a1_full_08fo2kyk\\011.xml ---\n============================= 22 passed in 0.34s ==============================\n",
+    "test_file": "tests/event_recovery/recovery_v5/test_recovery_v5.py"
+  },
+  {
+    "junit_created": true,
+    "return_code": 0,
+    "status": "PASS",
+    "stderr_tail": "C:\\Users\\luong\\.venv\\Lib\\site-packages\\requests\\__init__.py:92: RequestsDependencyWarning: Unable to find acceptable character detection dependency (chardet or charset_normalizer).\n  warnings.warn(\n",
+    "stdout_tail": "============================= test session starts =============================\nplatform win32 -- Python 3.13.5, pytest-9.0.3, pluggy-1.6.0\nrootdir: K:\\VSEF NEW PAPER\nconfigfile: pytest.ini\nplugins: anyio-4.13.0, langsmith-0.7.32\ncollected 8 items\n\ntests\\event_recovery\\test_event_census_v0.py ........                    [100%]\n\n-- generated xml file: K:\\VSEF NEW PAPER\\pytest_v9_a1_full_08fo2kyk\\012.xml ---\n============================== 8 passed in 0.70s ==============================\n",
+    "test_file": "tests/event_recovery/test_event_census_v0.py"
+  },
+  {
+    "junit_created": true,
+    "return_code": 0,
+    "status": "PASS",
+    "stderr_tail": "C:\\Users\\luong\\.venv\\Lib\\site-packages\\requests\\__init__.py:92: RequestsDependencyWarning: Unable to find acceptable character detection dependency (chardet or charset_normalizer).\n  warnings.warn(\n",
+    "stdout_tail": "============================= test session starts =============================\nplatform win32 -- Python 3.13.5, pytest-9.0.3, pluggy-1.6.0\nrootdir: K:\\VSEF NEW PAPER\nconfigfile: pytest.ini\nplugins: anyio-4.13.0, langsmith-0.7.32\ncollected 32 items\n\ntests\\event_recovery\\test_recovery_v6.py ............................... [ 96%]\n.                                                                        [100%]\n\n-- generated xml file: K:\\VSEF NEW PAPER\\pytest_v9_a1_full_08fo2kyk\\013.xml ---\n============================= 32 passed in 1.00s ==============================\n",
+    "test_file": "tests/event_recovery/test_recovery_v6.py"
+  },
+  {
+    "junit_created": true,
+    "return_code": 0,
+    "status": "PASS",
+    "stderr_tail": "C:\\Users\\luong\\.venv\\Lib\\site-packages\\requests\\__init__.py:92: RequestsDependencyWarning: Unable to find acceptable character detection dependency (chardet or charset_normalizer).\n  warnings.warn(\n",
+    "stdout_tail": "============================= test session starts =============================\nplatform win32 -- Python 3.13.5, pytest-9.0.3, pluggy-1.6.0\nrootdir: K:\\VSEF NEW PAPER\nconfigfile: pytest.ini\nplugins: anyio-4.13.0, langsmith-0.7.32\ncollected 15 items\n\ntests\\event_recovery\\test_recovery_v7.py ...............                 [100%]\n\n-- generated xml file: K:\\VSEF NEW PAPER\\pytest_v9_a1_full_08fo2kyk\\014.xml ---\n============================= 15 passed in 0.42s ==============================\n",
+    "test_file": "tests/event_recovery/test_recovery_v7.py"
+  },
+  {
+    "junit_created": true,
+    "return_code": 0,
+    "status": "PASS",
+    "stderr_tail": "C:\\Users\\luong\\.venv\\Lib\\site-packages\\requests\\__init__.py:92: RequestsDependencyWarning: Unable to find acceptable character detection dependency (chardet or charset_normalizer).\n  warnings.warn(\n",
+    "stdout_tail": "============================= test session starts =============================\nplatform win32 -- Python 3.13.5, pytest-9.0.3, pluggy-1.6.0\nrootdir: K:\\VSEF NEW PAPER\nconfigfile: pytest.ini\nplugins: anyio-4.13.0, langsmith-0.7.32\ncollected 36 items\n\ntests\\event_recovery\\test_recovery_v8.py ............................... [ 86%]\n.....                                                                    [100%]\n\n-- generated xml file: K:\\VSEF NEW PAPER\\pytest_v9_a1_full_08fo2kyk\\015.xml ---\n======================= 36 passed in 179.28s (0:02:59) ========================\n",
+    "test_file": "tests/event_recovery/test_recovery_v8.py"
+  },
+  {
+    "junit_created": true,
+    "return_code": 0,
+    "status": "PASS",
+    "stderr_tail": "C:\\Users\\luong\\.venv\\Lib\\site-packages\\requests\\__init__.py:92: RequestsDependencyWarning: Unable to find acceptable character detection dependency (chardet or charset_normalizer).\n  warnings.warn(\n",
+    "stdout_tail": "============================= test session starts =============================\nplatform win32 -- Python 3.13.5, pytest-9.0.3, pluggy-1.6.0\nrootdir: K:\\VSEF NEW PAPER\nconfigfile: pytest.ini\nplugins: anyio-4.13.0, langsmith-0.7.32\ncollected 35 items\n\ntests\\event_recovery\\test_recovery_v9.py ............................... [ 88%]\n....                                                                     [100%]\n\n-- generated xml file: K:\\VSEF NEW PAPER\\pytest_v9_a1_full_08fo2kyk\\016.xml ---\n============================= 35 passed in 7.45s ==============================\n",
+    "test_file": "tests/event_recovery/test_recovery_v9.py"
+  },
+  {
+    "junit_created": true,
+    "return_code": 0,
+    "status": "PASS",
+    "stderr_tail": "C:\\Users\\luong\\.venv\\Lib\\site-packages\\requests\\__init__.py:92: RequestsDependencyWarning: Unable to find acceptable character detection dependency (chardet or charset_normalizer).\n  warnings.warn(\n",
+    "stdout_tail": "============================= test session starts =============================\nplatform win32 -- Python 3.13.5, pytest-9.0.3, pluggy-1.6.0\nrootdir: K:\\VSEF NEW PAPER\nconfigfile: pytest.ini\nplugins: anyio-4.13.0, langsmith-0.7.32\ncollected 7 items\n\ntests\\event_recovery\\test_recovery_v9_a1.py .......                      [100%]\n\n-- generated xml file: K:\\VSEF NEW PAPER\\pytest_v9_a1_full_08fo2kyk\\017.xml ---\n============================== 7 passed in 0.50s ==============================\n",
+    "test_file": "tests/event_recovery/test_recovery_v9_a1.py"
+  },
+  {
+    "junit_created": true,
+    "return_code": 0,
+    "status": "PASS",
+    "stderr_tail": "C:\\Users\\luong\\.venv\\Lib\\site-packages\\requests\\__init__.py:92: RequestsDependencyWarning: Unable to find acceptable character detection dependency (chardet or charset_normalizer).\n  warnings.warn(\n",
+    "stdout_tail": "============================= test session starts =============================\nplatform win32 -- Python 3.13.5, pytest-9.0.3, pluggy-1.6.0\nrootdir: K:\\VSEF NEW PAPER\nconfigfile: pytest.ini\nplugins: anyio-4.13.0, langsmith-0.7.32\ncollected 13 items\n\ntests\\information_safe_cross_market\\test_alignment.py .............      [100%]\n\n-- generated xml file: K:\\VSEF NEW PAPER\\pytest_v9_a1_full_08fo2kyk\\018.xml ---\n============================= 13 passed in 6.65s ==============================\n",
+    "test_file": "tests/information_safe_cross_market/test_alignment.py"
+  },
+  {
+    "junit_created": true,
+    "return_code": 0,
+    "status": "PASS",
+    "stderr_tail": "C:\\Users\\luong\\.venv\\Lib\\site-packages\\requests\\__init__.py:92: RequestsDependencyWarning: Unable to find acceptable character detection dependency (chardet or charset_normalizer).\n  warnings.warn(\n",
+    "stdout_tail": "============================= test session starts =============================\nplatform win32 -- Python 3.13.5, pytest-9.0.3, pluggy-1.6.0\nrootdir: K:\\VSEF NEW PAPER\nconfigfile: pytest.ini\nplugins: anyio-4.13.0, langsmith-0.7.32\ncollected 9 items\n\ntests\\model_decay\\test_model_decay_pipeline.py .........                 [100%]\n\n-- generated xml file: K:\\VSEF NEW PAPER\\pytest_v9_a1_full_08fo2kyk\\019.xml ---\n============================= 9 passed in 22.27s ==============================\n",
+    "test_file": "tests/model_decay/test_model_decay_pipeline.py"
+  },
+  {
+    "junit_created": true,
+    "return_code": 0,
+    "status": "PASS",
+    "stderr_tail": "C:\\Users\\luong\\.venv\\Lib\\site-packages\\requests\\__init__.py:92: RequestsDependencyWarning: Unable to find acceptable character detection dependency (chardet or charset_normalizer).\n  warnings.warn(\n",
+    "stdout_tail": "============================= test session starts =============================\nplatform win32 -- Python 3.13.5, pytest-9.0.3, pluggy-1.6.0\nrootdir: K:\\VSEF NEW PAPER\nconfigfile: pytest.ini\nplugins: anyio-4.13.0, langsmith-0.7.32\ncollected 3 items\n\ntests\\model_decay\\test_sequential_retraining_v2.py ...                   [100%]\n\n-- generated xml file: K:\\VSEF NEW PAPER\\pytest_v9_a1_full_08fo2kyk\\020.xml ---\n============================== 3 passed in 2.62s ==============================\n",
+    "test_file": "tests/model_decay/test_sequential_retraining_v2.py"
+  },
+  {
+    "junit_created": true,
+    "return_code": 0,
+    "status": "PASS",
+    "stderr_tail": "C:\\Users\\luong\\.venv\\Lib\\site-packages\\requests\\__init__.py:92: RequestsDependencyWarning: Unable to find acceptable character detection dependency (chardet or charset_normalizer).\n  warnings.warn(\n",
+    "stdout_tail": "============================= test session starts =============================\nplatform win32 -- Python 3.13.5, pytest-9.0.3, pluggy-1.6.0\nrootdir: K:\\VSEF NEW PAPER\nconfigfile: pytest.ini\nplugins: anyio-4.13.0, langsmith-0.7.32\ncollected 17 items\n\ntests\\point_in_time\\test_pit_data_expansion_v5.py .................      [100%]\n\n-- generated xml file: K:\\VSEF NEW PAPER\\pytest_v9_a1_full_08fo2kyk\\021.xml ---\n======================== 17 passed in 63.04s (0:01:03) ========================\n",
+    "test_file": "tests/point_in_time/test_pit_data_expansion_v5.py"
+  },
+  {
+    "junit_created": true,
+    "return_code": 0,
+    "status": "PASS",
+    "stderr_tail": "C:\\Users\\luong\\.venv\\Lib\\site-packages\\requests\\__init__.py:92: RequestsDependencyWarning: Unable to find acceptable character detection dependency (chardet or charset_normalizer).\n  warnings.warn(\n",
+    "stdout_tail": "============================= test session starts =============================\nplatform win32 -- Python 3.13.5, pytest-9.0.3, pluggy-1.6.0\nrootdir: K:\\VSEF NEW PAPER\nconfigfile: pytest.ini\nplugins: anyio-4.13.0, langsmith-0.7.32\ncollected 13 items\n\ntests\\point_in_time\\test_pit_multimarket_forecasting_v6.py ............. [100%]\n\n-- generated xml file: K:\\VSEF NEW PAPER\\pytest_v9_a1_full_08fo2kyk\\022.xml ---\n============================= 13 passed in 4.20s ==============================\n",
+    "test_file": "tests/point_in_time/test_pit_multimarket_forecasting_v6.py"
+  },
+  {
+    "junit_created": true,
+    "return_code": 0,
+    "status": "PASS",
+    "stderr_tail": "C:\\Users\\luong\\.venv\\Lib\\site-packages\\requests\\__init__.py:92: RequestsDependencyWarning: Unable to find acceptable character detection dependency (chardet or charset_normalizer).\n  warnings.warn(\n",
+    "stdout_tail": "============================= test session starts =============================\nplatform win32 -- Python 3.13.5, pytest-9.0.3, pluggy-1.6.0\nrootdir: K:\\VSEF NEW PAPER\nconfigfile: pytest.ini\nplugins: anyio-4.13.0, langsmith-0.7.32\ncollected 17 items\n\ntests\\point_in_time\\test_pit_multimarket_forecasting_v7.py ............. [ 76%]\n....                                                                     [100%]\n\n-- generated xml file: K:\\VSEF NEW PAPER\\pytest_v9_a1_full_08fo2kyk\\023.xml ---\n============================= 17 passed in 23.11s =============================\n",
+    "test_file": "tests/point_in_time/test_pit_multimarket_forecasting_v7.py"
+  },
+  {
+    "junit_created": true,
+    "return_code": 0,
+    "status": "PASS",
+    "stderr_tail": "C:\\Users\\luong\\.venv\\Lib\\site-packages\\requests\\__init__.py:92: RequestsDependencyWarning: Unable to find acceptable character detection dependency (chardet or charset_normalizer).\n  warnings.warn(\n",
+    "stdout_tail": "============================= test session starts =============================\nplatform win32 -- Python 3.13.5, pytest-9.0.3, pluggy-1.6.0\nrootdir: K:\\VSEF NEW PAPER\nconfigfile: pytest.ini\nplugins: anyio-4.13.0, langsmith-0.7.32\ncollected 19 items\n\ntests\\point_in_time\\test_pit_multimarket_forecasting_v8.py ............. [ 68%]\n......                                                                   [100%]\n\n-- generated xml file: K:\\VSEF NEW PAPER\\pytest_v9_a1_full_08fo2kyk\\024.xml ---\n============================= 19 passed in 14.24s =============================\n",
+    "test_file": "tests/point_in_time/test_pit_multimarket_forecasting_v8.py"
+  },
+  {
+    "junit_created": true,
+    "return_code": 0,
+    "status": "PASS",
+    "stderr_tail": "C:\\Users\\luong\\.venv\\Lib\\site-packages\\requests\\__init__.py:92: RequestsDependencyWarning: Unable to find acceptable character detection dependency (chardet or charset_normalizer).\n  warnings.warn(\n",
+    "stdout_tail": "============================= test session starts =============================\nplatform win32 -- Python 3.13.5, pytest-9.0.3, pluggy-1.6.0\nrootdir: K:\\VSEF NEW PAPER\nconfigfile: pytest.ini\nplugins: anyio-4.13.0, langsmith-0.7.32\ncollected 9 items\n\ntests\\point_in_time\\test_pit_pipeline_v2.py .........                    [100%]\n\n-- generated xml file: K:\\VSEF NEW PAPER\\pytest_v9_a1_full_08fo2kyk\\025.xml ---\n============================== 9 passed in 0.48s ==============================\n",
+    "test_file": "tests/point_in_time/test_pit_pipeline_v2.py"
+  },
+  {
+    "junit_created": true,
+    "return_code": 0,
+    "status": "PASS",
+    "stderr_tail": "C:\\Users\\luong\\.venv\\Lib\\site-packages\\requests\\__init__.py:92: RequestsDependencyWarning: Unable to find acceptable character detection dependency (chardet or charset_normalizer).\n  warnings.warn(\n",
+    "stdout_tail": "============================= test session starts =============================\nplatform win32 -- Python 3.13.5, pytest-9.0.3, pluggy-1.6.0\nrootdir: K:\\VSEF NEW PAPER\nconfigfile: pytest.ini\nplugins: anyio-4.13.0, langsmith-0.7.32\ncollected 7 items\n\ntests\\point_in_time\\test_pit_pipeline_v3.py .......                      [100%]\n\n-- generated xml file: K:\\VSEF NEW PAPER\\pytest_v9_a1_full_08fo2kyk\\026.xml ---\n============================== 7 passed in 0.96s ==============================\n",
+    "test_file": "tests/point_in_time/test_pit_pipeline_v3.py"
+  },
+  {
+    "junit_created": true,
+    "return_code": 0,
+    "status": "PASS",
+    "stderr_tail": "C:\\Users\\luong\\.venv\\Lib\\site-packages\\requests\\__init__.py:92: RequestsDependencyWarning: Unable to find acceptable character detection dependency (chardet or charset_normalizer).\n  warnings.warn(\n",
+    "stdout_tail": "============================= test session starts =============================\nplatform win32 -- Python 3.13.5, pytest-9.0.3, pluggy-1.6.0\nrootdir: K:\\VSEF NEW PAPER\nconfigfile: pytest.ini\nplugins: anyio-4.13.0, langsmith-0.7.32\ncollected 13 items\n\ntests\\point_in_time\\test_pit_v8_1_1_inference_patch.py .............     [100%]\n\n-- generated xml file: K:\\VSEF NEW PAPER\\pytest_v9_a1_full_08fo2kyk\\027.xml ---\n============================= 13 passed in 11.65s =============================\n",
+    "test_file": "tests/point_in_time/test_pit_v8_1_1_inference_patch.py"
+  },
+  {
+    "junit_created": true,
+    "return_code": 0,
+    "status": "PASS",
+    "stderr_tail": "C:\\Users\\luong\\.venv\\Lib\\site-packages\\requests\\__init__.py:92: RequestsDependencyWarning: Unable to find acceptable character detection dependency (chardet or charset_normalizer).\n  warnings.warn(\n",
+    "stdout_tail": "============================= test session starts =============================\nplatform win32 -- Python 3.13.5, pytest-9.0.3, pluggy-1.6.0\nrootdir: K:\\VSEF NEW PAPER\nconfigfile: pytest.ini\nplugins: anyio-4.13.0, langsmith-0.7.32\ncollected 26 items\n\ntests\\point_in_time\\test_pit_v8_1_hardening.py ......................... [ 96%]\n.                                                                        [100%]\n\n-- generated xml file: K:\\VSEF NEW PAPER\\pytest_v9_a1_full_08fo2kyk\\028.xml ---\n============================= 26 passed in 9.72s ==============================\n",
+    "test_file": "tests/point_in_time/test_pit_v8_1_hardening.py"
+  },
+  {
+    "junit_created": true,
+    "return_code": 0,
+    "status": "PASS",
+    "stderr_tail": "C:\\Users\\luong\\.venv\\Lib\\site-packages\\requests\\__init__.py:92: RequestsDependencyWarning: Unable to find acceptable character detection dependency (chardet or charset_normalizer).\n  warnings.warn(\n",
+    "stdout_tail": "============================= test session starts =============================\nplatform win32 -- Python 3.13.5, pytest-9.0.3, pluggy-1.6.0\nrootdir: K:\\VSEF NEW PAPER\nconfigfile: pytest.ini\nplugins: anyio-4.13.0, langsmith-0.7.32\ncollected 7 items\n\ntests\\point_in_time\\test_point_in_time_pipeline.py .......               [100%]\n\n-- generated xml file: K:\\VSEF NEW PAPER\\pytest_v9_a1_full_08fo2kyk\\029.xml ---\n============================== 7 passed in 1.90s ==============================\n",
+    "test_file": "tests/point_in_time/test_point_in_time_pipeline.py"
+  },
+  {
+    "junit_created": true,
+    "return_code": 0,
+    "status": "PASS",
+    "stderr_tail": "C:\\Users\\luong\\.venv\\Lib\\site-packages\\requests\\__init__.py:92: RequestsDependencyWarning: Unable to find acceptable character detection dependency (chardet or charset_normalizer).\n  warnings.warn(\n",
+    "stdout_tail": "============================= test session starts =============================\nplatform win32 -- Python 3.13.5, pytest-9.0.3, pluggy-1.6.0\nrootdir: K:\\VSEF NEW PAPER\nconfigfile: pytest.ini\nplugins: anyio-4.13.0, langsmith-0.7.32\ncollected 8 items\n\ntests\\point_in_time\\test_set50_pit_forecasting_pilot_v4.py ........      [100%]\n\n-- generated xml file: K:\\VSEF NEW PAPER\\pytest_v9_a1_full_08fo2kyk\\030.xml ---\n============================== 8 passed in 2.93s ==============================\n",
+    "test_file": "tests/point_in_time/test_set50_pit_forecasting_pilot_v4.py"
+  },
+  {
+    "junit_created": true,
+    "return_code": 0,
+    "status": "PASS",
+    "stderr_tail": "C:\\Users\\luong\\.venv\\Lib\\site-packages\\requests\\__init__.py:92: RequestsDependencyWarning: Unable to find acceptable character detection dependency (chardet or charset_normalizer).\n  warnings.warn(\n",
+    "stdout_tail": "============================= test session starts =============================\nplatform win32 -- Python 3.13.5, pytest-9.0.3, pluggy-1.6.0\nrootdir: K:\\VSEF NEW PAPER\nconfigfile: pytest.ini\nplugins: anyio-4.13.0, langsmith-0.7.32\ncollected 7 items\n\ntests\\test_manifest_portability_v6.py .......                            [100%]\n\n-- generated xml file: K:\\VSEF NEW PAPER\\pytest_v9_a1_full_08fo2kyk\\031.xml ---\n============================== 7 passed in 0.35s ==============================\n",
+    "test_file": "tests/test_manifest_portability_v6.py"
+  },
+  {
+    "junit_created": true,
+    "return_code": 0,
+    "status": "PASS",
+    "stderr_tail": "C:\\Users\\luong\\.venv\\Lib\\site-packages\\requests\\__init__.py:92: RequestsDependencyWarning: Unable to find acceptable character detection dependency (chardet or charset_normalizer).\n  warnings.warn(\n",
+    "stdout_tail": "============================= test session starts =============================\nplatform win32 -- Python 3.13.5, pytest-9.0.3, pluggy-1.6.0\nrootdir: K:\\VSEF NEW PAPER\nconfigfile: pytest.ini\nplugins: anyio-4.13.0, langsmith-0.7.32\ncollected 16 items\n\ntests\\test_repository_structure.py ................                      [100%]\n\n-- generated xml file: K:\\VSEF NEW PAPER\\pytest_v9_a1_full_08fo2kyk\\032.xml ---\n============================= 16 passed in 7.45s ==============================\n",
+    "test_file": "tests/test_repository_structure.py"
+  }
+]

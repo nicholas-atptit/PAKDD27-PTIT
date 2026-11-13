@@ -1,0 +1,80 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:45:23.504805+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-073",
+  "final_url": "https://www.bing.com/search?format=rss&q=site%3Aset.or.th+%22SCC%22+2026+company+announcement",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "site:set.or.th \"SCC\" 2026 company announcement",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-073/EXCHANGE_ALTERNATIVE_INTERFACE.xml",
+  "response_bytes": 6245,
+  "response_sha256": "5e30d51d55a13dabeb3c538de09cf989c8068f9d0aeba2d942310ac1600192ed",
+  "result_count": 10,
+  "results": [
+    {
+      "description": "\u09ae\u09cb\u09b9\u09be\u09ae\u09cd\u09ae\u09a6 \u09b0\u09c7\u099c\u09be\u0987 \u09b0\u09be\u09ab\u09bf\u09a8 \u09b8\u09b0\u0995\u09be\u09b0 \u09aa\u09a6\u09ac\u09bf\u0983 \u09aa\u09cd\u09b0\u09a7\u09be\u09a8 \u09a8\u09bf\u09b0\u09cd\u09ac\u09be\u09b9\u09c0 \u0995\u09b0\u09cd\u09ae\u0995\u09b0\u09cd\u09a4\u09be (\u09af\u09c1\u0997\u09cd\u09ae\u09b8\u099a\u09bf\u09ac) \u0995\u09be\u09b0\u09cd\u09af\u0995\u09be\u09b2\u0983 \u09e8\u09ed \u0985\u0995\u09cd\u099f\u09cb\u09ac\u09b0 \u09e8\u09e6\u09e8\u09ea - \u09ac\u09b0\u09cd\u09a4\u09ae\u09be\u09a8 \u099f\u09c7\u09b2\u09bf\u09ab\u09cb\u09a8\u0983 +\u09ee\u09ee\u09e6-\u09e8\u09ef\u09ef\u09ec\u09ec\u09e9\u09e9\u09e9\u09ee\u09e7 \u09ae\u09cb\u09ac\u09be\u0987\u09b2\u0983 +\u09ee\u09ee ...",
+      "published_at": "CN, 23 thg 8 2026 17:44:00 GMT",
+      "title": "\u09b9\u09cb\u09ae | \u09b8\u09bf\u09b2\u09c7\u099f \u09b8\u09bf\u099f\u09bf \u0995\u09b0\u09cd\u09aa\u09cb\u09b0\u09c7\u09b6\u09a8",
+      "url": "https://scc.gov.bd/"
+    },
+    {
+      "description": "Citizen Portal \u00a9 Sylhet City Corporation. All rights reserved.",
+      "published_at": "CN, 23 thg 8 2026 14:52:00 GMT",
+      "title": "\u09a8\u09be\u0997\u09b0\u09bf\u0995 \u09ac\u09be\u09a4\u09be\u09df\u09a8 - Citizen Portal",
+      "url": "https://citizen.scc.gov.bd/"
+    },
+    {
+      "description": "\u09b8\u09bf\u09b2\u09c7\u099f \u09b8\u09bf\u099f\u09bf \u0995\u09b0\u09cd\u09aa\u09cb\u09b0\u09c7\u09b6\u09a8\u09c7\u09b0 \u09b8\u0995\u09b2 \u09a8\u09be\u0997\u09b0\u09bf\u0995 \u09b8\u09c7\u09ac\u09be \u098f\u0995 \u09aa\u09cd\u09b2\u09cd\u09af\u09be\u099f\u09ab\u09b0\u09cd\u09ae\u09c7 \u2014 \u099f\u09cd\u09b0\u09c7\u09a1 \u09b2\u09be\u0987\u09b8\u09c7\u09a8\u09cd\u09b8, \u09a8\u09b2\u0995\u09c2\u09aa, \u09aa\u09be\u09a8\u09bf\u09b0 \u09ac\u09bf\u09b2 \u0993 \u09a8\u09be\u0997\u09b0\u09bf\u0995 \u09b8\u09a8\u09a6\u09b8\u09b9 \u09b8\u09ac \u09b8\u09c7\u09ac\u09be \u09a6\u09c7\u0996\u09c1\u09a8 \u0993 \u0985\u09a8\u09b2\u09be\u0987\u09a8\u09c7 \u09aa\u09b0\u09bf\u09b6\u09cb\u09a7 \u0995\u09b0\u09c1\u09a8\u0964 All Sylhet City Corporation citizen services in one place: trade licence, tubewell, water bill, certificates \u2014 pay online or at a bank counter.",
+      "published_at": "Th 7, 22 thg 8 2026 22:31:00 GMT",
+      "title": "\u098f\u09b8\u09b8\u09bf\u09b8\u09bf \u0987\u0986\u09b0\u09aa\u09bf \u00b7 \u09b8\u09bf\u09b2\u09c7\u099f \u09b8\u09bf\u099f\u09bf \u0995\u09b0\u09cd\u09aa\u09cb\u09b0\u09c7\u09b6\u09a8 \u09a8\u09be\u0997\u09b0\u09bf\u0995 \u09b8\u09c7\u09ac\u09be | SCC ERP Citizen Services",
+      "url": "https://tradelicence.scc.gov.bd/"
+    },
+    {
+      "description": "\u09b8\u0995\u09b2 \u09b8\u09bf\u09b8\u09bf\u0995 \u09b8\u09a8\u09a6 \u098f\u09ac\u0982 \u09aa\u09cd\u09b0\u09a4\u09cd\u09af\u09df\u09a8\u09aa\u09a4\u09cd\u09b0 \u098f\u0996\u09a8 \u09b8\u09b9\u099c\u09c7\u0987, \u0998\u09b0\u09c7 \u09ac\u09b8\u09c7! \u09af\u09c7 \u0995\u09cb\u09a8\u09cb \u09b8\u09b9\u09be\u09df\u09a4\u09be\u09df \u0987\u09ae\u09c7\u0987\u09b2 \u0995\u09b0\u09c1\u09a8 ict@scc.gov.bd \u0985\u09a5\u09ac\u09be \u0995\u09b2 \u0995\u09b0\u09c1\u09a8 \u09e6\u09e7\u09ed\u09e9\u09eb\u09eb\u09e8\u09ef\u09ec\u09e6\u09e7. \u09aa\u09cd\u09b0\u09a5\u09ae\u09ac\u09be\u09b0 \u0986\u09ac\u09c7\u09a6\u09a8 \u098f\u09b0 \u0995\u09cd\u09b7\u09c7\u09a4\u09cd\u09b0\u09c7 \u0986\u09aa\u09a8\u09be\u09b0 \u099c\u09be\u09a4\u09c0\u09df \u09aa\u09b0\u09bf\u099a\u09df\u09aa\u09a4\u09cd\u09b0 \u09a8\u09ae\u09cd\u09ac\u09b0 \u0993 \u0985\u09a8\u09cd\u09af\u09be\u09a8\u09cd\u09af \u09a4\u09a5\u09cd\u09af \u09a6\u09bf\u09df\u09c7 \u09b0\u09c7\u099c\u09bf\u09b8\u09cd\u099f\u09cd\u09b0\u09c7\u09b6\u09a8 \u09b8\u09ae\u09cd\u09aa\u09a8\u09cd\u09a8 \u0995\u09b0\u09c7 \u09aa\u09cd\u09b0\u09df\u09cb\u099c\u09a8\u09c0\u09df \u09b8\u09a8\u09a6 \u09a8\u09bf\u09b0\u09cd\u09ac\u09be\u099a\u09a8 \u0995\u09b0\u09c7 \u0985\u09a8\u09b2\u09be\u0987\u09a8\u09c7 \u0986\u09ac\u09c7\u09a6\u09a8 \u0995\u09b0\u09c1\u09a8\u0964.",
+      "published_at": "Th 6, 21 thg 8 2026 02:37:00 GMT",
+      "title": "\u09aa\u09cd\u09b0\u09a4\u09cd\u09af\u09af\u09bc\u09a8 - Prottoyon - Online Certificate System - \u0985\u09a8\u09b2\u09be\u0987\u09a8 \u09b8\u09a8\u09a6 \u09b8\u09bf\u09b8\u09cd\u099f\u09c7\u09ae ...",
+      "url": "https://sonod.scc.gov.bd/"
+    },
+    {
+      "description": "\u00a9 Copyright 2021 Sylhet City Corporation. All Rights Reserved.",
+      "published_at": "Th 6, 21 thg 8 2026 19:12:00 GMT",
+      "title": "Login | Online Certificate System - Sylhet City Corporation",
+      "url": "https://sonod.scc.gov.bd/login.html"
+    },
+    {
+      "description": "Student Career Consultancy is an acclaimed study abroad consultancy and education consultancy firm headquartered in Dhaka, Bangladesh. Established in 2022, SCC has quickly grown into a leading international student consultancy focused on empowering students to achieve global education aspirations.",
+      "published_at": "Th 7, 22 thg 8 2026 17:38:00 GMT",
+      "title": "Student Career Consultancy | Student Consultancy Firm",
+      "url": "https://studentconsultancyfirm.com/firm/student-career-consultancy"
+    },
+    {
+      "description": "Student Career Consultancy (SCC) is a trusted Education Consultancy Firm in Dhaka, Bangladesh helping students study abroad with expert guidance, university admission support, and visa processing for the UK, USA, Canada, Australia, and beyond.",
+      "published_at": "CN, 23 thg 8 2026 01:44:00 GMT",
+      "title": "Best Education Consultancy Firm in Bangladesh - Student Career Consultancy",
+      "url": "https://sccbd.net/"
+    },
+    {
+      "description": "Some have already taken the first step towards their goals, and we couldn't be more proud to be a part of their journey! \ud83d\ude4c At Student Career Consultancy (SCC), we are committed to turning your dreams into reality.",
+      "published_at": "Th 4, 29 thg 7 2026 03:11:00 GMT",
+      "title": "Student Career Consultancy | Dhaka - Facebook",
+      "url": "https://www.facebook.com/sccstudentcareerconsultancy/"
+    },
+    {
+      "description": "Planning to study abroad? \ud83c\udf0d Our expert counselors are available every day to guide you through admission, scholarship, and visa processes.",
+      "published_at": "Th 2, 29 thg 6 2026 12:29:00 GMT",
+      "title": "Student Career Consultancy | Dhaka - Facebook",
+      "url": "https://www.facebook.com/studentcareerconsultancybd/"
+    },
+    {
+      "description": "\u09ac\u09bf\u09b8\u09cd\u09a4\u09be\u09b0\u09bf\u09a4.",
+      "published_at": "CN, 23 thg 8 2026 21:40:00 GMT",
+      "title": "\u09b9\u09cb\u09ae | \u09a2\u09be\u0995\u09be \u09a6\u0995\u09cd\u09b7\u09bf\u09a3 \u09b8\u09bf\u099f\u09bf \u0995\u09b0\u09cd\u09aa\u09cb\u09b0\u09c7\u09b6\u09a8",
+      "url": "https://dscc.gov.bd/"
+    }
+  ],
+  "route": "EXCHANGE_ALTERNATIVE_INTERFACE",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

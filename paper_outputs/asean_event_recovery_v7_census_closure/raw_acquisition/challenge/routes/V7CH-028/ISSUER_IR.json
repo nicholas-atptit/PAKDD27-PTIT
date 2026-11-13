@@ -1,0 +1,80 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:44:59.773886+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-028",
+  "final_url": "https://www.bing.com/search?format=rss&q=%22%22+%226742%22+2021+investor+relations+announcement",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "\"\" \"6742\" 2021 investor relations announcement",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-028/ISSUER_IR.xml",
+  "response_bytes": 5075,
+  "response_sha256": "2ebb8ec314045208ad93645533f8cdbfb33d90666f16d950ee1865e71fa835c6",
+  "result_count": 10,
+  "results": [
+    {
+      "description": "Microsoft Bing Homepage daily quiz questions and their answers",
+      "published_at": "Th 3, 07 thg 5 2024 03:02:00 GMT",
+      "title": "BingHomepageQuiz - Reddit",
+      "url": "https://www.reddit.com/r/BingHomepageQuiz/hot/"
+    },
+    {
+      "description": "It's the Bing home page/ image quiz. It gives 10 points on a desktop browser. I haven't been able to get the quiz to work from the iOS Start app. Reply reply Biddy_Impeccadillo \u2022",
+      "published_at": "Th 4, 10 thg 4 2024 03:48:00 GMT",
+      "title": "Start home page daily quiz : r/MicrosoftRewards - Reddit",
+      "url": "https://www.reddit.com/r/MicrosoftRewards/comments/1bwl8ci/start_home_page_daily_quiz/"
+    },
+    {
+      "description": "All three are answered with B today Where did Boxing Day originate? Answer: B) United Kingdom These days, Boxing Day is best known for which\u2026",
+      "published_at": "Th 7, 17 thg 8 2024 18:33:00 GMT",
+      "title": "[US] Bing Homepage Quiz (12-26-2021) : r/MicrosoftRewards - Reddit",
+      "url": "https://www.reddit.com/r/MicrosoftRewards/comments/roq1db/us_bing_homepage_quiz_12262021/"
+    },
+    {
+      "description": "Exactly, the only Quiz that would not give you the point (s) if you have the wrong answer is the This or That? quiz.",
+      "published_at": "Th 7, 17 thg 8 2024 04:36:00 GMT",
+      "title": "[US] Bing Homepage Quiz (01-01-2022) : r/MicrosoftRewards - Reddit",
+      "url": "https://www.reddit.com/r/MicrosoftRewards/comments/rtcbye/us_bing_homepage_quiz_01012022/"
+    },
+    {
+      "description": "While these are the right answers and this quiz is still currently bugged, you don't lose points for wrong answers on this quiz.",
+      "published_at": "Th 7, 17 thg 8 2024 03:31:00 GMT",
+      "title": "Bing homepage quiz : r/MicrosoftRewards - Reddit",
+      "url": "https://www.reddit.com/r/MicrosoftRewards/comments/r8qjk5/bing_homepage_quiz/"
+    },
+    {
+      "description": "Posted by u/billysauredu - 2 votes and 1 comment",
+      "published_at": "Th 4, 03 thg 4 2024 02:02:00 GMT",
+      "title": "Streak Bing Homepage Quiz : r/MicrosoftRewards - Reddit",
+      "url": "https://www.reddit.com/r/MicrosoftRewards/comments/1bug3qm/streak_bing_homepage_quiz/"
+    },
+    {
+      "description": "A place for members of r/BingHomepageQuiz to chat with each other",
+      "published_at": "Th 3, 18 thg 6 2024 08:46:00 GMT",
+      "title": "r/BingHomepageQuiz Lounge : r/BingHomepageQuiz - Reddit",
+      "url": "https://www.reddit.com/r/BingHomepageQuiz/comments/r5de1u/rbinghomepagequiz_lounge/"
+    },
+    {
+      "description": "not sure if you're the same as me, but after following the link above, I didn't know I had to look under the Cheetah story for the \"Take the Quiz\" button. If you haven't already seen that, it's in the square that's titled: \"Today on Bing\"/\"Cheetah mother and cub\" Reply reply RJPisscat \u2022",
+      "published_at": "Th 7, 17 thg 8 2024 04:07:00 GMT",
+      "title": "Bing Homepage quiz task not triggering? : r/MicrosoftRewards",
+      "url": "https://www.reddit.com/r/MicrosoftRewards/comments/r8i6lc/bing_homepage_quiz_task_not_triggering/"
+    },
+    {
+      "description": "Which limestone peak in the US is seen in today's image? A El Capitan B Notch Peak C Limestone Mountain The correct answer is\u2026",
+      "published_at": "Th 4, 12 thg 6 2024 09:29:00 GMT",
+      "title": "Bing Homepage Quiz (4-28-2024) : r/EveryDayBingQuiz - Reddit",
+      "url": "https://www.reddit.com/r/EveryDayBingQuiz/comments/1celjyr/bing_homepage_quiz_4282024/"
+    },
+    {
+      "description": "Posted by u/local_bellboy - 47 votes and 20 comments",
+      "published_at": "Th 7, 17 thg 8 2024 22:08:00 GMT",
+      "title": "Bing Homepage Quiz : r/MicrosoftRewards - Reddit",
+      "url": "https://www.reddit.com/r/MicrosoftRewards/comments/r9ag3r/bing_homepage_quiz/"
+    }
+  ],
+  "route": "ISSUER_IR",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

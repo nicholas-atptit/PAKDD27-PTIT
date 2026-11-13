@@ -1,0 +1,80 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:45:32.161902+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-092",
+  "final_url": "https://www.bing.com/search?format=rss&q=site%3Assc.gov.vn+%22%22+OR+%22BCM%22+2026",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "site:ssc.gov.vn \"\" OR \"BCM\" 2026",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-092/REGULATOR_ARCHIVE.xml",
+  "response_bytes": 6019,
+  "response_sha256": "cbd6dc9459f8682af462ed0b6a8e1cd5b6a91701e1443fa3bc1801dde4e37a39",
+  "result_count": 10,
+  "results": [
+    {
+      "description": "Combine recipes for the best results. Dynamic Rankings for your specific strategy: I moved everything from python to a Satisfactory Planner Spreadsheet to allow you to rank the alternate recipes based on your own goals (items being made and categories measured), see the comparisons of every calculation, and visualize how that impacts the distribution of the world's resources. There is a lot ...",
+      "published_at": "Th 7, 17 thg 8 2024 04:07:00 GMT",
+      "title": "Alternate Recipes In-Depth Analysis - An Objective Follow-up ... - Reddit",
+      "url": "https://www.reddit.com/r/SatisfactoryGame/comments/poc898/alternate_recipes_indepth_analysis_an_objective/"
+    },
+    {
+      "description": "Hello! Alchemist here again, and as you've inferred from the title, my real name is Sean. This is a recipe I make almost every week. It's one of my\u2026",
+      "published_at": "Th 3, 22 thg 8 2023 08:31:00 GMT",
+      "title": "Sean's famous Mac and Cheese : r/recipes - Reddit",
+      "url": "https://www.reddit.com/r/recipes/comments/ehjgcx/seans_famous_mac_and_cheese/"
+    },
+    {
+      "description": "recipes a new year has occurred, with that a question will be asked, \"does anyone have any recipes they would like to share? so go ahead and list them.",
+      "published_at": "CN, 05 thg 11 2023 01:25:00 GMT",
+      "title": "recipes : r/DashDiet - Reddit",
+      "url": "https://www.reddit.com/r/DashDiet/comments/eifapv/recipes/"
+    },
+    {
+      "description": "r/glutenfree I recently discovered I had a gluten allergy and because quality and taste of food is important to me, as is meal prepping I quickly discovered some amazing snacks and options. My list is below: Live G Free Gluten Free Bread (kept frozen and toasted UNTIL BROWN) with peanut butter and honey or laughing cow and jam Live G Free general tsos chicken with sticky white rice, green ...",
+      "published_at": "Th 7, 17 thg 8 2024 04:07:00 GMT",
+      "title": "gluten-free - Reddit",
+      "url": "https://www.reddit.com/r/glutenfree/"
+    },
+    {
+      "description": "What is \"safe food?\" Safe food is a common term used by those with food anxiety or disordered eating habits. This subreddit was created as a place for those of us with such issues to talk about food, share recipes and support one another. We believe learning to prepare your own meals/snacks is one of the cornerstones of improving your relationship with food.",
+      "published_at": "Th 2, 01 thg 7 2024 04:49:00 GMT",
+      "title": "low calorie meals & recipes - Reddit",
+      "url": "https://www.reddit.com/r/safe_food/"
+    },
+    {
+      "description": "Gif Recipes, but Shitty Whether it's the quality of the GIF, or the inedible food contained within, this is the home of Shitty Gif Recipes.",
+      "published_at": "Th 7, 17 thg 8 2024 21:04:00 GMT",
+      "title": "Gif Recipes, but Shitty - Reddit",
+      "url": "https://www.reddit.com/r/ShittyGifRecipes/"
+    },
+    {
+      "description": "Let's share Pressure Cooker & Instant Pot Recipes here! Pressure Cook Recipes is here to inspire you to use a healthier & faster way to cook more delicious food. We spend hours researching, testing, and tasting our pressure cooker recipes in our kitchen, so you don't have to!",
+      "published_at": "Th 7, 17 thg 8 2024 04:07:00 GMT",
+      "title": "Pressure Cooker Recipes - Reddit",
+      "url": "https://www.reddit.com/r/PressureCookerRecipes/"
+    },
+    {
+      "description": "115 votes, 32 comments. Agarita Sunrise Moonshine [Story Completion] -1x Canned Strawberries -1x Evergreen Huckleberry -1x Agarita Apple Berry Crumb\u2026",
+      "published_at": "Th 2, 01 thg 7 2024 04:27:00 GMT",
+      "title": "r/RedDeadOnline on Reddit: Moonshine Recipes",
+      "url": "https://www.reddit.com/r/RedDeadOnline/comments/eaho4s/moonshine_recipes/"
+    },
+    {
+      "description": "Now all the special 29 recipes are included in this cookbook!Created by the 3-star chefs of the Monster Hunter Caf\u00e9, now you can taste the real flavors of the New World at home!It includes Monster Meat G/Receptionist lunch-set (Paella\u30fbChurrasco)/Potion & Potion Great/Alcoholic jelly and Dragon ham salad/Dragon mix hamburg steak/Full baby ice ...",
+      "published_at": "Th 7, 17 thg 8 2024 03:03:00 GMT",
+      "title": "Monster Hunter Recipes Book : r/MonsterHunterWorld - Reddit",
+      "url": "https://www.reddit.com/r/MonsterHunterWorld/comments/b1caom/monster_hunter_recipes_book/"
+    },
+    {
+      "description": "Any former employee's able to shine a light on Bill's recipes? The Pork and Beef Barbecue? The 'Peak of Flavor' Pies?",
+      "published_at": "Th 7, 17 thg 8 2024 02:48:00 GMT",
+      "title": "Bill's Barbecue Copycat Recipes : r/rva - Reddit",
+      "url": "https://www.reddit.com/r/rva/comments/70crwf/bills_barbecue_copycat_recipes/"
+    }
+  ],
+  "route": "REGULATOR_ARCHIVE",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

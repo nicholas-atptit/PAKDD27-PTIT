@@ -1,0 +1,80 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:44:48.942830+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-005",
+  "final_url": "https://www.bing.com/search?format=rss&q=%22%22+%22TKIM%22+2024+investor+relations+announcement",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "\"\" \"TKIM\" 2024 investor relations announcement",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-005/ISSUER_IR.xml",
+  "response_bytes": 5902,
+  "response_sha256": "ef9ab4a20bc0e4d4663f26efab5ad7e639d95e577325bc58ce775ca028de5b32",
+  "result_count": 10,
+  "results": [
+    {
+      "description": "Iniciar sesi\u00f3n en Gmail Nota: Si inicias sesi\u00f3n en un ordenador p\u00fablico, aseg\u00farate de cerrarla antes de dejar de usar el ordenador. Consulta c\u00f3mo iniciar sesi\u00f3n en un dispositivo que no es tuyo.",
+      "published_at": "CN, 23 thg 8 2026 13:04:00 GMT",
+      "title": "Iniciar sesi\u00f3n en Gmail - Ordenador - Ayuda de Gmail",
+      "url": "https://support.google.com/mail/answer/8494?hl=es&co=GENIE.Platform%3DDesktop"
+    },
+    {
+      "description": "Important : Lorsque vous cr\u00e9ez un compte Google pour votre entreprise, vous pouvez activer la personnalisation pour les entreprises. Un compte professionnel facilite \u00e9galement la configuration de la fiche d'\u00e9tablissement Google, ce qui contribue \u00e0 am\u00e9liorer la visibilit\u00e9 de votre entreprise et \u00e0 g\u00e9rer vos informations en ligne. Lorsque vous cr\u00e9ez un compte Google, nous vous demandons ...",
+      "published_at": "CN, 23 thg 8 2026 07:50:00 GMT",
+      "title": "Cr\u00e9er un compte Google - Ordinateur - Aide Compte Google",
+      "url": "https://support.google.com/accounts/answer/27441?hl=fr&co=GENIE.Platform%3DDesktop"
+    },
+    {
+      "description": "Load more Top Rated Authors",
+      "published_at": "Th 7, 22 thg 8 2026 08:55:00 GMT",
+      "title": "Email - BT Community",
+      "url": "https://community.bt.com/t5/Email/ct-p/EmailandApps"
+    },
+    {
+      "description": "Welcome to BT\u2019s official support community. If you run into difficulties or have a question about BT\u2019s products and services, join our community and connect with other BT customers. Through shared knowledge and experiences you will find a solution",
+      "published_at": "Th 6, 21 thg 8 2026 17:39:00 GMT",
+      "title": "Welcome to BT\u2019s official support community.",
+      "url": "https://community.bt.com/"
+    },
+    {
+      "description": "Se connecter \u00e0 Gmail Conseil : Si vous vous connectez \u00e0 un ordinateur public, pensez \u00e0 vous d\u00e9connecter avant de quitter l'ordinateur. D\u00e9couvrez comment vous connecter sur un appareil qui n'est pas le v\u00f4tre.",
+      "published_at": "CN, 23 thg 8 2026 13:12:00 GMT",
+      "title": "Se connecter \u00e0 Gmail - Ordinateur - Aide Gmail",
+      "url": "https://support.google.com/mail/answer/8494?hl=fr&co=GENIE.Platform%3DDesktop"
+    },
+    {
+      "description": "\u0110\u0103ng nh\u1eadp v\u00e0o Gmail M\u1eb9o: N\u1ebfu b\u1ea1n \u0111\u0103ng nh\u1eadp v\u00e0o m\u1ed9t m\u00e1y t\u00ednh c\u00f4ng c\u1ed9ng, h\u00e3y nh\u1edb \u0111\u0103ng xu\u1ea5t tr\u01b0\u1edbc khi r\u1eddi kh\u1ecfi m\u00e1y t\u00ednh. H\u00e3y t\u00ecm hi\u1ec3u c\u00e1ch \u0111\u0103ng nh\u1eadp tr\u00ean thi\u1ebft b\u1ecb kh\u00f4ng ph\u1ea3i c\u1ee7a b\u1ea1n.",
+      "published_at": "CN, 23 thg 8 2026 16:32:00 GMT",
+      "title": "\u0110\u0103ng nh\u1eadp v\u00e0o Gmail - M\u00e1y t\u00ednh - Gmail Tr\u1ee3 gi\u00fap",
+      "url": "https://support.google.com/mail/answer/8494?hl=vi&co=GENIE.Platform%3DDesktop"
+    },
+    {
+      "description": "Login ke Gmail Untuk membuka Gmail, Anda dapat login dari komputer atau menambahkan akun Anda ke aplikasi Gmail di ponsel atau tablet Anda. Setelah Anda login, buka kotak masuk Anda untuk memeriksa email Anda.",
+      "published_at": "CN, 23 thg 8 2026 13:26:00 GMT",
+      "title": "Login ke Gmail - Komputer - Bantuan Gmail - Google Help",
+      "url": "https://support.google.com/mail/answer/8494?hl=id&co=GENIE.Platform%3DDesktop"
+    },
+    {
+      "description": "On your Android phone or tablet, you can add both Gmail and non-Gmail accounts to the Gmail app.",
+      "published_at": "Th 6, 21 thg 8 2026 23:01:00 GMT",
+      "title": "Sign in to Gmail - Android - Gmail Help - Google Help",
+      "url": "https://support.google.com/mail/answer/8494?hl=en&co=GENIE.Platform%3DAndroid"
+    },
+    {
+      "description": "Sign in to Gmail To open Gmail, you can log in from a computer, or add your account to the Gmail app on your phone or tablet. Once you've signed in, check your email by opening your inbox.",
+      "published_at": "CN, 23 thg 8 2026 11:24:00 GMT",
+      "title": "Sign in to Gmail - Computer - Gmail Help - Google Help",
+      "url": "https://support.google.com/mail/answer/8494?hl=en-IN&co=GENIE.Platform%3DDesktop"
+    },
+    {
+      "description": "G\u00e5 til Gmail p\u00e5 din computer. Angiv mailadressen eller telefonnummeret og adgangskoden til din Google-konto. Hvis oplysningerne allerede er udfyldt, og du skal logge ind p\u00e5 en anden konto, skal du klikke p\u00e5 Brug en anden konto. Hvis der vises en side med en beskrivelse af Gmail i stedet for loginsiden, skal du klikke p\u00e5 Log ind \u00f8verst til h\u00f8jre p\u00e5 siden.",
+      "published_at": "CN, 23 thg 8 2026 14:38:00 GMT",
+      "title": "Log ind p\u00e5 Gmail - Computer - Hj\u00e6lp til Gmail",
+      "url": "https://support.google.com/mail/answer/8494?hl=da&co=GENIE.Platform%3DDesktop"
+    }
+  ],
+  "route": "ISSUER_IR",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

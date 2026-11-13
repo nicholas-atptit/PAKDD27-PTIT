@@ -1,0 +1,7 @@
+claim,status,evidence,approved_wording
+The defined price layer has near-full four-market coverage,SUPPORTED,226/248 safe securities; V6-sealed price layer,The four-market price layer reaches near-full coverage of the defined PIT universe.
+The event census is complete or near-exhaustive,NOT_SUPPORTED,771/1488 terminal cells,"A broad PIT disclosure registry with material, explicitly measured archive gaps."
+V7 validates primary shocks semantically,SUPPORTED,80/8178 candidates pass strict metadata and update-chain rules; 400-case QA,Eighty unambiguous metadata-level primary shocks survive the frozen semantic and update-chain policy.
+Independent recall validation passed its frozen thresholds,SUPPORTED_WITH_LIMITATION,100 evaluable cells; zero critical misses; only two known-event rediscoveries,"The multi-route challenge passed its prespecified cell-level thresholds, with low exact-date rediscovery yield."
+Recovery time or market heterogeneity is estimated,NOT_ASSESSABLE,RECOVERY_RESTART_ALLOWED=FALSE,Recovery outcomes were not estimated because the census and sample gates failed.
+"Post-event patterns imply alpha, arbitrage, profitability, or causality",NOT_SUPPORTED,No trading or causal design,No profitability or causal claim is made.

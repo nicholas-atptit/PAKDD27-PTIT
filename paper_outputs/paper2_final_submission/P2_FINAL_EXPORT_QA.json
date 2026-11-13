@@ -1,0 +1,20 @@
+{
+  "docx": {
+    "a4": true,
+    "comments_present": false,
+    "embedded_figure_n": 4,
+    "native_equation_xml_n": 17,
+    "pass": true,
+    "readable": true,
+    "table_n": 5,
+    "tracked_changes_present": false
+  },
+  "pdf": {
+    "a4_all_pages": true,
+    "nonblank_all_pages": true,
+    "page_n": 8,
+    "pass": true,
+    "readable": true
+  },
+  "schema": "P2_FINAL_EXPORT_QA_1.0"
+}

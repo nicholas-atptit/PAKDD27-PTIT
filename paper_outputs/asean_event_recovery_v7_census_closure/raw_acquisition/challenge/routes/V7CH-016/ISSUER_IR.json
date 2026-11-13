@@ -1,0 +1,80 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:44:54.626888+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-016",
+  "final_url": "https://www.bing.com/search?format=rss&q=%22Adaro+Energy+Tbk.%22+%22ADRO%22+2025+investor+relations+announcement",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "\"Adaro Energy Tbk.\" \"ADRO\" 2025 investor relations announcement",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-016/ISSUER_IR.xml",
+  "response_bytes": 5920,
+  "response_sha256": "67dc189a1c30818ab71fa4d1c87e7041a77957f4fa8ff4730bc38a00ea9d430a",
+  "result_count": 10,
+  "results": [
+    {
+      "description": "For questions about Chinese, or translations between Chinese and any other language.",
+      "published_at": "Th 2, 24 thg 8 2026 00:03:00 GMT",
+      "title": "\u4e2d\u6587+\u65b9\u8a00 (Chinese) | WordReference Forums",
+      "url": "https://forum.wordreference.com/forums/%E4%B8%AD%E6%96%87-%E6%96%B9%E8%A8%80-chinese.72/"
+    },
+    {
+      "description": "Ciao a tutti, se qualcuno gentilmente sa dirmi qual'\u00e8 il phrasal verb per esprimere il termine \"disprezzare\" ??? Grazie",
+      "published_at": "CN, 23 thg 8 2026 10:06:00 GMT",
+      "title": "Disprezzare - WordReference Forums",
+      "url": "https://forum.wordreference.com/threads/disprezzare.1361533/"
+    },
+    {
+      "description": "Hello! I have no idea what light touch means in: while the intention [adding a citizenship test] was that the language and knowledge requirements should be light touch, designed to encourage new citizens to identify with the UK and to affirm their inclusion, a significant number of those...",
+      "published_at": "Th 2, 18 thg 11 2024 06:49:00 GMT",
+      "title": "light touch - WordReference Forums",
+      "url": "https://forum.wordreference.com/threads/light-touch.1051696/"
+    },
+    {
+      "description": "I have heard this word several times in the Mexican telenovelas but can't quite catch the meaning. Does somebody have a definition? I looked in the forums on this site and someone said RIDE (I think as in hitch a ride). Any other meaning?",
+      "published_at": "Th 7, 22 thg 8 2026 02:57:00 GMT",
+      "title": "aventon - WordReference Forums",
+      "url": "https://forum.wordreference.com/threads/aventon.459956/"
+    },
+    {
+      "description": "\"Dense array electroencephalography (dEEG) is a cutting edge methodology that affords several important scientific benefits. First, increasing the number of channels to 128 or 256 affords the ability to map more accurately the cortical or subcortical source of change in signal in response to the stimulus and to link event related EEG data to findings from magnetic resonance imaging. Second ...",
+      "published_at": "Th 5, 21 thg 11 2024 11:46:00 GMT",
+      "title": "dense-array electroencephalography - WordReference Forums",
+      "url": "https://forum.wordreference.com/threads/dense-array-electroencephalography.516991/"
+    },
+    {
+      "description": "Quick Guide to Spanish-English forums / La gu\u00eda r\u00e1pida a los foros espa\u00f1ol-ingl\u00e9s",
+      "published_at": "CN, 23 thg 8 2026 05:41:00 GMT",
+      "title": "Legal Terminology - WordReference Forums",
+      "url": "https://forum.wordreference.com/forums/legal-terminology.36/"
+    },
+    {
+      "description": "I'm trying learn Brazilian Portuguese - mostly myself online - I translate a good bit with Babelfish, which seems to only handle straight portuguese, not the Brazilian Dialect. Can someone recommend a better resource? In the meantime - can somebody help me with with a phraze from a friend...",
+      "published_at": "Th 3, 30 thg 7 2024 02:20:00 GMT",
+      "title": "Babelfish KINDA works... | WordReference Forums",
+      "url": "https://forum.wordreference.com/threads/babelfish-kinda-works.70062/"
+    },
+    {
+      "description": "Salve a tutti! Come tradurreste \"perceptual identity\" in questa frase? leader reputation is defined as \"the perceptual identity of a leader as held by others that serves to reduce the uncertainty regarding expected future behavior of that leader\". my try: l'identit\u00e0 percepita dagli altri...",
+      "published_at": "CN, 23 thg 8 2026 05:19:00 GMT",
+      "title": "perceptual identity - WordReference Forums",
+      "url": "https://forum.wordreference.com/threads/perceptual-identity.824703/"
+    },
+    {
+      "description": "This is written on a receipt from a University for $180.00. I'm assuming it is for an exam, but I'm not 100%. Any ideas what the \"3\" may be referring to? Any help is much appreciated!",
+      "published_at": "Th 6, 27 thg 9 2024 11:04:00 GMT",
+      "title": "2do ordinario 3 - WordReference Forums",
+      "url": "https://forum.wordreference.com/threads/2do-ordinario-3.1113857/"
+    },
+    {
+      "description": "Muy buenas tardes, No caigo con el equivalente en frances de COMECURAS. La palabra se encuentra en el contexto de un dialogo entre una pareja cuando su hijo anuncia que no quiere volver a ir a misa. Tras ello, la mujer dice al marido: \"Estar\u00e1s contento\u2026 el chico va a salir a ti\u2026 otro comecuras\"...",
+      "published_at": "Th 2, 09 thg 6 2025 01:37:00 GMT",
+      "title": "Comecuras - WordReference Forums",
+      "url": "https://forum.wordreference.com/threads/comecuras.1476133/"
+    }
+  ],
+  "route": "ISSUER_IR",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

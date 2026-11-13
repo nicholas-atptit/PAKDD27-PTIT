@@ -1,0 +1,80 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:44:56.838223+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-019",
+  "final_url": "https://www.bing.com/search?format=rss&q=%22Waskita+Karya+%28Persero%29+Tbk.%22+%22WSKT%22+2026+investor+relations+announcement",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "\"Waskita Karya (Persero) Tbk.\" \"WSKT\" 2026 investor relations announcement",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-019/ISSUER_IR.xml",
+  "response_bytes": 5002,
+  "response_sha256": "c7dfd72ac6275a25b495dea832fb46bf83fe83522e4fbb64c63f531a796972e6",
+  "result_count": 10,
+  "results": [
+    {
+      "description": "Use ChatGPT to answer questions, write, create images, complete work, and code\u2014all in one place. Get started for free or download the app.",
+      "published_at": "CN, 23 thg 8 2026 13:04:00 GMT",
+      "title": "ChatGPT: Chat, Work, Create & Code with AI",
+      "url": "https://chatgpt.com/"
+    },
+    {
+      "description": "Use ChatGPT to answer questions, write, create images, complete work, and code\u2014all in one place. Get started for free or download the app.",
+      "published_at": "Th 2, 24 thg 8 2026 02:12:00 GMT",
+      "title": "ChatGPT",
+      "url": "https://chatgpt.com/features"
+    },
+    {
+      "description": "We\u2019ve trained a model called ChatGPT which interacts in a conversational way. The dialogue format makes it possible for ChatGPT to answer followup questions, admit its mistakes, challenge incorrect premises, and reject inappropriate requests.",
+      "published_at": "Th 2, 24 thg 8 2026 01:00:00 GMT",
+      "title": "Introducing ChatGPT - OpenAI",
+      "url": "https://openai.com/index/chatgpt/"
+    },
+    {
+      "description": "We\u2019re launching a pilot subscription plan for ChatGPT, a conversational AI that can chat with you, answer follow-up questions, and challenge incorrect assumptions.",
+      "published_at": "CN, 23 thg 8 2026 08:04:00 GMT",
+      "title": "Introducing ChatGPT Plus - OpenAI",
+      "url": "https://openai.com/index/chatgpt-plus/"
+    },
+    {
+      "description": "OpenAI operates the service on a freemium model. Users can interact with ChatGPT through text, audio, and image prompts. ChatGPT was quickly adopted, reaching 100 million monthly active users two months after its release and 900 million weekly active users in February 2026.",
+      "published_at": "CN, 23 thg 8 2026 13:04:00 GMT",
+      "title": "ChatGPT - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/ChatGPT"
+    },
+    {
+      "description": "Log in or sign up to ChatGPT",
+      "published_at": "Th 2, 24 thg 8 2026 04:14:00 GMT",
+      "title": "Get started | ChatGPT",
+      "url": "https://chatgpt.com/auth/login"
+    },
+    {
+      "description": "Download the ChatGPT app for Windows, Mac, iPhone, and Android. Access ChatGPT Work and Codex, use voice conversations, create images, and connect your files and apps.",
+      "published_at": "Th 2, 24 thg 8 2026 04:06:00 GMT",
+      "title": "Download ChatGPT",
+      "url": "https://chatgpt.com/download/"
+    },
+    {
+      "description": "ChatGPT helps you learn, create, and get things done. Ask questions, explore ideas, write content, analyze information, and more with AI.",
+      "published_at": "Th 2, 24 thg 8 2026 03:45:00 GMT",
+      "title": "Overview | ChatGPT",
+      "url": "https://chatgpt.com/overview/"
+    },
+    {
+      "description": "You can now have voice conversations with ChatGPT directly from your computer, starting with Voice Mode that has been available in ChatGPT at launch, with GPT\u20114o\u2019s new audio and video capabilities coming in the future.",
+      "published_at": "CN, 23 thg 8 2026 11:03:00 GMT",
+      "title": "Introducing GPT-4o and more tools to ChatGPT free users",
+      "url": "https://openai.com/index/gpt-4o-and-more-tools-to-chatgpt-free/"
+    },
+    {
+      "description": "More than 100 million people across 185 countries use ChatGPT weekly to learn something new, find creative inspiration, and get answers to their questions. Starting today, you can use ChatGPT instantly, without needing to sign-up.",
+      "published_at": "CN, 23 thg 8 2026 13:12:00 GMT",
+      "title": "Start using ChatGPT instantly - OpenAI",
+      "url": "https://openai.com/index/start-using-chatgpt-instantly/"
+    }
+  ],
+  "route": "ISSUER_IR",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

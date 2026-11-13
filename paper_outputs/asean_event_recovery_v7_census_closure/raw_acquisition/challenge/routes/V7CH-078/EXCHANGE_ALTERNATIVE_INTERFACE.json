@@ -1,0 +1,80 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:45:25.904602+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-078",
+  "final_url": "https://www.bing.com/search?format=rss&q=site%3Ahsx.vn+%22MBB%22+2025+company+announcement",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "site:hsx.vn \"MBB\" 2025 company announcement",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-078/EXCHANGE_ALTERNATIVE_INTERFACE.xml",
+  "response_bytes": 5464,
+  "response_sha256": "4c23a68ac6db1b1278730a3aab436c22dc8e8852c12f268e92009fa04c838312",
+  "result_count": 10,
+  "results": [
+    {
+      "description": "Ng\u00e2n h\u00e0ng TMCP Qu\u00e2n \u0110\u1ed9i (HOSE: MBB) \u0111\u01b0\u1ee3c th\u00e0nh l\u1eadp nga\u0300y 04/11/1994 v\u1edbi s\u1ed1 v\u1ed1n g\u1ea7n 20 t\u1ef7 \u0111\u1ed3ng, 25 nh\u00e2n s\u1ef1 v\u00e0 m\u1ed9t \u0111i\u1ec3m giao d\u1ecbch duy nh\u1ea5t t\u1ea1i 28A \u0110i\u1ec7n Bi\u00ean Ph\u1ee7, H\u00e0 N\u1ed9i.",
+      "published_at": "Th 2, 24 thg 8 2026 00:53:00 GMT",
+      "title": "MBB: Ng\u00e2n h\u00e0ng TMCP Qu\u00e2n \u0111\u1ed9i - VietstockFinance",
+      "url": "https://finance.vietstock.vn/MBB-ngan-hang-tmcp-quan-doi.htm"
+    },
+    {
+      "description": "KHACH HANG CA NHA , KHACH HANG DOANH NGHIEP , CA NHAN CAO CAP , KHACH HANG DINH CHE",
+      "published_at": "CN, 23 thg 8 2026 13:26:00 GMT",
+      "title": "MB NG\u00c2N H\u00c0NG QU\u00c2N \u0110\u1ed8I | MBBANK",
+      "url": "https://www.mbbank.com.vn/"
+    },
+    {
+      "description": "Ng\u00e2n h\u00e0ng Th\u01b0\u01a1ng m\u1ea1i c\u1ed5 ph\u1ea7n Qu\u00e2n \u0111\u1ed9i (M\u00e3 HOSE: MBB). Gi\u00e1 c\u1ed5 phi\u1ebfu ( s\u00e1ng 24/08/2026): 20.850 VN\u0110. Kh\u1ed1i l\u01b0\u1ee3ng 5.336.400. V\u1ed1n h\u00f3a tt: 209.933,4 t\u1ef7 VN\u0110. Tra c\u1ee9u c\u1ed5 phi\u1ebfu - GD c\u1ed5 \u0111\u00f4ng - T\u1ea3i BCTC tr\u00ean CafeF",
+      "published_at": "Th 2, 24 thg 8 2026 04:06:00 GMT",
+      "title": "MBB: Ng\u00e2n h\u00e0ng Th\u01b0\u01a1ng m\u1ea1i c\u1ed5 ph\u1ea7n Qu\u00e2n \u0111\u1ed9i (HOSE)",
+      "url": "https://cafef.vn/du-lieu/hose/mbb-ngan-hang-thuong-mai-co-phan-quan-doi.chn"
+    },
+    {
+      "description": "Xem th\u00f4ng tin chi ti\u1ebft v\u1ec1 c\u1ed5 phi\u1ebfu Ng\u00e2n h\u00e0ng TMCP Qu\u00e2n \u0111\u1ed9i (Ch\u1ee9ng kho\u00e1n MBB) g\u1ed3m \u0110\u1ecbnh Gi\u00e1, Bi\u1ec3u \u0110\u1ed3, L\u1ecbch Tr\u1ea3 C\u1ed5 T\u1ee9c, B\u00e1o C\u00e1o v\u1ec1 Ng\u00e2n h\u00e0ng TMCP Qu\u00e2n \u0111\u1ed9i v\u00e0 h\u01a1n th\u1ebf n\u1eefa.",
+      "published_at": "Th 2, 24 thg 8 2026 02:41:00 GMT",
+      "title": "Gi\u00e1 C\u1ed5 Phi\u1ebfu MBB H\u00f4m Nay + Bi\u1ec3u \u0110\u1ed3 & L\u1ecbch Tr\u1ea3 C\u1ed5 T\u1ee9c",
+      "url": "https://simplize.vn/co-phieu/MBB"
+    },
+    {
+      "description": "MBB: Ph\u00e2n t\u00edch t\u00e0i ch\u00ednh tr\u1ef1c quan, c\u00e2n \u0111\u1ed1i k\u1ebf to\u00e1n, k\u1ebft qu\u1ea3 kinh doanh, l\u01b0u chuy\u1ec3n ti\u1ec1n t\u1ec7, thuy\u1ebft minh b\u00e1o c\u00e1o t\u00e0i ch\u00ednh, ch\u1ec9 s\u1ed1 t\u00e0i ch\u00ednh, ch\u1ec9 ti\u00eau k\u1ebf ho\u1ea1ch",
+      "published_at": "CN, 23 thg 8 2026 17:36:00 GMT",
+      "title": "MBB: Ng\u00e2n h\u00e0ng TMCP Qu\u00e2n \u0111\u1ed9i - Ng\u00e2n h\u00e0ng Qu\u00e2n \u0111\u1ed9i (MB) - T\u00e0i ch\u00ednh ...",
+      "url": "https://finance.vietstock.vn/MBB/tai-chinh.htm"
+    },
+    {
+      "description": "Nh\u00e0 \u0111\u1ea7u t\u01b0 Th\u00f4ng b\u00e1o \u0110\u1ea1i h\u1ed9i \u0111\u1ed3ng c\u1ed5 \u0111\u00f4ng B\u00e1o c\u00e1o th\u01b0\u1eddng ni\u00ean B\u00e1o c\u00e1o t\u00e0i ch\u00ednh Qu\u1ea3n tr\u1ecb ng\u00e2n h\u00e0ng T\u00e0i li\u1ec7u Nh\u00e0 \u0111\u1ea7u t\u01b0",
+      "published_at": "Th 6, 21 thg 8 2026 17:10:00 GMT",
+      "title": "Nh\u00e0 \u0111\u1ea7u t\u01b0 - MBBank",
+      "url": "https://www.mbbank.com.vn/Investor/nha-dau-tu"
+    },
+    {
+      "description": "Do kh\u00f4ng c\u00f2n ngu\u1ed3n thu t\u1eeb b\u00e1n th\u00e0nh ph\u1ea9m, T\u1ed5ng C\u00f4ng ty CP \u0110\u1ea7u t\u01b0 ph\u00e1t tri\u1ec3n x\u00e2y d\u1ef1ng l\u1ed7 r\u00f2ng g\u1ea7n 7 t\u1ef7 \u0111\u1ed3ng trong qu\u00fd I n\u0103m nay. C\u00f4ng ty CP \u0110u",
+      "published_at": "Th 2, 24 thg 8 2026 04:28:00 GMT",
+      "title": "MBB - FireAnt",
+      "url": "https://fireant.vn/ma-chung-khoan/MBB"
+    },
+    {
+      "description": "Ng\u00e2n h\u00e0ng Th\u01b0\u01a1ng m\u1ea1i C\u1ed5 ph\u1ea7n Qu\u00e2n \u0111\u1ed9i (MBB) \u0111\u01b0\u1ee3c th\u00e0nh l\u1eadp t\u1eeb n\u0103m 1994 v\u1edbi m\u1ee5c ti\u00eau ban \u0111\u1ea7u l\u00e0 \u0111\u00e1p \u1ee9ng nhu c\u1ea7u d\u1ecbch v\u1ee5 t\u00e0i ch\u00ednh cho c\u00e1c Doanh nghi\u1ec7p Qu\u00e2n \u0111\u1ed9i. Ng\u00e2n h\u00e0ng ho\u1ea1t \u0111\u1ed9ng trong l\u0129nh v\u1ef1c huy \u0111\u1ed9ng v\u1ed1n, c\u1ea5p t\u00edn d\u1ee5ng v\u00e0 c\u00e1c d\u1ecbch v\u1ee5 t\u00e0i ch\u00ednh li\u00ean quan.",
+      "published_at": "Th 2, 24 thg 8 2026 01:07:00 GMT",
+      "title": "MBB: Ng\u00e2n h\u00e0ng TMCP Qu\u00e2n \u0111\u1ed9i | T\u1ed5ng quan | 24HMoney",
+      "url": "https://24hmoney.vn/stock/MBB"
+    },
+    {
+      "description": "Ng\u00e2n h\u00e0ng TMCP Qu\u00e2n \u0111\u1ed9i (MB, HOSE: MBB) v\u1eeba c\u00f4ng b\u1ed1 \u0111\u1ed3ng th\u1eddi 2 th\u00f4ng b\u00e1o v\u1ec1 ph\u01b0\u01a1ng \u00e1n t\u0103ng v\u1ed1n th\u00f4ng qua ph\u00e1t h\u00e0nh c\u1ed5 phi\u1ebfu tr\u1ea3 c\u1ed5 t\u1ee9c v\u00e0 ch\u00e0o b\u00e1n c\u1ed5 phi\u1ebfu cho c\u1ed5 \u0111\u00f4ng hi\u1ec7n h\u1eefu.",
+      "published_at": "Th 3, 04 thg 8 2026 11:54:00 GMT",
+      "title": "MB ch\u1ed1t quy\u1ec1n chia c\u1ed5 t\u1ee9c v\u00e0 ch\u00e0o b\u00e1n c\u1ed5 phi\u1ebfu, n\u00e2ng v\u1ed1n \u0111i\u1ec1u l\u1ec7 l\u00ean ...",
+      "url": "https://vietstock.vn/2026/08/mb-chot-quyen-chia-co-tuc-va-chao-ban-co-phieu-nang-von-dieu-le-len-hon-100600-ty-738-1476203.htm"
+    },
+    {
+      "description": "\u0110\u0103ng nh\u1eadp v\u00e0o t\u00e0i kho\u1ea3n ng\u00e2n h\u00e0ng MB d\u1ec5 d\u00e0ng v\u00e0 an to\u00e0n.",
+      "published_at": "Th 7, 22 thg 8 2026 01:03:00 GMT",
+      "title": "MBBank - MB | Login",
+      "url": "https://ma.mbbank.com.vn/"
+    }
+  ],
+  "route": "EXCHANGE_ALTERNATIVE_INTERFACE",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

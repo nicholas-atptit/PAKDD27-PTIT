@@ -1,0 +1,68 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:45:02.672102+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-035",
+  "final_url": "https://www.bing.com/search?format=rss&q=%22%22+%225296%22+2023+investor+relations+announcement",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "\"\" \"5296\" 2023 investor relations announcement",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-035/ISSUER_IR.xml",
+  "response_bytes": 4810,
+  "response_sha256": "e22d2db203066cd735ff5255b3622b488ab9320b4d64f9e33bc236f909e0462b",
+  "result_count": 8,
+  "results": [
+    {
+      "description": "Backgammon is a two player game. Both players have an equal opportunity to move first so it makes no difference which sideor which color checkers the players use.",
+      "published_at": "CN, 23 thg 8 2026 05:34:00 GMT",
+      "title": "backgammon instruction - board-game-rules.com",
+      "url": "https://board-game-rules.com/wp-content/uploads/2025/01/backgammon_Official-Rules.pdf"
+    },
+    {
+      "description": "Sew or Embroider a Custom Travel-Size Backgammon Game - START HERE! (3:23) Tips on How to Successfully Process Through This Course - Watch All the Videos First! (2:07) Backgammon Game Pieces (Coins, Candy, Buttons, and MORE) (5:48) Backgammon Printable Rules Skip This Online Course Mistake Preparation Backgammon Board Supply List (8:07)",
+      "published_at": "CN, 23 thg 8 2026 21:18:00 GMT",
+      "title": "Backgammon Printable Rules | Sewing Mastery Online Courses",
+      "url": "https://sewing-mastery.teachable.com/courses/2359202/lectures/50361591"
+    },
+    {
+      "description": "This concludes the basic rules and strategy of backgammon, but please note that the game is far more complex than it first appears. You will soon discover various interesting strategies and opportunities that are a wonderful part of the game. The inherent \"race\" element of backgammon is exciting and victory is always a thrilling experience.",
+      "published_at": "Th 2, 24 thg 8 2026 02:12:00 GMT",
+      "title": "Download Backgammon Game Rules in PDF format - GammonVillage",
+      "url": "https://www.gammonvillage.com/pdf/backgammon-rules.pdf"
+    },
+    {
+      "description": "These are our simplified rules of playing for learning how to play backgammon, with optional instructions for using the doubling cube + a printable scoresheet.",
+      "published_at": "CN, 23 thg 8 2026 19:45:00 GMT",
+      "title": "Easy Backgammon Rules of Play for Quick Learning - Walnut",
+      "url": "https://walnutstudiolo.com/blogs/blog/how-to-play-backgammon-game-rules"
+    },
+    {
+      "description": "Conclusion Backgammon blends chance and strategy through precise movement rules, doubling dynamics, and scoring variations. From the opening roll to the end of the game, each decision \u2014 whether making a legal move, offering a double, or initiating the bear-off process \u2014 shapes the outcome.",
+      "published_at": "CN, 23 thg 8 2026 09:01:00 GMT",
+      "title": "Official Backgammon Rules",
+      "url": "https://officialgamerules.org/game-rules/backgammon-rules/"
+    },
+    {
+      "description": "This is a concise set of backgammon rules that fit on a single page. A free PDF version of the rules is available for download.",
+      "published_at": "CN, 23 thg 8 2026 13:12:00 GMT",
+      "title": "Simple backgammon rules",
+      "url": "https://www.deluxebackgammon.co.uk/guides/simple-backgammon-rules/"
+    },
+    {
+      "description": "Backgammon Rules PDF This concise set of backgammon rules fits on a single A4 page. A more detailed explanation of the rules is available on this link: Backgammon rules.",
+      "published_at": "CN, 23 thg 8 2026 13:04:00 GMT",
+      "title": "Backgammon documents in PDF format",
+      "url": "https://www.deluxebackgammon.co.uk/guides/backgammon-documents-in-pdf-format/"
+    },
+    {
+      "description": "Find and save ideas about printable backgammon rules on Pinterest.",
+      "published_at": "Th 6, 21 thg 8 2026 23:22:00 GMT",
+      "title": "Printable Backgammon Rules - Pinterest",
+      "url": "https://www.pinterest.com/ideas/printable-backgammon-rules/901555031587/"
+    }
+  ],
+  "route": "ISSUER_IR",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

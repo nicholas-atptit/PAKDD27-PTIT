@@ -1,0 +1,513 @@
+{
+  "access_control_bypass_used": false,
+  "acquisition_method": "OFFICIAL_IDX_CANONICAL_MIRROR_EXACT_GAP_QUERY",
+  "archive_pages_inspected": 1,
+  "attempt_timestamp": "2026-08-24T05:29:40.453353+00:00",
+  "closure_evidence": "NONTERMINAL_EXACT_GAP_ATTEMPT;NO_COMPLETE_ENUMERATION_EVIDENCE",
+  "date_range_observed_end": "2023-08-24",
+  "date_range_observed_start": "2023-01-01",
+  "final_url": "https://block.idx.id/primary/NewsAnnouncement/GetAllAnnouncement?keywords=MEDC&pageNumber=1&pageSize=1000&dateFrom=20230101&dateTo=20230824&lang=en",
+  "http_access_result": "HTTP_200",
+  "http_status": 200,
+  "market": "Indonesia",
+  "notes": "Old-window IDX response cannot establish full archive enumeration.",
+  "ontology_filter_applied": false,
+  "primary_status_after": "PARTIAL",
+  "primary_status_before": "PARTIAL",
+  "provider_declared_total": 13,
+  "records_retrieved": 13,
+  "request_error": "",
+  "request_params": {
+    "dateFrom": "20230101",
+    "dateTo": "20230824",
+    "keywords": "MEDC",
+    "lang": "en",
+    "pageNumber": 1,
+    "pageSize": 1000
+  },
+  "request_url": "https://block.idx.id/primary/NewsAnnouncement/GetAllAnnouncement",
+  "response_bytes": 25266,
+  "response_headers": {
+    "Age": "0",
+    "CF-RAY": "a2fff5f7ecc70f10-HKG",
+    "Cache-Control": "public, max-age=300",
+    "Connection": "keep-alive",
+    "Content-Encoding": "gzip",
+    "Content-Type": "application/json; charset=utf-8",
+    "Date": "Mon, 24 Aug 2026 05:29:42 GMT",
+    "Expires": "-1",
+    "Permissions-Policy": "geolocation=(), camera=(), microphone=()",
+    "Referrer-Policy": "strict-origin-when-cross-origin",
+    "Server": "cloudflare",
+    "Set-Cookie": "EGRUM_BTM=27cd5bc6-ebb9-420b-ac88-57ba56259504#~#1.B.11||0; path=/; secure, __cf_bm=YX5nV9J83DjbYcJlBZMUc3WxgWsHAIvfrsjRlDEe7Nk-1787549382.3862514-1.0.1.1-Ur3KCfVAfM_qSDzjMHjQkT0H3Dfxbz3YQG5DIJvrgtasiX.lSwjubk.Uwe7_jJbAUk3cGsRNfM_GEPp0FQyAkzDDjBTvpPCFfDoPF8TZMIUp9fnDqd5hY1gJBn2D56sS; HttpOnly; SameSite=None; Secure; Path=/; Domain=idx.id; Expires=Mon, 24 Aug 2026 05:59:42 GMT",
+    "Strict-Transport-Security": "max-age=63072000; includeSubDomains; preload, max-age=31536000; includeSubDomains; preload",
+    "Transfer-Encoding": "chunked",
+    "X-Cache": "MISS",
+    "X-Cache-Hits": "0",
+    "X-Content-Type-Options": "nosniff, nosniff",
+    "X-Frame-Options": "SAMEORIGIN, SAMEORIGIN",
+    "X-Permitted-Cross-Domain-Policies": "strict-origin-when-cross-origin;",
+    "X-Served-By": "app1",
+    "X-XSS-Protection": "0",
+    "cf-cache-status": "DYNAMIC"
+  },
+  "response_json": {
+    "ItemCount": 13,
+    "Items": [
+      {
+        "AnnouncementNo": "EXT-051/MGT/INA/MEDC/VIII/2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/0bb9d5ff84_df00674853.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230807_MEDC_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31358706.pdf",
+            "PDFFilename": "0bb9d5ff84_df00674853.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/356f579f2f_fde19d78a4.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230807_MEDC_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31358706_lamp1.pdf",
+            "PDFFilename": "356f579f2f_fde19d78a4.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/fec52d1079_6df5b75f69.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230807_MEDC_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31358706_lamp2.pdf",
+            "PDFFilename": "fec52d1079_6df5b75f69.pdf"
+          }
+        ],
+        "Code": "MEDC                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230807150205-EXT-051/MGT/INA/MEDC/VIII/2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31358706-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31358706-0\",\"PDFFilename\":\"356f579f2f_fde19d78a4.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/356f579f2f_fde19d78a4.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230807_MEDC_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31358706_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31358706-0\",\"PDFFilename\":\"fec52d1079_6df5b75f69.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/fec52d1079_6df5b75f69.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230807_MEDC_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31358706_lamp2.pdf\"},{\"JMSXGroupID\":\"f-31358706-0\",\"PDFFilename\":\"0bb9d5ff84_df00674853.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202308/0bb9d5ff84_df00674853.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230807_MEDC_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31358706.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-08-07T15:02:05",
+        "Title": "Monthly Report of Securities Holders Registration"
+      },
+      {
+        "AnnouncementNo": "EXT-131/MGT/INA/MEDC/VII/2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/0a9d8b6117_c9cc9d9a72.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230731_MEDC_Rencana Penyampaian Laporan Keuangan_31356323.pdf",
+            "PDFFilename": "0a9d8b6117_c9cc9d9a72.pdf"
+          }
+        ],
+        "Code": "MEDC                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230731192538-EXT-131/MGT/INA/MEDC/VII/2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31356323-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "{\"JMSXGroupID\":\"f-31356323-0\",\"PDFFilename\":\"0a9d8b6117_c9cc9d9a72.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/0a9d8b6117_c9cc9d9a72.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230731_MEDC_Rencana Penyampaian Laporan Keuangan_31356323.pdf\"}",
+        "Perihal": null,
+        "PublishDate": "2023-07-31T19:25:38",
+        "Title": "Submission Plan of Financial Statement"
+      },
+      {
+        "AnnouncementNo": "EXT-090/MGT/INA/MEDC/VII/2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/e1464309f2_8ea43f3fd3.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230718_MEDC_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31342501.pdf",
+            "PDFFilename": "e1464309f2_8ea43f3fd3.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/145e877742_d8450bf061.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230718_MEDC_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31342501_lamp1.pdf",
+            "PDFFilename": "145e877742_d8450bf061.pdf"
+          }
+        ],
+        "Code": "MEDC                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230718120043-EXT-090/MGT/INA/MEDC/VII/2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31342501-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31342501-0\",\"PDFFilename\":\"145e877742_d8450bf061.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/145e877742_d8450bf061.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230718_MEDC_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31342501_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31342501-0\",\"PDFFilename\":\"e1464309f2_8ea43f3fd3.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/e1464309f2_8ea43f3fd3.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230718_MEDC_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31342501.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-07-18T12:00:43",
+        "Title": "Ownership Report or Any Changes in Ownership of Public Company Shares"
+      },
+      {
+        "AnnouncementNo": "EXT-074/MGT/INA/MEDC/VII/2023.",
+        "AnnouncementType": "(Form Koreksi)",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/b3b45f4664_f2c3835c5a.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230717_MEDC_Laporan Informasi dan Fakta Material_31342179.pdf",
+            "PDFFilename": "b3b45f4664_f2c3835c5a.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/1f15853043_c7b22f7a5b.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230717_MEDC_Laporan Informasi dan Fakta Material_31342179_lamp1.pdf",
+            "PDFFilename": "1f15853043_c7b22f7a5b.pdf"
+          }
+        ],
+        "Code": "MEDC                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230717153420-EXT-074/MGT/INA/MEDC/VII/2023._en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31342179-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31342179-0\",\"PDFFilename\":\"1f15853043_c7b22f7a5b.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/1f15853043_c7b22f7a5b.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230717_MEDC_Laporan Informasi dan Fakta Material_31342179_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31342179-0\",\"PDFFilename\":\"b3b45f4664_f2c3835c5a.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/b3b45f4664_f2c3835c5a.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230717_MEDC_Laporan Informasi dan Fakta Material_31342179.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-07-17T15:34:20",
+        "Title": "Material Information or Facts Report Report on Material Information of Facts  (CORRECTION)"
+      },
+      {
+        "AnnouncementNo": "EXT-170/MGT/INA/MEDC/VII/2023",
+        "AnnouncementType": "(Form Koreksi)",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/1277d78254_9debc6dc41.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230717_MEDC_Laporan Informasi dan Fakta Material_31342177.pdf",
+            "PDFFilename": "1277d78254_9debc6dc41.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/09b54fa73e_3b44450192.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230717_MEDC_Laporan Informasi dan Fakta Material_31342177_lamp1.pdf",
+            "PDFFilename": "09b54fa73e_3b44450192.pdf"
+          }
+        ],
+        "Code": "MEDC                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230717152729-EXT-170/MGT/INA/MEDC/VII/2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31342177-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31342177-0\",\"PDFFilename\":\"09b54fa73e_3b44450192.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/09b54fa73e_3b44450192.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230717_MEDC_Laporan Informasi dan Fakta Material_31342177_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31342177-0\",\"PDFFilename\":\"1277d78254_9debc6dc41.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/1277d78254_9debc6dc41.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230717_MEDC_Laporan Informasi dan Fakta Material_31342177.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-07-17T15:27:29",
+        "Title": "Material Information or Facts Report Report on Material Information of Facts  (CORRECTION)"
+      },
+      {
+        "AnnouncementNo": "EXT-078/MGT/INA/MEDC/VII/2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/a0b5a49db0_8b6013e39d.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230715_MEDC_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31341988.pdf",
+            "PDFFilename": "a0b5a49db0_8b6013e39d.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/a9017253ac_1983101bec.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230715_MEDC_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31341988_lamp1.pdf",
+            "PDFFilename": "a9017253ac_1983101bec.pdf"
+          }
+        ],
+        "Code": "MEDC                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230715102957-EXT-078/MGT/INA/MEDC/VII/2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31341988-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31341988-0\",\"PDFFilename\":\"a9017253ac_1983101bec.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/a9017253ac_1983101bec.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230715_MEDC_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31341988_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31341988-0\",\"PDFFilename\":\"a0b5a49db0_8b6013e39d.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/a0b5a49db0_8b6013e39d.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230715_MEDC_Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka_31341988.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-07-15T10:29:57",
+        "Title": "Ownership Report or Any Changes in Ownership of Public Company Shares"
+      },
+      {
+        "AnnouncementNo": "EXT-074/MGT/INA/MEDC/VII/2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/83487029b7_0fef15cffb.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230714_MEDC_Laporan Informasi dan Fakta Material_31341664.pdf",
+            "PDFFilename": "83487029b7_0fef15cffb.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/43cb806160_0662fca050.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230714_MEDC_Laporan Informasi dan Fakta Material_31341664_lamp1.pdf",
+            "PDFFilename": "43cb806160_0662fca050.pdf"
+          }
+        ],
+        "Code": "MEDC                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230714102553-EXT-074/MGT/INA/MEDC/VII/2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31341664-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31341664-0\",\"PDFFilename\":\"43cb806160_0662fca050.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/43cb806160_0662fca050.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230714_MEDC_Laporan Informasi dan Fakta Material_31341664_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31341664-0\",\"PDFFilename\":\"83487029b7_0fef15cffb.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/83487029b7_0fef15cffb.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230714_MEDC_Laporan Informasi dan Fakta Material_31341664.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-07-14T10:25:53",
+        "Title": "Material Information or Facts Report Report on Material Information of Facts "
+      },
+      {
+        "AnnouncementNo": "EXT-005/CFFT/INA/MEDC/VII/2023.",
+        "AnnouncementType": "(Form Koreksi)",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/7f51693a73_aca3fabfc9.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230711_MEDC_Laporan Penggunaan Dana Hasil Penawaran Umum_31340556.pdf",
+            "PDFFilename": "7f51693a73_aca3fabfc9.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/55d647ee6f_1ca90f74fb.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230711_MEDC_Laporan Penggunaan Dana Hasil Penawaran Umum_31340556_lamp1.pdf",
+            "PDFFilename": "55d647ee6f_1ca90f74fb.pdf"
+          }
+        ],
+        "Code": "MEDC                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230711161609-EXT-005/CFFT/INA/MEDC/VII/2023._en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31340556-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31340556-0\",\"PDFFilename\":\"55d647ee6f_1ca90f74fb.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/55d647ee6f_1ca90f74fb.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230711_MEDC_Laporan Penggunaan Dana Hasil Penawaran Umum_31340556_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31340556-0\",\"PDFFilename\":\"7f51693a73_aca3fabfc9.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/7f51693a73_aca3fabfc9.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230711_MEDC_Laporan Penggunaan Dana Hasil Penawaran Umum_31340556.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-07-11T16:16:09",
+        "Title": "Report of Use of Fund from The Public Offering (CORRECTION)"
+      },
+      {
+        "AnnouncementNo": "EXT-038/MGT/INA/MEDC/VII/2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/0cc6f73ab3_a5136cf218.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230707_MEDC_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31338470.pdf",
+            "PDFFilename": "0cc6f73ab3_a5136cf218.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/5b15b0e857_a307896d9d.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230707_MEDC_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31338470_lamp1.pdf",
+            "PDFFilename": "5b15b0e857_a307896d9d.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/dab1e4ed99_261cf8e124.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230707_MEDC_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31338470_lamp2.pdf",
+            "PDFFilename": "dab1e4ed99_261cf8e124.pdf"
+          }
+        ],
+        "Code": "MEDC                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230710153115-EXT-038/MGT/INA/MEDC/VII/2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31338470-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31338470-0\",\"PDFFilename\":\"5b15b0e857_a307896d9d.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/5b15b0e857_a307896d9d.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230707_MEDC_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31338470_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31338470-0\",\"PDFFilename\":\"dab1e4ed99_261cf8e124.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/dab1e4ed99_261cf8e124.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230707_MEDC_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31338470_lamp2.pdf\"},{\"JMSXGroupID\":\"f-31338470-0\",\"PDFFilename\":\"0cc6f73ab3_a5136cf218.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/0cc6f73ab3_a5136cf218.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230707_MEDC_Laporan Bulanan Registrasi Pemegang Efek/Perubahan Struktur Pemegang Saham_31338470.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-07-10T15:31:15",
+        "Title": "Monthly Report of Securities Holders Registration"
+      },
+      {
+        "AnnouncementNo": "Peng-P-00685/BEI.PP1/07-2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/a0170c0362_69467a0ec9.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230707_MEDC_Pengumuman Pencatatan Awal Obligasi dan Sukuk_31338878.pdf",
+            "PDFFilename": "a0170c0362_69467a0ec9.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/44cf62596c_2deaa1ebdb.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230707_MEDC_Pengumuman Pencatatan Awal Obligasi dan Sukuk_31338878_lamp1.pdf",
+            "PDFFilename": "44cf62596c_2deaa1ebdb.pdf"
+          }
+        ],
+        "Code": "MEDC                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230707153752-Peng-P-00685/BEI.PP1/07-2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31338878-0-1",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31338878-0-1\",\"PDFFilename\":\"44cf62596c_2deaa1ebdb.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/44cf62596c_2deaa1ebdb.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230707_MEDC_Pengumuman Pencatatan Awal Obligasi dan Sukuk_31338878_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31338878-0-1\",\"PDFFilename\":\"a0170c0362_69467a0ec9.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/a0170c0362_69467a0ec9.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230707_MEDC_Pengumuman Pencatatan Awal Obligasi dan Sukuk_31338878.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-07-07T15:37:52",
+        "Title": "Exchange Announcement Initial Listing of Corporate Bond/Sukuk"
+      },
+      {
+        "AnnouncementNo": "EXT-047/MGT/INA/MEDC/VII/2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/98b8b3fdd4_b38f7623ca.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230707_MEDC_Laporan Bulanan Aktivitas Eksplorasi_31338872.pdf",
+            "PDFFilename": "98b8b3fdd4_b38f7623ca.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/2f29505afc_c33c0ead11.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230707_MEDC_Laporan Bulanan Aktivitas Eksplorasi_31338872_lamp1.pdf",
+            "PDFFilename": "2f29505afc_c33c0ead11.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/d797d0d6d8_83c09feca8.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230707_MEDC_Laporan Bulanan Aktivitas Eksplorasi_31338872_lamp2.pdf",
+            "PDFFilename": "d797d0d6d8_83c09feca8.pdf"
+          }
+        ],
+        "Code": "MEDC                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230707152152-EXT-047/MGT/INA/MEDC/VII/2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31338872-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31338872-0\",\"PDFFilename\":\"2f29505afc_c33c0ead11.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/2f29505afc_c33c0ead11.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230707_MEDC_Laporan Bulanan Aktivitas Eksplorasi_31338872_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31338872-0\",\"PDFFilename\":\"d797d0d6d8_83c09feca8.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/d797d0d6d8_83c09feca8.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230707_MEDC_Laporan Bulanan Aktivitas Eksplorasi_31338872_lamp2.pdf\"},{\"JMSXGroupID\":\"f-31338872-0\",\"PDFFilename\":\"98b8b3fdd4_b38f7623ca.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/98b8b3fdd4_b38f7623ca.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230707_MEDC_Laporan Bulanan Aktivitas Eksplorasi_31338872.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-07-07T15:21:52",
+        "Title": "Monthly Exploration Activities Report"
+      },
+      {
+        "AnnouncementNo": "EXT-031/MGT/INA/MEDC/VII/2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/3682499cee_280b4c9b72.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230705_MEDC_Laporan Informasi dan Fakta Material_31337469.pdf",
+            "PDFFilename": "3682499cee_280b4c9b72.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/aaead3f573_9a6c745fdc.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230705_MEDC_Laporan Informasi dan Fakta Material_31337469_lamp1.pdf",
+            "PDFFilename": "aaead3f573_9a6c745fdc.pdf"
+          }
+        ],
+        "Code": "MEDC                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230705160420-EXT-031/MGT/INA/MEDC/VII/2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31337469-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31337469-0\",\"PDFFilename\":\"aaead3f573_9a6c745fdc.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/aaead3f573_9a6c745fdc.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230705_MEDC_Laporan Informasi dan Fakta Material_31337469_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31337469-0\",\"PDFFilename\":\"3682499cee_280b4c9b72.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/3682499cee_280b4c9b72.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230705_MEDC_Laporan Informasi dan Fakta Material_31337469.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-07-05T16:04:20",
+        "Title": "Material Information or Facts Report Report on Material Information of Facts "
+      },
+      {
+        "AnnouncementNo": "EXT-005/CFFT/INA/MEDC/VII/2023",
+        "AnnouncementType": "",
+        "Attachments": [
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/5d1d6e73d8_a2e669beba.pdf",
+            "IsAttachment": 0,
+            "OriginalFilename": "20230704_MEDC_Laporan Penggunaan Dana Hasil Penawaran Umum_31336665.pdf",
+            "PDFFilename": "5d1d6e73d8_a2e669beba.pdf"
+          },
+          {
+            "FullSavePath": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/9dc4be508c_493b61db59.pdf",
+            "IsAttachment": 1,
+            "OriginalFilename": "20230704_MEDC_Laporan Penggunaan Dana Hasil Penawaran Umum_31336665_lamp1.pdf",
+            "PDFFilename": "9dc4be508c_493b61db59.pdf"
+          }
+        ],
+        "Code": "MEDC                                                                                                ",
+        "Divisi": null,
+        "FormID": null,
+        "Id": "20230704141617-EXT-005/CFFT/INA/MEDC/VII/2023_en-us",
+        "IsHidden": false,
+        "ItemID": null,
+        "Jenis": "STOCK",
+        "JenisEmiten": null,
+        "JmsxGroupId": "f-31336665-0",
+        "KodeDivisi": null,
+        "Lang": null,
+        "PdfPath": "[{\"JMSXGroupID\":\"f-31336665-0\",\"PDFFilename\":\"9dc4be508c_493b61db59.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/9dc4be508c_493b61db59.pdf\",\"IsAttachment\":\"1\",\"OriginalFilename\":\"20230704_MEDC_Laporan Penggunaan Dana Hasil Penawaran Umum_31336665_lamp1.pdf\"},{\"JMSXGroupID\":\"f-31336665-0\",\"PDFFilename\":\"5d1d6e73d8_a2e669beba.pdf\",\"FullSavePath\":\"https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202307/5d1d6e73d8_a2e669beba.pdf\",\"IsAttachment\":\"0\",\"OriginalFilename\":\"20230704_MEDC_Laporan Penggunaan Dana Hasil Penawaran Umum_31336665.pdf\"}]",
+        "Perihal": null,
+        "PublishDate": "2023-07-04T14:16:17",
+        "Title": "Report of Use of Fund from The Public Offering"
+      }
+    ],
+    "PageCount": 1,
+    "PageNumber": 1,
+    "PageSize": 1000
+  },
+  "response_sha256": "4655a4fe9a7807c69f4ae839c72e0a9efcd83cc319a04ac45b25d17f6a285eac",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CELL_CLOSURE_CAPTURE_1.0",
+  "secondary_diagnostic_flags": "ARCHIVE_TRUNCATION;HISTORICAL_EXPORT_REQUIRED",
+  "security_id": "SEC-2e0e305d077f23f9025aa969",
+  "source": "IDX",
+  "source_type": "TIER_1_EXCHANGE",
+  "structurally_unresolved": true,
+  "ticker": "MEDC",
+  "warm_http_status": null,
+  "year": 2023
+}

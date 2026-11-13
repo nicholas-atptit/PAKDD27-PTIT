@@ -1,0 +1,80 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:44:52.917204+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-009",
+  "final_url": "https://www.bing.com/search?format=rss&q=site%3Aojk.go.id+%22Aneka+Tambang+Tbk.%22+OR+%22ANTM%22+2024",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "site:ojk.go.id \"Aneka Tambang Tbk.\" OR \"ANTM\" 2024",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-009/REGULATOR_ARCHIVE.xml",
+  "response_bytes": 4828,
+  "response_sha256": "a2f751ae618769d44a91101f149f09dc7acdde852a60f5a5e20ccf8ddd52632a",
+  "result_count": 10,
+  "results": [
+    {
+      "description": "Shin Egkantrong (Shin) -- Guitar Song Credits: Produced and Arranged by Panjavit Tangtongjit Lyrics and Composed by Nipat Srisawad Drums by Tunwa Sangsue (Dome - FOLK9) Recorded, Edited, and Mixed...",
+      "published_at": "CN, 23 thg 8 2026 07:57:00 GMT",
+      "title": "VVAS - XXXXX [Official Visualizer] - YouTube",
+      "url": "https://m.youtube.com/watch?v=UICIVSkeWkE"
+    },
+    {
+      "description": "Listen to Xxxxx Xxxxx (Xxxxx Xxxxxx Xxxxx) on Deezer: If We Lived Together U'd Never Leave the House (Swipe Up) | 200 | 20/04/2018 | 03:46. Sign up for free!",
+      "published_at": "Th 2, 24 thg 8 2026 05:18:00 GMT",
+      "title": "200 - Xxxxx Xxxxx (Xxxxx Xxxxxx Xxxxx) | Deezer",
+      "url": "https://www.deezer.com/en/track/483639232"
+    },
+    {
+      "description": "Pre-order of XXXXXXX. The moment the album is released you\u2019ll get unlimited streaming via the free Bandcamp app, plus a high-quality download in MP3, FLAC and more. Download available in 24-bit/48kHz. 1. 2. 3. 4. 5. 6. 7. 8. 9. 10. 11. 12. 13.",
+      "published_at": "CN, 23 thg 8 2026 11:03:00 GMT",
+      "title": "XXXXXXX | XXXXX XXXXXXX",
+      "url": "https://london2025.bandcamp.com/"
+    },
+    {
+      "description": "that is animal abuse to be fucking a Nigerian as a Korean 379 x @xxxxx Aug 21 Ew bro 347",
+      "published_at": "Th 2, 24 thg 8 2026 01:58:00 GMT",
+      "title": "x (@xxxxx) / X",
+      "url": "https://x.com/xxxxx"
+    },
+    {
+      "description": "Sign in to create & share playlists, get personalized recommendations, and more. Space Of Variations. XXXXX. EP \u2022 2020. 6 songs \u2022 20 minutes",
+      "published_at": "CN, 23 thg 8 2026 08:04:00 GMT",
+      "title": "XXXXX - YouTube Music",
+      "url": "https://music.youtube.com/playlist?list=OLAK5uy_kIHAAnEL7mmwdwrviv1sdv-opf-V_ncT0"
+    },
+    {
+      "description": "Define XXXXX. XXXXX synonyms, XXXXX pronunciation, XXXXX translation, English dictionary definition of XXXXX. Noun 1. XXX - the cardinal number that is the product of ten and three 30, thirty large integer - an integer equal to or greater than ten 2. XXX - abnormal...",
+      "published_at": "Th 2, 24 thg 8 2026 00:32:00 GMT",
+      "title": "XXXXX - definition of XXXXX by The Free Dictionary",
+      "url": "https://www.thefreedictionary.com/XXXXX"
+    },
+    {
+      "description": "Share your videos with friends, family, and the world",
+      "published_at": "CN, 23 thg 8 2026 08:11:00 GMT",
+      "title": "Xxxxx - YouTube",
+      "url": "https://www.youtube.com/playlist?list=PLtNE-FdEbMiqZwQnYaF91aC0JoJEjyZz-"
+    },
+    {
+      "description": "xxxxx proposes a radical, new space for artistic exploration, with essential contributions from a diverse range of artists, theorists, and scientists.",
+      "published_at": "CN, 23 thg 8 2026 08:04:00 GMT",
+      "title": "XXXXX - Xxxxx, Martin Howse - Google Books",
+      "url": "https://books.google.com/books/about/XXXXX.html?id=dL5_B1Pe3ZEC"
+    },
+    {
+      "description": "xxxxx Music Playlist on Gaana.com. Listen to xxxxx and download xxxxx songs on Gaana.com.",
+      "published_at": "CN, 23 thg 8 2026 09:08:00 GMT",
+      "title": "xxxxx Music Playlist: Best xxxxx MP3 Songs on Gaana.com",
+      "url": "https://gaana.com/playlist/gaanauser28838428-bdhab-xxxxx"
+    },
+    {
+      "description": "Listen to Xxxxx by LLing San on Apple Music. 2025. Duration: 2:22.",
+      "published_at": "CN, 23 thg 8 2026 10:13:00 GMT",
+      "title": "\u200eXxxxx \u2013 Song by LLing San \u2013 Apple Music",
+      "url": "https://music.apple.com/ml/song/xxxxx/1859805630"
+    }
+  ],
+  "route": "REGULATOR_ARCHIVE",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

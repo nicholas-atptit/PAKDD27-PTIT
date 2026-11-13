@@ -1,0 +1,80 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:45:00.180712+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-030",
+  "final_url": "https://www.bing.com/search?format=rss&q=%22%22+%225235SS%22+2022+investor+relations+announcement",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "\"\" \"5235SS\" 2022 investor relations announcement",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-030/ISSUER_IR.xml",
+  "response_bytes": 5682,
+  "response_sha256": "76ee538586bd4f342c79bef9169e8604ed92a2e9dd77b8634c8344bd2bb43d18",
+  "result_count": 10,
+  "results": [
+    {
+      "description": "ChatGPT DAN, Jailbreaks prompt. Contribute to 0xk1h0/ChatGPT_DAN development by creating an account on GitHub.",
+      "published_at": "Th 3, 21 thg 3 2023 10:43:00 GMT",
+      "title": "GitHub - 0xk1h0/ChatGPT_DAN: ChatGPT DAN, Jailbreaks prompt",
+      "url": "https://github.com/0xk1h0/ChatGPT_DAN"
+    },
+    {
+      "description": "Simple collaboration from your desktop Download GitHub Desktop Focus on what matters instead of fighting with Git. Whether you're new to Git or a seasoned user, GitHub Desktop simplifies your development workflow. Download for Windows (64bit)",
+      "published_at": "CN, 23 thg 8 2026 13:04:00 GMT",
+      "title": "Download GitHub Desktop",
+      "url": "https://desktop.github.com/download/"
+    },
+    {
+      "description": "Join the world's most widely adopted, AI-powered developer platform where millions of developers, businesses, and the largest open source community build software that advances humanity.",
+      "published_at": "CN, 14 thg 6 2026 17:48:00 GMT",
+      "title": "GitHub \u00b7 Change is constant. GitHub keeps you ahead.",
+      "url": "https://github.com/"
+    },
+    {
+      "description": "\u77e5\u4e4e\uff0c\u4e2d\u6587\u4e92\u8054\u7f51\u9ad8\u8d28\u91cf\u7684\u95ee\u7b54\u793e\u533a\u548c\u521b\u4f5c\u8005\u805a\u96c6\u7684\u539f\u521b\u5185\u5bb9\u5e73\u53f0\uff0c\u4e8e 2011 \u5e74 1 \u6708\u6b63\u5f0f\u4e0a\u7ebf\uff0c\u4ee5\u300c\u8ba9\u4eba\u4eec\u66f4\u597d\u7684\u5206\u4eab\u77e5\u8bc6\u3001\u7ecf\u9a8c\u548c\u89c1\u89e3\uff0c\u627e\u5230\u81ea\u5df1\u7684\u89e3\u7b54\u300d\u4e3a\u54c1\u724c\u4f7f\u547d\u3002\u77e5\u4e4e\u51ed\u501f\u8ba4\u771f\u3001\u4e13\u4e1a\u3001\u53cb\u5584\u7684\u793e\u533a\u6c1b\u56f4\u3001\u72ec\u7279\u7684\u4ea7\u54c1\u673a\u5236\u4ee5\u53ca\u7ed3\u6784\u5316\u548c\u6613\u83b7\u5f97\u7684\u4f18\u8d28\u5185\u5bb9\uff0c\u805a\u96c6\u4e86\u4e2d\u6587\u4e92\u8054\u7f51\u79d1\u6280\u3001\u5546\u4e1a\u3001\u5f71\u89c6 ...",
+      "published_at": "CN, 23 thg 8 2026 18:34:00 GMT",
+      "title": "\u77e5\u4e4e - \u6709\u95ee\u9898\uff0c\u5c31\u4f1a\u6709\u7b54\u6848",
+      "url": "https://www.zhihu.com/signin"
+    },
+    {
+      "description": "r/funny: Reddit's largest humor depository No personally identifying information, including anything hosted on platforms making that information public. Posts encouraging the harassment of any individual, group, community, or subreddit will be removed and may result in a ban. If necessary, a report will be made to the site administration. In accordance with Reddit's policies, there is zero ...",
+      "published_at": "Th 7, 17 thg 8 2024 05:47:00 GMT",
+      "title": "r/funny - Reddit",
+      "url": "https://www.reddit.com/r/funny/"
+    },
+    {
+      "description": "\u4e00\u89c9\u9192\u6765\uff0ccodex\u4e0echatgpt\u5408\u5e76\u6210\u4e86\u4e00\u4e2a\u7a0b\u5e8f\uff0c\u5404\u4f4d\u600e\u4e48\u770b\uff1f\u4f60\u8ba4\u4e3a\u8fd9\u4f1a\u66f4\u6709\u5229\u4e8e\u4f60\u7684\u5de5\u4f5c\u6d41\u5417\uff1fGPT-5.6\u5168\u9762\u2026",
+      "published_at": "CN, 23 thg 8 2026 16:25:00 GMT",
+      "title": "\u5982\u4f55\u770b\u5f85 Codex \u4e0eChatGPT \u5408\u5e76\uff0c\u5b9e\u9645\u4f7f\u7528\u4f53\u9a8c\u6709\u4ec0\u4e48\u53d8\u5316\uff1f",
+      "url": "https://www.zhihu.com/question/2058849029027632241"
+    },
+    {
+      "description": "Community for current and past members of the US Air Force.",
+      "published_at": "Th 7, 17 thg 8 2024 06:02:00 GMT",
+      "title": "United States Air Force Reddit",
+      "url": "https://www.reddit.com/r/AirForce/"
+    },
+    {
+      "description": "Awesome prompts powered by awesome-chatgpt-prompts-zh and awesome-chatgpt-prompts Automatically compresses chat history to support long conversations while also saving your tokens I18n: English, \u7b80\u4f53\u4e2d\u6587, \u7e41\u4f53\u4e2d\u6587, \u65e5\u672c\u8a9e, Fran\u00e7ais, Espa\u00f1ol, Italiano, T\u00fcrk\u00e7e, Deutsch, Ti\u1ebfng Vi\u1ec7t, \u0420\u0443\u0441\u0441\u043a\u0438\u0439, \u010ce\u0161tina, \ud55c\uad6d\uc5b4, Indonesia",
+      "published_at": "Th 2, 24 thg 8 2026 02:48:00 GMT",
+      "title": "GitHub - ChatGPTNextWeb/NextChat: Light and Fast AI Assistant. Support ...",
+      "url": "https://github.com/ChatGPTNextWeb/NextChat"
+    },
+    {
+      "description": "This repository contains the code for developing, pretraining, and finetuning a GPT-like LLM and is the official code repository for the book Build a Large Language Model (From Scratch). In Build a Large Language Model (From Scratch), you'll learn and understand how large language models (LLMs) work ...",
+      "published_at": "Th 3, 26 thg 3 2024 10:40:00 GMT",
+      "title": "GitHub - rasbt/LLMs-from-scratch: Implement a ChatGPT-like LLM in ...",
+      "url": "https://github.com/rasbt/LLMs-from-scratch"
+    },
+    {
+      "description": "ChatGPT\u662f\u7531OpenAI\u63a8\u51fa\u7684\u4e00\u6b3eAI\u804a\u5929\u5bf9\u8bdd\u673a\u5668\u4eba\uff0c\u80fd\u591f\u8fdb\u884c\u81ea\u7136\u8bed\u8a00\u4ea4\u4e92\uff0c\u5e2e\u52a9\u7528\u6237\u5b8c\u6210\u95ee\u7b54\u3001\u5199\u4f5c\u3001\u7f16\u7a0b\u7b49\u591a\u79cd\u4efb\u52a1\u3002",
+      "published_at": "CN, 23 thg 8 2026 03:10:00 GMT",
+      "title": "chatGPT\u5728\u56fd\u5185\u600e\u4e48\u4f7f\u7528\uff1f - \u77e5\u4e4e",
+      "url": "https://www.zhihu.com/question/1963658042986962975"
+    }
+  ],
+  "route": "ISSUER_IR",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

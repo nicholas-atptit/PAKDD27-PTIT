@@ -1,0 +1,95 @@
+Retrieved 2026-11-01 from https://www.pakdd2027.org/pages/calls/applied
+
+Applied Data Science Track Call for Papers — PAKDD 2027
+Home
+Dates
+Calls
+Research Track
+Applied Data Science Track
+Special Track on Large Language Models and Agentic AI
+Survey Track
+Author's Kit
+Organisation
+Organising Committee
+Awards
+Distinguished Research Contributions Award
+Distinguished Service Award
+Early Career Research Award
+Student Travel Award
+Visiting Wellington
+Past Conferences
+PAKDD 2026 · Hong Kong
+PAKDD 2025 · Sydney
+PAKDD 2024 · Taipei
+PAKDD 2023 · Osaka
+PAKDD 2022 · Chengdu
+Call for papers · Applied Data Science Track
+Applied Data Science Track
+PAKDD 2027 will be held exclusively in person. All accepted presentations must be delivered on-site.
+The 31st Pacific-Asia Conference on Knowledge Discovery and Data Mining (PAKDD) will take place in Wellington, New Zealand, on 29 June – 2 July 2027. The Applied Data Science Track is new for PAKDD 2027. It invites submissions presenting innovative, compelling, impactful applications of data science, machine learning, and knowledge discovery to real-world problems. The track aims to connect research and practice in both directions. It welcomes evidence on how data science methods perform under real-world constraints, including findings that expose limitations in current problem formulations, algorithms, model architectures, or evaluation methods, or reveal important tasks that research has yet to address. Accepted papers are published in the Conference Proceedings by Springer alongside the main research track.
+We welcome papers that examine what data science achieves, where it falls short, and what it takes to make it work in consequential real-world settings. Contributions may report deployed systems, field pilots, or evaluations that faithfully capture the intended setting's data, decisions, and operational constraints. This includes studies of unexpected or instructive failures, provided they investigate the reasons, support their explanations with evidence, and offer concrete lessons to help other practitioners avoid similar mistakes or discuss limitations of current methods that should be addressed by the scientific community. Authors should explain how their findings were validated, their practical implications, and what others working on comparable problems can learn from them.
+Methodological novelty is welcome but is not required. Papers using established methods must make a substantive applied contribution, for example, through non-trivial adaptation or integration, evaluation under realistic operational constraints, or new insight into when and why an approach succeeds or fails in practice. Strong submissions will demonstrate all three: substantial practical relevance, sound methodology and evaluation, and lessons that researchers and/or practitioners working on comparable problems can use. Merely applying an existing method to a real-world dataset is insufficient.
+Submissions follow the same format, platform, and timeline as the main research track. Papers must be formatted using the Springer LNCS template. Submissions are double-blind and limited to 12 pages, including references. Papers not conforming to these requirements may be rejected without review. Full submission policy, formatting guidelines, and instructions are available in the Author's Kit. Submit your paper through PAKDD 2027 on CMT.
+Key dates
+Submission deadlineFriday, 20 November 2026
+Acceptance notificationFriday, 26 February 2027
+Camera readyFriday, 19 March 2027
+All deadlines are 23:59 Anywhere on Earth (AoE). See important dates.
+Submissions
+What submissions should contain
+Papers submitted to this track should:
+Clearly describe the real-world problem being addressed, including the domain goals, operational constraints, and data characteristics such as scale, quality, and heterogeneity.
+Detail the methodology applied, including data preparation, modelling, evaluation procedure, and validation.
+Discuss the results and their domain impact, explaining the insights, implications, or improvements achieved in the real-world context and/or their scientific impact, explaining the limitations found in current problem formulations, algorithms, model architectures, or evaluation methods that should be addressed by the research community.
+The track accepts deployed systems, field pilots, case studies, and rigorous lab evaluations that reproduce the important conditions of intended use. Authors are required to explain the setting, operational constraints, appropriate baselines, and domain outcomes. In particular, running a standard algorithm on a real-world dataset by itself is insufficient; while we explicitly allow realistic laboratory validation (corresponding at least to TRL 4), being able to present measures of the project's impact in the domain is a strength.
+Transparency and reproducibility are strongly encouraged. Authors should make data and code publicly available wherever possible; however, restricted data or code do not disqualify a paper. Authors should still provide enough detail to assess the claims, and release what they can, such as an evaluation protocol, aggregate results, synthetic examples, or non-sensitive code.
+Evaluation criteria
+Submissions will be evaluated on:
+Relevance and significance of the real-world problem, including clearly described domain goals, data characteristics, operational constraints and consequences for the intended users or stakeholders.
+Soundness, clarity and transparency of the methodology and evaluation, including appropriate baselines, validation procedures, limitations, and sufficient detail or supporting materials for reproducibility.
+Evidence for practical outcomes, clearly labelled as observed in operation, observed in a pilot or estimated from realistic evaluation, with justified and appropriately qualified impact claims.
+Value and transferability of lessons for practitioners and domain experts, including carefully investigated failures, supported explanations of their causes, and guidance useful beyond the specific application.
+Contribution to future research through evidence identifying limitations in existing problem formulations, algorithms, models and evaluation methods, or establishing important tasks that deserve further investigation.
+Papers are not assessed on methodological novelty. Reviewers are asked to judge whether the work is useful, sound and instructive for practice, rather than whether it advances the state of the art in method development.
+Track topics
+Topics of interest
+The track welcomes work from any application domain. Topics include, but are not limited to, the following.
+Application Domains
+Health, medicine, and public health
+Finance, insurance, and risk
+Industry, manufacturing, and Industry 4.0
+Smart cities, transport, logistics, and supply chains
+Energy, climate, environment, and sustainability
+Agriculture, food systems, and primary industries
+Retail, e-commerce, advertising, and recommendation
+Telecommunications, networks, and infrastructure
+Government, public sector, and social good
+Science and engineering, including astronomy, biology, and materials
+Practice, Evaluation and Deployment
+Problem formulation and project organisation, including domain collaboration, stakeholder requirements, and practical needs that motivate new tasks or research questions
+Data collection, labelling, quality, preparation and integration, including limited or heterogeneous data
+Privacy, security, fairness and responsible governance, including data access, regulatory requirements and human oversight
+Method selection, adaptation and integration under practical constraints, including robustness, scalability, cost, latency and resource use
+System engineering and deployment, including integration with existing infrastructure and operational workflows
+Human-AI interaction and collaboration, including decision support, transparency, explainability, user trust and adoption
+Evaluation under realistic conditions, including offline validation, field pilots, domain-relevant metrics, comparison with existing practice, A/B testing and online evaluation
+Model monitoring and maintenance over time, including drift detection, retraining and adaptation to changing conditions
+Negative results and failure analysis, including limitations of existing methods or evaluation practices, supported explanations of failures, and transferable lessons from unsuccessful approaches, pilots or deployments
+Relationship to other tracks
+Papers whose primary contribution is a new method, algorithm or theoretical result should be submitted to the main Research Track, even where they are evaluated on real data. Papers reporting deployed systems and industrial case studies should be submitted here, including those built on large language models or agents. Papers whose primary contribution concerns large language models or agentic methods themselves should be submitted to the Special Track on Large Language Models and Agentic AI in Data Science.
+Track organisation
+Applied Data Science Track Chairs
+Slawomir Nowaczyk
+Halmstad University
+Sweden
+Carlos Soares
+University of Porto
+Portugal
+Questions about this track
+Email the Applied Data Science Track Chairs at applied@pakdd2027.org.
+PAKDD 2027
+The 31st Pacific-Asia Conference on Knowledge Discovery and Data Mining.
+Wellington, New Zealand
+29 June – 2 July 2027
+© 2026–2027 PAKDD 2027 Organising Committee. All rights reserved.
+Photography courtesy of Business Events Wellington.

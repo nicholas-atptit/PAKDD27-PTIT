@@ -1,0 +1,7 @@
+{
+  "at_utc": "2026-11-02T14:04:29.278568+00:00",
+  "checks": 17,
+  "pass_check": true,
+  "failed": [],
+  "scope": "Executable E4 completion; scientific limitations retained in separate release gates; final checksum verified separately"
+}

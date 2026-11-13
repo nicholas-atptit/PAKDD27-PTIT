@@ -1,0 +1,80 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:45:19.879450+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-066",
+  "final_url": "https://www.bing.com/search?format=rss&q=site%3Aset.or.th+%22ROBINS%22+2025+company+announcement",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "site:set.or.th \"ROBINS\" 2025 company announcement",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-066/EXCHANGE_ALTERNATIVE_INTERFACE.xml",
+  "response_bytes": 5377,
+  "response_sha256": "3e0e60d627802b7461b46782891d7cc54d986b9bd3792917a6a06aff51a3efbc",
+  "result_count": 10,
+  "results": [
+    {
+      "description": "Quote of the Day ... From what we get, we can make a living; what we give, however, makes a life. Arthur Ashe Inspirational, Kindness, Teaching",
+      "published_at": "Th 2, 24 thg 8 2026 01:15:00 GMT",
+      "title": "A-Z Quotes | Quotes for All Occasions",
+      "url": "https://www.azquotes.com/"
+    },
+    {
+      "description": "Give every day the chance to become the most beautiful day of your life. Mark Twain Beautiful, Giving, Beautiful Day 778 Copy quote",
+      "published_at": "Th 2, 24 thg 8 2026 03:09:00 GMT",
+      "title": "TOP 25 QUOTES BY MARK TWAIN (of 2407) | A-Z Quotes",
+      "url": "https://www.azquotes.com/author/14883-Mark_Twain"
+    },
+    {
+      "description": "\u3010\u30cd\u30a4\u30c6\u30a3\u30d6\u304c\u56de\u7b54\u3011\u300cquote of the day\u300d \u306f \"\u65e5\u672c\u8a9e\" \u3067\u306a\u3093\u3066\u8a00\u3046\u306e\uff1f\u8cea\u554f\u306b2\u4ef6\u306e\u56de\u7b54\u304c\u96c6\u307e\u3063\u3066\u3044\u307e\u3059\uff01Hinative\u3067\u306f\"\u65e5\u672c\u8a9e\"\u3084\u5916\u56fd\u8a9e\u306e\u52c9\u5f37\u3067\u6c17\u306b\u306a\u3063\u305f\u3053\u3068\u3092\u3001\u30cd\u30a4\u30c6\u30a3\u30d6\u30b9\u30d4\u30fc\u30ab\u30fc\u306b\u7c21\u5358\u306b\u8cea\u554f\u3067\u304d\u307e\u3059\u3002",
+      "published_at": "Th 7, 22 thg 8 2026 20:01:00 GMT",
+      "title": "\u3010quote of the day\u3011 \u306f \u65e5\u672c\u8a9e \u3067\u4f55\u3068\u8a00\u3044\u307e\u3059\u304b\uff1f | HiNative",
+      "url": "https://ja.hinative.com/questions/6562590"
+    },
+    {
+      "description": "Quote of the Day Protocol \u8fd9\u4e2a\u534f\u8bae\u6709\u4ec0\u4e48\u610f\u4e49\uff1f \u65e0\u610f\u4e2d\u770b\u5230\u8fd9\u4e2aRFC\u6587\u6863\uff0cRFC 865 - Quote of the Day Protocol \u3002 \u8be5\u6587\u6863\u5b9a\u4e49\u4e86\u4e00\u4e2a\u534f\u8bae\u53ebquote of the \u2026 \u663e\u793a\u5168\u90e8 \u5173\u6ce8\u8005 14",
+      "published_at": "CN, 23 thg 8 2026 01:30:00 GMT",
+      "title": "Quote of the Day Protocol \u8fd9\u4e2a\u534f\u8bae\u6709\u4ec0\u4e48\u610f\u4e49\uff1f - \u77e5\u4e4e",
+      "url": "https://www.zhihu.com/question/23918028"
+    },
+    {
+      "description": "\u300cQuote of the day\u300d\u3092\u65e5\u672c\u8a9e\u3067\u3069\u3046\u8a00\u3046\u304b\u306b\u3064\u3044\u3066\u306e\u8cea\u554f\u3068\u56de\u7b54\u304c\u63b2\u8f09\u3055\u308c\u3066\u3044\u307e\u3059\u3002",
+      "published_at": "Th 7, 22 thg 8 2026 13:56:00 GMT",
+      "title": "\u3010\" Quote of the day \"\u3011 \u306f \u65e5\u672c\u8a9e \u3067\u4f55\u3068\u8a00\u3044\u307e\u3059\u304b\uff1f | HiNative",
+      "url": "https://ja.hinative.com/questions/19515539"
+    },
+    {
+      "description": "\u5bf9\u65b9\u662f\u9ed1\u8272\u8f66\u5b50\uff0c\u6211\u7684\u662f\u94f6\u8272\uff0c\u7b2c\u4e00\u65f6\u95f4\u67e5\u770b\u4f24\u60c5\uff0c\u5bf9\u65b9\u53ea\u6389\u4e86\u70b9\u6f06\uff0c\u800c\u6211\u8f66\u5c41\u80a1\u584c\u4e86\u4e00\u534a\uff0c\u7b2c\u4e00\u53cd\u5e94\uff0c\u6253\u7535\u8bdd\u79c1\u4e86\uff0c\u4f30\u8ba1300~500\uff0c\u95ee\u9898\u662f\uff0c\u4e8b\u4e3b\u6ca1\u63a5\u7535\u8bdd \u597d\u5427~\u7b2c\u4e8c\u8ba1\u5212\uff0c\u62a5\u4fdd\u9669\u516c\u53f8 \u4eca\u5929\u7684\u4e3b\u89d2\uff0c\u5927\u5730\u4fdd\u9669\uff5e \u4e5f\u4e0d\u4e45\uff0c\u52d8\u6d4b\u5458\u5927\u69821\u4e2a\u591a\u5c0f\u65f6\u5c31\u5230\u4e86\uff08\u67d0\u5b8915\u5206\u949f\uff09 \u4e2d\u9014\u8fd8\u52a0\u4e86\u6211WX\u8981\u5730\u5740",
+      "published_at": "CN, 23 thg 8 2026 01:01:00 GMT",
+      "title": "\u5927\u5730\u4fdd\u9669 \u8f66\u9669\u600e\u4e48\u6837\uff1f - \u77e5\u4e4e",
+      "url": "https://www.zhihu.com/question/59903554"
+    },
+    {
+      "description": "Enjoy our funny quotes collection by famous authors, comedians and presidents. Best funny quotes selected by thousands of our users!",
+      "published_at": "Th 2, 24 thg 8 2026 03:16:00 GMT",
+      "title": "100 Funny Quotes That Will Make You Laugh (Instantly ...",
+      "url": "https://www.azquotes.com/quotes/topics/funny.html"
+    },
+    {
+      "description": "To spend each day with some laughter and some thought, to get your emotions going. To be enthusiastic every day and as Ralph Waldo Emerson said, 'Nothing great could be accomplished without enthusiasm,' to keep your dreams alive in spite of problems whatever you have.",
+      "published_at": "Th 7, 22 thg 8 2026 15:43:00 GMT",
+      "title": "TOP 25 QUOTES BY JIM VALVANO (of 52) | A-Z Quotes",
+      "url": "https://www.azquotes.com/author/14986-Jim_Valvano"
+    },
+    {
+      "description": "Quote of the Day June 22 I like the night. Without the dark, we'd never see the stars. Stephenie Meyer Life, Beauty, Beautiful",
+      "published_at": "Th 2, 24 thg 8 2026 04:14:00 GMT",
+      "title": "Quote of the Day | A-Z Quotes",
+      "url": "https://www.azquotes.com/quote_of_the_day.html"
+    },
+    {
+      "description": "Discover Anais Nin famous and rare quotes. Share Anais Nin quotations about writing, life and dreams. \"And the day came when the risk to...\"",
+      "published_at": "CN, 23 thg 8 2026 05:55:00 GMT",
+      "title": "TOP 25 QUOTES BY ANAIS NIN (of 520) | A-Z Quotes",
+      "url": "https://www.azquotes.com/author/10832-Anais_Nin"
+    }
+  ],
+  "route": "EXCHANGE_ALTERNATIVE_INTERFACE",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

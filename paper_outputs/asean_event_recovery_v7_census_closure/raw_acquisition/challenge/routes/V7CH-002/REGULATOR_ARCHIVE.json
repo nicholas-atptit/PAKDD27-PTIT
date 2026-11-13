@@ -1,0 +1,80 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:44:50.160798+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-002",
+  "final_url": "https://www.bing.com/search?format=rss&q=site%3Aojk.go.id+%22Erajaya+Swasembada+Tbk.%22+OR+%22ERAA%22+2024",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "site:ojk.go.id \"Erajaya Swasembada Tbk.\" OR \"ERAA\" 2024",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-002/REGULATOR_ARCHIVE.xml",
+  "response_bytes": 5426,
+  "response_sha256": "a59cf65f2b8f77459ea0f28821ebfe730ab783d183f5fd2956fa5a194f04257d",
+  "result_count": 10,
+  "results": [
+    {
+      "description": "Free online math calculator to add, subtract, multiply and divide positive and negative numbers. Online decimal calculator to find sum, difference and products of numbers.",
+      "published_at": "CN, 23 thg 8 2026 13:04:00 GMT",
+      "title": "Math Calculator",
+      "url": "https://www.calculatorsoup.com/calculators/math/math.php"
+    },
+    {
+      "description": "Use our free Integer Calculator to add and subtract positive and negative numbers and decimals with step-by-step solutions. This versatile integer calculator is designed for seamlessly adding and subtracting both integers and decimals.",
+      "published_at": "CN, 23 thg 8 2026 19:10:00 GMT",
+      "title": "Integer Calculator",
+      "url": "https://www.calculator.io/integer-calculator/"
+    },
+    {
+      "description": "Instead of just giving a final answer, Symbolab\u2019s AI Math Solver breaks problems down step-by-step. It shows what to do first, how each step builds on the last, and how each move brings you closer to the solution. It supports topics such as algebra, calculus, trigonometry, and more.",
+      "published_at": "CN, 23 thg 8 2026 13:12:00 GMT",
+      "title": "Math Solver - Trusted Online AI Math Calculator | Symbolab",
+      "url": "https://www.symbolab.com/"
+    },
+    {
+      "description": "Calculator to add and subtract integers and see the work.",
+      "published_at": "CN, 23 thg 8 2026 03:17:00 GMT",
+      "title": "Calculator to Add and Subtract Integers Showing the Work",
+      "url": "https://www.calculatorsoup.com/calculators/math/adding-and-subtracting-integers-calculator.php"
+    },
+    {
+      "description": "Step 1: Enter the Equation you want to solve into the editor. The equation calculator allows you to take a simple or complex equation and solve by best method possible. Step 2: Click the blue arrow to submit and see the result!",
+      "published_at": "CN, 23 thg 8 2026 08:18:00 GMT",
+      "title": "Equation Solver - Mathway",
+      "url": "https://www.mathway.com/Calculator/equation-solver"
+    },
+    {
+      "description": "100\u066a \u0645\u062c\u0627\u0646\u064a\u0629 \u0648\u0645\u0648\u062b\u0648\u0642\u0629 \u0639\u0628\u0631 \u0627\u0644\u0627\u0646\u062a\u0631\u0646\u062a \u0627\u0644\u0647 \u062d\u0627\u0633\u0628\u0647 \u062a\u0633\u0627\u0639\u062f\u0643 \u0639\u0644\u0649 \u062d\u0644 \u0623\u064a \u0645\u0634\u0627\u0643\u0644 \u0645\u062a\u0639\u0644\u0642\u0629 \u0628\u0627\u0644\u062d\u0633\u0627\u0628 \u0648\u062a\u0648\u0641\u0631 \u0644\u0643 \u0627\u0644\u0642\u064a\u0627\u0633\u0627\u062a \u0627\u0644\u062f\u0642\u064a\u0642\u0629.",
+      "published_at": "Th 2, 24 thg 8 2026 03:52:00 GMT",
+      "title": "\u0639\u0628\u0631 \u0627\u0644\u0627\u0646\u062a\u0631\u0646\u062a \u0627\u0644\u0647 \u062d\u0627\u0633\u0628\u0647 - 100\u066a \u062d\u0627\u0633\u0628\u0627\u062a \u0645\u062c\u0627\u0646\u064a\u0629 \u0648\u062f\u0642\u064a\u0642\u0629",
+      "url": "https://calculator-online.net/ar/"
+    },
+    {
+      "description": "Symbolab: \u062d\u0644 \u0645\u0633\u0627\u0626\u0644 \u0631\u064a\u0627\u0636\u064a\u0651\u0629 - \u062a\u062d\u0644\u0651 \u062a\u0645\u0627\u0631\u064a\u0646 \u062c\u0628\u0631\u064a\u0651\u0629\u060c \u062a\u0645\u0627\u0631\u064a\u0646 \u0645\u062b\u0644\u0651\u062b\u0627\u062a\u064a\u0651\u0629 \u062e\u0637\u0648\u0629 \u0628\u062e\u0637\u0648\u0629",
+      "published_at": "CN, 23 thg 8 2026 14:30:00 GMT",
+      "title": "Symbolab - \u0622\u0644\u0629 \u062d\u0627\u0633\u0628\u0629 \u0631\u064a\u0627\u0636\u064a\u0629 \u0648\u062d\u0644 \u0627\u0644\u0645\u0634\u0643\u0644\u0627\u062a \u0628\u0627\u0644\u0630\u0643\u0627\u0621 \u0627\u0644\u0627\u0635\u0637\u0646\u0627\u0639\u064a",
+      "url": "https://ar.symbolab.com/"
+    },
+    {
+      "description": "This is a free online math calculator together with a variety of other free math calculators that compute standard deviation, percentage, fractions, and more.",
+      "published_at": "CN, 23 thg 8 2026 13:04:00 GMT",
+      "title": "Math Calculators",
+      "url": "https://www.calculator.net/math-calculator.html"
+    },
+    {
+      "description": "0 1 2 3 4 5 6 7 8 9 . \u064a\u0645\u0643\u0646 \u0627\u0633\u062a\u062e\u062f\u0627\u0645 \u0627\u0644\u0645\u0641\u062a\u0627\u062d \u0644\u0625\u062f\u062e\u0627\u0644 \u0627\u0644\u0631\u0642\u0645 + - * / \u064a\u0645\u0643\u0646 \u0627\u0633\u062a\u062e\u062f\u0627\u0645 \u0627\u0644\u0645\u0641\u062a\u0627\u062d \u0644\u0625\u062f\u062e\u0627\u0644 \u0639\u0627\u0645\u0644 \u062d\u0633\u0627\u0628\u064a Backspace \u064a\u0645\u0643\u0646 \u0627\u0633\u062a\u062e\u062f\u0627\u0645 \u0627\u0644\u0645\u0641\u062a\u0627\u062d \u0644\u0645\u0633\u062d \u0627\u0644\u0623\u0631\u0642\u0627\u0645 \u0627\u0644\u0623\u062e\u064a\u0631\u0629",
+      "published_at": "Th 5, 20 thg 8 2026 13:01:00 GMT",
+      "title": "\u0622\u0644\u0629 \u062d\u0627\u0633\u0628\u0629 | \u0622\u0644\u0629 \u062d\u0627\u0633\u0628\u0629 \u0639\u0644\u0645\u064a\u0629 \u0639\u0644\u0649 \u0627\u0644\u0625\u0646\u062a\u0631\u0646\u062a \u060c \u0628\u0633\u064a\u0637\u0629 \u060c \u0648\u0634\u0627\u0634\u0629 \u0643\u0627\u0645\u0644\u0629",
+      "url": "https://calculator.advernesia.com/ar/"
+    },
+    {
+      "description": "Basic Online Calculator with 10-digit keypad and 4 functions to add, subtract, multiply and divide numbers. Includes basic handheld calculator functions for square, square root, percent, sign change, Pi and memory.",
+      "published_at": "CN, 23 thg 8 2026 13:04:00 GMT",
+      "title": "Calculator | The Online Calculator",
+      "url": "https://www.theonlinecalculator.com/"
+    }
+  ],
+  "route": "REGULATOR_ARCHIVE",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

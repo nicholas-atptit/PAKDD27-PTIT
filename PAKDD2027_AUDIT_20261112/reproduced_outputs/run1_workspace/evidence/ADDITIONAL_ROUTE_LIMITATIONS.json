@@ -1,0 +1,29 @@
+{
+  "recorded_utc": "2026-11-02T13:49:13.938363+00:00",
+  "entries": [
+    {
+      "packet_ids": "HA-0242;HA-0268;HA-0293",
+      "url": "https://www.map.co.id/investor/disclosure/",
+      "status": "PRIOR_CONTINUATION_WEB_OPEN_403_NOT_RETRIED",
+      "basis": "Primary indexed portal listed May2026 acquisition/MTO titles, but web open returned403. No original bytes or authenticated full transaction facts admitted."
+    },
+    {
+      "packet_ids": "HA-0150",
+      "url": "https://www.klcc.com.my/",
+      "status": "SHARED_ISSUER_ROUTE_DNS_FAILURE_REUSED_FROM_HA0099",
+      "basis": "Same issuer route as KLCCP acquisition; no repeated blocked/failed endpoint. EPF holder title does not authenticate original document contents."
+    },
+    {
+      "packet_ids": "HA-0142",
+      "url": "https://gudanggaramtbk.com/en/investor/",
+      "status": "CAPTURED_ISSUER_ARCHIVE_LACKS_SAMPLED_19SEPT2025_CLARIFICATION",
+      "basis": "2025 disclosure archive shows May capital increase and March reduction; sampled September exchange clarification not present. Do not substitute unrelated filings."
+    },
+    {
+      "packet_ids": "HA-0191",
+      "url": "https://ir.ptpp.co.id/",
+      "status": "PRIMARY_ROUTE_NETWORK_ERROR",
+      "basis": "Original June2024 sanction document not recovered. Later annual-report index is retrospective context and not an authenticated same-document substitute."
+    }
+  ]
+}

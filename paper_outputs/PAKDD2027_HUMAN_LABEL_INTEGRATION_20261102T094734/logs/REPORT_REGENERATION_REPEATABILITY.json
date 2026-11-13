@@ -1,0 +1,258 @@
+{
+  "files_checked": 42,
+  "all_identical": true,
+  "files": [
+    {
+      "path": "BASELINE_VS_HUMAN_CORRECTED.csv",
+      "before": "fdd5a39adccb1466863cc73d62eff0c59d24ac73484384f287a0f347f376652f",
+      "after": "fdd5a39adccb1466863cc73d62eff0c59d24ac73484384f287a0f347f376652f",
+      "matches": true
+    },
+    {
+      "path": "DATASET_SCHEMA.csv",
+      "before": "0e94084e618cd1a76e8f2de97dbf2194d9919b1a2f3ea1755b7145dc315616a8",
+      "after": "0e94084e618cd1a76e8f2de97dbf2194d9919b1a2f3ea1755b7145dc315616a8",
+      "matches": true
+    },
+    {
+      "path": "DATASET_SCHEMAS.md",
+      "before": "07fc22f3611d034f369c103784031b1dd47c43126869565df4440c23a0a365ff",
+      "after": "07fc22f3611d034f369c103784031b1dd47c43126869565df4440c23a0a365ff",
+      "matches": true
+    },
+    {
+      "path": "DOWNSTREAM_IMPACT_HUMAN.md",
+      "before": "b33fcd49072103dd618e0580bbc56636c6d1d5d344d8157448df2309907c9f59",
+      "after": "b33fcd49072103dd618e0580bbc56636c6d1d5d344d8157448df2309907c9f59",
+      "matches": true
+    },
+    {
+      "path": "EVENT_LEVEL_CHANGE_ATTRIBUTION.csv",
+      "before": "1f1d6e8efd72aa692f86a11972768d70dba94ab55a233689dcd05f17e86e5895",
+      "after": "1f1d6e8efd72aa692f86a11972768d70dba94ab55a233689dcd05f17e86e5895",
+      "matches": true
+    },
+    {
+      "path": "evidence\\SOURCE_AVAILABILITY_BY_STRATUM.csv",
+      "before": "5e812fa6af08b7ed66efe2fc5ec97a77509578766e8b88d097575bea94007001",
+      "after": "5e812fa6af08b7ed66efe2fc5ec97a77509578766e8b88d097575bea94007001",
+      "matches": true
+    },
+    {
+      "path": "FALSE_EXCLUSION_UNCERTAINTY_REPORT.md",
+      "before": "e9e2cfb2ff59f6b59a4dab7fab8758b63c9d2f2fc32f0e084096418bf8dfb058",
+      "after": "e9e2cfb2ff59f6b59a4dab7fab8758b63c9d2f2fc32f0e084096418bf8dfb058",
+      "matches": true
+    },
+    {
+      "path": "FINAL_EVIDENCE_LEDGER.csv",
+      "before": "41658a484e8eea50f7821f84a6019935a4d0c498249e0814de638d5f3e69e120",
+      "after": "41658a484e8eea50f7821f84a6019935a4d0c498249e0814de638d5f3e69e120",
+      "matches": true
+    },
+    {
+      "path": "FINAL_HUMAN_REFERENCED_RESULTS.csv",
+      "before": "3c26b2cf0fc1ba552cfbdf2c8ec0a3a47dbc585e2b438bbbf84bacbbe489cc6b",
+      "after": "3c26b2cf0fc1ba552cfbdf2c8ec0a3a47dbc585e2b438bbbf84bacbbe489cc6b",
+      "matches": true
+    },
+    {
+      "path": "FINAL_HUMAN_VALIDATION_REPORT.md",
+      "before": "f2e445e439826c86d4cd58ddbe03f739b212b6fca6007f32e5b37f0debc497f5",
+      "after": "f2e445e439826c86d4cd58ddbe03f739b212b6fca6007f32e5b37f0debc497f5",
+      "matches": true
+    },
+    {
+      "path": "FINAL_SCIENTIFIC_ACCEPTANCE_AFTER_HUMAN_LABELS.md",
+      "before": "aecc3082b43c1aeffffcc56c5b440e68823ac0d5030f7c7ca8eed141cb65eecb",
+      "after": "aecc3082b43c1aeffffcc56c5b440e68823ac0d5030f7c7ca8eed141cb65eecb",
+      "matches": true
+    },
+    {
+      "path": "HUMAN_ADJUDICATION_REQUIRED.csv",
+      "before": "7d51aac2c9acb4fbb8a409312c44ccda02bc371aa3c8090f186a806a6338e94a",
+      "after": "7d51aac2c9acb4fbb8a409312c44ccda02bc371aa3c8090f186a806a6338e94a",
+      "matches": true
+    },
+    {
+      "path": "HUMAN_AI_LABEL_COMPARISON.csv",
+      "before": "a5453cabf37b4e4f85a4eed95c86a20a8c2687c2b28752532611de0dcc2e6fdb",
+      "after": "a5453cabf37b4e4f85a4eed95c86a20a8c2687c2b28752532611de0dcc2e6fdb",
+      "matches": true
+    },
+    {
+      "path": "HUMAN_CANONICAL_EVENT_RECONCILIATION.csv",
+      "before": "4bf60a19824a9ccc7deee132d39e111ec7cb059391bfe6524cd7e753d3a694bd",
+      "after": "4bf60a19824a9ccc7deee132d39e111ec7cb059391bfe6524cd7e753d3a694bd",
+      "matches": true
+    },
+    {
+      "path": "HUMAN_CONSENSUS_LABELS.csv",
+      "before": "59955462fbb3d0d859c3be8d588de011430d2ea9664e0dee6a384b61bb5d14f2",
+      "after": "59955462fbb3d0d859c3be8d588de011430d2ea9664e0dee6a384b61bb5d14f2",
+      "matches": true
+    },
+    {
+      "path": "HUMAN_CORRECTED_COHORT_FLOW.csv",
+      "before": "796a8a7e2e7a4b6a7bf1543981a260126a001c6bd268b7f470202054e6e038ab",
+      "after": "796a8a7e2e7a4b6a7bf1543981a260126a001c6bd268b7f470202054e6e038ab",
+      "matches": true
+    },
+    {
+      "path": "HUMAN_CORRECTED_KM_CURVES.csv",
+      "before": "288cd11355457af3bc7f4432fa368d08ad53bc4b924f1c463b3904b9f285605b",
+      "after": "288cd11355457af3bc7f4432fa368d08ad53bc4b924f1c463b3904b9f285605b",
+      "matches": true
+    },
+    {
+      "path": "HUMAN_FALSE_NEGATIVE_LEDGER.csv",
+      "before": "b5ba31fce704e551f744dfea7fe5417a3c92f8ec3525531a482c93f61c41c027",
+      "after": "b5ba31fce704e551f744dfea7fe5417a3c92f8ec3525531a482c93f61c41c027",
+      "matches": true
+    },
+    {
+      "path": "HUMAN_INFORMED_EVENT_LEVEL_OUTCOMES.csv",
+      "before": "a69800aa5b00c1c8121e2542cffbde7ca8f749ad20512019862bd116c700b464",
+      "after": "a69800aa5b00c1c8121e2542cffbde7ca8f749ad20512019862bd116c700b464",
+      "matches": true
+    },
+    {
+      "path": "HUMAN_INFORMED_EVENT_REGISTRY.csv",
+      "before": "6526097a9fbee3bc64aa2b98f2ee4ae6fe02ccc4cabfb57f694c91904f3359b9",
+      "after": "6526097a9fbee3bc64aa2b98f2ee4ae6fe02ccc4cabfb57f694c91904f3359b9",
+      "matches": true
+    },
+    {
+      "path": "HUMAN_INFORMED_EVENT_TIMELINE.csv",
+      "before": "71a9b8bb8eda766e0041ecbbee2ce79a4babc2f97df93ad6b99f14fdce5cab88",
+      "after": "71a9b8bb8eda766e0041ecbbee2ce79a4babc2f97df93ad6b99f14fdce5cab88",
+      "matches": true
+    },
+    {
+      "path": "HUMAN_LABEL_VALIDATION_REPORT.md",
+      "before": "0f9b0eeb6b06acea708d1018bb3727973ace4d87bc9061d54ecc9723fcaf4e23",
+      "after": "0f9b0eeb6b06acea708d1018bb3727973ace4d87bc9061d54ecc9723fcaf4e23",
+      "matches": true
+    },
+    {
+      "path": "HUMAN_REFERENCED_QC_METRICS.csv",
+      "before": "856057a547879528604dd077d5ae256787356c832132d2b5089a620f3c6df25e",
+      "after": "856057a547879528604dd077d5ae256787356c832132d2b5089a620f3c6df25e",
+      "matches": true
+    },
+    {
+      "path": "HUMAN_SOURCE_CONFLICTS.md",
+      "before": "43b9d4acbd8f03a35113b47ef92874f87802306aae3b28fa0ec4b05ffcbffb99",
+      "after": "43b9d4acbd8f03a35113b47ef92874f87802306aae3b28fa0ec4b05ffcbffb99",
+      "matches": true
+    },
+    {
+      "path": "HUMAN_WEIGHTED_FALSE_EXCLUSION_ESTIMATES.csv",
+      "before": "ea6bb6b7f791ddeb4388abff1f98034e3bb46ae62a7ca8ebc4d0b75b5aa60cd9",
+      "after": "ea6bb6b7f791ddeb4388abff1f98034e3bb46ae62a7ca8ebc4d0b75b5aa60cd9",
+      "matches": true
+    },
+    {
+      "path": "MANIFEST_SCOPE.md",
+      "before": "612587c277d2fa02b494afdd7954fb9c09a5110d5c818c09ec772678b6def34b",
+      "after": "612587c277d2fa02b494afdd7954fb9c09a5110d5c818c09ec772678b6def34b",
+      "matches": true
+    },
+    {
+      "path": "outputs\\DEPENDENCE_RECURRENT_EVENT_DIAGNOSTICS.csv",
+      "before": "5d559fa4eac744c412d7ae2190c536aa75e97cad20141f8f44007fec194d1779",
+      "after": "5d559fa4eac744c412d7ae2190c536aa75e97cad20141f8f44007fec194d1779",
+      "matches": true
+    },
+    {
+      "path": "outputs\\EVENT_FAMILY_DISTRIBUTIONS.csv",
+      "before": "85fdf304de8f87082c663e40ad4cdc2a3d3ed043ae3219a6baee7f5b0fca710c",
+      "after": "85fdf304de8f87082c663e40ad4cdc2a3d3ed043ae3219a6baee7f5b0fca710c",
+      "matches": true
+    },
+    {
+      "path": "outputs\\HUMAN_WEIGHTED_QC_SENSITIVITY.csv",
+      "before": "b136ddba198fce023a8d9f25b49702590f805554e5badc4115abc5bd49c95675",
+      "after": "b136ddba198fce023a8d9f25b49702590f805554e5badc4115abc5bd49c95675",
+      "matches": true
+    },
+    {
+      "path": "outputs\\INDEPENDENT_PRICE_GATE_REFERENCE_RESULTS.csv",
+      "before": "191f352433a15d283ec91e83d7f1f6df8ce6cfe5e0a9d4eb108d8c1ac2362034",
+      "after": "191f352433a15d283ec91e83d7f1f6df8ce6cfe5e0a9d4eb108d8c1ac2362034",
+      "matches": true
+    },
+    {
+      "path": "outputs\\SCIENTIFIC_ACCEPTANCE_GATES.csv",
+      "before": "525fa9fc28f641606da81c5c125f4ba39cbd711a472386490b3829fd05d1f1f7",
+      "after": "525fa9fc28f641606da81c5c125f4ba39cbd711a472386490b3829fd05d1f1f7",
+      "matches": true
+    },
+    {
+      "path": "PAKDD2027_APPLIED_DATA_SCIENCE_EVIDENCE_READINESS.md",
+      "before": "a45467a3667325a5b2918ca3cd66e6565821620ba15a241c83c15aac50b0faa6",
+      "after": "a45467a3667325a5b2918ca3cd66e6565821620ba15a241c83c15aac50b0faa6",
+      "matches": true
+    },
+    {
+      "path": "QC_ABLATION_HUMAN.csv",
+      "before": "36a695c6e685ba8abd4c41c17ae42a9f4ce4d66849c577bacdb7479728b599ff",
+      "after": "36a695c6e685ba8abd4c41c17ae42a9f4ce4d66849c577bacdb7479728b599ff",
+      "matches": true
+    },
+    {
+      "path": "QC_CONFUSION_MATRICES.csv",
+      "before": "84cfac28bc17f0ffccb029c5d91a4d90724af5971e5b28801b7123fdf59eb033",
+      "after": "84cfac28bc17f0ffccb029c5d91a4d90724af5971e5b28801b7123fdf59eb033",
+      "matches": true
+    },
+    {
+      "path": "QC_GATE_EFFECTIVENESS_HUMAN.csv",
+      "before": "65f4022f5a11941ece4041f42dd950039543af0df3478e0fadbedb475ddc4114",
+      "after": "65f4022f5a11941ece4041f42dd950039543af0df3478e0fadbedb475ddc4114",
+      "matches": true
+    },
+    {
+      "path": "QC_UNSURE_COVERAGE_REPORT.md",
+      "before": "8c6e03315d1352924a8d55a5788a005144683a024900e3de6d307aeecbdd723d",
+      "after": "8c6e03315d1352924a8d55a5788a005144683a024900e3de6d307aeecbdd723d",
+      "matches": true
+    },
+    {
+      "path": "README_REPRODUCE.md",
+      "before": "801bac18f705b377b07b4a4c469972d7899db636c9e0255bcfc0b366cefde3c3",
+      "after": "801bac18f705b377b07b4a4c469972d7899db636c9e0255bcfc0b366cefde3c3",
+      "matches": true
+    },
+    {
+      "path": "REVIEWER_AGREEMENT_RESULTS.csv",
+      "before": "1216f014faa6f2eae7831be1ae7b2cb6314b66565d3b969f440ed43ee3dd8cce",
+      "after": "1216f014faa6f2eae7831be1ae7b2cb6314b66565d3b969f440ed43ee3dd8cce",
+      "matches": true
+    },
+    {
+      "path": "REVIEWER_DISAGREEMENT_LEDGER.csv",
+      "before": "efc0025b4bca16ffec2a8d150f6ff14f41f0d0044a6dfea6f48d0252aa853ef5",
+      "after": "efc0025b4bca16ffec2a8d150f6ff14f41f0d0044a6dfea6f48d0252aa853ef5",
+      "matches": true
+    },
+    {
+      "path": "SOURCE_VERSION_HISTORY.md",
+      "before": "b5432f0fbf8bf4c5db95c394fdb29c8672c09af9161d3479edc2d2eb8bb36e86",
+      "after": "b5432f0fbf8bf4c5db95c394fdb29c8672c09af9161d3479edc2d2eb8bb36e86",
+      "matches": true
+    },
+    {
+      "path": "SOURCE_VERSION_MANIFEST.csv",
+      "before": "82266c8eccccaaf2cc66340f8912972df5a9871ba2224045f28a1f1694398c99",
+      "after": "82266c8eccccaaf2cc66340f8912972df5a9871ba2224045f28a1f1694398c99",
+      "matches": true
+    },
+    {
+      "path": "SURVIVAL_IDENTIFIABILITY_HUMAN.csv",
+      "before": "ebb36655cfb9f3287a8cab7c15a1f39ee7cf53aab72b8259bd4d4e3f7097f014",
+      "after": "ebb36655cfb9f3287a8cab7c15a1f39ee7cf53aab72b8259bd4d4e3f7097f014",
+      "matches": true
+    }
+  ]
+}

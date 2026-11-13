@@ -1,0 +1,80 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:45:02.556044+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-032",
+  "final_url": "https://www.bing.com/search?format=rss&q=site%3Abursamalaysia.com+%226742%22+2022+company+announcement",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "site:bursamalaysia.com \"6742\" 2022 company announcement",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-032/EXCHANGE_ALTERNATIVE_INTERFACE.xml",
+  "response_bytes": 5576,
+  "response_sha256": "49e4713fcaaa2bcf12035643e1f2f82fa28bc2b068e37e06a9f4e696ffb1dfeb",
+  "result_count": 10,
+  "results": [
+    {
+      "description": "Template.net provides online editable Mark Sheet templates that users can complete or modify directly in the browser for efficient academic record keeping. What is a Mark Sheet? A Mark Sheet is an official academic document that records a student's performance and grades across subjects or courses.",
+      "published_at": "CN, 23 thg 8 2026 01:01:00 GMT",
+      "title": "Free Mark Sheet Templates to Edit Online",
+      "url": "https://www.template.net/mark-sheet"
+    },
+    {
+      "description": "A Marksheet Generator is a free online tool that allows you to create digital marksheets for exams or practice tests. You can enter subject names, marks, and grades to generate a professional marksheet instantly.",
+      "published_at": "CN, 23 thg 8 2026 16:32:00 GMT",
+      "title": "Online Marksheet Generator | Create Simple Marksheet Free",
+      "url": "https://www.shripada.com/tools/marks-sheet-generator.html"
+    },
+    {
+      "description": "Learn the standard marksheet format for schools and colleges. Includes downloadable templates, examples, and guidelines for creating professional academic documents.",
+      "published_at": "CN, 23 thg 8 2026 02:20:00 GMT",
+      "title": "Marksheet Format for School and College: Complete Guide with Examples",
+      "url": "https://marksheetgenerator.com/blogs/marksheet-format-school-college-examples.html"
+    },
+    {
+      "description": "Guide to Marksheet In Excel. Here we create marksheet in excel using Top 5 Methods along with examples & a downloadable template.",
+      "published_at": "CN, 23 thg 8 2026 22:09:00 GMT",
+      "title": "Marksheet In Excel - Formula, Examples, Top 5 Methods",
+      "url": "https://www.excelmojo.com/marksheet-in-excel/"
+    },
+    {
+      "description": "This document is a marksheet for students of class 12 divided into 4 divisions (A, B, C, D). It lists the roll numbers, names, and marks obtained by each student in 6 subjects (Accountancy, English, Maths, Economics, Business Studies, Total).",
+      "published_at": "CN, 23 thg 8 2026 23:20:00 GMT",
+      "title": "Excel Marksheet Template for Students",
+      "url": "https://www.scribd.com/document/511456832/Marksheet-Excel-Template"
+    },
+    {
+      "description": "Guide to marksheet in excel. Here we discuss how to make marksheet in excel format using different functions (Sum, Average, Round, If and COUNTIF).",
+      "published_at": "CN, 23 thg 8 2026 22:37:00 GMT",
+      "title": "How to Make Marksheet in Excel Format? - WallStreetMojo",
+      "url": "https://www.wallstreetmojo.com/marksheet-in-excel/"
+    },
+    {
+      "description": "Generate professional school and college marksheets online. Customize details, add your logo and photo, and export instantly to PDF, Image, DOCX, or Markdown.",
+      "published_at": "CN, 23 thg 8 2026 21:33:00 GMT",
+      "title": "Free Marksheet Generator Online Tool - PDF, Image, DOCX Export",
+      "url": "https://marksheetgenerator.com/"
+    },
+    {
+      "description": "Ready-to-use School Report Card & Mark Sheet Template available in Excel, OpenOffice Calc, and Google Sheets. Automates marks entry, percentage calculation, grading, and ranking.",
+      "published_at": "CN, 23 thg 8 2026 16:32:00 GMT",
+      "title": "School Report Card And Mark Sheet Excel Template",
+      "url": "https://msofficegeek.com/school-report-card-and-mark-sheet/"
+    },
+    {
+      "description": "Our user-friendly Report Card and Mark Sheet template is available in Excel, Google Sheets, and OpenOffice Calc. This powerful tool transforms what was once a time-consuming process into a streamlined task that takes less than an hour to complete.",
+      "published_at": "Th 2, 24 thg 8 2026 03:09:00 GMT",
+      "title": "Download School Report Card And Mark Sheet Excel Template",
+      "url": "https://exceldatapro.com/school-report-card-and-mark-sheet/"
+    },
+    {
+      "description": "The document is a Candidate Mark Sheet for Unit 4: Writing in GCSE Modern Foreign Languages, detailing the assessment process for candidates in various languages.",
+      "published_at": "CN, 23 thg 8 2026 23:34:00 GMT",
+      "title": "Blank marksheet format pdf free download: Fill out & sign online | DocHub",
+      "url": "https://www.dochub.com/fillable-form/364413-marksheet-pdf-download"
+    }
+  ],
+  "route": "EXCHANGE_ALTERNATIVE_INTERFACE",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

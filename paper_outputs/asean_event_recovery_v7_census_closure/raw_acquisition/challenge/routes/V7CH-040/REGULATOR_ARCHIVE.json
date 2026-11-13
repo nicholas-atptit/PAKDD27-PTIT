@@ -1,0 +1,80 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:45:06.233320+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-040",
+  "final_url": "https://www.bing.com/search?format=rss&q=site%3Asc.com.my+%22%22+OR+%223034%22+2024",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "site:sc.com.my \"\" OR \"3034\" 2024",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-040/REGULATOR_ARCHIVE.xml",
+  "response_bytes": 5024,
+  "response_sha256": "45bc91dfc8c92a6e49dbad7d298f55403a9ee8d5d1c96a5ba007a939c31d4dc7",
+  "result_count": 10,
+  "results": [
+    {
+      "description": "Gmail is email that's intuitive, efficient, and useful. 15 GB of storage, less spam, and mobile access.",
+      "published_at": "CN, 23 thg 8 2026 08:18:00 GMT",
+      "title": "Gmail - Email from Google",
+      "url": "https://mail.google.com/mail"
+    },
+    {
+      "description": "Gmail is available on your computer, phone, watch or tablet, so you can stay connected when it matters most. Count on Google\u2019s secure, resilient global infrastructure to keep the lights on all...",
+      "published_at": "CN, 23 thg 8 2026 08:04:00 GMT",
+      "title": "Gmail: Private & Secure Email for Personal or Business | Google Workspace",
+      "url": "https://workspace.google.com/products/gmail/"
+    },
+    {
+      "description": "Gmail is email that\u2019s intuitive, efficient, and useful. 15 GB of storage, less spam, and mobile access.",
+      "published_at": "CN, 23 thg 8 2026 08:11:00 GMT",
+      "title": "Gmail - Google Accounts",
+      "url": "https://accounts.google.com/servicelogin?service=mail"
+    },
+    {
+      "description": "Not your computer? Use a private browsing window to sign in. Learn more about using Guest mode Next Create account",
+      "published_at": "CN, 23 thg 8 2026 08:11:00 GMT",
+      "title": "Sign in - Google Accounts",
+      "url": "https://accounts.google.com/Login"
+    },
+    {
+      "description": "In addition to what you love about Gmail, you get a custom email address (@yourcompany.com), unlimited group email addresses, 99.9% guaranteed uptime, twice the storage of personal Gmail, zero...",
+      "published_at": "Th 7, 22 thg 8 2026 13:06:00 GMT",
+      "title": "Gmail: Secure, AI-Powered Email for Everyone | Google Workspace",
+      "url": "https://workspace.google.com/gmail/"
+    },
+    {
+      "description": "To open Gmail, you can sign in from a computer or add your account to the Gmail app on your phone or tablet. Once you're signed in, open your inbox to check your mail.",
+      "published_at": "CN, 23 thg 8 2026 08:04:00 GMT",
+      "title": "Sign in to Gmail - Computer - Gmail Help - Google Help",
+      "url": "https://support.google.com/mail/answer/8494?hl=en&co=GENIE.Platform%3DDesktop"
+    },
+    {
+      "description": "When you\u2019re signed in, all of the Google services you use work together seamlessly to offer help with everyday tasks like syncing your Gmail with your Google Calendar and Google Maps to make ...",
+      "published_at": "CN, 23 thg 8 2026 08:18:00 GMT",
+      "title": "Learn More About Google's Secure and Protected Accounts - Google",
+      "url": "https://www.google.com/account/about/"
+    },
+    {
+      "description": "The official Gmail app brings the best of Gmail to your Android phone or tablet with enhanced security protections, multiple account support, and powerful search to find the details you need....",
+      "published_at": "CN, 23 thg 8 2026 08:11:00 GMT",
+      "title": "Gmail - Apps on Google Play",
+      "url": "https://play.google.com/store/apps/details?id=com.google.android.gm&hl=en-US"
+    },
+    {
+      "description": "Manage your Google Account sign-in process, including email, password, and security settings for seamless access to Google services.",
+      "published_at": "CN, 23 thg 8 2026 08:11:00 GMT",
+      "title": "Signing in to Google",
+      "url": "https://myaccount.google.com/intro/signing-in-to-google"
+    },
+    {
+      "description": "Gmail supports integration with Google Drive, allowing for larger attachments by sharing a file with Google Drive. The Gmail interface has a search engine and supports a \"conversation view\" similar to an Internet forum. [5] The service is notable among website developers for its early adoption of Ajax.",
+      "published_at": "Th 7, 22 thg 8 2026 13:13:00 GMT",
+      "title": "Gmail - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Gmail"
+    }
+  ],
+  "route": "REGULATOR_ARCHIVE",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

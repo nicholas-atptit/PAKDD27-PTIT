@@ -1,0 +1,402 @@
+{
+  "amendment_valid_pre_outcome": true,
+  "artifacts": [
+    {
+      "bytes": 968,
+      "path": "V9_A1_INPUT_PROVENANCE.csv",
+      "sha256": "1b4e5d1e40b7d31e953adfce83b240ba4abd5f76a2159511e09fb3edd1a5a76d"
+    },
+    {
+      "bytes": 1866,
+      "path": "V9_PROTOCOL_AMENDMENT_A1_FROZEN.md",
+      "sha256": "9104e741a0172df4a94fcd76683254c3fe8e6908aab197e655a7015a9eec6580"
+    },
+    {
+      "bytes": 1595,
+      "path": "V9_PROTOCOL_AMENDMENT_A1.yaml",
+      "sha256": "44a249871120aa88bcf0ca0168e8b0a3e00ff115b2fc6f95435387c63edc9835"
+    },
+    {
+      "bytes": 672514,
+      "path": "SEMANTIC_MULTI_AGENT_REVIEW_V9.csv",
+      "sha256": "aa130629a08120de62378ee3f26ef0c633145c35ba8a096c816b76ed76e1bf36"
+    },
+    {
+      "bytes": 9191,
+      "path": "SEMANTIC_MULTI_AGENT_QA_V9.csv",
+      "sha256": "3cd2dba394ff434ee39204803be3fd7eebb37bd272e43b99b12c65845f7a7205"
+    },
+    {
+      "bytes": 3840,
+      "path": "SEMANTIC_MULTI_AGENT_QA_REPORT_V9.md",
+      "sha256": "1a5c841e0fc86449fa93cd05fb93bb10958ef26208439a15d62ab1637bc4d15d"
+    },
+    {
+      "bytes": 248794,
+      "path": "SEMANTIC_BRANCH_COMPARISON_V9.csv",
+      "sha256": "f4ec605f1be94c9f310bf3a512a9b9d4965c98769606dcd7bbee90f572acb1c2"
+    },
+    {
+      "bytes": 1235,
+      "path": "SEMANTIC_BRANCH_COMPARISON_REPORT_V9.md",
+      "sha256": "ddcf0cf73b059fa90748e520d0618aaee290a10104ec089800e230a2d2bef316"
+    },
+    {
+      "bytes": 9883047,
+      "path": "SEMANTIC_MULTI_AGENT_REGISTRY_BRANCH_V9.csv",
+      "sha256": "6b47b81b4d8b30934e93033658533529e90d997e27de629e0108045d941bbe35"
+    },
+    {
+      "bytes": 27405835,
+      "path": "SEMANTIC_BRANCH_ELIGIBILITY_V9.csv",
+      "sha256": "60e0f73c39e09a05c7970c71f7bdb2efc54498c0e8ab3894454121443b05003b"
+    },
+    {
+      "bytes": 1006,
+      "path": "PRIMARY_SAMPLE_ADEQUACY_BRANCH_DETAIL_V9.csv",
+      "sha256": "aede58b04d9544fac2cbf8d9eb8c6fc0ec21cae0c7812dd03aedf8253fa88de7"
+    },
+    {
+      "bytes": 578,
+      "path": "PRIMARY_SAMPLE_ADEQUACY_BRANCH_COMPARISON_V9.csv",
+      "sha256": "c561ce8e9ac8efbca2dc9988db6d66cc8ae4566c1403953873b6ee0e90f641b9"
+    },
+    {
+      "bytes": 2583,
+      "path": "PRIMARY_SAMPLE_ADEQUACY_BRANCH_REPORT_V9.md",
+      "sha256": "c08e837e5ec3d83a16d89582caded4d7e61f44458bca3fff83e7a4be0924a8a2"
+    },
+    {
+      "bytes": 168261,
+      "path": "RECALL_OPEN_AI_SEARCHER_C_INGEST_V9.csv",
+      "sha256": "abb4f60bca19a0eaffd43831c7b00f63f0d62e7f9c63ab00dc5542e4c0fc2270"
+    },
+    {
+      "bytes": 84475,
+      "path": "RECALL_POSITIVE_CONTROL_AI_SEARCHER_D_INGEST_V9.csv",
+      "sha256": "a074eb01b2bb3f6d2ae95e9524dec324818d34f0a4c39043155335f56cea2f67"
+    },
+    {
+      "bytes": 164845,
+      "path": "RECALL_A1_EXECUTION_STATUS_V9.csv",
+      "sha256": "1a2286be732bb6ea7ffab61aed70838523531fbae4e6d863a8ea9ab2e998efc7"
+    },
+    {
+      "bytes": 109561,
+      "path": "OPEN_RECALL_RESULTS_A1_V9.csv",
+      "sha256": "ab5058b3e08d4c198aa04fb36b19586011a1f5fb4fe6efedf2a66c215c4ce36f"
+    },
+    {
+      "bytes": 55465,
+      "path": "POSITIVE_CONTROL_RESULTS_A1_V9.csv",
+      "sha256": "da5dd7612f5f1395322b28f2e315c692a7d8f7c93278cc4a249a545842acb2e6"
+    },
+    {
+      "bytes": 282,
+      "path": "RECALL_A1_SENSITIVITY_V9.csv",
+      "sha256": "c996397a79f1f2c7ddf1ed8d610047e7af14fc528d33a787966ad67a0fa8d625"
+    },
+    {
+      "bytes": 1173,
+      "path": "RECALL_A1_VALIDATION_REPORT_V9.md",
+      "sha256": "44ba0afcfa3b5d24b481180e3899f81bfae967c4638325ad0d0cc9e0e490e4dd"
+    },
+    {
+      "bytes": 1647,
+      "path": "V9_A1_SUPERSESSION_MAP.csv",
+      "sha256": "ed6c6d9ef475d0f8568790fe010cb998f6680dac91e814e59a39a098b651f330"
+    },
+    {
+      "bytes": 8115,
+      "path": "V9_A1_PARENT_INTEGRITY.json",
+      "sha256": "fcb105b0c80d0ef274a08b114ad20dc857c11ff6b5fa85a4a74711034c857841"
+    }
+  ],
+  "branch": {
+    "source_declared": {
+      "demoted": 58,
+      "label_changed": 410,
+      "overlap": 22,
+      "primary": 29,
+      "promoted": 7
+    },
+    "strict": {
+      "demoted": 58,
+      "label_changed": 409,
+      "overlap": 22,
+      "primary": 25,
+      "promoted": 3
+    }
+  },
+  "current_gates": {
+    "CLUSTERING_QA_READY_V9": "TRUE",
+    "EVENT_RECALL_AUDIT_READY_V9": "FALSE",
+    "FULL_FOUR_MARKET_EVENT_CENSUS_READY_V9": "FALSE",
+    "FULL_FOUR_MARKET_PRICE_SCOPE_READY": "PASS_WITH_WARNINGS",
+    "NEW_TRUST_ROOT_ESTABLISHED": "TRUE",
+    "OPEN_RECALL_READY_V9": "FALSE",
+    "ORIGINAL_V7_SEAL_VALID": "FALSE",
+    "PAPER_EMPIRICAL_CORE_READY_V9": "FALSE",
+    "POSITIVE_CONTROL_RECALL_READY_V9": "FALSE",
+    "PRICE_LAYER_ID_READY": "TRUE",
+    "PRICE_LAYER_MY_READY": "TRUE",
+    "PRICE_LAYER_TH_READY": "PASS_WITH_WARNINGS",
+    "PRICE_LAYER_VN_READY": "TRUE",
+    "PRIMARY_RECOVERY_SAMPLE_ADEQUATE_CANONICAL_V9": "FALSE",
+    "PRIMARY_RECOVERY_SAMPLE_ADEQUATE_V9": "FALSE",
+    "PRIMARY_SHOCK_SEMANTIC_VALIDATION_READY_V9": "FALSE",
+    "PRIMARY_SHOCK_SEMANTIC_VALIDATION_READY_V9_AMENDED": "FALSE",
+    "RECOVERY_ANALYSIS_READY_V9": "NOT_RUN",
+    "RECOVERY_EVENT_ONTOLOGY_READY": "TRUE",
+    "RECOVERY_RESTART_ALLOWED_V9": "FALSE",
+    "SCIENTIFIC_LINEAGE_VALID": "TRUE",
+    "SEMANTIC_HUMAN_VALIDATION_READY_V9": "FALSE",
+    "SEMANTIC_MODEL_VALIDATION_READY_V9": "TRUE",
+    "SEMANTIC_MULTI_AGENT_VALIDATION_READY_V9": "FALSE",
+    "SEMANTIC_VALIDATION_EFFECTIVE_BRANCH_V9": "AMENDED_MULTI_AGENT",
+    "V9_PROTOCOL_AMENDMENT_A1_VALID_PRE_OUTCOME": "TRUE",
+    "V9_RELEASE_CAN_BE_SEALED": "PENDING_DETERMINISTIC_VALIDATION",
+    "VIETNAM_PRIMARY_SAMPLE_PRESENT_V9": "FALSE"
+  },
+  "frozen_at_utc": "2026-08-25T00:00:00+00:00",
+  "input_hashes": {
+    "open_recall": "aa61756a9bc0a9d46a47f21a641c4c904cc99659e9ef7402a3ec799a0e9a73cc",
+    "positive_control": "943763cc1e10d9fbdc74b40514811c33ad5d0e792ff3d4f509eab492c2a7d804",
+    "protocol_amendment": "9104e741a0172df4a94fcd76683254c3fe8e6908aab197e655a7015a9eec6580",
+    "semantic_reviews": "f2f019e7cd8b47a7eda0d9da4dc2e31058aaf0ccf118494df9658098473a9aba",
+    "semantic_summary": "4899212ffd2870d13d2f41b032b95176a256be830a1f01d392927f6d1d41a770"
+  },
+  "parent_integrity": {
+    "entries": [
+      {
+        "expected_bytes": 404214,
+        "expected_sha256": "6936a44f6878bbb5191d69d422a5fa90db3cb775fec72cc18b86959f544a3b30",
+        "observed_bytes": 404214,
+        "observed_sha256": "6936a44f6878bbb5191d69d422a5fa90db3cb775fec72cc18b86959f544a3b30",
+        "path": "paper_outputs/asean_event_recovery_v7_census_closure/manifest.json",
+        "role": "V7_MANIFEST",
+        "status": "PASS"
+      },
+      {
+        "expected_bytes": 1,
+        "expected_sha256": "2e7d2c03a9507ae265ecf5b5356885a53393a2029d241394997265a1a25aefc6",
+        "observed_bytes": 1,
+        "observed_sha256": "2e7d2c03a9507ae265ecf5b5356885a53393a2029d241394997265a1a25aefc6",
+        "path": "paper_outputs/asean_event_recovery_v7_census_closure/MANUSCRIPT_FINDINGS_V7.md",
+        "role": "V7_OBSERVED_MANUSCRIPT",
+        "status": "PASS"
+      },
+      {
+        "expected_bytes": 1502,
+        "expected_sha256": "684453236c8a7f78b44a38b92a7fd7aaba72fc31a238fccd09a1a73ccebaca97",
+        "observed_bytes": 1502,
+        "observed_sha256": "684453236c8a7f78b44a38b92a7fd7aaba72fc31a238fccd09a1a73ccebaca97",
+        "path": "paper_outputs/asean_event_recovery_v9_integrity_recovery/forensics/V7_EXPECTED_MANUSCRIPT_FINDINGS_RECOVERED.md",
+        "role": "V7_RECOVERED_EXPECTED_MANUSCRIPT",
+        "status": "PASS"
+      },
+      {
+        "expected_bytes": 694962,
+        "expected_sha256": "2f22495d61cd120bfad9b4f9ed6be1fde9f13a388d0539cec8a0f328ce74be06",
+        "observed_bytes": 694962,
+        "observed_sha256": "2f22495d61cd120bfad9b4f9ed6be1fde9f13a388d0539cec8a0f328ce74be06",
+        "path": "paper_outputs/asean_event_recovery_v7_census_closure/EVENT_COVERAGE_LEDGER_V7.csv",
+        "role": "V7_CENSUS_LEDGER",
+        "status": "PASS"
+      },
+      {
+        "expected_bytes": 24745913,
+        "expected_sha256": "9c760c9a58014c0bd75a7c5b5459675ad1e5dfcedad101be386f523fa0321081",
+        "observed_bytes": 24745913,
+        "observed_sha256": "9c760c9a58014c0bd75a7c5b5459675ad1e5dfcedad101be386f523fa0321081",
+        "path": "paper_outputs/asean_event_recovery_v7_census_closure/CANONICAL_EVENT_REGISTRY_V7.csv",
+        "role": "V7_CANONICAL_REGISTRY",
+        "status": "PASS"
+      },
+      {
+        "expected_bytes": 3788244,
+        "expected_sha256": "f554441cf3fae42c739f1c5e324dab8a5cb5335e94c7c62061f147aeb606b24c",
+        "observed_bytes": 3788244,
+        "observed_sha256": "f554441cf3fae42c739f1c5e324dab8a5cb5335e94c7c62061f147aeb606b24c",
+        "path": "paper_outputs/asean_event_recovery_v7_census_closure/PRIMARY_SHOCK_SEMANTIC_AUDIT_V7.csv",
+        "role": "V7_SEMANTIC_AUDIT",
+        "status": "PASS"
+      },
+      {
+        "expected_bytes": 24940,
+        "expected_sha256": "04800b20c775f2876f6866401205c6daefc6f0e44886dbfdfbb1460b85082a89",
+        "observed_bytes": 24940,
+        "observed_sha256": "04800b20c775f2876f6866401205c6daefc6f0e44886dbfdfbb1460b85082a89",
+        "path": "paper_outputs/asean_event_recovery_v7_census_closure/MISSED_EVENT_CHALLENGE_V7.csv",
+        "role": "V7_RECALL_CHALLENGE",
+        "status": "PASS"
+      },
+      {
+        "expected_bytes": 1474,
+        "expected_sha256": "2d8a8ee13c4c9b1e86449b89515469b31a254d44383dd52430749cc5b222767b",
+        "observed_bytes": 1474,
+        "observed_sha256": "2d8a8ee13c4c9b1e86449b89515469b31a254d44383dd52430749cc5b222767b",
+        "path": "paper_outputs/asean_event_recovery_v7_census_closure/V7_READINESS_GATES.json",
+        "role": "V7_GATES",
+        "status": "PASS"
+      },
+      {
+        "expected_bytes": 11818,
+        "expected_sha256": "a22eb7a569c87689b9fbec42b40826a6790fa8c8ae59538ceaabc11b77275474",
+        "observed_bytes": 11818,
+        "observed_sha256": "a22eb7a569c87689b9fbec42b40826a6790fa8c8ae59538ceaabc11b77275474",
+        "path": "paper_outputs/asean_event_recovery_v8_final_evidence/manifest.json",
+        "role": "V8_MANIFEST",
+        "status": "PASS"
+      },
+      {
+        "expected_bytes": 6650,
+        "expected_sha256": "81538fc6fc9d257a50502254b46e0eb6af0cbd869d124e308353fce9b268c84e",
+        "observed_bytes": 6650,
+        "observed_sha256": "81538fc6fc9d257a50502254b46e0eb6af0cbd869d124e308353fce9b268c84e",
+        "path": "paper_outputs/asean_event_recovery_v8_final_evidence/SHA256SUMS.txt",
+        "role": "V8_SHA256SUMS",
+        "status": "PASS"
+      },
+      {
+        "expected_bytes": 416469,
+        "expected_sha256": "a3773518500d4297e943bae91a7f9592304cc605b7f34d81b08bb329be56f7e3",
+        "observed_bytes": 416469,
+        "observed_sha256": "a3773518500d4297e943bae91a7f9592304cc605b7f34d81b08bb329be56f7e3",
+        "path": "paper_outputs/asean_event_recovery_v8_final_evidence/V8_RESIDUAL_ACQUISITION_REQUIREMENTS.csv",
+        "role": "V8_RESIDUAL_QUEUE",
+        "status": "PASS"
+      },
+      {
+        "expected_bytes": 772772,
+        "expected_sha256": "4e89f1ca46173c1f5c3e4c042e9601cc1655f299953c44c30ccc4e82db0da59c",
+        "observed_bytes": 772772,
+        "observed_sha256": "4e89f1ca46173c1f5c3e4c042e9601cc1655f299953c44c30ccc4e82db0da59c",
+        "path": "paper_outputs/asean_event_recovery_v8_final_evidence/EVENT_COVERAGE_LEDGER_V8.csv",
+        "role": "V8_CENSUS_LEDGER",
+        "status": "PASS"
+      },
+      {
+        "expected_bytes": 27349289,
+        "expected_sha256": "d8bdb0a6811c60e5971ac6ef7bad7252ab1ea530435b1d9c5563ec1ab97cd39b",
+        "observed_bytes": 27349289,
+        "observed_sha256": "d8bdb0a6811c60e5971ac6ef7bad7252ab1ea530435b1d9c5563ec1ab97cd39b",
+        "path": "paper_outputs/asean_event_recovery_v8_final_evidence/CANONICAL_EVENT_REGISTRY_V8.csv",
+        "role": "V8_CANONICAL_REGISTRY",
+        "status": "PASS"
+      },
+      {
+        "expected_bytes": 9225424,
+        "expected_sha256": "0d3784e0d7ff40be68951a598d80a8239f99b6efbe1ce900179312e0919013f7",
+        "observed_bytes": 9225424,
+        "observed_sha256": "0d3784e0d7ff40be68951a598d80a8239f99b6efbe1ce900179312e0919013f7",
+        "path": "paper_outputs/asean_event_recovery_v8_final_evidence/EVENT_PRICE_ELIGIBILITY_V8.csv",
+        "role": "V8_EVENT_ELIGIBILITY",
+        "status": "PASS"
+      },
+      {
+        "expected_bytes": 1747,
+        "expected_sha256": "84304b85b598b848c2e0845fd645067df604c6900d3116878a18de8fd0fb0579",
+        "observed_bytes": 1747,
+        "observed_sha256": "84304b85b598b848c2e0845fd645067df604c6900d3116878a18de8fd0fb0579",
+        "path": "paper_outputs/asean_event_recovery_v8_final_evidence/V8_READINESS_GATES.json",
+        "role": "V8_READINESS_GATES",
+        "status": "PASS"
+      },
+      {
+        "expected_bytes": 2537,
+        "expected_sha256": "5d1d6b07650d9f95c4e4f7ae9934b59e1d9c7aaeaa4f1664e693313dd9906a65",
+        "observed_bytes": 2537,
+        "observed_sha256": "5d1d6b07650d9f95c4e4f7ae9934b59e1d9c7aaeaa4f1664e693313dd9906a65",
+        "path": "paper_outputs/asean_event_recovery_v8_final_evidence/DETERMINISTIC_REPLAY_V8.json",
+        "role": "V8_DETERMINISTIC_REPLAY",
+        "status": "PASS"
+      },
+      {
+        "expected_bytes": 63453,
+        "expected_sha256": "8a65eac77f7e7545b5454bc4687f0807c479f480ae1a8388e19ee313735ee57a",
+        "observed_bytes": 63453,
+        "observed_sha256": "8a65eac77f7e7545b5454bc4687f0807c479f480ae1a8388e19ee313735ee57a",
+        "path": "paper_outputs/asean_event_recovery_v6_full_coverage/SECURITY_PRICE_READINESS_V6.csv",
+        "role": "V6_PRICE_READINESS",
+        "status": "PASS"
+      },
+      {
+        "expected_bytes": 14249923,
+        "expected_sha256": "f357219c8483e2564f52c75c70d2dd6333b0a8550d217857e420227293c93848",
+        "observed_bytes": 14249923,
+        "observed_sha256": "f357219c8483e2564f52c75c70d2dd6333b0a8550d217857e420227293c93848",
+        "path": "paper_outputs/asean_event_recovery_v6_full_coverage/FOUR_MARKET_RECOVERY_PRICE_PANEL_V6.parquet",
+        "role": "V6_PRICE_PANEL",
+        "status": "PASS"
+      }
+    ],
+    "parents_unchanged": true,
+    "schema": "ASEAN_EVENT_RECOVERY_V9_A1_PARENT_INTEGRITY_1.0",
+    "trust_root_entries_checked": 18,
+    "trust_root_entry_mismatches": 0,
+    "trust_root_sha256": "59502339ea90d856a795ab82028d02a234fbd0ada944bb973bd141ae9a403fba",
+    "trust_root_sidecar_matches": true,
+    "v8_artifacts_checked": 66,
+    "v8_hash_mismatches": []
+  },
+  "parent_v9_initial_manifest_sha256": "fef5e731df3911721962d148c66d94beb168773765f9d9ed3900398fccad2ab0",
+  "recall": {
+    "EVENT_RECALL_AUDIT_READY_V9": "FALSE",
+    "OPEN_RECALL_READY_V9": "FALSE",
+    "POSITIVE_CONTROL_RECALL_READY_V9": "FALSE",
+    "open_assignments": 400,
+    "open_cells_assigned": 400,
+    "open_cells_evaluable": 0,
+    "open_evaluable": 0,
+    "positive_control_assignments": 200,
+    "positive_control_evaluable": 0,
+    "positive_controls_assigned": 200,
+    "positive_controls_evaluable": 0,
+    "primary_controls_assigned": 80,
+    "route_retry_clearance_present": false,
+    "unblinding_performed": false
+  },
+  "release": "V9_A1",
+  "schema": "ASEAN_EVENT_RECOVERY_V9_A1_RESUMPTION_MANIFEST_1.0",
+  "semantic": {
+    "aggregation_nonconforming_rows": 4,
+    "multi_agent_gate": "FALSE",
+    "records": 600,
+    "source_declared_primary": 29,
+    "strict_primary": 25
+  },
+  "source_files": [
+    {
+      "bytes": 60903,
+      "path": "scripts/event_recovery/recovery_v9/a1.py",
+      "sha256": "9ec55f0f360fc1892e8c10c5ae29ef2a406bc4c96fe707ed3bd2cd4b1c4c9917"
+    },
+    {
+      "bytes": 89200,
+      "path": "scripts/event_recovery/recovery_v9/build_v9.py",
+      "sha256": "49eb2247398ff39696cb531989b1a20b3e31ea18605f0de9431ce9d0f97b9438"
+    },
+    {
+      "bytes": 13024,
+      "path": "scripts/event_recovery/recovery_v9/core.py",
+      "sha256": "0bec49cbf4975695741143ecab187310f15c6eb5a6762b1242b80c4010793099"
+    },
+    {
+      "bytes": 2544,
+      "path": "scripts/event_recovery/recovery_v9/replay_v9.py",
+      "sha256": "b69e67cef0e8de587ba8811aa043a1fd903ade83a32e07453edb60b0f30403aa"
+    },
+    {
+      "bytes": 17429,
+      "path": "scripts/event_recovery/recovery_v9/finalize_v9.py",
+      "sha256": "08fc6ab2aa3933c334ce2dde327223c50e03421038bb201d217439f88dfa4cf5"
+    },
+    {
+      "bytes": 4061,
+      "path": "scripts/event_recovery/recovery_v9/run_full_tests_isolated_v9_a1.py",
+      "sha256": "43cd4433a4a4d547a8b7e98ff240ededbe60f49c51e780dbbd770151bb8486c9"
+    }
+  ],
+  "trust_root_v9_sha256": "59502339ea90d856a795ab82028d02a234fbd0ada944bb973bd141ae9a403fba"
+}

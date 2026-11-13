@@ -1,0 +1,80 @@
+{
+  "access_control_bypass_used": false,
+  "attempt_timestamp": "2026-08-24T05:45:28.659044+00:00",
+  "canonical_registry_used_as_search_seed": false,
+  "challenge_cell_id": "V7CH-084",
+  "final_url": "https://www.bing.com/search?format=rss&q=site%3Ahsx.vn+%22TPB%22+2025+company+announcement",
+  "http_status": 200,
+  "provider": "BING_PUBLIC_RSS_SEARCH",
+  "query": "site:hsx.vn \"TPB\" 2025 company announcement",
+  "request_error": "",
+  "response_body_path": "paper_outputs/asean_event_recovery_v7_census_closure/raw_acquisition/challenge/routes/V7CH-084/EXCHANGE_ALTERNATIVE_INTERFACE.xml",
+  "response_bytes": 4443,
+  "response_sha256": "dde36f9a8e555b98e29a116f3a21f5bdaea5ab1dbfefec3a0a80aa6c65320d06",
+  "result_count": 10,
+  "results": [
+    {
+      "description": "Container Tracking - CITPL DynaPORT",
+      "published_at": "Th 2, 24 thg 8 2026 05:18:00 GMT",
+      "title": "Container Tracking - CITPL",
+      "url": "https://cp.citpl.co.in/enquiry/ctrHist"
+    },
+    {
+      "description": "CITPL, part of PSA India, operates a modern container terminal at Chennai Port, boosting trade on India\u2019s east coast.",
+      "published_at": "CN, 23 thg 8 2026 05:12:00 GMT",
+      "title": "PSA India Chennai | CITPL Container Terminal",
+      "url": "https://india.globalpsa.com/psa-chennai/"
+    },
+    {
+      "description": "Terminal49 provides real-time container tracking for CHENNAI INTERNATIONAL CONTAINER TERMINAL (CITPL), including container availability, last free day information, and dwell time metrics when available.",
+      "published_at": "Th 7, 22 thg 8 2026 15:07:00 GMT",
+      "title": "CITPL Container Tracking | Terminal49",
+      "url": "https://terminal49.com/terminals/citpl-chennai-international-container-terminal-citpl"
+    },
+    {
+      "description": "DynaPort Login DynaPort",
+      "published_at": "CN, 23 thg 8 2026 00:33:00 GMT",
+      "title": "DynaPort Login - PSA CHENNAI",
+      "url": "https://cp.citpl.co.in/ipos/"
+    },
+    {
+      "description": "Enter CITPL Container Tracking number to retrieve your up-to-the-minute Shipping line, Cargo, Terminal Transport status details online.",
+      "published_at": "Th 6, 21 thg 8 2026 16:06:00 GMT",
+      "title": "CITPL Container Tracking - eTrackCargo.com",
+      "url": "https://www.etrackcargo.com/citpl-container-tracking/"
+    },
+    {
+      "description": "Enter Your CITPL Container Tracking Number and Get Online Delivery Information. Real-Time Monitoring Service.",
+      "published_at": "Th 7, 22 thg 8 2026 09:45:00 GMT",
+      "title": "CITPL Container Tracking - Track Your Order",
+      "url": "https://trackings.in/citpl-container/"
+    },
+    {
+      "description": "DPWORLD CHENNAI TERMINAL PVT LTD.",
+      "published_at": "Th 2, 24 thg 8 2026 04:35:00 GMT",
+      "title": "Chennai Container Tracking- (Single) - 122.252.230.102",
+      "url": "https://122.252.230.102/DPWCCTTracking/Index.php"
+    },
+    {
+      "description": "LDB is an advanced container tracking software in India and international that provides online logistics of movement of inland shipment of goods. The data can be accessed from a dedicated portal or mobile app.",
+      "published_at": "Th 2, 24 thg 8 2026 01:07:00 GMT",
+      "title": "Best Online Container, Logistics & Shipment Tracking System India - LDB",
+      "url": "https://ldb.co.in/ldb/containersearch"
+    },
+    {
+      "description": "Enter your CITPL Container Vessel Tracking India number in the form above, then click on the Track button to view the status of your parcel.",
+      "published_at": "CN, 23 thg 8 2026 15:06:00 GMT",
+      "title": "CITPL Container Vessel Tracking",
+      "url": "https://trackingstatus.in/citpl-container/"
+    },
+    {
+      "description": "The container tracking page lets you track containers for 171 companies. A track-trace service.",
+      "published_at": "CN, 23 thg 8 2026 06:38:00 GMT",
+      "title": "Container tracking - track-trace",
+      "url": "https://www.track-trace.com/container"
+    }
+  ],
+  "route": "EXCHANGE_ALTERNATIVE_INTERFACE",
+  "schema": "ASEAN_EVENT_RECOVERY_V7_CHALLENGE_ROUTE_CAPTURE_1.0",
+  "status": "SUCCESS"
+}

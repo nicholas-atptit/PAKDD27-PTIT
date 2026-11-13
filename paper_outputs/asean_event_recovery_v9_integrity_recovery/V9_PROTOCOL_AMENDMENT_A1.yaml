@@ -1,0 +1,30 @@
+schema: ASEAN_EVENT_RECOVERY_V9_PROTOCOL_AMENDMENT_A1_1.0
+amendment_id: V9_A1_FOUR_INDEPENDENT_AI_REVIEWERS
+frozen_at_utc: '2026-08-25T00:00:00+00:00'
+source_document: V9_PROTOCOL_AMENDMENT_FOUR_AI_REVIEWERS.md
+source_document_sha256: 9104e741a0172df4a94fcd76683254c3fe8e6908aab197e655a7015a9eec6580
+frozen_document: V9_PROTOCOL_AMENDMENT_A1_FROZEN.md
+frozen_document_sha256: 9104e741a0172df4a94fcd76683254c3fe8e6908aab197e655a7015a9eec6580
+amendment_timing:
+  recovery_outcome_analysis_started: false
+  conditional_recovery_outputs_present: []
+  pre_outcome_methodological_amendment: true
+  prior_recovery_analysis_ready: NOT_RUN
+reviewer_provenance:
+  reviewer_role: INDEPENDENT_BLINDED_REVIEWER
+  reviewer_execution: AI_MODEL
+  review_protocol: HUMAN_STYLE_SEMANTIC_REVIEW
+  reviewer_independence: INDEPENDENT_CONFIGURED_PASSES
+  human_reviewer: 'FALSE'
+semantic_branch_policy:
+  historical_human_gate_is_preserved: true
+  human_gate_may_not_be_satisfied_by_ai_model_passes: true
+  price_or_return_inputs_forbidden: true
+  all_four_individual_labels_and_confidences_must_be_retained: true
+  aggregation_requires_a_valid_4_of_4_or_3_of_4_vote: true
+  unresolved_or_no_majority_vote_patterns_fail_closed: true
+  amended_gate_requires_protocol_conformance: true
+  other_census_recall_vietnam_price_leakage_and_sample_gates_remain_mandatory: true
+permitted_manuscript_wording: Four independently configured blinded reviewers implemented
+  through separate AI-model review passes classified contemporaneous disclosure evidence
+  using prespecified semantic criteria.
