@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "This work is unpublished and under internal audit. Please cite the repository, not a venue, until a publication record exists. Author list is provisional and mirrors the anonymised manuscript."
+title: "When Financial Event Data Fail: An Event-Data Validity Audit of a Four-Market ASEAN Primary-Shock Registry"
+type: software
+abstract: >-
+  Audit of a four-market ASEAN (Indonesia, Malaysia, Thailand, Vietnam) primary-shock
+  event registry. The contribution is a set of reproducible failure mechanisms and
+  controls, not validated population error rates. The final cohort contains 34 outcome
+  records on 27 securities, corresponding to 33 distinct price-path episodes. Two of the
+  34 outcomes are strictly source-confirmed; no human-labelled validation set exists, so
+  classification accuracy is not established.
+authors:
+  - name: "Nicholas (PAKDD27-PTIT project)"
+repository-code: "https://github.com/nicholas-atptit/PAKDD27-PTIT"
+license: MIT
+version: "1.0.0"
+date-released: "2026-11-12"
+keywords:
+  - event study
+  - financial event data
+  - data quality
+  - point-in-time
+  - ASEAN equity markets
+  - reproducibility

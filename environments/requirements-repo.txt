@@ -1,0 +1,18 @@
+# Repository-level requirements for running the code in this repo.
+# The ORIGINAL pinned research environment is recorded verbatim in
+# ENVIRONMENT_MANIFEST.json and is what produced the published numbers.
+# These are the versions actually used for the audit and are a safe default.
+pandas==3.0.1
+numpy==2.2.6
+scipy==1.16.1
+pyarrow==23.0.1
+pytest==9.0.2
+matplotlib==3.10.5
+openpyxl==3.1.5
+pypdf==6.14.2
+pypdfium2==5.14.0
+Pillow==11.3.0
+requests==2.32.4
+beautifulsoup4==4.13.5
+cryptography==46.0.5
+PyYAML==6.0.2
