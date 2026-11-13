@@ -1,0 +1,1 @@
+Kaplan--Meier cumulative recovery on the valid-observation clock; ticks mark censoring. The shaded region lies beyond the final cohort's last (censored) duration, where its curve is not identified and is not drawn.

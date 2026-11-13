@@ -1,0 +1,13 @@
+﻿,B0 original,Final
+Events/securities/repeat,57/33/12,34/27/4
+Valid references,51/57,34/34
+Median MRL,-14.7436,-16.9953
+"Q25, Q75","[-30.76, -1.60]","[-25.15, -2.71]"
+Recovery@20,89.0526,94.1176
+Recovery@40,89.0526,97.0588
+Recovery@60,91.7895,97.0588
+Recovery@100,91.7895,NI
+RMST100 (obs.),12.6954,NI
+RMST20 (secondary),5.1418,4.2941
+Relapse,11/48,7/31
+Censored: next/admin.,3/1,0/1

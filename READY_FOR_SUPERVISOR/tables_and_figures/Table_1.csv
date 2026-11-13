@@ -1,0 +1,12 @@
+﻿Mode,Failure mechanism,Count (unit),B0,Control
+Semantic,routine notice matched a primary-event concept,4/107 (orig.),4,source facts; routine exclusions
+Subject,issuer filing container taken as transaction subject,5/359 (review),0,focal entity separate from issuer
+Instrument,warrant or rights notice treated as share event,11/107 (orig.),11,instrument-specific eligibility
+Realization,proposal or petition treated as realized event,8/107 (orig.),8,stage kept; realization timed separately
+Canonical,stages of one transaction counted as separate events,10/107 (orig.),7,source-linked identity; earliest qualifying root
+Missing ID,two blank identifiers scored as equal,291/363 (pairs),--,missing endpoint: not evaluable
+Price clock,stale or suspended rows advance the event clock,8/57 (B0),8,only clock-valid rows count
+Reference,stale or non-traded pre-event anchor,6/57 (B0),6,valid anchor ≤5 sessions old
+Boundary,cached next-event boundary persists after repair,2/18 (matched),2,rebuild from corrected timeline
+Corp. action,price comparability assumed without validated terms,2/107 (orig.),0,withhold outcome until validated
+Survival tail,KM carried beyond last censored time,2/5 (estimands),--,identification check; bounds only

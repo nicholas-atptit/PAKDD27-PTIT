@@ -1,0 +1,1 @@
+One-gate-removal contrasts against the final cohort ($N=34$). Paired $\Delta$ is the mean over records present in both runs (pp); positive means a less negative MRL without the gate. $\Delta$paths and $\Delta$cens.\ count matched records whose path or censoring changed; Rec@20 $\Delta$ is the change in KM Recovery@20 (pp). Effects interact and are not additive.
