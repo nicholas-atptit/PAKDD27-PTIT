@@ -1,0 +1,162 @@
+                                                item   claimed recomputed    verdict
+0                              final outcome records        34         34  CONFIRMED
+1                                   final securities        27         27  CONFIRMED
+2                                 B0 outcome records        57         57  CONFIRMED
+3                                      B0 securities        33         33  CONFIRMED
+4         active candidates under E4 re-registration        46         46  CONFIRMED
+5                  final outcome-eligible candidates        34         34  CONFIRMED
+6               reference prices matched (34 events)        34         34  CONFIRMED
+7                            reference dates matched        34         34  CONFIRMED
+8                effective sessions are trading days        34         34  CONFIRMED
+9   paths start strictly after the effective session        34         34  CONFIRMED
+10                       source-linked matched pairs        18         18  CONFIRMED
+11                           matched-pair securities        14         14  CONFIRMED
+12                matched pairs with unchanged paths        14         14  CONFIRMED
+13               matched pairs with root replacement         3          3  CONFIRMED
+14                     paired deltas rebuilt exactly        18         18  CONFIRMED
+15                        Recovery@1 identified flag      True       True  CONFIRMED
+16                                  Recovery@1 value  0.529412   0.529412  CONFIRMED
+17                        Recovery@2 identified flag      True       True  CONFIRMED
+18                                  Recovery@2 value  0.617647   0.617647  CONFIRMED
+19                        Recovery@5 identified flag      True       True  CONFIRMED
+20                                  Recovery@5 value  0.794118   0.794118  CONFIRMED
+21                       Recovery@10 identified flag      True       True  CONFIRMED
+22                                 Recovery@10 value  0.823529   0.823529  CONFIRMED
+23                       Recovery@20 identified flag      True       True  CONFIRMED
+24                                 Recovery@20 value  0.941176   0.941176  CONFIRMED
+25                       Recovery@40 identified flag      True       True  CONFIRMED
+26                                 Recovery@40 value  0.970588   0.970588  CONFIRMED
+27                       Recovery@60 identified flag      True       True  CONFIRMED
+28                                 Recovery@60 value  0.970588   0.970588  CONFIRMED
+29                      Recovery@100 identified flag     False      False  CONFIRMED
+30             RMST100 lower bound (= RMST to t_max)  5.676471   5.676471  CONFIRMED
+31                         RMST100 identifiable flag     False      False  CONFIRMED
+32                RMST20 two independent integrators  4.294118   4.294118  CONFIRMED
+33                RMST40 two independent integrators  5.088235   5.088235  CONFIRMED
+34                RMST60 two independent integrators  5.676471   5.676471  CONFIRMED
+35               RMST100 two independent integrators  6.852941   6.852941  CONFIRMED
+
+verdict counts: {'CONFIRMED': 36}
+{
+  "n_pairs": 18,
+  "changed_pairs": 4,
+  "root_replaced": 3,
+  "boundary_changed": 2,
+  "root_only": 0,
+  "boundary_only": 1,
+  "root_and_boundary": 1,
+  "reference_changed": 3,
+  "timing_changed": 3,
+  "identifiable_root_effect_without_boundary": 0,
+  "identifiable_boundary_effect_without_root": 1,
+  "co_occurring": 1
+}
+{
+  "BTS": {
+    "pairs": 2,
+    "delta": [
+      0.0,
+      -0.5406699334196124
+    ],
+    "mean_delta": -0.2703349667098062,
+    "root_replaced": [
+      false,
+      false
+    ],
+    "boundary_changed": [
+      false,
+      true
+    ],
+    "reference_changed": [
+      false,
+      false
+    ],
+    "timing_changed": [
+      false,
+      false
+    ],
+    "boundary_induced_delta": [
+      0.0,
+      -0.5406699334196126
+    ],
+    "other_measurement_delta": null
+  },
+  "SAB": {
+    "pairs": 1,
+    "delta": [
+      -0.1856891900370159
+    ],
+    "mean_delta": -0.1856891900370159,
+    "root_replaced": [
+      true
+    ],
+    "boundary_changed": [
+      true
+    ],
+    "reference_changed": [
+      true
+    ],
+    "timing_changed": [
+      true
+    ],
+    "boundary_induced_delta": [
+      null
+    ],
+    "other_measurement_delta": null
+  },
+  "MAPI": {
+    "pairs": 1,
+    "delta": [
+      0.1252503547525676
+    ],
+    "mean_delta": 0.1252503547525676,
+    "root_replaced": [
+      true
+    ],
+    "boundary_changed": [
+      false
+    ],
+    "reference_changed": [
+      true
+    ],
+    "timing_changed": [
+      true
+    ],
+    "boundary_induced_delta": [
+      -5.551115123125783e-17
+    ],
+    "other_measurement_delta": null
+  },
+  "INTP": {
+    "pairs": 1,
+    "delta": [
+      0.1266921700886877
+    ],
+    "mean_delta": 0.1266921700886877,
+    "root_replaced": [
+      true
+    ],
+    "boundary_changed": [
+      false
+    ],
+    "reference_changed": [
+      true
+    ],
+    "timing_changed": [
+      true
+    ],
+    "boundary_induced_delta": [
+      -9.367506770274757e-17
+    ],
+    "other_measurement_delta": null
+  }
+}
+bootstrap mean ci [-0.09151858491062033, 0.027157993144886646] archive [-0.09151858491062033, 0.027157993144886657] True
+                                 pairs  supported
+design                                           
+COMPLETE_COMMON_HORIZON_100         18         10
+COMPLETE_COMMON_HORIZON_20          18         15
+COMPLETE_COMMON_HORIZON_40          18         12
+COMPLETE_COMMON_HORIZON_60          18         12
+EQUAL_VALID_CLOCK_PREFIX            18         18
+IDENTICAL_CALENDAR_INTERSECTION     18         17

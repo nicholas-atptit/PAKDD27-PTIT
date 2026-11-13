@@ -1,0 +1,7 @@
+﻿gate,executed,reproduced_from_source,archive_match,effect_class,status,note
+semantic,True,True,True,MATERIAL,PASS,executed on the shipped panel with the original omit switch
+canonical,True,True,True,MATERIAL,PASS,executed on the shipped panel with the original omit switch
+price_clock,True,True,True,COMPOSITION_ONLY,PASS,executed on the shipped panel with the original omit switch
+reference,True,True,True,NULL,PASS_NULL_RESULT,"no event, path, boundary or MRL change: gate is non-binding on this cohort"
+corp_action,True,True,True,NULL,PASS_NULL_RESULT,"no event, path, boundary or MRL change: gate is non-binding on this cohort"
+boundaries,True,True,True,MATERIAL,PASS,executed on the shipped panel with the original omit switch

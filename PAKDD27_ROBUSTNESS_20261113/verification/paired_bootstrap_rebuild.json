@@ -1,0 +1,26 @@
+{
+  "seed": 2026110301,
+  "reps": 2000,
+  "pairs": 18,
+  "clusters": 14,
+  "mean_ci": [
+    -0.09151858491062033,
+    0.027157993144886646
+  ],
+  "median_ci": [
+    0.0,
+    0.0
+  ],
+  "point_mean": -0.026356477700854055,
+  "point_median": 0.0,
+  "archive_mean_ci": [
+    -0.09151858491062033,
+    0.027157993144886657
+  ],
+  "archive_median_ci": [
+    0.0,
+    0.0
+  ],
+  "mean_ci_matches_archive": true,
+  "median_ci_matches_archive": true
+}

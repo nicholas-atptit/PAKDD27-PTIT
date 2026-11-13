@@ -1,0 +1,10 @@
+{
+  "events": 34,
+  "securities": 27,
+  "all_published_metrics_match": true,
+  "metrics_checked": 33,
+  "path_rebuild_max_abs_mrl_diff": 1.1535911115245767e-16,
+  "path_count_mismatches": 0,
+  "rmst_max_crosscheck_abs_diff": 0.0,
+  "baseline_mrl_median": -0.16995324409356288
+}

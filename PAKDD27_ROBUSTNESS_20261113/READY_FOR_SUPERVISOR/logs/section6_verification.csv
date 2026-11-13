@@ -1,0 +1,37 @@
+﻿item,claimed,recomputed,verdict
+final outcome records,34,34,CONFIRMED
+final securities,27,27,CONFIRMED
+B0 outcome records,57,57,CONFIRMED
+B0 securities,33,33,CONFIRMED
+active candidates under E4 re-registration,46,46,CONFIRMED
+final outcome-eligible candidates,34,34,CONFIRMED
+reference prices matched (34 events),34,34,CONFIRMED
+reference dates matched,34,34,CONFIRMED
+effective sessions are trading days,34,34,CONFIRMED
+paths start strictly after the effective session,34,34,CONFIRMED
+source-linked matched pairs,18,18,CONFIRMED
+matched-pair securities,14,14,CONFIRMED
+matched pairs with unchanged paths,14,14,CONFIRMED
+matched pairs with root replacement,3,3,CONFIRMED
+paired deltas rebuilt exactly,18,18,CONFIRMED
+Recovery@1 identified flag,True,True,CONFIRMED
+Recovery@1 value,0.5294117647058824,0.5294117647058824,CONFIRMED
+Recovery@2 identified flag,True,True,CONFIRMED
+Recovery@2 value,0.6176470588235294,0.6176470588235294,CONFIRMED
+Recovery@5 identified flag,True,True,CONFIRMED
+Recovery@5 value,0.7941176470588236,0.7941176470588236,CONFIRMED
+Recovery@10 identified flag,True,True,CONFIRMED
+Recovery@10 value,0.823529411764706,0.823529411764706,CONFIRMED
+Recovery@20 identified flag,True,True,CONFIRMED
+Recovery@20 value,0.9411764705882352,0.9411764705882353,CONFIRMED
+Recovery@40 identified flag,True,True,CONFIRMED
+Recovery@40 value,0.9705882352941176,0.9705882352941176,CONFIRMED
+Recovery@60 identified flag,True,True,CONFIRMED
+Recovery@60 value,0.9705882352941176,0.9705882352941176,CONFIRMED
+Recovery@100 identified flag,False,False,CONFIRMED
+RMST100 lower bound (= RMST to t_max),5.6764705882352935,5.6764705882352935,CONFIRMED
+RMST100 identifiable flag,False,False,CONFIRMED
+RMST20 two independent integrators,4.294117647058823,4.294117647058823,CONFIRMED
+RMST40 two independent integrators,5.088235294117647,5.088235294117647,CONFIRMED
+RMST60 two independent integrators,5.6764705882352935,5.6764705882352935,CONFIRMED
+RMST100 two independent integrators,6.852941176470587,6.852941176470587,CONFIRMED

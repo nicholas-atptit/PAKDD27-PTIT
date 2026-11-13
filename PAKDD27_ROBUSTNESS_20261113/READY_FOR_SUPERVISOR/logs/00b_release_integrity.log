@@ -1,0 +1,4 @@
+manifest entries: 1072
+matching: 1069
+missing: 0 []
+changed: 3 ['E4_CORRECTED_EVENT_REGISTRY.csv', 'evidence/Q5_RECIPROCAL_LINK_CHECK.csv', 'README_REPRODUCE.md']

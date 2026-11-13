@@ -1,0 +1,20 @@
+                      scenario   n  n_securities  mrl_full_median  km_rec_20  km_rec_60  km_rec_100    rmst20  censored
+0               E0_ORIGINAL_34  34            27        -0.169953   0.941176   0.970588         NaN  4.294118         1
+1     E1_HISTORICAL_VALID_ONLY  13            13        -0.210365   0.923077   1.000000         1.0  4.615385         0
+2     E2_SOURCE_CONFIRMED_ONLY   2             2        -0.503884   1.000000   1.000000         1.0  1.500000         0
+3  E3_CONFIRMED_PLUS_SUPPORTED  13            13        -0.210365   0.923077   1.000000         1.0  4.615385         0
+4      E4_EXCLUDE_CONTRADICTED  33            26        -0.163866   0.939394   0.969697         NaN  4.393939         1
+5  E4B_NO_FORMAL_CONTRADICTION  34            27        -0.169953   0.941176   0.970588         NaN  4.294118         1
+6        E5_EXCLUDE_UNRESOLVED  27            22        -0.100000   0.925926   0.962963         NaN  4.555556         1
+7            E6_EVENT_WEIGHTED  34            27        -0.169953   0.941176   0.970588         NaN  4.294118         1
+8          E6_EPISODE_WEIGHTED  33            27        -0.163866   0.939394   0.969697         NaN  4.030303         1
+                      scenario  clusters                                status  mrl_median_ci_lo  mrl_median_ci_hi
+0               E0_ORIGINAL_34        27                   BOOTSTRAP_COMPLETED         -0.210365         -0.060061
+1     E1_HISTORICAL_VALID_ONLY        13                   BOOTSTRAP_COMPLETED         -0.445652         -0.050343
+2     E2_SOURCE_CONFIRMED_ONLY         2  NOT_IDENTIFIED_INSUFFICIENT_CLUSTERS               NaN               NaN
+3  E3_CONFIRMED_PLUS_SUPPORTED        13                   BOOTSTRAP_COMPLETED         -0.445652         -0.050343
+4      E4_EXCLUDE_CONTRADICTED        26                   BOOTSTRAP_COMPLETED         -0.210365         -0.057113
+5  E4B_NO_FORMAL_CONTRADICTION        27                   BOOTSTRAP_COMPLETED         -0.210365         -0.060061
+6        E5_EXCLUDE_UNRESOLVED        22                   BOOTSTRAP_COMPLETED         -0.215894         -0.036304
+7            E6_EVENT_WEIGHTED        27                   BOOTSTRAP_COMPLETED         -0.210365         -0.060061
+8          E6_EPISODE_WEIGHTED        27                   BOOTSTRAP_COMPLETED         -0.210365         -0.057113

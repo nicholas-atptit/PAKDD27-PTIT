@@ -1,0 +1,65 @@
+claim_id,family,metric,claimed,independently_recomputed,abs_diff,verdict,definition_used,note
+B01,baseline,n events,34.0,34.0,0.0,CONFIRMED,"own rebuild: date>effective_session, date<boundary, drop>=first CORP_ACTION_UNRESOLVED, validity in {VALID_TRADED,VALID_MARKET_LIMITED}",
+B02,baseline,securities,27.0,27.0,0.0,CONFIRMED,"own rebuild: date>effective_session, date<boundary, drop>=first CORP_ACTION_UNRESOLVED, validity in {VALID_TRADED,VALID_MARKET_LIMITED}",
+B03,baseline,recoveries,33.0,33.0,0.0,CONFIRMED,"own rebuild: date>effective_session, date<boundary, drop>=first CORP_ACTION_UNRESOLVED, validity in {VALID_TRADED,VALID_MARKET_LIMITED}",
+B04,baseline,censored events,1.0,1.0,0.0,CONFIRMED,"own rebuild: date>effective_session, date<boundary, drop>=first CORP_ACTION_UNRESOLVED, validity in {VALID_TRADED,VALID_MARKET_LIMITED}",
+B05,baseline,median MRL (full path),-0.16995324409356288,-0.16995324409356288,0.0,CONFIRMED,min(close/ref-1) over retained path,
+B06,baseline,mean MRL (full path),-0.16579051492937452,-0.16579051492937452,0.0,CONFIRMED,same,
+B07,baseline,MRL q25,-0.2515038114047638,-0.2515038114047638,0.0,CONFIRMED,same,
+B08,baseline,MRL q75,-0.0271481670281476,-0.0271481670281476,0.0,CONFIRMED,same,
+B09,baseline,Recovery@20,0.9411764705882353,0.9411764705882353,0.0,CONFIRMED,"KM 1-S(20), product limit",
+B10,baseline,Recovery@40,0.9705882352941176,0.9705882352941176,0.0,CONFIRMED,KM 1-S(40),
+B11,baseline,Recovery@60,0.9705882352941176,0.9705882352941176,0.0,CONFIRMED,KM 1-S(60),
+B12,baseline,Recovery@100 identified,0.0,0.0,0.0,CONFIRMED,rule: h<=max duration or S=0,
+B13,baseline,Recovery@100 lower bound,0.9705882352941176,0.9705882352941176,0.0,CONFIRMED,1-S(t_max),
+B14,baseline,RMST@20,4.294117647058823,4.294117647058823,0.0,CONFIRMED,exact rectangles on KM breakpoints,
+B15,baseline,RMST@40,5.088235294117647,5.088235294117647,0.0,CONFIRMED,same,
+B16,baseline,RMST@60,5.6764705882352935,5.6764705882352935,0.0,CONFIRMED,same,
+B17,baseline,RMST@100 identified,0.0,0.0,0.0,CONFIRMED,same rule,
+B18,baseline,RMST@100 upper bound,6.852941176470587,6.852941176470587,0.0,CONFIRMED,RMST(t_max)+S(t_max)*(100-t_max),
+B19,baseline,path observations total,9205.0,9205.0,0.0,CONFIRMED,"own rebuild: date>effective_session, date<boundary, drop>=first CORP_ACTION_UNRESOLVED, validity in {VALID_TRADED,VALID_MARKET_LIMITED}",
+B20,baseline,events recovered at obs 1,18.0,18.0,0.0,CONFIRMED,"own rebuild: date>effective_session, date<boundary, drop>=first CORP_ACTION_UNRESOLVED, validity in {VALID_TRADED,VALID_MARKET_LIMITED}",
+B21,baseline,median duration,1.0,1.0,0.0,CONFIRMED,"own rebuild: date>effective_session, date<boundary, drop>=first CORP_ACTION_UNRESOLVED, validity in {VALID_TRADED,VALID_MARKET_LIMITED}",
+B22,baseline,relapse n / den,7.0,7.0,0.0,CONFIRMED,"within 20 obs of recovery, any close < 0.95*ref",
+B23,baseline,relapse denominator,31.0,31.0,0.0,CONFIRMED,eligible = relapse found or >=20 post-rec obs,
+L01,loso,remove BTS: n,32.0,32.0,0.0,CONFIRMED,drop all events of the security,
+L02,loso,remove BTS: median MRL,-0.13802049266801225,-0.13802049266801225,0.0,CONFIRMED,same,
+L03,loso,remove BTS: Recovery@100 identified,1.0,1.0,0.0,CONFIRMED,same rule,
+L04,loso,remove BTS: Recovery@100 value,1.0,1.0,0.0,CONFIRMED,S reaches 0 at t=27,
+L05,loso,remove SAB: median MRL,-0.1638655824164904,-0.1638655824164904,0.0,CONFIRMED,same,
+L06,loso,remove BTS+SAB: median MRL,-0.1000000795653891,-0.1000000795653891,0.0,CONFIRMED,same,
+L07,loso,27-scenario median min (claimed value rounded to 6 dp),-0.178068,-0.1780678524716137,1.4752838631282295e-07,CONFIRMED,same,
+L08,loso,27-scenario median max (claimed value rounded to 6 dp),-0.13802,-0.13802049266801225,4.926680122474547e-07,CONFIRMED,same,
+L09,loso,distinct LOSO medians,,5.0,,METHODOLOGICALLY_INVALID,count of distinct values,"24/27 scenarios return one of the two baseline order statistics; the 'range' is parity of n, not estimator stability"
+L10,loso,leave-one-EVENT-out median spread,,0.012175,,METHODOLOGICALLY_INVALID,jackknife over 34 events,"median takes only 2 values (-0.176041, -0.163866) when one event is dropped"
+P01,bootstrap,cluster count,27.0,27.0,0.0,CONFIRMED,"resample securities with replacement, 2000 reps, seed 2026110301",
+P02,bootstrap,median MRL CI low,-0.2103645147123407,-0.2103645147123407,0.0,CONFIRMED,percentile,
+P03,bootstrap,median MRL CI high,-0.060060799073490094,-0.06006079907349004,5.551115123125783e-17,CONFIRMED,percentile,
+P04,bootstrap,Recovery@20 CI low,0.8571428571428571,0.8571428571428571,0.0,CONFIRMED,percentile,
+P05,bootstrap,Recovery@40 CI low,0.9032061369000787,0.9032061369000786,1.1102230246251565e-16,CONFIRMED,percentile,
+P06,bootstrap,Recovery@100 CI low,1.0,1.0,0.0,CONFIRMED,percentile over identified draws only,
+P07,bootstrap,Recovery@100 identified draws,695.0,695.0,0.0,CONFIRMED,count,
+P08,bootstrap,Recovery@100 not-identified draws,1305.0,1305.0,0.0,CONFIRMED,count,
+P09,bootstrap,"Recovery@100 CI [1,1] is valid inference",,0.3475,,METHODOLOGICALLY_INVALID,share of draws in which the statistic exists,"the interval is computed only on the 34.75% of draws where the censored cluster is absent, and there the value is 1.0 by construction; 65.25% of draws are discarded"
+Q01,boundary,policy A0 n,32.0,32.0,0.0,CONFIRMED,frozen original boundary,
+Q02,boundary,policy A0 median MRL,-0.097501,-0.097501,0.0,CONFIRMED,same MRL definition on the A0 paths,
+Q03,boundary,policy C n,33.0,33.0,0.0,CONFIRMED,next any-disclosure boundary,
+Q04,boundary,policy C median MRL,-0.095002,-0.095002,0.0,CONFIRMED,same,
+Q05,boundary,A0 drops events with empty path,2.0,2.0,0.0,METHODOLOGICALLY_INVALID,count,TPIPL 2025-08-22 and MAPI 2026-05-08 get a zero-length window and are silently deleted; n changes 34->32
+Q06,boundary,"A0 median = mean(MINT,DHG)",,-0.097501,,METHODOLOGICALLY_INVALID,order statistics,"the A0 and WITHOUT_BOUNDARIES medians are the same two order statistics (-0.100000, -0.095002), not independent evidence"
+Q07,boundary,A0 window change vs A (median obs),345.0,179.0,166.0,METHODOLOGICALLY_INVALID,median path length,"A0 truncates BTS 381->2, SAB 394->45, REE 428->32 observations; different measurement window, not a boundary sensitivity"
+G01,gates,WITHOUT_CANONICAL n,38.0,38.0,0.0,CONFIRMED,cohort active & outcome_eligible under the gate,
+G02,gates,WITHOUT_CANONICAL median MRL,-0.097501,-0.097501,0.0,CONFIRMED,same,
+G03,gates,WITHOUT_SEMANTIC n,56.0,56.0,0.0,CONFIRMED,same,
+G04,gates,WITHOUT_SEMANTIC median MRL,-0.188811,-0.188811,0.0,CONFIRMED,same,
+G05,gates,WITHOUT_BOUNDARIES n,32.0,32.0,0.0,CONFIRMED,same,
+G06,gates,WITHOUT_BOUNDARIES median MRL,-0.097501,-0.097501,0.0,CONFIRMED,same,
+V01,estimand,Recovery@20 with recovery re-anchored at the trough,,0.294118,,METHODOLOGICALLY_INVALID,first close>=ref at or after t_bottom,26/34 events have t_bottom > rec_obs: the coded recovery precedes the maximum drawdown
+V02,estimand,events with t_bottom > rec_obs,0.0,26.0,26.0,DIFFERS,count,implied claim 0 (published MRL and duration are jointly interpretable); actually 26/34 have their maximum drawdown after the coded recovery
+V03,estimand,RMST@20 with recovery from the trough,,15.588235,,METHODOLOGICALLY_INVALID,same re-anchoring,published 4.294118
+V04,estimand,Recovery@20 risk set,2.0,2.0,0.0,METHODOLOGICALLY_INVALID,n at risk at h=20,release's own floor is 10 events / 5 security clusters -> presentation_support=False
+V05,estimand,Recovery@40 risk set,1.0,1.0,0.0,METHODOLOGICALLY_INVALID,n at risk at h=40,release's own floor not met; presentation_support=False
+V06,estimand,Recovery@60 risk set,1.0,1.0,0.0,METHODOLOGICALLY_INVALID,n at risk at h=60,value identical to Recovery@27; horizon label is cosmetic
+T01,duplicate,distinct paths among 34 events,34.0,33.0,1.0,DIFFERS,"sha256 over (date, close)",implied claim 34; TPIPL V9EVT-5928 and V9EVT-770f are byte-identical across all 82 observations
+T02,duplicate,effect of collapsing the duplicate on median MRL,0.0,0.006088,0.006088,DIFFERS,event- minus episode-weighted,implied claim 0 (reweighting changes no conclusion); -0.169953 -> -0.163866
+T03,duplicate,effect of collapsing on Recovery@20,0.0,0.001782,0.001782,DIFFERS,1-2/34 vs 1-2/33,implied claim 0; 0.941176 -> 0.939394

@@ -1,0 +1,30 @@
+{
+  "at_utc": "2026-11-13T15:03:04.277922+00:00",
+  "gates": [
+    "semantic",
+    "canonical",
+    "price_clock",
+    "reference",
+    "corp_action",
+    "boundaries"
+  ],
+  "conditions": [
+    "FINAL_FULL_PIPELINE",
+    "FINAL_WITHOUT_SEMANTIC",
+    "FINAL_WITHOUT_CANONICAL",
+    "FINAL_WITHOUT_PRICE_CLOCK",
+    "FINAL_WITHOUT_REFERENCE",
+    "FINAL_WITHOUT_CORP_ACTION",
+    "FINAL_WITHOUT_BOUNDARIES"
+  ],
+  "registry_records": 359,
+  "panel_rows": 297736,
+  "runtime_s": 13.0,
+  "estimator": "vdq.estimands (frozen)",
+  "horizon_policy": [
+    20,
+    40,
+    60,
+    100
+  ]
+}

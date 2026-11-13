@@ -1,0 +1,48 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[margin=2cm]{geometry}
+\usepackage{booktabs,longtable,array}
+\usepackage{amsmath}
+\usepackage[hidelinks]{hyperref}
+\usepackage{caption}
+\captionsetup{font=small}
+\title{Supplementary Information\\[2pt]
+\large Robustness, Sensitivity and Ablation Verification for\\
+\emph{When Financial Event Data Fail}}
+\author{PAKDD 2027 robustness package, 13 November 2026}
+\date{}
+\begin{document}
+\maketitle
+
+\noindent This supplement contains the complete tables behind the robustness subsection of the
+manuscript. Every number was produced by the scripts in \texttt{scripts/} from the frozen release
+\path{paper_outputs/PAKDD2027_EMPIRICAL_FINAL_20261102T165645Z}; no value is transcribed from an
+archive. \texttt{NI} marks an estimand that is not identified at that horizon. Percentages are in
+return units unless a column header states pp.
+
+\section*{S1 Leave-one-security-out}
+\input{tabs/s1}
+\section*{S2 Boundary policy}
+\input{tabs/s2}
+\section*{S3 Evidence-quality membership}
+\input{tabs/s3}
+\section*{S4 Six gate-removal ablations}
+\input{tabs/s4}
+\section*{S5 The 34-event cohort}
+\input{tabs/s5}
+\section*{S6 The 18 source-linked matched pairs}
+\input{tabs/s6}
+\section*{S7 Boundary-policy cohort statistics}
+\input{tabs/s7}
+\section*{S8 Evidence-quality cohort statistics}
+\input{tabs/s8}
+
+\section*{Notes on identification}
+Recovery@100 and RMST100 are not identified in the full cohort: the largest observed duration is a
+censoring with survival above zero, so the risk set is exhausted by censoring rather than by events.
+Only the lower bound $1-S(t_{\max})$ and the closed interval $[1-S(t_{\max}),1]$ are available, and
+RMST beyond $t_{\max}$ is reported as a bound, never as a point estimate. Recovery@60 is identified
+but sits exactly at the last event time, so it should not be read as a stable 60-day rate.
+
+\end{document}

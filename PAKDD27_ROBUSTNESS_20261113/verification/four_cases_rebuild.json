@@ -1,0 +1,100 @@
+{
+  "BTS": {
+    "pairs": 2,
+    "delta": [
+      0.0,
+      -0.5406699334196124
+    ],
+    "mean_delta": -0.2703349667098062,
+    "root_replaced": [
+      false,
+      false
+    ],
+    "boundary_changed": [
+      false,
+      true
+    ],
+    "reference_changed": [
+      false,
+      false
+    ],
+    "timing_changed": [
+      false,
+      false
+    ],
+    "boundary_induced_delta": [
+      0.0,
+      -0.5406699334196126
+    ],
+    "other_measurement_delta": null
+  },
+  "SAB": {
+    "pairs": 1,
+    "delta": [
+      -0.1856891900370159
+    ],
+    "mean_delta": -0.1856891900370159,
+    "root_replaced": [
+      true
+    ],
+    "boundary_changed": [
+      true
+    ],
+    "reference_changed": [
+      true
+    ],
+    "timing_changed": [
+      true
+    ],
+    "boundary_induced_delta": [
+      null
+    ],
+    "other_measurement_delta": null
+  },
+  "MAPI": {
+    "pairs": 1,
+    "delta": [
+      0.1252503547525676
+    ],
+    "mean_delta": 0.1252503547525676,
+    "root_replaced": [
+      true
+    ],
+    "boundary_changed": [
+      false
+    ],
+    "reference_changed": [
+      true
+    ],
+    "timing_changed": [
+      true
+    ],
+    "boundary_induced_delta": [
+      -5.551115123125783e-17
+    ],
+    "other_measurement_delta": null
+  },
+  "INTP": {
+    "pairs": 1,
+    "delta": [
+      0.1266921700886877
+    ],
+    "mean_delta": 0.1266921700886877,
+    "root_replaced": [
+      true
+    ],
+    "boundary_changed": [
+      false
+    ],
+    "reference_changed": [
+      true
+    ],
+    "timing_changed": [
+      true
+    ],
+    "boundary_induced_delta": [
+      -9.367506770274757e-17
+    ],
+    "other_measurement_delta": null
+  }
+}

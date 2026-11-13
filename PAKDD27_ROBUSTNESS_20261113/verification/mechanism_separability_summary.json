@@ -1,0 +1,14 @@
+{
+  "n_pairs": 18,
+  "changed_pairs": 4,
+  "root_replaced": 3,
+  "boundary_changed": 2,
+  "root_only": 0,
+  "boundary_only": 1,
+  "root_and_boundary": 1,
+  "reference_changed": 3,
+  "timing_changed": 3,
+  "identifiable_root_effect_without_boundary": 0,
+  "identifiable_boundary_effect_without_root": 1,
+  "co_occurring": 1
+}

@@ -1,0 +1,38 @@
+{
+  "reference_gate": {
+    "all_valid_class": true,
+    "all_within_ceiling": true,
+    "max_staleness": 1.0,
+    "ceiling": 5,
+    "reason": "no reference in the cohort breaches its own validity or staleness predicate, so removing the gate cannot change any reference"
+  },
+  "corp_action_gate": {
+    "total_unresolved_observations_in_panel": 2,
+    "events_with_unresolved_obs_in_window": 0,
+    "reason": "no CORPORATE_ACTION_UNRESOLVED observation falls inside any retained event window, so the truncation branch never fires"
+  },
+  "price_clock_gate": {
+    "events_with_length_change": 2,
+    "events_with_mrl_change": 0,
+    "max_mrl_change": 0.0,
+    "reason": "invalid-clock observations extend the path but never contain the minimum return, so MRL is unchanged while observation support differs"
+  },
+  "semantic_gate": {
+    "events_added": 25,
+    "events_removed": 3,
+    "median_mrl_delta": -0.0188577176576674,
+    "note": "widest gate: admits 25 records and drops 3, changing canonical roots and boundaries"
+  },
+  "canonical_gate": {
+    "events_added": 5,
+    "events_removed": 1,
+    "median_mrl_delta": 0.0724520786917778,
+    "note": "admits attachment-stage documents as separate events"
+  },
+  "boundaries_gate": {
+    "events_added": 0,
+    "events_removed": 2,
+    "median_mrl_delta": 0.0724520786917778,
+    "note": "restores the frozen historical session boundary; two events lose all support"
+  }
+}

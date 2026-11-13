@@ -1,0 +1,69 @@
+params: {
+  "ruleset_version": "VDQ-QC-1.1.0",
+  "comment": "v1.1 = v1.0 plus canonicalization rules C5/C6, added in residual-failure cycle 1 after inspecting B5 canonical groups (SAB, REE, MAPI results/clarification notices left unlinked). Revision decided from grouping evidence, not from outcomes. Stopping rule: no further rule revisions; remaining mismatches go to the human-review queue.",
+  "stale_run_min_sessions": 5,
+  "stale_run_robustness_grid": [
+    2,
+    3,
+    5,
+    10,
+    20
+  ],
+  "discontinuity_abs_return": 0.5,
+  "suspension_evidence_days": 30,
+  "reference_max_staleness_sessions": 5,
+  "entity_window_sessions": 120,
+  "similarity_window_sessions": 20,
+  "similarity_threshold": 0.5,
+  "horizons": [
+    20,
+    40,
+    60,
+    100
+  ],
+  "relapse_window": 20,
+  "relapse_threshold
+{
+  "reference_gate": {
+    "all_valid_class": true,
+    "all_within_ceiling": true,
+    "max_staleness": 1.0,
+    "ceiling": 5,
+    "reason": "no reference in the cohort breaches its own validity or staleness predicate, so removing the gate cannot change any reference"
+  },
+  "corp_action_gate": {
+    "total_unresolved_observations_in_panel": 2,
+    "events_with_unresolved_obs_in_window": 0,
+    "reason": "no CORPORATE_ACTION_UNRESOLVED observation falls inside any retained event window, so the truncation branch never fires"
+  },
+  "price_clock_gate": {
+    "events_with_length_change": 2,
+    "events_with_mrl_change": 0,
+    "max_mrl_change": 0.0,
+    "reason": "invalid-clock observations extend the path but never contain the minimum return, so MRL is unchanged while observation support differs"
+  },
+  "semantic_gate": {
+    "events_added": 25,
+    "events_removed": 3,
+    "median_mrl_delta": -0.0188577176576674,
+    "note": "widest gate: admits 25 records and drops 3, changing canonical roots and boundaries"
+  },
+  "canonical_gate": {
+    "events_added": 5,
+    "events_removed": 1,
+    "median_mrl_delta": 0.0724520786917778,
+    "note": "admits attachment-stage documents as separate events"
+  },
+  "boundaries_gate": {
+    "events_added": 0,
+    "events_removed": 2,
+    "median_mrl_delta": 0.0724520786917778,
+    "note": "restores the frozen historical session boundary; two events lose all support"
+  }
+}
+                          event_id  ticker  n_all  n_clock   mrl_all  mrl_clock  n_dropped  mrl_changed
+27  V9EVT-c2aab3049732943a8cb84951     BTS    386      381 -0.521531  -0.521531          5        False
+30  V9EVT-ed701d352ab41905dfae7b57  ADVANC    456      451 -0.004525  -0.004525          5        False
+reference_class                                 valid_class
+VALID_MARKET_OBSERVATION_WITH_LIMITED_EVIDENCE  True            2
+VALID_TRADED_OBSERVATION                        True           32

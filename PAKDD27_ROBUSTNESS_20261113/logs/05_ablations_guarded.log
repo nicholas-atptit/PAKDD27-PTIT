@@ -1,0 +1,36 @@
+[guard] intercepted write of inputs/NONPROBABILITY_TRACING_CANDIDATES.csv -> K:\PAKDD27_ROBUSTNESS_20261113\logs\sandbox_writes\NONPROBABILITY_TRACING_CANDIDATES.csv
+[guard] intercepted write of evidence/Q5_RECIPROCAL_LINK_CHECK.csv -> K:\PAKDD27_ROBUSTNESS_20261113\logs\sandbox_writes\Q5_RECIPROCAL_LINK_CHECK.csv
+[guard] intercepted write of E4_CORRECTED_EVENT_REGISTRY.csv -> K:\PAKDD27_ROBUSTNESS_20261113\logs\sandbox_writes\E4_CORRECTED_EVENT_REGISTRY.csv
+[guard] intercepted write of E4_CORRECTED_CANONICAL_GROUPS.csv -> K:\PAKDD27_ROBUSTNESS_20261113\logs\sandbox_writes\E4_CORRECTED_CANONICAL_GROUPS.csv
+2026-11-13T15:02:54.772251+00:00 context ready in 3.5s; registry 359 records
+2026-11-13T15:02:55.914299+00:00 ablating semantic
+2026-11-13T15:02:57.561131+00:00 ablating canonical
+2026-11-13T15:02:58.773003+00:00 ablating price_clock
+2026-11-13T15:02:59.780815+00:00 ablating reference
+2026-11-13T15:03:00.913329+00:00 ablating corp_action
+2026-11-13T15:03:02.174867+00:00 ablating boundaries
+2026-11-13T15:03:03.954991+00:00 all runs complete 12.7s
+                   condition   n  securities  mrl_full_median  km_rec_20  km_rec_60    rmst20
+0        FINAL_FULL_PIPELINE  34          27        -0.169953   0.941176   0.970588  4.294118
+1     FINAL_WITHOUT_SEMANTIC  56          39        -0.188811   0.888889   0.938272  5.277778
+2    FINAL_WITHOUT_CANONICAL  38          27        -0.097501   0.921053   0.947368  4.868421
+3  FINAL_WITHOUT_PRICE_CLOCK  34          27        -0.169953   0.941176   0.970588  4.294118
+4    FINAL_WITHOUT_REFERENCE  34          27        -0.169953   0.941176   0.970588  4.294118
+5  FINAL_WITHOUT_CORP_ACTION  34          27        -0.169953   0.941176   0.970588  4.294118
+6   FINAL_WITHOUT_BOUNDARIES  32          26        -0.097501   0.937500   0.968750  4.125000
+
+          gate   n  events_added  events_removed  matched_path_len_changed  matched_boundary_changed  mrl_median_delta  recovery20_ablated
+0     semantic  56            25               3                         1                         1         -0.018858            0.888889
+1    canonical  38             5               1                         3                         3          0.072452            0.921053
+2  price_clock  34             0               0                         2                         0          0.000000            0.941176
+3    reference  34             0               0                         0                         0          0.000000            0.941176
+4  corp_action  34             0               0                         0                         0          0.000000            0.941176
+5   boundaries  32             0               2                         3                         3          0.072452            0.937500
+
+          gate  all_match
+0   boundaries       True
+1    canonical       True
+2  corp_action       True
+3  price_clock       True
+4    reference       True
+5     semantic       True

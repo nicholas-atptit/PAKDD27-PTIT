@@ -1,0 +1,54 @@
+conditions in FINAL_QC_ABLATIONS: ['FINAL_WITHOUT_BOUNDARIES', 'FINAL_WITHOUT_CANONICAL', 'FINAL_WITHOUT_CORP_ACTION', 'FINAL_WITHOUT_PRICE_CLOCK', 'FINAL_WITHOUT_REFERENCE', 'FINAL_WITHOUT_SEMANTIC']
+                         metric    published   recomputed  pass_check
+0                             n    34.000000    34.000000        True
+1                    securities    27.000000    27.000000        True
+2          recurrent_securities     4.000000     4.000000        True
+3                    recoveries    33.000000    33.000000        True
+4                      censored     1.000000     1.000000        True
+5           censored_next_shock     0.000000     0.000000        True
+6                censored_admin     1.000000     1.000000        True
+7        censored_discontinuity     0.000000     0.000000        True
+8             recovered_at_obs1    18.000000    18.000000        True
+9               never_below_ref     5.000000     5.000000        True
+10              mrl_full_median    -0.169953    -0.169953        True
+11                 mrl_full_q25    -0.251504    -0.251504        True
+12                 mrl_full_q75    -0.027148    -0.027148        True
+13              t_bottom_median    69.500000    69.500000        True
+14                 t_bottom_q25    10.250000    10.250000        True
+15                 t_bottom_q75   139.750000   139.750000        True
+16                    relapse_n     7.000000     7.000000        True
+17                  relapse_den    31.000000    31.000000        True
+18  relapse_incomplete_followup     2.000000     2.000000        True
+19               path_obs_total  9205.000000  9205.000000        True
+20              path_obs_median   345.000000   345.000000        True
+21                 relapse_rate     0.225806     0.225806        True
+22                    km_rec_20     0.941176     0.941176        True
+23                    km_rec_40     0.970588     0.970588        True
+24                    km_rec_60     0.970588     0.970588        True
+25                   km_rec_100          NaN          NaN        True
+26                mrl_20_median    -0.015261    -0.015261        True
+27                mrl_40_median    -0.031850    -0.031850        True
+28                mrl_60_median    -0.036217    -0.036217        True
+29               mrl_100_median    -0.082164    -0.082164        True
+30                      rmst100          NaN          NaN        True
+31                rmst_to_t_max     5.676471     5.676471        True
+32                     risk_100     0.000000     0.000000        True
+
+ALL MATCH: True
+    metric  step_integrator  independent_grid  abs_diff
+0   rmst20         4.294118          4.294118       0.0
+1   rmst40         5.088235          5.088235       0.0
+2   rmst60         5.676471          5.676471       0.0
+3  rmst100              NaN               NaN       NaN
+
+path rebuild: max |mrl diff| = 1.1535911115245767e-16 | n mismatches: 0 | rec mismatches: 0 | first/last mismatches: 0 0
+{
+  "events": 34,
+  "securities": 27,
+  "all_published_metrics_match": true,
+  "metrics_checked": 33,
+  "path_rebuild_max_abs_mrl_diff": 1.1535911115245767e-16,
+  "path_count_mismatches": 0,
+  "rmst_max_crosscheck_abs_diff": 0.0,
+  "baseline_mrl_median": -0.16995324409356288
+}

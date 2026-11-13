@@ -1,0 +1,28 @@
+{
+  "scope": "DESCRIPTIVE_LABEL_RECONCILIATION_NOT_AN_ACCURACY_ESTIMATE",
+  "decisive_records": 86,
+  "excluded_unknown": 208,
+  "tp": 2,
+  "fp": 25,
+  "fn": 0,
+  "tn": 59,
+  "precision": 0.07407407407407407,
+  "precision_ci": [
+    0.020554654060988622,
+    0.23369592683023144
+  ],
+  "recall": 1.0,
+  "recall_ci": [
+    0.34238022750665303,
+    1.0
+  ],
+  "f1": 0.13793103448275862,
+  "raw_agreement": 0.7093023255813954,
+  "by_set": {
+    "REGISTRY_107": 74,
+    "FN_TRACED_FIRST_DISCLOSURE": 4,
+    "HELDOUT_176": 8
+  }
+}
+queue rows: 95
+reviewer2 identical: True

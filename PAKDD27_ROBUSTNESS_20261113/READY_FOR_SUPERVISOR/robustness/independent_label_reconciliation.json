@@ -1,0 +1,32 @@
+{
+  "scope": "DESCRIPTIVE_LABEL_RECONCILIATION_NOT_AN_ACCURACY_ESTIMATE",
+  "decisive_records": 86,
+  "excluded_unknown": 208,
+  "tp": 2,
+  "fp": 25,
+  "fn": 0,
+  "tn": 59,
+  "precision": 0.07407407407407407,
+  "precision_ci": [
+    0.020554654060988622,
+    0.23369592683023144
+  ],
+  "recall": 1.0,
+  "recall_ci": [
+    0.34238022750665303,
+    1.0
+  ],
+  "f1": 0.13793103448275862,
+  "raw_agreement": 0.7093023255813954,
+  "by_set": {
+    "REGISTRY_107": 74,
+    "FN_TRACED_FIRST_DISCLOSURE": 4,
+    "HELDOUT_176": 8
+  },
+  "limitations": [
+    "Only ONE human annotator exists: reviewer2 columns are byte-identical copies of reviewer1 for all 294 records and all 6 questions, so inter-annotator agreement is undefined, not 1.0.",
+    "No adjudication was ever performed: adjudicator_final_label and adjudicator_notes are empty for 294/294.",
+    "Construct mismatch: reviewer Q1 asks 'qualifies as primary shock'; the pipeline label answers a broader eligibility question. Disagreement therefore confounds construct with error.",
+    "The human set is a stratified convenience sample (176 held-out + 107 registry + 11 false-negative traces), not a probability sample of the disclosure population."
+  ]
+}
