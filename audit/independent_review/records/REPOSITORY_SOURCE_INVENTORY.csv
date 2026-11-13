@@ -1,6 +1,6 @@
 repo_path,category,src_path,bytes,sha256,note
 .gitattributes,DERIVED_OUTPUT,,1710,c2e047c63f00156f11e87547cdd4d7672c9d859bc9963c43f00041e91e28d63e,canonical derived table at release path
-.gitignore,DERIVED_OUTPUT,,1069,0ea1bc93b7c80a4365c47e7eea82adfdaedd6cf7ec2be5fb6632e6f6272fe69b,canonical derived table at release path
+.gitignore,DERIVED_OUTPUT,,1310,14422d8ba2793f7640e5166410df0d83b55c8c1a1ddfbefe3780607d17b73eab,canonical derived table at release path
 archival/release_manifests/SEAL_VERIFICATION.json,ARCHIVAL_RECORD,,996,0bff095f7831ef5f2d74d6e4a018377baa6effa64bae847c1814d5a7b8003fff,original release manifests and seal records
 archival/release_manifests/SHA256SUMS.txt,ARCHIVAL_RECORD,,159115,b443586ee44d8b394a35191454520ebd521ee9e6f71daabdc5a423c9b82028de,original release manifests and seal records
 audit/independent_review/controlled_contrast_independent_review.md,AUDIT_EVIDENCE,,37098,e5a0a53d4553014ff7d0314d0542cb97cb555abba9744184845264e50956d60a,phase 1-3 and independent review
