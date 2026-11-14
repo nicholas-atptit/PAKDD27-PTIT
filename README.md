@@ -70,7 +70,8 @@ backed by a file listed under [Evidence](#evidence).
 | Robustness reproduction | **PASS** — 27-security leave-one-out, boundary policy, evidence quality, R4 status, plus the independent R2/R3 re-implementations | `reproducibility/runs/robustness/robustness_run.json` |
 | Ablation reproduction | **PASS** — all six gate removals reproduce membership, MRL and Recovery@20 changes | `reproducibility/runs/ablations/ablations_run.json` |
 | Artefact agreement | **PASS (content)** — 8 byte-identical, 36 identical after line-ending/separator normalisation, 2 provenance-only, 12 figure binaries differ; **0 scientific differences** | `reproducibility/runs/artefact_content_diff.json` |
-| Determinism | **PASS** — same-seed bootstrap and repeated `measure()` are bit-reproducible; cross-OS byte identity is *not* claimed (see below) | `tests/smoke/test_measure.py` |
+| Independent fresh-clone reproduction | **PASS ×2** — two clean clones, cold builds, isolated output and work directories; all five stages exit 0 in both | `reproducibility/fresh_clone_acceptance.md` |
+| Determinism | **PASS (values and bytes)** — 136/136 quantities and 58/58 artefact SHA-256 identical between the two independent runs; 0 differences | `reproducibility/fresh_clone_acceptance.md`, `scripts/compare_runs.py` |
 | Unresolved scientific discrepancies | **none found**, but two estimands remain non-identifiable by construction | §Expected results |
 
 **What PASS means and does not mean.** It means an independent researcher, given the same
@@ -332,6 +333,7 @@ Contact: open an issue on this repository. No author email is published.
 | `reproducibility/runs/logs/validate_*.json` | input hash receipts |
 | `reproducibility/runs/{baseline,robustness,ablations}/*_run.json` | per-step timing, exit codes, artefact hashes |
 | `reproducibility/runs/smoke_full.stdout.txt` | 47-check MODE A log |
+| `reproducibility/fresh_clone_acceptance.md` | two independent clean-clone runs and their comparison |
 | `src/experiments/PORT_MANIFEST.json` | every path literal replaced during Linux porting |
 
 Prior manual documentation is preserved in `reproducibility/archive/`.
