@@ -1,0 +1,4 @@
+﻿comparison,pairs,changed,median_delta,mean_delta,min_delta,max_delta,wilcoxon_stat,wilcoxon_p,sign_test_p,boot_reps,boot_seed,boot_median_ci_lo,boot_median_ci_hi,clusters
+A_vs_B_PRIMARY,34,0,0.0,0.0,0.0,0.0,,,,2000,2026110301,0.0,0.0,27
+A_vs_C_SUPPLEMENTARY,33,8,0.0,0.045545534263783216,0.0,0.5596528474577601,0.0,0.011718685599768628,0.0078125,2000,2026110301,0.0,0.0,26
+A_vs_A0_SUPPLEMENTARY,32,3,0.0,0.023565985678147407,0.0,0.5406699334196126,0.0,0.10880943004054569,0.25,2000,2026110301,0.0,0.0,26

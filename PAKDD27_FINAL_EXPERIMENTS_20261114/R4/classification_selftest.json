@@ -1,0 +1,29 @@
+{
+  "mode": "SYNTHETIC_SELFTEST_NOT_RESEARCH_EVIDENCE",
+  "rows": 60,
+  "kappa": 0.4796896394340484,
+  "metrics": {
+    "n_decisive": 53,
+    "tp": 15,
+    "fp": 7,
+    "fn": 6,
+    "tn": 25,
+    "precision": 0.6818181818181818,
+    "precision_ci": [
+      0.47318597741042745,
+      0.8363940681864375
+    ],
+    "recall": 0.7142857142857143,
+    "recall_ci": [
+      0.5004361928391441,
+      0.8618613704787788
+    ],
+    "f1": 0.6976744186046512,
+    "accuracy": 0.7547169811320755,
+    "accuracy_ci": [
+      0.6243344231264808,
+      0.8506709789194319
+    ]
+  },
+  "note": "random numbers; proves only that the scorer runs end to end"
+}

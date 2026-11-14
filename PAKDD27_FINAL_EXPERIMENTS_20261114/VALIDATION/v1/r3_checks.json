@@ -1,0 +1,239 @@
+{
+  "membership": [
+    {
+      "scenario": "R_E0_FULL_34",
+      "n_mine": 34,
+      "n_r3": 34,
+      "symmetric_difference": 0,
+      "only_mine": "",
+      "only_r3": ""
+    },
+    {
+      "scenario": "R_E1_HISTORICAL_VALID",
+      "n_mine": 13,
+      "n_r3": 13,
+      "symmetric_difference": 0,
+      "only_mine": "",
+      "only_r3": ""
+    },
+    {
+      "scenario": "R_E2_STRICT_CONFIRMED",
+      "n_mine": 2,
+      "n_r3": 2,
+      "symmetric_difference": 0,
+      "only_mine": "",
+      "only_r3": ""
+    },
+    {
+      "scenario": "R_E3_CONFIRMED_PLUS_SUPPORTED",
+      "n_mine": 13,
+      "n_r3": 13,
+      "symmetric_difference": 0,
+      "only_mine": "",
+      "only_r3": ""
+    },
+    {
+      "scenario": "R_E4_EXCLUDE_CONTRADICTED",
+      "n_mine": 33,
+      "n_r3": 33,
+      "symmetric_difference": 0,
+      "only_mine": "",
+      "only_r3": ""
+    },
+    {
+      "scenario": "R_E5_EXCLUDE_UNRESOLVED",
+      "n_mine": 27,
+      "n_r3": 27,
+      "symmetric_difference": 0,
+      "only_mine": "",
+      "only_r3": ""
+    },
+    {
+      "scenario": "R_E6_EVENT_WEIGHTED",
+      "n_mine": 34,
+      "n_r3": 34,
+      "symmetric_difference": 0,
+      "only_mine": "",
+      "only_r3": ""
+    },
+    {
+      "scenario": "R_E6_EPISODE_WEIGHTED",
+      "n_mine": 33,
+      "n_r3": 33,
+      "symmetric_difference": 0,
+      "only_mine": "",
+      "only_r3": ""
+    },
+    {
+      "scenario": "N_E0_FULL_34",
+      "n_mine": 34,
+      "n_r3": 34,
+      "symmetric_difference": 0,
+      "only_mine": "",
+      "only_r3": ""
+    },
+    {
+      "scenario": "N_E2_SOURCE_CONFIRMED",
+      "n_mine": 16,
+      "n_r3": 16,
+      "symmetric_difference": 0,
+      "only_mine": "",
+      "only_r3": ""
+    },
+    {
+      "scenario": "N_E3_CONFIRMED_PLUS_PARTIAL",
+      "n_mine": 24,
+      "n_r3": 24,
+      "symmetric_difference": 0,
+      "only_mine": "",
+      "only_r3": ""
+    },
+    {
+      "scenario": "N_E4_EXCLUDE_CONTRADICTED",
+      "n_mine": 32,
+      "n_r3": 32,
+      "symmetric_difference": 0,
+      "only_mine": "",
+      "only_r3": ""
+    },
+    {
+      "scenario": "N_E5_EXCLUDE_UNRESOLVED",
+      "n_mine": 26,
+      "n_r3": 26,
+      "symmetric_difference": 0,
+      "only_mine": "",
+      "only_r3": ""
+    }
+  ],
+  "n_comparisons": 468,
+  "n_mismatch": 0,
+  "mismatches": [],
+  "reconciliation": {
+    "rows": 104,
+    "status": {
+      "PASS": 99,
+      "BOTH_NOT_IDENTIFIED": 5
+    },
+    "blank_both": 5,
+    "blank_one_side": 0
+  },
+  "artefact": [
+    {
+      "scenario": "R_E0_FULL_34",
+      "n": 34,
+      "censored": 1,
+      "t_max": 60.0,
+      "rec_100": NaN,
+      "rec_100_identified": false,
+      "deletes_censored_event": false
+    },
+    {
+      "scenario": "R_E1_HISTORICAL_VALID",
+      "n": 13,
+      "censored": 0,
+      "t_max": 27.0,
+      "rec_100": 1.0,
+      "rec_100_identified": true,
+      "deletes_censored_event": false
+    },
+    {
+      "scenario": "R_E2_STRICT_CONFIRMED",
+      "n": 2,
+      "censored": 0,
+      "t_max": 2.0,
+      "rec_100": 1.0,
+      "rec_100_identified": true,
+      "deletes_censored_event": false
+    },
+    {
+      "scenario": "R_E3_CONFIRMED_PLUS_SUPPORTED",
+      "n": 13,
+      "censored": 0,
+      "t_max": 27.0,
+      "rec_100": 1.0,
+      "rec_100_identified": true,
+      "deletes_censored_event": false
+    },
+    {
+      "scenario": "R_E4_EXCLUDE_CONTRADICTED",
+      "n": 33,
+      "censored": 1,
+      "t_max": 60.0,
+      "rec_100": NaN,
+      "rec_100_identified": false,
+      "deletes_censored_event": false
+    },
+    {
+      "scenario": "R_E5_EXCLUDE_UNRESOLVED",
+      "n": 27,
+      "censored": 1,
+      "t_max": 60.0,
+      "rec_100": NaN,
+      "rec_100_identified": false,
+      "deletes_censored_event": false
+    },
+    {
+      "scenario": "R_E6_EVENT_WEIGHTED",
+      "n": 34,
+      "censored": 1,
+      "t_max": 60.0,
+      "rec_100": NaN,
+      "rec_100_identified": false,
+      "deletes_censored_event": false
+    },
+    {
+      "scenario": "R_E6_EPISODE_WEIGHTED",
+      "n": 33,
+      "censored": 1,
+      "t_max": 60.0,
+      "rec_100": NaN,
+      "rec_100_identified": false,
+      "deletes_censored_event": false
+    },
+    {
+      "scenario": "N_E0_FULL_34",
+      "n": 34,
+      "censored": 1,
+      "t_max": 60.0,
+      "rec_100": NaN,
+      "rec_100_identified": false,
+      "deletes_censored_event": false
+    },
+    {
+      "scenario": "N_E2_SOURCE_CONFIRMED",
+      "n": 16,
+      "censored": 0,
+      "t_max": 27.0,
+      "rec_100": 1.0,
+      "rec_100_identified": true,
+      "deletes_censored_event": false
+    },
+    {
+      "scenario": "N_E3_CONFIRMED_PLUS_PARTIAL",
+      "n": 24,
+      "censored": 0,
+      "t_max": 27.0,
+      "rec_100": 1.0,
+      "rec_100_identified": true,
+      "deletes_censored_event": false
+    },
+    {
+      "scenario": "N_E4_EXCLUDE_CONTRADICTED",
+      "n": 32,
+      "censored": 0,
+      "t_max": 27.0,
+      "rec_100": 1.0,
+      "rec_100_identified": true,
+      "deletes_censored_event": false
+    },
+    {
+      "scenario": "N_E5_EXCLUDE_UNRESOLVED",
+      "n": 26,
+      "censored": 1,
+      "t_max": 60.0,
+      "rec_100": NaN,
+      "rec_100_identified": false,
+      "deletes_censored_event": false
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "at_utc": "2026-11-14T06:19:52.421675+00:00",
+  "gates": [
+    "semantic",
+    "canonical",
+    "price_clock",
+    "reference",
+    "corp_action",
+    "boundaries"
+  ],
+  "conditions": [
+    "BASELINE_FULL_PIPELINE",
+    "WITHOUT_SEMANTIC",
+    "WITHOUT_CANONICAL",
+    "WITHOUT_PRICE_CLOCK",
+    "WITHOUT_REFERENCE",
+    "WITHOUT_CORP_ACTION",
+    "WITHOUT_BOUNDARIES"
+  ],
+  "registry_records": 359,
+  "panel_rows": 297736,
+  "runtime_s": 14.6,
+  "inputs": {
+    "panel": "K:\\VSEF NEW PAPER\\paper_outputs\\PAKDD2027_EMPIRICAL_FINAL_20261102T165645Z\\E4_CORRECTED_PRICE_AND_REFERENCE_FLAGS.parquet"
+  },
+  "crosscheck": {
+    "mrl_rows": 262,
+    "max_abs_diff": 0.0,
+    "baseline_path_rows": 34,
+    "baseline_max_abs_diff": 0.0,
+    "baseline_path_count_mismatches": 0
+  }
+}

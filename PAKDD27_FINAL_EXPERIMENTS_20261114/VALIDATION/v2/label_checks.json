@@ -1,0 +1,662 @@
+{
+  "checks": {
+    "workbook_vs_root.n_cells_differing": {
+      "claimed": 0,
+      "recomputed": 0,
+      "abs_diff": 0.0,
+      "verdict": "CONFIRMED",
+      "note": "5917 cells compared across 2 sheets; files differ in bytes/sha256 but not in cell content"
+    },
+    "reviewer2_identical_Q1": {
+      "claimed": 294,
+      "recomputed": 294,
+      "abs_diff": 0.0,
+      "verdict": "CONFIRMED",
+      "note": "exact string comparison, row by row, including free-text notes for Q6"
+    },
+    "reviewer2_identical_Q2": {
+      "claimed": 294,
+      "recomputed": 294,
+      "abs_diff": 0.0,
+      "verdict": "CONFIRMED",
+      "note": "exact string comparison, row by row, including free-text notes for Q6"
+    },
+    "reviewer2_identical_Q3": {
+      "claimed": 294,
+      "recomputed": 294,
+      "abs_diff": 0.0,
+      "verdict": "CONFIRMED",
+      "note": "exact string comparison, row by row, including free-text notes for Q6"
+    },
+    "reviewer2_identical_Q4": {
+      "claimed": 294,
+      "recomputed": 294,
+      "abs_diff": 0.0,
+      "verdict": "CONFIRMED",
+      "note": "exact string comparison, row by row, including free-text notes for Q6"
+    },
+    "reviewer2_identical_Q5": {
+      "claimed": 294,
+      "recomputed": 294,
+      "abs_diff": 0.0,
+      "verdict": "CONFIRMED",
+      "note": "exact string comparison, row by row, including free-text notes for Q6"
+    },
+    "reviewer2_identical_Q6": {
+      "claimed": 294,
+      "recomputed": 294,
+      "abs_diff": 0.0,
+      "verdict": "CONFIRMED",
+      "note": "exact string comparison, row by row, including free-text notes for Q6"
+    },
+    "reviewer2_total_differing_cells_across_6_questions": {
+      "claimed": 0,
+      "recomputed": 0,
+      "abs_diff": 0.0,
+      "verdict": "CONFIRMED",
+      "note": ""
+    },
+    "reviewer_block_all_equal": {
+      "claimed": true,
+      "recomputed": true,
+      "abs_diff": 0.0,
+      "verdict": "CONFIRMED",
+      "note": "full 294x6 block comparison"
+    },
+    "adjudicator_adjudicator_final_label.n_nonempty": {
+      "claimed": 0,
+      "recomputed": 0,
+      "abs_diff": 0.0,
+      "verdict": "CONFIRMED",
+      "note": ""
+    },
+    "adjudicator_adjudicator_notes.n_nonempty": {
+      "claimed": 0,
+      "recomputed": 0,
+      "abs_diff": 0.0,
+      "verdict": "CONFIRMED",
+      "note": ""
+    },
+    "cohort_adjudicator_nonempty_events": {
+      "claimed": 0,
+      "recomputed": 0,
+      "abs_diff": 0.0,
+      "verdict": "CONFIRMED",
+      "note": "359 rows / 359 unique events"
+    },
+    "human_consensus_equals_reviewer1_rows": {
+      "claimed": 294,
+      "recomputed": 294,
+      "abs_diff": 0.0,
+      "verdict": "CONFIRMED",
+      "note": "'consensus' is the mechanically repeated single-annotator label, not an adjudicated one"
+    },
+    "human_vs_supported_label.direct_YES_NO_contradictions": {
+      "claimed": 0,
+      "recomputed": 0,
+      "abs_diff": 0.0,
+      "verdict": "CONFIRMED",
+      "note": "zero contradictions means the machine column is a weakening of the human column, not a prediction"
+    },
+    "adjudication_instrument.decision_fields_with_values": {
+      "claimed": 0,
+      "recomputed": 0,
+      "abs_diff": 0.0,
+      "verdict": "CONFIRMED",
+      "note": "18 decision fields across 8 sheets of the blank adjudication packet"
+    },
+    "annotation_queue.rows": {
+      "claimed": 95,
+      "recomputed": 95,
+      "abs_diff": 0.0,
+      "verdict": "CONFIRMED",
+      "note": "{'P2_REVIEWER_UNSURE': 61, 'P1_COHORT_EVENT': 34}"
+    },
+    "annotation_queue.P1_cohort": {
+      "claimed": 34,
+      "recomputed": 34,
+      "abs_diff": 0.0,
+      "verdict": "CONFIRMED",
+      "note": ""
+    },
+    "annotation_queue.P2_reviewer_unsure": {
+      "claimed": 61,
+      "recomputed": 61,
+      "abs_diff": 0.0,
+      "verdict": "CONFIRMED",
+      "note": "second tier is the reviewer-UNSURE packets"
+    }
+  },
+  "files": {
+    "K:\\VSEF NEW PAPER\\paper_outputs\\PAKDD2027_EMPIRICAL_FINAL_20261102T165645Z\\inputs\\label.xlsx": {
+      "sha256": "21793f45f759f70064f06eb7b32ad6ed22add8bd6d6c6e52a35d24bc91ff43eb",
+      "bytes": 77780
+    },
+    "K:\\VSEF NEW PAPER\\label (1).xlsx": {
+      "sha256": "e7530a2ac64b8571024042b0e3a04011db2b17d598733682f9a42ff5b11067ac",
+      "bytes": 77798
+    },
+    "K:\\VSEF NEW PAPER\\paper_outputs\\PAKDD2027_EMPIRICAL_FINAL_20261102T165645Z\\inputs\\HUMAN_AI_LABEL_COMPARISON.csv": {
+      "sha256": "a5453cabf37b4e4f85a4eed95c86a20a8c2687c2b28752532611de0dcc2e6fdb",
+      "bytes": 535425
+    }
+  },
+  "workbook_vs_root_copy": {
+    "sheets_release": [
+      "packet",
+      "families"
+    ],
+    "sheets_root": [
+      "packet",
+      "families"
+    ],
+    "shape_release": {
+      "packet": [
+        1000,
+        22
+      ],
+      "families": [
+        1000,
+        1
+      ]
+    },
+    "shape_root": {
+      "packet": [
+        1000,
+        22
+      ],
+      "families": [
+        1000,
+        1
+      ]
+    },
+    "n_cells_compared": 5917,
+    "n_cells_differing": 0,
+    "first_differences": []
+  },
+  "workbook": {
+    "rows": 294,
+    "cols": 22,
+    "sheets": [
+      "packet",
+      "families"
+    ],
+    "columns": [
+      "packet_id",
+      "market",
+      "ticker",
+      "date",
+      "official_title_verbatim",
+      "source_excerpt",
+      "source_location",
+      "priority",
+      "reviewer1_Q1_qualifies_primary_shock_YES_NO_UNSURE",
+      "reviewer1_Q2_ontology_concept",
+      "reviewer1_Q3_issuer_is_focal_entity_YES_NO_UNSURE",
+      "reviewer1_Q4_instrument_is_listed_share_YES_NO_UNSURE",
+      "reviewer1_Q5_same_underlying_event_as_packet_id",
+      "reviewer1_Q6_notes",
+      "reviewer2_Q1_qualifies_primary_shock_YES_NO_UNSURE",
+      "reviewer2_Q2_ontology_concept",
+      "reviewer2_Q3_issuer_is_focal_entity_YES_NO_UNSURE",
+      "reviewer2_Q4_instrument_is_listed_share_YES_NO_UNSURE",
+      "reviewer2_Q5_same_underlying_event_as_packet_id",
+      "reviewer2_Q6_notes",
+      "adjudicator_final_label",
+      "adjudicator_notes"
+    ]
+  },
+  "reviewer1_vs_reviewer2": {
+    "Q1": {
+      "column": "Q1_qualifies_primary_shock_YES_NO_UNSURE",
+      "n": 294,
+      "n_identical": 294,
+      "n_differing": 0,
+      "n_bytes_identical": 294,
+      "example_differences": []
+    },
+    "Q2": {
+      "column": "Q2_ontology_concept",
+      "n": 294,
+      "n_identical": 294,
+      "n_differing": 0,
+      "n_bytes_identical": 294,
+      "example_differences": []
+    },
+    "Q3": {
+      "column": "Q3_issuer_is_focal_entity_YES_NO_UNSURE",
+      "n": 294,
+      "n_identical": 294,
+      "n_differing": 0,
+      "n_bytes_identical": 294,
+      "example_differences": []
+    },
+    "Q4": {
+      "column": "Q4_instrument_is_listed_share_YES_NO_UNSURE",
+      "n": 294,
+      "n_identical": 294,
+      "n_differing": 0,
+      "n_bytes_identical": 294,
+      "example_differences": []
+    },
+    "Q5": {
+      "column": "Q5_same_underlying_event_as_packet_id",
+      "n": 294,
+      "n_identical": 294,
+      "n_differing": 0,
+      "n_bytes_identical": 294,
+      "example_differences": []
+    },
+    "Q6": {
+      "column": "Q6_notes",
+      "n": 294,
+      "n_identical": 294,
+      "n_differing": 0,
+      "n_bytes_identical": 294,
+      "example_differences": []
+    }
+  },
+  "reviewer_block_identical": {
+    "shape": [
+      294,
+      6
+    ],
+    "all_equal": true,
+    "n_cell_mismatches": 0
+  },
+  "notes": {
+    "n_unique": 207,
+    "n_empty": 0,
+    "n_longest": 406,
+    "note": "free-text column; identical to reviewer2_Q6_notes on every row"
+  },
+  "adjudication_fields": {
+    "adjudicator_final_label": {
+      "n": 294,
+      "n_empty": 294,
+      "n_nonempty": 0,
+      "distinct_nonempty": []
+    },
+    "adjudicator_notes": {
+      "n": 294,
+      "n_empty": 294,
+      "n_nonempty": 0,
+      "distinct_nonempty": []
+    }
+  },
+  "cohort": {
+    "rows": 359,
+    "unique_events": 359,
+    "adjudicator_nonempty_rows": 0,
+    "adjudicator_nonempty_events": 0,
+    "human_label_blank_rows": 73,
+    "human_label_dist": {
+      "NO": 225,
+      "": 73,
+      "UNSURE": 57,
+      "YES": 4
+    }
+  },
+  "comparison_file": {
+    "rows": 294,
+    "n_columns": 53,
+    "human_consensus_equals_reviewer1": 294,
+    "reviewer2_equals_reviewer1_Q1": 294,
+    "human_consensus_dist": {
+      "NO": 229,
+      "UNSURE": 61,
+      "YES": 4
+    },
+    "supported_label_dist": {
+      "NO": 148,
+      "UNRESOLVED": 84,
+      "UNSURE": 61,
+      "YES": 1
+    },
+    "adjudication_required_dist": {
+      "False": 149,
+      "True": 145
+    },
+    "adjudication_reason_nonempty": 145,
+    "adjudication_reason_dist": {
+      "<blank>": 149,
+      "BOTH_REVIEWERS_UNSURE_NO_ADJUDICATION": 61,
+      "NEGATIVE_LABEL_NEEDS_ONTOLOGY_OR_EVENT_ROLE_ADJUDICATION": 30,
+      "NO_LOCAL_OFFICIAL_RECORD": 25,
+      "NEGATIVE_LABEL_NEEDS_ONTOLOGY_OR_EVENT_ROLE_ADJUDICATION;NO_LOCAL_OFFICIAL_RECORD": 13,
+      "TITLE_NAMES_FROZEN_ONTOLOGY_CONCEPT_OR_UNRESOLVED_ACTION_SCOPE": 9,
+      "FROZEN_POLICY_HAS_NO_PENALTY_MATERIALITY_THRESHOLD": 4,
+      "REALIZATION_NOT_ESTABLISHED_BY_TITLE": 1,
+      "FOCAL_ENTITY_OR_ORDINARY_SHARE_UNRESOLVED_OR_NEGATIVE": 1,
+      "NO_LOCAL_OFFICIAL_RECORD;FOCAL_ENTITY_OR_ORDINARY_SHARE_UNRESOLVED_OR_NEGATIVE;REALIZATION_NOT_ESTABLISHED_BY_TITLE": 1
+    },
+    "human_evidence_status_dist": {
+      "HUMAN_CONFIRMED_INVALID": 143,
+      "HUMAN_UNSURE": 61,
+      "HUMAN_SOURCE_CONFLICT": 59,
+      "PENDING_ADJUDICATION": 25,
+      "HUMAN_CONFIRMED_DUPLICATE_OR_UPDATE": 5,
+      "HUMAN_CONFIRMED_VALID": 1
+    },
+    "ai_label_distinct": 14,
+    "ai_label_top": {
+      "P=N;I=N;W=N;D=N": 83,
+      "CONFIRMED_INVALID": 49,
+      "CONFIRMED_VALID": 38,
+      "P=U;I=N;W=N;D=N": 31,
+      "P=N;I=N;W=N;D=Y": 22,
+      "P=N;I=Y;W=N;D=N": 21,
+      "P=Y;I=N;W=N;D=N": 14,
+      "DUPLICATE_OR_UPDATE": 12,
+      "ADDED_IN_B6:QUALIFYING": 9,
+      "REQUIRES_HUMAN_REVIEW": 6,
+      "P=U;I=N;W=N;D=Y": 3,
+      "P=N;I=N;W=Y;D=N": 2,
+      "ADDED_IN_B6:QUALIFYING_RIGHTS": 2,
+      "WRONG_EVENT_FAMILY": 2
+    },
+    "ai_label_compound_rows": 176
+  },
+  "raw_agreement_not_accuracy": {
+    "n": 149,
+    "agreement": 149,
+    "note": "single-annotator vs machine; no independent reference, so this is agreement, not accuracy"
+  },
+  "human_vs_supported_label": {
+    "crosstab": {
+      "NO": {
+        "NO": 148,
+        "UNRESOLVED": 81,
+        "UNSURE": 0,
+        "YES": 0,
+        "All": 229
+      },
+      "UNSURE": {
+        "NO": 0,
+        "UNRESOLVED": 0,
+        "UNSURE": 61,
+        "YES": 0,
+        "All": 61
+      },
+      "YES": {
+        "NO": 0,
+        "UNRESOLVED": 3,
+        "UNSURE": 0,
+        "YES": 1,
+        "All": 4
+      },
+      "All": {
+        "NO": 148,
+        "UNRESOLVED": 84,
+        "UNSURE": 61,
+        "YES": 1,
+        "All": 294
+      }
+    },
+    "n_contradictions": 0,
+    "note": "machine column never contradicts the human column: 0 YES/NO contradictions; the only machine outputs are NO, UNRESOLVED, UNSURE, YES with UNRESOLVED absorbing ambiguity"
+  },
+  "adjudication_scan": {
+    "n_columns_with_adjudic_in_name": 57,
+    "columns_with_any_nonempty_value": [
+      {
+        "file": "inputs\\HUMAN_INFORMED_EVENT_REGISTRY.csv",
+        "column": "adjudication_reason",
+        "nonempty": 1080,
+        "values": "BOTH_REVIEWERS_UNSURE_NO_ADJUDICATION; NEGATIVE_LABEL_NEEDS_ONTOLOGY_OR_EVENT_ROLE_ADJUDICATION; NEGATIVE_LABEL_NEEDS_ONTOLOGY_OR_EVENT_ROLE_ADJUDICATION;NO_LOCAL_OFFICIAL_RECORD; TITLE_NAMES_FROZEN_ONTOLOGY_CONCEPT_OR_UNRESOLVED_ACTION_SCOPE; FOCAL_ENTITY_OR_ORDINARY_SHARE_UNRESOLVED_OR_NEGATIVE; F"
+      },
+      {
+        "file": "legacy_validation\\source_reconciliation\\inputs\\HUMAN_INFORMED_EVENT_REGISTRY.csv",
+        "column": "adjudication_reason",
+        "nonempty": 1080,
+        "values": "BOTH_REVIEWERS_UNSURE_NO_ADJUDICATION; NEGATIVE_LABEL_NEEDS_ONTOLOGY_OR_EVENT_ROLE_ADJUDICATION; NEGATIVE_LABEL_NEEDS_ONTOLOGY_OR_EVENT_ROLE_ADJUDICATION;NO_LOCAL_OFFICIAL_RECORD; TITLE_NAMES_FROZEN_ONTOLOGY_CONCEPT_OR_UNRESOLVED_ACTION_SCOPE; FOCAL_ENTITY_OR_ORDINARY_SHARE_UNRESOLVED_OR_NEGATIVE; F"
+      },
+      {
+        "file": "inputs\\HUMAN_AI_LABEL_COMPARISON.csv",
+        "column": "adjudication_required",
+        "nonempty": 294,
+        "values": "True; False"
+      },
+      {
+        "file": "legacy_validation\\source_reconciliation\\inputs\\HUMAN_AI_LABEL_COMPARISON.csv",
+        "column": "adjudication_required",
+        "nonempty": 294,
+        "values": "True; False"
+      },
+      {
+        "file": "inputs\\HUMAN_FALSE_NEGATIVE_LEDGER.csv",
+        "column": "adjudication_required",
+        "nonempty": 176,
+        "values": "True; False"
+      },
+      {
+        "file": "legacy_validation\\source_reconciliation\\inputs\\HUMAN_FALSE_NEGATIVE_LEDGER.csv",
+        "column": "adjudication_required",
+        "nonempty": 176,
+        "values": "True; False"
+      },
+      {
+        "file": "legacy_validation\\source_reconciliation\\evidence\\SOURCE_RECOVERY_SCOPE.csv",
+        "column": "adjudication_required",
+        "nonempty": 158,
+        "values": "True; False"
+      },
+      {
+        "file": "legacy_validation\\source_reconciliation\\outputs\\FINAL_ADJUDICATION_SCOPE.csv",
+        "column": "adjudication_required",
+        "nonempty": 147,
+        "values": "True; False"
+      },
+      {
+        "file": "inputs\\HUMAN_AI_LABEL_COMPARISON.csv",
+        "column": "adjudication_reason",
+        "nonempty": 145,
+        "values": "BOTH_REVIEWERS_UNSURE_NO_ADJUDICATION; NEGATIVE_LABEL_NEEDS_ONTOLOGY_OR_EVENT_ROLE_ADJUDICATION; TITLE_NAMES_FROZEN_ONTOLOGY_CONCEPT_OR_UNRESOLVED_ACTION_SCOPE; NO_LOCAL_OFFICIAL_RECORD; NEGATIVE_LABEL_NEEDS_ONTOLOGY_OR_EVENT_ROLE_ADJUDICATION;NO_LOCAL_OFFICIAL_RECORD; FROZEN_POLICY_HAS_NO_PENALTY_M"
+      },
+      {
+        "file": "legacy_validation\\source_reconciliation\\evidence\\SOURCE_RECOVERY_SCOPE.csv",
+        "column": "adjudication_reason",
+        "nonempty": 145,
+        "values": "BOTH_REVIEWERS_UNSURE_NO_ADJUDICATION; NEGATIVE_LABEL_NEEDS_ONTOLOGY_OR_EVENT_ROLE_ADJUDICATION; TITLE_NAMES_FROZEN_ONTOLOGY_CONCEPT_OR_UNRESOLVED_ACTION_SCOPE; NO_LOCAL_OFFICIAL_RECORD; NEGATIVE_LABEL_NEEDS_ONTOLOGY_OR_EVENT_ROLE_ADJUDICATION;NO_LOCAL_OFFICIAL_RECORD; FROZEN_POLICY_HAS_NO_PENALTY_M"
+      },
+      {
+        "file": "legacy_validation\\source_reconciliation\\inputs\\HUMAN_ADJUDICATION_REQUIRED.csv",
+        "column": "adjudication_reason",
+        "nonempty": 145,
+        "values": "BOTH_REVIEWERS_UNSURE_NO_ADJUDICATION; NEGATIVE_LABEL_NEEDS_ONTOLOGY_OR_EVENT_ROLE_ADJUDICATION; TITLE_NAMES_FROZEN_ONTOLOGY_CONCEPT_OR_UNRESOLVED_ACTION_SCOPE; REALIZATION_NOT_ESTABLISHED_BY_TITLE; NO_LOCAL_OFFICIAL_RECORD;FOCAL_ENTITY_OR_ORDINARY_SHARE_UNRESOLVED_OR_NEGATIVE;REALIZATION_NOT_ESTABL"
+      },
+      {
+        "file": "legacy_validation\\source_reconciliation\\inputs\\HUMAN_ADJUDICATION_REQUIRED.csv",
+        "column": "adjudication_required",
+        "nonempty": 145,
+        "values": "True"
+      },
+      {
+        "file": "legacy_validation\\source_reconciliation\\inputs\\HUMAN_AI_LABEL_COMPARISON.csv",
+        "column": "adjudication_reason",
+        "nonempty": 145,
+        "values": "BOTH_REVIEWERS_UNSURE_NO_ADJUDICATION; NEGATIVE_LABEL_NEEDS_ONTOLOGY_OR_EVENT_ROLE_ADJUDICATION; TITLE_NAMES_FROZEN_ONTOLOGY_CONCEPT_OR_UNRESOLVED_ACTION_SCOPE; NO_LOCAL_OFFICIAL_RECORD; NEGATIVE_LABEL_NEEDS_ONTOLOGY_OR_EVENT_ROLE_ADJUDICATION;NO_LOCAL_OFFICIAL_RECORD; FROZEN_POLICY_HAS_NO_PENALTY_M"
+      },
+      {
+        "file": "legacy_validation\\source_reconciliation\\outputs\\FINAL_ADJUDICATION_SCOPE.csv",
+        "column": "adjudication_reason",
+        "nonempty": 145,
+        "values": "BOTH_REVIEWERS_UNSURE_NO_ADJUDICATION; NEGATIVE_LABEL_NEEDS_ONTOLOGY_OR_EVENT_ROLE_ADJUDICATION; TITLE_NAMES_FROZEN_ONTOLOGY_CONCEPT_OR_UNRESOLVED_ACTION_SCOPE; NO_LOCAL_OFFICIAL_RECORD; NEGATIVE_LABEL_NEEDS_ONTOLOGY_OR_EVENT_ROLE_ADJUDICATION;NO_LOCAL_OFFICIAL_RECORD; FROZEN_POLICY_HAS_NO_PENALTY_M"
+      },
+      {
+        "file": "inputs\\HUMAN_FALSE_NEGATIVE_LEDGER.csv",
+        "column": "adjudication_reason",
+        "nonempty": 85,
+        "values": "BOTH_REVIEWERS_UNSURE_NO_ADJUDICATION; NO_LOCAL_OFFICIAL_RECORD; NEGATIVE_LABEL_NEEDS_ONTOLOGY_OR_EVENT_ROLE_ADJUDICATION;NO_LOCAL_OFFICIAL_RECORD; REALIZATION_NOT_ESTABLISHED_BY_TITLE; NEGATIVE_LABEL_NEEDS_ONTOLOGY_OR_EVENT_ROLE_ADJUDICATION; NO_LOCAL_OFFICIAL_RECORD;FOCAL_ENTITY_OR_ORDINARY_SHARE_"
+      },
+      {
+        "file": "legacy_validation\\source_reconciliation\\inputs\\HUMAN_FALSE_NEGATIVE_LEDGER.csv",
+        "column": "adjudication_reason",
+        "nonempty": 85,
+        "values": "BOTH_REVIEWERS_UNSURE_NO_ADJUDICATION; NO_LOCAL_OFFICIAL_RECORD; NEGATIVE_LABEL_NEEDS_ONTOLOGY_OR_EVENT_ROLE_ADJUDICATION;NO_LOCAL_OFFICIAL_RECORD; REALIZATION_NOT_ESTABLISHED_BY_TITLE; NEGATIVE_LABEL_NEEDS_ONTOLOGY_OR_EVENT_ROLE_ADJUDICATION; NO_LOCAL_OFFICIAL_RECORD;FOCAL_ENTITY_OR_ORDINARY_SHARE_"
+      },
+      {
+        "file": "legacy_validation\\source_reconciliation\\PRIORITIZED_FINAL_ADJUDICATION.xlsx::READ_ME",
+        "column": "Third-party adjudication packet; no final answers have been selected.",
+        "nonempty": 11,
+        "values": "First 145 pending records plus 2 explicitly requested EA rights-stage records; priorities use saved path dependencies, not outcome magnitudes.; Original labels/notes are immutable and are not final adjudications. Q1 may conflate underlying qualification and initial-disclosure status.; Complete the s"
+      }
+    ],
+    "note": "no column anywhere holds a recorded adjudicated decision; the only populated ones are requirement flags and reason codes that say adjudication is still owed"
+  },
+  "adjudication_instrument": {
+    "path": "legacy_validation\\source_reconciliation\\PRIORITIZED_FINAL_ADJUDICATION.xlsx",
+    "sheets": [
+      "READ_ME",
+      "adjudication",
+      "event_decisions",
+      "author_interpretations",
+      "original_human_reference",
+      "source_documents",
+      "pair_review",
+      "contract_values"
+    ],
+    "rows_in_adjudication_sheet": 147,
+    "decision_fields": {
+      "adjudication::adjudication_status": {
+        "rows": 147,
+        "nonempty": 0,
+        "distinct_values": []
+      },
+      "adjudication::final_ontology_family": {
+        "rows": 147,
+        "nonempty": 0,
+        "distinct_values": []
+      },
+      "adjudication::policy_decision_ids": {
+        "rows": 147,
+        "nonempty": 0,
+        "distinct_values": []
+      },
+      "adjudication::adjudicator_name": {
+        "rows": 147,
+        "nonempty": 0,
+        "distinct_values": []
+      },
+      "adjudication::adjudicated_at_utc": {
+        "rows": 147,
+        "nonempty": 0,
+        "distinct_values": []
+      },
+      "adjudication::adjudicator_rationale": {
+        "rows": 147,
+        "nonempty": 0,
+        "distinct_values": []
+      },
+      "event_decisions::final_registry_action": {
+        "rows": 107,
+        "nonempty": 0,
+        "distinct_values": []
+      },
+      "event_decisions::final_canonical_event_id": {
+        "rows": 107,
+        "nonempty": 0,
+        "distinct_values": []
+      },
+      "event_decisions::final_family": {
+        "rows": 107,
+        "nonempty": 0,
+        "distinct_values": []
+      },
+      "event_decisions::final_equity_path_eligible": {
+        "rows": 107,
+        "nonempty": 0,
+        "distinct_values": []
+      },
+      "event_decisions::human_approval_name": {
+        "rows": 107,
+        "nonempty": 0,
+        "distinct_values": []
+      },
+      "event_decisions::human_approval_timestamp": {
+        "rows": 107,
+        "nonempty": 0,
+        "distinct_values": []
+      },
+      "event_decisions::human_approval_rationale": {
+        "rows": 107,
+        "nonempty": 0,
+        "distinct_values": []
+      },
+      "author_interpretations::decision_type": {
+        "rows": 6,
+        "nonempty": 0,
+        "distinct_values": []
+      },
+      "author_interpretations::decision_text": {
+        "rows": 6,
+        "nonempty": 0,
+        "distinct_values": []
+      },
+      "pair_review::final_pair_relation": {
+        "rows": 3,
+        "nonempty": 0,
+        "distinct_values": []
+      },
+      "pair_review::adjudicator_name": {
+        "rows": 3,
+        "nonempty": 0,
+        "distinct_values": []
+      },
+      "pair_review::adjudicator_rationale": {
+        "rows": 3,
+        "nonempty": 0,
+        "distinct_values": []
+      }
+    },
+    "n_decision_fields": 18,
+    "n_decision_fields_with_values": 0,
+    "read_me_text": "Third-party adjudication packet; no final answers have been selected. | First 145 pending records plus 2 explicitly requested EA rights-stage records; priorities use saved path dependencies, not outcome magnitudes. | Original labels/notes are immutable and are not final adjudications. Q1 may conflate underlying qualification and initial-disclosure status. | Complete the separate underlying event, role, focal entity, mentioned instrument, equity eligibility and canonical identity fields. | A bond mentioned in an issuer credit event is not automatically the security analyzed. A follow-up NO does not negate the underlying event. | Keep UNSURE unless genuine adjudication resolves it. Document availability does not itself resolve materiality or event-unit policy. | Author interpretations and any policy amendments require explicit author evidence; no numerical threshold is supplied here. | Do not send the supporting outputs to the original reviewers as a blinded validation packet. This is a third-party reconciliation packet. | H4 requires completed packet adjudications plus a human-approved full 107-record registry census and any explicitly admitted new rows. | Export adjudication, event_decisions and author_interpretations sheets as UTF-8 CSV derivatives; retain the completed XLSX unchanged. See export_completed_workbook.py. | Use semicolons for multiple mentioned instruments, hashes, ontology clause IDs and author topic IDs. The contract_values sheet lists exact permitted values. | No prices, MRL values, return magnitudes, AI provisional labels, or sealed-key judgments are included in the adjudication worksheet."
+  },
+  "annotation_queue": {
+    "rows": 95,
+    "unique_queue_ids": 95,
+    "priorities": {
+      "P2_REVIEWER_UNSURE": 61,
+      "P1_COHORT_EVENT": 34
+    },
+    "n_blank_annotation_cells": 665,
+    "n_blank_annotator_id": 95,
+    "blind_to_pipeline_values": {
+      "": 95
+    },
+    "columns": [
+      "queue_id",
+      "priority",
+      "event_id",
+      "packet_id",
+      "market",
+      "ticker",
+      "disclosure_date",
+      "headline",
+      "registry_family",
+      "registry_validity",
+      "captured_document",
+      "source_url",
+      "q1_qualifying_primary_disclosure",
+      "q2_ontology_concept",
+      "q3_focal_entity_is_issuer",
+      "q4_instrument_is_listed_ordinary_share",
+      "q5_same_underlying_event",
+      "q6_duplicate_or_attachment",
+      "q7_notes",
+      "annotator_id",
+      "annotation_date",
+      "blind_to_pipeline"
+    ]
+  },
+  "accuracy_estimability": {
+    "independent_annotators": 1,
+    "reviewer2_is_copy": true,
+    "adjudications_recorded": 0,
+    "adjudication_required_packets": 145,
+    "packets_with_no_human_label": 0,
+    "machine_label_alignment": "ai_label is a 14-valued code column (118/294 rows are categorical codes such as CONFIRMED_VALID; 176 are compound P/I/W/D strings), not a YES/NO/UNSURE response to Q1",
+    "verdict": "ACCURACY NOT ESTIMABLE FROM THESE ARTIFACTS"
+  }
+}

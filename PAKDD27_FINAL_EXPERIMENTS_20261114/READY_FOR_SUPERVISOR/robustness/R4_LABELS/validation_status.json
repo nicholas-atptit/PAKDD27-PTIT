@@ -1,0 +1,14 @@
+{
+  "verdict": "ACCURACY NOT ESTABLISHED",
+  "reason": "no independent human labels exist; the second annotator column is a copy",
+  "independent_annotators": 1,
+  "adjudications_recorded": 0,
+  "queue_items": 95,
+  "required_for_resolution": [
+    "two independent annotators",
+    "blind to ai_label",
+    "recorded adjudication",
+    ">=30 labelled cohort events"
+  ],
+  "validation_results_csv_produced": false
+}

@@ -1,0 +1,96 @@
+{
+  "scenario": "MAIN",
+  "omit": "corp_action",
+  "params": {
+    "ruleset_version": "VDQ-QC-1.1.0",
+    "comment": "v1.1 = v1.0 plus canonicalization rules C5/C6, added in residual-failure cycle 1 after inspecting B5 canonical groups (SAB, REE, MAPI results/clarification notices left unlinked). Revision decided from grouping evidence, not from outcomes. Stopping rule: no further rule revisions; remaining mismatches go to the human-review queue.",
+    "stale_run_min_sessions": 5,
+    "stale_run_robustness_grid": [
+      2,
+      3,
+      5,
+      10,
+      20
+    ],
+    "discontinuity_abs_return": 0.5,
+    "suspension_evidence_days": 30,
+    "reference_max_staleness_sessions": 5,
+    "entity_window_sessions": 120,
+    "similarity_window_sessions": 20,
+    "similarity_threshold": 0.5,
+    "horizons": [
+      20,
+      40,
+      60,
+      100
+    ],
+    "relapse_window": 20,
+    "relapse_threshold": 0.95,
+    "timing_cutoffs_local": {
+      "Indonesia": [
+        "Asia/Jakarta",
+        "16:00"
+      ],
+      "Malaysia": [
+        "Asia/Kuala_Lumpur",
+        "17:00"
+      ],
+      "Thailand": [
+        "Asia/Bangkok",
+        "16:30"
+      ],
+      "Vietnam": [
+        "Asia/Ho_Chi_Minh",
+        "15:00"
+      ]
+    },
+    "cluster_bootstrap_reps": 2000,
+    "random_seed": 20261101,
+    "canonical_rules": [
+      "C1",
+      "C2",
+      "C3",
+      "C4",
+      "C5",
+      "C6"
+    ],
+    "short_window_sessions": 5
+  },
+  "policy": {
+    "version": "EMPIRICAL_FINAL_1.0.0",
+    "frozen_at_utc": "2026-11-02T16:57:17.645354+00:00",
+    "target": "Failure mechanisms and measurement propagation, not complete registry validity",
+    "primary_paired_scope": "SOURCE_LINKED_UNDERLYING_EVENT_ONLY; same-record unsourced matches reported separately",
+    "historical_representative": "Earliest observed historical disclosure per source-linked event, before outcomes are compared",
+    "horizons": [
+      20,
+      40,
+      60,
+      100
+    ],
+    "diagnostic_horizons": [
+      1,
+      2,
+      5,
+      10
+    ],
+    "support_floor_at_horizon": 10,
+    "support_fraction_at_horizon": 0.2,
+    "support_distinct_securities_at_horizon": 5,
+    "support_rule": "Both B0 and final must meet all minimum risk-set thresholds and mathematical identification; no threshold tuned to recovery proportions",
+    "fallback": "MRL and event-level measurement propagation are primary if no prespecified common recovery horizon meets support",
+    "common_support": "Separate equal valid-clock prefix and identical calendar-date intersection windows; actual support retained, no extrapolation",
+    "cluster_bootstrap_reps": 2000,
+    "cluster_bootstrap_seed": 2026110301,
+    "source_attempt_rule": "Reuse authenticated blocked-route receipts; new public routes only, no repeated blocked endpoint requests"
+  },
+  "gates_enabled": [
+    "semantic",
+    "canonical",
+    "price_clock",
+    "reference",
+    "boundaries"
+  ],
+  "registry_records": 359,
+  "panel_rows": 297736
+}

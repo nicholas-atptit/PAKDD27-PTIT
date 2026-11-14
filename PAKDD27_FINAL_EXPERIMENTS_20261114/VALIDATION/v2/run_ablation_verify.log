@@ -1,0 +1,323 @@
+=== verdicts ===
+CONFIRMED        mrl_crosscheck_rows                                  claimed=262 recomputed=262
+CONFIRMED        mrl_crosscheck_max_abs_diff                          claimed=0.0 recomputed=1.5265566588595902e-16
+CONFIRMED        mrl_crosscheck_n_mismatch_gt_1e12                    claimed=0 recomputed=0
+CONFIRMED        path_obs_total[BASELINE_FULL_PIPELINE]               claimed=9205 recomputed=9205
+CONFIRMED        n_events[BASELINE_FULL_PIPELINE]                     claimed=34 recomputed=34
+CONFIRMED        path_obs_total[WITHOUT_SEMANTIC]                     claimed=14284 recomputed=14284
+CONFIRMED        n_events[WITHOUT_SEMANTIC]                           claimed=56 recomputed=56
+CONFIRMED        path_obs_total[WITHOUT_CANONICAL]                    claimed=9467 recomputed=9467
+CONFIRMED        n_events[WITHOUT_CANONICAL]                          claimed=38 recomputed=38
+CONFIRMED        path_obs_total[WITHOUT_PRICE_CLOCK]                  claimed=9215 recomputed=9215
+CONFIRMED        n_events[WITHOUT_PRICE_CLOCK]                        claimed=34 recomputed=34
+CONFIRMED        path_obs_total[WITHOUT_REFERENCE]                    claimed=9205 recomputed=9205
+CONFIRMED        n_events[WITHOUT_REFERENCE]                          claimed=34 recomputed=34
+CONFIRMED        path_obs_total[WITHOUT_CORP_ACTION]                  claimed=9205 recomputed=9205
+CONFIRMED        n_events[WITHOUT_CORP_ACTION]                        claimed=34 recomputed=34
+CONFIRMED        path_obs_total[WITHOUT_BOUNDARIES]                   claimed=7984 recomputed=7984
+CONFIRMED        n_events[WITHOUT_BOUNDARIES]                         claimed=32 recomputed=32
+CONFIRMED        semantic.events_added                                claimed=25 recomputed=25
+CONFIRMED        semantic.events_removed                              claimed=3 recomputed=3
+CONFIRMED        semantic.added_id_set_identical                      claimed=25 recomputed=25
+CONFIRMED        semantic.removed_id_set_identical                    claimed=3 recomputed=3
+CONFIRMED        canonical.events_added                               claimed=5 recomputed=5
+CONFIRMED        canonical.events_removed                             claimed=1 recomputed=1
+CONFIRMED        canonical.added_id_set_identical                     claimed=5 recomputed=5
+CONFIRMED        canonical.removed_id_set_identical                   claimed=1 recomputed=1
+CONFIRMED        price_clock.events_added                             claimed=0 recomputed=0
+CONFIRMED        price_clock.events_removed                           claimed=0 recomputed=0
+CONFIRMED        price_clock.added_id_set_identical                   claimed=0 recomputed=0
+CONFIRMED        price_clock.removed_id_set_identical                 claimed=0 recomputed=0
+CONFIRMED        reference.events_added                               claimed=0 recomputed=0
+CONFIRMED        reference.events_removed                             claimed=0 recomputed=0
+CONFIRMED        reference.added_id_set_identical                     claimed=0 recomputed=0
+CONFIRMED        reference.removed_id_set_identical                   claimed=0 recomputed=0
+CONFIRMED        corp_action.events_added                             claimed=0 recomputed=0
+CONFIRMED        corp_action.events_removed                           claimed=0 recomputed=0
+CONFIRMED        corp_action.added_id_set_identical                   claimed=0 recomputed=0
+CONFIRMED        corp_action.removed_id_set_identical                 claimed=0 recomputed=0
+CONFIRMED        boundaries.events_added                              claimed=0 recomputed=0
+CONFIRMED        boundaries.events_removed                            claimed=2 recomputed=2
+CONFIRMED        boundaries.added_id_set_identical                    claimed=0 recomputed=0
+CONFIRMED        boundaries.removed_id_set_identical                  claimed=2 recomputed=2
+CONFIRMED        semantic.path_len_changed                            claimed=1 recomputed=1
+CONFIRMED        semantic.boundary_changed                            claimed=1 recomputed=1
+CONFIRMED        semantic.session_changed                             claimed=0 recomputed=0
+CONFIRMED        semantic.root_changed                                claimed=0 recomputed=0
+CONFIRMED        semantic.reference_changed                           claimed=0 recomputed=0
+CONFIRMED        semantic.censor_changed                              claimed=0 recomputed=0
+CONFIRMED        canonical.path_len_changed                           claimed=3 recomputed=3
+CONFIRMED        canonical.boundary_changed                           claimed=3 recomputed=3
+CONFIRMED        canonical.session_changed                            claimed=0 recomputed=0
+CONFIRMED        canonical.root_changed                               claimed=0 recomputed=0
+CONFIRMED        canonical.reference_changed                          claimed=0 recomputed=0
+CONFIRMED        canonical.censor_changed                             claimed=0 recomputed=0
+CONFIRMED        price_clock.path_len_changed                         claimed=2 recomputed=2
+CONFIRMED        price_clock.boundary_changed                         claimed=0 recomputed=0
+CONFIRMED        price_clock.session_changed                          claimed=0 recomputed=0
+CONFIRMED        price_clock.root_changed                             claimed=0 recomputed=0
+CONFIRMED        price_clock.reference_changed                        claimed=0 recomputed=0
+CONFIRMED        price_clock.censor_changed                           claimed=0 recomputed=0
+CONFIRMED        reference.path_len_changed                           claimed=0 recomputed=0
+CONFIRMED        reference.boundary_changed                           claimed=0 recomputed=0
+CONFIRMED        reference.session_changed                            claimed=0 recomputed=0
+CONFIRMED        reference.root_changed                               claimed=0 recomputed=0
+CONFIRMED        reference.reference_changed                          claimed=0 recomputed=0
+CONFIRMED        reference.censor_changed                             claimed=0 recomputed=0
+CONFIRMED        corp_action.path_len_changed                         claimed=0 recomputed=0
+CONFIRMED        corp_action.boundary_changed                         claimed=0 recomputed=0
+CONFIRMED        corp_action.session_changed                          claimed=0 recomputed=0
+CONFIRMED        corp_action.root_changed                             claimed=0 recomputed=0
+CONFIRMED        corp_action.reference_changed                        claimed=0 recomputed=0
+CONFIRMED        corp_action.censor_changed                           claimed=0 recomputed=0
+CONFIRMED        boundaries.path_len_changed                          claimed=3 recomputed=3
+CONFIRMED        boundaries.boundary_changed                          claimed=3 recomputed=3
+CONFIRMED        boundaries.session_changed                           claimed=0 recomputed=0
+CONFIRMED        boundaries.root_changed                              claimed=0 recomputed=0
+CONFIRMED        boundaries.reference_changed                         claimed=0 recomputed=0
+CONFIRMED        boundaries.censor_changed                            claimed=0 recomputed=0
+CONFIRMED        semantic.path_len_changed_from_path_tables           claimed=1 recomputed=1
+INFO             semantic.events_with_path_len_change                 claimed=None recomputed=['V9EVT-c2aab3049732943a8cb84951']
+CONFIRMED        canonical.path_len_changed_from_path_tables          claimed=3 recomputed=3
+INFO             canonical.events_with_path_len_change                claimed=None recomputed=['P2A32VN-a775f9347001b3244a121e76', 'V9EVT-1d40c7e2a94d1b2abd92f188', 'V9EVT-f7825629829a76e07e209594']
+CONFIRMED        price_clock.path_len_changed_from_path_tables        claimed=2 recomputed=2
+INFO             price_clock.events_with_path_len_change              claimed=None recomputed=['V9EVT-c2aab3049732943a8cb84951', 'V9EVT-ed701d352ab41905dfae7b57']
+CONFIRMED        reference.path_len_changed_from_path_tables          claimed=0 recomputed=0
+CONFIRMED        corp_action.path_len_changed_from_path_tables        claimed=0 recomputed=0
+CONFIRMED        boundaries.path_len_changed_from_path_tables         claimed=3 recomputed=3
+INFO             boundaries.events_with_path_len_change               claimed=None recomputed=['P2A32VN-a775f9347001b3244a121e76', 'P2A32VN-bb0ffbd67ddbf1349c31de17', 'V9EVT-c2aab3049732943a8cb84951']
+CONFIRMED        price_clock.path_obs_delta                           claimed=10 recomputed=10
+CONFIRMED        baseline_rebuild.rows                                claimed=34 recomputed=34
+CONFIRMED        baseline_rebuild.count_mismatches                    claimed=0 recomputed=0
+CONFIRMED        baseline_rebuild.max_mrl_abs_diff                    claimed=0.0 recomputed=9.454242944073599e-17
+CONFIRMED        baseline_rebuild.max_n_abs_diff                      claimed=0 recomputed=0
+
+baseline rebuild: n= 34 max mrl diff= 9.454242944073599e-17 count mismatches= 0
+release outcome vs path table: {'n': 34, 'max_abs_diff': 1.5265566588595902e-16, 'n_gt_1e12': 0}
+price_clock added: [
+  {
+    "event_id": "V9EVT-c2aab3049732943a8cb84951",
+    "ticker": "",
+    "n_baseline": 381,
+    "n_price_clock": 386,
+    "n_added": 5,
+    "added_dates": [
+      "2024-09-16",
+      "2024-09-17",
+      "2024-09-18",
+      "2024-09-19",
+      "2024-09-20"
+    ],
+    "added_validity": [
+      "STALE_OR_PROVIDER_CARRIED"
+    ],
+    "mrl_baseline": -0.521531080829035,
+    "mrl_price_clock": -0.521531080829035,
+    "added_min_close_ratio": 0.14354076701199348
+  },
+  {
+    "event_id": "V9EVT-ed701d352ab41905dfae7b57",
+    "ticker": "",
+    "n_baseline": 451,
+    "n_price_clock": 456,
+    "n_added": 5,
+    "added_dates": [
+      "2024-09-16",
+      "2024-09-17",
+      "2024-09-18",
+      "2024-09-19",
+      "2024-09-20"
+    ],
+    "added_validity": [
+      "STALE_OR_PROVIDER_CARRIED"
+    ],
+    "mrl_baseline": -0.004524791776721715,
+    "mrl_price_clock": -0.004524791776721715,
+    "added_min_close_ratio": 0.20073447535655697
+  }
+]
+corp_action changed events: 9 of which included in the analytic cohort: 0
+{
+  "n_ca_rows_panel": 2,
+  "ca_rows": [
+    {
+      "security_id": "SEC-29c9824276ecf0bf17d7f2ef",
+      "date": "2023-03-03",
+      "analysis_close": 8.216571807861328,
+      "validity_class": "CORPORATE_ACTION_UNRESOLVED"
+    },
+    {
+      "security_id": "SEC-ad6b83483b33ee68b07d86fe",
+      "date": "2025-08-04",
+      "analysis_close": 10.141464233398438,
+      "validity_class": "CORPORATE_ACTION_UNRESOLVED"
+    }
+  ],
+  "n_securities": 2,
+  "release_run": {
+    "n_included": 34,
+    "n_events_with_any_change": 9,
+    "n_included_events_changed": 0,
+    "changed_events": [
+      {
+        "event_id": "V9EVT-116950f47b6ec1f5c3c6e72b",
+        "exclusion_reason_omitted": "SOURCE_ESTABLISHES_NO_NEW_FROZEN_QUALIFYING_CHANGE",
+        "path_len_omitted": 202,
+        "a_i_omitted": 202,
+        "exclusion_reason_baseline": "SOURCE_ESTABLISHES_NO_NEW_FROZEN_QUALIFYING_CHANGE",
+        "path_len_baseline": 0,
+        "a_i_baseline": 201
+      },
+      {
+        "event_id": "V9EVT-12804746ce364924ee6db2b1",
+        "exclusion_reason_omitted": "SOURCE_FACTS_ESTABLISHED_MATERIALITY_OR_REALIZATION_UNRESOLVED",
+        "path_len_omitted": 202,
+        "a_i_omitted": 202,
+        "exclusion_reason_baseline": "SOURCE_FACTS_ESTABLISHED_MATERIALITY_OR_REALIZATION_UNRESOLVED",
+        "path_len_baseline": 0,
+        "a_i_baseline": 201
+      },
+      {
+        "event_id": "V9EVT-149e501f9d45c1f16e6105d1",
+        "exclusion_reason_omitted": "REFERENCE_STALENESS_EXCEEDS_CEILING",
+        "path_len_omitted": 0,
+        "a_i_omitted": 202,
+        "exclusion_reason_baseline": "REFERENCE_STALENESS_EXCEEDS_CEILING",
+        "path_len_baseline": 0,
+        "a_i_baseline": 201
+      },
+      {
+        "event_id": "V9EVT-2259b5866d06b5687288378e",
+        "exclusion_reason_omitted": "REFERENCE_STALENESS_EXCEEDS_CEILING",
+        "path_len_omitted": 202,
+        "a_i_omitted": 202,
+        "exclusion_reason_baseline": "REFERENCE_STALENESS_EXCEEDS_CEILING",
+        "path_len_baseline": 0,
+        "a_i_baseline": 201
+      },
+      {
+        "event_id": "V9EVT-3eeb2a4d1ea3f4563a506d89",
+        "exclusion_reason_omitted": "SOURCE_ESTABLISHES_NO_NEW_FROZEN_QUALIFYING_CHANGE",
+        "path_len_omitted": 202,
+        "a_i_omitted": 202,
+        "exclusion_reason_baseline": "SOURCE_ESTABLISHES_NO_NEW_FROZEN_QUALIFYING_CHANGE",
+        "path_len_baseline": 0,
+        "a_i_baseline": 201
+      },
+      {
+        "event_id": "V9EVT-646809f5032a24666906c4c4",
+        "exclusion_reason_omitted": "REFERENCE_STALENESS_EXCEEDS_CEILING",
+        "path_len_omitted": 0,
+        "a_i_omitted": 202,
+        "exclusion_reason_baseline": "REFERENCE_STALENESS_EXCEEDS_CEILING",
+        "path_len_baseline": 0,
+        "a_i_baseline": 201
+      },
+      {
+        "event_id": "V9EVT-acf580a346b600e57f1b0259",
+        "exclusion_reason_omitted": "PROPOSAL_OR_PETITION_IS_NOT_REALIZED_OUTCOME",
+        "path_len_omitted": 202,
+        "a_i_omitted": 202,
+        "exclusion_reason_baseline": "PROPOSAL_OR_PETITION_IS_NOT_REALIZED_OUTCOME",
+        "path_len_baseline": 0,
+        "a_i_baseline": 201
+      },
+      {
+        "event_id": "V9EVT-c06445156c83315d0add5bc0",
+        "exclusion_reason_omitted": "SOURCE_ESTABLISHES_NO_NEW_FROZEN_QUALIFYING_CHANGE",
+        "path_len_omitted": 202,
+        "a_i_omitted": 202,
+        "exclusion_reason_baseline": "SOURCE_ESTABLISHES_NO_NEW_FROZEN_QUALIFYING_CHANGE",
+        "path_len_baseline": 0,
+        "a_i_baseline": 201
+      },
+      {
+        "event_id": "V9EVT-ce79c12a7393c9086da7a7eb",
+        "exclusion_reason_omitted": "SOURCE_ESTABLISHES_NO_NEW_FROZEN_QUALIFYING_CHANGE",
+        "path_len_omitted": 202,
+        "a_i_omitted": 202,
+        "exclusion_reason_baseline": "SOURCE_ESTABLISHES_NO_NEW_FROZEN_QUALIFYING_CHANGE",
+        "path_len_baseline": 0,
+        "a_i_baseline": 201
+      }
+    ]
+  },
+  "ca_rows_inside_included_windows": [],
+  "independent_toggle_on_changed_events": [
+    {
+      "event_id": "V9EVT-116950f47b6ec1f5c3c6e72b",
+      "n_rule_on": 0,
+      "n_rule_off": 202,
+      "delta": 202,
+      "release_path_len_on": 0,
+      "release_path_len_off": 202
+    },
+    {
+      "event_id": "V9EVT-12804746ce364924ee6db2b1",
+      "n_rule_on": 0,
+      "n_rule_off": 202,
+      "delta": 202,
+      "release_path_len_on": 0,
+      "release_path_len_off": 202
+    },
+    {
+      "event_id": "V9EVT-149e501f9d45c1f16e6105d1",
+      "n_rule_on": 0,
+      "n_rule_off": 0,
+      "delta": 0,
+      "release_path_len_on": 0,
+      "release_path_len_off": 0
+    },
+    {
+      "event_id": "V9EVT-2259b5866d06b5687288378e",
+      "n_rule_on": 0,
+      "n_rule_off": 202,
+      "delta": 202,
+      "release_path_len_on": 0,
+      "release_path_len_off": 202
+    },
+    {
+      "event_id": "V9EVT-3eeb2a4d1ea3f4563a506d89",
+      "n_rule_on": 0,
+      "n_rule_off": 202,
+      "delta": 202,
+      "release_path_len_on": 0,
+      "release_path_len_off": 202
+    },
+    {
+      "event_id": "V9EVT-646809f5032a24666906c4c4",
+      "n_rule_on": 0,
+      "n_rule_off": 0,
+      "delta": 0,
+      "release_path_len_on": 0,
+      "release_path_len_off": 0
+    },
+    {
+      "event_id": "V9EVT-acf580a346b600e57f1b0259",
+      "n_rule_on": 0,
+      "n_rule_off": 202,
+      "delta": 202,
+      "release_path_len_on": 0,
+      "release_path_len_off": 202
+    },
+    {
+      "event_id": "V9EVT-c06445156c83315d0add5bc0",
+      "n_rule_on": 0,
+      "n_rule_off": 202,
+      "delta": 202,
+      "release_path_len_on": 0,
+      "release_path_len_off": 202
+    },
+    {
+      "event_id": "V9EVT-ce79c12a7393c9086da7a7eb",
+      "n_rule_on": 0,
+      "n_rule_off": 202,
+      "delta": 202,
+      "release_path_len_on": 0,
+      "release_path_len_off": 202
+    }
+  ]
+}
+reference changed reasons: [{'event_id': 'V9EVT-149e501f9d45c1f16e6105d1', 'exclusion_reason': 'ZERO_RETAINED_VALID_CLOCK', 'path_len': 0, 'a_i': 201}, {'event_id': 'V9EVT-2259b5866d06b5687288378e', 'exclusion_reason': 'ZERO_RETAINED_VALID_CLOCK', 'path_len': 0, 'a_i': 201}, {'event_id': 'V9EVT-646809f5032a24666906c4c4', 'exclusion_reason': 'ZERO_RETAINED_VALID_CLOCK', 'path_len': 0, 'a_i': 201}]
+price_clock changed events: 18 included: 2
+corroboration: [{'condition': 'BASELINE_FULL_PIPELINE', 'n_paths': 34, 'n_path_len_identical': 34, 'n_outcome_eligible': 34}, {'condition': 'WITHOUT_SEMANTIC', 'n_paths': 56, 'n_path_len_identical': 56, 'n_outcome_eligible': 56}, {'condition': 'WITHOUT_CANONICAL', 'n_paths': 38, 'n_path_len_identical': 38, 'n_outcome_eligible': 38}, {'condition': 'WITHOUT_PRICE_CLOCK', 'n_paths': 34, 'n_path_len_identical': 34, 'n_outcome_eligible': 34}, {'condition': 'WITHOUT_REFERENCE', 'n_paths': 34, 'n_path_len_identical': 34, 'n_outcome_eligible': 34}, {'condition': 'WITHOUT_CORP_ACTION', 'n_paths': 34, 'n_path_len_identical': 34, 'n_outcome_eligible': 34}, {'condition': 'WITHOUT_BOUNDARIES', 'n_paths': 32, 'n_path_len_identical': 32, 'n_outcome_eligible': 32}]

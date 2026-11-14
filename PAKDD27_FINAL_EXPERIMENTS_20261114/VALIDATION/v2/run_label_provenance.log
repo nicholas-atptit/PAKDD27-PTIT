@@ -1,0 +1,42 @@
+=== verdicts ===
+CONFIRMED    workbook_vs_root.n_cells_differing                   claimed=0 recomputed=0
+CONFIRMED    reviewer2_identical_Q1                               claimed=294 recomputed=294
+CONFIRMED    reviewer2_identical_Q2                               claimed=294 recomputed=294
+CONFIRMED    reviewer2_identical_Q3                               claimed=294 recomputed=294
+CONFIRMED    reviewer2_identical_Q4                               claimed=294 recomputed=294
+CONFIRMED    reviewer2_identical_Q5                               claimed=294 recomputed=294
+CONFIRMED    reviewer2_identical_Q6                               claimed=294 recomputed=294
+CONFIRMED    reviewer2_total_differing_cells_across_6_questions   claimed=0 recomputed=0
+CONFIRMED    reviewer_block_all_equal                             claimed=True recomputed=True
+CONFIRMED    adjudicator_adjudicator_final_label.n_nonempty       claimed=0 recomputed=0
+CONFIRMED    adjudicator_adjudicator_notes.n_nonempty             claimed=0 recomputed=0
+CONFIRMED    cohort_adjudicator_nonempty_events                   claimed=0 recomputed=0
+CONFIRMED    human_consensus_equals_reviewer1_rows                claimed=294 recomputed=294
+CONFIRMED    human_vs_supported_label.direct_YES_NO_contradictions claimed=0 recomputed=0
+CONFIRMED    adjudication_instrument.decision_fields_with_values  claimed=0 recomputed=0
+CONFIRMED    annotation_queue.rows                                claimed=95 recomputed=95
+CONFIRMED    annotation_queue.P1_cohort                           claimed=34 recomputed=34
+CONFIRMED    annotation_queue.P2_reviewer_unsure                  claimed=61 recomputed=61
+
+workbook vs root copy: 5917 cells, 0 differing
+workbook: 294 rows x 22 cols
+cohort: {'rows': 359, 'unique_events': 359, 'adjudicator_nonempty_rows': 0, 'adjudicator_nonempty_events': 0, 'human_label_blank_rows': 73, 'human_label_dist': {'NO': 225, '': 73, 'UNSURE': 57, 'YES': 4}}
+queue: {'rows': 95, 'unique_queue_ids': 95, 'priorities': {'P2_REVIEWER_UNSURE': 61, 'P1_COHORT_EVENT': 34}, 'n_blank_annotation_cells': 665, 'n_blank_annotator_id': 95, 'blind_to_pipeline_values': {'': 95}}
+adjudication columns scanned: 57 with values:
+  inputs\HUMAN_INFORMED_EVENT_REGISTRY.csv :: adjudication_reason nonempty=1080 BOTH_REVIEWERS_UNSURE_NO_ADJUDICATION; NEGATIVE_LABEL_NEEDS_ONTOLOGY_OR_EVENT_ROLE_ADJUDICATION; NEGATIVE_LABE
+  legacy_validation\source_reconciliation\inputs\HUMAN_INFORMED_EVENT_REGISTRY.csv :: adjudication_reason nonempty=1080 BOTH_REVIEWERS_UNSURE_NO_ADJUDICATION; NEGATIVE_LABEL_NEEDS_ONTOLOGY_OR_EVENT_ROLE_ADJUDICATION; NEGATIVE_LABE
+  inputs\HUMAN_AI_LABEL_COMPARISON.csv :: adjudication_required nonempty=294 True; False
+  legacy_validation\source_reconciliation\inputs\HUMAN_AI_LABEL_COMPARISON.csv :: adjudication_required nonempty=294 True; False
+  inputs\HUMAN_FALSE_NEGATIVE_LEDGER.csv :: adjudication_required nonempty=176 True; False
+  legacy_validation\source_reconciliation\inputs\HUMAN_FALSE_NEGATIVE_LEDGER.csv :: adjudication_required nonempty=176 True; False
+  legacy_validation\source_reconciliation\evidence\SOURCE_RECOVERY_SCOPE.csv :: adjudication_required nonempty=158 True; False
+  legacy_validation\source_reconciliation\outputs\FINAL_ADJUDICATION_SCOPE.csv :: adjudication_required nonempty=147 True; False
+  inputs\HUMAN_AI_LABEL_COMPARISON.csv :: adjudication_reason nonempty=145 BOTH_REVIEWERS_UNSURE_NO_ADJUDICATION; NEGATIVE_LABEL_NEEDS_ONTOLOGY_OR_EVENT_ROLE_ADJUDICATION; TITLE_NAMES_F
+  legacy_validation\source_reconciliation\evidence\SOURCE_RECOVERY_SCOPE.csv :: adjudication_reason nonempty=145 BOTH_REVIEWERS_UNSURE_NO_ADJUDICATION; NEGATIVE_LABEL_NEEDS_ONTOLOGY_OR_EVENT_ROLE_ADJUDICATION; TITLE_NAMES_F
+  legacy_validation\source_reconciliation\inputs\HUMAN_ADJUDICATION_REQUIRED.csv :: adjudication_reason nonempty=145 BOTH_REVIEWERS_UNSURE_NO_ADJUDICATION; NEGATIVE_LABEL_NEEDS_ONTOLOGY_OR_EVENT_ROLE_ADJUDICATION; TITLE_NAMES_F
+  legacy_validation\source_reconciliation\inputs\HUMAN_ADJUDICATION_REQUIRED.csv :: adjudication_required nonempty=145 True
+  legacy_validation\source_reconciliation\inputs\HUMAN_AI_LABEL_COMPARISON.csv :: adjudication_reason nonempty=145 BOTH_REVIEWERS_UNSURE_NO_ADJUDICATION; NEGATIVE_LABEL_NEEDS_ONTOLOGY_OR_EVENT_ROLE_ADJUDICATION; TITLE_NAMES_F
+  legacy_validation\source_reconciliation\outputs\FINAL_ADJUDICATION_SCOPE.csv :: adjudication_reason nonempty=145 BOTH_REVIEWERS_UNSURE_NO_ADJUDICATION; NEGATIVE_LABEL_NEEDS_ONTOLOGY_OR_EVENT_ROLE_ADJUDICATION; TITLE_NAMES_F
+  inputs\HUMAN_FALSE_NEGATIVE_LEDGER.csv :: adjudication_reason nonempty=85 BOTH_REVIEWERS_UNSURE_NO_ADJUDICATION; NO_LOCAL_OFFICIAL_RECORD; NEGATIVE_LABEL_NEEDS_ONTOLOGY_OR_EVENT_ROLE_A
+  legacy_validation\source_reconciliation\inputs\HUMAN_FALSE_NEGATIVE_LEDGER.csv :: adjudication_reason nonempty=85 BOTH_REVIEWERS_UNSURE_NO_ADJUDICATION; NO_LOCAL_OFFICIAL_RECORD; NEGATIVE_LABEL_NEEDS_ONTOLOGY_OR_EVENT_ROLE_A
+  legacy_validation\source_reconciliation\PRIORITIZED_FINAL_ADJUDICATION.xlsx::READ_ME :: Third-party adjudication packet; no final answers have been selected. nonempty=11 First 145 pending records plus 2 explicitly requested EA rights-stage records; priorities use saved path depen

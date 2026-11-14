@@ -1,0 +1,81 @@
+[a] active events whose next active candidate is NOT outcome_eligible: 4
+                 security_id                       event_id  event_eligible                     next_event  next_eligible
+SEC-398ab5d8000338c0347ce774 V9EVT-f11b557704b72e0314e72bf5           False V9EVT-f5ad5c7256ec1d5959158f0f          False
+SEC-ad6b83483b33ee68b07d86fe V9EVT-149e501f9d45c1f16e6105d1           False V9EVT-646809f5032a24666906c4c4          False
+SEC-ad6b83483b33ee68b07d86fe V9EVT-646809f5032a24666906c4c4           False V9EVT-2259b5866d06b5687288378e          False
+SEC-fc323287a114df109e296ce3     E4PUB-8e03beb7be8d2f321a56           False V9EVT-8e4415719b051155efc4d027          False
+
+[a] the seven boundary candidates and their own outcome_eligible flag:
+                        event_id ticker   boundary                   boundary_event  boundary_event_eligible
+P2A32VN-5379a84dc546a24c12677662    CII 2024-08-16 P2A32VN-dedcd74a9000afbb05573dc8                     True
+P2A32VN-dedcd74a9000afbb05573dc8    CII 2024-10-08 P2A32VN-ec576e7720abbb530c12c28a                     True
+  V9EVT-5928ab7bdb9fd4c1aa8cfada  TPIPL 2025-12-23   V9EVT-90d9a1f3e0fffeb4ab532096                     True
+  V9EVT-5ba2b7d57995be18d7a2e037  KBANK 2025-10-16   V9EVT-68f8e0b4d3b15a27615b699b                     True
+  V9EVT-770f8f78b970ccbd1b6f6fb6  TPIPL 2025-12-23   V9EVT-90d9a1f3e0fffeb4ab532096                     True
+  V9EVT-a03ba2e4a20f294ba32aa4e8  TPIPL 2025-08-22   V9EVT-5928ab7bdb9fd4c1aa8cfada                     True
+  V9EVT-c2aab3049732943a8cb84951    BTS 2026-03-02   V9EVT-5f45fa1a661f2469d4dee7c3                     True
+
+[a] ineligible active candidates lying strictly INSIDE the eligible span of their own security: 0
+  (none)
+
+[b] active candidates: rows = path_len>0, cols = outcome_eligible
+outcome_eligible  False  True 
+path_len                      
+False                10      0
+True                  2     34
+
+[b] exclusion_reason among active & not eligible:
+exclusion_reason
+NO_PERMITTED_PRICE_SERIES                             5
+REFERENCE_STALENESS_EXCEEDS_CEILING                   3
+ZERO_RETAINED_VALID_CLOCK                             2
+ISSUER_RIGHTS_ECONOMIC_ADJUSTMENT_UNVALIDATED         1
+STAPLED_SECURITY_PRICE_EXPOSURE_MAPPING_UNRESOLVED    1
+
+[b] exclusion_reason among active & eligible:
+exclusion_reason
+    34
+
+[c] A vs C (next any disclosure)
+    label                      A vs C (next any disclosure)
+    n_pairs                    34
+    n_pairs_after_dropna       33
+    n_nonzero_mrl              8
+    n_path_changed             14
+    n_recovery_flip            2
+    mean_delta_all_pairs       0.04420595972661312
+    mean_delta_dropna          0.045545534263783216
+    mean_delta_nonzero         0.18787532883810573
+    max_abs_delta              0.5596528474577601
+    wilcoxon_p_asymptotic_no_cc 0.011718685599768628
+    wilcoxon_p_exact           0.0078125
+    claimed                    14 paths change, 8 MRL values change, mean paired diff 0.0455, p=0.0117
+
+[c] A vs A0 (frozen historical boundary)
+    label                      A vs A0 (frozen historical boundary)
+    n_pairs                    34
+    n_pairs_after_dropna       32
+    n_nonzero_mrl              3
+    n_path_changed             5
+    n_recovery_flip            2
+    mean_delta_all_pairs       0.022179751226491674
+    mean_delta_dropna          0.023565985678147404
+    mean_delta_nonzero         0.25137051390023896
+    max_abs_delta              0.5406699334196126
+    wilcoxon_p_asymptotic_no_cc 0.10880943004054569
+    wilcoxon_p_exact           0.25
+    claimed                    5 paths change, 3 MRL values change, mean 0.0236, max 0.5407, p=0.1088
+
+[c] A vs B: max|paired delta| = 0.0  nonzero pairs = 0
+
+[d] boundary_policy_lookahead.csv
+                        event_id                  security_id    session  eligible knowable_by  lag_days
+P2A32VN-dedcd74a9000afbb05573dc8 SEC-73499400e0c5f104ec7fd651 2024-08-16      True  2024-08-19         3
+P2A32VN-ec576e7720abbb530c12c28a SEC-73499400e0c5f104ec7fd651 2024-10-08      True  2024-10-09         1
+  V9EVT-90d9a1f3e0fffeb4ab532096 SEC-4b2f559ab8f407c2d5d0eba5 2025-12-23      True  2025-12-24         1
+  V9EVT-68f8e0b4d3b15a27615b699b SEC-79dd77e06128816b38e0424c 2025-10-16      True  2025-10-17         1
+  V9EVT-5928ab7bdb9fd4c1aa8cfada SEC-4b2f559ab8f407c2d5d0eba5 2025-08-22      True  2025-08-25         3
+  V9EVT-770f8f78b970ccbd1b6f6fb6 SEC-4b2f559ab8f407c2d5d0eba5 2025-08-22      True  2025-08-25         3
+  V9EVT-5f45fa1a661f2469d4dee7c3 SEC-ca76e72f73f961c9c2c8c02b 2026-03-02      True  2026-06-01        91
+
+wrote r2_secondary_checks.json

@@ -1,0 +1,48 @@
+{
+  "label_workbook": {
+    "path": "K:\\VSEF NEW PAPER\\paper_outputs\\PAKDD2027_EMPIRICAL_FINAL_20261102T165645Z\\inputs\\label.xlsx",
+    "sha256": "21793f45f759f70064f06eb7b32ad6ed22add8bd6d6c6e52a35d24bc91ff43eb",
+    "rows": 294
+  },
+  "root_copy": {
+    "path": "K:\\VSEF NEW PAPER\\label (1).xlsx",
+    "sha256": "e7530a2ac64b8571024042b0e3a04011db2b17d598733682f9a42ff5b11067ac",
+    "rows": 294,
+    "identical_cells_vs_release": 0
+  },
+  "comparison_file": {
+    "path": "K:\\VSEF NEW PAPER\\paper_outputs\\PAKDD2027_EMPIRICAL_FINAL_20261102T165645Z\\inputs\\HUMAN_AI_LABEL_COMPARISON.csv",
+    "sha256": "a5453cabf37b4e4f85a4eed95c86a20a8c2687c2b28752532611de0dcc2e6fdb",
+    "rows": 294
+  },
+  "heldout_key": {
+    "path": "K:\\VSEF NEW PAPER\\paper_outputs\\PAKDD2027_EMPIRICAL_FINAL_20261102T165645Z\\inputs\\HELDOUT_SAMPLE_KEY.csv",
+    "sha256": "8cd32f934e2bafc6f35c24adb6a5d1d578ff79cce5fc949dac0710a3afcb8991",
+    "rows": 176
+  },
+  "reviewer_agreement_by_question": {
+    "Q1_qualifies_primary_shock_YES_NO_UNSURE": 1.0,
+    "Q2_ontology_concept": 1.0,
+    "Q3_issuer_is_focal_entity_YES_NO_UNSURE": 1.0,
+    "Q4_instrument_is_listed_share_YES_NO_UNSURE": 1.0,
+    "Q5_same_underlying_event_as_packet_id": 1.0,
+    "Q6_notes": 1.0
+  },
+  "reviewer2_is_copy": true,
+  "adjudicator_final_label_nonempty": 0,
+  "adjudicator_notes_nonempty": 0,
+  "cohort_adjudicator_nonempty": 0,
+  "cohort_human_label_distribution": {
+    "NO": 225,
+    "": 73,
+    "UNSURE": 57,
+    "YES": 4
+  },
+  "sample_sets": {
+    "HELDOUT_176": 176,
+    "REGISTRY_107": 107,
+    "FN_TRACED_FIRST_DISCLOSURE": 11
+  },
+  "machine_label_in_same_workbook": true,
+  "independent_annotators": 1
+}

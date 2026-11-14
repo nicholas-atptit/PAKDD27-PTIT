@@ -1,0 +1,30 @@
+release event rows: 34  my rows: 34
+
+--- reconstruction vs FINAL_EVENT_LEVEL_OUTCOMES ---
+path_n vs c_full  max|diff| : 0.0
+mrl    vs mrl_full max|diff| : 9.454242944073599e-17
+duration max|diff|           : 0.0
+recovered mismatches         : 0
+rec_obs  mismatches (nan==nan): 0
+
+censor class counts (release):
+censor
+NaN                   33
+ADMINISTRATIVE_END     1
+
+mismatch rows (any):
+Empty DataFrame
+Columns: [event_id, path_n, c_full, mrl, mrl_full, duration, duration_rel, recovered, recovered_rel]
+Index: []
+
+release events with boundary: 7
+distinct price episodes (analysis_episode_id): 33
+securities: 27
+
+sorted mrl_full:
+[-0.56211584 -0.52153108 -0.46135457 -0.44565219 -0.39114161 -0.32489454
+ -0.28873239 -0.27491961 -0.25362319 -0.24514568 -0.23666667 -0.21036451
+ -0.19512192 -0.19512192 -0.1825     -0.1800948  -0.17604091 -0.16386558
+ -0.10000008 -0.09500225 -0.08112605 -0.06993005 -0.05711319 -0.0503427
+ -0.03630355 -0.02409637 -0.01449279 -0.00452479 -0.00408167  0.00314961
+  0.00586512  0.01871098  0.04230118  0.13899613]

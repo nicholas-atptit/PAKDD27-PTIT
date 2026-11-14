@@ -1,0 +1,61 @@
+quantity,claimed,recomputed,abs_diff,verdict,note
+R2.boundary_policy_event_level.rows,34,34,0.0,CONFIRMED,one row per event of the 34-event cohort
+R2.boundaries_changed_A_vs_B,0,0,0.0,CONFIRMED,"policy A vs policy B, boundary dates"
+R2.boundary_events_changed_A_vs_B,0,0,0.0,CONFIRMED,"identifying event of the boundary, not only the date"
+R2.paths_changed_A_vs_B,0,0,0.0,CONFIRMED,observed-path length
+R2.mrl_changed_A_vs_B,0,0,0.0,CONFIRMED,"continuous min(close/reference-1), tolerance 1e-12"
+R2.duration_changed_A_vs_B,0,0,0.0,CONFIRMED,recovery duration
+R2.max_abs_mrl_delta_A_vs_B,0.0,0.0,0.0,CONFIRMED,bitwise-identical MRL vectors
+R2.events_with_a_boundary_A,7,7,0.0,CONFIRMED,results.md: 'Seven events have a later candidate at all'
+R2.frozen_boundary_column_equals_policy_A,0,0,0.0,CONFIRMED,published cohort boundary == my policy-A reconstruction for all 34
+R2.summary.n,34,34,0.0,CONFIRMED,
+R2.summary.securities,27,27,0.0,CONFIRMED,
+R2.summary.episodes,33,33,0.0,CONFIRMED,
+R2.summary.median_mrl,-0.16995324409356288,-0.16995324409356294,5.551115123125783e-17,CONFIRMED,average of ranks 17 and 18 of the sorted 34-vector
+R2.summary.recovery20,0.9411764705882353,0.9411764705882353,0.0,CONFIRMED,KM 1-S(20)
+R2.summary.recovery40,0.9705882352941176,0.9705882352941176,0.0,CONFIRMED,
+R2.summary.recovery100_point,NOT IDENTIFIED,NOT IDENTIFIED,NOT_COMPUTED,CONFIRMED,S(60)=0.029412>0 and 100>t_max=60
+R2.summary.recovery100_identified_flag,0,0,0.0,CONFIRMED,
+R2.summary.rec_days_20_count,32,32,0.0,CONFIRMED,count of events recovered by session 20 (their rec_days_20)
+R2.summary.rmst20,4.294117647058823,4.294117647058823,0.0,CONFIRMED,exact rectangles on KM breakpoints
+R2.summary.rmst40,5.088235294117647,5.088235294117647,0.0,CONFIRMED,
+R2.summary.rmst60,5.6764705882352935,5.6764705882352935,0.0,CONFIRMED,
+R2.summary.path_obs_total,9205,9205,0.0,CONFIRMED,
+R2.summary.t_max,60,60.0,0.0,CONFIRMED,
+R2.summary.S_at_t_max,0.029411764705882353,0.02941176470588235,3.469446951953614e-18,CONFIRMED,
+R2.summary.rmst100_reported,,,NOT_COMPUTED,CONFIRMED,"R2 leaves RMST100 blank; the mechanical value is 6.852941 = rmst_60 + 40*S(60), an extrapolation, not a bound - see findings"
+R2.supp.paths_changed_A_vs_C,14,14,0.0,CONFIRMED,
+R2.supp.mrl_changed_A_vs_C,8,8,0.0,CONFIRMED,
+R2.supp.mean_paired_delta_A_vs_C,0.0455,0.045545534263783216,4.5534263783217344e-05,CONFIRMED,"mean over 33 pairable events (one NaN MRL pair dropped), not over 34"
+R2.supp.wilcoxon_p_A_vs_C,0.0117,0.011718685599768628,1.8685599768628047e-05,CONFIRMED,asymptotic signed-rank without continuity correction; the exact test gives 0.0078125
+R2.supp.paths_changed_A_vs_A0,5,5,0.0,CONFIRMED,
+R2.supp.mrl_changed_A_vs_A0,3,3,0.0,CONFIRMED,
+R2.supp.mean_paired_delta_A_vs_A0,0.0236,0.023565985678147404,3.4014321852595536e-05,CONFIRMED,mean over 32 pairable events
+R2.supp.wilcoxon_p_A_vs_A0,0.1088,0.10880943004054569,9.430040545696516e-06,CONFIRMED,"asymptotic approximation at n=3; the exact signed-rank minimum is 0.25, which their own sign_test_p column reports"
+R2.supp.max_paired_delta_A_vs_A0,0.5407,0.5406699334196126,3.0066580387400066e-05,CONFIRMED,
+R2.censor_class.A_NEXT_PRIMARY_SHOCK,7 events labelled NEXT_PRIMARY_SHOCK by the methods rule,"0 labelled NEXT_PRIMARY_SHOCK in censor_A (33 blank, 1 ADMINISTRATIVE_END)",NOT_COMPUTED,DIFFERS,"their censor_A is populated only for right-censored observations, so it is a censoring-reason label, not the per-event class their methods text describes. This makes the 'zero censoring classes change' claim vacuous for the 7 truncated events"
+R3.evidence_quality_independent_results.rows,13,13,0.0,CONFIRMED,
+R3.scenarios_with_distinct_populations,13 (presented as 13 scenarios),10,NOT_COMPUTED,DIFFERS,"R_E6_EVENT_WEIGHTED duplicates R_E0/N_E0 (34 events) and R_E3 duplicates R_E1 (13); 13 rows, 10 distinct populations"
+R3.R_E0.n,34,34,0.0,CONFIRMED,
+R3.R_E0.median_mrl,-0.169953244094,-0.1699532440935629,4.3709480479492413e-13,CONFIRMED,claimed value rounded to 12 dp in the R3 table
+R3.R_E5_EXCLUDE_UNRESOLVED.n,27,27,0.0,CONFIRMED,
+R3.R_E5_EXCLUDE_UNRESOLVED.median_mrl,-0.1,-0.1000000795653891,7.956538909670297e-08,CONFIRMED,exact value -0.1000000795653891
+R3.N_E2_SOURCE_CONFIRMED.n,16,16,0.0,CONFIRMED,
+R3.N_E2_SOURCE_CONFIRMED.median_mrl,-0.138751,-0.1387511256190904,1.2561909037978047e-07,CONFIRMED,exact value -0.13875112561909045
+R3.N_E5_EXCLUDE_UNRESOLVED.n,26,26,0.0,CONFIRMED,
+R3.N_E5_EXCLUDE_UNRESOLVED.median_mrl,-0.097501,-0.097501165401785,1.65401784990582e-07,CONFIRMED,exact value -0.097501165401785
+R3.R_E6_EPISODE_WEIGHTED.n,33,33,0.0,CONFIRMED,
+R3.R_E6_EPISODE_WEIGHTED.median_mrl,-0.163866,-0.1638655824164904,4.1758350960430235e-07,CONFIRMED,exact value -0.1638655824164904 = the rank-18 value of the 34-vector
+R3.R_E1_HISTORICAL_VALID.median_mrl,-0.210365,-0.2103645147123407,4.852876593075539e-07,CONFIRMED,note: this best-evidenced subset is FURTHER from zero than the full cohort
+R3.field_level_comparisons,all reported fields,468,NOT_COMPUTED,CONFIRMED,13 scenarios x 36 metrics recomputed with zero mismatch at 1e-9
+R3.membership.R_E_scenarios,8 scenarios,8,NOT_COMPUTED,CONFIRMED,rebuilt independently from cohort columns; symmetric difference 0 for all 8
+R3.membership.N_E_scenarios,5 scenarios,NOT_COMPUTED,NOT_COMPUTED,NOT_REPRODUCIBLE,"the FULL_RE_READ class labels appear nowhere in the sealed release; membership was taken from R3's own membership file and only its arithmetic was tested. The N_E* numbers are therefore internally consistent, not independently reproduced"
+R3.reconciliation.rows,104,104,0.0,CONFIRMED,
+R3.reconciliation.PASS,99,99,0.0,CONFIRMED,
+R3.reconciliation.blank_both,5,5,0.0,CONFIRMED,"status label BOTH_NOT_IDENTIFIED; both sides empty, counted separately from PASS"
+R3.reconciliation.FAIL,0,0,0.0,CONFIRMED,no FAIL status present; no row has exactly one side blank
+R3.reconciliation.tolerance,1e-12,1e-12,0.0,CONFIRMED,tolerance column is 1e-12 on every row; max |difference| = 1.11e-16
+R3.reconciliation.independent_of_release,independent,NOT_COMPUTED,NOT_COMPUTED,NOT_REPRODUCIBLE,"compares a prior run to R3's own reproduction; neither the prior values nor the estimator is in the sealed release, so the agreement is a self-consistency check, not a check against an external benchmark"
+R3.rec100_identified_scenarios,6,6,0.0,CONFIRMED,"R_E1, R_E2, R_E3, N_E2, N_E3, N_E4"
+R3.rec100_at_1_in_identified_scenarios,6,6,0.0,CONFIRMED,every identified Recovery@100 is exactly 1.0
+R3.identified_scenarios_that_keep_the_censored_event,0,0,0.0,CONFIRMED,identification at h=100 is equivalent to deleting the single censored event

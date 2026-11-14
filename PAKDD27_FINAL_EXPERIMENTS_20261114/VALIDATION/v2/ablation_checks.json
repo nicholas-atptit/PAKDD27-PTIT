@@ -1,0 +1,1736 @@
+{
+  "sources": {
+    "panel_rows": 297736,
+    "cohort_rows": 4667,
+    "clock_classes_inferred": [
+      "VALID_MARKET_OBSERVATION_WITH_LIMITED_EVIDENCE",
+      "VALID_TRADED_OBSERVATION"
+    ],
+    "valid_classes_in_panel": [
+      "CORPORATE_ACTION_UNRESOLVED",
+      "STALE_OR_PROVIDER_CARRIED",
+      "SUSPENDED_NONTRADING",
+      "VALID_MARKET_OBSERVATION_WITH_LIMITED_EVIDENCE",
+      "VALID_TRADED_OBSERVATION"
+    ]
+  },
+  "checks": {
+    "mrl_crosscheck_rows": {
+      "claimed": 262,
+      "recomputed": 262,
+      "abs_diff": 0,
+      "verdict": "CONFIRMED",
+      "note": "rows = event-conditions with both a reported and a recomputed MRL"
+    },
+    "mrl_crosscheck_max_abs_diff": {
+      "claimed": 0.0,
+      "recomputed": 1.5265566588595902e-16,
+      "abs_diff": 1.5265566588595902e-16,
+      "verdict": "CONFIRMED",
+      "note": "my min(close/ref-1) vs the pipeline's reported mrl_full"
+    },
+    "mrl_crosscheck_n_mismatch_gt_1e12": {
+      "claimed": 0,
+      "recomputed": 0,
+      "abs_diff": 0,
+      "verdict": "CONFIRMED"
+    },
+    "path_obs_total[BASELINE_FULL_PIPELINE]": {
+      "claimed": 9205,
+      "recomputed": 9205,
+      "abs_diff": 0.0,
+      "verdict": "CONFIRMED",
+      "note": "34 events in the path table"
+    },
+    "n_events[BASELINE_FULL_PIPELINE]": {
+      "claimed": 34,
+      "recomputed": 34,
+      "abs_diff": 0.0,
+      "verdict": "CONFIRMED",
+      "note": ""
+    },
+    "path_obs_total[WITHOUT_SEMANTIC]": {
+      "claimed": 14284,
+      "recomputed": 14284,
+      "abs_diff": 0.0,
+      "verdict": "CONFIRMED",
+      "note": "56 events in the path table"
+    },
+    "n_events[WITHOUT_SEMANTIC]": {
+      "claimed": 56,
+      "recomputed": 56,
+      "abs_diff": 0.0,
+      "verdict": "CONFIRMED",
+      "note": ""
+    },
+    "path_obs_total[WITHOUT_CANONICAL]": {
+      "claimed": 9467,
+      "recomputed": 9467,
+      "abs_diff": 0.0,
+      "verdict": "CONFIRMED",
+      "note": "38 events in the path table"
+    },
+    "n_events[WITHOUT_CANONICAL]": {
+      "claimed": 38,
+      "recomputed": 38,
+      "abs_diff": 0.0,
+      "verdict": "CONFIRMED",
+      "note": ""
+    },
+    "path_obs_total[WITHOUT_PRICE_CLOCK]": {
+      "claimed": 9215,
+      "recomputed": 9215,
+      "abs_diff": 0.0,
+      "verdict": "CONFIRMED",
+      "note": "34 events in the path table"
+    },
+    "n_events[WITHOUT_PRICE_CLOCK]": {
+      "claimed": 34,
+      "recomputed": 34,
+      "abs_diff": 0.0,
+      "verdict": "CONFIRMED",
+      "note": ""
+    },
+    "path_obs_total[WITHOUT_REFERENCE]": {
+      "claimed": 9205,
+      "recomputed": 9205,
+      "abs_diff": 0.0,
+      "verdict": "CONFIRMED",
+      "note": "34 events in the path table"
+    },
+    "n_events[WITHOUT_REFERENCE]": {
+      "claimed": 34,
+      "recomputed": 34,
+      "abs_diff": 0.0,
+      "verdict": "CONFIRMED",
+      "note": ""
+    },
+    "path_obs_total[WITHOUT_CORP_ACTION]": {
+      "claimed": 9205,
+      "recomputed": 9205,
+      "abs_diff": 0.0,
+      "verdict": "CONFIRMED",
+      "note": "34 events in the path table"
+    },
+    "n_events[WITHOUT_CORP_ACTION]": {
+      "claimed": 34,
+      "recomputed": 34,
+      "abs_diff": 0.0,
+      "verdict": "CONFIRMED",
+      "note": ""
+    },
+    "path_obs_total[WITHOUT_BOUNDARIES]": {
+      "claimed": 7984,
+      "recomputed": 7984,
+      "abs_diff": 0.0,
+      "verdict": "CONFIRMED",
+      "note": "32 events in the path table"
+    },
+    "n_events[WITHOUT_BOUNDARIES]": {
+      "claimed": 32,
+      "recomputed": 32,
+      "abs_diff": 0.0,
+      "verdict": "CONFIRMED",
+      "note": ""
+    },
+    "semantic.events_added": {
+      "claimed": 25,
+      "recomputed": 25,
+      "abs_diff": 0.0,
+      "verdict": "CONFIRMED",
+      "note": ""
+    },
+    "semantic.events_removed": {
+      "claimed": 3,
+      "recomputed": 3,
+      "abs_diff": 0.0,
+      "verdict": "CONFIRMED",
+      "note": ""
+    },
+    "semantic.added_id_set_identical": {
+      "claimed": 25,
+      "recomputed": 25,
+      "abs_diff": 0,
+      "verdict": "CONFIRMED",
+      "note": "set comparison of event ids, not just counts"
+    },
+    "semantic.removed_id_set_identical": {
+      "claimed": 3,
+      "recomputed": 3,
+      "abs_diff": 0,
+      "verdict": "CONFIRMED"
+    },
+    "canonical.events_added": {
+      "claimed": 5,
+      "recomputed": 5,
+      "abs_diff": 0.0,
+      "verdict": "CONFIRMED",
+      "note": ""
+    },
+    "canonical.events_removed": {
+      "claimed": 1,
+      "recomputed": 1,
+      "abs_diff": 0.0,
+      "verdict": "CONFIRMED",
+      "note": ""
+    },
+    "canonical.added_id_set_identical": {
+      "claimed": 5,
+      "recomputed": 5,
+      "abs_diff": 0,
+      "verdict": "CONFIRMED",
+      "note": "set comparison of event ids, not just counts"
+    },
+    "canonical.removed_id_set_identical": {
+      "claimed": 1,
+      "recomputed": 1,
+      "abs_diff": 0,
+      "verdict": "CONFIRMED"
+    },
+    "price_clock.events_added": {
+      "claimed": 0,
+      "recomputed": 0,
+      "abs_diff": 0.0,
+      "verdict": "CONFIRMED",
+      "note": ""
+    },
+    "price_clock.events_removed": {
+      "claimed": 0,
+      "recomputed": 0,
+      "abs_diff": 0.0,
+      "verdict": "CONFIRMED",
+      "note": ""
+    },
+    "price_clock.added_id_set_identical": {
+      "claimed": 0,
+      "recomputed": 0,
+      "abs_diff": 0,
+      "verdict": "CONFIRMED",
+      "note": "set comparison of event ids, not just counts"
+    },
+    "price_clock.removed_id_set_identical": {
+      "claimed": 0,
+      "recomputed": 0,
+      "abs_diff": 0,
+      "verdict": "CONFIRMED"
+    },
+    "reference.events_added": {
+      "claimed": 0,
+      "recomputed": 0,
+      "abs_diff": 0.0,
+      "verdict": "CONFIRMED",
+      "note": ""
+    },
+    "reference.events_removed": {
+      "claimed": 0,
+      "recomputed": 0,
+      "abs_diff": 0.0,
+      "verdict": "CONFIRMED",
+      "note": ""
+    },
+    "reference.added_id_set_identical": {
+      "claimed": 0,
+      "recomputed": 0,
+      "abs_diff": 0,
+      "verdict": "CONFIRMED",
+      "note": "set comparison of event ids, not just counts"
+    },
+    "reference.removed_id_set_identical": {
+      "claimed": 0,
+      "recomputed": 0,
+      "abs_diff": 0,
+      "verdict": "CONFIRMED"
+    },
+    "corp_action.events_added": {
+      "claimed": 0,
+      "recomputed": 0,
+      "abs_diff": 0.0,
+      "verdict": "CONFIRMED",
+      "note": ""
+    },
+    "corp_action.events_removed": {
+      "claimed": 0,
+      "recomputed": 0,
+      "abs_diff": 0.0,
+      "verdict": "CONFIRMED",
+      "note": ""
+    },
+    "corp_action.added_id_set_identical": {
+      "claimed": 0,
+      "recomputed": 0,
+      "abs_diff": 0,
+      "verdict": "CONFIRMED",
+      "note": "set comparison of event ids, not just counts"
+    },
+    "corp_action.removed_id_set_identical": {
+      "claimed": 0,
+      "recomputed": 0,
+      "abs_diff": 0,
+      "verdict": "CONFIRMED"
+    },
+    "boundaries.events_added": {
+      "claimed": 0,
+      "recomputed": 0,
+      "abs_diff": 0.0,
+      "verdict": "CONFIRMED",
+      "note": ""
+    },
+    "boundaries.events_removed": {
+      "claimed": 2,
+      "recomputed": 2,
+      "abs_diff": 0.0,
+      "verdict": "CONFIRMED",
+      "note": ""
+    },
+    "boundaries.added_id_set_identical": {
+      "claimed": 0,
+      "recomputed": 0,
+      "abs_diff": 0,
+      "verdict": "CONFIRMED",
+      "note": "set comparison of event ids, not just counts"
+    },
+    "boundaries.removed_id_set_identical": {
+      "claimed": 2,
+      "recomputed": 2,
+      "abs_diff": 0,
+      "verdict": "CONFIRMED"
+    },
+    "semantic.path_len_changed": {
+      "claimed": 1,
+      "recomputed": 1,
+      "abs_diff": 0.0,
+      "verdict": "CONFIRMED",
+      "note": "summed from gate_path_changes.csv over 31 matched events"
+    },
+    "semantic.boundary_changed": {
+      "claimed": 1,
+      "recomputed": 1,
+      "abs_diff": 0.0,
+      "verdict": "CONFIRMED",
+      "note": "summed from gate_path_changes.csv over 31 matched events"
+    },
+    "semantic.session_changed": {
+      "claimed": 0,
+      "recomputed": 0,
+      "abs_diff": 0.0,
+      "verdict": "CONFIRMED",
+      "note": "summed from gate_path_changes.csv over 31 matched events"
+    },
+    "semantic.root_changed": {
+      "claimed": 0,
+      "recomputed": 0,
+      "abs_diff": 0.0,
+      "verdict": "CONFIRMED",
+      "note": "summed from gate_path_changes.csv over 31 matched events"
+    },
+    "semantic.reference_changed": {
+      "claimed": 0,
+      "recomputed": 0,
+      "abs_diff": 0.0,
+      "verdict": "CONFIRMED",
+      "note": "summed from gate_path_changes.csv over 31 matched events"
+    },
+    "semantic.censor_changed": {
+      "claimed": 0,
+      "recomputed": 0,
+      "abs_diff": 0.0,
+      "verdict": "CONFIRMED",
+      "note": "summed from gate_path_changes.csv over 31 matched events"
+    },
+    "canonical.path_len_changed": {
+      "claimed": 3,
+      "recomputed": 3,
+      "abs_diff": 0.0,
+      "verdict": "CONFIRMED",
+      "note": "summed from gate_path_changes.csv over 33 matched events"
+    },
+    "canonical.boundary_changed": {
+      "claimed": 3,
+      "recomputed": 3,
+      "abs_diff": 0.0,
+      "verdict": "CONFIRMED",
+      "note": "summed from gate_path_changes.csv over 33 matched events"
+    },
+    "canonical.session_changed": {
+      "claimed": 0,
+      "recomputed": 0,
+      "abs_diff": 0.0,
+      "verdict": "CONFIRMED",
+      "note": "summed from gate_path_changes.csv over 33 matched events"
+    },
+    "canonical.root_changed": {
+      "claimed": 0,
+      "recomputed": 0,
+      "abs_diff": 0.0,
+      "verdict": "CONFIRMED",
+      "note": "summed from gate_path_changes.csv over 33 matched events"
+    },
+    "canonical.reference_changed": {
+      "claimed": 0,
+      "recomputed": 0,
+      "abs_diff": 0.0,
+      "verdict": "CONFIRMED",
+      "note": "summed from gate_path_changes.csv over 33 matched events"
+    },
+    "canonical.censor_changed": {
+      "claimed": 0,
+      "recomputed": 0,
+      "abs_diff": 0.0,
+      "verdict": "CONFIRMED",
+      "note": "summed from gate_path_changes.csv over 33 matched events"
+    },
+    "price_clock.path_len_changed": {
+      "claimed": 2,
+      "recomputed": 2,
+      "abs_diff": 0.0,
+      "verdict": "CONFIRMED",
+      "note": "summed from gate_path_changes.csv over 34 matched events"
+    },
+    "price_clock.boundary_changed": {
+      "claimed": 0,
+      "recomputed": 0,
+      "abs_diff": 0.0,
+      "verdict": "CONFIRMED",
+      "note": "summed from gate_path_changes.csv over 34 matched events"
+    },
+    "price_clock.session_changed": {
+      "claimed": 0,
+      "recomputed": 0,
+      "abs_diff": 0.0,
+      "verdict": "CONFIRMED",
+      "note": "summed from gate_path_changes.csv over 34 matched events"
+    },
+    "price_clock.root_changed": {
+      "claimed": 0,
+      "recomputed": 0,
+      "abs_diff": 0.0,
+      "verdict": "CONFIRMED",
+      "note": "summed from gate_path_changes.csv over 34 matched events"
+    },
+    "price_clock.reference_changed": {
+      "claimed": 0,
+      "recomputed": 0,
+      "abs_diff": 0.0,
+      "verdict": "CONFIRMED",
+      "note": "summed from gate_path_changes.csv over 34 matched events"
+    },
+    "price_clock.censor_changed": {
+      "claimed": 0,
+      "recomputed": 0,
+      "abs_diff": 0.0,
+      "verdict": "CONFIRMED",
+      "note": "summed from gate_path_changes.csv over 34 matched events"
+    },
+    "reference.path_len_changed": {
+      "claimed": 0,
+      "recomputed": 0,
+      "abs_diff": 0.0,
+      "verdict": "CONFIRMED",
+      "note": "summed from gate_path_changes.csv over 34 matched events"
+    },
+    "reference.boundary_changed": {
+      "claimed": 0,
+      "recomputed": 0,
+      "abs_diff": 0.0,
+      "verdict": "CONFIRMED",
+      "note": "summed from gate_path_changes.csv over 34 matched events"
+    },
+    "reference.session_changed": {
+      "claimed": 0,
+      "recomputed": 0,
+      "abs_diff": 0.0,
+      "verdict": "CONFIRMED",
+      "note": "summed from gate_path_changes.csv over 34 matched events"
+    },
+    "reference.root_changed": {
+      "claimed": 0,
+      "recomputed": 0,
+      "abs_diff": 0.0,
+      "verdict": "CONFIRMED",
+      "note": "summed from gate_path_changes.csv over 34 matched events"
+    },
+    "reference.reference_changed": {
+      "claimed": 0,
+      "recomputed": 0,
+      "abs_diff": 0.0,
+      "verdict": "CONFIRMED",
+      "note": "summed from gate_path_changes.csv over 34 matched events"
+    },
+    "reference.censor_changed": {
+      "claimed": 0,
+      "recomputed": 0,
+      "abs_diff": 0.0,
+      "verdict": "CONFIRMED",
+      "note": "summed from gate_path_changes.csv over 34 matched events"
+    },
+    "corp_action.path_len_changed": {
+      "claimed": 0,
+      "recomputed": 0,
+      "abs_diff": 0.0,
+      "verdict": "CONFIRMED",
+      "note": "summed from gate_path_changes.csv over 34 matched events"
+    },
+    "corp_action.boundary_changed": {
+      "claimed": 0,
+      "recomputed": 0,
+      "abs_diff": 0.0,
+      "verdict": "CONFIRMED",
+      "note": "summed from gate_path_changes.csv over 34 matched events"
+    },
+    "corp_action.session_changed": {
+      "claimed": 0,
+      "recomputed": 0,
+      "abs_diff": 0.0,
+      "verdict": "CONFIRMED",
+      "note": "summed from gate_path_changes.csv over 34 matched events"
+    },
+    "corp_action.root_changed": {
+      "claimed": 0,
+      "recomputed": 0,
+      "abs_diff": 0.0,
+      "verdict": "CONFIRMED",
+      "note": "summed from gate_path_changes.csv over 34 matched events"
+    },
+    "corp_action.reference_changed": {
+      "claimed": 0,
+      "recomputed": 0,
+      "abs_diff": 0.0,
+      "verdict": "CONFIRMED",
+      "note": "summed from gate_path_changes.csv over 34 matched events"
+    },
+    "corp_action.censor_changed": {
+      "claimed": 0,
+      "recomputed": 0,
+      "abs_diff": 0.0,
+      "verdict": "CONFIRMED",
+      "note": "summed from gate_path_changes.csv over 34 matched events"
+    },
+    "boundaries.path_len_changed": {
+      "claimed": 3,
+      "recomputed": 3,
+      "abs_diff": 0.0,
+      "verdict": "CONFIRMED",
+      "note": "summed from gate_path_changes.csv over 32 matched events"
+    },
+    "boundaries.boundary_changed": {
+      "claimed": 3,
+      "recomputed": 3,
+      "abs_diff": 0.0,
+      "verdict": "CONFIRMED",
+      "note": "summed from gate_path_changes.csv over 32 matched events"
+    },
+    "boundaries.session_changed": {
+      "claimed": 0,
+      "recomputed": 0,
+      "abs_diff": 0.0,
+      "verdict": "CONFIRMED",
+      "note": "summed from gate_path_changes.csv over 32 matched events"
+    },
+    "boundaries.root_changed": {
+      "claimed": 0,
+      "recomputed": 0,
+      "abs_diff": 0.0,
+      "verdict": "CONFIRMED",
+      "note": "summed from gate_path_changes.csv over 32 matched events"
+    },
+    "boundaries.reference_changed": {
+      "claimed": 0,
+      "recomputed": 0,
+      "abs_diff": 0.0,
+      "verdict": "CONFIRMED",
+      "note": "summed from gate_path_changes.csv over 32 matched events"
+    },
+    "boundaries.censor_changed": {
+      "claimed": 0,
+      "recomputed": 0,
+      "abs_diff": 0.0,
+      "verdict": "CONFIRMED",
+      "note": "summed from gate_path_changes.csv over 32 matched events"
+    },
+    "semantic.path_len_changed_from_path_tables": {
+      "claimed": 1,
+      "recomputed": 1,
+      "abs_diff": 0.0,
+      "verdict": "CONFIRMED",
+      "note": "independently counted from row counts of the saved path tables"
+    },
+    "semantic.events_with_path_len_change": {
+      "claimed": null,
+      "recomputed": [
+        "V9EVT-c2aab3049732943a8cb84951"
+      ],
+      "abs_diff": NaN,
+      "verdict": "INFO",
+      "note": "event ids whose retained path length differs"
+    },
+    "canonical.path_len_changed_from_path_tables": {
+      "claimed": 3,
+      "recomputed": 3,
+      "abs_diff": 0.0,
+      "verdict": "CONFIRMED",
+      "note": "independently counted from row counts of the saved path tables"
+    },
+    "canonical.events_with_path_len_change": {
+      "claimed": null,
+      "recomputed": [
+        "P2A32VN-a775f9347001b3244a121e76",
+        "V9EVT-1d40c7e2a94d1b2abd92f188",
+        "V9EVT-f7825629829a76e07e209594"
+      ],
+      "abs_diff": NaN,
+      "verdict": "INFO",
+      "note": "event ids whose retained path length differs"
+    },
+    "price_clock.path_len_changed_from_path_tables": {
+      "claimed": 2,
+      "recomputed": 2,
+      "abs_diff": 0.0,
+      "verdict": "CONFIRMED",
+      "note": "independently counted from row counts of the saved path tables"
+    },
+    "price_clock.events_with_path_len_change": {
+      "claimed": null,
+      "recomputed": [
+        "V9EVT-c2aab3049732943a8cb84951",
+        "V9EVT-ed701d352ab41905dfae7b57"
+      ],
+      "abs_diff": NaN,
+      "verdict": "INFO",
+      "note": "event ids whose retained path length differs"
+    },
+    "reference.path_len_changed_from_path_tables": {
+      "claimed": 0,
+      "recomputed": 0,
+      "abs_diff": 0.0,
+      "verdict": "CONFIRMED",
+      "note": "independently counted from row counts of the saved path tables"
+    },
+    "corp_action.path_len_changed_from_path_tables": {
+      "claimed": 0,
+      "recomputed": 0,
+      "abs_diff": 0.0,
+      "verdict": "CONFIRMED",
+      "note": "independently counted from row counts of the saved path tables"
+    },
+    "boundaries.path_len_changed_from_path_tables": {
+      "claimed": 3,
+      "recomputed": 3,
+      "abs_diff": 0.0,
+      "verdict": "CONFIRMED",
+      "note": "independently counted from row counts of the saved path tables"
+    },
+    "boundaries.events_with_path_len_change": {
+      "claimed": null,
+      "recomputed": [
+        "P2A32VN-a775f9347001b3244a121e76",
+        "P2A32VN-bb0ffbd67ddbf1349c31de17",
+        "V9EVT-c2aab3049732943a8cb84951"
+      ],
+      "abs_diff": NaN,
+      "verdict": "INFO",
+      "note": "event ids whose retained path length differs"
+    },
+    "price_clock.added_observations": [
+      {
+        "event_id": "V9EVT-c2aab3049732943a8cb84951",
+        "ticker": "",
+        "n_baseline": 381,
+        "n_price_clock": 386,
+        "n_added": 5,
+        "added_dates": [
+          "2024-09-16",
+          "2024-09-17",
+          "2024-09-18",
+          "2024-09-19",
+          "2024-09-20"
+        ],
+        "added_validity": [
+          "STALE_OR_PROVIDER_CARRIED"
+        ],
+        "mrl_baseline": -0.521531080829035,
+        "mrl_price_clock": -0.521531080829035,
+        "added_min_close_ratio": 0.14354076701199348
+      },
+      {
+        "event_id": "V9EVT-ed701d352ab41905dfae7b57",
+        "ticker": "",
+        "n_baseline": 451,
+        "n_price_clock": 456,
+        "n_added": 5,
+        "added_dates": [
+          "2024-09-16",
+          "2024-09-17",
+          "2024-09-18",
+          "2024-09-19",
+          "2024-09-20"
+        ],
+        "added_validity": [
+          "STALE_OR_PROVIDER_CARRIED"
+        ],
+        "mrl_baseline": -0.004524791776721715,
+        "mrl_price_clock": -0.004524791776721715,
+        "added_min_close_ratio": 0.20073447535655697
+      }
+    ],
+    "price_clock.path_obs_delta": {
+      "claimed": 10,
+      "recomputed": 10,
+      "abs_diff": 0.0,
+      "verdict": "CONFIRMED",
+      "note": "total retained observations, ablated minus baseline"
+    },
+    "baseline_rebuild.rows": {
+      "claimed": 34,
+      "recomputed": 34,
+      "abs_diff": 0.0,
+      "verdict": "CONFIRMED",
+      "note": ""
+    },
+    "baseline_rebuild.count_mismatches": {
+      "claimed": 0,
+      "recomputed": 0,
+      "abs_diff": 0.0,
+      "verdict": "CONFIRMED",
+      "note": "my rebuild vs the n recorded by the pipeline"
+    },
+    "baseline_rebuild.max_mrl_abs_diff": {
+      "claimed": 0.0,
+      "recomputed": 9.454242944073599e-17,
+      "abs_diff": 9.454242944073599e-17,
+      "verdict": "CONFIRMED",
+      "note": "my MRL vs the pipeline's mrl_full; both on independently reconstructed paths"
+    },
+    "baseline_rebuild.max_n_abs_diff": {
+      "claimed": 0,
+      "recomputed": 0,
+      "abs_diff": 0.0,
+      "verdict": "CONFIRMED",
+      "note": ""
+    }
+  },
+  "baseline_rebuild": [
+    {
+      "event_id": "E4PUB-20d651ea865d964efb2b",
+      "n_measure": 425,
+      "n_rebuilt": 425,
+      "mrl_measure": -0.5621158446196455,
+      "mrl_rebuilt": -0.5621158446196455,
+      "mrl_pipeline_outcome": NaN,
+      "cohort_path_len": 425,
+      "a_i_rebuilt": 425,
+      "a_i_cohort": 425,
+      "ca_cut": "",
+      "abs_diff_n": 0,
+      "abs_diff_mrl": 0.0
+    },
+    {
+      "event_id": "E4PUB-d2a30a19c17dfd9345b9",
+      "n_measure": 5,
+      "n_rebuilt": 5,
+      "mrl_measure": 0.0187109760565697,
+      "mrl_rebuilt": 0.018710976056569795,
+      "mrl_pipeline_outcome": NaN,
+      "cohort_path_len": 5,
+      "a_i_rebuilt": 5,
+      "a_i_cohort": 5,
+      "ca_cut": "",
+      "abs_diff_n": 0,
+      "abs_diff_mrl": 9.367506770274758e-17
+    },
+    {
+      "event_id": "P2A32VN-11251fc8a89b44f4c23b7950",
+      "n_measure": 583,
+      "n_rebuilt": 583,
+      "mrl_measure": -0.3911416094822209,
+      "mrl_rebuilt": -0.3911416094822209,
+      "mrl_pipeline_outcome": NaN,
+      "cohort_path_len": 583,
+      "a_i_rebuilt": 583,
+      "a_i_cohort": 583,
+      "ca_cut": "",
+      "abs_diff_n": 0,
+      "abs_diff_mrl": 0.0
+    },
+    {
+      "event_id": "P2A32VN-5379a84dc546a24c12677662",
+      "n_measure": 82,
+      "n_rebuilt": 82,
+      "mrl_measure": -0.1760409057706354,
+      "mrl_rebuilt": -0.17604090577063547,
+      "mrl_pipeline_outcome": NaN,
+      "cohort_path_len": 82,
+      "a_i_rebuilt": 82,
+      "a_i_cohort": 525,
+      "ca_cut": "",
+      "abs_diff_n": 0,
+      "abs_diff_mrl": 8.326672684688674e-17
+    },
+    {
+      "event_id": "P2A32VN-6d8a9894f16cb4cf8d7ff665",
+      "n_measure": 353,
+      "n_rebuilt": 353,
+      "mrl_measure": -0.2536231884057971,
+      "mrl_rebuilt": -0.2536231884057971,
+      "mrl_pipeline_outcome": NaN,
+      "cohort_path_len": 353,
+      "a_i_rebuilt": 353,
+      "a_i_cohort": 353,
+      "ca_cut": "",
+      "abs_diff_n": 0,
+      "abs_diff_mrl": 0.0
+    },
+    {
+      "event_id": "P2A32VN-718062e887e0688a62af52d6",
+      "n_measure": 540,
+      "n_rebuilt": 540,
+      "mrl_measure": 0.0031496062992126,
+      "mrl_rebuilt": 0.0031496062992126816,
+      "mrl_pipeline_outcome": NaN,
+      "cohort_path_len": 540,
+      "a_i_rebuilt": 540,
+      "a_i_cohort": 540,
+      "ca_cut": "",
+      "abs_diff_n": 0,
+      "abs_diff_mrl": 8.153200337090993e-17
+    },
+    {
+      "event_id": "P2A32VN-a775f9347001b3244a121e76",
+      "n_measure": 394,
+      "n_rebuilt": 394,
+      "mrl_measure": -0.2103645147123407,
+      "mrl_rebuilt": -0.21036451471234074,
+      "mrl_pipeline_outcome": NaN,
+      "cohort_path_len": 394,
+      "a_i_rebuilt": 394,
+      "a_i_cohort": 394,
+      "ca_cut": "",
+      "abs_diff_n": 0,
+      "abs_diff_mrl": 5.551115123125783e-17
+    },
+    {
+      "event_id": "P2A32VN-bb0ffbd67ddbf1349c31de17",
+      "n_measure": 428,
+      "n_rebuilt": 428,
+      "mrl_measure": -0.0571131879543094,
+      "mrl_rebuilt": -0.05711318795430942,
+      "mrl_pipeline_outcome": NaN,
+      "cohort_path_len": 428,
+      "a_i_rebuilt": 428,
+      "a_i_cohort": 428,
+      "ca_cut": "",
+      "abs_diff_n": 0,
+      "abs_diff_mrl": 2.0816681711721685e-17
+    },
+    {
+      "event_id": "P2A32VN-c7fff9a64ecd0c7458bfac5c",
+      "n_measure": 347,
+      "n_rebuilt": 347,
+      "mrl_measure": -0.1825,
+      "mrl_rebuilt": -0.1825,
+      "mrl_pipeline_outcome": NaN,
+      "cohort_path_len": 347,
+      "a_i_rebuilt": 347,
+      "a_i_cohort": 347,
+      "ca_cut": "",
+      "abs_diff_n": 0,
+      "abs_diff_mrl": 0.0
+    },
+    {
+      "event_id": "P2A32VN-dedcd74a9000afbb05573dc8",
+      "n_measure": 34,
+      "n_rebuilt": 34,
+      "mrl_measure": 0.0423011844331642,
+      "mrl_rebuilt": 0.04230118443316422,
+      "mrl_pipeline_outcome": NaN,
+      "cohort_path_len": 34,
+      "a_i_rebuilt": 34,
+      "a_i_cohort": 442,
+      "ca_cut": "",
+      "abs_diff_n": 0,
+      "abs_diff_mrl": 2.0816681711721685e-17
+    },
+    {
+      "event_id": "P2A32VN-e9ef6e19e3ceb8021385f011",
+      "n_measure": 365,
+      "n_rebuilt": 365,
+      "mrl_measure": -0.0950022512381809,
+      "mrl_rebuilt": -0.09500225123818096,
+      "mrl_pipeline_outcome": NaN,
+      "cohort_path_len": 365,
+      "a_i_rebuilt": 365,
+      "a_i_cohort": 365,
+      "ca_cut": "",
+      "abs_diff_n": 0,
+      "abs_diff_mrl": 5.551115123125783e-17
+    },
+    {
+      "event_id": "P2A32VN-ec576e7720abbb530c12c28a",
+      "n_measure": 407,
+      "n_rebuilt": 407,
+      "mrl_measure": -0.27491961414791,
+      "mrl_rebuilt": -0.27491961414791,
+      "mrl_pipeline_outcome": NaN,
+      "cohort_path_len": 407,
+      "a_i_rebuilt": 407,
+      "a_i_cohort": 407,
+      "ca_cut": "",
+      "abs_diff_n": 0,
+      "abs_diff_mrl": 0.0
+    },
+    {
+      "event_id": "V9EVT-1d40c7e2a94d1b2abd92f188",
+      "n_measure": 343,
+      "n_rebuilt": 343,
+      "mrl_measure": -0.0503427049842839,
+      "mrl_rebuilt": -0.05034270498428395,
+      "mrl_pipeline_outcome": NaN,
+      "cohort_path_len": 343,
+      "a_i_rebuilt": 343,
+      "a_i_cohort": 343,
+      "ca_cut": "",
+      "abs_diff_n": 0,
+      "abs_diff_mrl": 4.85722573273506e-17
+    },
+    {
+      "event_id": "V9EVT-2e5880f79de81076c0067186",
+      "n_measure": 117,
+      "n_rebuilt": 117,
+      "mrl_measure": -0.00408166500969,
+      "mrl_rebuilt": -0.004081665009690094,
+      "mrl_pipeline_outcome": NaN,
+      "cohort_path_len": 117,
+      "a_i_rebuilt": 117,
+      "a_i_cohort": 117,
+      "ca_cut": "",
+      "abs_diff_n": 0,
+      "abs_diff_mrl": 9.454242944073599e-17
+    },
+    {
+      "event_id": "V9EVT-32d2d5a4f16fe977b69364a3",
+      "n_measure": 292,
+      "n_rebuilt": 292,
+      "mrl_measure": -0.180094799172592,
+      "mrl_rebuilt": -0.18009479917259208,
+      "mrl_pipeline_outcome": NaN,
+      "cohort_path_len": 292,
+      "a_i_rebuilt": 292,
+      "a_i_cohort": 292,
+      "ca_cut": "",
+      "abs_diff_n": 0,
+      "abs_diff_mrl": 8.326672684688674e-17
+    },
+    {
+      "event_id": "V9EVT-46585ac5f8048fa431c1cd59",
+      "n_measure": 460,
+      "n_rebuilt": 460,
+      "mrl_measure": -0.2366666654006864,
+      "mrl_rebuilt": -0.23666666540068648,
+      "mrl_pipeline_outcome": NaN,
+      "cohort_path_len": 460,
+      "a_i_rebuilt": 460,
+      "a_i_cohort": 460,
+      "ca_cut": "",
+      "abs_diff_n": 0,
+      "abs_diff_mrl": 8.326672684688674e-17
+    },
+    {
+      "event_id": "V9EVT-4970a229a04857c62fc91253",
+      "n_measure": 424,
+      "n_rebuilt": 424,
+      "mrl_measure": -0.4456521876175447,
+      "mrl_rebuilt": -0.44565218761754477,
+      "mrl_pipeline_outcome": NaN,
+      "cohort_path_len": 424,
+      "a_i_rebuilt": 424,
+      "a_i_cohort": 424,
+      "ca_cut": "",
+      "abs_diff_n": 0,
+      "abs_diff_mrl": 5.551115123125783e-17
+    },
+    {
+      "event_id": "V9EVT-5928ab7bdb9fd4c1aa8cfada",
+      "n_measure": 82,
+      "n_rebuilt": 82,
+      "mrl_measure": -0.1951219235024608,
+      "mrl_rebuilt": -0.19512192350246083,
+      "mrl_pipeline_outcome": NaN,
+      "cohort_path_len": 82,
+      "a_i_rebuilt": 82,
+      "a_i_cohort": 189,
+      "ca_cut": "",
+      "abs_diff_n": 0,
+      "abs_diff_mrl": 2.7755575615628914e-17
+    },
+    {
+      "event_id": "V9EVT-5ba2b7d57995be18d7a2e037",
+      "n_measure": 208,
+      "n_rebuilt": 208,
+      "mrl_measure": -0.0363035520658741,
+      "mrl_rebuilt": -0.0363035520658741,
+      "mrl_pipeline_outcome": NaN,
+      "cohort_path_len": 208,
+      "a_i_rebuilt": 208,
+      "a_i_cohort": 360,
+      "ca_cut": "",
+      "abs_diff_n": 0,
+      "abs_diff_mrl": 0.0
+    },
+    {
+      "event_id": "V9EVT-5f45fa1a661f2469d4dee7c3",
+      "n_measure": 60,
+      "n_rebuilt": 60,
+      "mrl_measure": -0.1638655824164904,
+      "mrl_rebuilt": -0.1638655824164904,
+      "mrl_pipeline_outcome": NaN,
+      "cohort_path_len": 60,
+      "a_i_rebuilt": 60,
+      "a_i_cohort": 60,
+      "ca_cut": "",
+      "abs_diff_n": 0,
+      "abs_diff_mrl": 0.0
+    },
+    {
+      "event_id": "V9EVT-68f8e0b4d3b15a27615b699b",
+      "n_measure": 151,
+      "n_rebuilt": 151,
+      "mrl_measure": 0.005865116936683,
+      "mrl_rebuilt": 0.0058651169366830125,
+      "mrl_pipeline_outcome": NaN,
+      "cohort_path_len": 151,
+      "a_i_rebuilt": 151,
+      "a_i_cohort": 151,
+      "ca_cut": "",
+      "abs_diff_n": 0,
+      "abs_diff_mrl": 1.214306433183765e-17
+    },
+    {
+      "event_id": "V9EVT-6b5ffe73631f8f8b80185727",
+      "n_measure": 135,
+      "n_rebuilt": 135,
+      "mrl_measure": -0.1000000795653891,
+      "mrl_rebuilt": -0.10000007956538914,
+      "mrl_pipeline_outcome": NaN,
+      "cohort_path_len": 135,
+      "a_i_rebuilt": 135,
+      "a_i_cohort": 135,
+      "ca_cut": "",
+      "abs_diff_n": 0,
+      "abs_diff_mrl": 4.163336342344337e-17
+    },
+    {
+      "event_id": "V9EVT-7101069da25c378455757116",
+      "n_measure": 15,
+      "n_rebuilt": 15,
+      "mrl_measure": 0.1389961349661874,
+      "mrl_rebuilt": 0.13899613496618746,
+      "mrl_pipeline_outcome": NaN,
+      "cohort_path_len": 15,
+      "a_i_rebuilt": 15,
+      "a_i_cohort": 15,
+      "ca_cut": "",
+      "abs_diff_n": 0,
+      "abs_diff_mrl": 5.551115123125783e-17
+    },
+    {
+      "event_id": "V9EVT-770f8f78b970ccbd1b6f6fb6",
+      "n_measure": 82,
+      "n_rebuilt": 82,
+      "mrl_measure": -0.1951219235024608,
+      "mrl_rebuilt": -0.19512192350246083,
+      "mrl_pipeline_outcome": NaN,
+      "cohort_path_len": 82,
+      "a_i_rebuilt": 82,
+      "a_i_cohort": 189,
+      "ca_cut": "",
+      "abs_diff_n": 0,
+      "abs_diff_mrl": 2.7755575615628914e-17
+    },
+    {
+      "event_id": "V9EVT-90d9a1f3e0fffeb4ab532096",
+      "n_measure": 106,
+      "n_rebuilt": 106,
+      "mrl_measure": -0.0144927901585409,
+      "mrl_rebuilt": -0.014492790158540991,
+      "mrl_pipeline_outcome": NaN,
+      "cohort_path_len": 106,
+      "a_i_rebuilt": 106,
+      "a_i_cohort": 106,
+      "ca_cut": "",
+      "abs_diff_n": 0,
+      "abs_diff_mrl": 9.194034422677078e-17
+    },
+    {
+      "event_id": "V9EVT-a03ba2e4a20f294ba32aa4e8",
+      "n_measure": 35,
+      "n_rebuilt": 35,
+      "mrl_measure": -0.0240963720155721,
+      "mrl_rebuilt": -0.02409637201557213,
+      "mrl_pipeline_outcome": NaN,
+      "cohort_path_len": 35,
+      "a_i_rebuilt": 35,
+      "a_i_cohort": 225,
+      "ca_cut": "",
+      "abs_diff_n": 0,
+      "abs_diff_mrl": 3.122502256758253e-17
+    },
+    {
+      "event_id": "V9EVT-b81fda8544c592c07e63c798",
+      "n_measure": 31,
+      "n_rebuilt": 31,
+      "mrl_measure": -0.2451456804016638,
+      "mrl_rebuilt": -0.24514568040166385,
+      "mrl_pipeline_outcome": NaN,
+      "cohort_path_len": 31,
+      "a_i_rebuilt": 31,
+      "a_i_cohort": 31,
+      "ca_cut": "",
+      "abs_diff_n": 0,
+      "abs_diff_mrl": 5.551115123125783e-17
+    },
+    {
+      "event_id": "V9EVT-c2aab3049732943a8cb84951",
+      "n_measure": 381,
+      "n_rebuilt": 381,
+      "mrl_measure": -0.521531080829035,
+      "mrl_rebuilt": -0.521531080829035,
+      "mrl_pipeline_outcome": NaN,
+      "cohort_path_len": 381,
+      "a_i_rebuilt": 386,
+      "a_i_cohort": 442,
+      "ca_cut": "",
+      "abs_diff_n": 0,
+      "abs_diff_mrl": 0.0
+    },
+    {
+      "event_id": "V9EVT-de73de3e0186b47cd603b2c4",
+      "n_measure": 464,
+      "n_rebuilt": 464,
+      "mrl_measure": -0.2887323943661971,
+      "mrl_rebuilt": -0.28873239436619713,
+      "mrl_pipeline_outcome": NaN,
+      "cohort_path_len": 464,
+      "a_i_rebuilt": 464,
+      "a_i_cohort": 464,
+      "ca_cut": "",
+      "abs_diff_n": 0,
+      "abs_diff_mrl": 5.551115123125783e-17
+    },
+    {
+      "event_id": "V9EVT-e7e67abe63815e516bb9906e",
+      "n_measure": 79,
+      "n_rebuilt": 79,
+      "mrl_measure": -0.0699300527072688,
+      "mrl_rebuilt": -0.06993005270726882,
+      "mrl_pipeline_outcome": NaN,
+      "cohort_path_len": 79,
+      "a_i_rebuilt": 79,
+      "a_i_cohort": 79,
+      "ca_cut": "",
+      "abs_diff_n": 0,
+      "abs_diff_mrl": 1.3877787807814457e-17
+    },
+    {
+      "event_id": "V9EVT-ed701d352ab41905dfae7b57",
+      "n_measure": 451,
+      "n_rebuilt": 451,
+      "mrl_measure": -0.0045247917767216,
+      "mrl_rebuilt": -0.004524791776721604,
+      "mrl_pipeline_outcome": NaN,
+      "cohort_path_len": 451,
+      "a_i_rebuilt": 456,
+      "a_i_cohort": 451,
+      "ca_cut": "",
+      "abs_diff_n": 0,
+      "abs_diff_mrl": 4.336808689942018e-18
+    },
+    {
+      "event_id": "V9EVT-f097980312c34e16a7a31076",
+      "n_measure": 493,
+      "n_rebuilt": 493,
+      "mrl_measure": -0.4613545724970721,
+      "mrl_rebuilt": -0.4613545724970721,
+      "mrl_pipeline_outcome": NaN,
+      "cohort_path_len": 493,
+      "a_i_rebuilt": 493,
+      "a_i_cohort": 493,
+      "ca_cut": "",
+      "abs_diff_n": 0,
+      "abs_diff_mrl": 0.0
+    },
+    {
+      "event_id": "V9EVT-f7825629829a76e07e209594",
+      "n_measure": 429,
+      "n_rebuilt": 429,
+      "mrl_measure": -0.0811260488118679,
+      "mrl_rebuilt": -0.08112604881186791,
+      "mrl_pipeline_outcome": NaN,
+      "cohort_path_len": 429,
+      "a_i_rebuilt": 429,
+      "a_i_cohort": 429,
+      "ca_cut": "",
+      "abs_diff_n": 0,
+      "abs_diff_mrl": 1.3877787807814457e-17
+    },
+    {
+      "event_id": "V9EVT-fbd93fa4885bf6c5e37fe5a8",
+      "n_measure": 404,
+      "n_rebuilt": 404,
+      "mrl_measure": -0.3248945431580998,
+      "mrl_rebuilt": -0.32489454315809985,
+      "mrl_pipeline_outcome": NaN,
+      "cohort_path_len": 404,
+      "a_i_rebuilt": 404,
+      "a_i_cohort": 404,
+      "ca_cut": "",
+      "abs_diff_n": 0,
+      "abs_diff_mrl": 5.551115123125783e-17
+    }
+  ],
+  "reference_gate": {
+    "reference_max_staleness_sessions": 5,
+    "n_active": 46,
+    "n_active_excluded_for_reference": 3,
+    "excluded_reference_events": [
+      {
+        "event_id": "V9EVT-149e501f9d45c1f16e6105d1",
+        "ticker": "THAI",
+        "market": "Thailand",
+        "reference_date": "2021-05-17 00:00:00",
+        "effective_session": "2025-02-26 00:00:00",
+        "reference_class": "VALID_TRADED_OBSERVATION",
+        "reference_staleness_sessions": 919.0,
+        "path_len": 0,
+        "a_i": 201
+      },
+      {
+        "event_id": "V9EVT-2259b5866d06b5687288378e",
+        "ticker": "THAI",
+        "market": "Thailand",
+        "reference_date": "2021-05-17 00:00:00",
+        "effective_session": "2025-06-17 00:00:00",
+        "reference_class": "VALID_TRADED_OBSERVATION",
+        "reference_staleness_sessions": 990.0,
+        "path_len": 0,
+        "a_i": 201
+      },
+      {
+        "event_id": "V9EVT-646809f5032a24666906c4c4",
+        "ticker": "THAI",
+        "market": "Thailand",
+        "reference_date": "2021-05-17 00:00:00",
+        "effective_session": "2025-03-06 00:00:00",
+        "reference_class": "VALID_TRADED_OBSERVATION",
+        "reference_staleness_sessions": 925.0,
+        "path_len": 0,
+        "a_i": 201
+      }
+    ],
+    "independent_reference_check": {
+      "n": 41,
+      "date_match": 41,
+      "price_match": 41,
+      "n_class_not_clock": 0,
+      "n_stale_over_ceiling": 3,
+      "max_staleness": 990,
+      "staleness_over_ceiling_events": [
+        {
+          "event_id": "V9EVT-149e501f9d45c1f16e6105d1",
+          "ref_date": "2021-05-17",
+          "stale": 919
+        },
+        {
+          "event_id": "V9EVT-2259b5866d06b5687288378e",
+          "ref_date": "2021-05-17",
+          "stale": 990
+        },
+        {
+          "event_id": "V9EVT-646809f5032a24666906c4c4",
+          "ref_date": "2021-05-17",
+          "stale": 925
+        }
+      ]
+    },
+    "omitted_gate_cannot_add_them": [
+      {
+        "event_id": "V9EVT-149e501f9d45c1f16e6105d1",
+        "ticker": "THAI",
+        "reported_path_len": 0,
+        "rebuilt_path_len": 0,
+        "rebuilt_rows_eff_to_boundary": 5
+      },
+      {
+        "event_id": "V9EVT-2259b5866d06b5687288378e",
+        "ticker": "THAI",
+        "reported_path_len": 0,
+        "rebuilt_path_len": 0,
+        "rebuilt_rows_eff_to_boundary": 233
+      },
+      {
+        "event_id": "V9EVT-646809f5032a24666906c4c4",
+        "ticker": "THAI",
+        "reported_path_len": 0,
+        "rebuilt_path_len": 0,
+        "rebuilt_rows_eff_to_boundary": 64
+      }
+    ],
+    "release_run": {
+      "n_included": 34,
+      "exclusion_reason_changes": true,
+      "changed_events": [
+        {
+          "event_id": "V9EVT-149e501f9d45c1f16e6105d1",
+          "exclusion_reason": "ZERO_RETAINED_VALID_CLOCK",
+          "path_len": 0,
+          "a_i": 201
+        },
+        {
+          "event_id": "V9EVT-2259b5866d06b5687288378e",
+          "exclusion_reason": "ZERO_RETAINED_VALID_CLOCK",
+          "path_len": 0,
+          "a_i": 201
+        },
+        {
+          "event_id": "V9EVT-646809f5032a24666906c4c4",
+          "exclusion_reason": "ZERO_RETAINED_VALID_CLOCK",
+          "path_len": 0,
+          "a_i": 201
+        }
+      ]
+    }
+  },
+  "corp_action_gate": {
+    "n_ca_rows_panel": 2,
+    "ca_rows": [
+      {
+        "security_id": "SEC-29c9824276ecf0bf17d7f2ef",
+        "date": "2023-03-03",
+        "analysis_close": 8.216571807861328,
+        "validity_class": "CORPORATE_ACTION_UNRESOLVED"
+      },
+      {
+        "security_id": "SEC-ad6b83483b33ee68b07d86fe",
+        "date": "2025-08-04",
+        "analysis_close": 10.141464233398438,
+        "validity_class": "CORPORATE_ACTION_UNRESOLVED"
+      }
+    ],
+    "n_securities": 2,
+    "release_run": {
+      "n_included": 34,
+      "n_events_with_any_change": 9,
+      "n_included_events_changed": 0,
+      "changed_events": [
+        {
+          "event_id": "V9EVT-116950f47b6ec1f5c3c6e72b",
+          "exclusion_reason_omitted": "SOURCE_ESTABLISHES_NO_NEW_FROZEN_QUALIFYING_CHANGE",
+          "path_len_omitted": 202,
+          "a_i_omitted": 202,
+          "exclusion_reason_baseline": "SOURCE_ESTABLISHES_NO_NEW_FROZEN_QUALIFYING_CHANGE",
+          "path_len_baseline": 0,
+          "a_i_baseline": 201
+        },
+        {
+          "event_id": "V9EVT-12804746ce364924ee6db2b1",
+          "exclusion_reason_omitted": "SOURCE_FACTS_ESTABLISHED_MATERIALITY_OR_REALIZATION_UNRESOLVED",
+          "path_len_omitted": 202,
+          "a_i_omitted": 202,
+          "exclusion_reason_baseline": "SOURCE_FACTS_ESTABLISHED_MATERIALITY_OR_REALIZATION_UNRESOLVED",
+          "path_len_baseline": 0,
+          "a_i_baseline": 201
+        },
+        {
+          "event_id": "V9EVT-149e501f9d45c1f16e6105d1",
+          "exclusion_reason_omitted": "REFERENCE_STALENESS_EXCEEDS_CEILING",
+          "path_len_omitted": 0,
+          "a_i_omitted": 202,
+          "exclusion_reason_baseline": "REFERENCE_STALENESS_EXCEEDS_CEILING",
+          "path_len_baseline": 0,
+          "a_i_baseline": 201
+        },
+        {
+          "event_id": "V9EVT-2259b5866d06b5687288378e",
+          "exclusion_reason_omitted": "REFERENCE_STALENESS_EXCEEDS_CEILING",
+          "path_len_omitted": 202,
+          "a_i_omitted": 202,
+          "exclusion_reason_baseline": "REFERENCE_STALENESS_EXCEEDS_CEILING",
+          "path_len_baseline": 0,
+          "a_i_baseline": 201
+        },
+        {
+          "event_id": "V9EVT-3eeb2a4d1ea3f4563a506d89",
+          "exclusion_reason_omitted": "SOURCE_ESTABLISHES_NO_NEW_FROZEN_QUALIFYING_CHANGE",
+          "path_len_omitted": 202,
+          "a_i_omitted": 202,
+          "exclusion_reason_baseline": "SOURCE_ESTABLISHES_NO_NEW_FROZEN_QUALIFYING_CHANGE",
+          "path_len_baseline": 0,
+          "a_i_baseline": 201
+        },
+        {
+          "event_id": "V9EVT-646809f5032a24666906c4c4",
+          "exclusion_reason_omitted": "REFERENCE_STALENESS_EXCEEDS_CEILING",
+          "path_len_omitted": 0,
+          "a_i_omitted": 202,
+          "exclusion_reason_baseline": "REFERENCE_STALENESS_EXCEEDS_CEILING",
+          "path_len_baseline": 0,
+          "a_i_baseline": 201
+        },
+        {
+          "event_id": "V9EVT-acf580a346b600e57f1b0259",
+          "exclusion_reason_omitted": "PROPOSAL_OR_PETITION_IS_NOT_REALIZED_OUTCOME",
+          "path_len_omitted": 202,
+          "a_i_omitted": 202,
+          "exclusion_reason_baseline": "PROPOSAL_OR_PETITION_IS_NOT_REALIZED_OUTCOME",
+          "path_len_baseline": 0,
+          "a_i_baseline": 201
+        },
+        {
+          "event_id": "V9EVT-c06445156c83315d0add5bc0",
+          "exclusion_reason_omitted": "SOURCE_ESTABLISHES_NO_NEW_FROZEN_QUALIFYING_CHANGE",
+          "path_len_omitted": 202,
+          "a_i_omitted": 202,
+          "exclusion_reason_baseline": "SOURCE_ESTABLISHES_NO_NEW_FROZEN_QUALIFYING_CHANGE",
+          "path_len_baseline": 0,
+          "a_i_baseline": 201
+        },
+        {
+          "event_id": "V9EVT-ce79c12a7393c9086da7a7eb",
+          "exclusion_reason_omitted": "SOURCE_ESTABLISHES_NO_NEW_FROZEN_QUALIFYING_CHANGE",
+          "path_len_omitted": 202,
+          "a_i_omitted": 202,
+          "exclusion_reason_baseline": "SOURCE_ESTABLISHES_NO_NEW_FROZEN_QUALIFYING_CHANGE",
+          "path_len_baseline": 0,
+          "a_i_baseline": 201
+        }
+      ]
+    },
+    "ca_rows_inside_included_windows": [],
+    "independent_toggle_on_changed_events": [
+      {
+        "event_id": "V9EVT-116950f47b6ec1f5c3c6e72b",
+        "n_rule_on": 0,
+        "n_rule_off": 202,
+        "delta": 202,
+        "release_path_len_on": 0,
+        "release_path_len_off": 202
+      },
+      {
+        "event_id": "V9EVT-12804746ce364924ee6db2b1",
+        "n_rule_on": 0,
+        "n_rule_off": 202,
+        "delta": 202,
+        "release_path_len_on": 0,
+        "release_path_len_off": 202
+      },
+      {
+        "event_id": "V9EVT-149e501f9d45c1f16e6105d1",
+        "n_rule_on": 0,
+        "n_rule_off": 0,
+        "delta": 0,
+        "release_path_len_on": 0,
+        "release_path_len_off": 0
+      },
+      {
+        "event_id": "V9EVT-2259b5866d06b5687288378e",
+        "n_rule_on": 0,
+        "n_rule_off": 202,
+        "delta": 202,
+        "release_path_len_on": 0,
+        "release_path_len_off": 202
+      },
+      {
+        "event_id": "V9EVT-3eeb2a4d1ea3f4563a506d89",
+        "n_rule_on": 0,
+        "n_rule_off": 202,
+        "delta": 202,
+        "release_path_len_on": 0,
+        "release_path_len_off": 202
+      },
+      {
+        "event_id": "V9EVT-646809f5032a24666906c4c4",
+        "n_rule_on": 0,
+        "n_rule_off": 0,
+        "delta": 0,
+        "release_path_len_on": 0,
+        "release_path_len_off": 0
+      },
+      {
+        "event_id": "V9EVT-acf580a346b600e57f1b0259",
+        "n_rule_on": 0,
+        "n_rule_off": 202,
+        "delta": 202,
+        "release_path_len_on": 0,
+        "release_path_len_off": 202
+      },
+      {
+        "event_id": "V9EVT-c06445156c83315d0add5bc0",
+        "n_rule_on": 0,
+        "n_rule_off": 202,
+        "delta": 202,
+        "release_path_len_on": 0,
+        "release_path_len_off": 202
+      },
+      {
+        "event_id": "V9EVT-ce79c12a7393c9086da7a7eb",
+        "n_rule_on": 0,
+        "n_rule_off": 202,
+        "delta": 202,
+        "release_path_len_on": 0,
+        "release_path_len_off": 202
+      }
+    ]
+  },
+  "price_clock_gate": {
+    "n_included": 34,
+    "n_events_changed": 18,
+    "n_included_events_changed": 2,
+    "changed_events": [
+      {
+        "event_id": "V9EVT-0ecf1e51e5f2ea70af26a7c2",
+        "exclusion_reason_omitted": "SOURCE_UNAVAILABLE_BASELINE_RETENTION_ONLY",
+        "path_len_omitted": 508,
+        "a_i_omitted": 508,
+        "reference_class_omitted": "VALID_TRADED_OBSERVATION",
+        "exclusion_reason_baseline": "SOURCE_UNAVAILABLE_BASELINE_RETENTION_ONLY",
+        "path_len_baseline": 503,
+        "a_i_baseline": 503,
+        "reference_class_baseline": "VALID_TRADED_OBSERVATION"
+      },
+      {
+        "event_id": "V9EVT-116950f47b6ec1f5c3c6e72b",
+        "exclusion_reason_omitted": "SOURCE_ESTABLISHES_NO_NEW_FROZEN_QUALIFYING_CHANGE",
+        "path_len_omitted": 142,
+        "a_i_omitted": 344,
+        "reference_class_omitted": "SUSPENDED_NONTRADING",
+        "exclusion_reason_baseline": "SOURCE_ESTABLISHES_NO_NEW_FROZEN_QUALIFYING_CHANGE",
+        "path_len_baseline": 0,
+        "a_i_baseline": 201,
+        "reference_class_baseline": "VALID_TRADED_OBSERVATION"
+      },
+      {
+        "event_id": "V9EVT-12804746ce364924ee6db2b1",
+        "exclusion_reason_omitted": "SOURCE_FACTS_ESTABLISHED_MATERIALITY_OR_REALIZATION_UNRESOLVED",
+        "path_len_omitted": 198,
+        "a_i_omitted": 400,
+        "reference_class_omitted": "SUSPENDED_NONTRADING",
+        "exclusion_reason_baseline": "SOURCE_FACTS_ESTABLISHED_MATERIALITY_OR_REALIZATION_UNRESOLVED",
+        "path_len_baseline": 0,
+        "a_i_baseline": 201,
+        "reference_class_baseline": "VALID_TRADED_OBSERVATION"
+      },
+      {
+        "event_id": "V9EVT-149e501f9d45c1f16e6105d1",
+        "exclusion_reason_omitted": "REFERENCE_NOT_VALID_TRADED_OBSERVATION",
+        "path_len_omitted": 5,
+        "a_i_omitted": 304,
+        "reference_class_omitted": "SUSPENDED_NONTRADING",
+        "exclusion_reason_baseline": "REFERENCE_STALENESS_EXCEEDS_CEILING",
+        "path_len_baseline": 0,
+        "a_i_baseline": 201,
+        "reference_class_baseline": "VALID_TRADED_OBSERVATION"
+      },
+      {
+        "event_id": "V9EVT-2259b5866d06b5687288378e",
+        "exclusion_reason_omitted": "REFERENCE_NOT_VALID_TRADED_OBSERVATION",
+        "path_len_omitted": 31,
+        "a_i_omitted": 233,
+        "reference_class_omitted": "SUSPENDED_NONTRADING",
+        "exclusion_reason_baseline": "REFERENCE_STALENESS_EXCEEDS_CEILING",
+        "path_len_baseline": 0,
+        "a_i_baseline": 201,
+        "reference_class_baseline": "VALID_TRADED_OBSERVATION"
+      },
+      {
+        "event_id": "V9EVT-346eb56dd85e9629ffcd4417",
+        "exclusion_reason_omitted": "SOURCE_UNAVAILABLE_BASELINE_RETENTION_ONLY",
+        "path_len_omitted": 569,
+        "a_i_omitted": 569,
+        "reference_class_omitted": "VALID_TRADED_OBSERVATION",
+        "exclusion_reason_baseline": "SOURCE_UNAVAILABLE_BASELINE_RETENTION_ONLY",
+        "path_len_baseline": 564,
+        "a_i_baseline": 564,
+        "reference_class_baseline": "VALID_TRADED_OBSERVATION"
+      },
+      {
+        "event_id": "V9EVT-3eeb2a4d1ea3f4563a506d89",
+        "exclusion_reason_omitted": "SOURCE_ESTABLISHES_NO_NEW_FROZEN_QUALIFYING_CHANGE",
+        "path_len_omitted": 6,
+        "a_i_omitted": 208,
+        "reference_class_omitted": "SUSPENDED_NONTRADING",
+        "exclusion_reason_baseline": "SOURCE_ESTABLISHES_NO_NEW_FROZEN_QUALIFYING_CHANGE",
+        "path_len_baseline": 0,
+        "a_i_baseline": 201,
+        "reference_class_baseline": "VALID_TRADED_OBSERVATION"
+      },
+      {
+        "event_id": "V9EVT-646809f5032a24666906c4c4",
+        "exclusion_reason_omitted": "REFERENCE_NOT_VALID_TRADED_OBSERVATION",
+        "path_len_omitted": 64,
+        "a_i_omitted": 298,
+        "reference_class_omitted": "SUSPENDED_NONTRADING",
+        "exclusion_reason_baseline": "REFERENCE_STALENESS_EXCEEDS_CEILING",
+        "path_len_baseline": 0,
+        "a_i_baseline": 201,
+        "reference_class_baseline": "VALID_TRADED_OBSERVATION"
+      },
+      {
+        "event_id": "V9EVT-7109f29955e4975a2f00054a",
+        "exclusion_reason_omitted": "SOURCE_ESTABLISHES_NO_NEW_FROZEN_QUALIFYING_CHANGE",
+        "path_len_omitted": 568,
+        "a_i_omitted": 568,
+        "reference_class_omitted": "VALID_TRADED_OBSERVATION",
+        "exclusion_reason_baseline": "SOURCE_ESTABLISHES_NO_NEW_FROZEN_QUALIFYING_CHANGE",
+        "path_len_baseline": 563,
+        "a_i_baseline": 563,
+        "reference_class_baseline": "VALID_TRADED_OBSERVATION"
+      },
+      {
+        "event_id": "V9EVT-acf580a346b600e57f1b0259",
+        "exclusion_reason_omitted": "PROPOSAL_OR_PETITION_IS_NOT_REALIZED_OUTCOME",
+        "path_len_omitted": 61,
+        "a_i_omitted": 263,
+        "reference_class_omitted": "SUSPENDED_NONTRADING",
+        "exclusion_reason_baseline": "PROPOSAL_OR_PETITION_IS_NOT_REALIZED_OUTCOME",
+        "path_len_baseline": 0,
+        "a_i_baseline": 201,
+        "reference_class_baseline": "VALID_TRADED_OBSERVATION"
+      },
+      {
+        "event_id": "V9EVT-c06445156c83315d0add5bc0",
+        "exclusion_reason_omitted": "SOURCE_ESTABLISHES_NO_NEW_FROZEN_QUALIFYING_CHANGE",
+        "path_len_omitted": 126,
+        "a_i_omitted": 328,
+        "reference_class_omitted": "SUSPENDED_NONTRADING",
+        "exclusion_reason_baseline": "SOURCE_ESTABLISHES_NO_NEW_FROZEN_QUALIFYING_CHANGE",
+        "path_len_baseline": 0,
+        "a_i_baseline": 201,
+        "reference_class_baseline": "VALID_TRADED_OBSERVATION"
+      },
+      {
+        "event_id": "V9EVT-c2aab3049732943a8cb84951",
+        "exclusion_reason_omitted": "",
+        "path_len_omitted": 386,
+        "a_i_omitted": 447,
+        "reference_class_omitted": "VALID_TRADED_OBSERVATION",
+        "exclusion_reason_baseline": "",
+        "path_len_baseline": 381,
+        "a_i_baseline": 442,
+        "reference_class_baseline": "VALID_TRADED_OBSERVATION"
+      },
+      {
+        "event_id": "V9EVT-ca9a81948ff6b90cca564afd",
+        "exclusion_reason_omitted": "FROZEN_RULE_CLEAR_METADATA_EXCLUSION",
+        "path_len_omitted": 417,
+        "a_i_omitted": 417,
+        "reference_class_omitted": "VALID_TRADED_OBSERVATION",
+        "exclusion_reason_baseline": "FROZEN_RULE_CLEAR_METADATA_EXCLUSION",
+        "path_len_baseline": 412,
+        "a_i_baseline": 412,
+        "reference_class_baseline": "VALID_TRADED_OBSERVATION"
+      },
+      {
+        "event_id": "V9EVT-ce79c12a7393c9086da7a7eb",
+        "exclusion_reason_omitted": "SOURCE_ESTABLISHES_NO_NEW_FROZEN_QUALIFYING_CHANGE",
+        "path_len_omitted": 102,
+        "a_i_omitted": 304,
+        "reference_class_omitted": "SUSPENDED_NONTRADING",
+        "exclusion_reason_baseline": "SOURCE_ESTABLISHES_NO_NEW_FROZEN_QUALIFYING_CHANGE",
+        "path_len_baseline": 0,
+        "a_i_baseline": 201,
+        "reference_class_baseline": "VALID_TRADED_OBSERVATION"
+      },
+      {
+        "event_id": "V9EVT-d3266282d6155ccfdc5c220b",
+        "exclusion_reason_omitted": "PROPOSAL_OR_PETITION_IS_NOT_REALIZED_OUTCOME",
+        "path_len_omitted": 486,
+        "a_i_omitted": 486,
+        "reference_class_omitted": "VALID_MARKET_OBSERVATION_WITH_LIMITED_EVIDENCE",
+        "exclusion_reason_baseline": "PROPOSAL_OR_PETITION_IS_NOT_REALIZED_OUTCOME",
+        "path_len_baseline": 481,
+        "a_i_baseline": 481,
+        "reference_class_baseline": "VALID_MARKET_OBSERVATION_WITH_LIMITED_EVIDENCE"
+      },
+      {
+        "event_id": "V9EVT-ea270345f45f2d91969882a3",
+        "exclusion_reason_omitted": "SOURCE_UNAVAILABLE_BASELINE_RETENTION_ONLY",
+        "path_len_omitted": 464,
+        "a_i_omitted": 464,
+        "reference_class_omitted": "VALID_MARKET_OBSERVATION_WITH_LIMITED_EVIDENCE",
+        "exclusion_reason_baseline": "SOURCE_UNAVAILABLE_BASELINE_RETENTION_ONLY",
+        "path_len_baseline": 459,
+        "a_i_baseline": 459,
+        "reference_class_baseline": "VALID_MARKET_OBSERVATION_WITH_LIMITED_EVIDENCE"
+      },
+      {
+        "event_id": "V9EVT-ed701d352ab41905dfae7b57",
+        "exclusion_reason_omitted": "",
+        "path_len_omitted": 456,
+        "a_i_omitted": 456,
+        "reference_class_omitted": "VALID_MARKET_OBSERVATION_WITH_LIMITED_EVIDENCE",
+        "exclusion_reason_baseline": "",
+        "path_len_baseline": 451,
+        "a_i_baseline": 451,
+        "reference_class_baseline": "VALID_MARKET_OBSERVATION_WITH_LIMITED_EVIDENCE"
+      },
+      {
+        "event_id": "V9EVT-f3b6a0c089b315460bfdbeb4",
+        "exclusion_reason_omitted": "PROPOSAL_OR_PETITION_IS_NOT_REALIZED_OUTCOME",
+        "path_len_omitted": 444,
+        "a_i_omitted": 444,
+        "reference_class_omitted": "VALID_TRADED_OBSERVATION",
+        "exclusion_reason_baseline": "PROPOSAL_OR_PETITION_IS_NOT_REALIZED_OUTCOME",
+        "path_len_baseline": 439,
+        "a_i_baseline": 439,
+        "reference_class_baseline": "VALID_TRADED_OBSERVATION"
+      }
+    ]
+  },
+  "release_corroboration": [
+    {
+      "condition": "BASELINE_FULL_PIPELINE",
+      "n_paths": 34,
+      "n_path_len_identical": 34,
+      "n_outcome_eligible": 34
+    },
+    {
+      "condition": "WITHOUT_SEMANTIC",
+      "n_paths": 56,
+      "n_path_len_identical": 56,
+      "n_outcome_eligible": 56
+    },
+    {
+      "condition": "WITHOUT_CANONICAL",
+      "n_paths": 38,
+      "n_path_len_identical": 38,
+      "n_outcome_eligible": 38
+    },
+    {
+      "condition": "WITHOUT_PRICE_CLOCK",
+      "n_paths": 34,
+      "n_path_len_identical": 34,
+      "n_outcome_eligible": 34
+    },
+    {
+      "condition": "WITHOUT_REFERENCE",
+      "n_paths": 34,
+      "n_path_len_identical": 34,
+      "n_outcome_eligible": 34
+    },
+    {
+      "condition": "WITHOUT_CORP_ACTION",
+      "n_paths": 34,
+      "n_path_len_identical": 34,
+      "n_outcome_eligible": 34
+    },
+    {
+      "condition": "WITHOUT_BOUNDARIES",
+      "n_paths": 32,
+      "n_path_len_identical": 32,
+      "n_outcome_eligible": 32
+    }
+  ],
+  "release_outcome_vs_path_table": {
+    "n": 34,
+    "max_abs_diff": 1.5265566588595902e-16,
+    "n_gt_1e12": 0
+  }
+}

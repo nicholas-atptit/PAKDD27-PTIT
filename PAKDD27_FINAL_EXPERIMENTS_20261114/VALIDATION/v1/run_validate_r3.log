@@ -1,0 +1,60 @@
+[membership] independent reconstruction of the scenario sets
+                     scenario  n_mine  n_r3  symmetric_difference only_mine only_r3
+                 R_E0_FULL_34      34    34                     0                  
+        R_E1_HISTORICAL_VALID      13    13                     0                  
+        R_E2_STRICT_CONFIRMED       2     2                     0                  
+R_E3_CONFIRMED_PLUS_SUPPORTED      13    13                     0                  
+    R_E4_EXCLUDE_CONTRADICTED      33    33                     0                  
+      R_E5_EXCLUDE_UNRESOLVED      27    27                     0                  
+          R_E6_EVENT_WEIGHTED      34    34                     0                  
+        R_E6_EPISODE_WEIGHTED      33    33                     0                  
+                 N_E0_FULL_34      34    34                     0                  
+        N_E2_SOURCE_CONFIRMED      16    16                     0                  
+  N_E3_CONFIRMED_PLUS_PARTIAL      24    24                     0                  
+    N_E4_EXCLUDE_CONTRADICTED      32    32                     0                  
+      N_E5_EXCLUDE_UNRESOLVED      26    26                     0                  
+
+[estimator layer] comparisons: 468  mismatches: 0
+
+[headline table recomputed]
+                     scenario  n  securities  episodes  mrl_median  mrl_mean  recoveries  censored  t_max  S_at_t_max   rec_20   rec_40   rec_60  rec_100  rec_100_identified  rmst_20  rmst_100
+                 R_E0_FULL_34 34          27        33   -0.169953 -0.165791          33         1   60.0    0.029412 0.941176 0.970588 0.970588      NaN               False 4.294118  6.852941
+        R_E1_HISTORICAL_VALID 13          13        13   -0.210365 -0.214147          13         0   27.0    0.000000 0.923077 1.000000 1.000000      1.0                True 4.615385  5.153846
+        R_E2_STRICT_CONFIRMED  2           2         2   -0.503884 -0.503884           2         0    2.0    0.000000 1.000000 1.000000 1.000000      1.0                True 1.500000  1.500000
+R_E3_CONFIRMED_PLUS_SUPPORTED 13          13        13   -0.210365 -0.214147          13         0   27.0    0.000000 0.923077 1.000000 1.000000      1.0                True 4.615385  5.153846
+    R_E4_EXCLUDE_CONTRADICTED 33          26        32   -0.163866 -0.157310          32         1   60.0    0.030303 0.939394 0.969697 0.969697      NaN               False 4.393939  7.030303
+      R_E5_EXCLUDE_UNRESOLVED 27          22        26   -0.100000 -0.157969          26         1   60.0    0.037037 0.925926 0.962963 0.962963      NaN               False 4.555556  7.777778
+          R_E6_EVENT_WEIGHTED 34          27        33   -0.169953 -0.165791          33         1   60.0    0.029412 0.941176 0.970588 0.970588      NaN               False 4.294118  6.852941
+        R_E6_EPISODE_WEIGHTED 33          27        33   -0.163866 -0.164902          32         1   60.0    0.030303 0.939394 0.969697 0.969697      NaN               False 4.030303  6.666667
+                 N_E0_FULL_34 34          27        33   -0.169953 -0.165791          33         1   60.0    0.029412 0.941176 0.970588 0.970588      NaN               False 4.294118  6.852941
+        N_E2_SOURCE_CONFIRMED 16          14        15   -0.138751 -0.169861          16         0   27.0    0.000000 0.937500 1.000000 1.000000      1.0                True 4.812500  5.250000
+  N_E3_CONFIRMED_PLUS_PARTIAL 24          20        23   -0.088064 -0.141750          24         0   27.0    0.000000 0.958333 1.000000 1.000000      1.0                True 4.208333  4.500000
+    N_E4_EXCLUDE_CONTRADICTED 32          26        31   -0.138020 -0.157105          32         0   27.0    0.000000 0.968750 1.000000 1.000000      1.0                True 3.906250  4.125000
+      N_E5_EXCLUDE_UNRESOLVED 26          21        25   -0.097501 -0.154290          25         1   60.0    0.038462 0.923077 0.961538 0.961538      NaN               False 4.692308  8.038462
+
+[reconciliation.csv] rows: 104  status counts: {'PASS': 99, 'BOTH_NOT_IDENTIFIED': 5}  blank-both: 5  blank-one-side: 0
+ scenario pairs: {('E0_ORIGINAL_34', 'R_E0_FULL_34'): 13, ('E1_HISTORICAL_VALID_ONLY', 'R_E1_HISTORICAL_VALID'): 13, ('E2_SOURCE_CONFIRMED_ONLY', 'R_E2_STRICT_CONFIRMED'): 13, ('E3_CONFIRMED_PLUS_SUPPORTED', 'R_E3_CONFIRMED_PLUS_SUPPORTED'): 13, ('E4_EXCLUDE_CONTRADICTED', 'R_E4_EXCLUDE_CONTRADICTED'): 13, ('E5_EXCLUDE_UNRESOLVED', 'R_E5_EXCLUDE_UNRESOLVED'): 13, ('E6_EPISODE_WEIGHTED', 'R_E6_EPISODE_WEIGHTED'): 13, ('E6_EVENT_WEIGHTED', 'R_E6_EVENT_WEIGHTED'): 13}
+ max |difference| among numeric: 1.1102230246251563e-16
+ tolerance values: [1.e-12]
+
+[the censored observation(s)]
+                      event_id ticker  duration
+V9EVT-5f45fa1a661f2469d4dee7c3    BTS        60
+
+[identification vs deletion of the censored event]
+                     scenario  n  censored  t_max  rec_100  rec_100_identified  deletes_censored_event
+                 R_E0_FULL_34 34         1   60.0      NaN               False                   False
+        R_E1_HISTORICAL_VALID 13         0   27.0      1.0                True                   False
+        R_E2_STRICT_CONFIRMED  2         0    2.0      1.0                True                   False
+R_E3_CONFIRMED_PLUS_SUPPORTED 13         0   27.0      1.0                True                   False
+    R_E4_EXCLUDE_CONTRADICTED 33         1   60.0      NaN               False                   False
+      R_E5_EXCLUDE_UNRESOLVED 27         1   60.0      NaN               False                   False
+          R_E6_EVENT_WEIGHTED 34         1   60.0      NaN               False                   False
+        R_E6_EPISODE_WEIGHTED 33         1   60.0      NaN               False                   False
+                 N_E0_FULL_34 34         1   60.0      NaN               False                   False
+        N_E2_SOURCE_CONFIRMED 16         0   27.0      1.0                True                   False
+  N_E3_CONFIRMED_PLUS_PARTIAL 24         0   27.0      1.0                True                   False
+    N_E4_EXCLUDE_CONTRADICTED 32         0   27.0      1.0                True                   False
+      N_E5_EXCLUDE_UNRESOLVED 26         1   60.0      NaN               False                   False
+
+wrote r3_recomputed_vs_claimed.csv, r3_recomputed_metrics.csv, r3_membership_check.csv, r3_censoring_artefact.csv, r3_checks.json

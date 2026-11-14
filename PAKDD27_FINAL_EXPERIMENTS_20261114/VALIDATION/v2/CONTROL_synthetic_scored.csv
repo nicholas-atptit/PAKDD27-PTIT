@@ -1,0 +1,3 @@
+pipeline,n_decisive,tp,fp,fn,tn,precision,precision_ci,recall,recall_ci,f1,accuracy,accuracy_ci,precision_ci_lo,precision_ci_hi,recall_ci_lo,recall_ci_hi,kappa_between_annotators
+B0,0,0,0,0,0,,,,,,,,,,,,0.6641221374045801
+FINAL,0,0,0,0,0,,,,,,,,,,,,0.6641221374045801

@@ -1,0 +1,138 @@
+active candidates: 46  eligible: 34
+
+[A vs B] {
+  "n_events": 34,
+  "boundaries_changed": 0,
+  "boundary_events_changed": 0,
+  "paths_changed": 0,
+  "mrl_changed": 0,
+  "duration_changed": 0,
+  "censor_changed": 0,
+  "max_abs_mrl_diff": 0.0,
+  "events_with_a_boundary": 7
+}
+
+[policy A metrics]
+  n                  34
+  securities         27
+  episodes           33
+  mrl_median         -0.16995324409356294
+  mrl_mean           -0.16579051492937455
+  mrl_q25            -0.2515038114047638
+  mrl_q75            -0.027148167028147624
+  recoveries         33
+  censored           1
+  duration_median    1.0
+  path_obs_total     9205
+  t_max              60.0
+  S_at_t_max         0.02941176470588235
+  rec_20             0.9411764705882353
+  rec_40             0.9705882352941176
+  rec_60             0.9705882352941176
+  rec_100            nan
+  rmst_20            4.294117647058823
+  rmst_40            5.088235294117647
+  rmst_60            5.6764705882352935
+  rmst_100           6.852941176470587
+  RMST100 suppression check: my rmst_100 = 6.852941176470587 = rmst_60 + 40*S(60) = 6.852941176470587
+
+R2 event-level rows: 34  columns: 79
+
+[censor class] mine: {'ADMINISTRATIVE_END': 27, 'NEXT_PRIMARY_SHOCK': 7}  R2: {'NaN': 33, 'ADMINISTRATIVE_END': 1} (R2 leaves it blank for every recovered event)
+
+[event-level vs R2 CSV] {
+  "matched": 34,
+  "only_mine": 0,
+  "only_r2": 0,
+  "max_abs_diff_path_n_A": 0.0,
+  "mismatch_path_n_A": 0,
+  "max_abs_diff_mrl_A": 9.627715291671279e-17,
+  "mismatch_mrl_A": 0,
+  "max_abs_diff_path_n_B": 0.0,
+  "mismatch_path_n_B": 0,
+  "max_abs_diff_mrl_B": 9.627715291671279e-17,
+  "mismatch_mrl_B": 0,
+  "max_abs_diff_duration_A": 0.0,
+  "mismatch_duration_A": 0,
+  "max_abs_diff_rec_obs_A": 0.0,
+  "mismatch_rec_obs_A": 0,
+  "boundary_A_mismatch": 0,
+  "boundary_B_mismatch": 0,
+  "censor_A_mismatch": 33,
+  "censor_B_mismatch": 33,
+  "censor_A_mine_counts": {
+    "ADMINISTRATIVE_END": 27,
+    "NEXT_PRIMARY_SHOCK": 7
+  },
+  "censor_A_r2_counts": {
+    "NaN": 33,
+    "ADMINISTRATIVE_END": 1
+  }
+}
+
+[summary row A_NEXT_EVENT]
+  n                      claimed=                    34.0 recomputed=34.0
+  securities             claimed=                    27.0 recomputed=27.0
+  recoveries             claimed=                    33.0 recomputed=33.0
+  censored               claimed=                     1.0 recomputed=1.0
+  mrl_median             claimed=     -0.1699532440935629 recomputed=-0.16995324409356294
+  mrl_mean               claimed=     -0.1657905149293745 recomputed=-0.16579051492937455
+  mrl_q25                claimed=     -0.2515038114047638 recomputed=-0.2515038114047638
+  mrl_q75                claimed=     -0.0271481670281476 recomputed=-0.027148167028147624
+  duration_median        claimed=                     1.0 recomputed=1.0
+  path_obs_total         claimed=                  9205.0 recomputed=9205.0
+  t_max                  claimed=                    60.0 recomputed=60.0
+  S_at_t_max             claimed=      0.0294117647058823 recomputed=0.02941176470588235
+  rec_within_20          claimed=                    32.0 recomputed=32.0
+  rec_within_40          claimed=                    33.0 recomputed=33.0
+  rec_within_60          claimed=                    33.0 recomputed=33.0
+  rec_20                 claimed=      0.9411764705882352 recomputed=0.9411764705882353
+  rec_40                 claimed=      0.9705882352941176 recomputed=0.9705882352941176
+  rec_60                 claimed=      0.9705882352941176 recomputed=0.9705882352941176
+  rec_100                claimed=                     nan recomputed=nan
+  rec_20_bound_lo_their  claimed=      0.9411764705882352 recomputed=0.9411764705882353
+  rec_100_bound_lo_their claimed=      0.9705882352941176 recomputed=0.9705882352941176
+  rmst_20                claimed=       4.294117647058823 recomputed=4.294117647058823
+  rmst_40                claimed=       5.088235294117647 recomputed=5.088235294117647
+  rmst_60                claimed=      5.6764705882352935 recomputed=5.6764705882352935
+  rec_100_identified     claimed=                   False recomputed=False
+  episodes               claimed=                    33.0 recomputed=33.0
+
+[summary row B_NEXT_OUTCOME_ELIGIBLE]
+  n                      claimed=                    34.0 recomputed=34.0
+  securities             claimed=                    27.0 recomputed=27.0
+  recoveries             claimed=                    33.0 recomputed=33.0
+  censored               claimed=                     1.0 recomputed=1.0
+  mrl_median             claimed=     -0.1699532440935629 recomputed=-0.16995324409356294
+  mrl_mean               claimed=     -0.1657905149293745 recomputed=-0.16579051492937455
+  mrl_q25                claimed=     -0.2515038114047638 recomputed=-0.2515038114047638
+  mrl_q75                claimed=     -0.0271481670281476 recomputed=-0.027148167028147624
+  duration_median        claimed=                     1.0 recomputed=1.0
+  path_obs_total         claimed=                  9205.0 recomputed=9205.0
+  t_max                  claimed=                    60.0 recomputed=60.0
+  S_at_t_max             claimed=      0.0294117647058823 recomputed=0.02941176470588235
+  rec_within_20          claimed=                    32.0 recomputed=32.0
+  rec_within_40          claimed=                    33.0 recomputed=33.0
+  rec_within_60          claimed=                    33.0 recomputed=33.0
+  rec_20                 claimed=      0.9411764705882352 recomputed=0.9411764705882353
+  rec_40                 claimed=      0.9705882352941176 recomputed=0.9705882352941176
+  rec_60                 claimed=      0.9705882352941176 recomputed=0.9705882352941176
+  rec_100                claimed=                     nan recomputed=nan
+  rec_20_bound_lo_their  claimed=      0.9411764705882352 recomputed=0.9411764705882353
+  rec_100_bound_lo_their claimed=      0.9705882352941176 recomputed=0.9705882352941176
+  rmst_20                claimed=       4.294117647058823 recomputed=4.294117647058823
+  rmst_40                claimed=       5.088235294117647 recomputed=5.088235294117647
+  rmst_60                claimed=      5.6764705882352935 recomputed=5.6764705882352935
+  rec_100_identified     claimed=                   False recomputed=False
+  episodes               claimed=                    33.0 recomputed=33.0
+
+[order statistics] median of n=34 averages ranks 17 and 18:
+ rank       mrl                         event_id ticker                  security_id
+   16 -0.180095   V9EVT-32d2d5a4f16fe977b69364a3   GGRM SEC-40c5d4ec8356f66206f7c12f
+   17 -0.176041 P2A32VN-5379a84dc546a24c12677662    CII SEC-73499400e0c5f104ec7fd651
+   18 -0.163866   V9EVT-5f45fa1a661f2469d4dee7c3    BTS SEC-ca76e72f73f961c9c2c8c02b
+   19 -0.100000   V9EVT-6b5ffe73631f8f8b80185727   MINT SEC-8da90b79f14352c6a7945a87
+their mean: -0.16995324409356294  numpy median: -0.16995324409356294
+episode of rank17: ['SEC-73499400e0c5f104ec7fd651|2024-04-17'] episode of rank18: ['SEC-ca76e72f73f961c9c2c8c02b|2026-03-02']
+
+wrote r2_event_level_recomputed.csv, r2_checks.json, r2_km_curve_policyA.csv, r2_mrl_order_statistics.csv

@@ -1,0 +1,9 @@
+﻿check,found_in_tex,needle,expected,status
+document-confirmed median,True,$-13.88\%$,-13.88,PRESENT
+exclude-unresolved revised median,True,$-9.75\%$,-9.75,PRESENT
+exclude-contradicted revised median,True,$-13.80\%$,-13.80,PRESENT
+changed paths under policy C,True,14 paths,14,PRESENT
+look-ahead minimum lag,True,between one and 91 days,1-91,PRESENT
+ablation crosscheck count,True,262,262,PRESENT
+baseline path rebuild claim,True,34 baseline paths,34,PRESENT
+crosscheck max diff is zero,True,0.0,0.0 / 0.0,PRESENT

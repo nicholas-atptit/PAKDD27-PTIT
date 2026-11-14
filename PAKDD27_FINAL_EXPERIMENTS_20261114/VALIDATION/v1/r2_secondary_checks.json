@@ -1,0 +1,151 @@
+{
+  "seven_boundary_events": [
+    {
+      "event_id": "P2A32VN-5379a84dc546a24c12677662",
+      "ticker": "CII",
+      "boundary": "2024-08-16",
+      "boundary_event": "P2A32VN-dedcd74a9000afbb05573dc8",
+      "boundary_event_eligible": true
+    },
+    {
+      "event_id": "P2A32VN-dedcd74a9000afbb05573dc8",
+      "ticker": "CII",
+      "boundary": "2024-10-08",
+      "boundary_event": "P2A32VN-ec576e7720abbb530c12c28a",
+      "boundary_event_eligible": true
+    },
+    {
+      "event_id": "V9EVT-5928ab7bdb9fd4c1aa8cfada",
+      "ticker": "TPIPL",
+      "boundary": "2025-12-23",
+      "boundary_event": "V9EVT-90d9a1f3e0fffeb4ab532096",
+      "boundary_event_eligible": true
+    },
+    {
+      "event_id": "V9EVT-5ba2b7d57995be18d7a2e037",
+      "ticker": "KBANK",
+      "boundary": "2025-10-16",
+      "boundary_event": "V9EVT-68f8e0b4d3b15a27615b699b",
+      "boundary_event_eligible": true
+    },
+    {
+      "event_id": "V9EVT-770f8f78b970ccbd1b6f6fb6",
+      "ticker": "TPIPL",
+      "boundary": "2025-12-23",
+      "boundary_event": "V9EVT-90d9a1f3e0fffeb4ab532096",
+      "boundary_event_eligible": true
+    },
+    {
+      "event_id": "V9EVT-a03ba2e4a20f294ba32aa4e8",
+      "ticker": "TPIPL",
+      "boundary": "2025-08-22",
+      "boundary_event": "V9EVT-5928ab7bdb9fd4c1aa8cfada",
+      "boundary_event_eligible": true
+    },
+    {
+      "event_id": "V9EVT-c2aab3049732943a8cb84951",
+      "ticker": "BTS",
+      "boundary": "2026-03-02",
+      "boundary_event": "V9EVT-5f45fa1a661f2469d4dee7c3",
+      "boundary_event_eligible": true
+    }
+  ],
+  "eligible_vs_path": {
+    "path_positive_and_eligible": 34,
+    "path_positive_not_eligible": 2,
+    "path_zero_but_eligible": 0,
+    "path_zero_not_eligible": 10
+  },
+  "C": {
+    "label": "A vs C (next any disclosure)",
+    "n_pairs": 34,
+    "n_pairs_after_dropna": 33,
+    "n_nonzero_mrl": 8,
+    "n_path_changed": 14,
+    "n_recovery_flip": 2,
+    "mean_delta_all_pairs": 0.04420595972661312,
+    "mean_delta_dropna": 0.045545534263783216,
+    "mean_delta_nonzero": 0.18787532883810573,
+    "max_abs_delta": 0.5596528474577601,
+    "wilcoxon_p_asymptotic_no_cc": 0.011718685599768628,
+    "wilcoxon_p_exact": 0.0078125,
+    "claimed": "14 paths change, 8 MRL values change, mean paired diff 0.0455, p=0.0117"
+  },
+  "A0": {
+    "label": "A vs A0 (frozen historical boundary)",
+    "n_pairs": 34,
+    "n_pairs_after_dropna": 32,
+    "n_nonzero_mrl": 3,
+    "n_path_changed": 5,
+    "n_recovery_flip": 2,
+    "mean_delta_all_pairs": 0.022179751226491674,
+    "mean_delta_dropna": 0.023565985678147404,
+    "mean_delta_nonzero": 0.25137051390023896,
+    "max_abs_delta": 0.5406699334196126,
+    "wilcoxon_p_asymptotic_no_cc": 0.10880943004054569,
+    "wilcoxon_p_exact": 0.25,
+    "claimed": "5 paths change, 3 MRL values change, mean 0.0236, max 0.5407, p=0.1088"
+  },
+  "B_paired": {
+    "max_abs": 0.0,
+    "n_nonzero": 0
+  },
+  "lookahead": [
+    {
+      "event_id": "P2A32VN-dedcd74a9000afbb05573dc8",
+      "security_id": "SEC-73499400e0c5f104ec7fd651",
+      "session": "2024-08-16",
+      "eligible": true,
+      "knowable_by": "2024-08-19",
+      "lag_days": 3
+    },
+    {
+      "event_id": "P2A32VN-ec576e7720abbb530c12c28a",
+      "security_id": "SEC-73499400e0c5f104ec7fd651",
+      "session": "2024-10-08",
+      "eligible": true,
+      "knowable_by": "2024-10-09",
+      "lag_days": 1
+    },
+    {
+      "event_id": "V9EVT-90d9a1f3e0fffeb4ab532096",
+      "security_id": "SEC-4b2f559ab8f407c2d5d0eba5",
+      "session": "2025-12-23",
+      "eligible": true,
+      "knowable_by": "2025-12-24",
+      "lag_days": 1
+    },
+    {
+      "event_id": "V9EVT-68f8e0b4d3b15a27615b699b",
+      "security_id": "SEC-79dd77e06128816b38e0424c",
+      "session": "2025-10-16",
+      "eligible": true,
+      "knowable_by": "2025-10-17",
+      "lag_days": 1
+    },
+    {
+      "event_id": "V9EVT-5928ab7bdb9fd4c1aa8cfada",
+      "security_id": "SEC-4b2f559ab8f407c2d5d0eba5",
+      "session": "2025-08-22",
+      "eligible": true,
+      "knowable_by": "2025-08-25",
+      "lag_days": 3
+    },
+    {
+      "event_id": "V9EVT-770f8f78b970ccbd1b6f6fb6",
+      "security_id": "SEC-4b2f559ab8f407c2d5d0eba5",
+      "session": "2025-08-22",
+      "eligible": true,
+      "knowable_by": "2025-08-25",
+      "lag_days": 3
+    },
+    {
+      "event_id": "V9EVT-5f45fa1a661f2469d4dee7c3",
+      "security_id": "SEC-ca76e72f73f961c9c2c8c02b",
+      "session": "2026-03-02",
+      "eligible": true,
+      "knowable_by": "2026-06-01",
+      "lag_days": 91
+    }
+  ]
+}
