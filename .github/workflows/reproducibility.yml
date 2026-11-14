@@ -112,12 +112,21 @@ jobs:
 
       - name: Image must contain no restricted data
         run: |
-          set -euo pipefail
+          set -uo pipefail
           # Content check, not a path check: hash every file in the image and look for
           # the published SHA-256 of the two licence-restricted price files.
+          # `|| true` and `-exec ... +` keep unreadable files (procfs, device nodes)
+          # from aborting the hash; the coverage floor below then guarantees the check
+          # actually saw the image rather than passing on an empty file list.
           docker run --rm --entrypoint sh "$IMAGE" -c \
-            'find / -xdev -type f -size -60M -print0 2>/dev/null | xargs -0 sha256sum 2>/dev/null' \
+            'find / -xdev -type f -size -60M -exec sha256sum {} + 2>/dev/null || true' \
             > image_hashes.txt
+          n=$(wc -l < image_hashes.txt)
+          echo "hashed $n files in image"
+          if [ "$n" -lt 1000 ]; then
+            echo "::error::Only $n files hashed; the restricted-content check cannot be trusted"
+            exit 1
+          fi
           for h in f357219c8483e2564f52c75c70d2dd6333b0a8550d217857e420227293c93848 \
                    841c5d7331b26d658f136b950a571e2139129e2ce882a855b9935deb45be9a93; do
             if grep -q "$h" image_hashes.txt; then
