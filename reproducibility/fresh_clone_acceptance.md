@@ -4,7 +4,7 @@ Two independent reproductions from a clean clone, outside the author's research 
 2026-11-14. This is the test that decides whether the package is usable by an outside
 researcher, so it is recorded verbatim rather than summarised into a tick.
 
-- Commit under test: `aa8edb1ac1b647877c50f4f93c71eabb18d2821b` (branch `publication/clean`)
+- Commit under test: `83ed3b358c80db87e0ecf0302ee849acbb2984c4` (branch `publication/clean`)
 - Clone source: the local repository, `git clone --branch publication/clean`
 - Host: Windows 11, Docker Desktop 4.99, Linux containers, x86_64
 - Restricted bundle: mounted read-only from an authorised location outside both clones
@@ -12,23 +12,34 @@ researcher, so it is recorded verbatim rather than summarised into a tick.
 
 ## Isolation
 
-| Property | Run 1 | Run 2 |
+| Property | Run A | Run B |
 |---|---|---|
-| Clone directory | `C:/Users/luong/acceptance/run1` | `C:/Users/luong/acceptance/run2` |
+| Clone directory | `C:/Users/luong/acc_clean/acc-a` | `C:/Users/luong/acc_clean/acc-b` |
 | Working tree state at start | 0 modified files | 0 modified files |
 | Build cache | `--no-cache` (cold) | `--no-cache` (cold) |
-| Compose project | `acc1` | `acc2` |
-| Output directory | `run1/reproducibility/runs` | `run2/reproducibility/runs` |
-| Work directory | `run1/local-work` | `run2/local-work` |
+| Compose project | `clna` | `clnb` |
+| Output directory | `acc-a/reproducibility/runs` | `acc-b/reproducibility/runs` |
+| Work directory | `acc-a/local-work` | `acc-b/local-work` |
 | Prior outputs / caches reachable | none | none |
 | Environment variables inherited | none beyond the three mount paths | same |
 
 Neither run could read the other's outputs, the author's `local-work`, or any
-`reproduced/` tree.
+`reproduced/` tree. The two runs were **sequential**: run B started only after run A had
+exited, so no build, container or directory was ever shared.
+
+### A first attempt that was invalidated, and why
+
+An earlier version of this test launched two loops over the same `run1` / `run2` paths, and
+one of them failed with `rm: cannot remove 'C:/Users/luong/acceptance/run1': Device or
+resource busy`. Two processes had therefore touched one directory. The numbers looked
+identical, but identical numbers from a shared directory are not evidence of independence,
+so the whole attempt was discarded and re-run from scratch at distinct paths with no
+concurrency. Only the clean run above is reported. This is recorded because the earlier
+result was briefly treated as conclusive, which it was not.
 
 ## Results
 
-| Step | Run 1 | Run 2 |
+| Step | Run A | Run B |
 |---|---|---|
 | `docker compose build --no-cache` | exit 0 | exit 0 |
 | `validate --deep` | exit 0 — 3,380 files / 576,468,168 bytes re-hashed | exit 0 — same |
@@ -78,8 +89,8 @@ would have exposed them:
 ## Reproducing this acceptance test
 
 ```bash
-git clone --branch publication/clean https://github.com/nicholas-atptit/PAKDD27-PTIT.git run1
-cd run1
+git clone --branch publication/clean https://github.com/nicholas-atptit/PAKDD27-PTIT.git acc-a
+cd acc-a
 PAKDD_DATA_DIR=/path/to/authorised/bundle docker compose build --no-cache
 PAKDD_DATA_DIR=/path/to/authorised/bundle docker compose run --rm research validate --deep
 PAKDD_DATA_DIR=/path/to/authorised/bundle docker compose run --rm research reproduce
@@ -89,7 +100,7 @@ Then repeat in a second directory and compare with:
 
 ```bash
 python scripts/compare_runs.py \
-  --a run1/reproducibility/runs/verification_report.json \
-  --b run2/reproducibility/runs/verification_report.json \
+  --a acc-a/reproducibility/runs/verification_report.json \
+  --b acc-b/reproducibility/runs/verification_report.json \
   --out comparison.json
 ```
