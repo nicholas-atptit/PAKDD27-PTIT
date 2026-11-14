@@ -136,6 +136,40 @@ def _report() -> int:
     return util.EXIT_OK
 
 
+def _prepare_roots() -> int | None:
+    """Make the writable roots usable, or explain why they are not.
+
+    A bind-mount source that does not exist on the host can be created as a *file* by some
+    Docker backends. That shows up later as `FileExistsError: /research/outputs/logs`, which
+    is useless to a researcher. This turns it into an actionable message.
+    """
+    for label, root in (("output", paths.OUT_ROOT), ("work", paths.WORK_ROOT)):
+        try:
+            if root.exists() and not root.is_dir():
+                print(f"ERROR: {label} root {root} exists but is not a directory.\n"
+                      f"       On Windows, Docker creates a missing bind-mount source as a file.\n"
+                      f"       Delete it and create the directory before running:\n"
+                      f"         rm {root} && mkdir -p {root}\n"
+                      f"       or set PAKDD_{label.upper()}_DIR to an existing directory.",
+                      file=sys.stderr)
+                return util.EXIT_USAGE
+            root.mkdir(parents=True, exist_ok=True)
+        except PermissionError:
+            uid = os.getuid() if hasattr(os, "getuid") else "?"  # noqa: B009 - absent on Windows
+            print(f"ERROR: {label} root {root} is not writable by uid {uid}.\n"
+                  f"       Mount it writable, or set PAKDD_{label.upper()}_DIR.", file=sys.stderr)
+            return util.EXIT_USAGE
+        except OSError as exc:
+            print(f"ERROR: cannot use {label} root {root}: {exc}", file=sys.stderr)
+            return util.EXIT_USAGE
+    try:
+        paths.LOG_ROOT.mkdir(parents=True, exist_ok=True)
+    except OSError as exc:
+        print(f"ERROR: cannot create log directory {paths.LOG_ROOT}: {exc}", file=sys.stderr)
+        return util.EXIT_USAGE
+    return None
+
+
 def main(argv: list[str] | None = None) -> int:
     argv = list(sys.argv[1:] if argv is None else argv)
     if not argv or argv[0] in ("help", "-h", "--help"):
@@ -153,9 +187,10 @@ def main(argv: list[str] | None = None) -> int:
     if cmd == "report":
         return _report()
 
-    paths.LOG_ROOT.mkdir(parents=True, exist_ok=True)
+    prepared = _prepare_roots()
+    if prepared is not None:
+        return prepared
     log = util.Log(paths.LOG_ROOT / f"{cmd}.log")
-
     if cmd == "validate":
         from . import validate as v
         code, _ = v.run(deep=deep, log=log)

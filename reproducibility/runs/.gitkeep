@@ -1,0 +1,5 @@
+# This file keeps the directory in Git.
+It is the default bind-mount target for `research` output (compose.yaml).
+The directory must exist before `docker compose run`, because Docker creates a
+missing bind source as a *file* on some Windows hosts, which then fails the
+container with `FileExistsError: /research/outputs/logs`.

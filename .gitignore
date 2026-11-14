@@ -41,5 +41,6 @@ credentials.json
 
 # Regeneration output. `results/` is the committed published reference and is
 # deliberately NOT ignored: regenerated artefacts must never be mistaken for it.
-reproducibility/runs/
-**/verification_report.json
+reproducibility/runs/*
+!reproducibility/runs/.gitkeep
+reproducibility/runs/**/verification_report.json
