@@ -55,6 +55,27 @@ the two independent reports, `scripts_and_configs/`, `execution_logs/`, a SHA-25
    reconciliation compared mismatched column names and reported 83 rows as "not comparable".
    It now compares the correct pairs: 99 PASS, 5 blank-both, 0 failures.
 
+Two further claims were withdrawn after the independent validators reported, and the manuscript
+was corrected rather than annotated:
+
+3. **"The reference gate is never breached"** was true only for the included cohort. The gate is
+   binding at the candidate stage, rejecting three Thai candidates at 919, 990 and 925 sessions of
+   reference staleness. With the corporate-action gate off, seven excluded candidates acquire a
+   202-session path. The ablation note and the paper now say this.
+4. **"Better evidence moves the median toward zero"** was false. The strictest Phase-1 subset sits
+   further from zero (-21.04%) than the document-confirmed subset (-13.88%). The manuscript now
+   states that the shift is not monotone in strictness.
+
+## Publication incident, recorded for transparency
+
+The first staging pass copied seven `ABLATIONS/logs/paths_*.csv` files (68,572 per-observation
+price rows) into the publication tree. They were detected before committing and removed; nothing
+was ever committed. `stage_publication.py` now refuses any CSV that has more than 1,000 rows and a
+price column in its header, so the guard is content-based rather than a filename rule. The fresh
+clone contains 0 files matching `paths_*.csv`.
+
+Final commit: `93aab41`, branch `publication/clean`, repository verified PRIVATE.
+
 ## What is not established
 
 - Pipeline classification accuracy: no independent labels exist (R4).
