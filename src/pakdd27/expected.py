@@ -14,6 +14,8 @@ from pathlib import Path
 
 import pandas as pd
 
+from .paths import ARCHIVE_FINAL_EXPERIMENTS, ARCHIVE_ROBUSTNESS
+
 FINAL = "FINAL_SOURCE_SUPPORTED_FAILURE_ANALYSIS"
 B0 = "B0_ORIGINAL_FROZEN"
 TOL_BYTE = {"kind": "sha256_identity"}
@@ -59,22 +61,22 @@ def build_payload(release: Path, repo: Path) -> dict:
 
     # Robustness and gate-table inputs exist only after those stages have run. Absence is
     # reported as BLOCKED_MISSING_DATA by the verifier; it is never filled with a default.
-    _gate_p = repo / "PAKDD27_FINAL_EXPERIMENTS_20261114/ABLATIONS/gate_summary.csv"
+    _gate_p = repo / ARCHIVE_FINAL_EXPERIMENTS / "ABLATIONS/gate_summary.csv"
     gate = pd.read_csv(_gate_p) if _gate_p.is_file() else pd.DataFrame(
         columns=["condition", "n", "securities", "mrl_full_median", "km_rec_20", "path_obs_total"])
-    _loso_p = repo / "PAKDD27_ROBUSTNESS_20261113/robustness/loso_summary.json"
+    _loso_p = repo / ARCHIVE_ROBUSTNESS / "robustness/loso_summary.json"
     loso = json.loads(_loso_p.read_text()) if _loso_p.is_file() else None
-    _bpol_p = repo / "PAKDD27_ROBUSTNESS_20261113/robustness/boundary_policy_cohort_stats.csv"
+    _bpol_p = repo / ARCHIVE_ROBUSTNESS / "robustness/boundary_policy_cohort_stats.csv"
     bpol = pd.read_csv(_bpol_p) if _bpol_p.is_file() else pd.DataFrame(columns=["policy_code"])
-    _evq_p = repo / "PAKDD27_ROBUSTNESS_20261113/robustness/evidence_quality_scenarios.csv"
+    _evq_p = repo / ARCHIVE_ROBUSTNESS / "robustness/evidence_quality_scenarios.csv"
     evq = pd.read_csv(_evq_p) if _evq_p.is_file() else pd.DataFrame(columns=["scenario"])
     # R4's substantive verdict is NOT produced by the pipeline: the archived
     # `R4/validation_status.json` is a packaging-time summary. The pipeline does produce
     # the evidence, so the quantities are derived here from that evidence and the archived
     # status file is used only as a corroborating cross-check by the caller.
-    _prov_p = repo / "PAKDD27_ROBUSTNESS_20261113/robustness/independent_label_provenance.json"
-    _queue_p = repo / "PAKDD27_ROBUSTNESS_20261113/robustness/human_annotation_queue.csv"
-    _status_p = repo / "PAKDD27_FINAL_EXPERIMENTS_20261114/R4/validation_status.json"
+    _prov_p = repo / ARCHIVE_ROBUSTNESS / "robustness/independent_label_provenance.json"
+    _queue_p = repo / ARCHIVE_ROBUSTNESS / "robustness/human_annotation_queue.csv"
+    _status_p = repo / ARCHIVE_FINAL_EXPERIMENTS / "R4/validation_status.json"
     r4 = None
     if _prov_p.is_file() and _queue_p.is_file():
         _prov = json.loads(_prov_p.read_text())

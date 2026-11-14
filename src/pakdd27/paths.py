@@ -15,6 +15,12 @@ PUBLIC_DATA = APP_ROOT / "data"
 REPRO_DIR = APP_ROOT / "reproducibility"
 CONFIG_DIR = APP_ROOT / "configs"
 
+# Publication layout of the archived research packages, relative to the repository
+# root. Both the expected-results builder (published copy) and the verifier's symlink
+# farm (regenerated copy) resolve through these, so the two can never drift apart.
+ARCHIVE_ROBUSTNESS = "archive/experiments/PAKDD27_ROBUSTNESS_20261113"
+ARCHIVE_FINAL_EXPERIMENTS = "archive/experiments/PAKDD27_FINAL_EXPERIMENTS_20261114"
+
 
 def _dir(env: str, container: str, fallback: str) -> Path:
     explicit = os.environ.get(env)

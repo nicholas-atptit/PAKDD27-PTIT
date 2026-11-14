@@ -54,8 +54,16 @@ def _candidates():
 ROOT = next((c for c in _candidates() if c.exists()), _HERE.parent)
 
 
+# The upstream research tree keeps its releases at `paper_outputs/`; this repository
+# keeps the same directories under `archive/releases/`. A data root of either shape is
+# accepted, so the helper works against the original tree and against a clone.
+ARCHIVE_RELEASES = "archive/releases"
+
+
 def resolve(relative: str) -> Path:
     p = (ROOT / relative).expanduser()
+    if not p.exists() and relative.startswith("paper_outputs/"):
+        p = (ROOT / ARCHIVE_RELEASES / relative.split("/", 1)[1]).expanduser()
     if not p.exists():
         hint = LICENSED_HINT if ("parquet" in relative or "price" in relative.lower()) else ""
         raise FileNotFoundError(f"{p} does not exist.{hint}")

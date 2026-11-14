@@ -40,7 +40,7 @@ intact. Nothing in this repository conflates the two.
 | matplotlib | 3.10.5 | Figure geometry and the six-format export. |
 | pytest | 9.0.2 | The shipped suite's assertions. |
 
-The full transitive set is `environments/requirements.lock`, generated with
+The full transitive set is `reproducibility/environments/requirements.lock`, generated with
 `uv pip compile --generate-hashes` and installed with
 `pip install --no-deps --require-hashes --only-binary=:all:`. No compiler runs inside the
 image, so a wheel can never be silently rebuilt from source.
@@ -55,9 +55,9 @@ image, so a wheel can never be silently rebuilt from source.
 by several encrypted disclosure PDFs, so on a clean Linux environment `assemble_evidence`
 aborts with `DependencyError: cryptography>=3.1 is required for AES algorithm`.
 
-Both are pinned in `environments/requirements.in` at the versions observed in the declared
+Both are pinned in `reproducibility/environments/requirements.in` at the versions observed in the declared
 interpreter. For the record: the later independent audit environment
-(`PAKDD2027_AUDIT_20261112/env/pakdd2027-repro`) carries `cryptography 46.0.5`, and the AES
+(`archive/audits/PAKDD2027_AUDIT_20261112/env/pakdd2027-repro`) carries `cryptography 46.0.5`, and the AES
 handler behaves identically across that range; 45.0.7 is pinned here because it is the
 version in the interpreter the release manifest names.
 

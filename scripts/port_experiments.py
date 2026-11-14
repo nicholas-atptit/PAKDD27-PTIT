@@ -118,6 +118,22 @@ def transform(text: str) -> tuple[str, list[dict]]:
     return head + "\n" + HEADER + rest, applied
 
 
+ARCHIVE_ROOTS = ("archive/experiments", "archive/releases")
+
+
+def resolve_source(src: Path, rel: str) -> Path:
+    """Accept both layouts.
+
+    The upstream research tree keeps each package at its root; this repository keeps
+    the same packages under `archive/`. The porting record is about file *contents*,
+    so the relative path is a lookup hint, not a claim about where the file lives.
+    """
+    for candidate in (src / rel, *(src / r / rel for r in ARCHIVE_ROOTS)):
+        if candidate.is_file():
+            return candidate
+    raise FileNotFoundError(f"{rel}: not found under {src} or its archive/ roots")
+
+
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--source", required=True)
@@ -129,7 +145,8 @@ def main() -> None:
                 "files": []}
     failures = []
     for rel, name in FILES.items():
-        raw = (src / rel).read_bytes()
+        resolved = resolve_source(src, rel)
+        raw = resolved.read_bytes()
         text, applied = transform(raw.decode("utf-8"))
         target = out / name
         target.write_text(text, encoding="utf-8", newline="\n")

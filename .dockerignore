@@ -45,14 +45,21 @@ logs/
 *.swp
 .DS_Store
 
+# ---- archived research packages -------------------------------------------
+# The published releases, historical audits and supervisor packages are preserved in
+# the repository but are never needed to build or run the image: the pipeline reads
+# the authorised bundle at run time, not the archive. Excluding them keeps the build
+# context small (the archive is ~950 MB) and keeps release material out of any layer.
+archive/
+
 # ---- documents and archives not needed to build ---------------------------
 manuscript/*.pdf
 *.zip
 *.7z
 
 # ---- keep, explicitly (dockerignore is a denylist; these are listed for clarity)
-!environments/requirements.lock
-!environments/requirements.in
+!reproducibility/environments/requirements.lock
+!reproducibility/environments/requirements.in
 !data/sample/**
 !data/manifests/**
 !data/public/**

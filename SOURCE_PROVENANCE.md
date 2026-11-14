@@ -10,7 +10,7 @@ rehashed in place. The workstation's own branch
 ## Source-to-destination mapping
 
 Every included file keeps its **original relative path**, so
-`audit/publication/SOURCE_MANIFEST.csv` (11,778 rows) doubles as the mapping table: `repo_path`
+`archive/publication-audit/publication/SOURCE_MANIFEST.csv` (11,778 rows) doubles as the mapping table: `repo_path`
 is identical on both sides, and each row records byte size, SHA-256 and the release tree the
 file came from.
 
@@ -26,16 +26,16 @@ The corpus was classified file by file before copying. Numbers come from
 | LICENSED | 372 | 154.0 MB | no — licence |
 | REDUNDANT | 4,682 | 1,385.9 MB | no — cache, compiled dep, duplicate |
 
-Full per-file record: `audit/publication/EXCLUSION_REGISTER.csv`.
+Full per-file record: `archive/publication-audit/publication/EXCLUSION_REGISTER.csv`.
 
 ## Corrections applied to the copied tree
 
-Recorded in `audit/publication/PRERELASE_CORRECTIONS.json`:
+Recorded in `archive/publication-audit/publication/PRERELASE_CORRECTIONS.json`:
 
 1. **9 third-party AWS key-ID occurrences redacted.** An expired presigned-URL key ID belonging
    to a scanned Vietnamese government portal, embedded in scraped web-search payloads. Not our
    credential, but a key ID should not be republished. Surrounding URLs left intact.
-2. **`repository_audit/INVENTORY.csv` filtered from 143,612 to 22,558 rows** (56.4 MB → 8.4 MB).
+2. **`archive/repository-audit/INVENTORY.csv` filtered from 143,612 to 22,558 rows** (56.4 MB → 8.4 MB).
    The original enumerated every file under the research root, including unrelated papers whose
    paths and hashes must not be published.
 3. **Path-resolution layer added** (`scripts/pakdd_paths.py`). The frozen code contains absolute

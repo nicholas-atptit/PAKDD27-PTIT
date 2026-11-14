@@ -134,10 +134,10 @@ def _schema() -> bool:
 
 
 def _pins() -> bool:
-    """Every direct pin from environments/requirements.in must be installed exactly."""
-    lock = paths.APP_ROOT / "environments" / "requirements.in"
+    """Every direct pin from reproducibility/environments/requirements.in must be installed exactly."""
+    lock = paths.APP_ROOT / "reproducibility" / "environments" / "requirements.in"
     if not lock.is_file():
-        _record("pins.installed", False, "environments/requirements.in absent")
+        _record("pins.installed", False, "reproducibility/environments/requirements.in absent")
         return False
     want = {}
     for line in lock.read_text(encoding="utf-8").splitlines():
@@ -161,7 +161,7 @@ def _pins() -> bool:
 
 
 def _lock_hash() -> str:
-    p = paths.APP_ROOT / "environments" / "requirements.lock"
+    p = paths.APP_ROOT / "reproducibility" / "environments" / "requirements.lock"
     return util.sha256(p) if p.is_file() else ""
 
 

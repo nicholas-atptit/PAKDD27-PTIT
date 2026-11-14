@@ -54,9 +54,9 @@ RUN apt-get update \
 # --only-binary=:all: guarantees no compiler runs inside the image, so the image
 # cannot silently diverge from the lockfile through a local source build.
 # --no-deps + --require-hashes installs exactly the resolved set.
-COPY environments/requirements.lock environments/requirements.in /app/environments/
+COPY reproducibility/environments/requirements.lock reproducibility/environments/requirements.in /app/reproducibility/environments/
 RUN python -m pip install --no-cache-dir --no-deps --require-hashes --only-binary=:all: \
-        -r /app/environments/requirements.lock \
+        -r /app/reproducibility/environments/requirements.lock \
  && python -m pip check
 
 # --------------------------------------------------------------------------- #
@@ -74,9 +74,7 @@ COPY --chown=root:root configs/ /app/configs/
 COPY --chown=root:root data/ /app/data/
 COPY --chown=root:root reproducibility/ /app/reproducibility/
 COPY --chown=root:root tests/ /app/tests/
-COPY --chown=root:root environments/ /app/environments/
-COPY --chown=root:root docker/ /app/docker/
-COPY --chown=root:root docker/entrypoint.sh /usr/local/bin/research
+COPY --chown=root:root reproducibility/docker/entrypoint.sh /usr/local/bin/research
 
 RUN chmod 0755 /usr/local/bin/research \
  && mkdir -p /research/work /research/outputs /research/data/restricted /research/logs \

@@ -11,7 +11,7 @@ are here so a reviewer can read the analysis policy without unpacking the licens
 | `PRIMARY_SHOCK_SEMANTIC_POLICY_V7.yaml` | the V7 semantic policy that the registry was built against |
 
 These are byte-identical to the files inside
-`paper_outputs/PAKDD2027_EMPIRICAL_FINAL_20261102T165645Z/config/`. The pipeline reads its
+`archive/releases/PAKDD2027_EMPIRICAL_FINAL_20261102T165645Z/config/`. The pipeline reads its
 own copy from the mounted release; nothing here is edited between runs, and the SHA-256 of
 two of them (`final_analysis_v1.json`, `historical_qc_params_v1_1.json`) is recorded in
 `data/manifests/restricted_inputs.json` so a change would be detected.

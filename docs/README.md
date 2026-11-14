@@ -11,6 +11,7 @@ the record wins.
 | [methodology.md](methodology.md) | effective sessions, anchors, estimands, identification, the five record axes, the six gates | manuscript Sections 3–5 (`manuscript/source/main.tex`) |
 | [results.md](results.md) | failure mechanisms, cohort contrasts, paired and common-support estimands, ablations, sensitivity | manuscript Sections 6–8; `results/` |
 | [limitations.md](limitations.md) | the stated limitations and what each one blocks | manuscript Section 9 |
+| [path-migration.md](path-migration.md) | where the historical packages moved to, and which records were left untouched | `git diff -M` against `c254ec0` |
 | [assets/](assets/) | the landing-page figures, as SVG with accessible titles and descriptions | original, drawn for this repository |
 
 Documents that stay at the repository root because they are cited elsewhere:

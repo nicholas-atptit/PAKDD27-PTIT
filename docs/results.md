@@ -46,7 +46,7 @@ Three of these deserve emphasis.
   the next-event boundary of the preceding event on the same security, and a pipeline that caches
   boundaries keeps the old truncation.
 
-Artefact: `paper_outputs/PAKDD2027_EMPIRICAL_FINAL_20261102T165645Z/QC_FAILURE_MODE_EVIDENCE.csv`.
+Artefact: `archive/releases/PAKDD2027_EMPIRICAL_FINAL_20261102T165645Z/QC_FAILURE_MODE_EVIDENCE.csv`.
 
 ## 2. Full-cohort contrast
 
@@ -200,7 +200,7 @@ changes its sign.** The largest displacement is that censored security (−13.80
 removal with one other (−10.00 %). The security-cluster bootstrap gives a 95 % percentile interval
 of **−21.04 to −6.01 %**, whose width (15.0 pp) is 88 % of the point estimate.
 
-Artefacts: `PAKDD27_ROBUSTNESS_20261113/robustness/loso_security_results.csv` (the 27 single-omission
+Artefacts: `archive/experiments/PAKDD27_ROBUSTNESS_20261113/robustness/loso_security_results.csv` (the 27 single-omission
 scenarios and their medians), `loso_bootstrap_ci.csv` (the percentile interval) and
 `results/robustness/loso_summary.json` (the cohort-level summary: 34 events, 33 episodes, 27
 securities, 35 scenarios).
@@ -246,7 +246,7 @@ sensitivity scenarios, not revised cohorts: the 34-event cohort is preserved.
 | `E5_EXCLUDE_UNRESOLVED` | excluding the 7 events with no recoverable source | 27 | −10.00 |
 | `E6_EPISODE_WEIGHTED` | one row per price-path episode (two events share one path) | 33 | −16.39 |
 
-**Document re-read populations** (`PAKDD27_FINAL_EXPERIMENTS_20261114/R3/evidence_quality_independent_results.csv`),
+**Document re-read populations** (`archive/experiments/PAKDD27_FINAL_EXPERIMENTS_20261114/R3/evidence_quality_independent_results.csv`),
 built after the image-only scans were re-read:
 
 | Scenario | Population | n | Median MRL (%) |
@@ -304,7 +304,7 @@ disclosure status its own source contradicts.
 | Matched pairs and common support | `results/baseline/MATCHED_EVENT_COMPARISON.csv`, `results/baseline/COMMON_SUPPORT_ANALYSIS.csv` |
 | Per-event outcomes | `results/baseline/FINAL_EVENT_LEVEL_OUTCOMES.csv` |
 | Gate ablations (cohort-level) | `results/baseline/FINAL_QC_ABLATIONS.csv` |
-| Leave-one-security-out | `results/robustness/loso_summary.json`, `PAKDD27_ROBUSTNESS_20261113/robustness/loso_security_results.csv` |
+| Leave-one-security-out | `results/robustness/loso_summary.json`, `archive/experiments/PAKDD27_ROBUSTNESS_20261113/robustness/loso_security_results.csv` |
 | Boundary policy | `results/robustness/boundary_policy_cohort_stats.csv` |
 | Evidence quality | `results/robustness/evidence_quality_scenarios.csv` |
 | Gate ablations (per gate) | `results/ablations/gate_summary.csv`, `results/ablations/gate_event_changes.csv`, `results/ablations/gate_mrl_differences.csv` |

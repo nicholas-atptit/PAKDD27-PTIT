@@ -107,7 +107,12 @@ def main() -> None:
 
     repo = Path(args.repository)
     out = Path(args.out)
+    # The upstream research tree keeps its releases in `paper_outputs/`; this
+    # repository keeps the same releases under `archive/releases/`. Either source is
+    # accepted, and the bundle's internal layout is unchanged either way.
     po = repo / "paper_outputs"
+    if not po.is_dir():
+        po = repo / "archive" / "releases"
 
     if not args.skip_copy:
         print(f"[1/5] release -> {out/'release'}")

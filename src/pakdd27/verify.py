@@ -56,17 +56,20 @@ def _link_farm(work: Path, root: Path) -> Path:
             dst.unlink()
         os.symlink(src, dst)
 
+    # The farm mirrors the repository's publication layout, so `expected.build_payload`
+    # resolves the same relative paths against regenerated data and against the archive.
+    rb, finl = paths.ARCHIVE_ROBUSTNESS, paths.ARCHIVE_FINAL_EXPERIMENTS
     pairs = [
-        (rob / "robustness/loso_summary.json", "PAKDD27_ROBUSTNESS_20261113/robustness/loso_summary.json"),
-        (rob / "robustness/boundary_policy_cohort_stats.csv", "PAKDD27_ROBUSTNESS_20261113/robustness/boundary_policy_cohort_stats.csv"),
-        (rob / "robustness/evidence_quality_scenarios.csv", "PAKDD27_ROBUSTNESS_20261113/robustness/evidence_quality_scenarios.csv"),
-        (fin / "ABLATIONS/gate_summary.csv", "PAKDD27_FINAL_EXPERIMENTS_20261114/ABLATIONS/gate_summary.csv"),
+        (rob / "robustness/loso_summary.json", f"{rb}/robustness/loso_summary.json"),
+        (rob / "robustness/boundary_policy_cohort_stats.csv", f"{rb}/robustness/boundary_policy_cohort_stats.csv"),
+        (rob / "robustness/evidence_quality_scenarios.csv", f"{rb}/robustness/evidence_quality_scenarios.csv"),
+        (fin / "ABLATIONS/gate_summary.csv", f"{finl}/ABLATIONS/gate_summary.csv"),
         # `06_R4_labels.py` writes into the robustness work tree, not into the final one.
         (rob / "robustness/independent_label_provenance.json",
-         "PAKDD27_ROBUSTNESS_20261113/robustness/independent_label_provenance.json"),
+         f"{rb}/robustness/independent_label_provenance.json"),
         (rob / "robustness/human_annotation_queue.csv",
-         "PAKDD27_ROBUSTNESS_20261113/robustness/human_annotation_queue.csv"),
-        (fin / "R4/validation_status.json", "PAKDD27_FINAL_EXPERIMENTS_20261114/R4/validation_status.json"),
+         f"{rb}/robustness/human_annotation_queue.csv"),
+        (fin / "R4/validation_status.json", f"{finl}/R4/validation_status.json"),
     ]
     for src, rel in pairs:
         if src.is_file():

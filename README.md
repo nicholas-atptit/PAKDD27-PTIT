@@ -14,6 +14,7 @@
 <a href="#reproducibility-status">Reproducibility</a> &nbsp;·&nbsp;
 <a href="#reproduce">Reproduce</a> &nbsp;·&nbsp;
 <a href="DATA_AVAILABILITY.md">Data&nbsp;availability</a> &nbsp;·&nbsp;
+<a href="#citation">Citation</a> &nbsp;·&nbsp;
 <a href="docs/">Documentation</a>
 
 </div>
@@ -222,7 +223,7 @@ two independent fresh clones. Every row is backed by a tracked file named in the
 
 | Dimension | Status | Evidence |
 |---|---|---|
-| Environment | **PASS** — digest-pinned base image, 36 hash-locked packages, `pip check` clean at build time | `Dockerfile`, `environments/requirements.lock` |
+| Environment | **PASS** — digest-pinned base image, 36 hash-locked packages, `pip check` clean at build time | `Dockerfile`, `reproducibility/environments/requirements.lock` |
 | Input integrity | **PASS** — 3,380 files / 576,468,168 bytes re-hashed; panel and corrected panel match the published SHA-256 | `reproducibility/verification_report.json` |
 | Execution | **PASS** — baseline (7 steps), robustness (8 stages), ablations (2 stages) all exit 0 | `reproducibility/verification_report.json` |
 | Numerical agreement | **PASS** — verifier tally over the 136 declared quantities: 129 PASS, 4 `NOT_IDENTIFIED`, 3 `NOT_ESTABLISHED`, **0 FAIL** | `reproducibility/expected_results.json`, `reproducibility/verification_report.md` |
@@ -327,34 +328,44 @@ gate removal changing results, in-process determinism, and Linux path portabilit
 PAKDD27-PTIT/
 ├── README.md  REPRODUCIBILITY.md  DATA_AVAILABILITY.md  SOURCE_PROVENANCE.md
 ├── LICENSE  CITATION.cff  Dockerfile  compose.yaml  .env.example
-├── docs/                  landing-page figures, methodology, results, limitations, index
-├── docker/                entrypoint installed as the `research` CLI
+├── docs/                          landing-page figures, methodology, results, limitations, migration map
 ├── src/
-│   ├── pakdd27/           reproduction control plane (CLI, validate, verify, smoke)
-│   ├── release/           the frozen pipeline, executed not re-implemented
-│   └── experiments/       executed R1–R4 and the six-gate ablations (+ PORT_MANIFEST.json)
-├── scripts/               bundle export, porting, expected results, run comparison
-├── configs/               frozen policy and analysis configuration
-├── environments/          requirements.in and the 36-package hash-locked requirements.lock
-├── tests/smoke/           47 checks against the frozen measurement layer
+│   ├── pakdd27/                   reproduction control plane (CLI, validate, verify, smoke)
+│   ├── release/                   the frozen pipeline, executed not re-implemented
+│   └── experiments/               executed R1–R4 and the six-gate ablations (+ PORT_MANIFEST.json)
+├── scripts/                       bundle export, porting, expected results, run comparison
+├── configs/                       frozen policy and analysis configuration
 ├── data/
-│   ├── public/audit/      released event-audit and evidence ledgers
-│   ├── manifests/         restricted-input contract: paths, roles, SHA-256
-│   └── sample/            why there are no sample files: fixtures are generated in memory
-├── results/               published reference outputs, by analysis family
-├── reproducibility/       expected values, verification, content diff, fresh-clone record
-├── manuscript/            paper.pdf, supplementary.pdf, LaTeX source and figures
-├── paper_outputs/         the published research releases (frozen, unmodified)
-├── audit/                 publication and independent-review records
-├── repository_audit/      inventory, migration manifest, repository map and rollback record
-└── PAKDD2027_*/ PAKDD27_*/  audit, adversarial review, robustness, final experiments (frozen)
+│   ├── public/audit/              released event-audit and evidence ledgers
+│   ├── manifests/                 restricted-input contract: paths, roles, SHA-256
+│   └── sample/                    why there are no sample files: fixtures are generated in memory
+├── results/                       published reference outputs, by analysis family
+├── reproducibility/
+│   ├── docker/                    entrypoint installed as the `research` CLI
+│   ├── environments/              requirements.in and the 36-package hash-locked lock
+│   ├── expected_results.json      the 136 declared quantities and 58 artefacts
+│   ├── verification_report.*      every experiment: expected, reproduced, difference, status
+│   ├── artefact_content_diff.json why each artefact's bytes differ, classified
+│   ├── fresh_clone_acceptance.md  two independent clean-clone runs
+│   └── runs/                      per-run logs, git-ignored by policy
+├── tests/smoke/                   47 checks against the frozen measurement layer
+├── manuscript/                    paper.pdf, supplementary.pdf, LaTeX source and figures
+└── archive/                       frozen research packages, preserved and indexed
+    ├── releases/                  the 19 published release directories
+    ├── experiments/               robustness (2026-11-13) and final experiments (2026-11-14)
+    ├── audits/                    the audit and the adversarial re-audit
+    ├── publication-audit/         publication gate: inclusion register, integrity report
+    ├── repository-audit/          inventory, migration manifest, repository map, rollback
+    └── supervisor/                the supervisor hand-off package
 ```
 
-`paper_outputs/`, `PAKDD2027_AUDIT_*`, `PAKDD2027_FINAL_ADVERSARIAL_AUDIT_*`,
-`PAKDD27_ROBUSTNESS_*`, `PAKDD27_FINAL_EXPERIMENTS_*` and `READY_FOR_SUPERVISOR/` are **frozen
-research assets**. The containerisation work is additive; none of them was modified. Path-level
-detail — what was moved, what was reclassified and what was withheld — is in
-[`SOURCE_PROVENANCE.md`](SOURCE_PROVENANCE.md) and `repository_audit/`.
+`archive/` holds the **frozen research packages** — the 19 published releases, the executed
+robustness and ablation runs, the two audits, the publication and repository governance records,
+and the supervisor hand-off. Their contents are byte-identical to what was published; only their
+location in this tree changed. The containerisation work is additive and none of them was
+modified. See [`archive/README.md`](archive/README.md) for the index and
+[`docs/path-migration.md`](docs/path-migration.md) for the old → new path map, including every
+historical reference that was deliberately left as written.
 
 ---
 
@@ -366,6 +377,7 @@ detail — what was moved, what was reclassified and what was withheld — is in
 | [docs/methodology.md](docs/methodology.md) | effective sessions, anchors, estimands, identification, the six gates |
 | [docs/results.md](docs/results.md) | failure mechanisms, cohort contrasts, paired and common-support estimands, ablations, sensitivity |
 | [docs/limitations.md](docs/limitations.md) | the stated limitations, with the manuscript passage behind each |
+| [docs/path-migration.md](docs/path-migration.md) | the old → new path map for the 2026-11 reorganisation, and every record left as written |
 | [REPRODUCIBILITY.md](REPRODUCIBILITY.md) | environment pins, Linux porting, verification semantics, exit codes, determinism, resources |
 | [DATA_AVAILABILITY.md](DATA_AVAILABILITY.md) | what is included, what is withheld, exact hashes, how a party with rights supplies it |
 | [SOURCE_PROVENANCE.md](SOURCE_PROVENANCE.md) | where this repository came from and what was reclassified |

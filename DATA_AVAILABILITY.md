@@ -18,9 +18,9 @@ SHA-256, and how a party with the appropriate rights can obtain it.
 | Derived analytical results | `results/` | MRL, KM/RMST, ablations, matched pairs, sensitivity |
 | Document manifests (hashes + URLs) | `evidence/source_manifest/` | Provenance without document bytes |
 | Human review workbook | `inputs/label.xlsx` | `reviewer1`/`reviewer2`/`adjudicator` columns; **no personal identifiers**; `adjudicator_final_label` is empty, which is the H4 `NOT_ESTABLISHED` evidence |
-| Environment manifest | `environments/` | Exact pins |
+| Environment manifest | `reproducibility/environments/` | Exact pins |
 | Test suite | `tests/` | 3 shipped test modules |
-| Audit evidence | `audit/` | Phases 1–4, independent adversarial review |
+| Audit evidence | `archive/publication-audit/` | Phases 1–4, independent adversarial review |
 | Manuscript | `manuscript/` | Final corrected `.tex` + `.pdf` + `manuscript/references.bib` |
 
 ---
@@ -94,7 +94,7 @@ hash the release declared, which validates this retrieval route.
 | `__pycache__`, logs, caches | — | — | Not source. |
 
 The full machine-readable register is
-`audit/independent_review/records/EXCLUSION_REGISTER.csv`, one row per excluded file with
+`archive/publication-audit/independent_review/records/EXCLUSION_REGISTER.csv`, one row per excluded file with
 size, SHA-256 where ≤5 MB, and a category.
 
 ---
