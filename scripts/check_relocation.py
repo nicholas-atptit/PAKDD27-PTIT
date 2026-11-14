@@ -50,14 +50,28 @@ def changed_paths(before: str, after: str) -> list[dict]:
     return out
 
 
-def blob(rev: str, path: str) -> str:
-    """Blob id of `path` at `rev`; `INDEX` means the staged version."""
+_TREE_CACHE: dict[str, dict[str, str]] = {}
+
+
+def tree_map(rev: str) -> dict[str, str]:
+    """path -> blob id for an entire revision, in one subprocess.
+
+    Resolving blobs one `git rev-parse` at a time costs two processes per moved file,
+    which is minutes on a 5,600-file relocation; one `ls-tree -r` is seconds.
+    """
+    if rev in _TREE_CACHE:
+        return _TREE_CACHE[rev]
     if rev == "INDEX":
-        line = git("ls-files", "-s", "--", path).strip()
-        if not line:
-            return ""
-        return line.split()[1]
-    return git("rev-parse", f"{rev}:{path}").strip()
+        raw = git("ls-files", "-s")
+        out = {ln.split("\t", 1)[1]: ln.split()[1] for ln in raw.splitlines() if "\t" in ln}
+    else:
+        raw = git("ls-tree", "-r", rev)
+        out = {}
+        for ln in raw.splitlines():
+            meta, _, path = ln.partition("\t")
+            out[path] = meta.split()[2]
+    _TREE_CACHE[rev] = out
+    return out
 
 
 def main() -> int:
@@ -75,7 +89,8 @@ def main() -> int:
 
     for r in rows:
         if r["status"] == "R":
-            before_blob, after_blob = blob(a.before, r["old"]), blob(a.after, r["new"])
+            before_blob = tree_map(a.before).get(r["old"])
+            after_blob = tree_map(a.after).get(r["new"])
             if before_blob == after_blob:
                 moved += 1
             else:

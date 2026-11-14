@@ -8,14 +8,20 @@
 
 <br>
 
-<a href="manuscript/paper.pdf">Paper&nbsp;(PDF)</a> &nbsp;·&nbsp;
+*How construction errors in a four-market ASEAN event registry reach the published
+measurements —*<br>
+*and which controls change them.*
+
+<br>
+
+<a href="manuscript/paper.pdf">Paper</a> &nbsp;·&nbsp;
 <a href="manuscript/supplementary.pdf">Supplementary</a> &nbsp;·&nbsp;
 <a href="#results">Results</a> &nbsp;·&nbsp;
 <a href="#reproducibility-status">Reproducibility</a> &nbsp;·&nbsp;
 <a href="#reproduce">Reproduce</a> &nbsp;·&nbsp;
-<a href="DATA_AVAILABILITY.md">Data&nbsp;availability</a> &nbsp;·&nbsp;
+<a href="DATA_AVAILABILITY.md">Data</a> &nbsp;·&nbsp;
 <a href="#citation">Citation</a> &nbsp;·&nbsp;
-<a href="docs/">Documentation</a>
+<a href="docs/">Docs</a>
 
 </div>
 
@@ -312,6 +318,10 @@ and it is not presented as such.**
 | `verify` | compare against published values at declared tolerances | needed | 0 / 3 / 4 |
 | `report` | acceptance summary from the last run | — | 0 |
 | `selfcheck` | pins and imports only | **no** | 0 / 4 |
+
+Regenerated tables, figures and the verification report are written under
+`reproducibility/runs/`, which is git-ignored so a run can never be mistaken for the published
+record; the published reference copies they are compared against live in `results/`.
 
 `--deep` re-hashes every bundle file; `--force` rebuilds the workspace copy. The smoke test
 validates the **software**, not the paper: 47 checks on synthetic fixtures through the real frozen
