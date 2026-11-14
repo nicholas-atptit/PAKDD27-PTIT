@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 880 628" width="880" height="628" aria-labelledby="t d">
+  <title id="t">Methodology overview</title>
+  <desc id="d">Six-stage workflow: evidence capture and integrity; a five-axis audit registry of 359 records; six removable quality gates; estimands computed on a clock-valid price path; an identification check before any horizon estimate is reported; and independent verification of 136 quantities and 58 artefacts.</desc>
+  <style>
+    text { font-family: 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif; }
+    .kicker { font-size: 11px; letter-spacing: 2.4px; fill: #0F766E; font-weight: 600; }
+    .lead { font-size: 15px; fill: #334155; }
+    .small { font-size: 11.5px; fill: #64748B; }
+  </style>
+  <rect width="880" height="628" fill="#F8FAFC"/>
+  <rect x="0.5" y="0.5" width="879" height="627" fill="none" stroke="#E2E8F0"/>
+  <text class="kicker" x="28" y="40">METHODOLOGY</text>
+  <text class="lead" x="28" y="66">From captured disclosures to identified estimands</text>
+  <line x1="28" y1="80" x2="852" y2="80" stroke="#E2E8F0" stroke-width="1"/>
+  <g>
+    <rect x="28" y="96" width="824" height="66" rx="8" fill="#FFFFFF" stroke="#E2E8F0"/>
+    <circle cx="62" cy="129.0" r="15" fill="#CCFBF1"/>
+    <text x="62" y="133.6" font-size="13" font-weight="700" fill="#0F766E" text-anchor="middle">1</text>
+    <text x="92" y="123" font-size="14.5" font-weight="600" fill="#0B2239">Evidence capture and integrity</text>
+    <text x="92" y="143" font-size="12" fill="#334155">25,657 exchange disclosures (IDX, Bursa, SET, HOSE) · frozen provider price panel · 115 captured artefacts</text>
+  </g>
+  <path d="M431 166.2 L449 166.2 L440 174.4 Z" fill="#CBD5E1"/>
+  <g>
+    <rect x="28" y="178" width="824" height="66" rx="8" fill="#FFFFFF" stroke="#E2E8F0"/>
+    <circle cx="62" cy="211.0" r="15" fill="#CCFBF1"/>
+    <text x="62" y="215.6" font-size="13" font-weight="700" fill="#0F766E" text-anchor="middle">2</text>
+    <text x="92" y="205" font-size="14.5" font-weight="600" fill="#0B2239">Five-axis audit registry</text>
+    <text x="92" y="225" font-size="12" fill="#334155">359 records scored on five axes: underlying-event validity, disclosure role, focal entity, instrument, eligibility</text>
+  </g>
+  <path d="M431 248.2 L449 248.2 L440 256.4 Z" fill="#CBD5E1"/>
+  <g>
+    <rect x="28" y="260" width="824" height="66" rx="8" fill="#FFFFFF" stroke="#E2E8F0"/>
+    <circle cx="62" cy="293.0" r="15" fill="#CCFBF1"/>
+    <text x="62" y="297.6" font-size="13" font-weight="700" fill="#0F766E" text-anchor="middle">3</text>
+    <text x="92" y="287" font-size="14.5" font-weight="600" fill="#0B2239">Six removable gates</text>
+    <text x="92" y="307" font-size="12" fill="#334155">semantic · canonical · reference · price clock · corporate action · boundaries, rebuilt from the corrected timeline</text>
+  </g>
+  <path d="M431 330.2 L449 330.2 L440 338.4 Z" fill="#CBD5E1"/>
+  <g>
+    <rect x="28" y="342" width="824" height="66" rx="8" fill="#FFFFFF" stroke="#E2E8F0"/>
+    <circle cx="62" cy="375.0" r="15" fill="#CCFBF1"/>
+    <text x="62" y="379.6" font-size="13" font-weight="700" fill="#0F766E" text-anchor="middle">4</text>
+    <text x="92" y="369" font-size="14.5" font-weight="600" fill="#0B2239">Estimands on a valid clock</text>
+    <text x="92" y="389" font-size="12" fill="#334155">pre-event anchor ≤5 sessions old · MRL on a clock-valid path · first-passage recovery · Kaplan–Meier · RMST</text>
+  </g>
+  <path d="M431 412.2 L449 412.2 L440 420.4 Z" fill="#CBD5E1"/>
+  <g>
+    <rect x="28" y="424" width="824" height="66" rx="8" fill="#FFFFFF" stroke="#E2E8F0"/>
+    <circle cx="62" cy="457.0" r="15" fill="#CCFBF1"/>
+    <text x="62" y="461.6" font-size="13" font-weight="700" fill="#0F766E" text-anchor="middle">5</text>
+    <text x="92" y="451" font-size="14.5" font-weight="600" fill="#0B2239">Identification before reporting</text>
+    <text x="92" y="471" font-size="12" fill="#334155">S(h) identified only if h ≤ t_max or S(t_max)=0; otherwise the release reports bounds, never a point value</text>
+  </g>
+  <path d="M431 494.2 L449 494.2 L440 502.4 Z" fill="#CBD5E1"/>
+  <g>
+    <rect x="28" y="506" width="824" height="66" rx="8" fill="#FFFFFF" stroke="#E2E8F0"/>
+    <circle cx="62" cy="539.0" r="15" fill="#CCFBF1"/>
+    <text x="62" y="543.6" font-size="13" font-weight="700" fill="#0F766E" text-anchor="middle">6</text>
+    <text x="92" y="533" font-size="14.5" font-weight="600" fill="#0B2239">Independent verification</text>
+    <text x="92" y="553" font-size="12" fill="#334155">136 declared quantities, 58 artefacts, per-quantity tolerances; two independent fresh clones compared</text>
+  </g>
+  <text x="28" y="606" font-size="11.4" fill="#64748B">Stage order and thresholds follow manuscript Sections 3–5 and REPRODUCIBILITY.md Section 4; no stage is inferred from the code alone.</text>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 880 252" width="880" height="252" aria-labelledby="t d">
+  <title id="t">When Financial Event Data Fail: Auditing Disclosure Reliability and Downstream Measurement Integrity in ASEAN Equity Markets</title>
+  <desc id="d">Title banner for the reproducibility package: a four-market ASEAN primary-shock registry with 25,657 captured exchange disclosures, 359 audited review records and 34 audited outcome events.</desc>
+  <style>
+    text { font-family: 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif; }
+    .kicker { font-size: 11px; letter-spacing: 2.4px; fill: #0F766E; font-weight: 600; }
+    .lead { font-size: 15px; fill: #334155; }
+    .small { font-size: 11.5px; fill: #64748B; }
+  </style>
+  <rect width="880" height="252" fill="#F8FAFC"/>
+  <rect x="0.5" y="0.5" width="879" height="251" fill="none" stroke="#E2E8F0"/>
+  <rect x="396" y="26" width="88" height="3" rx="1.5" fill="#0F766E"/>
+  <text class="kicker" x="440" y="78" text-anchor="middle">REPRODUCIBILITY PACKAGE · UNPUBLISHED MANUSCRIPT</text>
+  <text x="440" y="134" text-anchor="middle" font-size="36" font-weight="700" fill="#0B2239" letter-spacing="-0.6">When Financial Event Data Fail</text>
+  <text x="440" y="168" text-anchor="middle" font-size="15.5" fill="#334155">Auditing Disclosure Reliability and Downstream Measurement Integrity</text>
+  <text x="440" y="190" text-anchor="middle" font-size="15.5" fill="#334155">in ASEAN Equity Markets</text>
+  <line x1="200" y1="208" x2="680" y2="208" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="440" y="230" text-anchor="middle" font-size="11" fill="#64748B">Four-market primary-shock registry · 25,657 disclosures · 359 audited records · 34 audited outcomes</text>
+</svg>

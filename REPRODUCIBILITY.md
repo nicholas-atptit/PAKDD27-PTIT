@@ -74,7 +74,7 @@ directory.
 
 ## 3. What was changed to run on Linux, and what was not
 
-The frozen research code is **executed, not re-implemented**. Four portability changes
+The frozen research code is **executed, not re-implemented**. Five portability changes
 were necessary; each is marked in the source and none touches an estimator or a threshold.
 
 | Change | File | Reason | Scientific effect |

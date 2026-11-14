@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 880 322" width="880" height="322" aria-labelledby="t d">
+  <title id="t">Cohort flow</title>
+  <desc id="d">Funnel from 25,657 captured disclosures to 107 canonical primary shocks, 57 original outcomes on 33 securities, 46 active candidates, and 34 final outcomes on 27 securities.</desc>
+  <style>
+    text { font-family: 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif; }
+    .kicker { font-size: 11px; letter-spacing: 2.4px; fill: #0F766E; font-weight: 600; }
+    .lead { font-size: 15px; fill: #334155; }
+    .small { font-size: 11.5px; fill: #64748B; }
+  </style>
+  <rect width="880" height="322" fill="#F8FAFC"/>
+  <rect x="0.5" y="0.5" width="879" height="321" fill="none" stroke="#E2E8F0"/>
+  <text class="kicker" x="28" y="38">COHORT</text>
+  <text class="lead" x="28" y="64">What survives the audit, and what is measured</text>
+  <g>
+    <rect x="28" y="92" width="147" height="96" rx="8" fill="#FFFFFF" stroke="#E2E8F0"/>
+    <text x="42" y="118" font-size="10" letter-spacing="1.3" font-weight="600" fill="#64748B">CAPTURED</text>
+    <text x="42" y="152" font-size="25" font-weight="700" fill="#0B2239">25,657</text>
+    <text x="42" y="172" font-size="10.8" fill="#334155">official disclosures</text>
+  </g>
+  <path d="M182.0 136 L190.0 140 L182.0 144 Z" fill="#CBD5E1"/>
+  <g>
+    <rect x="197" y="92" width="147" height="96" rx="8" fill="#FFFFFF" stroke="#E2E8F0"/>
+    <text x="211" y="118" font-size="10" letter-spacing="1.3" font-weight="600" fill="#64748B">CANONICAL</text>
+    <text x="211" y="152" font-size="25" font-weight="700" fill="#0B2239">107</text>
+    <text x="211" y="172" font-size="10.8" fill="#334155">canonical disclosures</text>
+  </g>
+  <path d="M351.0 136 L359.0 140 L351.0 144 Z" fill="#CBD5E1"/>
+  <g>
+    <rect x="366" y="92" width="147" height="96" rx="8" fill="#FFFFFF" stroke="#E2E8F0"/>
+    <text x="380" y="118" font-size="10" letter-spacing="1.3" font-weight="600" fill="#64748B">B0 (ORIGINAL)</text>
+    <text x="380" y="152" font-size="25" font-weight="700" fill="#0B2239">57</text>
+    <text x="380" y="172" font-size="10.8" fill="#334155">outcomes · 33 sec.</text>
+  </g>
+  <path d="M520.0 136 L528.0 140 L520.0 144 Z" fill="#CBD5E1"/>
+  <g>
+    <rect x="535" y="92" width="147" height="96" rx="8" fill="#FFFFFF" stroke="#E2E8F0"/>
+    <text x="549" y="118" font-size="10" letter-spacing="1.3" font-weight="600" fill="#64748B">CANDIDATES</text>
+    <text x="549" y="152" font-size="25" font-weight="700" fill="#0B2239">46</text>
+    <text x="549" y="172" font-size="10.8" fill="#334155">active candidates</text>
+  </g>
+  <path d="M689.0 136 L697.0 140 L689.0 144 Z" fill="#CBD5E1"/>
+  <g>
+    <rect x="704" y="92" width="147" height="96" rx="8" fill="#CCFBF1" stroke="#0F766E"/>
+    <text x="718" y="118" font-size="10" letter-spacing="1.3" font-weight="600" fill="#64748B">FINAL</text>
+    <text x="718" y="152" font-size="25" font-weight="700" fill="#0F766E">34</text>
+    <text x="718" y="172" font-size="10.8" fill="#334155">outcomes · 27 sec.</text>
+  </g>
+  <circle cx="34" cy="228" r="2.2" fill="#0F766E"/>
+  <text x="46" y="232" font-size="11.4" fill="#334155">Correction removes 23 net outcome events and 6 securities; 46 active candidates precede the measured cohort.</text>
+  <circle cx="34" cy="250" r="2.2" fill="#0F766E"/>
+  <text x="46" y="254" font-size="11.4" fill="#334155">18 source-linked matched pairs on 14 securities · 33 distinct price-path episodes for 34 events.</text>
+  <circle cx="34" cy="272" r="2.2" fill="#0F766E"/>
+  <text x="46" y="276" font-size="11.4" fill="#334155">7 further same-record pairs have no source link and are reported separately, never pooled.</text>
+  <text x="28" y="308" font-size="11" fill="#64748B">Counts from manuscript Section 3 and results/baseline/BASELINE_VS_FINAL.csv.</text>
+</svg>
