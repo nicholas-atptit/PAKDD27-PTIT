@@ -1,0 +1,231 @@
+{
+  "generated_by": "scripts/port_experiments.py",
+  "method": "ast source-span replacement",
+  "files": [
+    {
+      "published": "rb_core.py",
+      "source": "PAKDD27_ROBUSTNESS_20261113/READY_FOR_SUPERVISOR/scripts_and_configs/rb_core.py",
+      "source_sha256": "b8bbc06a02134894f2cec0c00e1c6e7cc7025f2e7ce26dada09e8a3dc553c8ef",
+      "published_sha256": "1ad9f2883f00309b46a67853eb15c340c91d6ad5d5e107653d5b5973ba1c62ee",
+      "literals_replaced": 2,
+      "replacements": [
+        {
+          "literal": "K:/VSEF NEW PAPER/paper_outputs/PAKDD2027_EMPIRICAL_FINAL_20261102T165645Z",
+          "expression": "str(RELEASE)",
+          "line": 16
+        },
+        {
+          "literal": "K:/PAKDD27_ROBUSTNESS_20261113",
+          "expression": "str(RWORK)",
+          "line": 17
+        }
+      ],
+      "residual_windows_literals": []
+    },
+    {
+      "published": "build_context.py",
+      "source": "PAKDD27_ROBUSTNESS_20261113/scripts/00_build_context.py",
+      "source_sha256": "a1cec2af30136f398311247b74c2f52add0bd72274f725e78b6f6a6b0e773a7f",
+      "published_sha256": "704cb568d7c24e292ee99a24970b83c980032d3f5e297a997df98f861f1242c5",
+      "literals_replaced": 2,
+      "replacements": [
+        {
+          "literal": "K:/PAKDD27_ROBUSTNESS_20261113/logs/sandbox_writes",
+          "expression": "str(RWORK / \"logs/sandbox_writes\")",
+          "line": 12
+        },
+        {
+          "literal": "K:/PAKDD27_ROBUSTNESS_20261113/data",
+          "expression": "str(RWORK / \"data\")",
+          "line": 27
+        }
+      ],
+      "residual_windows_literals": []
+    },
+    {
+      "published": "verify_baseline.py",
+      "source": "PAKDD27_ROBUSTNESS_20261113/scripts/01_verify_baseline.py",
+      "source_sha256": "594df12af2b403f42745f5542d458df89ddc1e2240ba5e4c25ec80ff87a317cc",
+      "published_sha256": "b4402c901578c6d0a426f8c1e4b1a6475a691863d043ee19deee9d1db07af96a",
+      "literals_replaced": 1,
+      "replacements": [
+        {
+          "literal": "K:/PAKDD27_ROBUSTNESS_20261113/scripts",
+          "expression": "str(RWORK / \"scripts\")",
+          "line": 7
+        }
+      ],
+      "residual_windows_literals": []
+    },
+    {
+      "published": "r1_loso.py",
+      "source": "PAKDD27_ROBUSTNESS_20261113/scripts/02_R1_loso.py",
+      "source_sha256": "a080944fbc0b5a16182bff26137ccaba336feb8768359c5ad360abb6f6088638",
+      "published_sha256": "a7d6c52fce800d7504bab8a6a41d3fd0c8d072aa974f2b12aaf768767daeda15",
+      "literals_replaced": 1,
+      "replacements": [
+        {
+          "literal": "K:/PAKDD27_ROBUSTNESS_20261113/scripts",
+          "expression": "str(RWORK / \"scripts\")",
+          "line": 8
+        }
+      ],
+      "residual_windows_literals": []
+    },
+    {
+      "published": "r2_boundary.py",
+      "source": "PAKDD27_ROBUSTNESS_20261113/scripts/03_R2_boundary.py",
+      "source_sha256": "5a3d95e6b495df13c78c520fb7731fcab08fdcf3c35d7f1eea7a4c00489a8c98",
+      "published_sha256": "a7cc5768897cd2a35249b89e7bccb843de689eb6ff0b45af5d349f000b8082a2",
+      "literals_replaced": 1,
+      "replacements": [
+        {
+          "literal": "K:/PAKDD27_ROBUSTNESS_20261113/scripts",
+          "expression": "str(RWORK / \"scripts\")",
+          "line": 13
+        }
+      ],
+      "residual_windows_literals": []
+    },
+    {
+      "published": "r3_evidence.py",
+      "source": "PAKDD27_ROBUSTNESS_20261113/scripts/04_R3_evidence.py",
+      "source_sha256": "dcb23a01e6259f59a9acd1f682c74c88148c68edb506f0e41a4a9c62a7565d55",
+      "published_sha256": "b0c29517ed3871039b52e04a6470d26b852f48157173896922bf4d2ae2da4b71",
+      "literals_replaced": 2,
+      "replacements": [
+        {
+          "literal": "K:/PAKDD27_ROBUSTNESS_20261113/scripts",
+          "expression": "str(RWORK / \"scripts\")",
+          "line": 13
+        },
+        {
+          "literal": "K:/VSEF NEW PAPER/PAKDD2027_AUDIT_20261112/logs/event_audit_full.csv",
+          "expression": "str(AUDIT_LEDGER)",
+          "line": 20
+        }
+      ],
+      "residual_windows_literals": []
+    },
+    {
+      "published": "ablations.py",
+      "source": "PAKDD27_ROBUSTNESS_20261113/scripts/05_ablations.py",
+      "source_sha256": "e39bd572638ab256108b843f7e0a79a05fd69e2b0252b668e5e3681e69182a2e",
+      "published_sha256": "f40fa17513d4bf6395dc1c2a0a488ef64ca21ecc2433a1bd72aeae2d179a82c0",
+      "literals_replaced": 3,
+      "replacements": [
+        {
+          "literal": "K:/VSEF NEW PAPER/paper_outputs/PAKDD2027_EMPIRICAL_FINAL_20261102T165645Z/scripts",
+          "expression": "str(RELEASE / \"scripts\")",
+          "line": 9
+        },
+        {
+          "literal": "K:/PAKDD27_ROBUSTNESS_20261113/logs/sandbox_writes",
+          "expression": "str(RWORK / \"logs/sandbox_writes\")",
+          "line": 23
+        },
+        {
+          "literal": "K:/PAKDD27_ROBUSTNESS_20261113/ablations",
+          "expression": "str(RWORK / \"ablations\")",
+          "line": 39
+        }
+      ],
+      "residual_windows_literals": []
+    },
+    {
+      "published": "r4_labels.py",
+      "source": "PAKDD27_ROBUSTNESS_20261113/scripts/06_R4_labels.py",
+      "source_sha256": "aa15daf680f635610cb15f7ba227d1d9779fa7249fe819a8c4597599842d7b6a",
+      "published_sha256": "aa9893fc6b3e83f9554199eb94828c8b79c9b3f98c4c0b143ca66fcb505f70a4",
+      "literals_replaced": 2,
+      "replacements": [
+        {
+          "literal": "K:/PAKDD27_ROBUSTNESS_20261113/scripts",
+          "expression": "str(RWORK / \"scripts\")",
+          "line": 8
+        },
+        {
+          "literal": "K:/VSEF NEW PAPER/PAKDD2027_AUDIT_20261112/logs/event_audit_full.csv",
+          "expression": "str(AUDIT_LEDGER)",
+          "line": 106
+        }
+      ],
+      "residual_windows_literals": []
+    },
+    {
+      "published": "ablations_gate_table.py",
+      "source": "PAKDD27_FINAL_EXPERIMENTS_20261114/ABLATIONS/scripts/run_ablations.py",
+      "source_sha256": "b8d3e96e3d9c6314cdef0b23017fbccda2a59d73f51a84fbc23d98798c859b88",
+      "published_sha256": "a06ea4798b711cb12b4288a8c1ac2f8a0c54c616bbb497f8d3c8025b3a2418ce",
+      "literals_replaced": 2,
+      "replacements": [
+        {
+          "literal": "K:/VSEF NEW PAPER/paper_outputs/PAKDD2027_EMPIRICAL_FINAL_20261102T165645Z/scripts",
+          "expression": "str(RELEASE / \"scripts\")",
+          "line": 21
+        },
+        {
+          "literal": "K:/PAKDD27_FINAL_EXPERIMENTS_20261114",
+          "expression": "str(FINAL_WORK)",
+          "line": 26
+        }
+      ],
+      "residual_windows_literals": []
+    },
+    {
+      "published": "independent_r2.py",
+      "source": "PAKDD27_FINAL_EXPERIMENTS_20261114/R2/reproduction_script.py",
+      "source_sha256": "6466d6ed7c5cbf012779edefeebbd41188befd6d278835f0925ec69780dc264c",
+      "published_sha256": "fedb7965c4b303d68d227d1e987876db4e28fbe932308e804cfc725141fcfd8d",
+      "literals_replaced": 2,
+      "replacements": [
+        {
+          "literal": "K:/VSEF NEW PAPER/paper_outputs/PAKDD2027_EMPIRICAL_FINAL_20261102T165645Z",
+          "expression": "str(RELEASE)",
+          "line": 32
+        },
+        {
+          "literal": "K:/PAKDD27_FINAL_EXPERIMENTS_20261114",
+          "expression": "str(FINAL_WORK)",
+          "line": 33
+        }
+      ],
+      "residual_windows_literals": []
+    },
+    {
+      "published": "independent_r3.py",
+      "source": "PAKDD27_FINAL_EXPERIMENTS_20261114/R3/independent_reproduction.py",
+      "source_sha256": "c73fba19a2bb90a2eecb85f2321b2fd3470791f388562b93b75118b5903344d7",
+      "published_sha256": "bcf75877014793d45998f94603009823fb530103a6ea779e968ade684586bfa3",
+      "literals_replaced": 5,
+      "replacements": [
+        {
+          "literal": "K:/VSEF NEW PAPER/paper_outputs/PAKDD2027_EMPIRICAL_FINAL_20261102T165645Z",
+          "expression": "str(RELEASE)",
+          "line": 28
+        },
+        {
+          "literal": "K:/VSEF NEW PAPER/PAKDD2027_AUDIT_20261112/logs/event_audit_full.csv",
+          "expression": "str(AUDIT_LEDGER)",
+          "line": 29
+        },
+        {
+          "literal": "K:/PAKDD27_ROBUSTNESS_20261113/source_audit/event_evidence_ledger.csv",
+          "expression": "str(RWORK / \"source_audit/event_evidence_ledger.csv\")",
+          "line": 30
+        },
+        {
+          "literal": "K:/PAKDD27_ROBUSTNESS_20261113/robustness/evidence_quality_scenarios.csv",
+          "expression": "str(RWORK / \"robustness/evidence_quality_scenarios.csv\")",
+          "line": 31
+        },
+        {
+          "literal": "K:/PAKDD27_FINAL_EXPERIMENTS_20261114",
+          "expression": "str(FINAL_WORK)",
+          "line": 32
+        }
+      ],
+      "residual_windows_literals": []
+    }
+  ]
+}

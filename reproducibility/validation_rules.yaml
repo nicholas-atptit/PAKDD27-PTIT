@@ -1,0 +1,94 @@
+# Verification rules for the PAKDD 2027 event-data validity audit.
+#
+# This file states, per quantity class, what "reproduced" means. The machine-readable
+# authority is reproducibility/expected_results.json; this file documents the reasoning
+# so a reviewer can check that no tolerance was widened to obtain a pass.
+#
+# Rules are declarative. Nothing here is executable: the verifier reads expected_results.json.
+
+schema_version: "1.0.0"
+applies_to: "PAKDD27-PTIT, branch publication/clean, image pakdd27-ptit-repro:1.0.0"
+
+tolerances:
+  exact:
+    kind: exact
+    used_for: [counts, cohort sizes, matched pairs, identifiability verdicts, status strings]
+    rationale: |
+      These are integers or enumerations derived from set membership. Any difference is a
+      different cohort or a different decision, not a rounding artefact, so the tolerance is
+      zero.
+    examples:
+      - corpus.exchange_disclosure_frame == 25657
+      - final.outcome_records == 34
+      - final.distinct_price_episodes == 33
+      - robustness.r3.<scenario>.rec_100_status == NOT_IDENTIFIED
+
+  absolute_1e-12:
+    kind: absolute
+    value: 1.0e-12
+    used_for: [MRL, Kaplan-Meier recovery, RMST, bootstrap endpoints, medians and quantiles]
+    rationale: |
+      1e-12 is the release's own documented numerical-reconstruction invariant
+      (`outputs/FINAL_REPEATABILITY.json`,
+      numerical_tolerance_for_historical_path_reconstruction = 1e-12). It is ~4 orders of
+      magnitude below any physically meaningful price change and above double-precision
+      accumulation noise for sums over <=1e4 terms. It has not been relaxed.
+    examples:
+      - main.mrl_median == -0.16995324409356288
+      - main.km_recovery_20 == 0.9411764705882353
+
+  sha256_identity:
+    kind: sha256_identity
+    used_for: [declared deterministic artefacts]
+    rationale: |
+      Reported as an informational check, NOT as a pass criterion. Cross-directory provenance
+      columns and cross-OS line endings make byte identity unachievable in principle; see
+      REPRODUCIBILITY.md §5. Scientific status is decided by the numeric rules above.
+
+statuses:
+  PASS:
+    meaning: reproduced within the declared tolerance
+    requires_value: true
+  FAIL:
+    meaning: reproduced outside tolerance
+    requires_value: true
+  BLOCKED_MISSING_DATA:
+    meaning: a required authorised input or upstream stage output is absent
+    requires_value: false
+  NOT_IDENTIFIED:
+    meaning: the estimand is not mathematically identified for this cohort
+    requires_value: false
+    rule: |
+      Must carry no value. Recovery@100 and RMST(100) are identified only up to a bound when
+      the risk set is exhausted by censoring while S(t) > 0. Substituting a point estimate,
+      a carry-forward value, or zero is forbidden.
+  NOT_ESTABLISHED:
+    meaning: no admissible data exist to establish the quantity
+    requires_value: false
+    rule: |
+      R4 classification accuracy requires independent human labels. The review workbook has a
+      byte-identical second annotator column and no recorded adjudication, so there is one
+      annotator. No accuracy may be reported.
+
+forbidden_practices:
+  - widening a tolerance so a mismatch disappears
+  - dropping an experiment from expected_results.json after it fails
+  - substituting a non-identified estimand with 0, a carry-forward value, or any point estimate
+  - reporting MODE A (smoke test) success as empirical reproduction
+  - comparing only artefacts that happen to match
+  - marking a stage PASS when its inputs were absent
+
+comparison_protocol:
+  extraction: |
+    The verifier calls pakdd27.expected.build_payload on the regenerated workspace; the
+    expected values were built by the same function on the published workspace. A verifier
+    with its own estimator could agree with the paper while the pipeline is broken, so no
+    estimator is re-implemented in the verification path.
+  ordering: |
+    verify requires the stages it reads: reproduce-baseline then reproduce-robustness then
+    reproduce-ablations then verify. A stage that has not run reports BLOCKED_MISSING_DATA,
+    never PASS.
+  repeated_runs: |
+    Determinism is established by the same-seed bootstrap (2026110301, 2000 resamples) and by
+    bit-identical repeated measure() in tests/smoke/test_measure.py, not by two successful
+    exit codes.

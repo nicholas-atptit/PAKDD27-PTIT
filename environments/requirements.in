@@ -1,0 +1,43 @@
+# Direct runtime dependencies of the PAKDD 2027 event-data validity audit.
+#
+# Versions are NOT ranges: each line reproduces the frozen analysis environment
+# recorded in paper_outputs/PAKDD2027_EMPIRICAL_FINAL_20261102T165645Z/
+# ENVIRONMENT_MANIFEST.json (Python 3.13.5, Windows, 2026-11-02).
+# Resolve with:
+#   uv pip compile environments/requirements.in --python-version 3.13 \
+#       --generate-hashes -o environments/requirements.lock
+# Install with:
+#   pip install --no-deps --require-hashes --only-binary=:all: -r environments/requirements.lock
+
+# Core numerics. pandas 3.0.1 is the analysed version: estimator output, dtype
+# promotion and rolling-window behaviour are only guaranteed at this pin.
+pandas==3.0.1
+numpy==2.2.6
+scipy==1.16.1
+pyarrow==23.0.1
+
+# Figure regeneration (Tables/Figures 12) and workbook export.
+matplotlib==3.10.5
+openpyxl==3.1.5
+Pillow==11.3.0
+
+# Manuscript/PDF evidence inspection used by the release test suite.
+# `cryptography` and `pycryptodome` are NOT in the original ENVIRONMENT_MANIFEST.json but
+# are present in the Windows interpreter that produced the published run (verified:
+# cryptography 45.0.7, pycryptodome 4.4.0). pypdf requires cryptography for the AES
+# handler used by several encrypted disclosure PDFs, so without it the evidence
+# assembly step aborts. Declared here at the exact observed versions.
+pypdf==6.14.2
+pypdfium2==5.14.0
+cryptography==45.0.7
+pycryptodome==4.4.0
+
+# Source acquisition (optional network reacquisition path).
+requests==2.32.4
+beautifulsoup4==4.13.5
+
+# Test runner for the shipped suite.
+pytest==9.0.2
+
+# Validation rule file (reproducibility/validation_rules.yaml).
+PyYAML==6.0.2

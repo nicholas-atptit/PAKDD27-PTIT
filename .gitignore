@@ -16,3 +16,30 @@ _t/
 # Local reproduction outputs
 **/reproduced/
 **/_repro_test/
+
+# ---- Dockerised reproduction system --------------------------------------
+# Restricted data: licensed price rows and third-party disclosure documents.
+# Mounted read-only at run time, never committed, never included in an image.
+local-data/
+local-data*/
+data/restricted/
+data/raw/
+local-work/
+**/raw_acquisition/
+**/FOUR_MARKET_RECOVERY_PRICE_PANEL*.parquet
+**/E4_CORRECTED_PRICE_AND_REFERENCE_FLAGS.parquet
+**/E4_PRICE_PATH_OBSERVATIONS.parquet
+**/B0_RECONSTRUCTED_PATHS.parquet
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+
+# Regeneration output. `results/` is the committed published reference and is
+# deliberately NOT ignored: regenerated artefacts must never be mistaken for it.
+reproducibility/runs/
+**/verification_report.json

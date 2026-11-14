@@ -1,0 +1,106 @@
+name: full-reproduction
+
+# Full empirical reproduction (MODE B) against the authorised restricted bundle.
+#
+# This workflow is deliberately NOT triggered by pushes or pull requests: it runs
+# only on a self-hosted runner that already holds a lawfully obtained dataset.
+# It is the only place a full run may happen in CI, and it never uploads data.
+#
+# Runner prerequisites
+#   * Docker with the compose plugin
+#   * the bundle at $PAKDD_DATA_DIR (default ./local-data), produced by
+#     scripts/export_restricted_bundle.py
+#   * at least 4 GB free disk for the workspace copy
+
+on:
+  workflow_dispatch:
+    inputs:
+      deep_validation:
+        description: "Re-hash every bundle file (slow, strongest input check)"
+        type: boolean
+        default: true
+      run:
+        description: "Which stage to run"
+        type: choice
+        options: [all, baseline, robustness, ablations, verify]
+        default: all
+
+permissions:
+  contents: read
+
+concurrency:
+  group: full-reproduction
+  cancel-in-progress: false
+
+env:
+  PAKDD_IMAGE_DIGEST: ${{ github.sha }}
+  PAKDD_CODE_COMMIT: ${{ github.sha }}
+  PYTHONDONTWRITEBYTECODE: "1"
+  PYTHONHASHSEED: "0"
+
+jobs:
+  reproduce:
+    name: MODE B on an authorised runner
+    # `self-hosted` and the `restricted-data` label are the authorisation gate:
+    # a hosted runner does not carry the bundle and must never be used here.
+    runs-on: [self-hosted, restricted-data]
+    timeout-minutes: 240
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - name: Confirm the bundle is present and is not in the work tree
+        run: |
+          set -euo pipefail
+          test -f "${PAKDD_DATA_DIR:-./local-data}/BUNDLE.json" || {
+            echo "::error::No authorised bundle at ${PAKDD_DATA_DIR:-./local-data}/BUNDLE.json"; exit 1; }
+          if git status --porcelain --ignored=no | grep -q 'local-data'; then
+            echo "::error::bundle leaked into the tracked tree"; exit 1
+          fi
+          echo "bundle present, untracked"
+
+      - name: Build
+        run: docker compose build
+
+      - name: Validate inputs
+        run: |
+          set -euo pipefail
+          if [ "${{ inputs.deep_validation }}" = "true" ]; then
+            docker compose run --rm research validate --deep
+          else
+            docker compose run --rm research validate
+          fi
+
+      - name: Reproduce
+        run: |
+          set -euo pipefail
+          case "${{ inputs.run }}" in
+            all)        docker compose run --rm research reproduce ;;
+            baseline)   docker compose run --rm research reproduce-baseline ;;
+            robustness) docker compose run --rm research reproduce-robustness ;;
+            ablations)  docker compose run --rm research reproduce-ablations ;;
+            verify)     docker compose run --rm research verify ;;
+          esac
+
+      - name: Acceptance summary
+        if: always()
+        run: docker compose run --rm research report || true
+
+      - name: Collect receipts (no data, no logs containing data)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: reproduction-receipts
+          # Receipts and the verification report only. The regenerated artefacts are
+          # derived from licensed prices and must not be uploaded as CI artefacts.
+          path: |
+            reproducibility/runs/verification_report.json
+            reproducibility/runs/verification_report.md
+            reproducibility/runs/baseline/baseline_run.json
+            reproducibility/runs/robustness/robustness_run.json
+            reproducibility/runs/ablations/ablations_run.json
+            reproducibility/runs/smoke_test.json
+            reproducibility/runs/logs/validate_*.json
+          retention-days: 30
+          if-no-files-found: warn

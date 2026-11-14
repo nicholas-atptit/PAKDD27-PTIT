@@ -1,0 +1,62 @@
+# PAKDD 2027 — Docker Compose orchestration
+#
+# Two mounts matter, and they are deliberately different:
+#
+#   ./local-data            -> /research/data/restricted   READ-ONLY, git-ignored, never baked in
+#   ./reproducibility/runs  -> /research/outputs           writable, every regenerated artefact
+#   ./local-work            -> /research/work              writable scratch, git-ignored
+#
+# `results/` is the committed set of published reference outputs and is NOT a mount
+# target: regenerated artefacts must never be confused with the published ones.
+#
+# If ./local-data is absent, every MODE B command exits with BLOCKED_MISSING_DATA (3)
+# instead of pretending to reproduce. MODE A (`smoke-test`) needs no data at all.
+
+name: pakdd27-ptit
+
+services:
+  research:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      args:
+        BUILDKIT_INLINE_CACHE: "1"
+    image: pakdd27-ptit-repro:1.0.0
+    container_name: pakdd27-research
+    init: true
+    working_dir: /research
+    environment:
+      TZ: UTC
+      PYTHONHASHSEED: "0"
+      PAKDD_DATA_ROOT: /research/data/restricted
+      PAKDD_WORK_ROOT: /research/work
+      PAKDD_OUT_ROOT: /research/outputs
+      # Recorded in every verification record so an image is traceable to a run.
+      PAKDD_IMAGE_DIGEST: ${PAKDD_IMAGE_DIGEST:-unrecorded}
+      PAKDD_CODE_COMMIT: ${PAKDD_CODE_COMMIT:-unrecorded}
+    volumes:
+      - type: bind
+        source: ${PAKDD_DATA_DIR:-./local-data}
+        target: /research/data/restricted
+        read_only: true
+        bind:
+          create_host_path: true
+      - type: bind
+        source: ${PAKDD_OUTPUT_DIR:-./reproducibility/runs}
+        target: /research/outputs
+        bind:
+          create_host_path: true
+      - type: bind
+        source: ${PAKDD_WORK_DIR:-./local-work}
+        target: /research/work
+        bind:
+          create_host_path: true
+    # Measured on the reference run: the full scientific pipeline needs ~1 CPU and
+    # well under 2 GB. Limits are advisory, not required.
+    deploy:
+      resources:
+        limits:
+          cpus: "4.0"
+          memory: 6g
+    stdin_open: false
+    tty: false

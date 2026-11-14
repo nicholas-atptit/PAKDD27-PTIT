@@ -1,0 +1,58 @@
+# Build context rules.
+#
+# The build context is a data-leak surface: a stray `local-data/` or a copied release
+# would end up in an image layer and could be pushed. Everything that can contain
+# licensed prices, third-party documents or generated outputs is excluded here, and
+# `.github/workflows/reproducibility.yml` re-checks the built image for the same
+# content by SHA-256 rather than trusting this file.
+
+# ---- restricted / licensed data -------------------------------------------
+local-data/
+local-data*/
+data/restricted/
+data/raw/
+**/raw_acquisition/
+**/FOUR_MARKET_RECOVERY_PRICE_PANEL*.parquet
+**/E4_CORRECTED_PRICE_AND_REFERENCE_FLAGS.parquet
+**/E4_PRICE_PATH_OBSERVATIONS.parquet
+**/B0_RECONSTRUCTED_PATHS.parquet
+**/evidence/documents/
+**/evidence/text/
+**/evidence/pages/
+**/evidence/acquisition/
+**/label.xlsx
+
+# ---- generated outputs and run state --------------------------------------
+results/
+local-work/
+**/reproduced/
+**/verification_report.json
+**/verification_report.md
+*.log
+logs/
+
+# ---- vcs, editors, caches -------------------------------------------------
+.git/
+.gitignore
+.github/
+.vscode/
+.idea/
+**/__pycache__/
+**/*.py[cod]
+**/.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.swp
+.DS_Store
+
+# ---- documents and archives not needed to build ---------------------------
+manuscript/*.pdf
+*.zip
+*.7z
+
+# ---- keep, explicitly (dockerignore is a denylist; these are listed for clarity)
+!environments/requirements.lock
+!environments/requirements.in
+!data/sample/**
+!data/manifests/**
+!data/public/**
