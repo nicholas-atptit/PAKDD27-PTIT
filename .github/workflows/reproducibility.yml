@@ -41,8 +41,14 @@ jobs:
       - name: Refuse licensed dataset paths in the index
         run: |
           set -euo pipefail
+          # This list encodes the publication policy in DATA_AVAILABILITY.md, no more.
+          # `raw_acquisition/**` as a whole is NOT prohibited: it holds official
+          # disclosure metadata and acquisition manifests that the earlier publication
+          # gate reviewed and released. What is prohibited is the licensed price series,
+          # which lives under `raw_acquisition/prices/`, and the withheld derived
+          # artefacts named in the data-availability statement.
           bad=$(git ls-files | grep -Ei \
-            'FOUR_MARKET_RECOVERY_PRICE_PANEL|E4_CORRECTED_PRICE_AND_REFERENCE_FLAGS|E4_PRICE_PATH_OBSERVATIONS|B0_RECONSTRUCTED_PATHS|(^|/)local-data/|(^|/)raw_acquisition/|(^|/)evidence/(documents|text|pages|acquisition)/' \
+            'FOUR_MARKET_RECOVERY_PRICE_PANEL|E4_CORRECTED_PRICE_AND_REFERENCE_FLAGS|E4_PRICE_PATH_OBSERVATIONS|B0_RECONSTRUCTED_PATHS|(^|/)local-data/|(^|/)raw_acquisition/prices/|(^|/)evidence/(documents|text|pages|acquisition)/' \
             || true)
           if [ -n "$bad" ]; then
             echo "::error::Restricted paths are tracked:"
